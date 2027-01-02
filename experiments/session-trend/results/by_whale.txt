@@ -1,0 +1,49 @@
+0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8
+17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45
+eafc86ec9aa42ecdfee20407cf0fd3b76e8719639d92e3a7e447365044d7bd29
+S28V rows of 2014 to 2016: 3943, with a tag name in REC: 3801. S19A rows: 3933
+matched: 3767 on 23 tags. Without time, whale or bout: 0. Calls that share a start time on one tag: 14
+
+S28V, rows as listed
+  steps inside a tag: 3744, back in time: 222, to an earlier bout: 15
+  steps inside a bout: 3469, same whale: 3222 (92.9%), other whale: 247
+  inside a bout, back in time: 0 within one whale, 207 between whales
+  inside a bout, to a lower whale number: 0
+
+The same calls by the clock of S19A
+  steps inside a tag: 3744, back in time: 0, to an earlier bout: 0
+  steps inside a bout: 3500, same whale: 1380 (39.4%), other whale: 2120
+  inside a bout, back in time: 0 within one whale, 0 between whales
+  inside a bout, to a lower whale number: 1047
+
+Whole bouts, rows as listed: 267 bouts in 298 runs of rows, 164 with two or more whales
+  bouts where the whale number ever goes down: 21. Steps back in time among all calls of one whale in one bout: 31
+
+The same calls shuffled inside each bout: same whale 49.2%
+Steps of the S28V list that lead to the next matched call by the clock: 1484 of 3744
+Steps of the S28V list that go back in S01's key codaNUM2018: 15 of 3744
+
+S01 DominicaCodas.csv, 3774 matched calls, rows as listed
+  steps inside a tag: 3751, back in time: 204, to an earlier bout: 0
+  steps inside a bout: 3507, same whale: 3263 (93.0%), other whale: 244
+  inside a bout, back in time: 0 within one whale, 204 between whales
+  inside a bout, to a lower whale number: 0
+
+The same calls by the clock of S19A
+  steps inside a tag: 3751, back in time: 0, to an earlier bout: 0
+  steps inside a bout: 3507, same whale: 1384 (39.5%), other whale: 2123
+  inside a bout, back in time: 0 within one whale, 0 between whales
+  inside a bout, to a lower whale number: 1048
+
+S82R sheet allcodas, 3933 matched calls, rows as listed
+  steps inside a tag: 3910, back in time: 206, to an earlier bout: 0
+  steps inside a bout: 3664, same whale: 3417 (93.3%), other whale: 247
+  inside a bout, back in time: 0 within one whale, 206 between whales
+  inside a bout, to a lower whale number: 0
+
+The same calls by the clock of S19A
+  steps inside a tag: 3910, back in time: 0, to an earlier bout: 0
+  steps inside a bout: 3664, same whale: 1395 (38.1%), other whale: 2269
+  inside a bout, back in time: 0 within one whale, 0 between whales
+  inside a bout, to a lower whale number: 1121

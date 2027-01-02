@@ -1,0 +1,18 @@
+2017-2018 and 2019-2020
+  days with the largest sums: ble20200503 doubtful +25%, wil20180830 doubtful +15%, ble20180428 doubtful +10%, ble20200126 sure +8%, ble20200608 sure +7%, ble20180324 doubtful +6%
+  without the days that #2986 calls other                        +0.111 (+0.036 to +0.228), 42 days
+  without the days on which JASCO marks pilot whales             +0.076 (+0.021 to +0.143), 36 days
+  without doubtful days of three or more whales                  +0.068 (+0.012 to +0.130), 36 days
+  all days but ble20200503                                       +0.117 (+0.039 to +0.232), 45 days
+  all days but wil20180830                                       +0.130 (+0.042 to +0.264), 45 days
+  all days but ble20180428                                       +0.138 (+0.043 to +0.279), 45 days
+  usual size of a movement up or down (1 is that of all days together): doubtful days 1.39, middle value 0.79; the others 0.94, 0.60
+2018-2019
+  days with the largest sums: sav20190611 doubtful +17%, ble20181129 sure +14%, ble20181219 sure +12%, ble20190323 doubtful +11%, ble20181218 doubtful +10%, ble20190616 sure +7%
+  without the days that #2986 calls other                        +0.141 (+0.055 to +0.251), 28 days
+  without the days on which JASCO marks pilot whales             +0.173 (+0.063 to +0.337), 27 days
+  without doubtful days of three or more whales                  +0.138 (+0.045 to +0.260), 24 days
+  all days but sav20190611                                       +0.157 (+0.071 to +0.267), 32 days
+  all days but ble20190323                                       +0.168 (+0.076 to +0.297), 32 days
+  all days but ble20181218                                       +0.188 (+0.080 to +0.345), 32 days
+  usual size of a movement up or down (1 is that of all days together): doubtful days 1.03, middle value 0.73; the others 0.99, 0.64

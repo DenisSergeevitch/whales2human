@@ -1,0 +1,5 @@
+sw119a sw119b clock -1870.2 s from 71 calls heard on both: {'companion down too': 34}
+sw078a sw078c clock -2466.8 s from 9 calls heard on both: {'companion not': 8, 'companion down too': 10}
+sw090a sw090b clock -1449.7 s from 181 calls heard on both: {'companion not': 1, 'companion down too': 49}
+sw091a sw091b clock -2000.2 s from 58 calls heard on both: {'companion down too': 85}
+together {'companion down too': 178, 'companion not': 9}

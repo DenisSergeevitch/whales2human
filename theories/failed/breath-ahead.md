@@ -19,6 +19,8 @@ Click times of 87 tags in several seas, 875 rests between hunts. A hunt is click
 
 By the plan this is "little planning": the interval ends below 0.2. A slope of 0.2 would have been found in 54% of made-up sets, one of 0.3 in 88%.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* 13 click lists [miss more than a fifth of the buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c) that a person marked. Without them the interval ends at +0.30, which the plan calls undecided. On the 27 lists confirmed by a person it ends at +0.12, little planning as here. The prediction fails in all three.
+
 **The lead on depth did not hold.** It has no vote. The rest one hunt earlier, which can foretell nothing, shows about half of it (+0.08, p = .10). A second program with ranks gives r = .06 (p = .14), and records of depth, with the true stay at the surface, r = .07 on 10 tags (p = .38).
 
 ### The end of a hunt
@@ -35,6 +37,10 @@ Done after the score, when @DenisSergeevitch had found it (`cutoff.py`):
 | 9 min, rests from 9 min | 759 | −0.16 | −0.45 to +0.14 | .90 |
 
 With 8 minutes a short trip to the surface may be taken for a pause, and two hunts run together as one long one. So the shorter limits may be the better ones. We saw them after the vote, so they are a lead. **Whether a sperm whale plans ahead is open.**
+
+### Without the sonar tags
+
+Added on 2026-12-23 in [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953). The table holds [32 tags whose whales were exposed to sonar](../../experiments/unlisted-tags/README.md), 24 of them in this test. The authors drop them, and we did not know it. On the 63 other tags the frozen slope is **+0.11 (−0.19 to +0.53), p = .16**, and with 4 to 6 minutes +0.10 to +0.11 (p from .13 to .14). So the answer no longer hangs on the end of a hunt, short of 9 minutes (−0.04), and the lead at 4 to 6 minutes is gone as well. The interval now goes above 0.2, so by the plan "little planning" cannot be said either. **Undecided, with too few tags to tell.**
 
 ### The last hunt
 
@@ -62,7 +68,7 @@ Hunts of one whale vary by about 48%, its rests by 18%.
 - Of the rests on these tags 75 were longer than 30 minutes and are left out.
 - A slope as large as the limit of the plan, 0.2, would have been found only in every second set.
 - The second program differs in its rules: ranks with the last hunt taken out, stays above 10 m between dives below 200 m. @siriusfreak gets other correlations with other rules (+.03 and +.15 for raw ranks), so the failure of the lead on depth is only partly checked.
-- Tags with a named sea lean one way (+0.40 Azores, +0.30 Gulf of Mexico, +0.15 Dominica) and those without a name the other (−0.38). None was planned, and we do not read the seas apart.
+- Tags with a named sea lean one way (+0.40 Azores, +0.30 Gulf of Mexico, +0.15 Dominica) and those without a name, which are the sonar tags, the other (−0.38). None was planned, and we do not read the seas apart.
 - The table served other questions here, none about rests. The depth records are of tags that are in the table too, so they are no new sample.
 
 ## What to preserve

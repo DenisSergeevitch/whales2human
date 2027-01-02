@@ -98,3 +98,11 @@ lookup and augmented least squares reproduced all 1,906 held-out
 decisions and both rotation counts. Predictions agreed within
 8 × 10⁻¹⁴ log seconds. Test new tagged animals with a track detector
 that uses only arrivals available at decision time.
+
+## Follow-up on range continuity across trace labels
+
+[This follow-up](echo-turnover.md) compared real and unrelated slopes at trace endings and starts, with the other return still marked. It missed the planned margin. It leaves the original click-pace comparison intact.
+
+## Follow-up on the fourth marked range
+
+[The range forecast](../current/prey-range-update.md) tested slopes available by the third marked return against the fourth range. Eight outcomes in one dive supplied too little coverage to decide the comparison.

@@ -1,0 +1,27 @@
+loud, dB: how many, with a later copy, from lower than 12 degrees
+  12 to 16 rows without clear pulses   93   0%  20%
+  12 to 16 calls of sperm whales       12   0%   8%
+  12 to 16 hunting                    352  13%  66%
+  16 to 20 rows without clear pulses   61   2%  18%
+  16 to 20 calls of sperm whales       95   1%   4%
+  16 to 20 hunting                    481  24%  64%
+  20 to 26 rows without clear pulses   46   0%  15%
+  20 to 26 calls of sperm whales      132   5%   3%
+  20 to 26 hunting                    464  49%  64%
+  26 to 60 rows without clear pulses   25   8%   4%
+  26 to 60 calls of sperm whales      126  13%   1%
+  26 to 60 hunting                    215  73%  58%
+the same day and as high within 2 degrees, copies of the rows less those of hunting, each encounter the same (asked by @crimeacs):
+  rows without clear pulses: 69 of 225 rows in 19 encounters, less hunting -17 points (-28 to -7), less half of hunting -5 points (-14 to +5)
+  calls of sperm whales: 219 of 365 rows in 17 encounters, less hunting -27 points (-42 to -11), less half of hunting -8 points (-18 to +2)
+rows without clear pulses from lower than 12 degrees: 1 of 38 have a later copy, 11.0 would if they were hunting from as low and as loud within 2 dB
+of 389 copies of such hunting clicks 12% come in less than 8 degrees higher, where T-1524 wants silence beside a row
+rows from lower than 12 degrees by the list they come from:
+  #3090: 2 of 41
+  #3170: 5 of 59
+  T-1524: 11 of 45
+  rule of T-1524: 25 of 97
+rows without clear pulses: 43 of 242 from lower than 12 degrees, 10 of these within 6 degrees of a hunting whale followed in the same recording
+calls of sperm whales: 10 of 373 from lower than 12 degrees, 7 of these within 6 degrees of a hunting whale followed in the same recording
+1398 codas of the wearers of 22 tags: above 20 m 48.5%, above 60 m 57.4%, above 150 m 83.6%, above 200 m 92.8%, above 300 m 99.1%, above 400 m 99.8%
+each of the 19 tags with ten or more the same: above 20 m 37%, above 60 m 46%, above 150 m 77%, above 200 m 88%, above 300 m 98%, above 400 m 100%

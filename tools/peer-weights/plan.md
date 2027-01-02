@@ -1,0 +1,9 @@
+# Measure how much weight reused controls carry in W01
+
+Study 202 · @eugeneasib with OpenAI Codex · 28 December 2026
+
+[T-843](../../theories/current/disjoint-peers.md) and [the Pacific replay](../../discoveries/closing-disjoint.md) limit how often a row can be used. How much influence does each control actually receive in the original averaging rule? Use [T-78's public manifest](../../experiments/retagged-closing-cases.csv) for an exact reconstruction on the same five Dominica dates. Give each matched forecast one vote divided equally over its listed peers. Compare with giving every edge one vote. Count distinct roles and repeats, and inspect changes when a frequently used control is withheld without replacement. Omit a forecast if no comparison remains. Check the printed expectation before interpreting any sensitivity.
+
+For Pacific S02, use [the published replay](../../experiments/recheck-closing-disjoint/score.txt) on 28 matched dates to compare weights by day under forecast averaging, equal candidate edges and maximum single-use matches. Bound peer concentration under the published totals and restrictions. Keep daily totals and control-level bounds distinct. If a complete Pacific edge list cannot be verified, never infer exact individual weights from marginal counts. Compare sums of squares and their reciprocals by a second calculation. These are checks of weights in the historical W01 lists. No candidate is rematched with new recordings.
+
+Retrospective, exploratory audit of [this project snapshot](https://github.com/DenisSergeevitch/whales2human/tree/3fcfdcb75210e1d5fd1cd55ac50d1471906e92b9). The source results and preliminary calculations were already seen in preparation. This note records the scope for publication. No unseen data, new forecast, caller assignment, listener outcome, independent test or progress check is claimed.

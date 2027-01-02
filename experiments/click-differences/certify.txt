@@ -1,0 +1,34 @@
+date 1 A B missing clock-excluded 95 92 0 2
+supported segment 95 bin size 101
+shift proposed unique unmatched-A unmatched-B 0 96 88 7 4
+shift proposed unique unmatched-A unmatched-B -30 6 4 91 88
+shift proposed unique unmatched-A unmatched-B 30 6 4 91 88
+date 2 A B missing clock-excluded 333 295 0 0
+supported segment 333 bin size 340
+shift proposed unique unmatched-A unmatched-B 0 314 189 144 106
+shift proposed unique unmatched-A unmatched-B -30 9 7 326 288
+shift proposed unique unmatched-A unmatched-B 30 8 6 327 289
+date 3 A B missing clock-excluded 119 128 0 0
+unsupported segment 0 bin size 0 ties 0
+supported segment 119 bin size 97
+shift proposed unique unmatched-A unmatched-B 0 88 52 67 76
+shift proposed unique unmatched-A unmatched-B -30 4 2 117 126
+shift proposed unique unmatched-A unmatched-B 30 5 1 118 127
+date 1 clicks 5 target pairs / rejected incl other lengths, short, identical 82 6 0 0
+shifted usable -30 +30 3 3
+date 2 clicks 5 target pairs / rejected incl other lengths, short, identical 152 37 0 0
+shifted usable -30 +30 6 5
+date 3 clicks 5 target pairs / rejected incl other lengths, short, identical 48 4 0 0
+shifted usable -30 +30 2 1
+support True
+selection,slot,bound_lo,bound_hi,a,rho,s0,s1,s3,s4
+primary,1,26561062,26561065,8573734295073698,2656106365530235,10000000000000000,6387024273160407,5843312692236035,9718125934818788
+primary,2,0,0,0,0,0,0,0,0
+primary,3,28589719,28589722,8735465772869595,2858972026778495,10000000000000000,6002098497542296,5304256516714120,9548075159098154
+primary,4,0,0,0,0,0,0,0,0
+primary,5,3528961,3528964,6169954320574723,352896225203305,1618433340077302,10000000000000000,7553024827307712,1787550952719848
+intersection,1,26561062,26561065,8573734295073698,2656106365530235,10000000000000000,6387024273160407,5843312692236035,9718125934818788
+intersection,2,0,0,0,0,0,0,0,0
+intersection,3,28589719,28589722,8735465772869595,2858972026778495,10000000000000000,6002098497542296,5304256516714120,9548075159098154
+intersection,4,0,0,0,0,0,0,0,0
+intersection,5,9359820,9359823,6578397394738399,935982154212633,4835755315841049,10000000000000000,8226693594669883,4983887855083661

@@ -1,0 +1,20 @@
+first date, tracks, degrees between the two ways, near, direction weight, drift by the current x tracks, drift heard x tracks, then without this run: near share, size, verdict
+20240124   9  104 -      21.668   1.168   0.973   49.9% 60% 
+20240305  13   21 near   36.778   1.183   1.637   40.6% 62% 
+20240321   2  115 -       6.011   0.040   0.354   47.6% 64% 
+20240325  33   46 -      57.873   2.030   3.489   56.1% 64% current named
+20240402   2  150 -       4.582   0.255   0.140   47.5% 62% 
+20240418  32    1 near   38.640   2.806   4.965   40.2% 65% 
+20240421   2  125 -       8.438   0.200   0.180   48.0% 63% 
+20240424   6   48 -      15.952   0.604   0.267   49.1% 61% 
+20240531   9  141 -      12.317   0.623   0.969   48.5% 63% 
+20240621  11    8 near   23.266   1.259   3.056   43.0% 67% 
+20240627  11  118 -      10.797   1.356   0.503   48.3% 58% 
+20240630  13   53 -      34.034   0.895   3.165   51.9% 69% current named
+20240823  12   14 near   40.100   0.366   0.677   40.0% 63% 
+20240905   2   28 near    9.481   0.040   0.423   45.4% 64% 
+20240917   4   11 near   15.742   0.355   0.319   44.3% 62% 
+20241024   4   53 -      14.528   0.302   0.250   48.9% 62% 
+all 16 runs: near 46.8% of the weight, size 63%. Near in 6 of 16 runs. Without one run the current is named in 2 of 16 cases
+runs drawn again: near 17% to 76% of the weight, the current named in 41% of the draws
+ways that have nothing to do with the current come as near by chance in 5.7%

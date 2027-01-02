@@ -1,0 +1,10 @@
+A: true partners replaced by alternates, then B's gap moved by share x cue
+  share 0: mean excess -0.001 {'share of .3 excluded': 183, 'following': 7, 'undecided': 10}
+  share 0.1: mean excess +0.082 {'share of .3 excluded': 129, 'undecided': 28, 'following': 43}
+  share 0.2: mean excess +0.165 {'following': 111, 'share of .3 excluded': 59, 'undecided': 30}
+  share 0.3: mean excess +0.239 {'following': 159, 'share of .3 excluded': 15, 'undecided': 26}
+  share 0.5: mean excess +0.422 {'following': 199, 'undecided': 1}
+B: the other whale's tempo is made up; k near .4 in both worlds
+  motion explains 0.145 of the wearer's tempo variance
+  agreement by dive: {'undecided': 124, 'no agreement to explain': 64, 'mostly the dive': 12}
+  agreement by tempo beyond the dive: {'mostly not the dive': 200}

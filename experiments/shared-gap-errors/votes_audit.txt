@@ -1,0 +1,10 @@
+regimes [('1/50', '3/40000'), ('-1/50', '3/40000')]
+covariances within words nonzero 16 /16 word0000 analytic covariance 645127366481/26483298621610000
+affine transfer tested shapes, ordered probabilities 14448 41968
+correlated support polynomial ['-3/320', '19/80', '-21/20', '1']
+scores ['1/28', '-6/7', '20/7']
+128 joint-flag atoms, maximum absolute reconstruction error 0 shared uniform failure w0000 A111 444562355703983/4287500000000000 0.10368801299218262
+single low review probability at first gap changes with remote flag 1/20 1/4
+total budget transcripts <=5 682 6-vote difference 456533/18000000000000 2.5362944444444443e-08
+single gap t 0.9684214046717194 0.9690391413089368 5-yes difference -327696607/20645087500000 -1.5872861134640385e-05
+true lambda grid [[0.00031883830537801557, 0.016351290987590496], [-0.00031883830537801557, 0.01572384115761242]]

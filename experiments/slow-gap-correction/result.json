@@ -1,0 +1,99 @@
+{
+  "inputs": {
+    "listener_rows": 804,
+    "unique_trains": 563
+  },
+  "primary": {
+    "trains": 126,
+    "opportunities": 374,
+    "recordings": 123,
+    "days": 91,
+    "weeks": 48,
+    "errors": [
+      0.1961483346179872,
+      0.13652915928700332,
+      0.14450432788965642,
+      0.1396571885986943
+    ],
+    "gain": -0.059619175330983876,
+    "shuffle_at_least_observed": 841,
+    "shuffle_probability": 0.842,
+    "largest_week": "2024-08-26",
+    "largest_week_opportunities": 27,
+    "gain_without_largest": -0.05743903518514762,
+    "seasons": {
+      "2022": {
+        "trains": 46,
+        "opportunities": 151,
+        "recordings": 45,
+        "days": 39,
+        "weeks": 20,
+        "gain": -0.04688766895431978
+      },
+      "2023": {
+        "trains": 37,
+        "opportunities": 87,
+        "recordings": 37,
+        "days": 25,
+        "weeks": 13,
+        "gain": -0.03425439784712604
+      },
+      "2024": {
+        "trains": 43,
+        "opportunities": 136,
+        "recordings": 41,
+        "days": 27,
+        "weeks": 15,
+        "gain": -0.1032634804148426
+      }
+    },
+    "passes": false
+  },
+  "with_possible_fill": {
+    "trains": 507,
+    "opportunities": 3170,
+    "recordings": 464,
+    "days": 192,
+    "weeks": 69,
+    "errors": [
+      0.19831639273545112,
+      0.12054149588180968,
+      0.14497929465579318,
+      0.12754056301134356
+    ],
+    "gain": -0.07777489685364145,
+    "shuffle_at_least_observed": 999,
+    "shuffle_probability": 1.0,
+    "largest_week": "2023-08-07",
+    "largest_week_opportunities": 227,
+    "gain_without_largest": -0.07815919253306966,
+    "seasons": {
+      "2022": {
+        "trains": 189,
+        "opportunities": 1209,
+        "recordings": 170,
+        "days": 83,
+        "weeks": 30,
+        "gain": -0.07779878421950971
+      },
+      "2023": {
+        "trains": 173,
+        "opportunities": 1083,
+        "recordings": 160,
+        "days": 55,
+        "weeks": 20,
+        "gain": -0.06596067494702974
+      },
+      "2024": {
+        "trains": 145,
+        "opportunities": 878,
+        "recordings": 134,
+        "days": 54,
+        "weeks": 19,
+        "gain": -0.0901732030197562
+      }
+    },
+    "passes": false
+  },
+  "primary_misses": 269
+}

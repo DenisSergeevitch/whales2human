@@ -1,0 +1,9 @@
+ordered training rows 27000
+S raw input, train mask 194a55ee589c6a00 2476d63efa54a616
+S scale 16 codes, train mask 842f6dc9d5f74d56 7d71e70c180cdf12
+S scale 1 codes, train mask b94f5665162f72e7 7c89cda1bc02710c
+S integer control, train mask 978952c57ff76ffd 8f1f2319707a5b9e
+X raw input, train mask 4dc0c0c9abecb863 40540ba1bdc7718c
+X scale 16 codes, train mask 791f9bc551b8bc33 ced98c4f1ad9247b
+X scale 1 codes, train mask edac9bd07a8c73d7 c410515eafb4b28f
+X integer control, train mask 2fdb8407f053d8a0 6d127067fc46da38

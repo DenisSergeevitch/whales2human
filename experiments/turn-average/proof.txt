@@ -1,0 +1,3 @@
+66 singular value pairs including zeros and repeats passed
+coincident, singular and asynchronous examples passed
+500 full two-sample reconstructions passed at 1e-8 tolerance

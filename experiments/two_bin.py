@@ -38,9 +38,11 @@ def read(root):
             or sha256(lib.read_bytes()).hexdigest() != digest):
         raise ValueError("Check interpreter and reader")
     api = runpy.run_path(str(lib))
-    pins = api["checked"](lib.with_name("inputs.sha256"),
-                          "abfb251c4ff4c7c1f829f58b80ade22aa461e92de0a74318303d6a3f29e0c6a4")
-    names = {path: h for h, path in map(str.split, pins.decode().splitlines())}
+    # Pin only the 29 rows read below. Other studies can extend the manifest.
+    names = api["manifest"]("inputs.sha256", {
+        "S01/sperm-whale-dialogues.csv", "S19A/dswp-2014-2016-retagged-maor-2025.csv",
+        *("S04/" + stem + ".xls" for stem in api["FILES"])},
+        "7c0737943680b0745d6747b26b7516267ce4f155821cf188bc165861ceba996c")
 
     def csv(name, path=None):
         data = api["checked"](root / (path or name), names[name])

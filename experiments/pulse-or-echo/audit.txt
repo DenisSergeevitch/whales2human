@@ -1,0 +1,7 @@
+48/48 identical periodic copies read as continuation
+A 15 nominal and reversed 2 2 identical 2
+continuations nominal 0 control histogram {0: 80} at least nominal 80
+restarts nominal 1 control histogram {0: 78, 1: 2} at least nominal 2
+A 16 nominal and reversed 4 4 identical 4
+continuations nominal 1 control histogram {0: 80} at least nominal 0
+restarts nominal 3 control histogram {0: 77, 1: 2, 2: 1} at least nominal 0

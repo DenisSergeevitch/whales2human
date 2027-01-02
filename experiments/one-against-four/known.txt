@@ -1,0 +1,85 @@
+120 recordings, 60 clean: BLE 16 of 22, CHB 3 of 9, HAT 8 of 17, JAX 0 of 15, SAV 16 of 21, VAC 8 of 14, WIL 9 of 22
+
+1 FIND
+false, time turned round: 34 of 1188 = 2.9 of 100 (1.4 to 4.6), 66 recordings, 54 days
+  one look only: 61 of 1016 = 6.0 of 100 (2.7 to 9.8), 62 recordings, 51 days
+true, straight above their click, Blake, Savannah, Wilmington: 675 of 919 = 73.4 of 100 (66.2 to 81.0), 41 recordings, 33 days
+  at a delay 100 ms longer: 21 of 791 = 2.7 of 100 (1.2 to 4.5), 32 recordings, 27 days
+  one look only: 666 of 937 = 71.1 of 100 (63.7 to 79.7), 41 recordings, 33 days
+  BLE: false 2 of 433 = 0.5 of 100 (0.0 to 0.9), 17 recordings, 14 days | true 314 of 430 = 73.0 of 100 (60.3 to 84.9), 16 recordings, 13 days | 100 ms longer 5 of 424 = 1.2 of 100 (0.0 to 2.2), 15 recordings, 12 days
+  CHB: false 1 of 21 = 4.8 of 100 (0.0 to 20.0), 3 recordings, 2 days | true 7 of 11 = 63.6 of 100 (50.0 to 71.4), 3 recordings, 2 days | 100 ms longer 0 of 1 = 0.0 of 100 (0.0 to 0.0), 1 recordings, 1 days
+  HAT: false 10 of 149 = 6.7 of 100 (3.4 to 12.7), 10 recordings, 8 days | true 66 of 111 = 59.5 of 100 (36.2 to 70.8), 8 recordings, 6 days | 100 ms longer 5 of 34 = 14.7 of 100 (0.0 to 25.4), 7 recordings, 5 days
+  JAX: false 0 of 0 = nan of 100 (nan to nan), 0 recordings, 0 days | true 0 of 0 = nan of 100 (nan to nan), 0 recordings, 0 days | 100 ms longer 0 of 0 = nan of 100 (nan to nan), 0 recordings, 0 days
+  SAV: false 16 of 311 = 5.1 of 100 (0.4 to 9.3), 16 recordings, 13 days | true 250 of 353 = 70.8 of 100 (59.4 to 82.7), 16 recordings, 13 days | 100 ms longer 7 of 278 = 2.5 of 100 (1.0 to 4.0), 12 recordings, 10 days
+  VAC: false 3 of 119 = 2.5 of 100 (0.0 to 5.6), 10 recordings, 10 days | true 50 of 90 = 55.6 of 100 (43.6 to 66.2), 8 recordings, 8 days | 100 ms longer 6 of 49 = 12.2 of 100 (2.2 to 23.0), 6 recordings, 6 days
+  WIL: false 2 of 155 = 1.3 of 100 (0.0 to 2.6), 10 recordings, 7 days | true 111 of 136 = 81.6 of 100 (69.5 to 99.1), 9 recordings, 7 days | 100 ms longer 9 of 89 = 10.1 of 100 (0.0 to 32.4), 5 recordings, 5 days
+whale-minutes that four microphones know, found by one: 733 of 1908 = 38.4 of 100 (33.7 to 44.4), 52 recordings, 44 days | one look 724 of 1908 = 37.9 of 100 (33.3 to 44.0), 52 recordings, 44 days
+  1 to 1 whales at once: 108 of 192 = 56.2 of 100 (40.3 to 72.0), 30 recordings, 29 days
+  2 to 3 whales at once: 159 of 410 = 38.8 of 100 (30.6 to 45.9), 25 recordings, 21 days
+  4 to 6 whales at once: 274 of 693 = 39.5 of 100 (32.9 to 45.6), 21 recordings, 17 days
+  7 to 99 whales at once: 192 of 613 = 31.3 of 100 (27.3 to 36.7), 12 recordings, 8 days
+
+2 TAKE OUT
+lines gone, locked: 822 of 971 = 84.7 of 100 (78.9 to 88.7), 60 recordings, 49 days
+lines gone, faint: 939 of 971 = 96.7 of 100 (95.2 to 98.2), 60 recordings, 49 days
+lines gone, new: 953 of 971 = 98.1 of 100 (96.9 to 99.3), 60 recordings, 49 days
+lines gone, late: 150 of 971 = 15.4 of 100 (10.3 to 20.1), 60 recordings, 49 days
+echoes off the list (four microphones say echo), locked: 2731 of 22343 = 12.2 of 100 (7.9 to 19.1), 60 recordings, 49 days
+echoes off the list (four microphones say echo), faint: 1652 of 22343 = 7.4 of 100 (4.2 to 12.6), 60 recordings, 49 days
+echoes off the list (four microphones say echo), new: 5042 of 22343 = 22.6 of 100 (16.8 to 31.6), 60 recordings, 49 days
+echoes off the list (four microphones say echo), late: 179 of 22343 = 0.8 of 100 (0.5 to 1.2), 60 recordings, 49 days
+  those on a line that one microphone found, locked: 2596 of 13647 = 19.0 of 100 (12.7 to 28.8), 60 recordings, 49 days
+  those on a line that one microphone found, faint: 1568 of 13647 = 11.5 of 100 (6.8 to 19.3), 60 recordings, 49 days
+  those on a line that one microphone found, new: 4823 of 13647 = 35.3 of 100 (27.1 to 48.0), 60 recordings, 49 days
+  those on a line that one microphone found, late: 147 of 13647 = 1.1 of 100 (0.6 to 1.7), 60 recordings, 49 days
+straight clicks lost, locked: 360 of 44257 = 0.8 of 100 (0.3 to 1.4), 60 recordings, 49 days
+straight clicks lost, faint: 218 of 44257 = 0.5 of 100 (0.2 to 1.0), 60 recordings, 49 days
+straight clicks lost, new: 490 of 44257 = 1.1 of 100 (0.7 to 1.6), 60 recordings, 49 days
+straight clicks lost, late: 49 of 44257 = 0.1 of 100 (0.1 to 0.2), 60 recordings, 49 days
+clicks that the judge does not know, lost, locked: 3250 of 71395 = 4.6 of 100 (3.0 to 6.4), 60 recordings, 49 days
+clicks that the judge does not know, lost, faint: 2071 of 71395 = 2.9 of 100 (1.7 to 4.6), 60 recordings, 49 days
+clicks that the judge does not know, lost, new: 4677 of 71395 = 6.6 of 100 (5.0 to 8.5), 60 recordings, 49 days
+clicks that the judge does not know, lost, late: 206 of 71395 = 0.3 of 100 (0.1 to 0.5), 60 recordings, 49 days
+echoes, new less faint: 3390 of 22343 = 15.2 of 100 (12.0 to 19.9), 60 recordings, 49 days
+strange clicks laid in, loud in, still listed: 2299 of 2348 = 97.9 of 100 (97.2 to 98.6), 60 recordings, 49 days
+strange clicks laid in, loud any, still listed: 2359 of 2362 = 99.9 of 100 (99.7 to 100.0), 60 recordings, 49 days
+strange clicks laid in, faint in, still listed: 1861 of 2017 = 92.3 of 100 (89.7 to 94.5), 60 recordings, 49 days
+strange clicks laid in, faint any, still listed: 2068 of 2098 = 98.6 of 100 (97.8 to 99.3), 60 recordings, 49 days
+  BLE: lines 336 of 336 = 100.0 of 100 (100.0 to 100.0), 16 recordings, 13 days | echoes 1982 of 12853 = 15.4 of 100 (10.6 to 26.4), 16 recordings, 13 days | straight lost 226 of 27043 = 0.8 of 100 (0.5 to 1.1), 16 recordings, 13 days
+  CHB: lines 21 of 21 = 100.0 of 100 (100.0 to 100.0), 3 recordings, 2 days | echoes 23 of 50 = 46.0 of 100 (0.0 to 46.0), 3 recordings, 2 days | straight lost 0 of 351 = 0.0 of 100 (0.0 to 0.0), 3 recordings, 2 days
+  HAT: lines 133 of 139 = 95.7 of 100 (93.4 to 100.0), 8 recordings, 6 days | echoes 312 of 760 = 41.1 of 100 (0.0 to 54.4), 8 recordings, 6 days | straight lost 56 of 1258 = 4.5 of 100 (0.0 to 7.7), 8 recordings, 6 days
+  JAX: lines 0 of 0 = nan of 100 (nan to nan), 0 recordings, 0 days | echoes 0 of 0 = nan of 100 (nan to nan), 0 recordings, 0 days | straight lost 0 of 0 = nan of 100 (nan to nan), 0 recordings, 0 days
+  SAV: lines 267 of 271 = 98.5 of 100 (96.9 to 100.0), 16 recordings, 13 days | echoes 1169 of 4392 = 26.6 of 100 (23.4 to 39.1), 16 recordings, 13 days | straight lost 135 of 8269 = 1.6 of 100 (0.2 to 2.6), 16 recordings, 13 days
+  VAC: lines 79 of 81 = 97.5 of 100 (95.2 to 100.0), 8 recordings, 8 days | echoes 182 of 302 = 60.3 of 100 (0.0 to 66.3), 8 recordings, 8 days | straight lost 0 of 613 = 0.0 of 100 (0.0 to 0.0), 8 recordings, 8 days
+  WIL: lines 117 of 123 = 95.1 of 100 (92.4 to 99.0), 9 recordings, 7 days | echoes 1374 of 3986 = 34.5 of 100 (23.9 to 49.5), 9 recordings, 7 days | straight lost 73 of 6723 = 1.1 of 100 (0.2 to 1.9), 9 recordings, 7 days
+
+3 DISTANCE
+one microphone against four, 149 whales of 33 recordings, 27 days: rank tie +0.52 (+0.34 to +0.69), middle of one over four 0.92 (0.77 to 1.08); within a factor of 1.5: 54 of 100
+  BLE: 84 whales, +0.40, 0.84
+  SAV: 47 whales, +0.78, 1.03
+  WIL: 18 whales, +0.39, 1.07
+
+4 WAVES
+tail against height: +0.68, chance 0.00005, 35 days: BLE2018-384 12, HAT2018-501 3, SAV2018-509 12, VAC2018-510 2, WIL2018-504 6
+tail against wind: +0.56, chance 0.00056, 35 days: BLE2018-384 12, HAT2018-501 3, SAV2018-509 12, VAC2018-510 2, WIL2018-504 6
+  without BLE2018-384: +0.71, chance 0.0004
+  without HAT2018-501: +0.66, chance 0.0001
+  without SAV2018-509: +0.64, chance 0.0015
+  without VAC2018-510: +0.67, chance 0.0001
+  without WIL2018-504: +0.72, chance 0.0001
+
+ALL FOUR CLEANED
+clicks that come from the same direction (1 degree): 4657 of 4693 = 99.2 of 100 (98.7 to 99.8), 11 recordings, 11 days
+  within 3 degrees: 4685 of 4693 = 99.8 of 100 (99.7 to 100.0), 11 recordings, 11 days
+straight clicks still heard: 4693 of 4815 = 97.5 of 100 (96.6 to 99.1), 11 recordings, 11 days
+echoes still heard: 2106 of 2810 = 74.9 of 100 (59.7 to 94.1), 11 recordings, 11 days
+whales followed before and after: 24 24
+
+5 GROUND cannot be read here (plan)
+
+VERDICTS
+1 find: yes
+2 take out: yes
+3 distance: yes
+4 waves: yes
+all four: yes

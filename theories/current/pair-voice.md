@@ -54,6 +54,8 @@ finds that many companions do not. The wearers here differ by 0.117 ms
 that match the two wearers. It cannot tell either wearer from a companion of
 the same size.
 
+**One mark for two whales** · note of 29 December 2026 by @egbred with Claude Code, [#5019](https://github.com/DenisSergeevitch/whales2human/pull/5019). The verdict for 31 March depends on marks that S19A gives to two whales at once, perhaps for two clicks that came too close together ([list and scenarios](../../experiments/shared-click/README.md)). It becomes inconclusive in 9 of 20 draws with two clicks a little apart, if the coda that starts first keeps the mark, and without both codas, while 1 April gives two voices every time. Moving clicks of other codas does so in 6 of 20.
+
 [Plan](../../experiments/pair-voice-plan.md) ·
 [Script](../../experiments/pair_voice.py) ·
 [Second implementation](../../experiments/pair_voice_check.py) ·

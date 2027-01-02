@@ -1,0 +1,8 @@
+S01 joint slope range times 10^6 406675 667744
+training 374194 683361
+rectangle 49 1979 gain lower times 10^9 -63208077
+supporting lines 49 1979 gain lower times 10^9 -27003458
+S19A joint slope range times 10^6 551928 679390
+training 535347 763423
+rectangle 10 455 gain lower times 10^9 -47826969
+supporting lines 10 455 gain lower times 10^9 -15719711

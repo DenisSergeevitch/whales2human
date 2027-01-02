@@ -1,0 +1,9 @@
+days 356
+equal_day_mean -0.139363
+day_p025 -1.868750
+day_p975 2.500000
+seed 20261228
+draws 20000
+mean_p025 -0.542741
+mean_p975 0.106086
+two_degree_outside True

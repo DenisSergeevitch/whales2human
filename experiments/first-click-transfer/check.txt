@@ -1,0 +1,54 @@
+sw14_106a clock n and median absolute depth difference (m) 120389 1.308
+sw14_106b clock n and median absolute depth difference (m) 139933 0.187
+L at 5/10/25 relative to first mark [25.05, 29.75, 41.85]
+L at 10 relative to tenth mark 21.1
+B depth medians (m) from -30 to +40 [0.05, 0.06, 0.05, 0.08, 0.47, 4.8, 16.13]
+sw14_106 joint {'after': 1} speed eligible {'after': 1}
+sw14_106 shift 0 n 4 hits 1 expected 0.6667
+sw14_106 shift -5 n 4 hits 1 expected 0.75
+sw14_106 shift 5 n 4 hits 1 expected 0.6667
+sw14_114a clock n and median absolute depth difference (m) 121083 0.767
+sw14_114b clock n and median absolute depth difference (m) 154360 0.091
+sw14_114 joint {} speed eligible {}
+sw14_114 shift 0 n 1 hits 0 expected 0.0
+sw14_114 shift -5 n 1 hits 0 expected 0.0
+sw14_114 shift 5 n 1 hits 0 expected 0.0
+sw15_100a clock n and median absolute depth difference (m) 53787 0.11
+sw15_100b clock n and median absolute depth difference (m) 134587 0.07
+sw15_100 joint {} speed eligible {}
+sw15_100 shift 0 n 1 hits 0 expected 0.0
+sw15_100 shift -5 n 1 hits 0 expected 0.0
+sw15_100 shift 5 n 1 hits 0 expected 0.0
+sw19_255b clock n and median absolute depth difference (m) 496 1.467
+sw19_255c clock n and median absolute depth difference (m) 323 1.625
+sw19_255 joint {} speed eligible {}
+sw19_255 shift 0 n 0 hits 0 expected 0
+sw19_259a clock n and median absolute depth difference (m) 203 1.26
+sw19_259b clock n and median absolute depth difference (m) 717 0.722
+sw19_259 joint {} speed eligible {}
+sw19_259 shift 0 n 1 hits 0 expected 0.2
+sw14_119a clock n and median absolute depth difference (m) 174388 0.641
+sw14_119b clock n and median absolute depth difference (m) 107642 0.794
+sw14_119 joint {'after': 1} speed eligible {'after': 1}
+sw14_119 shift 0 n 2 hits 0 expected 0.0
+sw15_061b clock n and median absolute depth difference (m) 124872 0.419
+sw15_061c clock n and median absolute depth difference (m) 120093 0.209
+sw15_061 joint {'before': 3} speed eligible {'before': 1}
+sw15_061 shift 0 n 1 hits 0 expected 0.0
+sw15_078a clock n and median absolute depth difference (m) 161201 0.85
+sw15_078b clock n and median absolute depth difference (m) 63635 0.326
+sw15_078c clock n and median absolute depth difference (m) 54967 0.346
+sw15_078 joint {'after': 1} speed eligible {'after': 1}
+sw15_078 shift 0 n 3 hits 1 expected 1.1429
+sw15_090a clock n and median absolute depth difference (m) 151386 0.082
+sw15_090b clock n and median absolute depth difference (m) 136360 0.18
+sw15_090 joint {'before': 4} speed eligible {}
+sw15_090 shift 0 n 3 hits 0 expected 0.0
+sw15_091a clock n and median absolute depth difference (m) 138593 6.266
+sw15_091b clock n and median absolute depth difference (m) 138875 0.117
+sw15_091 joint {'before': 2, 'after': 2} speed eligible {'after': 2}
+sw15_091 shift 0 n 4 hits 1 expected 1.1667
+sw19_241a clock n and median absolute depth difference (m) 694 0.085
+sw19_241b clock n and median absolute depth difference (m) 643 0.103
+sw19_241 joint {'missing': 3, 'after': 1, 'before': 1, 'overlap': 1} speed eligible {'missing': 3, 'after': 1, 'overlap': 1}
+sw19_241 shift 0 n 5 hits 2 expected 2.1

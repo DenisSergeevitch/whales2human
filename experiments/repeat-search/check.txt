@@ -1,0 +1,5 @@
+primary 24 2304 72 0 1152
+double 24 2304 72 0 1152
+boundary 36 3456 108 36 1728
+models, cells, fits, zero determinants, held-out cells 84 8064 252 36 4032
+no abstentions, complete agreement up to a common swap

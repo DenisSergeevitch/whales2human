@@ -1,0 +1,7 @@
+marks at 0 to 7, 9.0 and every second after it. At 8.05 s: beats a phase of 0.05, kept no phase, gaps no phase, marks no phase
+marks at 0 to 7, 9.2 and every second after it. At 8.05 s: beats no phase, kept no phase, gaps no phase, marks no phase
+2,971 whales, 29,710 moments. How often a clock has a phase in the whole train or in the marks up to the moment, and of these:
+beats: 15,758. The same phase in both 71.5%, another one 0.9%, only with later marks 26.5% (the last beat is one that our list lacks 13.5%, fewer than four marks since the run of beats began 11.9%, else 1.1%), only without them 1.2%
+kept: 13,634. The same phase in both 82.9%, another one 0.5%, only with later marks 15.0% (the last beat is one that our list lacks 0.0%, fewer than four marks since the run of beats began 13.8%, else 1.2%), only without them 1.6%
+gaps: 14,115. The same phase in both 80.8%, another one 1.1%, only with later marks 17.7% (the last beat is one that our list lacks 0.0%, fewer than four marks since the run of beats began 16.6%, else 1.1%), only without them 0.3%
+marks: 17,856. The same phase in both 100.0%, another one 0.0%, only with later marks 0.0% (the last beat is one that our list lacks 0.0%, fewer than four marks since the run of beats began 0.0%, else 0.0%), only without them 0.0%

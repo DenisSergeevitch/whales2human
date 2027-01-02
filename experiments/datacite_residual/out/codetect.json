@@ -1,0 +1,368 @@
+{
+ "call_column_values": {
+  "0": 1383068,
+  "1": 1587
+ },
+ "unparsed_rows_by_whale": {},
+ "whales": {
+  "Balder": {
+   "rows": 460478,
+   "start": "2016-08-26 03:59:37",
+   "end": "2016-08-31 11:54:14",
+   "call_seconds": 146,
+   "buzz_rows_not_counted": null,
+   "commonest_steps": [
+    [
+     1,
+     460477
+    ]
+   ],
+   "published_total_Ames2021": null
+  },
+  "Eistla": {
+   "rows": 304728,
+   "start": "2016-08-25 07:09:00",
+   "end": "2016-08-28 19:47:28",
+   "call_seconds": 508,
+   "buzz_rows_not_counted": null,
+   "commonest_steps": [
+    [
+     1,
+     304708
+    ],
+    [
+     0,
+     19
+    ]
+   ],
+   "published_total_Ames2021": 500,
+   "sanity": "close (within 2%)",
+   "vs_Ames_release": {
+    "common_seconds": 299101,
+    "depth_within_0.5m_share": 1.0,
+    "ames_any_label_seconds_on_common": 447,
+    "blackwell_call_seconds_on_common": 489,
+    "both": 364
+   }
+  },
+  "Freya": {
+   "rows": 79202,
+   "start": "2013-08-10 14:54:59",
+   "end": "2013-08-11 12:55:00",
+   "call_seconds": 21,
+   "buzz_rows_not_counted": null,
+   "commonest_steps": [
+    [
+     1,
+     79201
+    ]
+   ],
+   "published_total_Ames2021": 26,
+   "sanity": "no match"
+  },
+  "Frida": {
+   "rows": 200521,
+   "start": "2015-08-16 21:30:00",
+   "end": "2015-08-19 05:12:00",
+   "call_seconds": 149,
+   "buzz_rows_not_counted": null,
+   "commonest_steps": [
+    [
+     1,
+     200520
+    ]
+   ],
+   "published_total_Ames2021": null
+  },
+  "Mara": {
+   "rows": 3655,
+   "start": "2014-08-12 01:14:00",
+   "end": "2014-08-12 02:14:54",
+   "call_seconds": 1,
+   "buzz_rows_not_counted": null,
+   "commonest_steps": [
+    [
+     1,
+     3654
+    ]
+   ],
+   "published_total_Ames2021": null
+  },
+  "Thora": {
+   "rows": 336071,
+   "start": "2014-08-12 00:58:00",
+   "end": "2014-08-15 22:19:00",
+   "call_seconds": 762,
+   "buzz_rows_not_counted": null,
+   "commonest_steps": [
+    [
+     1,
+     336060
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "published_total_Ames2021": 586,
+   "sanity": "no match",
+   "vs_Ames_release": {
+    "common_seconds": 331122,
+    "depth_within_0.5m_share": 0.81724,
+    "ames_any_label_seconds_on_common": 560,
+    "blackwell_call_seconds_on_common": 752,
+    "both": 542
+   }
+  }
+ },
+ "pairs": [
+  {
+   "pair": [
+    "Balder",
+    "Eistla"
+   ],
+   "overlap_start": "2016-08-26 03:59:37",
+   "overlap_end": "2016-08-28 19:47:28",
+   "overlap_h": 63.8,
+   "common_seconds": 229672,
+   "same_area_share": 0.2426,
+   "area_codes": {
+    "Balder": {
+     "F": 219900,
+     "O": 9772
+    },
+    "Eistla": {
+     "OG": 85523,
+     "G": 78660,
+     "F": 65489
+    }
+   },
+   "secondary_Balder_allcalls_to_Eistla": {
+    "n_cue": 67,
+    "n_target_onsets": 411,
+    "overlap_s": 229672,
+    "max_M": 6,
+    "L_star": -488,
+    "tied_lags": [
+     -546,
+     -544,
+     -542,
+     -540,
+     -539,
+     -530,
+     -528,
+     -500,
+     -491,
+     -490,
+     -489,
+     -488
+    ],
+    "M_at_0": 0,
+    "share_cues_codetected_at_L_star": 0.0896,
+    "null_p99": 10.0,
+    "null_mean": 4.132,
+    "null_max": 10,
+    "p_null_ge_obs": 0.2118,
+    "halves": [
+     {
+      "n_cue": 13,
+      "max_M": 3,
+      "L_star": 190
+     },
+     {
+      "n_cue": 54,
+      "max_M": 6,
+      "L_star": -488
+     }
+    ],
+    "halves_agree_within_2s": false,
+    "codetection_shown": false
+   },
+   "primary_Eistla_own_to_Balder": {
+    "n_cue": 160,
+    "n_target_onsets": 67,
+    "overlap_s": 229672,
+    "max_M": 4,
+    "L_star": -83,
+    "tied_lags": [
+     -97,
+     -95,
+     -85,
+     -84,
+     -83
+    ],
+    "M_at_0": 0,
+    "share_cues_codetected_at_L_star": 0.025,
+    "null_p99": 9.0,
+    "null_mean": 2.725,
+    "null_max": 9,
+    "p_null_ge_obs": 0.2597,
+    "halves": [
+     {
+      "n_cue": 77,
+      "max_M": 1,
+      "L_star": 124
+     },
+     {
+      "n_cue": 83,
+      "max_M": 4,
+      "L_star": -83
+     }
+    ],
+    "halves_agree_within_2s": false,
+    "codetection_shown": false
+   },
+   "secondary_Eistla_allcalls_to_Balder": {
+    "n_cue": 411,
+    "n_target_onsets": 67,
+    "overlap_s": 229672,
+    "max_M": 9,
+    "L_star": -84,
+    "tied_lags": [
+     -84
+    ],
+    "M_at_0": 0,
+    "share_cues_codetected_at_L_star": 0.0219,
+    "null_p99": 15.0,
+    "null_mean": 4.623,
+    "null_max": 15,
+    "p_null_ge_obs": 0.0739,
+    "halves": [
+     {
+      "n_cue": 182,
+      "max_M": 2,
+      "L_star": -190
+     },
+     {
+      "n_cue": 229,
+      "max_M": 9,
+      "L_star": -84
+     }
+    ],
+    "halves_agree_within_2s": false,
+    "codetection_shown": false
+   }
+  },
+  {
+   "pair": [
+    "Mara",
+    "Thora"
+   ],
+   "overlap_start": "2014-08-12 01:14:00",
+   "overlap_end": "2014-08-12 02:14:54",
+   "overlap_h": 1.01,
+   "common_seconds": 3655,
+   "same_area_share": 1.0,
+   "area_codes": {
+    "Mara": {
+     "F": 3655
+    },
+    "Thora": {
+     "F": 3655
+    }
+   },
+   "secondary_Mara_allcalls_to_Thora": {
+    "n_cue": 1,
+    "n_target_onsets": 28,
+    "overlap_s": 3655,
+    "max_M": 1,
+    "L_star": 549,
+    "tied_lags": [
+     549,
+     550,
+     551,
+     552,
+     553,
+     554,
+     555,
+     556,
+     557
+    ],
+    "M_at_0": 0,
+    "share_cues_codetected_at_L_star": 1.0,
+    "null_p99": 1.0,
+    "null_mean": 0.456,
+    "null_max": 1,
+    "p_null_ge_obs": 0.4565,
+    "halves": [
+     {
+      "n_cue": 1,
+      "max_M": 1,
+      "L_star": 549
+     },
+     null
+    ],
+    "halves_agree_within_2s": false,
+    "codetection_shown": false
+   },
+   "primary_Thora_own_to_Mara": {
+    "n_cue": 24,
+    "n_target_onsets": 1,
+    "overlap_s": 3655,
+    "max_M": 1,
+    "L_star": -549,
+    "tied_lags": [
+     -557,
+     -556,
+     -555,
+     -554,
+     -553,
+     -552,
+     -551,
+     -550,
+     -549
+    ],
+    "M_at_0": 0,
+    "share_cues_codetected_at_L_star": 0.0417,
+    "null_p99": 2.0,
+    "null_mean": 0.894,
+    "null_max": 2,
+    "p_null_ge_obs": 0.5684,
+    "halves": [
+     {
+      "n_cue": 24,
+      "max_M": 1,
+      "L_star": -549
+     },
+     null
+    ],
+    "halves_agree_within_2s": false,
+    "codetection_shown": false
+   },
+   "secondary_Thora_allcalls_to_Mara": {
+    "n_cue": 28,
+    "n_target_onsets": 1,
+    "overlap_s": 3655,
+    "max_M": 1,
+    "L_star": -549,
+    "tied_lags": [
+     -557,
+     -556,
+     -555,
+     -554,
+     -553,
+     -552,
+     -551,
+     -550,
+     -549
+    ],
+    "M_at_0": 0,
+    "share_cues_codetected_at_L_star": 0.0357,
+    "null_p99": 2.0,
+    "null_mean": 1.191,
+    "null_max": 2,
+    "p_null_ge_obs": 0.6114,
+    "halves": [
+     {
+      "n_cue": 28,
+      "max_M": 1,
+      "L_star": -549
+     },
+     null
+    ],
+    "halves_agree_within_2s": false,
+    "codetection_shown": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+3879 queries checked
+25 all ('checked', 292)
+25 changed ('joint', 29) ('local', 47) ('neither', 67)
+25 crossed ('joint', 20) ('local', 27) ('neither', 30)
+25 joint ('both', 11) ('direct', 95) ('neither', 59) ('reflection', 38)
+25 local ('both', 18) ('direct', 60) ('neither', 63) ('reflection', 44)
+30 all ('checked', 349)
+30 changed ('joint', 6) ('local', 118) ('neither', 1)
+30 crossed ('local', 44)
+30 joint ('both', 2) ('direct', 17) ('neither', 42) ('reflection', 91)
+30 local ('both', 1) ('direct', 6) ('neither', 11) ('reflection', 22)

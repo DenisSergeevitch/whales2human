@@ -1,0 +1,16 @@
+inner-bent-by-20-degrees.csv.gz
+  as fitted    +0.37 (+0.13 to +0.54), 238 pairs, 41 station-days
+  bent, way 1  +0.38 (+0.10 to +0.56), 250 pairs, 39 station-days
+  bent, way 2  +0.32 (+0.09 to +0.51), 245 pairs, 38 station-days
+  bent, way 3  +0.40 (+0.12 to +0.60), 247 pairs, 42 station-days
+  bent, way 4  +0.42 (+0.13 to +0.62), 239 pairs, 41 station-days
+  bent, way 5  +0.35 (+0.13 to +0.51), 246 pairs, 39 station-days
+  bent, way 6  +0.44 (+0.14 to +0.65), 238 pairs, 40 station-days
+inner-tracks.csv.gz
+  as fitted    +0.37 (+0.13 to +0.54), 238 pairs, 41 station-days
+  bent, way 1  +0.37 (+0.16 to +0.53), 245 pairs, 41 station-days
+  bent, way 2  +0.37 (+0.10 to +0.54), 247 pairs, 41 station-days
+  bent, way 3  +0.38 (+0.14 to +0.52), 247 pairs, 41 station-days
+  bent, way 4  +0.33 (+0.07 to +0.47), 247 pairs, 41 station-days
+  bent, way 5  +0.38 (+0.15 to +0.55), 240 pairs, 41 station-days
+  bent, way 6  +0.39 (+0.14 to +0.54), 240 pairs, 40 station-days

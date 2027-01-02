@@ -1,0 +1,24 @@
+Independent symmetric mark error 0
+lambda by absolute index -14/108007 14/107993 98/107951 238/107881 covariance -1/8
+mixture -1 indices -3 -1 1 3
+mixture 1 indices -2 0 2
+queries 0 rank 2 distinguishable False
+queries 1 rank 4 distinguishable False
+queries 2 rank 6 distinguishable False
+queries 3 rank 8 distinguishable False
+queries 4 rank 10 distinguishable False
+queries 5 rank 12 distinguishable False
+queries 6 rank 14 distinguishable True
+gap on seven zeros and six even answers -1/1087163596800000
+Independent symmetric mark error 1/4
+lambda by absolute index -14/108007 14/107993 98/107951 238/107881 covariance -1/32
+mixture -1 indices -3 -1 1 3
+mixture 1 indices -2 0 2
+queries 0 rank 2 distinguishable False
+queries 1 rank 4 distinguishable False
+queries 2 rank 6 distinguishable False
+queries 3 rank 8 distinguishable False
+queries 4 rank 10 distinguishable False
+queries 5 rank 12 distinguishable False
+queries 6 rank 14 distinguishable True
+gap on seven zeros and six even answers 29/69578470195200000

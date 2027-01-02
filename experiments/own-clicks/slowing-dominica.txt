@@ -1,0 +1,4 @@
+Off Dominica: 71 of 74 forecasts right
+      last five gaps up to the wide one, middle of each: 48 54 64 84 115 ms
+      each of the last four longer than the one before it: 69 of 74
+      right, by the way before the wide gap: even 1 of 2, in between 7 of 7, slowing already 63 of 65

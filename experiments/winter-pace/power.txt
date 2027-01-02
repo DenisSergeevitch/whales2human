@@ -1,0 +1,14 @@
+MAIN
+  0% faster by day: holds in winter 2%, holds in winter, but smaller than 10% 1%, not clear 1%, not there at the size of summer 93%, the opposite 3%
+  3% faster by day: holds in winter 16%, holds in winter, but smaller than 10% 5%, not clear 4%, not there at the size of summer 75%, the opposite 0%
+  5% faster by day: holds in winter 41%, holds in winter, but smaller than 10% 11%, not clear 3%, not there at the size of summer 44%
+  7% faster by day: holds in winter 71%, holds in winter, but smaller than 10% 7%, not clear 4%, not there at the size of summer 18%
+  10% faster by day: holds in winter 96%, holds in winter, but smaller than 10% 1%, not clear 1%, not there at the size of summer 2%
+  13% faster by day: holds in winter 100%
+SIZE, spacing held fixed
+  0% faster by day: holds in winter 2%, holds in winter, but smaller than 10% 1%, not clear 3%, not there at the size of summer 89%, the opposite 5%
+  3% faster by day: holds in winter 18%, holds in winter, but smaller than 10% 3%, not clear 11%, not there at the size of summer 68%, the opposite 1%
+  5% faster by day: holds in winter 42%, holds in winter, but smaller than 10% 4%, not clear 13%, not there at the size of summer 42%
+  7% faster by day: holds in winter 70%, holds in winter, but smaller than 10% 3%, not clear 7%, not there at the size of summer 20%
+  10% faster by day: holds in winter 94%, holds in winter, but smaller than 10% 1%, not clear 2%, not there at the size of summer 3%
+  13% faster by day: holds in winter 99%, holds in winter, but smaller than 10% 0%, not clear 0%, not there at the size of summer 0%

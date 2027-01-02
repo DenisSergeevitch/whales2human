@@ -1,0 +1,6 @@
+119 n=6 base=0.0209871108 cue=0.0209871108 wins=0 losses=0
+090 n=39 base=0.0310636218 cue=0.0310636218 wins=0 losses=0
+091 n=24 base=0.0175017637 cue=0.0177734467 wins=10 losses=14
+078 n=1 base=0.0181892415 cue=0.0181892415 wins=0 losses=0
+macro base=0.0231841654 cue=0.0232747264 gain=-0.390616%
+All 70 pairs, screens and outcomes match. Max discrepancy 4.99e-11.

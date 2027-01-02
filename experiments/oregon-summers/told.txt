@@ -1,0 +1,41 @@
+> read once at 2026-12-29 18:30:10 UTC
+written: /tmp/oregon-seasons/files.csv
+written: /tmp/oregon-seasons/trains.csv
+the files of the grid: files, those under 290 s, days, and days with a whale, a train of 16 clean clicks, one whose readings agree, a large one
+             files  short  days  heard  clicks_enough  agree  large
+2016 July       18      0     8      1              0      0      0
+     August     33      0    13      0              0      0      0
+2017 July       36      0    13     13             11      6      5
+     August     15      0     7      0              0      0      0
+2018 July       28      0    11      2              1      0      0
+     August     32      0    13      0              0      0      0
+2022 July       30      0    11      8              7      3      1
+     August     28      1    11     10             10      6      4
+2023 July       27      0    11      7              7      3      3
+     August     26      0    11      3              2      1      1
+with the other files of days with a whale: files, those under 290 s, days, and days with a whale, a train of 16 clean clicks, one whose readings agree, a large one
+             files  short  days  heard  clicks_enough  agree  large
+2016 July       24      0     8      1              1      1      1
+     August     33      0    13      0              0      0      0
+2017 July       88      0    13     13             12     12      9
+     August     15      0     7      0              0      0      0
+2018 July       45      0    11      2              1      0      0
+     August     32      0    13      0              0      0      0
+2022 July       85      0    11      8              8      5      1
+     August     61      1    11     10             10      8      6
+2023 July       51      0    11      7              7      6      6
+     August     40      0    11      3              2      1      1
+days with a large one, how many of them lie three days apart, and how many of these are left without the worst 0.16 ms of each instrument
+      days  apart  left                             without_ms  counts
+year                                                                  
+2016     1      1     0  7.854447 to 8.014447 since 2015-08-03   False
+2017     9      4     3  7.411120 to 7.571120 since 2016-07-22    True
+2018     0      0     0                                          False
+2022     7      3     2  8.523176 to 8.683176 since 2021-08-23    True
+2023     7      5     4  7.308971 to 7.468971 since 2022-08-20    True
+THE RULE, in four of the five summers a large one on 4 days or more, and on 2 days that lie 3 days apart whichever 0.16 ms are left out: 3 of 5, open
+Beside it, no verdict. Summers that count
+   by the files of the grid alone: 3
+   without 8.28 ± 0.08 ms, three times 2.76 ms, the distance of the pulses in a ping: 3
+   length by the clearest large train of a day, middle and range in metres: {2016: '15.6 (15.6 to 15.6) on 1 days', 2017: '16.5 (15.1 to 17.0) on 9 days', 2022: '16.2 (14.8 to 16.6) on 7 days', 2023: '16.2 (14.9 to 17.0) on 7 days'}
+   and the times of all large trains, ms: {2016: [7.85], 2017: [7.41, 7.46, 7.86, 8.01, 8.44, 8.53, 8.54, 8.92, 8.94, 8.94, 8.98], 2022: [7.18, 7.19, 7.3, 8.18, 8.3, 8.31, 8.31, 8.35, 8.52, 8.68, 8.69], 2023: [7.31, 7.4, 7.73, 8.31, 8.31, 8.48, 8.92]}

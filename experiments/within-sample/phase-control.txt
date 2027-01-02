@@ -1,0 +1,16 @@
+permutation moment checks 56
+marks unique tails off-wear-blocks middle-blocks early late 268425 268425 53145 18 17 2005 2445
+views dates 12 9 decimal segmentation changed views 0
+decimal early late 2005 2445
+late blocks 2104 view range 34 297 movable positions 88368
+order theta 0, 0.37, 0.5, view minimum, view maximum, section minimum
+noise means 0.0384158 -0.0127055 0.0119487 -0.0569236 0.0948281 -0.9697437
+positive dates 0 omit min max -0.0629195 -0.0485018 max reference sd 0.0244487 Cantelli 1.0000000
+left means 0.0100610 0.0053073 0.0019723 -0.0464703 0.0504812 -0.7840440
+positive dates 0 omit min max -0.0490482 -0.0419397 max reference sd 0.0186516 Cantelli 1.0000000
+nearest means 3.8159744 1.0674560 -0.0037586 -0.0050853 3.8166067 -0.0852749
+positive dates 3 omit min max -0.0132798 0.0015341 max reference sd 0.0292297 Cantelli 1.0000000
+split means 2.2098277 0.5625542 0.3626448 0.3411473 2.2105667 -0.1194458
+positive dates 9 omit min max 0.3337285 0.3470363 max reference sd 0.0245707 Cantelli 0.0051606
+other37 means 3.2302958 -0.0077453 0.5700497 -0.0111394 3.2317237 -0.1479039
+positive dates 1 omit min max -0.0193157 -0.0082516 max reference sd 0.0277654 Cantelli 1.0000000

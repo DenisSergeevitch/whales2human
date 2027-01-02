@@ -1,0 +1,120 @@
+training tags, dates, seconds, positives 18 15 410085 209348
+training sw05_196a sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw09_142a sw09_153a sw09_160a sw10_149a sw10_150a sw16_126a sw16_130a sw16_131a sw16_134a sw16_134b sw16_135a sw16_136a
+DETECTOR rigid
+241 native n/no5/near/shared/unshared/nearU/noDepthU/passU 56 0 6 10 46 2 0 45
+241 native trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 12 0 4 3 1 0 4 0 4
+241 native dates/dirs/n/R 1 2 12 8 G/P 4 4 0 4 4 0 H=0.11824058 C=0.12197514 persistence=0.27083333 F=0.12666660 U=0.12483458 mirror=0.14657256 G=0.11274522 P=0.11274522 gain=0.00922992
+from sw19_241a n/no5/near/shared/unshared/nearU/noDepthU/passU 31 0 3 5 26 1 0 26
+from sw19_241a dates/dirs/n/R 1 1 6 6 G/P 3 3 0 3 3 0 H=0.16723932 C=0.16755044 persistence=0.39583333 F=0.21172328 U=0.21172328 mirror=0.15974308 G=0.16918582 P=0.16918582 gain=-0.00163538
+from sw19_241b n/no5/near/shared/unshared/nearU/noDepthU/passU 25 0 3 5 20 1 0 19
+from sw19_241b dates/dirs/n/R 1 1 6 2 G/P 1 1 0 1 1 0 H=0.06924184 C=0.07639983 persistence=0.14583333 F=0.04160991 U=0.03794587 mirror=0.13340204 G=0.05630461 P=0.05630461 gain=0.02009522
+241 list-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 56 0 6 5 51 4 0 50
+241 list-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 13 0 5 0 1 0 7 0 7
+241 list-3 dates/dirs/n/R 1 2 13 8 G/P 7 7 0 7 7 0 H=0.16895110 C=0.13203606 persistence=0.26488095 F=0.14396697 U=0.13038526 mirror=0.14697554 G=0.12936855 P=0.12936855 gain=0.00266751
+241 list+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 56 0 4 5 51 1 0 50
+241 list+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 14 0 4 3 2 0 5 0 5
+241 list+3 dates/dirs/n/R 1 2 14 10 G/P 5 5 0 5 5 0 H=0.12039580 C=0.11209952 persistence=0.29166667 F=0.11322565 U=0.11170899 mirror=0.14691051 G=0.11136454 P=0.11136454 gain=0.00073498
+241 both-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 56 0 6 5 51 4 0 50
+241 both-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 13 0 6 0 0 0 7 0 7
+241 both-3 dates/dirs/n/R 1 2 13 7 G/P 7 7 0 7 7 0 H=0.17851551 C=0.14040049 persistence=0.26488095 F=0.13301944 U=0.13404823 mirror=0.17005138 G=0.13301944 P=0.13301944 gain=0.00738106
+241 both+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 56 0 4 5 51 1 0 50
+241 both+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 15 0 4 3 1 0 7 0 7
+241 both+3 dates/dirs/n/R 1 2 15 11 G/P 7 7 1 7 7 1 H=0.13316035 C=0.12719508 persistence=0.26785714 F=0.12739351 U=0.12587685 mirror=0.15797554 G=0.13804343 P=0.13804343 gain=-0.01084834
+241 parent n/no5/near/shared/unshared/nearU/noDepthU/passU 56 0 6 10 46 2 0 45
+241 parent trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 12 0 4 3 1 0 4 0 4
+241 parent dates/dirs/n/R 1 2 12 8 G/P 4 4 0 4 4 0 H=0.11824058 C=0.12197514 persistence=0.27083333 F=0.12666660 U=0.12483458 mirror=0.14657256 G=0.11274522 P=0.11274522 gain=0.00922992
+248 native n/no5/near/shared/unshared/nearU/noDepthU/passU 39 0 36 35 4 2 0 0
+248 native trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 30 0 9 16 0 1 4 0 0
+248 native dates/dirs/n/R 1 2 30 21 G/P 4 4 0 0 0 0 H=0.17287786 C=0.17610050 persistence=0.12946429 F=0.13345309 U=0.13257768 mirror=0.22194774 G=0.16310558 P=0.17610050 gain=0.00000000
+from sw19_248a n/no5/near/shared/unshared/nearU/noDepthU/passU 18 0 18 17 1 1 0 0
+from sw19_248a dates/dirs/n/R 1 1 14 10 G/P 1 1 0 0 0 0 H=0.19981710 C=0.20267623 persistence=0.13392857 F=0.15101758 U=0.15049114 mirror=0.25744965 G=0.18893591 P=0.20267623 gain=0.00000000
+from sw19_248b n/no5/near/shared/unshared/nearU/noDepthU/passU 21 0 18 18 3 1 0 0
+from sw19_248b dates/dirs/n/R 1 1 16 11 G/P 3 3 0 0 0 0 H=0.14593861 C=0.14952477 persistence=0.12500000 F=0.11588861 U=0.11466421 mirror=0.18644583 G=0.13727525 P=0.14952477 gain=0.00000000
+248 list-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 39 0 0 0 39 0 0 0
+248 list-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 32 0 9 0 2 0 21 0 0
+248 list-3 dates/dirs/n/R 1 2 32 23 G/P 21 21 4 0 0 0 H=0.16555177 C=0.16897277 persistence=0.13988095 F=0.13027785 U=0.12948368 mirror=0.21246947 G=0.13744644 P=0.16897277 gain=0.00000000
+248 list+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 39 0 36 35 4 2 0 0
+248 list+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 31 0 9 17 0 1 4 0 0
+248 list+3 dates/dirs/n/R 1 2 31 22 G/P 4 4 0 0 0 0 H=0.19017249 C=0.19447205 persistence=0.11292017 F=0.14789127 U=0.14699772 mirror=0.24306805 G=0.18184889 P=0.19447205 gain=0.00000000
+248 both-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 39 0 0 0 39 0 0 0
+248 both-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 32 0 9 0 2 0 21 0 0
+248 both-3 dates/dirs/n/R 1 2 32 23 G/P 21 21 3 0 0 0 H=0.16608737 C=0.16869443 persistence=0.12202381 F=0.12800015 U=0.12720598 mirror=0.21376254 G=0.13497155 P=0.16869443 gain=0.00000000
+248 both+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 39 0 36 35 4 2 0 0
+248 both+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 32 0 9 17 0 2 4 0 0
+248 both+3 dates/dirs/n/R 1 2 32 23 G/P 4 4 0 0 0 0 H=0.16379771 C=0.16777024 persistence=0.12720588 F=0.12929540 U=0.12845929 mirror=0.21007726 G=0.15559791 P=0.16777024 gain=0.00000000
+248 all n/no5/near/shared/unshared/nearU/noDepthU/passU 72 0 64 65 7 4 0 0
+248 all trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 2 53 0 19 27 0 1 6 0 0
+248 all dates/dirs/n/R 1 2 53 34 G/P 6 6 2 0 0 0 H=0.15825384 C=0.15933081 persistence=0.15714286 F=0.12871467 U=0.12787262 mirror=0.19455820 G=0.14503118 P=0.15933081 gain=0.00000000
+Dominica trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 57 1 43 0 3 0 11 0 9
+Dominica dates/dirs/n/R 4 12 56 14 G/P 11 11 1 9 9 1 H=0.13438892 C=0.13348660 persistence=0.18174603 F=0.13331293 U=0.14409171 mirror=0.14026453 G=0.13059479 P=0.13083622 gain=0.00265038
+sw14_119 dates/dirs/n/R 1 2 11 0 G/P 0 0 0 0 0 0 H=0.21128198 C=0.22003153 persistence=0.22321429 F=0.22003153 U=0.27412220 mirror=0.22003153 G=0.22003153 P=0.22003153 gain=0.00000000
+drop sw14_119 dates/dirs/n/R 3 10 45 14 G/P 11 11 1 9 9 1 H=0.10875790 C=0.10463829 persistence=0.16792328 F=0.10440672 U=0.10074821 mirror=0.11367553 G=0.10078255 P=0.10110445 gain=0.00353384
+sw15_061 dates/dirs/n/R 1 2 16 8 G/P 7 7 1 6 6 1 H=0.07575474 C=0.07117501 persistence=0.09027778 F=0.04225869 U=0.03705593 mirror=0.11500933 G=0.04350570 P=0.04424111 gain=0.02693391
+drop sw15_061 dates/dirs/n/R 3 10 40 6 G/P 4 4 0 3 3 0 H=0.15393365 C=0.15425713 persistence=0.21223545 F=0.16366434 U=0.17977030 mirror=0.14868293 G=0.15962449 P=0.15970126 gain=-0.00544413
+sw15_078 dates/dirs/n/R 1 6 18 4 G/P 2 2 0 2 2 0 H=0.21961734 C=0.21966096 persistence=0.31527778 F=0.23552696 U=0.23991879 mirror=0.20761955 G=0.22340742 P=0.22340742 gain=-0.00374646
+drop sw15_078 dates/dirs/n/R 3 6 38 10 G/P 9 9 1 7 7 1 H=0.10597945 C=0.10476182 persistence=0.13723545 F=0.09924158 U=0.11214934 mirror=0.11781286 G=0.09965725 P=0.09997916 gain=0.00478266
+sw15_090 dates/dirs/n/R 1 2 11 2 G/P 2 2 0 1 1 0 H=0.03090163 C=0.02307890 persistence=0.09821429 F=0.03543452 U=0.02526990 mirror=0.01839771 G=0.03543452 P=0.03566483 gain=-0.01258593
+drop sw15_090 dates/dirs/n/R 3 10 45 12 G/P 9 9 1 8 8 1 H=0.16888469 C=0.17028917 persistence=0.20958995 F=0.16593906 U=0.18369898 mirror=0.18088680 G=0.16231489 P=0.16256002 gain=0.00772915
+omit suspect dates/dirs/n/R 3 6 35 13 G/P 11 11 1 9 9 1 H=0.11131206 C=0.09980310 persistence=0.23644180 F=0.10340767 U=0.10367592 mirror=0.10676795 G=0.09844499 P=0.09876690 gain=0.00103620
+list trim trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 6 51 0 37 0 3 0 11 0 9
+list trim dates/dirs/n/R 4 12 51 14 G/P 11 11 1 9 9 1 H=0.14558588 C=0.14542306 persistence=0.17472718 F=0.14474642 U=0.15985072 mirror=0.15325858 G=0.14165892 P=0.14193100 gain=0.00349206
+meets opening, issued, forecast criteria False False False
+DETECTOR learned
+241 native n/no5/near/shared/unshared/nearU/noDepthU/passU 53 8 4 10 43 0 0 43
+241 native trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 14 0 4 4 0 0 6 0 6
+241 native dates/dirs/n/R 1 2 14 10 G/P 6 6 0 6 6 0 H=0.14158200 C=0.14155006 persistence=0.27678571 F=0.14777620 U=0.16548344 mirror=0.16100629 G=0.13758822 P=0.13758822 gain=0.00396183
+from sw19_241a n/no5/near/shared/unshared/nearU/noDepthU/passU 27 3 2 5 22 0 0 22
+from sw19_241a dates/dirs/n/R 1 1 7 6 G/P 3 3 0 3 3 0 H=0.20493590 C=0.20628167 persistence=0.41964286 F=0.24555108 U=0.27068995 mirror=0.19097616 G=0.20892151 P=0.20892151 gain=-0.00263983
+from sw19_241b n/no5/near/shared/unshared/nearU/noDepthU/passU 26 5 2 5 21 0 0 21
+from sw19_241b dates/dirs/n/R 1 1 7 4 G/P 3 3 0 3 3 0 H=0.07822810 C=0.07681844 persistence=0.13392857 F=0.05000132 U=0.06027694 mirror=0.13103643 G=0.06625494 P=0.06625494 gain=0.01056350
+241 list-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 53 8 4 4 49 2 0 49
+241 list-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 15 0 5 0 1 0 9 0 9
+241 list-3 dates/dirs/n/R 1 2 15 10 G/P 9 9 0 9 9 0 H=0.18322763 C=0.15436028 persistence=0.27232143 F=0.16683729 U=0.17554765 mirror=0.16137757 G=0.17171836 P=0.17171836 gain=-0.01735808
+241 list+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 53 8 4 6 47 2 0 46
+241 list+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 14 0 4 4 0 0 6 0 6
+241 list+3 dates/dirs/n/R 1 2 14 10 G/P 6 6 0 6 6 0 H=0.13185255 C=0.13296509 persistence=0.27678571 F=0.14236192 U=0.15610762 mirror=0.14883307 G=0.13227081 P=0.13227081 gain=0.00069428
+241 both-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 53 8 4 4 49 2 0 49
+241 both-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 15 0 5 0 1 0 9 0 9
+241 both-3 dates/dirs/n/R 1 2 15 10 G/P 9 9 0 9 9 0 H=0.17838731 C=0.14731129 persistence=0.27232143 F=0.15746496 U=0.16618571 mirror=0.16159515 G=0.16234603 P=0.16234603 gain=-0.01503474
+241 both+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 53 8 4 6 47 2 0 46
+241 both+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 14 0 3 4 0 0 7 0 7
+241 both+3 dates/dirs/n/R 1 2 14 11 G/P 7 7 1 7 7 1 H=0.13878257 C=0.14060111 persistence=0.27678571 F=0.16263631 U=0.16835952 mirror=0.14863928 G=0.15254237 P=0.15254237 gain=-0.01194126
+241 parent n/no5/near/shared/unshared/nearU/noDepthU/passU 53 8 4 10 43 0 0 43
+241 parent trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 14 0 4 4 0 0 6 0 6
+241 parent dates/dirs/n/R 1 2 14 10 G/P 6 6 0 6 6 0 H=0.14158200 C=0.14155006 persistence=0.27678571 F=0.14777620 U=0.16548344 mirror=0.16100629 G=0.13758822 P=0.13758822 gain=0.00396183
+248 native n/no5/near/shared/unshared/nearU/noDepthU/passU 44 0 36 40 4 2 0 0
+248 native trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 33 0 8 18 0 3 4 0 0
+248 native dates/dirs/n/R 1 2 33 25 G/P 4 4 0 0 0 0 H=0.18977466 C=0.18964888 persistence=0.12316176 F=0.13790245 U=0.13745536 mirror=0.24724135 G=0.17787622 P=0.18964888 gain=0.00000000
+from sw19_248a n/no5/near/shared/unshared/nearU/noDepthU/passU 23 0 18 22 1 1 0 0
+from sw19_248a dates/dirs/n/R 1 1 17 13 G/P 1 1 0 0 0 0 H=0.19935524 C=0.19463779 persistence=0.12132353 F=0.13672432 U=0.13629078 mirror=0.26264906 G=0.18332883 P=0.19463779 gain=0.00000000
+from sw19_248b n/no5/near/shared/unshared/nearU/noDepthU/passU 21 0 18 18 3 1 0 0
+from sw19_248b dates/dirs/n/R 1 1 16 12 G/P 3 3 0 0 0 0 H=0.18019408 C=0.18465998 persistence=0.12500000 F=0.13908058 U=0.13861995 mirror=0.23183363 G=0.17242361 P=0.18465998 gain=0.00000000
+248 list-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 44 0 0 0 44 0 0 0
+248 list-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 34 0 8 0 3 0 23 0 0
+248 list-3 dates/dirs/n/R 1 2 34 26 G/P 23 23 4 0 0 0 H=0.16896057 C=0.16873391 persistence=0.13602941 F=0.12652600 U=0.12609246 mirror=0.21957853 G=0.13168863 P=0.16873391 gain=0.00000000
+248 list+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 44 0 36 40 4 2 0 0
+248 list+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 33 0 8 18 0 3 4 0 0
+248 list+3 dates/dirs/n/R 1 2 33 25 G/P 4 4 0 0 0 0 H=0.19057341 C=0.19293859 persistence=0.10753676 F=0.14297825 U=0.14249907 mirror=0.24719930 G=0.18116961 P=0.19293859 gain=0.00000000
+248 both-3 n/no5/near/shared/unshared/nearU/noDepthU/passU 44 0 0 0 44 0 0 0
+248 both-3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 33 0 8 0 4 0 21 0 0
+248 both-3 dates/dirs/n/R 1 2 33 25 G/P 21 21 3 0 0 0 H=0.17574840 C=0.17955684 persistence=0.12224265 F=0.13175393 U=0.13130684 mirror=0.23435927 G=0.14816343 P=0.17955684 gain=0.00000000
+248 both+3 n/no5/near/shared/unshared/nearU/noDepthU/passU 44 0 36 40 4 2 0 0
+248 both+3 trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 32 0 8 17 0 3 4 0 0
+248 both+3 dates/dirs/n/R 1 2 32 24 G/P 4 4 0 0 0 0 H=0.17258512 C=0.17252500 persistence=0.12500000 F=0.13098119 U=0.13052055 mirror=0.22006227 G=0.16039987 P=0.17252500 gain=0.00000000
+248 all n/no5/near/shared/unshared/nearU/noDepthU/passU 85 2 70 77 8 6 0 0
+248 all trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 2 55 0 17 27 0 3 8 0 0
+248 all dates/dirs/n/R 1 2 55 38 G/P 8 8 2 0 0 0 H=0.17296094 C=0.17056558 persistence=0.15343915 F=0.13356221 U=0.13299190 mirror=0.21359473 G=0.15651071 P=0.17056558 gain=0.00000000
+Dominica trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 0 58 1 43 0 2 0 13 0 10
+Dominica dates/dirs/n/R 4 12 57 15 G/P 13 13 1 10 10 1 H=0.13515329 C=0.13451064 persistence=0.18174603 F=0.13616154 U=0.14701989 mirror=0.14030681 G=0.13509047 P=0.13558351 gain=-0.00107287
+sw14_119 dates/dirs/n/R 1 2 11 0 G/P 0 0 0 0 0 0 H=0.21141324 C=0.21975353 persistence=0.22321429 F=0.21975353 U=0.27389386 mirror=0.21975353 G=0.21975353 P=0.21975353 gain=0.00000000
+drop sw14_119 dates/dirs/n/R 3 10 46 15 G/P 13 13 1 10 10 1 H=0.10973330 C=0.10609634 persistence=0.16792328 F=0.10829754 U=0.10472857 mirror=0.11382457 G=0.10686945 P=0.10752683 gain=-0.00143050
+sw15_061 dates/dirs/n/R 1 2 17 9 G/P 8 8 1 6 6 1 H=0.07872631 C=0.07553653 persistence=0.09027778 F=0.05391434 U=0.04897227 mirror=0.11544856 G=0.05500693 P=0.05674876 gain=0.01878777
+drop sw15_061 dates/dirs/n/R 3 10 40 6 G/P 5 5 0 4 4 0 H=0.15396228 C=0.15416867 persistence=0.21223545 F=0.16357727 U=0.17970243 mirror=0.14859289 G=0.16178498 P=0.16186176 gain=-0.00769308
+sw15_078 dates/dirs/n/R 1 6 18 4 G/P 3 3 0 3 3 0 H=0.21965714 C=0.21967167 persistence=0.31527778 F=0.23553367 U=0.23992986 mirror=0.20763054 G=0.23015681 P=0.23015681 gain=-0.01048514
+drop sw15_078 dates/dirs/n/R 3 6 39 11 G/P 10 10 1 7 7 1 H=0.10698533 C=0.10612362 persistence=0.13723545 F=0.10303749 U=0.11604990 mirror=0.11786557 G=0.10340169 P=0.10405907 gain=0.00206455
+sw15_090 dates/dirs/n/R 1 2 11 2 G/P 2 2 0 1 1 0 H=0.03081645 C=0.02308081 persistence=0.09821429 F=0.03544461 U=0.02528357 mirror=0.01839462 G=0.03544461 P=0.03567493 gain=-0.01259412
+drop sw15_090 dates/dirs/n/R 3 10 46 13 G/P 11 11 1 9 9 1 H=0.16993223 C=0.17165391 persistence=0.20958995 F=0.16973384 U=0.18759866 mirror=0.18094421 G=0.16830576 P=0.16888637 gain=0.00276754
+omit suspect dates/dirs/n/R 3 6 36 14 G/P 12 12 1 9 9 1 H=0.11218407 C=0.10121928 persistence=0.23644180 F=0.10725398 U=0.10763788 mirror=0.10687557 G=0.10224132 P=0.10289870 gain=-0.00167942
+list trim trim/issued/noY/pause/shared/unstable/both/G/noDepth/P 6 52 0 37 0 2 0 13 0 10
+list trim dates/dirs/n/R 4 12 52 15 G/P 13 13 1 10 10 1 H=0.14639696 C=0.14656639 persistence=0.17472718 F=0.14798686 U=0.16318817 mirror=0.15324556 G=0.14694994 P=0.14750518 gain=-0.00093879
+meets opening, issued, forecast criteria False False False

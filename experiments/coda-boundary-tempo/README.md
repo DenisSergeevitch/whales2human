@@ -1,6 +1,6 @@
 # T02 · A drop in predictability across openings did not improve the next-role forecast
 
-> Part of [T-1832](../../theories/failed/type-change-turn.md) · [#1832](https://github.com/DenisSergeevitch/whales2human/pull/1832). A second way of measuring the same idea, with tempo bins in place of type labels and the fourth click in place of the last. The owner ran it with another agent the same day. Its plan was written before its score according to its notes, but was not committed first, so read it as a sensitivity check.
+> Part of [T-1832](../../theories/failed/type-change-turn.md) · [#1832](https://github.com/DenisSergeevitch/whales2human/pull/1832). A second way of measuring the same idea, with tempo bins in place of type labels and the fourth click in place of the last. The owner ran it with another agent the same day. Its plan was written before its score according to its notes, but was not committed first, so read it as a sensitivity check. It shares the owner, the dates and the table with the main test, so it is a second way of measuring and not corroboration ([#2502](https://github.com/DenisSergeevitch/whales2human/pull/2502)).
 
 23 December 2026 · @danissimov with OpenAI Codex · Exploratory
 [Plan](plan.md) · [Shared rhythm](https://github.com/DenisSergeevitch/whales2human/blob/747c6fda05e9fd034a701fa10942273c5bd84e1b/theories/current/shared-rhythm.md) · [Replay](#replay)
@@ -10,6 +10,14 @@ development dates and 4.70% on later dates.** In both cases the model
 already knew the recent timing and which roles had been active. Moving the
 new cue to other calls made the forecast worse still. Beating a misplaced
 cue was insufficient to show that including it helped.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the error on the development dates falls by 0.08% instead of rising,
+and on the later dates it rises by 6.1%. With the joined codas cut
+apart too it rises by 0.81% and 3.9%. The rule asked for 2% less error
+in both, so the forecast fails either way.
 
 ## What was predictable at click four?
 
@@ -84,6 +92,13 @@ the across-call coefficient from +0.03618 to +0.00038 probability units
 per bit before clipping. On 80 remaining development cases loss rose from
 0.216706 to 0.226766. On 49 later cases it changed from 0.181622 to
 0.181603. Even the positive change was only 0.011%.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this change is the
+same with every click listed once. With the joined codas cut apart too
+it is a loss of 0.5% (0.185145 to 0.186106), so no variant gains.
 
 ## The two controls ask different questions
 

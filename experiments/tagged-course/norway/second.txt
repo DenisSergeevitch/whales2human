@@ -1,0 +1,98 @@
+$ python3 second.py TABLE.npz --whole
+MINUTES THAT COUNT, and how many of the 62 moved clocks leave 30 of them
+  18 July 2005       sw05_199a-b              76 min (plan 76)   58 clocks
+  18 July 2005       sw05_199a-c              45 min (plan 45)   26 clocks
+  18 July 2005       sw05_199b-c              78 min (plan 78)   58 clocks
+  12 September 2019  sw19_255b-c             130 min (plan 130)   62 clocks
+  16 September 2019  sw19_259a-b             169 min (plan 169)   62 clocks
+  29 August 2019     sw19_241a-b              78 min (plan 78)   25 clocks
+  1 July 2017        sw17_182a-b              56 min (plan does not say)   33 clocks
+  5 July 2017        sw17_186a-b             149 min (plan does not say)   62 clocks
+  2 September 2019   sw19_244a-245a           87 min (plan does not say)   37 clocks
+
+CHANCE: 33 tags, 10000 made-up studies, seed 20261227
+  own minutes: 05_196a 465, 05_199a 281, 05_199b 297, 05_199c 130, 08_152a 48, 09_141a 37, 09_142a 37, 09_153a 265, 09_160a 135, 10_147a 396, 10_149a 354, 10_150a 340, 17_179a 248, 17_180a 77, 17_182a 151, 17_182b 101, 17_186a 601, 17_186b 200, 17_188a 175, 17_191a 310, 19_241a 140, 19_243a 201, 19_244a 942, 19_245a 129, 19_248b 174, 19_250b 403, 19_253b 319, 19_254a 178, 19_255b 256, 19_255c 278, 19_255d 185, 19_259a 250, 19_259b 498
+                          mean      sd      5%     95%
+  18 July 2005          +0.030  +0.158  -0.225  +0.291
+  12 September 2019     +0.026  +0.244  -0.401  +0.413
+  16 September 2019     +0.026  +0.241  -0.399  +0.405
+  29 August 2019        +0.024  +0.249  -0.412  +0.418
+  1 July 2017           +0.026  +0.268  -0.432  +0.447
+  5 July 2017           +0.024  +0.240  -0.401  +0.400
+  2 September 2019      +0.025  +0.251  -0.411  +0.418
+  mean of three days    +0.027  +0.125  -0.185  +0.228
+  mean of far days      +0.025  +0.146  -0.222  +0.259
+  three, less moved     -0.001  +0.091  -0.151  +0.150
+  a made-up pair with the minutes of 241a-b passes the limit for yes in 21% (plan 22%)
+
+LIMITS
+  yes                              +0.2276   plan +0.227
+  yes without 12 September 2019    +0.2594   plan +0.258
+  yes without 18 July 2005         +0.2971   plan +0.293
+  yes without 16 September 2019    +0.2632   plan +0.263
+  opposite ways                    -0.1851   plan -0.185
+  minute                           +0.1503   plan +0.149
+  far days                         +0.2590   plan +0.262
+
+THE SCORE
+  sw05_199a-b              76 min  +0.2114   less moved clocks +0.0306 (58 of 62)
+  sw05_199a-c              45 min  -0.0630   less moved clocks -0.0536 (26 of 62)
+  sw05_199b-c              78 min  -0.0201   less moved clocks -0.1112 (58 of 62)
+  18 July 2005                     +0.0428   less moved clocks -0.0447
+  sw19_255b-c             130 min  +0.2954   less moved clocks +0.1163 (62 of 62)
+  12 September 2019                +0.2954   less moved clocks +0.1163
+  sw19_259a-b             169 min  -0.0122   less moved clocks -0.1439 (62 of 62)
+  16 September 2019                -0.0122   less moved clocks -0.1439
+  mean of the three days     +0.1086   limit for yes +0.2276, for no +0.05
+  without 12 September       +0.0153   limit for yes +0.2594, for no +0.05
+
+The two that dived together (only for a no)
+  sw19_241a-b              78 min  +0.4619   less moved clocks +0.2921 (25 of 62)
+  29 August 2019                   +0.4619   less moved clocks +0.2921
+  passes +0.2276
+
+ANSWER: UNCLEAR
+
+READ ONLY AFTER A YES (the answer is not yes, so nothing follows from these)
+  without 18 July 2005       +0.1416   limit +0.2971   a yes would rest on this day
+  without 16 September 2019  +0.1691   limit +0.2632   a yes would rest on this day
+  minute or hours            -0.0241   limit +0.1503   the minute cannot be told from the hours
+  sw17_182a-b              56 min  +0.0164   less moved clocks +0.0290 (33 of 62)
+  1 July 2017                      +0.0164   less moved clocks +0.0290
+  sw17_186a-b             149 min  +0.1786   less moved clocks +0.0146 (62 of 62)
+  5 July 2017                      +0.1786   less moved clocks +0.0146
+  sw19_244a-245a           87 min  +0.5389   less moved clocks +0.3567 (37 of 62)
+  2 September 2019                 +0.5389   less moved clocks +0.3567
+  mean of the far days       +0.2446   limit +0.2590   we say nothing
+
+WITHOUT A VOTE
+With 255d
+  sw19_255b-c             130 min  +0.2954   less moved clocks +0.1163 (62 of 62)
+  sw19_255b-d             140 min  +0.0357   less moved clocks -0.0834 (62 of 62)
+  sw19_255c-d             139 min  +0.2224   less moved clocks +0.0960 (62 of 62)
+  12 September 2019                +0.1845   less moved clocks +0.0430
+  mean of the three days     +0.0717
+Clock of the second whale set later by (minutes)
+                               -5       -2       +2       +5
+  sw05_199a-b             +0.3691  +0.1627  +0.2225  +0.1756
+  sw05_199a-c             +0.2137  +0.0077  -0.0688  -0.0607
+  sw05_199b-c             -0.0498  -0.0919  +0.0015  +0.0558
+  sw19_255b-c             +0.2236  +0.3083  +0.2426  +0.3146
+  sw19_259a-b             +0.1013  +0.0276  +0.0008  +0.0175
+  18 July 2005            +0.1777  +0.0262  +0.0517  +0.0569
+  12 September 2019       +0.2236  +0.3083  +0.2426  +0.3146
+  16 September 2019       +0.1013  +0.0276  +0.0008  +0.0175
+  mean of three days      +0.1675  +0.1207  +0.0984  +0.1297
+  without 12 September    +0.1395  +0.0269  +0.0263  +0.0372
+Without the mean course of each dive (our reading, the plan does not define a dive. This score is above 0 by itself,
+so only the value less moved clocks tells something)
+  sw05_199a-b              76 min  +0.3954   less moved clocks -0.1240 (58 of 62)
+  sw05_199a-c              45 min  +0.5229   less moved clocks -0.0055 (26 of 62)
+  sw05_199b-c              78 min  +0.4157   less moved clocks -0.0115 (58 of 62)
+  18 July 2005                     +0.4447   less moved clocks -0.0470
+  sw19_255b-c             130 min  +0.2910   less moved clocks +0.0242 (62 of 62)
+  12 September 2019                +0.2910   less moved clocks +0.0242
+  sw19_259a-b             169 min  +0.3689   less moved clocks +0.1406 (62 of 62)
+  16 September 2019                +0.3689   less moved clocks +0.1406
+  mean of the three days     +0.3682   less moved clocks +0.0392
+p value for three days: 2638 of 10000 made-up studies are as high, p = 0.2639

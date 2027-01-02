@@ -1,0 +1,41 @@
+independent recount passed
+pairs, file pairs, dates 409 76 10
+flow {'BLE2018-384 recordings': 319, 'BLE2018-384 kept': 318, 'BLE2019-705 recordings': 363, 'BLE2019-705 kept': 346, 'full': 2136, 'midnight': 0, 'all marks': 531698, 'screened marks': 143818}
+minutes {'2019-10-28': 30, '2019-10-29': 63, '2019-10-30': 57, '2019-10-31': 54, '2019-11-01': 42, '2019-11-02': 114, '2019-11-03': 9, '2019-11-04': 57, '2019-11-05': 57, '2019-11-06': 39, '2019-11-08': 3, '2019-11-09': 3, '2019-11-10': 18, '2019-11-11': 15, '2019-11-12': 9}
+shift 0 {'links': 612, 'pairs': 414, 'minutes': 186, 'other': 174, 'sparse': 5, 'wide': 235}
+shift 20 {'links': 0}
+shift -20 {'links': 0}
+discordant 48 feasible by angle Counter({('smaller', 1): 37, ('larger', 1): 8, ('larger', 0): 2, ('smaller', 0): 1})
+feasible listed 43
+all 48 {'inactive': 24, 'both': 12, 'missed': 7, 'listed': 4, 'neither': 1} zero 4 timed, +120, -120 [9, 0, 0]
+smaller 38 {'inactive': 19, 'both': 10, 'listed': 4, 'missed': 4, 'neither': 1} zero 4 timed, +120, -120 [7, 0, 0]
+larger 10 {'inactive': 5, 'missed': 3, 'both': 2} zero 0 timed, +120, -120 [2, 0, 0]
+384 20 {'inactive': 6, 'missed': 7, 'both': 7} zero 0 timed, +120, -120 [5, 0, 0]
+705 28 {'inactive': 18, 'both': 5, 'listed': 4, 'neither': 1} zero 4 timed, +120, -120 [4, 0, 0]
+2019-10-28 7 {'inactive': 2, 'both': 3, 'missed': 1, 'listed': 1} zero 1 timed, +120, -120 [2, 0, 0]
+2019-10-30 5 {'missed': 2, 'inactive': 1, 'both': 2} zero 0 timed, +120, -120 [2, 0, 0]
+2019-10-31 4 {'missed': 2, 'inactive': 2} zero 0 timed, +120, -120 [0, 0, 0]
+2019-11-02 16 {'inactive': 12, 'listed': 2, 'both': 2} zero 1 timed, +120, -120 [2, 0, 0]
+2019-11-04 1 {'inactive': 1} zero 0 timed, +120, -120 [0, 0, 0]
+2019-11-05 3 {'listed': 1, 'inactive': 2} zero 1 timed, +120, -120 [0, 0, 0]
+2019-11-06 11 {'both': 4, 'inactive': 4, 'missed': 2, 'neither': 1} zero 1 timed, +120, -120 [2, 0, 0]
+2019-11-11 1 {'both': 1} zero 0 timed, +120, -120 [1, 0, 0]
+omit date [0.47368421052631576, 0.5, 0.5454545454545454, 0.5, 0.5, 0.5217391304347826, 0.47058823529411764, 0.4782608695652174]
+strict among missed discordant 45
+2019-10-28 pairs, discordant, smaller miss 28 7 5
+2019-10-30 pairs, discordant, smaller miss 59 5 2
+2019-10-31 pairs, discordant, smaller miss 47 4 4
+2019-11-01 pairs, discordant, smaller miss 38 0 0
+2019-11-02 pairs, discordant, smaller miss 134 16 16
+2019-11-04 pairs, discordant, smaller miss 6 1 1
+2019-11-05 pairs, discordant, smaller miss 48 3 2
+2019-11-06 pairs, discordant, smaller miss 43 11 8
+2019-11-10 pairs, discordant, smaller miss 1 0 0
+2019-11-11 pairs, discordant, smaller miss 5 1 0
+contrast minutes 0 both,384,705,neither [0, 0, 0, 0]
+wide minutes 122 both,384,705,neither [222, 9, 4, 0]
+other minutes 121 both,384,705,neither [90, 19, 16, 49]
+band 0 views, lost, restored, strict restorations 203 126 126 123
+band 1 views, lost, restored, strict restorations 119 7 7 6
+band 2 views, lost, restored, strict restorations 496 13 13 11
+closest ('2019-11-05T14:46:27', '20191105T144618Z', 1, '20191105T143956Z', 0, 1, 1, 0, 12.048022965520431, 17.439850772718728, 'other', 1, 1, 0, 1, 1, 1, '', '')

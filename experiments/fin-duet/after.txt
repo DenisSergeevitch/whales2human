@@ -1,0 +1,17 @@
+real: forward 0.124 s (cos +0.008, sin -0.123), backward 0.097 (cos +0.045, sin -0.086), forward less backward +0.026
+no link              forward 0.038 s (95% below 0.077; cos +0.009, sin -0.003) | backward 0.040 (cos +0.009, sin -0.006) | forward less backward -0.001 (90% of worlds -0.049 to +0.045)
+measured loss        forward 0.055 s (95% below 0.107; cos +0.030, sin -0.021) | backward 0.054 (cos +0.032, sin -0.020) | forward less backward +0.001 (90% of worlds -0.060 to +0.064)
+twice                forward 0.092 s (95% below 0.162; cos +0.047, sin -0.058) | backward 0.093 (cos +0.049, sin -0.058) | forward less backward -0.001 (90% of worlds -0.096 to +0.094)
+3 times              forward 0.142 s (95% below 0.245; cos +0.084, sin -0.095) | backward 0.137 (cos +0.080, sin -0.094) | forward less backward +0.004 (90% of worlds -0.119 to +0.132)
+4 times              forward 0.186 s (95% below 0.298; cos +0.112, sin -0.127) | backward 0.180 (cos +0.109, sin -0.125) | forward less backward +0.006 (90% of worlds -0.152 to +0.153)
+reaction up to 0.1   forward 0.070 s (95% below 0.117; cos +0.015, sin -0.060) | backward 0.041 (cos +0.007, sin -0.016) | forward less backward +0.029 (90% of worlds -0.029 to +0.086)
+reaction up to 0.2   forward 0.123 s (95% below 0.179; cos +0.020, sin -0.118) | backward 0.046 (cos +0.007, sin -0.030) | forward less backward +0.078 (90% of worlds +0.014 to +0.141)
+reaction up to 0.3   forward 0.186 s (95% below 0.237; cos +0.028, sin -0.181) | backward 0.056 (cos +0.009, sin -0.045) | forward less backward +0.130 (90% of worlds +0.066 to +0.193)
+  no link: forward pull at least as large as the real one in 0.003, difference at least as large in 0.152, at most as large in 0.848
+  measured loss: forward pull at least as large as the real one in 0.018, difference at least as large in 0.258, at most as large in 0.743
+  twice: forward pull at least as large as the real one in 0.205, difference at least as large in 0.310, at most as large in 0.690
+  3 times: forward pull at least as large as the real one in 0.600, difference at least as large in 0.378, at most as large in 0.623
+  4 times: forward pull at least as large as the real one in 0.805, difference at least as large in 0.415, at most as large in 0.585
+  reaction up to 0.1: forward pull at least as large as the real one in 0.035, difference at least as large in 0.520, at most as large in 0.480
+  reaction up to 0.2: forward pull at least as large as the real one in 0.495, difference at least as large in 0.917, at most as large in 0.083
+  reaction up to 0.3: forward pull at least as large as the real one in 0.988, difference at least as large in 0.990, at most as large in 0.010

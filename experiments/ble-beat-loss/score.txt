@@ -1,0 +1,39 @@
+AMAR384.20191030T100618Z usable strong regular 4362 1812 157
+AMAR705.20191030T095956Z usable strong regular 4573 1992 177
+prefix ok, repeated anchors 3 6
+2019-10-30 N no-loss both-lost 384-lost 705-lost 65 23 31 9 2 hits 8 7 7
+AMAR384.20191031T094618Z usable strong regular 3945 1836 153
+AMAR705.20191031T093958Z usable strong regular 4169 1932 165
+prefix ok, repeated anchors 3 2
+2019-10-31 N no-loss both-lost 384-lost 705-lost 93 55 34 0 4 hits 3 3 3
+AMAR384.20191101T210618Z usable strong regular 3254 1418 216
+AMAR705.20191101T205956Z usable strong regular 3386 1389 203
+prefix ok, repeated anchors 19 16
+2019-11-01 N no-loss both-lost 384-lost 705-lost 143 102 25 8 8 hits 9 9 10
+AMAR384.20191102T074618Z usable strong regular 4279 1712 25
+AMAR705.20191102T073958Z usable strong regular 4780 1891 40
+2019-11-02 N no-loss both-lost 384-lost 705-lost 0 0 0 0 0 hits 0 0 0
+AMAR384.20191105T194618Z usable strong regular 4948 1699 70
+AMAR705.20191105T193956Z usable strong regular 5869 2276 22
+prefix ok, repeated anchors 0 0
+2019-11-05 N no-loss both-lost 384-lost 705-lost 5 2 1 1 1 hits 2 2 2
+AMAR384.20191111T150618Z usable strong regular 2035 525 91
+AMAR705.20191111T145956Z usable strong regular 2082 645 97
+prefix ok, repeated anchors 0 0
+2019-11-11 N no-loss both-lost 384-lost 705-lost 49 39 6 3 1 hits 3 3 3
+all 355 221 97 21 16 hits 25 24 25
+mean trend last reverse
+omit none +0.110646 +0.104492 +0.107290
+omit 2019-10-30 +0.119077 +0.119077 +0.122573
+omit 2019-10-31 +0.132931 +0.125239 +0.128736
+omit 2019-11-01 +0.134811 +0.127119 +0.127119
+omit 2019-11-02 +0.110646 +0.104492 +0.107290
+omit 2019-11-05 +0.038308 +0.030615 +0.034112
+omit 2019-11-11 +0.128104 +0.120411 +0.123908
+trend wins vs last 1 / 1
+trend wins vs reverse 1 / 2
+collisions 16
+samples 96 flank False real early late 13 0 0
+samples 96 flank True real early late 1 0 0
+samples 32 flank False real early late 10 0 0
+samples 32 flank True real early late 1 0 0

@@ -126,6 +126,8 @@ five gaps or more. [T-429](thirty-checks.md) found no clock for these tags with 
 **Treat this clock as likely, not certain.** Without the date the effect is +10.0 m, so the verdict does
 not depend on it.
 
+*Later, 25 December 2026, @vectorvp in [#2862](https://github.com/DenisSergeevitch/whales2human/pull/2862):* [a repeat in seconds from the surface](../current/start-clicking.md), with departures measured by pressure. 70 of its 106 dives are among those here, so it is no independent check. It also finds no clear change, +10% or −9% by two readings of the click list (p .27 and .30). With the owners that [T-1338](../current/click-maker.md) gives to the shared starts it is −5 to +5%.
+
 ## What this leaves open
 
 Untagged whales click too, and nobody recorded them, so a "silent" companion does not mean a silent

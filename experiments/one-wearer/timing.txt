@@ -1,0 +1,246 @@
+training tags, dates, seconds, positives 18 15 410085 209348
+training sw05_196a sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw09_142a sw09_153a sw09_160a sw10_149a sw10_150a sw16_126a sw16_130a sw16_131a sw16_134a sw16_134b sw16_135a sw16_136a
+learned
+241 rows 14
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 14 4 1 -0.03398254
+pressure selected/flip/fixed/gain 14 4 1 -0.03398254
+G selected/flip/fixed/gain 6 0 0 -0.00227488
+  signs B N/free/mean/at_least 360 13 -0.01377789 89
+  signs AB N/free/mean/at_least 81 12 -0.01206080 22
+P selected/flip/fixed/gain 6 0 0 -0.00227488
+  signs B N/free/mean/at_least 360 13 -0.01377789 89
+  signs AB N/free/mean/at_least 81 12 -0.01206080 22
+H gain -0.00003194
+persistence gain -0.13523566
+248 rows 33
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 33 5 5 +0.04993246
+pressure selected/flip/fixed/gain 0 0 0 +0.00000000
+G selected/flip/fixed/gain 4 0 0 +0.01177266
+  signs B N/free/mean/at_least 1925 23 +0.00839644 378
+  signs AB N/free/mean/at_least 1260 21 +0.00854159 216
+P selected/flip/fixed/gain 0 0 0 +0.00000000
+  signs B N/free/mean/at_least 1 0 +0.00000000 1
+  signs AB N/free/mean/at_least 1 0 +0.00000000 1
+H gain -0.00012578
+persistence gain +0.06648712
+phase 0 rows 57
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 57 10 5 +0.00100142
+pressure selected/flip/fixed/gain 51 8 5 +0.00451154
+G selected/flip/fixed/gain 13 3 3 +0.00614469
+  signs B N/free/mean/at_least 15120 24 +0.00396074 3020
+  signs AB N/free/mean/at_least 45 9 +0.00455535 3
+P selected/flip/fixed/gain 10 3 3 +0.00565165
+  signs B N/free/mean/at_least 15120 24 +0.00346771 3020
+  signs AB N/free/mean/at_least 45 9 +0.00406232 3
+H gain -0.00064265
+persistence gain -0.04723540
+drop sw14_119 rows 46
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 46 9 4 -0.00144576
+pressure selected/flip/fixed/gain 40 7 4 +0.00323439
+G selected/flip/fixed/gain 13 3 3 +0.00819292
+  signs B N/free/mean/at_least 15120 24 +0.00528099 3020
+  signs AB N/free/mean/at_least 45 9 +0.00607380 3
+P selected/flip/fixed/gain 10 3 3 +0.00753553
+  signs B N/free/mean/at_least 15120 24 +0.00462361 3020
+  signs AB N/free/mean/at_least 45 9 +0.00541642 3
+H gain -0.00363696
+persistence gain -0.06182694
+drop sw15_061 rows 40
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 40 9 4 -0.00476206
+pressure selected/flip/fixed/gain 36 7 4 +0.00049870
+G selected/flip/fixed/gain 5 2 2 +0.00410718
+  signs B N/free/mean/at_least 36 10 +0.00076950 2
+  signs AB N/free/mean/at_least 3 3 +0.00303958 2
+P selected/flip/fixed/gain 4 2 2 +0.00403041
+  signs B N/free/mean/at_least 36 10 +0.00069273 2
+  signs AB N/free/mean/at_least 3 3 +0.00296281 2
+H gain +0.00020639
+persistence gain -0.05806678
+drop sw15_078 rows 39
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 39 2 2 +0.01184180
+pressure selected/flip/fixed/gain 35 2 2 +0.01103668
+G selected/flip/fixed/gain 10 1 1 +0.00599834
+  signs B N/free/mean/at_least 1260 17 +0.00528415 561
+  signs AB N/free/mean/at_least 15 6 +0.00494682 1
+P selected/flip/fixed/gain 7 1 1 +0.00534096
+  signs B N/free/mean/at_least 1260 17 +0.00462676 561
+  signs AB N/free/mean/at_least 15 6 +0.00428944 1
+H gain -0.00086171
+persistence gain -0.03111183
+drop sw15_090 rows 46
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 46 10 5 -0.00162829
+pressure selected/flip/fixed/gain 42 8 5 +0.00327638
+G selected/flip/fixed/gain 11 3 3 +0.00628031
+  signs B N/free/mean/at_least 5040 21 +0.00450833 1409
+  signs AB N/free/mean/at_least 45 9 +0.00416120 3
+P selected/flip/fixed/gain 9 3 3 +0.00569970
+  signs B N/free/mean/at_least 5040 21 +0.00392772 1409
+  signs AB N/free/mean/at_least 45 9 +0.00358059 3
+H gain +0.00172168
+persistence gain -0.03793604
+phase 15 rows 53
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 53 9 3 +0.01387036
+pressure selected/flip/fixed/gain 46 7 3 +0.01660689
+G selected/flip/fixed/gain 13 2 1 +0.00277669
+  signs B N/free/mean/at_least 12096 24 +0.00055267 1760
+  signs AB N/free/mean/at_least 24 10 +0.00314461 24
+P selected/flip/fixed/gain 9 2 1 +0.00182026
+  signs B N/free/mean/at_least 2520 20 +0.00127514 880
+  signs AB N/free/mean/at_least 24 10 +0.00218818 24
+H gain +0.00262281
+persistence gain -0.04129418
+phase 30 rows 54
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 54 8 3 +0.00782327
+pressure selected/flip/fixed/gain 48 8 3 +0.00774375
+G selected/flip/fixed/gain 12 2 1 +0.00832113
+  signs B N/free/mean/at_least 3360 18 +0.00648326 498
+  signs AB N/free/mean/at_least 720 17 +0.00718600 224
+P selected/flip/fixed/gain 9 2 1 +0.00724517
+  signs B N/free/mean/at_least 420 14 +0.00607092 108
+  signs AB N/free/mean/at_least 144 14 +0.00645406 60
+H gain +0.00190530
+persistence gain -0.02653281
+phase 45 rows 55
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 55 7 5 +0.00590569
+pressure selected/flip/fixed/gain 47 7 5 +0.00954359
+G selected/flip/fixed/gain 14 4 4 +0.00807718
+  signs B N/free/mean/at_least 17280 24 +0.00242171 161
+  signs AB N/free/mean/at_least 16 8 +0.00440628 2
+P selected/flip/fixed/gain 11 4 4 +0.00761436
+  signs B N/free/mean/at_least 1440 18 +0.00319735 5
+  signs AB N/free/mean/at_least 8 6 +0.00537905 2
+H gain +0.00736867
+persistence gain -0.03732917
+all timing checks pass False
+rigid
+241 rows 12
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 12 3 0 -0.02348979
+pressure selected/flip/fixed/gain 12 3 0 -0.02348979
+G selected/flip/fixed/gain 4 0 0 -0.00488654
+  signs B N/free/mean/at_least 48 10 -0.01370385 16
+  signs AB N/free/mean/at_least 12 7 -0.00966606 5
+P selected/flip/fixed/gain 4 0 0 -0.00488654
+  signs B N/free/mean/at_least 48 10 -0.01370385 16
+  signs AB N/free/mean/at_least 12 7 -0.00966606 5
+H gain +0.00373455
+persistence gain -0.14885820
+248 rows 30
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 30 4 4 +0.04049931
+pressure selected/flip/fixed/gain 0 0 0 +0.00000000
+G selected/flip/fixed/gain 4 0 0 +0.01299492
+  signs B N/free/mean/at_least 1320 21 +0.00895988 272
+  signs AB N/free/mean/at_least 900 19 +0.00913487 162
+P selected/flip/fixed/gain 0 0 0 +0.00000000
+  signs B N/free/mean/at_least 1 0 +0.00000000 1
+  signs AB N/free/mean/at_least 1 0 +0.00000000 1
+H gain +0.00322264
+persistence gain +0.04663621
+phase 0 rows 56
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 56 10 5 +0.00028505
+pressure selected/flip/fixed/gain 50 8 5 +0.00373782
+G selected/flip/fixed/gain 11 2 2 +0.00384774
+  signs B N/free/mean/at_least 1008 16 +0.00287574 303
+  signs AB N/free/mean/at_least 40 8 +0.00331678 5
+P selected/flip/fixed/gain 9 2 2 +0.00360631
+  signs B N/free/mean/at_least 504 14 +0.00257036 149
+  signs AB N/free/mean/at_least 20 6 +0.00301140 2
+H gain -0.00090232
+persistence gain -0.04825943
+drop sw14_119 rows 45
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 45 9 4 -0.00241257
+pressure selected/flip/fixed/gain 39 7 4 +0.00219113
+G selected/flip/fixed/gain 11 2 2 +0.00513032
+  signs B N/free/mean/at_least 1008 16 +0.00383432 303
+  signs AB N/free/mean/at_least 40 8 +0.00442238 5
+P selected/flip/fixed/gain 9 2 2 +0.00480842
+  signs B N/free/mean/at_least 504 14 +0.00342714 149
+  signs AB N/free/mean/at_least 20 6 +0.00401521 2
+H gain -0.00411961
+persistence gain -0.06328499
+drop sw15_061 rows 40
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 40 9 4 -0.00477921
+pressure selected/flip/fixed/gain 36 7 4 +0.00048529
+G selected/flip/fixed/gain 4 1 1 +0.00212098
+  signs B N/free/mean/at_least 9 6 -0.00018084 1
+  signs AB N/free/mean/at_least 1 0 +0.00212098 1
+P selected/flip/fixed/gain 3 1 1 +0.00204420
+  signs B N/free/mean/at_least 9 6 -0.00025761 1
+  signs AB N/free/mean/at_least 1 0 +0.00204420 1
+H gain +0.00032348
+persistence gain -0.05797832
+drop sw15_078 rows 38
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 38 2 2 +0.01090377
+pressure selected/flip/fixed/gain 34 2 2 +0.01002069
+G selected/flip/fixed/gain 9 1 1 +0.00492028
+  signs B N/free/mean/at_least 336 13 +0.00478670 137
+  signs AB N/free/mean/at_least 40 8 +0.00421233 5
+P selected/flip/fixed/gain 7 1 1 +0.00459837
+  signs B N/free/mean/at_least 168 11 +0.00437952 68
+  signs AB N/free/mean/at_least 20 6 +0.00380516 2
+H gain -0.00121764
+persistence gain -0.03247363
+drop sw15_090 rows 45
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 45 10 5 -0.00257180
+pressure selected/flip/fixed/gain 41 8 5 +0.00225416
+G selected/flip/fixed/gain 9 2 2 +0.00321939
+  signs B N/free/mean/at_least 336 13 +0.00306278 135
+  signs AB N/free/mean/at_least 40 8 +0.00251145 5
+P selected/flip/fixed/gain 8 2 2 +0.00297426
+  signs B N/free/mean/at_least 168 11 +0.00273237 65
+  signs AB N/free/mean/at_least 20 6 +0.00218105 2
+H gain +0.00140448
+persistence gain -0.03930078
+phase 15 rows 53
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 53 9 3 +0.01383809
+pressure selected/flip/fixed/gain 46 7 3 +0.01658051
+G selected/flip/fixed/gain 13 2 1 +0.00276601
+  signs B N/free/mean/at_least 12096 24 +0.00054288 1761
+  signs AB N/free/mean/at_least 24 10 +0.00313481 24
+P selected/flip/fixed/gain 9 2 1 +0.00181306
+  signs B N/free/mean/at_least 2520 20 +0.00127015 882
+  signs AB N/free/mean/at_least 24 10 +0.00218185 24
+H gain +0.00270928
+persistence gain -0.04122041
+phase 30 rows 53
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 53 8 3 +0.00744292
+pressure selected/flip/fixed/gain 47 8 3 +0.00736547
+G selected/flip/fixed/gain 10 1 1 +0.00902392
+  signs B N/free/mean/at_least 560 14 +0.00739974 67
+  signs AB N/free/mean/at_least 180 13 +0.00786897 41
+P selected/flip/fixed/gain 7 1 1 +0.00794926
+  signs B N/free/mean/at_least 105 10 +0.00675545 19
+  signs AB N/free/mean/at_least 36 10 +0.00713939 12
+H gain +0.00065173
+persistence gain -0.02651139
+phase 45 rows 55
+C selected/flip/fixed/gain 0 0 0 +0.00000000
+always selected/flip/fixed/gain 55 7 5 +0.00575663
+pressure selected/flip/fixed/gain 47 7 5 +0.00939700
+G selected/flip/fixed/gain 13 4 4 +0.00679776
+  signs B N/free/mean/at_least 7560 21 +0.00234199 161
+  signs AB N/free/mean/at_least 4 4 +0.00401246 1
+P selected/flip/fixed/gain 10 4 4 +0.00633674
+  signs B N/free/mean/at_least 630 15 +0.00311774 6
+  signs AB N/free/mean/at_least 2 2 +0.00498607 1
+H gain +0.00769876
+persistence gain -0.03672229
+all timing checks pass False

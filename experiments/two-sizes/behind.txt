@@ -1,0 +1,36 @@
+sideways: sideways speed and the turn of the bearing in one track have one sign in 88%
+  different size: 412 pairs ahead, 291 behind. If every pair ahead that has no match behind were one whale: 17% of them
+    ahead, 5 to 90 degrees: +0.36 (+0.16 to +0.55), days turned as high 0.0022, 412 pairs, 275 later whales, 35 days worth 17.1
+      whole runs of dates drawn anew: +0.21 to +0.59, 27 runs
+    behind, 5 to 90 degrees: +0.26 (+0.00 to +0.44), days turned as high 0.0443, 291 pairs, 197 later whales, 27 days worth 13.7
+      whole runs of dates drawn anew: -0.10 to +0.44, 20 runs
+    behind, 12 to 90 degrees: +0.19 (-0.15 to +0.41), days turned as high 0.1315, 252 pairs, 177 later whales, 25 days worth 12.8
+      whole runs of dates drawn anew: -0.15 to +0.43, 19 runs
+  one size: 370 pairs ahead, 168 behind. If every pair ahead that has no match behind were one whale: 38% of them
+    ahead, 5 to 90 degrees: +0.59 (+0.45 to +0.70), days turned as high 0.0000, 370 pairs, 258 later whales, 39 days worth 18.1
+    behind, 5 to 90 degrees: +0.09 (-0.08 to +0.27), days turned as high 0.1906, 168 pairs, 135 later whales, 30 days worth 15.1
+    behind, 12 to 90 degrees: +0.11 (-0.09 to +0.33), days turned as high 0.1638, 120 pairs, 97 later whales, 24 days worth 13.2
+depth: sideways speed and the turn of the bearing in one track have one sign in 88%
+  different size: 594 pairs ahead, 406 behind. If every pair ahead that has no match behind were one whale: 19% of them
+    ahead, 5 to 90 degrees: +0.51 (+0.34 to +0.63), days turned as high 0.0000, 594 pairs, 391 later whales, 40 days worth 17.0
+      whole runs of dates drawn anew: +0.35 to +0.65, 32 runs
+    behind, 5 to 90 degrees: +0.39 (+0.29 to +0.47), days turned as high 0.0000, 406 pairs, 286 later whales, 35 days worth 14.6
+      whole runs of dates drawn anew: +0.29 to +0.48, 27 runs
+    behind, 12 to 90 degrees: +0.34 (+0.22 to +0.43), days turned as high 0.0002, 352 pairs, 254 later whales, 31 days worth 13.7
+      whole runs of dates drawn anew: +0.22 to +0.45, 24 runs
+  one size: 474 pairs ahead, 236 behind. If every pair ahead that has no match behind were one whale: 34% of them
+    ahead, 5 to 90 degrees: +0.46 (+0.35 to +0.58), days turned as high 0.0000, 474 pairs, 344 later whales, 49 days worth 18.0
+    behind, 5 to 90 degrees: +0.55 (+0.39 to +0.66), days turned as high 0.0000, 236 pairs, 186 later whales, 32 days worth 16.5
+    behind, 12 to 90 degrees: +0.52 (+0.30 to +0.67), days turned as high 0.0001, 168 pairs, 135 later whales, 26 days worth 14.4
+pace: sideways speed and the turn of the bearing in one track have one sign in 89%
+  different size: 498 pairs ahead, 323 behind. If every pair ahead that has no match behind were one whale: 21% of them
+    ahead, 5 to 90 degrees: +0.18 (+0.06 to +0.35), days turned as high 0.0045, 498 pairs, 338 later whales, 36 days worth 16.9
+      whole runs of dates drawn anew: +0.04 to +0.31, 28 runs
+    behind, 5 to 90 degrees: +0.06 (-0.08 to +0.23), days turned as high 0.2234, 323 pairs, 237 later whales, 33 days worth 15.6
+      whole runs of dates drawn anew: -0.12 to +0.25, 25 runs
+    behind, 12 to 90 degrees: +0.07 (-0.08 to +0.25), days turned as high 0.2029, 277 pairs, 208 later whales, 30 days worth 14.9
+      whole runs of dates drawn anew: -0.12 to +0.26, 23 runs
+  one size: 386 pairs ahead, 206 behind. If every pair ahead that has no match behind were one whale: 30% of them
+    ahead, 5 to 90 degrees: +0.29 (+0.12 to +0.49), days turned as high 0.0006, 386 pairs, 284 later whales, 43 days worth 18.6
+    behind, 5 to 90 degrees: +0.14 (-0.02 to +0.31), days turned as high 0.0497, 206 pairs, 162 later whales, 31 days worth 16.9
+    behind, 12 to 90 degrees: +0.15 (+0.01 to +0.34), days turned as high 0.0384, 147 pairs, 120 later whales, 25 days worth 15.1

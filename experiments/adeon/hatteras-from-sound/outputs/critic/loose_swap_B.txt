@@ -1,0 +1,5 @@
+variant B 475 tracks
+all pairs                                 +0.424 (+0.169 to +0.648) 127 pairs 16 days 11 >0 worth 5.9 exact signs p 0.0312 | widened x1.98 (-0.08 to +0.87) kinds [1.26 1.66 1.32 1.73 1.44 1.98]
+20 and up                                 +0.444 (+0.202 to +0.686) 73 pairs 14 days 10 >0 worth 6.2 exact signs p 0.0215
+12-20                                     +0.402 (+0.035 to +0.691) 54 pairs 9 days 6 >0 worth 5.3 exact signs p 0.1289
+   strangers: 127 pairs, middle -0.064, 95% below +0.124, p 0.0010

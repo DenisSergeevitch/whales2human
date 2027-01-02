@@ -1,0 +1,25 @@
+How likely are 5 or more departures with a call, if whales leave less often after one?
+  0.115 times as often: 0.001
+  0.017 times as often: 0.000
+  0.280 times as often: 0.039
+  0.457 times as often: 0.153
+  0.700 times as often: 0.375
+
+If the clocks of tags and camera were off by some seconds
+  calls -90 s                                     52 departures, with a call   3.0, expected   4.6, p 0.230 (more: 0.870)
+  calls -60 s                                     52 departures, with a call   4.0, expected   4.8, p 0.399 (more: 0.732)
+  calls -30 s                                     52 departures, with a call   4.0, expected   5.0, p 0.350 (more: 0.778)
+  calls +30 s                                     52 departures, with a call   5.0, expected   5.4, p 0.492 (more: 0.645)
+  calls +60 s                                     52 departures, with a call   5.0, expected   5.4, p 0.474 (more: 0.655)
+  calls +90 s                                     52 departures, with a call   5.0, expected   5.4, p 0.488 (more: 0.638)
+
+Calls in the minutes AFTER a departure
+  1 min                                           52 departures, with a call   0.0, expected   1.2, p 0.204 (more: 1.000)
+  2 min                                           52 departures, with a call   0.0, expected   1.8, p 0.100 (more: 1.000)
+  5 min                                           52 departures, with a call   0.5, expected   3.5, p 0.023 (more: 0.989)
+  10 min                                          52 departures, with a call   2.5, expected   6.4, p 0.023 (more: 0.987)
+  5 min, any whale's calls                        52 departures, with a call   1.5, expected   4.8, p 0.033 (more: 0.982)
+  5 min, state not alike                          52 departures, with a call   0.5, expected   3.3, p 0.035 (more: 0.983)
+  5 min, one known time                           37 departures, with a call   0.0, expected   2.5, p 0.059 (more: 1.000)
+  5 min, without any one day: p 0.023 to 0.071, largest without 2015-03-31
+  expected calls after a departure, by day: 2014-04-16 0.1, 2014-04-24 0.2, 2015-03-02 1.2, 2015-03-19 0.3, 2015-03-26 0.3, 2015-03-31 1.0, 2015-04-01 0.2, 2015-04-07 0.1, 2015-04-10 0.1

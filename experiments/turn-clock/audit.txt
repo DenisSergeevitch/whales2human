@@ -1,0 +1,154 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+exact roster, delay, target and both stages verified 274
+exact roster, delay, target and both stages verified 282
+exact roster, delay, target and both stages verified 275
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+parent cases, matched cases, matched controls 6 3 11
+859 867 870 clicks 8 4 4 max us 17.2
+860 868 871 clicks 11 5 6 max us 16.7
+S19A 823 sw061b slots 3 1 2 fresh 1 next O +0.707200 issue-seconds and forecasts ('+0.337021', 'ok', 'R') ('+0.570129', 'ok', 'O')
+S01 830 sw061b slots 3 1 2 fresh 0 next O +0.707200 issue-seconds and forecasts ('+0.337021', 'ok', 'R') ('+0.570129', 'ok', 'O')
+S19A 861 sw061b slots 3 1 2 fresh 1 next X +3.492300 issue-seconds and forecasts ('+0.869344', 'ok', 'R') ('+1.195299', 'ok', 'R')
+S01 869 sw061b slots 3 1 2 fresh 0 next O +0.587800 issue-seconds and forecasts ('+0.869344', 'late', 'R') ('+1.195299', 'late', 'R')
+S19A 1239 sw061b slots 2 1 3 fresh 1 next R +0.675800 issue-seconds and forecasts ('+0.635998', 'ok', 'R') ('+0.925924', 'late', 'R')
+S01 1253 sw061b slots 2 1 3 fresh 1 next R +0.675800 issue-seconds and forecasts ('+0.635998', 'ok', 'O') ('+0.925924', 'late', 'R')
+S19A 1351 sw078a slots 3 1 2 fresh 1 next O +2.789300 issue-seconds and forecasts ('+0.361392', 'ok', 'R') ('+0.624199', 'ok', 'O')
+S01 1367 sw078a slots 3 1 2 fresh 1 next O +2.789300 issue-seconds and forecasts ('+0.361392', 'ok', 'R') ('+0.624199', 'ok', 'O')
+S19A 1779 sw085a slots 3 1 2 fresh 1 next X +3.523500 issue-seconds and forecasts ('+0.344019', 'ok', 'R') ('+0.610135', 'ok', 'O')
+S01 1809 sw085a slots 3 1 2 fresh 1 next X +3.523500 issue-seconds and forecasts ('+0.344019', 'ok', 'R') ('+0.610135', 'ok', 'O')
+S19A 2954 sw100b slots 3 1 2 fresh 1 next none - issue-seconds and forecasts ('+0.274267', 'ok', 'R') ('+0.410925', 'ok', 'O')
+S01 2992 sw100b slots 3 1 2 fresh 1 next none - issue-seconds and forecasts ('+0.274267', 'ok', 'R') ('+0.410925', 'ok', 'O')
+S19A sw061b entry Y Z (0, 0) control Y Z [(0, 0), (1, 1), (0, 0), (0, 0), (1, 1)]
+S19A sw078a entry Y Z (1, 0) control Y Z [(0, 0)]
+S19A sw085a entry Y Z (0, 0) control Y Z [(0, 0), (0, 0), (None, None), (None, None), (1, 1)]
+S19A all parent matched Y Z +0.088889 -0.244444
+S19A FORK parent matched Y Z +0.333333 -0.166667
+S01 sw061b entry Y Z (1, 0) control Y Z [(0, 0), (1, 1), (0, 0), (0, 0), (1, 1)]
+S01 sw078a entry Y Z (1, 0) control Y Z [(0, 0)]
+S01 sw085a entry Y Z (0, 0) control Y Z [(0, 0), (0, 0), (None, None), (None, None), (1, 1)]
+S01 all parent matched Y Z +0.422222 -0.244444
+S01 FORK parent matched Y Z +0.333333 -0.166667
+history N R O activity previous-follower, then k usable revised always-switch ceiling-hits
+all 274 74 133 82 122
+  3 187 98 102 154
+  5 101 80 83 110
+all-ORX 193 43 106 51 90
+  3 129 69 82 110
+  5 67 49 57 72
+all-other 81 31 27 31 32
+  3 58 29 20 44
+  5 34 31 26 38
+two-each 66 9 46 9 34
+  3 52 30 38 46
+  5 29 18 23 29
+two-each-ORX 59 9 39 9 33
+  3 48 26 34 42
+  5 27 16 21 27
+two-each-other 7 0 7 0 1
+  3 4 4 4 4
+  5 2 2 2 2
+March2 220 57 122 64 104
+  3 148 83 89 131
+  5 70 64 66 87
+March2-ORX 160 35 99 42 81
+  3 106 62 76 99
+  5 50 42 49 61
+March2-other 60 22 23 22 23
+  3 42 21 13 32
+  5 20 22 17 26
+other 54 17 11 18 18
+  3 39 15 13 23
+  5 31 16 17 23
+other-ORX 33 8 7 9 9
+  3 23 7 6 11
+  5 17 7 8 11
+other-other 21 9 4 9 9
+  3 16 8 7 12
+  5 14 9 9 12
+FORK 27 6 7 7 8
+  3 18 6 6 9
+  5 15 6 8 9
+FORK-ORX 18 2 7 3 4
+  3 12 3 3 5
+  5 9 3 5 5
+FORK-other 9 4 0 4 4
+  3 6 3 3 4
+  5 6 3 3 4
+01-04-2015 3 3 0 3 3
+  3 2 1 1 3
+  5 2 2 1 3
+02-03-2015 220 57 122 64 104
+  3 148 83 89 131
+  5 70 64 66 87
+10-04-2015 5 2 0 2 2
+  3 4 2 0 2
+  5 3 1 1 2
+12-04-2016 4 1 0 1 0
+  3 4 0 0 1
+  5 0 1 1 1
+19-03-2015 26 5 11 6 7
+  3 18 7 8 11
+  5 15 8 10 11
+26-03-2015 7 2 0 2 2
+  3 5 2 2 2
+  5 5 2 2 2
+29-04-2014 3 2 0 2 2
+  3 2 2 1 2
+  5 2 1 1 2
+31-03-2015 6 2 0 2 2
+  3 4 1 1 2
+  5 4 1 1 2
+sw078a wearer position vs target
+X 5 [('O', 1), ('R', 2), ('none', 2)]
+R 8 [('O', 3), ('R', 1), ('fourth', 3), ('none', 1)]
+3 calls assigned to wearer, right 6 1
+5 calls assigned to wearer, right 5 1
+O 5 [('O', 3), ('R', 1), ('X', 1)]
+3 calls assigned to wearer, right 0 0
+5 calls assigned to wearer, right 0 0
+- 0 []
+sw085a wearer position vs target
+X 2 [('X', 1), ('none', 1)]
+R 2 [('R', 1), ('X', 1)]
+3 calls assigned to wearer, right 2 1
+5 calls assigned to wearer, right 1 1
+O 3 [('R', 1), ('X', 2)]
+3 calls assigned to wearer, right 1 0
+5 calls assigned to wearer, right 0 0
+- 0 []
+sw090b wearer position vs target
+X 1 [('none', 1)]
+R 0 []
+3 calls assigned to wearer, right 0 0
+5 calls assigned to wearer, right 0 0
+O 0 []
+3 calls assigned to wearer, right 0 0
+5 calls assigned to wearer, right 0 0
+- 1 [('X', 1)]
+name k grouping cells movable consequential base model expected excess
+S19A 3 day 8 181 176 74 98 +87.002252 +10.997748
+S19A 3 block 31 166 157 74 98 +88.636381 +9.363619
+S19A 3 triple 113 67 41 74 98 +96.680952 +1.319048
+S19A 5 day 7 101 94 74 80 +79.545238 +0.454762
+S19A 5 block 28 87 73 74 80 +82.000000 -2.000000
+S19A 5 triple 68 22 20 74 80 +81.333333 -1.333333
+S01 3 day 7 179 174 76 101 +91.133333 +9.866667
+S01 3 block 17 174 167 76 101 +91.521264 +9.478736
+S01 3 triple 77 117 100 76 101 +98.708333 +2.291667
+S01 5 day 7 96 91 76 83 +82.886816 +0.113184
+S01 5 block 16 90 81 76 83 +82.020401 +0.979599
+S01 5 triple 51 44 42 76 83 +83.033333 -0.033333
+two-each 3 day 2 52 52 9 30 +23.500000 +6.500000
+two-each 3 block 14 40 33 9 30 +25.315018 +4.684982
+two-each 3 triple 33 20 14 9 30 +27.880952 +2.119048
+two-each 5 day 2 29 26 9 18 +16.500000 +1.500000
+two-each 5 block 10 22 16 9 18 +16.600000 +1.400000
+two-each 5 triple 21 5 3 9 18 +17.333333 +0.666667
+FORK 3 day 3 17 12 6 6 +6.000000 +0.000000
+FORK 3 block 3 17 12 6 6 +6.000000 +0.000000
+FORK 3 triple 14 5 3 6 6 +5.666667 +0.333333
+FORK 5 day 3 14 9 6 6 +7.333333 -1.333333
+FORK 5 block 3 14 9 6 6 +7.333333 -1.333333
+FORK 5 triple 12 2 0 6 6 +6.000000 +0.000000

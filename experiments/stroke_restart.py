@@ -145,19 +145,19 @@ def report(label, rows):
         print(label, "omit", (gain.sum()-gain)/3)
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("file", type=Path)
-    parser.add_argument("--details", action="store_true")
-    args = parser.parse_args()
-    tags = read(args.file)
-    cases = [r for exp, pair in PAIRS.items() for b, a in (pair, pair[::-1])
+def sample(tags):
+    return [r for exp, pair in PAIRS.items() for b, a in (pair, pair[::-1])
              for r in select(exp, b, tags[b], tags[a])]
-    results = list(forecast(cases, args.details))
+
+
+def diagnostics(tags, results):
     report("all", results)
     for first in (True, False):
         report("first" if first else "long",
                [(r, e) for r, e in results if bool(r.features[3]) == first])
+
+    if not results:
+        return
 
     # Post hoc attribution of gain, without refitting.
     by_exp = Counter(r.exp for r, _ in results)
@@ -166,7 +166,16 @@ if __name__ == "__main__":
         print("contribution", flag, gain/len(by_exp))
     mixed = [np.mean([e for r, e in results if r.exp == k], axis=0)
              for k in by_exp if len({r.cue for r, _ in results if r.exp == k}) == 2]
-    print("mixed experiments", len(mixed), np.mean(mixed, axis=0))
+    print("mixed experiments", len(mixed), np.mean(mixed, axis=0) if mixed else None)
     print("mixed directions", sorted(k for k in tags
           if len({r.cue for r, _ in results if r.tag == k}) == 2))
     print("worst B row", max(results, key=lambda item: item[1][1]-item[1][0])[0].b)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("file", type=Path)
+    parser.add_argument("--details", action="store_true")
+    args = parser.parse_args()
+    tags = read(args.file)
+    diagnostics(tags, list(forecast(sample(tags), args.details)))

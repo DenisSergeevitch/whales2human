@@ -94,6 +94,14 @@ studied before.
   B returned late both times. This exploratory check is too small
   to settle what an added click on a repeated rhythm predicts.
 
+## Does the other voice miss its own deadline?
+
+A [separate forecast on the same dates](extra-deadline.md) gave each
+local role 125% of its last interval to return. In 14 of 42 pairs the
+role had started by the extra click and in seven more before issue.
+Only 12 warnings scored, with one late return. Five groups supplied
+both conditions, short of the six needed.
+
 ## What would settle it?
 
 Repeat the [fixed comparison](../../experiments/extra-click/plan.md)

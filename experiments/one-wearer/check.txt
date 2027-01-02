@@ -1,0 +1,33 @@
+training tags, dates, seconds, positives 18 15 410085 209348
+training sw05_196a sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw09_142a sw09_153a sw09_160a sw10_149a sw10_150a sw16_126a sw16_130a sw16_131a sw16_134a sw16_134b sw16_135a sw16_136a
+rigid
+241 native G updates/opposing or flat differences 4 1 gain A/B +0.00922992 -0.00488654
+241 native opposite updates within 3s, shared at 6s 0 0
+241 native P updates/opposing or flat differences 4 1 gain A/B +0.00922992 -0.00488654
+241 native fixed openings 56 same flags ms -2085 1686 matches -3/left/0/right/+3 5 10 10 10 5
+248 native G updates/opposing or flat differences 4 0 gain A/B +0.01299492 +0.01299492
+248 native opposite updates within 3s, shared at 6s 2 0
+248 native P updates/opposing or flat differences 0 0 gain A/B +0.00000000 +0.00000000
+248 native fixed openings 39 same flags ms -2026 3000 matches -3/left/0/right/+3 0 35 35 35 35
+248 all G updates/opposing or flat differences 6 0 gain A/B +0.01429963 +0.01429963
+248 all opposite updates within 3s, shared at 6s 4 0
+248 all P updates/opposing or flat differences 0 0 gain A/B +0.00000000 +0.00000000
+248 all fixed openings 72 same flags ms -1821 3000 matches -3/left/0/right/+3 0 65 65 65 65
+Dominica G updates/opposing or flat differences 11 5 gain A/B +0.00289181 +0.00384774
+Dominica P updates/opposing or flat differences 9 5 gain A/B +0.00265038 +0.00360631
+learned
+241 native G updates/opposing or flat differences 6 2 gain A/B +0.00396183 -0.00227488
+241 native opposite updates within 3s, shared at 6s 0 0
+241 native P updates/opposing or flat differences 6 2 gain A/B +0.00396183 -0.00227488
+241 native fixed openings 53 same flags ms -2085 1686 matches -3/left/0/right/+3 4 10 10 10 6
+248 native G updates/opposing or flat differences 4 0 gain A/B +0.01177266 +0.01177266
+248 native opposite updates within 3s, shared at 6s 2 0
+248 native P updates/opposing or flat differences 0 0 gain A/B +0.00000000 +0.00000000
+248 native fixed openings 44 same flags ms -2026 3000 matches -3/left/0/right/+3 0 40 40 40 40
+248 all G updates/opposing or flat differences 8 2 gain A/B +0.01405487 +0.01273308
+248 all opposite updates within 3s, shared at 6s 6 0
+248 all P updates/opposing or flat differences 0 0 gain A/B +0.00000000 +0.00000000
+248 all fixed openings 85 same flags ms -1831 3000 matches -3/left/0/right/+3 0 77 77 77 77
+Dominica G updates/opposing or flat differences 13 7 gain A/B -0.00057984 +0.00614469
+Dominica P updates/opposing or flat differences 10 7 gain A/B -0.00107287 +0.00565165
+24 opening tables, 28 issue flows and 46 scores checked.

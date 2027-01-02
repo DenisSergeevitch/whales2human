@@ -1,0 +1,52 @@
+Post hoc, second round after an independent review. Not in the plan.
+labelled codas 23429, blocks 123; blocks and folds match the frozen scorer: True
+planned rule recomputed here: 0.7515 (frozen scorer 0.7515), library labels 0.7702 on 22861
+
+A. Ceiling of the planned rule on S02's own labels
+  in-sample (fit and score on all codas): 0.7836; block bootstrap of the in-sample hits 0.7547-0.8096; resamples >= 0.80: 0.109
+  each fold's training set scored on itself: 0.8052, 0.7852, 0.7831, 0.7807, 0.7748
+  random coda folds (encounters split), seeds 1-5: 0.7792, 0.7809, 0.7808, 0.7801, 0.7794; held-out blocks cost 0.0285 against their mean
+
+B. Post hoc rule variants, same 5 block folds, block bootstrap 9999 (seed 5)
+  planned rule (frozen): 0.7515 (0.7263-0.7732); library labels 0.7702; gain over count only +0.5992 (lower +0.5480)
+      2/7 named clans >= 0.80 (FP 0.721, PALI 0.717, PO 0.828, REG 0.807, RI 0.707, SH 0.703, SI 0.672; no clan 0.702)
+  (b) template rule on absolute gaps (library types): 0.6865 (0.6643-0.7061); library labels 0.7036; gain over count only +0.5341 (lower +0.4710)
+      0/7 named clans >= 0.80 (FP 0.686, PALI 0.706, PO 0.747, REG 0.682, RI 0.701, SH 0.679, SI 0.615; no clan 0.648)
+  (c) 5-NN absolute gaps, all labels: 0.8830 (0.8658-0.8984); library labels 0.8893; gain over count only +0.7306 (lower +0.6790)
+      7/7 named clans >= 0.80 (FP 0.865, PALI 0.815, PO 0.902, REG 0.897, RI 0.885, SH 0.887, SI 0.907; no clan 0.855)
+  (c') 5-NN absolute gaps, library types only: 0.8678 (0.8519-0.8857); library labels 0.8894; gain over count only +0.7154 (lower +0.6670)
+      7/7 named clans >= 0.80 (FP 0.837, PALI 0.815, PO 0.898, REG 0.881, RI 0.881, SH 0.877, SI 0.836; no clan 0.855)
+  (d) 5-NN rhythm + log duration, all labels: 0.8538 (0.8318-0.8741); library labels 0.8615; gain over count only +0.7014 (lower +0.6491)
+      6/7 named clans >= 0.80 (FP 0.832, PALI 0.781, PO 0.843, REG 0.868, RI 0.858, SH 0.870, SI 0.882; no clan 0.835)
+  (d') 5-NN rhythm + log duration, library types only: 0.8407 (0.8215-0.8618); library labels 0.8616; gain over count only +0.6883 (lower +0.6396)
+      6/7 named clans >= 0.80 (FP 0.812, PALI 0.782, PO 0.840, REG 0.855, RI 0.856, SH 0.859, SI 0.811; no clan 0.835)
+  (e) 5-NN absolute gaps, all labels, random coda folds (seed 2, encounters split): 0.9091
+
+C. Galapagos (S1 leave-one-area-out)
+  GAL codas 10507: type absent from every other area 3; type with fewer than 20 codas in the other areas 2005
+
+D. Fold composition and sensitivity of the planned rule
+  fold 0 held out/training: FP 914/1650, PALI 0/2059, PO 349/1637, REG 627/7481, RI 311/1439, SH 1409/3744, SI 795/414, none 89/511
+  fold 1 held out/training: FP 260/2304, PALI 0/2059, PO 315/1671, REG 1875/6233, RI 323/1427, SH 2065/3088, SI 30/1179, none 196/404
+  fold 2 held out/training: FP 290/2274, PALI 1602/457, PO 243/1743, REG 1970/6138, RI 210/1540, SH 710/4443, SI 87/1122, none 175/425
+  fold 3 held out/training: FP 947/1617, PALI 245/1814, PO 965/1021, REG 293/7815, RI 385/1365, SH 374/4779, SI 72/1137, none 78/522
+  fold 4 held out/training: FP 153/2411, PALI 212/1847, PO 114/1872, REG 3343/4765, RI 521/1229, SH 595/4558, SI 225/984, none 62/538
+  PALI: held-out accuracy by fold 0: none, 1: none, 2: 0.7104 on 1602, 3: 0.8531 on 245, 4: 0.6132 on 212
+  SI: held-out accuracy by fold 0: 0.6164 on 795, 1: 0.6333 on 30, 2: 0.6782 on 87, 3: 0.9583 on 72, 4: 0.7778 on 225
+  block gap   0 days: 251 blocks, planned rule 0.7596
+  block gap   1 days: 149 blocks, planned rule 0.7524
+  block gap   3 days: 123 blocks, planned rule 0.7515
+  block gap   7 days: 102 blocks, planned rule 0.7441
+  block gap  14 days: 80 blocks, planned rule 0.7249
+  block gap  30 days: 67 blocks, planned rule 0.7346
+  block gap 365 days: 45 blocks, planned rule 0.7208
+  random deal of the 123 blocks, seeds 101-110: 0.7265-0.7497 (mean 0.7413)
+  folds by grpvar alone (251 groups, random deal, seed 9): 0.7546
+
+E. Count-only tie rule and bootstrap seed
+  (fold, click count) cells with a tie for the most training codas: 1
+  ties to the largest label (frozen scorer): count only 0.1524, gain +0.5992 (lower +0.5480)
+  ties to the smallest label: count only 0.1519, gain +0.5997 (lower +0.5487)
+  primary block interval, this script's bootstrap, seed 1: 0.7262-0.7734
+  primary block interval, this script's bootstrap, seed 2026: 0.7268-0.7737
+  primary block interval, this script's bootstrap, seed 77: 0.7256-0.7733

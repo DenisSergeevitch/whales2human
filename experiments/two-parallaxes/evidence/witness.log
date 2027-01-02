@@ -1,0 +1,6 @@
+9 common D used 0 rays 28 clock slack >= 3.56992 arrival ms in 1273.105485 1273.105486
+18 common D used 0 rays 23 clock slack >= 3.64111 arrival ms in 4454.386543 4454.386544
+9 primary D used 0 rays 9 clock slack >= 0.11901 arrival ms in 13.825992 13.825993
+18 primary D used 0 rays 9 clock slack >= 0.64733 arrival ms in -5.004585 -5.004584
+9 all-other D used 24 rays 21 clock slack >= 0.27638 arrival ms in -3.194100 -3.194099
+18 all-other D used 0 rays 17 clock slack >= 0.22809 arrival ms in -0.497554 -0.497553

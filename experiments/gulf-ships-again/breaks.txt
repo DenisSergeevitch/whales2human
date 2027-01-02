@@ -1,0 +1,42 @@
+new ships alone
+  as planned                                 180 s:  79 pairs in 47, alike +0.00 (-0.31 to +0.32), whales reached in  0.4%, drawn again  1.4% | 360 s:  33 pairs in 33, alike +0.16 (-0.10 to +0.44), whales reached in  0.9%, drawn again  3.2%
+  one passage a ship and day                 180 s:  69 pairs in 41, alike -0.02 (-0.36 to +0.32), whales reached in  0.2%, drawn again  1.2% | 360 s:  29 pairs in 29, alike +0.12 (-0.16 to +0.40), whales reached in  0.4%, drawn again  2.8%
+  jumps of less than 2 degrees               180 s:  71 pairs in 43, alike +0.19 (-0.04 to +0.38), whales reached in  0.4%, drawn again  1.6% | 360 s:  29 pairs in 29, alike +0.09 (-0.20 to +0.41), whales reached in  0.6%, drawn again  2.8%
+  jumps of less than 5 degrees               180 s:  81 pairs in 48, alike -0.04 (-0.32 to +0.27), whales reached in  0.3%, drawn again  1.1% | 360 s:  35 pairs in 35, alike -0.18 (-0.57 to +0.27), whales reached in  0.3%, drawn again  2.2%
+  without 2022                               180 s:  70 pairs in 41, alike +0.02 (-0.33 to +0.36), whales reached in  0.4%, drawn again  1.6% | 360 s:  30 pairs in 30, alike +0.16 (-0.10 to +0.45), whales reached in  0.7%, drawn again  3.4%
+  without 2023                               180 s:  70 pairs in 42, alike -0.06 (-0.42 to +0.28), whales reached in  0.3%, drawn again  1.2% | 360 s:  29 pairs in 29, alike +0.22 (-0.12 to +0.53), whales reached in  0.9%, drawn again  4.3%
+  without 2024                               180 s:  57 pairs in 36, alike -0.05 (-0.45 to +0.36), whales reached in  0.4%, drawn again  1.5% | 360 s:  22 pairs in 22, alike +0.07 (-0.23 to +0.35), whales reached in  0.4%, drawn again  2.5%
+  without AE22023-705                        180 s:  77 pairs in 45, alike +0.01 (-0.32 to +0.33), whales reached in  0.4%, drawn again  1.5% | 360 s:  32 pairs in 32, alike +0.16 (-0.10 to +0.43), whales reached in  0.9%, drawn again  3.5%
+  without AEON4JOB-929                       180 s:  75 pairs in 45, alike +0.01 (-0.33 to +0.34), whales reached in  0.4%, drawn again  1.4% | 360 s:  31 pairs in 31, alike +0.19 (-0.08 to +0.49), whales reached in  1.3%, drawn again  4.8%
+  without AEON5WIB-696                       180 s:  46 pairs in 26, alike +0.15 (-0.16 to +0.40), whales reached in  0.4%, drawn again  1.9% | 360 s:  21 pairs in 21, alike +0.17 (-0.18 to +0.50), whales reached in  0.9%, drawn again  4.5%
+new and old together
+  as planned                                 180 s: 126 pairs in 76, alike -0.01 (-0.28 to +0.25), whales reached in  0.4%, drawn again  1.4% | 360 s:  53 pairs in 53, alike +0.45 (+0.13 to +0.70), whales reached in  2.2%, drawn again  6.7%
+  one passage a ship and day                 180 s: 108 pairs in 64, alike -0.05 (-0.33 to +0.24), whales reached in  0.3%, drawn again  0.9% | 360 s:  47 pairs in 47, alike +0.42 (+0.06 to +0.68), whales reached in  1.7%, drawn again  4.5%
+  jumps of less than 2 degrees               180 s: 115 pairs in 71, alike +0.07 (-0.15 to +0.28), whales reached in  0.4%, drawn again  1.3% | 360 s:  47 pairs in 47, alike +0.48 (+0.06 to +0.75), whales reached in  1.9%, drawn again  5.3%
+  jumps of less than 5 degrees               180 s: 131 pairs in 79, alike +0.12 (-0.19 to +0.43), whales reached in  0.5%, drawn again  1.3% | 360 s:  55 pairs in 55, alike +0.12 (-0.34 to +0.57), whales reached in  1.2%, drawn again  4.7%
+  without 2022                               180 s: 117 pairs in 70, alike +0.00 (-0.27 to +0.28), whales reached in  0.4%, drawn again  1.5% | 360 s:  50 pairs in 50, alike +0.45 (+0.13 to +0.70), whales reached in  1.9%, drawn again  6.4%
+  without 2023                               180 s: 117 pairs in 71, alike -0.06 (-0.33 to +0.22), whales reached in  0.4%, drawn again  1.1% | 360 s:  49 pairs in 49, alike +0.51 (+0.17 to +0.75), whales reached in  2.5%, drawn again  6.6%
+  without 2024                               180 s: 104 pairs in 65, alike -0.05 (-0.35 to +0.27), whales reached in  0.4%, drawn again  1.4% | 360 s:  42 pairs in 42, alike +0.46 (+0.10 to +0.73), whales reached in  2.1%, drawn again  6.8%
+  without AE22023-705                        180 s: 124 pairs in 74, alike -0.01 (-0.27 to +0.25), whales reached in  0.4%, drawn again  1.2% | 360 s:  52 pairs in 52, alike +0.45 (+0.13 to +0.71), whales reached in  2.4%, drawn again  5.5%
+  without AEON2ECS-507                       180 s: 119 pairs in 72, alike -0.04 (-0.31 to +0.23), whales reached in  0.3%, drawn again  1.0% | 360 s:  50 pairs in 50, alike +0.42 (+0.07 to +0.68), whales reached in  1.7%, drawn again  5.1%
+  without AEON4-504                          180 s: 110 pairs in 66, alike -0.02 (-0.31 to +0.27), whales reached in  0.4%, drawn again  1.3% | 360 s:  46 pairs in 46, alike +0.47 (+0.09 to +0.74), whales reached in  1.9%, drawn again  6.7%
+  without AEON4JOB-929                       180 s: 107 pairs in 64, alike +0.01 (-0.28 to +0.29), whales reached in  0.5%, drawn again  1.3% | 360 s:  46 pairs in 46, alike +0.49 (+0.14 to +0.75), whales reached in  3.4%, drawn again  9.4%
+  without AEON5WIB-696                       180 s:  84 pairs in 50, alike +0.13 (-0.13 to +0.35), whales reached in  0.6%, drawn again  2.0% | 360 s:  36 pairs in 36, alike +0.29 (+0.06 to +0.53), whales reached in  2.1%, drawn again  5.5%
+only inside the Gulf
+  new ships                                  180 s:  39 pairs in 25, alike -0.15 (-0.59 to +0.40), whales reached in  0.2%, drawn again  1.4% | 360 s:  15 pairs in 15, alike +0.12 (-0.43 to +0.52), whales reached in  0.3%, drawn again  2.1%
+  new and old                                180 s:  86 pairs in 54, alike -0.11 (-0.41 to +0.27), whales reached in  0.3%, drawn again  1.4% | 360 s:  35 pairs in 35, alike +0.54 (+0.15 to +0.79), whales reached in  2.5%, drawn again  7.4%
+stretches that begin at every half minute, by the time between them
+  old ships 180 s: +0.07 (-0.24 to +0.33), 151 pairs in 30 passages
+  old ships 210 s: +0.22 (-0.17 to +0.56), 123 pairs in 30 passages
+  old ships 240 s: +0.31 (-0.17 to +0.67), 97 pairs in 24 passages
+  old ships 270 s: +0.40 (-0.11 to +0.74), 76 pairs in 21 passages
+  old ships 300 s: +0.50 (+0.04 to +0.78), 58 pairs in 21 passages
+  old ships 330 s: +0.60 (+0.22 to +0.81), 40 pairs in 21 passages
+  old ships 360 s: +0.71 (+0.30 to +0.90), 20 pairs in 20 passages
+  new ships 180 s: +0.24 (+0.06 to +0.41), 264 pairs in 49 passages
+  new ships 210 s: +0.41 (+0.24 to +0.54), 219 pairs in 46 passages
+  new ships 240 s: +0.47 (+0.29 to +0.62), 177 pairs in 44 passages
+  new ships 270 s: +0.40 (+0.19 to +0.56), 136 pairs in 39 passages
+  new ships 300 s: +0.36 (+0.16 to +0.53), 100 pairs in 36 passages
+  new ships 330 s: +0.28 (+0.09 to +0.49), 66 pairs in 34 passages
+  new ships 360 s: +0.16 (-0.10 to +0.45), 33 pairs in 33 passages

@@ -10,6 +10,8 @@ call in 0/1 comparisons with movement data and 8/19 in 2018.
 @sotnik000 with Codex · [Frozen transfer plan](https://github.com/sotnik000/whales2human/blob/029fd95cabba1f4c79b76fd242335cdcc0477a9f/experiments/count-surprise/transfer-plan.md)
 · [Replay](../../experiments/README.md#count-repetition-on-later-recordings)
 
+A [follow-up on the S01 dates](count-conflicts.md) checks whether the first answer can decide which forecasts disagree.
+
 ## What was independent?
 
 The [original seven dates](count-surprise.md) suggested the reverse
@@ -123,6 +125,64 @@ to .494995 on May 20 (only two returns) and .208101 to .211866 on May
 −.000054 on 19 turns. This selected subset may favor louder signals.
 Peak support cannot verify either caller, a direct path or every click
 in the count. The reversal is a sensitivity result.
+
+### What changes when we subtract the local mean?
+
+[Follow-up #4970](https://github.com/DenisSergeevitch/whales2human/pull/4970) ·
+[Plan before rescoring](https://github.com/vivogf/whales2human/blob/9dc1dc148d1680ae9c224cd73cbf42c43150999d/experiments/count-surprise/offset-plan.md) ·
+[Replay](../../experiments/README.md#local-mean-check)
+
+**The acoustic screen changes which forecasts we score.** The original
+screen kept only two of 19 turns on 20 May. Subtracting the local
+background mean kept 18. The same forecasts then gave a positive gain
+on both dates. We kept the parent recordings and chose centering after a
+[check on 140b clip 25](https://github.com/DenisSergeevitch/whales2human/pull/4325#issuecomment-8184543119).
+The acoustic check uses the return itself, so it cannot select turns
+at forecast time.
+
+For each position subtract the mean from 20 to 5 ms before the mark
+from both that background and the ±1 ms search window. Keep the same
+positive absolute peak requirement at five times background RMS.
+A steady offset contributes to raw RMS even when fluctuations are small.
+The change added 39 passing positions and lost none. In 37 of those 39
+the squared background mean exceeded 99% of the background mean square.
+That describes these short windows. It does not establish a recording fault.
+
+| Screen | May 20 repeats / turns | Separate → mismatch loss | May 23 repeats / turns | Separate → mismatch loss | Mean gain |
+|---|---:|---:|---:|---:|---:|
+| All | 13/19 | .215343 → .195594 | 18/23 | .182664 → .172513 | +.014950 |
+| Raw | 1/2 | .493481 → .494995 | 13/18 | .208101 → .211866 | −.002640 |
+| Centered | 12/18 | .226498 → .205434 | 18/23 | .182664 → .172513 | +.015607 |
+
+The two dates get equal weight. The 210 positions cover 188 distinct
+recording samples. Twenty-two occur twice. All windows fit. Of 210, raw and centered passed
+170 and 209. At +30 ms the counts were 0 and 3, at −30 ms 0 and 16.
+No shifted turn passed at all five positions. Nearby times can include
+other pulses. The original 81 near-limit flags remain. The only centered
+miss is the first prior B mark in 140b clip 25, rows 54, 55, 56.
+
+Omitting one of nine clips at a time gave centered gains of +.009720
+to +.018769, including +.015941 without clip 25. Also requiring both
+opening gaps ≥30 ms kept 37 turns and gave +.006447, versus −.000054
+on 19 under both original checks. With that extra rule the centered
+gain fell to −.003292 without 140b clip 12.
+
+**Why a positive gain was unavoidable at 41 turns.** After scoring,
+we sorted individual gains within each date. Keeping the smallest
+or largest gives the exact limits at any fixed sizes. For 18 and 23
+turns the limits are +.010512 and +.018002. For 19 and 22 they are
++.008404 and +.017265. Thus *every* way of retaining 41 turns gives a
+positive mean, though 23 May alone can turn negative. At the original
+sizes of 2 and 18, the limits are −.036895 and +.067863. This is a
+selection effect on fixed scores. It adds no independent support for
+repetition or for either detector.
+
+A separate implementation rebuilt eligibility, solved the logistic
+score equations and evaluated the five windows independently. All 42
+turns, outcomes and pass decisions agreed. Probabilities differed by
+less than 1e−8. Enumerating subsets within each date confirmed the
+limits. Neither analysis separates echoes, verifies callers or resolves
+the weak within-count comparison above. The forecast remains inconclusive.
 
 ## Coverage and credit
 

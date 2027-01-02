@@ -1,0 +1,11 @@
+484 whales, 378 recordings, 81 encounters, 26 pairs in 23 recordings
+HAT2017-509 28 whales
+HAT2018-381 177 whales
+HAT2018-501 91 whales
+HAT2019-378 188 whales
+a6_mean     484 whales with water, across the line of sight 0.64 m/s (root mean square)
+a6_50       483 whales with water, across the line of sight 0.98 m/s (root mean square)
+a6_200      484 whales with water, across the line of sight 0.44 m/s (root mean square)
+a5oe_50       0 whales with water, across the line of sight nan m/s (root mean square)
+a5oe_200      0 whales with water, across the line of sight nan m/s (root mean square)
+radar       291 whales with water, across the line of sight 0.68 m/s (root mean square)

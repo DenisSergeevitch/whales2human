@@ -1,0 +1,25 @@
+45 tests, 39 with cases by date on the page, 4000 made-up studies each
+tests with enough (80%): best of four date tests / signs of dates, cases alike / every case by itself
+  x15.30 whales.csv 29 / 20 / 42 | real 28 / 16 / 42 | even 38 / 34 / 44
+  x3.91  whales.csv 11 / 11 / 27 | real 10 / 10 / 27 | even 24 / 23 / 27
+  x1.59  whales.csv 1 / 1 / 2 | real 1 / 1 / 2 | even 2 / 2 / 2
+  x1.31  whales.csv 0 / 0 / 0 | real 0 / 0 / 0 | even 0 / 0 / 0
+  x1.73  whales.csv 2 / 2 / 5 | real 2 / 2 / 5 | even 3 / 3 / 5
+  x2.88  whales.csv 9 / 9 / 23 | real 8 / 8 / 23 | even 10 / 10 / 24
+about movements, x3.91, real dates: 0 of 11
+middle test, x3.91: whales.csv 63%, real 57%, even 83%
+the six tests whose cases by date whales.csv deals out, and T-362 with its present count, x15.3 and x3.91:
+  T-131   matched-reply        dates with both kinds: whales.csv 7, real 6 | whales.csv  94%  82% | real  87%  62%
+  T-1832  type-change-turn     dates with both kinds: whales.csv 6, real 4 | whales.csv  93%  62% | real  76%  44%
+  T01     within-tag-listener  dates with both kinds: whales.csv 7, real 5 | whales.csv  79%  25% | real  80%  21%
+  T-80    recipient-latency    dates with both kinds: whales.csv 6, real 4 | whales.csv  96%  71% | real  87%  57%
+  T-1280  repeat-dose          dates with both kinds: whales.csv 7, real 7 | whales.csv 100%  95% | real 100%  92%
+  T-512   repeat-emphasis      dates with both kinds: whales.csv 6, real 5 | whales.csv  97%  76% | real  96%  70%
+  T-362   deep-rise            dates with both kinds: whales.csv 5, real 10 | whales.csv  34%   4% | real  81%  17%
+enough for x3.91, real dates: T-420 T-38 T-156 T-1317 T-2637 T-1280 T-697 T-565 T-446 T-445
+within 5 points of the 80% line, x3.91: real T-38 82%, real T-403 78%, real T-335 75%, real T-427 76%, even T-31 83%, even T-80 77%, even T-416 80%, even T-225 85%
+dates needed, 10 cases a date, half with a call, 30 of 100 act without one:
+  x1.59: 70
+  x1.73: 40
+  x2.88: 12
+  x3.91: 8

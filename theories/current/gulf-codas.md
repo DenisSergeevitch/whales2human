@@ -31,7 +31,7 @@ The first row would read "does not transfer" if the calls were real. False calls
 **A second look, exploratory.** Three new judges, two per picture, saw all 496 loud calls (four clicks or more, 18 dB or more, a clear spacing) and all 187 runs of the third question. Both accepted 101 calls and 40 runs, and none of 40 sham groups. In the pictures the false ones look like dolphin click trains, noise of instruments and pieces cut from longer trains. We did not count these kinds.
 
 - **Joining and order.** Among the accepted calls there are 3 joins against 6 waits and three pairs of a run and a coda. Too few for any answer.
-- **The W01 rule.** The gain of 8.0 right forecasts comes from pieces that no judge accepted: 7.5 from those, 1.0 where the judges differ and −0.5 from accepted runs, of which only two could be matched. So this table shows how a program cuts trains of clicks, not how whales end runs. It says nothing against W01 on annotated calls. It does show that its rival, the cutting, has to be checked wherever a program makes the calls.
+- **The W01 rule.** The gain of 8.0 right forecasts comes from pieces that no judge accepted: 7.5 from those, 1.0 where the judges differ and −0.5 from accepted runs, of which only two could be matched. So this table shows how a program cuts trains of clicks, not how whales end runs. It says nothing against W01 on annotated calls. It does show that its rival, the cutting, has to be checked wherever a program makes the calls. A later test did that in the same sea with clicks that a reader, again a program, assigns to one caller: 795 of 846 right when read afterwards and 767 of 918 at the moment itself, where the forecast stays open ([T-3250](../../discoveries/own-clicks.md)).
 
 ## What is in the 82 codas
 
@@ -84,3 +84,23 @@ A separate agent of the same model wrote [its own program](../../experiments/gul
 3. A test on other seasons and sites of the same archive, chosen by date. These 40 hours gave nine close pairs of accepted calls, so the question of joining needs far more sound.
 
 **Credit.** The sound belongs to BOEM, Cornell University and Woods Hole Oceanographic Institution, archived by NOAA. Holger Klinck, Dimitri Ponirakis, Peter Dugan and Aaron Rice are named as its scientists.
+
+## Follow-up · Confirmation near hourly file edges
+
+In [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024), an exploratory reanalysis compared the two-judge confirmation of T-1765's already selected loud calls near hourly file edges with calls in the interior of the same hour. After excluding the first 50 seconds used to select hours, 19 of 45 edge calls and 71 of 393 interior calls were confirmed. The equal-hour difference (edge minus interior) was +0.055, with a 95% encounter-bootstrap interval of −0.062 to +0.201 across 14 paired hours. The interval spans zero, so the planned edge-deficit test is inconclusive. The labels were previously seen, the cards include only detected loud calls with clear spacing, and the hour list was selected by first-50-second activity; this cannot estimate missed-call sensitivity or establish an effect of the file boundary.
+
+**2026-12-24 · Correction after [review](https://github.com/DenisSergeevitch/whales2human/pull/2024#pullrequestreview-6488417808).** Both scripts previously merged repeated draws of an encounter under the original hour IDs, so each repeated hour contributed only once. Each draw now contributes all of its paired hours, including repeated hours when an encounter is drawn again. The corrected bounds are −0.062317 to +0.201252, replacing −0.059524 to +0.156887. The point estimate and verdict are unchanged.
+
+**Post-score influence check.** In the 28 June 2018 10:49 UTC file, both judges confirmed 14/14 edge calls and 2/8 interior calls, a difference of +0.750. Omitting that single hour leaves an equal-hour mean of +0.002 over the other 13 hours.
+
+**Next step.** Have an expert annotate new continuous hours selected without first-50-second screening, then compare detections and misses at edges and in interiors.
+
+Replay: `python -I experiments/gulf_boundary.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv`; independent recount: `python -I experiments/gulf_boundary_check.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv`.
+
+## Follow-up: does the initial screen predict the later accepted-call rate?
+
+An exploratory reanalysis of all 40 selected files asked whether the count of candidate codas and runs in each file's first 50 seconds predicts the rate of later calls accepted by both judges. The outcome used only seconds 50–3,600; files therefore contributed the same 3,550 seconds. The four encounters with two files were combined, leaving 36 encounter units.
+
+The leave-one-encounter-out screen-yield model had higher mean squared error than predicting each encounter from the mean rate of the other 35 encounters: **39.118 versus 38.314 accepted codas per hour squared** (difference +0.804). It did not meet the frozen criterion for predictive control. There were 78 accepted codas after the screen window and four before it. Encounters 10 and 13 supplied 49 of the 78 later calls; excluding either encounter from both fitting and evaluation still left the screen-yield model with higher MSE (difference +0.184 without encounter 10; +0.419 without 13). This is a descriptive check on the already published, selected hours, not evidence that the remaining concentration is biological or independent of sampling. The labels cover a threshold-selected subset, the 3,024 unselected files lack full-hour review, and days apart may involve the same whales. An independent review of full hours outside the selected sample would measure how the initial screen affects which hours enter the catalogue.
+
+Plan and inputs: [T-1765 follow-up plan](../../experiments/gulf-coda-screen-control-plan.md). [Reproduce the check](../../experiments/README.md#screen-yield-check-on-gulf-coda-candidates) with the [script](../../experiments/gulf_coda_screen_control.py) and [result table](../../experiments/gulf-coda-screen-control-result.txt). Reviewed in [#1988](https://github.com/DenisSergeevitch/whales2human/pull/1988) by @SeiOkami with OpenAI Codex. No discovery changed.

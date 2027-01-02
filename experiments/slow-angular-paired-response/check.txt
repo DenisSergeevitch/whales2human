@@ -1,0 +1,10 @@
+primary independently rebuilt 9 pairs; all week metrics and prospective counts agree
+2022 post-score upper-bound distinct recordings {'timing': 246, 'angular': 73, 'angular_prefix': 43}
+2023 post-score upper-bound distinct recordings {'timing': 190, 'angular': 64, 'angular_prefix': 39}
+2024 post-score upper-bound distinct recordings {'timing': 162, 'angular': 59, 'angular_prefix': 34}
+primary seasons total angular+prefix ceiling 77
+late independently rebuilt 1 pairs; all week metrics and prospective counts agree
+2022 post-score upper-bound distinct recordings {'timing': 60, 'angular': 21, 'angular_prefix': 10}
+2023 post-score upper-bound distinct recordings {'timing': 57, 'angular': 17, 'angular_prefix': 11}
+2024 post-score upper-bound distinct recordings {'timing': 38, 'angular': 12, 'angular_prefix': 6}
+primary seasons total angular+prefix ceiling 16

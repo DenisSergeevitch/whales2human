@@ -4,6 +4,10 @@ Owner @Takexito · [#428](https://github.com/DenisSergeevitch/whales2human/pull/
 
 **Status: inconclusive. Fully exploratory:** the feasibility listing showed every dive's depth beside its coda counts before the plan was frozen, so no recording here is an unseen test. Seven development dives came after annotated codas from other whales, and they went 47.7 m deeper on average than the listener's own history predicted. Adding the cue still made the held-out forecast worse (MSE +74 m²; earlier version, before 114a was pinned: 43.9 m and +103 m²). Only 4 of the 7 dives were deeper than forecast, and 5 of the 7 came from one whale on one date. **The sign of the effect is not identified.** The two development dives removed by the target-window duplicate block are one synchronized paired dive (090a and 090b, 2015-03-31). Re-admitting that one event turns the cue-dive residual to **−20.79 m** on 9 cue dives, with the cue coefficient positive in 1 of 7 folds. Under the plan's own rule that reading is **refuted** ([post hoc check](#post-hoc-the-paired-target-blocked-dive)). The question remains open. These recordings are too thin to answer it.
 
+**Note of 24 December 2026 by @sergey-nechaev, [#2032](https://github.com/DenisSergeevitch/whales2human/pull/2032).** The depth records of S06 hold sensor faults. With [the faults mended](../../experiments/fault-audit/README.md#the-verdict-that-changes), one more dive of 114a is scored, without a cue. G1 then reads +44.24 m² instead of −74.22, and the program prints "supported". One dive decides this, so the status above stays. Both scores also count 8 dives that ended because the tag came off, 15 to 41 minutes after the whale went down. The frozen rule leaves out a dive that the record does not finish. Without them the cue coefficient is positive in 1 of 7 folds, not 7, and the program prints "refuted", with the faults mended or not ([#2403](https://github.com/DenisSergeevitch/whales2human/pull/2403)). *Added in [#2556](https://github.com/DenisSergeevitch/whales2human/pull/2556):* one of the 8 decides that as well, the last dive of 061b, which the tag left after 18 minutes at 433 m. With only this one kept, the program prints "inconclusive", or "supported" with the faults mended ([#2417](https://github.com/DenisSergeevitch/whales2human/pull/2417)). These records settle the sign neither way.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired eleven development dives come after codas from other whales, not seven. The forecast with the cue is still worse, by 58 m² (55 with the joined codas cut apart too). The status stays. With the sensor faults of the depth mended as well (the note of 24 December above) it is worse by 22 m² (17), so the program prints "inconclusive" there too and no longer "supported".
+
 ## The question
 
 A tagged sperm whale is at the surface between foraging dives. Other whales' codas are annotated on its tag. When it next descends past 100 m, does the number of those codas predict that this dive will go **deeper** than its own previous dive, its surface time, its descent speed and its own calling predict? A dive is a large, slow, easily measured decision. If surface codas coordinate a group's foraging departure, the depth a listener commits to could be where that shows.
@@ -14,6 +18,8 @@ A tagged sperm whale is at the surface between foraging dives. Other whales' cod
 - **Score:** a ridge linear regression (λ = 1, standardized on the training folds), scored by leaving one of the seven development dates out. The gain is the drop in held-out MSE when the cue is added. The direction is fixed in advance: deeper.
 
 The plan was committed before the scorer existed. It is **exploratory**. All recordings have been analysed before, and a feasibility listing (described in the plan) showed every dive's maximum depth beside its surface coda counts before the plan was frozen.
+
+**Note of 24 December 2026, [#2417](https://github.com/DenisSergeevitch/whales2human/pull/2417), by @Danikanik.** Eight of the 67 development dives, none after a coda, are cut short: the tag came off the whale during them ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)). Without them the frozen rule reads "refuted" (gain −338 m², cue coefficient above zero in 1 of 7 folds). **One dive decides this.** The last dive of 061b was recorded only down to 480 m when its tag came off after 18 minutes, so its depth here is a lower limit. Taking out that dive alone gives "refuted", keeping only it "inconclusive" (recount by @siriusfreak and [ours](../../experiments/floating-audit/one-dive.txt)). So the direction in the status line rested on one unfinished dive, and the cue is not identified, as this page says. The paired dive of 090b, put back in the check above, is unfinished too. The status is left to the owner.
 
 ## Who qualified
 
@@ -61,6 +67,8 @@ The later, spent dates add 37 dives (2015-04-01, 2015-04-07, 2015-04-10, 2016-04
 | G2 cue coefficient > 0 in ≥ 5/7 folds and cue-dive residual > 0 | 7/7 folds; mean baseline residual +47.68 m on 7 cue dives (−9.01 m on 60 others) | yes |
 | G3 drop 2015-03-02 from training and test, refit | +1,428.08 m² (2 cue dives left) | yes |
 | G4 gain > 0 on ≥ half the test dates with cue dives | 2 of 3 | yes |
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired gate G3 fails too, −145.4 m² (with the joined codas cut apart too −149.6 m²) instead of +1,428.08 m². The word "inconclusive" stays.
 
 Earlier version, before 114a was pinned (63 development dives): G1 −103.20 m² (25,809.44 vs 25,912.64; MAE 117.95 vs 118.51 m), G2 7/7 folds and +43.93 m on 7 cue dives (−10.44 m on 56 others), G3 +1,438.03 m², G4 2 of 3. Every gate has the same pass or fail as before.
 
@@ -137,6 +145,10 @@ Added after [@siriusfreak](https://github.com/siriusfreak)'s recount. **Explorat
 - The clock is uncertain. `TagOnTime` puts 090a 2,150 s after 090b, but the duplicate codas give 1,449.71 s ([above](#post-hoc-the-paired-target-blocked-dive)), a difference of about 700 s. Hours here may be off by minutes.
 
 So the result **cannot be separated from afternoon versus evening diving**. This does not show that time of day explains it.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired this no longer follows. There are 11 cue dives, from 11.80 to 22.10 h. The 56 other dives in these hours lie 9.1 m above their forecast depth, not 49 m below it, while the cue dives go 45.5 m deeper (with the joined codas cut apart too 9.2 and 45.7 m). So the afternoon does not explain the cue dives here. The answer stays "inconclusive", because the forecast does not get better.
+
+*Added 28 December 2026 by @sergey-nechaev ([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):* the clock is no longer uncertain. `TagOnTime` is [an hour early for seven tags](../../experiments/hour-early/README.md), 090b among them. With the hour added it puts 090a 1,450 s before 090b, as the duplicate codas do. The cue dives keep their hours. Non-cue dives lie +45.79 m above the baseline in their window (n = 29) and −155.84 m below it from 18 to 6 h (n = 16). With night from 17.5 h the cue-dive residual is +5.15 m and the word `inconclusive`. From 18 h it is −0.49 m and `refuted`, and with sw061b's dive at 18.48 h coded as day +3.64 m and `inconclusive`. So the reviewer was right that the 18:00 cutoff hinges on that dive. The later cutoffs, the frozen verdict and the sentence above stay.
 
 ## Post hoc: recovered coda ends
 

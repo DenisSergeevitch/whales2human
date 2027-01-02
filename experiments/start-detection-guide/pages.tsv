@@ -1,0 +1,17 @@
+pr	page	anchors
+296	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/phasehunter-coda-benchmark.md	29 0.7823 0.9641;34 0.809;68 141/168 173/231;73 81.25%
+1647	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/missing-codas.md	9 13% 2%;11 67%
+2640	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/failed/hidden-opening-pairs.md	6 65/99 77/124;7 61 67;43 99 61 65;44 124 67 77;73 24 20;74 10 25;75 0 2
+1564	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/blind-audio-w01.md	71 382 765;74 62
+1602	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/warning-deadlines.md	3 two ten;5 three-second
+2698	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/ending-sound.md	5 16;8 2;10 16
+2584	https://github.com/eugeneasib/whales2human/blob/8ebd91e12e233ee5f19e1a0a4e7ffdd54f5b4793/theories/current/blind-clip-edges.md	33 44/44 87/90;35 250
+2586	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/masked-middle-peak.md	5 18 2/18 0/17;26 offset
+2587	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/coincident-stereo.md	5 91
+2589	https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/one-pulse-photo.md	5 34.90%
+2762	https://github.com/ponikarovskii/whales2human/blob/9a224fa134aab37dd9d3e5de34f42d7fa4485183/experiments/watkins-masters/README.md	3 17 7 45
+2823	https://github.com/maxim-k/whales2human/blob/263a5afa1783f2bb9df65415340f29da1ada5aed/experiments/watkins-starts/README.md	5 12 60;19 75% 0.3;23 83031 36 17 14;27 84015 60 28;29 81019 73 23
+2846	https://github.com/hey-dmitri/whales2human/blob/6feefcb7f694434dbe075782cc7d5b4b235238d5/theories/failed/watkins-track-crosscheck.md	18 84015 55/78
+2879	https://github.com/eugeneasib/whales2human/blob/a1ad582f48d3db931902a287b001c38e906d0e36/theories/failed/watkins-missed-starts.md	11 34 16 23;19 1/7 22/66
+2880	https://github.com/eugeneasib/whales2human/blob/06fb39ef60c7e79efbee7bcd063dedbd32f58754/theories/failed/watkins-paired-starts.md	20 39/60;22 39/60
+2881	https://github.com/eugeneasib/whales2human/blob/cbbbaa0901489c9dc7fb8fb64494d24e84b209c9/theories/current/watkins-clock-check.md	21 1.9601 1.96482

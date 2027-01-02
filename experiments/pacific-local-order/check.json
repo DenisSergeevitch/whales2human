@@ -1,0 +1,12 @@
+{
+  "A_days": 58,
+  "A_max_daily_error": 0.0,
+  "A_steps": 7401,
+  "B_alpha_agreement": true,
+  "B_cases": 5409,
+  "B_days": 51,
+  "B_max_daily_log_loss_error": 1.7763568394002505e-15,
+  "session_lists_equal": true,
+  "sessions": 247,
+  "target_mutation_test": true
+}

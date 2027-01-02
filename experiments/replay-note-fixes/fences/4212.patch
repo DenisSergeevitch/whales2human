@@ -1,0 +1,13 @@
+--- a/experiments/README.md
++++ b/experiments/README.md
+@@ -66853,4 +66853,7 @@
+ rises with the click run still continuing. Keep `$D` private.
++
+ ### T-4212 · Depth-matched, buzz-free (>0.50 s) last vs. first click-bout pace in S429C (NOT_SUPPORTED)
+ [Result](../theories/failed/s429c-depth-matched-first-vs-last-bout-gt05.md) · [plan](s429c-depth-matched-first-vs-last-bout-gt05/plan.md) · [scorer](s429c-depth-matched-first-vs-last-bout-gt05/score.py) · [stdlib verifier](s429c-depth-matched-first-vs-last-bout-gt05/check.py). Reuses pinned `S429C` (`clall.txt`, `ListOfTagsUsed.txt`, SHA-256 verified) outside the repository; no separate license identified; local analysis only.
++
++```bash
+ python3 -I experiments/s429c-depth-matched-first-vs-last-bout-gt05/score.py --self-test
+@@ -66858 +66861,2 @@
+ python3 -I experiments/s429c-depth-matched-first-vs-last-bout-gt05/check.py --data-dir "$D" --score-json "$D/t4212.json"
++```

@@ -1,0 +1,6 @@
+null-space fits and two-answer checks 42
+true second eigenvalue 81/28000
+true second eigenvalue -81/28000
+transported arms differing (reviewer, middle, answer) [(1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)]
+all 48 joint cells agree after changing B on planted events
+assuming transport returns the opposite sign

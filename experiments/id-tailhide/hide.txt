@@ -1,0 +1,51 @@
+tag cameras full best next filtered removed best next
+sw14_106a 2 agrees 3 2 0 0 2 1
+sw14_106b 2 open 2 1 0 0 1 1
+sw14_114a 2 open 1 1 0 0 1 1
+sw14_114b 2 open 1 1 0 0 1 1
+sw14_119a 2 open 1 1 0 0 1 1
+sw14_119b 2 open 3 3 1 1 3 1
+sw15_061a 2 no_proxy
+sw15_061b 2 agrees 4 2 0 0 2 2
+sw15_061c 2 no_proxy
+sw15_078a 2 agrees 3 1 0 0 1 1
+sw15_078b 2 agrees 5 2 0 0 2 2
+sw15_078c 2 open 1 1 0 0 1 1
+sw15_085a 2 agrees 3 2 0 0 2 2
+sw15_090a 2 agrees 3 1 0 0 1 1
+sw15_090b 2 agrees 3 2 0 0 2 1
+sw15_090c 2 no_proxy
+sw15_091a 2 agrees 4 1 0 0 1 1
+sw15_091b 2 open 1 1 0 0 1 1
+sw15_097a 2 agrees 5 1 0 0 1 1
+sw15_100a 2 agrees 3 1 0 0 1 1
+sw15_100b 2 agrees 6 1 0 0 1 1
+sw16_133a 2 agrees 4 1 0 0 1 1
+sw16_133b 2 no_proxy
+sw16_134a 2 open 2 1 0 0 1 1
+dates 12 counts [('agrees', 12), ('decision_changed_by_refit', 0), ('issued_after_open', 1), ('no_proxy', 4), ('open', 8)]
+sw14_106a 1 agrees 3 2 0 0 2 1
+sw14_106b 1 open 2 1 0 0 1 1
+sw14_114a 1 open 1 1 0 0 1 1
+sw14_114b 1 open 1 1 0 0 1 1
+sw14_119a 1 open 1 1 0 0 1 1
+sw14_119b 1 open 3 3 1 1 3 1
+sw15_061a 1 no_proxy
+sw15_061b 1 open 2 1 0 0 1 1
+sw15_061c 1 no_proxy
+sw15_078a 1 agrees 3 1 0 0 1 1
+sw15_078b 1 open 2 1 0 0 2 1
+sw15_078c 1 open 1 1 0 0 1 1
+sw15_085a 1 open 2 2 0 0 2 2
+sw15_090a 1 agrees 3 1 0 0 1 1
+sw15_090b 1 agrees 3 2 0 0 2 1
+sw15_090c 1 no_proxy
+sw15_091a 1 agrees 4 1 0 0 1 1
+sw15_091b 1 open 1 1 0 0 1 1
+sw15_097a 1 agrees 5 1 0 0 1 1
+sw15_100a 1 agrees 3 1 0 0 1 1
+sw15_100b 1 agrees 6 1 0 0 1 1
+sw16_133a 1 agrees 4 1 0 0 1 1
+sw16_133b 1 no_proxy
+sw16_134a 1 open 2 1 0 0 1 1
+dates 12 counts [('agrees', 9), ('decision_changed_by_refit', 0), ('issued_after_open', 1), ('no_proxy', 4), ('open', 11)]

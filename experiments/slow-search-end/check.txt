@@ -1,0 +1,6 @@
+54 17 12
+cue buzz within 1 s / ends 4 / 17
+control buzz within 1 s / ends 6 / 12
+199-cue buzz within 1 s / ends 1 / 6
+199-control buzz within 1 s / ends 1 / 1
+verified every primary case and control

@@ -1,0 +1,44 @@
+SIDEWAYS SPEED
+  another whale tells, whole weeks drawn        +1.8% (-1.9 to +7.3), 3353 forecasts, 24 days
+  another whale adds, whole weeks drawn         +1.4% (-0.7 to +4.3), 3353 forecasts, 24 days
+  tells, without bleAMAR50820180910             +2.0% (-2.5 to +7.3), 2340 forecasts, 35 days
+  adds, without bleAMAR50820180910              +1.7% (-1.1 to +4.5), 2340 forecasts, 35 days
+  a whale of the hour adds to its own           +1.0% (-0.8 to +2.2), 3284 forecasts, 33 days
+    another whale adds, same forecasts          +1.7% (-1.1 to +4.6), 3284 forecasts, 33 days
+  best line for these seasons, another whale    +2.4% (-0.1 to +5.5), 3353 forecasts, 36 days
+  best line for these seasons, both            +13.1% (+7.0 to +19.3), 3353 forecasts, 36 days
+  coefficients of these seasons: {'another whale': [0.209], 'its own': [0.343], "its own and another's": [0.329, 0.152], 'a whale of the hour': [0.318]}
+  typical error: 0.971 naming the usual, 0.963 from another whale, 0.918 from its own past
+DEPTH
+  another whale tells, whole weeks drawn       +21.3% (+8.4 to +36.5), 3439 forecasts, 20 days
+  another whale adds, whole weeks drawn         +1.4% (+0.4 to +2.4), 3439 forecasts, 20 days
+  tells, without bleAMAR50820180910            +22.4% (+5.4 to +37.4), 2332 forecasts, 29 days
+  adds, without bleAMAR50820180910              +1.2% (+0.3 to +2.3), 2332 forecasts, 29 days
+  a whale of the hour adds to its own           +0.3% (-0.1 to +0.8), 3368 forecasts, 26 days
+    another whale adds, same forecasts          +1.5% (+0.5 to +2.6), 3368 forecasts, 26 days
+  best line for these seasons, another whale   +21.5% (+9.3 to +34.0), 3439 forecasts, 30 days
+  best line for these seasons, both            +86.7% (+80.9 to +90.0), 3439 forecasts, 30 days
+  coefficients of these seasons: {'another whale': [0.438], 'its own': [0.879], "its own and another's": [0.831, 0.128], 'a whale of the hour': [0.292]}
+  typical error: 201.902 naming the usual, 179.140 from another whale, 77.874 from its own past
+SPEED UP OR DOWN
+  another whale tells, whole weeks drawn        -1.6% (-6.5 to +1.9), 3451 forecasts, 21 days
+  another whale adds, whole weeks drawn         -0.2% (-0.8 to +0.1), 3451 forecasts, 21 days
+  tells, without bleAMAR50820180910             -1.8% (-6.5 to +1.9), 2344 forecasts, 31 days
+  adds, without bleAMAR50820180910              -0.3% (-0.7 to +0.1), 2344 forecasts, 31 days
+  a whale of the hour adds to its own           -0.6% (-3.4 to +1.7), 3387 forecasts, 28 days
+    another whale adds, same forecasts          -0.3% (-0.6 to +0.0), 3387 forecasts, 28 days
+  best line for these seasons, another whale    +0.1% (-0.7 to +0.8), 3451 forecasts, 32 days
+  best line for these seasons, both            +24.0% (+11.8 to +34.6), 3451 forecasts, 32 days
+  coefficients of these seasons: {'another whale': [0.029], 'its own': [0.436], "its own and another's": [0.448, -0.057], 'a whale of the hour': [0.164]}
+  typical error: 0.586 naming the usual, 0.591 from another whale, 0.513 from its own past
+CLICK PACE
+  another whale tells, whole weeks drawn        +0.5% (-3.3 to +4.6), 20739 forecasts, 117 days
+  another whale adds, whole weeks drawn         -0.4% (-1.5 to +0.8), 20739 forecasts, 117 days
+  tells, without aeon4-jobAMAR92920230722       -0.4% (-4.0 to +3.2), 20436 forecasts, 238 days
+  adds, without aeon4-jobAMAR92920230722        -0.6% (-1.7 to +0.5), 20436 forecasts, 238 days
+  a whale of the hour adds to its own           +0.3% (-1.1 to +1.7), 19438 forecasts, 195 days
+    another whale adds, same forecasts          -0.4% (-1.5 to +0.7), 19438 forecasts, 195 days
+  best line for these seasons, another whale    +1.5% (-0.7 to +3.5), 20739 forecasts, 239 days
+  best line for these seasons, both            +37.0% (+29.8 to +43.3), 20739 forecasts, 239 days
+  coefficients of these seasons: {'another whale': [0.117], 'its own': [0.59], "its own and another's": [0.585, 0.037], 'a whale of the hour': [0.198]}
+  typical error: 0.233 naming the usual, 0.232 from another whale, 0.185 from its own past

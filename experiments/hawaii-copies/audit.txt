@@ -1,0 +1,7 @@
+1705_20171028 261 0 0 0 8
+1706_20170716 164 0 0 0 10
+1706_20170731 1 0 0 0 0
+1706_20170801 13 0 0 0 0
+1706_20170918 185 0 0 0 10
+toy 240 187 139 192 193
+Both exact solvers agree on moving and fixed training fits and three ceilings 864

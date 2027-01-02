@@ -1,0 +1,61 @@
+
+Primary 223 links
+kind trials unmatched ambiguous core outside ahead behind neutral left right
+original 3900 514 529 2138 188 288 243 0 222 309
+later 3900 2864 115 160 622 75 64 0 70 69
+earlier 3900 2859 142 138 619 81 61 0 78 64
+plus 322 200 10 5 95 8 4 0 8 4
+minus 444 283 19 10 114 12 6 0 17 1
+links / dates with ring support 150 11
+perpendicular +0.002065 +0.003285 +0.002366 +0.009175 +0.006789 gain -0.007110
+along drift -0.022853 -0.009300 +0.002817 -0.001220 +0.000546 gain -0.025669
+equal links before date weighting +0.007647 -0.001257 +0.006896 +0.002868 -0.001884
+20191028 links, trials, ahead, behind 8 179 23 7 daily scores +0.090083 -0.007738 -0.000017 +0.000000 +0.025000 gain without -0.037246
+20191029 links, trials, ahead, behind 6 49 2 4 daily scores -0.172161 -0.027778 +0.018315 +0.000000 +0.000000 gain without -0.009188
+20191030 links, trials, ahead, behind 40 837 58 48 daily scores +0.013461 +0.013540 +0.009144 +0.025000 -0.013889 gain without -0.028668
+20191031 links, trials, ahead, behind 26 469 30 19 daily scores +0.028010 +0.001446 +0.009970 +0.012821 +0.000000 gain without -0.030040
+20191101 links, trials, ahead, behind 18 267 21 14 daily scores +0.023346 +0.001191 -0.003142 +0.000000 +0.000000 gain without -0.030885
+20191102 links, trials, ahead, behind 63 1047 88 58 daily scores +0.036887 +0.009129 +0.011502 +0.004952 +0.001203 gain without -0.030774
+20191104 links, trials, ahead, behind 10 198 24 4 daily scores +0.049128 +0.004651 +0.004651 -0.014286 +0.000000 gain without -0.032684
+20191105 links, trials, ahead, behind 24 415 24 46 daily scores -0.036874 -0.012435 +0.007285 +0.005710 -0.002604 gain without -0.023820
+20191106 links, trials, ahead, behind 21 326 13 26 daily scores -0.044258 -0.039308 -0.001728 -0.047619 -0.003704 gain without -0.024132
+20191110 links, trials, ahead, behind 2 28 0 7 daily scores -0.175000 -0.025000 -0.025000 +0.000000 +0.000000 gain without -0.013236
+20191111 links, trials, ahead, behind 5 85 5 10 daily scores -0.064000 -0.020000 +0.000000 +0.000000 +0.000000 gain without -0.021836
+drop date range -0.037246 -0.009188
+drop pair range 106 -0.039308 -0.011600
+date resampling range -0.078253 +0.017174
+decision failed
+
+First minute per file pair 130 links
+kind trials unmatched ambiguous core outside ahead behind neutral left right
+original 2249 306 281 1254 102 162 144 0 110 196
+later 2249 1703 65 90 317 39 35 0 39 35
+earlier 2249 1703 75 69 325 44 33 0 39 38
+plus 171 98 6 2 61 3 1 0 3 1
+minus 233 159 8 5 47 11 3 0 13 1
+links / dates with ring support 88 11
+perpendicular -0.012790 +0.004072 -0.000746 +0.011926 +0.003982 gain -0.024715
+along drift -0.029909 -0.007494 +0.001907 -0.000612 +0.001782 gain -0.031816
+
+Excluding waveform pairs 140 links
+kind trials unmatched ambiguous core outside ahead behind neutral left right
+original 2605 327 340 1492 120 154 172 0 143 183
+later 2605 1906 66 122 421 49 41 0 44 46
+earlier 2605 1930 92 104 402 48 29 0 40 37
+plus 222 133 7 3 75 2 2 0 4 0
+minus 286 187 10 5 69 11 4 0 14 1
+links / dates with ring support 105 11
+perpendicular +0.012504 -0.001198 -0.001462 +0.006344 +0.005842 gain +0.006160
+along drift -0.041433 -0.007409 +0.005058 +0.002196 -0.002067 gain -0.046491
+
+Including echoes 166 links
+kind trials unmatched ambiguous core outside ahead behind neutral left right
+original 2702 382 454 1350 159 190 167 0 129 228
+later 2702 1857 117 84 516 75 53 0 66 62
+earlier 2702 1825 148 97 535 52 45 0 52 45
+plus 292 144 18 7 111 7 5 0 9 3
+minus 333 200 20 5 100 5 3 0 6 2
+links / dates with ring support 111 10
+perpendicular -0.001687 +0.004878 +0.002118 +0.008276 +0.004487 gain -0.009963
+along drift -0.009094 -0.000441 +0.006796 +0.005086 +0.003919 gain -0.015890
+crowded links / alternatives / dates 89 98 7 own / substitute +0.020167 +0.004810

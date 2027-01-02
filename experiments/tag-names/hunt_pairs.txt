@@ -1,0 +1,11 @@
+sw15_061a: 4 hunts with the end seen, 1 without
+sw15_061b: 6 hunts with the end seen, 1 without
+sw15_061c: 6 hunts with the end seen, 0 without
+sw15_090a: 7 hunts with the end seen, 0 without
+sw15_090b: 6 hunts with the end seen, 0 without
+sw15_090c: 5 hunts with the end seen, 0 without
+sw15_061a and sw15_061b: pairs of hunts begun under 3 min apart 0, 3 to 15 min 0, 15 to 60 min 5
+sw15_061a and sw15_061c: pairs of hunts begun under 3 min apart 0, 3 to 15 min 0, 15 to 60 min 3
+sw15_090a and sw15_090c: pairs of hunts begun under 3 min apart 0, 3 to 15 min 3, 15 to 60 min 6
+sw15_090b and sw15_090c: pairs of hunts begun under 3 min apart 0, 3 to 15 min 1, 15 to 60 min 7
+new pairs of hunts begun 3 to 15 min apart: 4

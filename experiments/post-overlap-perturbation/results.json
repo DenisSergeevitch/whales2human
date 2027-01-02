@@ -1,0 +1,3974 @@
+{
+  "experiment": "post-overlap-perturbation",
+  "inputs_sha256": {
+    "S19A": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "dialogues": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+    "DominicaCodas": "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45"
+  },
+  "coda_pairs_excluded_lines": 454,
+  "coda_pairs_excluded_coda_nums": 454,
+  "parameters": {
+    "max_gap_s": 10.0,
+    "boot_reps": 2000,
+    "perm_reps": 2000,
+    "boot_seed": 20261228,
+    "perm_seed": 20261229,
+    "alpha_bonferroni": 0.016666666666666666,
+    "date_normalization": "canonical_dd_mm_yyyy_hebrew_to_numeric",
+    "sw106a_attachment_cutoff_s": 30625.0
+  },
+  "null_calibration": {
+    "turned": {
+      "any_estimand_false_alarms": 1,
+      "summary": {
+        "P1_Delta_tempo": {
+          "false_alarms": 0,
+          "n_worlds": 20,
+          "calibration_pass": true,
+          "median": 0.0016175018988577121,
+          "min": -0.013771257790345643,
+          "max": 0.018200758090610038,
+          "abs_max": 0.018200758090610038
+        },
+        "P2_Delta_abs_tempo": {
+          "false_alarms": 1,
+          "n_worlds": 20,
+          "calibration_pass": true,
+          "median": 0.0077922581781107135,
+          "min": -0.005903874292040944,
+          "max": 0.031174677718773053,
+          "abs_max": 0.031174677718773053
+        },
+        "P3_Delta_switch": {
+          "false_alarms": 0,
+          "n_worlds": 20,
+          "calibration_pass": true,
+          "median": -0.006861219381123128,
+          "min": -0.022517191931096508,
+          "max": 0.037668011153247846,
+          "abs_max": 0.037668011153247846
+        }
+      },
+      "worlds": [
+        {
+          "world": "turned01",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 328,
+          "informative_strata": 42,
+          "estimates": {
+            "P1_Delta_tempo": -0.005128358902351783,
+            "P2_Delta_abs_tempo": -0.005903874292040944,
+            "P3_Delta_switch": -0.016465507713083836
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.01997962955149362,
+              0.02832868816656057
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.022421899495922194,
+              0.006498295218722678
+            ],
+            "P3_Delta_switch": [
+              -0.036766267904066716,
+              0.04694384801088358
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.6346826586706646,
+            "P2_Delta_abs_tempo": 0.55872063968016,
+            "P3_Delta_switch": 0.4617691154422789
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned02",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 313,
+          "informative_strata": 47,
+          "estimates": {
+            "P1_Delta_tempo": 0.00046849600251651797,
+            "P2_Delta_abs_tempo": 0.01240045406252004,
+            "P3_Delta_switch": 0.037668011153247846
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0196458409191673,
+              0.031542354513667444
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.007375170674238331,
+              0.03078222416449916
+            ],
+            "P3_Delta_switch": [
+              0.0008352678204180746,
+              0.060238891573687996
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.9665167416291854,
+            "P2_Delta_abs_tempo": 0.2368815592203898,
+            "P3_Delta_switch": 0.10944527736131934
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned03",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 325,
+          "informative_strata": 51,
+          "estimates": {
+            "P1_Delta_tempo": 0.010875275898275109,
+            "P2_Delta_abs_tempo": -0.0011407035623361545,
+            "P3_Delta_switch": -0.012175300344902561
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0070925730213959245,
+              0.03238682786479048
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.017301113740875125,
+              0.026062565502177067
+            ],
+            "P3_Delta_switch": [
+              -0.043939294575187374,
+              0.018541261483376086
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.3378310844577711,
+            "P2_Delta_abs_tempo": 0.9070464767616192,
+            "P3_Delta_switch": 0.6211894052973513
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned04",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 318,
+          "informative_strata": 46,
+          "estimates": {
+            "P1_Delta_tempo": -0.004992090130383093,
+            "P2_Delta_abs_tempo": 0.00019786764341893744,
+            "P3_Delta_switch": 0.026796023606020583
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.016027743017781253,
+              0.028005490034099724
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.011344130493614117,
+              0.028840124563540424
+            ],
+            "P3_Delta_switch": [
+              0.0014180409976780007,
+              0.06884136285884704
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.6426786606696652,
+            "P2_Delta_abs_tempo": 0.9860069965017492,
+            "P3_Delta_switch": 0.21389305347326337
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned05",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 328,
+          "informative_strata": 43,
+          "estimates": {
+            "P1_Delta_tempo": -0.01294575881634033,
+            "P2_Delta_abs_tempo": 0.0012802552978433373,
+            "P3_Delta_switch": -0.021349302617958844
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.029169189492840475,
+              0.02178825719594882
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.011744766202460162,
+              0.029523039264365235
+            ],
+            "P3_Delta_switch": [
+              -0.05688178003953638,
+              -0.003011661625397421
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.3173413293353323,
+            "P2_Delta_abs_tempo": 0.912543728135932,
+            "P3_Delta_switch": 0.32233883058470764
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned06",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 311,
+          "informative_strata": 43,
+          "estimates": {
+            "P1_Delta_tempo": 0.015033437310544314,
+            "P2_Delta_abs_tempo": 0.01840485050050922,
+            "P3_Delta_switch": 0.02100790166519683
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.015210253933941957,
+              0.06923455046581756
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.011374312392964143,
+              0.0512121485131206
+            ],
+            "P3_Delta_switch": [
+              -0.04946582899585529,
+              0.0440871107762063
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.19590204897551225,
+            "P2_Delta_abs_tempo": 0.07296351824087956,
+            "P3_Delta_switch": 0.37631184407796103
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned07",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 322,
+          "informative_strata": 42,
+          "estimates": {
+            "P1_Delta_tempo": 0.0043495720254081716,
+            "P2_Delta_abs_tempo": -0.004174208744242669,
+            "P3_Delta_switch": -0.019042641305715775
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.01873308087334888,
+              0.015327822903840884
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.019253115891008667,
+              0.007538250399425948
+            ],
+            "P3_Delta_switch": [
+              -0.05447315446011967,
+              0.045959406824282005
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.6916541729135433,
+            "P2_Delta_abs_tempo": 0.6756621689155422,
+            "P3_Delta_switch": 0.35582208895552225
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned08",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 338,
+          "informative_strata": 43,
+          "estimates": {
+            "P1_Delta_tempo": 0.0022585576647763763,
+            "P2_Delta_abs_tempo": 0.0021282621286187672,
+            "P3_Delta_switch": 0.002904910730542674
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.01728943338934739,
+              0.022175275876985107
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.01414913494765013,
+              0.020013739959918477
+            ],
+            "P3_Delta_switch": [
+              -0.04099838634482372,
+              0.035257662472481625
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.8555722138930535,
+            "P2_Delta_abs_tempo": 0.8415792103948025,
+            "P3_Delta_switch": 0.8960519740129935
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned09",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 316,
+          "informative_strata": 43,
+          "estimates": {
+            "P1_Delta_tempo": -0.008634889138042163,
+            "P2_Delta_abs_tempo": 0.012222707756217848,
+            "P3_Delta_switch": -0.008328355749655566
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.023177796482775306,
+              0.02190068183780609
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.011976567726710876,
+              0.034131350242120335
+            ],
+            "P3_Delta_switch": [
+              -0.044034124091668535,
+              0.04573550493159672
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.45377311344327836,
+            "P2_Delta_abs_tempo": 0.24687656171914044,
+            "P3_Delta_switch": 0.6951524237881059
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned10",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 314,
+          "informative_strata": 46,
+          "estimates": {
+            "P1_Delta_tempo": 0.009279898630124453,
+            "P2_Delta_abs_tempo": 0.01493729330558969,
+            "P3_Delta_switch": -0.006644253117311449
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.014342311911402145,
+              0.030536536164505596
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.010607832809000795,
+              0.029237166921354186
+            ],
+            "P3_Delta_switch": [
+              -0.046429056613332395,
+              0.04972887893381597
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.3658170914542729,
+            "P2_Delta_abs_tempo": 0.10594702648675662,
+            "P3_Delta_switch": 0.8070964517741129
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned11",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 312,
+          "informative_strata": 50,
+          "estimates": {
+            "P1_Delta_tempo": 0.008402331289010268,
+            "P2_Delta_abs_tempo": 0.020635183470377367,
+            "P3_Delta_switch": -0.007078185644934808
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.013644763812625227,
+              0.03906705218088894
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.016025636789950837,
+              0.0392641324891605
+            ],
+            "P3_Delta_switch": [
+              -0.06300040749679302,
+              0.05747309458784903
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.45577211394302847,
+            "P2_Delta_abs_tempo": 0.044977511244377814,
+            "P3_Delta_switch": 0.7986006996501749
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned12",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 309,
+          "informative_strata": 42,
+          "estimates": {
+            "P1_Delta_tempo": -0.0028811274932533373,
+            "P2_Delta_abs_tempo": 0.010902275751382872,
+            "P3_Delta_switch": -0.00025813398543124243
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.023083857182862984,
+              0.013722983231135022
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.00824443265549517,
+              0.035637945359070985
+            ],
+            "P3_Delta_switch": [
+              -0.03303509189355573,
+              0.05182729237894283
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.791104447776112,
+            "P2_Delta_abs_tempo": 0.28285857071464265,
+            "P3_Delta_switch": 1.0
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned13",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 304,
+          "informative_strata": 45,
+          "estimates": {
+            "P1_Delta_tempo": 0.012558272811968705,
+            "P2_Delta_abs_tempo": 0.031174677718773053,
+            "P3_Delta_switch": 0.02201918969631299
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.005388187361003258,
+              0.048936759313544784
+            ],
+            "P2_Delta_abs_tempo": [
+              0.0022784046252577812,
+              0.0521088463740465
+            ],
+            "P3_Delta_switch": [
+              -0.02878430182683872,
+              0.06648122669338612
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.296351824087956,
+            "P2_Delta_abs_tempo": 0.004497751124437781,
+            "P3_Delta_switch": 0.35782108945527236
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": true,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned14",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 323,
+          "informative_strata": 44,
+          "estimates": {
+            "P1_Delta_tempo": -0.006143478529138185,
+            "P2_Delta_abs_tempo": 0.012812438955480596,
+            "P3_Delta_switch": -0.01589043978299268
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.033122583790556395,
+              0.03424640117237034
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.014049764162132333,
+              0.034757857234355864
+            ],
+            "P3_Delta_switch": [
+              -0.05388859276530502,
+              0.05113546300305057
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.5967016491754122,
+            "P2_Delta_abs_tempo": 0.19940029985007496,
+            "P3_Delta_switch": 0.4702648675662169
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned15",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 323,
+          "informative_strata": 47,
+          "estimates": {
+            "P1_Delta_tempo": 0.0026162388058657985,
+            "P2_Delta_abs_tempo": -0.003805373235637522,
+            "P3_Delta_switch": -0.022517191931096508
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.029772076362481886,
+              0.01695445746424461
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.02589590001614775,
+              0.009823783556931339
+            ],
+            "P3_Delta_switch": [
+              -0.047500752211145525,
+              0.03760558003265555
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.8065967016491754,
+            "P2_Delta_abs_tempo": 0.6861569215392304,
+            "P3_Delta_switch": 0.29985007496251875
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned16",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 308,
+          "informative_strata": 49,
+          "estimates": {
+            "P1_Delta_tempo": 0.010393341700232258,
+            "P2_Delta_abs_tempo": 0.023365014186896214,
+            "P3_Delta_switch": 0.013921150455651116
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.00047789187554401504,
+              0.02882902293065216
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.006245047033696855,
+              0.04437041716398962
+            ],
+            "P3_Delta_switch": [
+              -0.028493738275386482,
+              0.040058279255696674
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.32083958020989506,
+            "P2_Delta_abs_tempo": 0.01249375312343828,
+            "P3_Delta_switch": 0.5497251374312844
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned17",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 307,
+          "informative_strata": 45,
+          "estimates": {
+            "P1_Delta_tempo": -0.0019248292210325938,
+            "P2_Delta_abs_tempo": 0.0018414889798768362,
+            "P3_Delta_switch": -0.007244398704061119
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.017609223001736635,
+              0.026377848887066114
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.015470367744330785,
+              0.013058251241729043
+            ],
+            "P3_Delta_switch": [
+              -0.04733793249398764,
+              0.042416026971337804
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.8545727136431784,
+            "P2_Delta_abs_tempo": 0.8510744627686156,
+            "P3_Delta_switch": 0.8030984507746127
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned18",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 317,
+          "informative_strata": 47,
+          "estimates": {
+            "P1_Delta_tempo": 0.0009764461329390479,
+            "P2_Delta_abs_tempo": 0.004682240604838555,
+            "P3_Delta_switch": -0.0028829401546351403
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.01455677169573554,
+              0.03366341027429157
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.023689985637905725,
+              0.02422188626764029
+            ],
+            "P3_Delta_switch": [
+              -0.04109824068301174,
+              0.04308207779521883
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.9330334832583708,
+            "P2_Delta_abs_tempo": 0.6466766616691654,
+            "P3_Delta_switch": 0.9020489755122438
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned19",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 329,
+          "informative_strata": 49,
+          "estimates": {
+            "P1_Delta_tempo": 0.018200758090610038,
+            "P2_Delta_abs_tempo": 0.012736104025695593,
+            "P3_Delta_switch": 0.011012787939746468
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0032060110115266368,
+              0.040532135919117404
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.001984029716335065,
+              0.03516606156838615
+            ],
+            "P3_Delta_switch": [
+              -0.028933314577672717,
+              0.06570312102730012
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.1519240379810095,
+            "P2_Delta_abs_tempo": 0.271864067966017,
+            "P3_Delta_switch": 0.6281859070464768
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "turned20",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 308,
+          "informative_strata": 41,
+          "estimates": {
+            "P1_Delta_tempo": -0.013771257790345643,
+            "P2_Delta_abs_tempo": 0.003287610040931252,
+            "P3_Delta_switch": -0.00847281864749768
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.03254609962546992,
+              0.018257582931763466
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.013952215879576815,
+              0.028575408126319323
+            ],
+            "P3_Delta_switch": [
+              -0.09190046978968848,
+              0.025582364357531025
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.24237881059470265,
+            "P2_Delta_abs_tempo": 0.7566216891554223,
+            "P3_Delta_switch": 0.6951524237881059
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        }
+      ]
+    },
+    "family": {
+      "any_estimand_false_alarms": 0,
+      "summary": {
+        "P1_Delta_tempo": {
+          "false_alarms": 0,
+          "n_worlds": 20,
+          "calibration_pass": true,
+          "median": 0.006086095431108825,
+          "min": -0.01341946891917763,
+          "max": 0.017724297655244435,
+          "abs_max": 0.017724297655244435
+        },
+        "P2_Delta_abs_tempo": {
+          "false_alarms": 0,
+          "n_worlds": 20,
+          "calibration_pass": true,
+          "median": 0.005101905589601338,
+          "min": -0.012079785536034877,
+          "max": 0.02205391332086239,
+          "abs_max": 0.02205391332086239
+        },
+        "P3_Delta_switch": {
+          "false_alarms": 0,
+          "n_worlds": 20,
+          "calibration_pass": true,
+          "median": 0.006253551473591079,
+          "min": -0.040251933054708235,
+          "max": 0.03797602391911815,
+          "abs_max": 0.040251933054708235
+        }
+      },
+      "worlds": [
+        {
+          "world": "family01",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 305,
+          "informative_strata": 39,
+          "estimates": {
+            "P1_Delta_tempo": 0.006804864009036001,
+            "P2_Delta_abs_tempo": 0.02205391332086239,
+            "P3_Delta_switch": 0.03460659770695378
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.005805095411484255,
+              0.01918337808670161
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.0005311569314946619,
+              0.03821513207574202
+            ],
+            "P3_Delta_switch": [
+              -0.0175393591857396,
+              0.07257222581053616
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.5352323838080959,
+            "P2_Delta_abs_tempo": 0.017991004497751123,
+            "P3_Delta_switch": 0.12543728135932034
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family02",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 335,
+          "informative_strata": 41,
+          "estimates": {
+            "P1_Delta_tempo": 0.0107742330296237,
+            "P2_Delta_abs_tempo": 0.006433186945660014,
+            "P3_Delta_switch": 0.0035708084411003407
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.025543544870876574,
+              0.024424958671914767
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.023258501225847914,
+              0.03533602828378922
+            ],
+            "P3_Delta_switch": [
+              -0.04339814487381823,
+              0.04648621413742676
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.37031484257871067,
+            "P2_Delta_abs_tempo": 0.5702148925537232,
+            "P3_Delta_switch": 0.9140429785107447
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family03",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 307,
+          "informative_strata": 52,
+          "estimates": {
+            "P1_Delta_tempo": 0.00536732685318165,
+            "P2_Delta_abs_tempo": -0.0031229935404681985,
+            "P3_Delta_switch": 0.03797602391911815
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.009063652460175063,
+              0.017658915642295457
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.0208354382989679,
+              0.012446632017530133
+            ],
+            "P3_Delta_switch": [
+              0.004709498503991061,
+              0.09898302306285145
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.6156921539230384,
+            "P2_Delta_abs_tempo": 0.7551224387806097,
+            "P3_Delta_switch": 0.08695652173913043
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family04",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 327,
+          "informative_strata": 51,
+          "estimates": {
+            "P1_Delta_tempo": -0.00541107327825785,
+            "P2_Delta_abs_tempo": 0.0033306228378261688,
+            "P3_Delta_switch": -0.004986326541407564
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0176463816357495,
+              0.016848464804671778
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.020315277508155247,
+              0.01973197656953437
+            ],
+            "P3_Delta_switch": [
+              -0.04598316354580095,
+              0.030535886417446312
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.6291854072963519,
+            "P2_Delta_abs_tempo": 0.7186406796601699,
+            "P3_Delta_switch": 0.9025487256371814
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family05",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 294,
+          "informative_strata": 44,
+          "estimates": {
+            "P1_Delta_tempo": -0.01341946891917763,
+            "P2_Delta_abs_tempo": 0.012314808824610095,
+            "P3_Delta_switch": -0.010530076156498902
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.038555573260040575,
+              0.031220538496149263
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.009764052748885713,
+              0.024239508430910314
+            ],
+            "P3_Delta_switch": [
+              -0.04463320428055247,
+              0.022209291819221974
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.22638680659670166,
+            "P2_Delta_abs_tempo": 0.20889555222388806,
+            "P3_Delta_switch": 0.6861569215392304
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family06",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 313,
+          "informative_strata": 41,
+          "estimates": {
+            "P1_Delta_tempo": 0.009702026107424362,
+            "P2_Delta_abs_tempo": -0.004799943198048783,
+            "P3_Delta_switch": -0.014690885251318307
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0076493169857720705,
+              0.025504785908222923
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.013491924606497773,
+              0.012477054849473566
+            ],
+            "P3_Delta_switch": [
+              -0.0512019641341677,
+              0.0017088239313660207
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.36881559220389803,
+            "P2_Delta_abs_tempo": 0.6166916541729135,
+            "P3_Delta_switch": 0.5152423788105946
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family07",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 321,
+          "informative_strata": 45,
+          "estimates": {
+            "P1_Delta_tempo": -0.01061934694177688,
+            "P2_Delta_abs_tempo": -0.0009952320713953492,
+            "P3_Delta_switch": -0.004320221340437186
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.022212846016117945,
+              0.01364122832910116
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.017224069290760265,
+              0.018410804477350447
+            ],
+            "P3_Delta_switch": [
+              -0.05594341133281741,
+              0.04609427562219909
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.3078460769615192,
+            "P2_Delta_abs_tempo": 0.9140429785107447,
+            "P3_Delta_switch": 0.8835582208895553
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family08",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 318,
+          "informative_strata": 45,
+          "estimates": {
+            "P1_Delta_tempo": -0.00042682492927374863,
+            "P2_Delta_abs_tempo": -0.008799836292167958,
+            "P3_Delta_switch": 0.013954755497124728
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.024226199260996936,
+              0.02847340950393654
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.037403914941082236,
+              0.010461828554152685
+            ],
+            "P3_Delta_switch": [
+              -0.019615377820937977,
+              0.052297053555682475
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.9665167416291854,
+            "P2_Delta_abs_tempo": 0.440279860069965,
+            "P3_Delta_switch": 0.5557221389305347
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family09",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 333,
+          "informative_strata": 48,
+          "estimates": {
+            "P1_Delta_tempo": -0.01150161382506845,
+            "P2_Delta_abs_tempo": -0.00782539586665165,
+            "P3_Delta_switch": -0.008649234599405227
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.03861859159030779,
+              0.02738376733577602
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.03789254873631175,
+              0.02349005432670384
+            ],
+            "P3_Delta_switch": [
+              -0.07731241199812022,
+              0.0544875286620671
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.3308345827086457,
+            "P2_Delta_abs_tempo": 0.4672663668165917,
+            "P3_Delta_switch": 0.7201399300349826
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family10",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 307,
+          "informative_strata": 46,
+          "estimates": {
+            "P1_Delta_tempo": 0.011422121619786355,
+            "P2_Delta_abs_tempo": 0.011934059567083164,
+            "P3_Delta_switch": 0.023917900837994062
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.006684924913974133,
+              0.041626796249497194
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.0007893029946299288,
+              0.03331781930364002
+            ],
+            "P3_Delta_switch": [
+              -0.012492716268078094,
+              0.0789540887385431
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.3353323338330835,
+            "P2_Delta_abs_tempo": 0.2723638180909545,
+            "P3_Delta_switch": 0.2688655672163918
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family11",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 314,
+          "informative_strata": 51,
+          "estimates": {
+            "P1_Delta_tempo": 0.01532779351221651,
+            "P2_Delta_abs_tempo": 0.0103136845516424,
+            "P3_Delta_switch": 0.026615799504372283
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.005402010368434467,
+              0.045638689675807545
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.005374129761727374,
+              0.022558805642532594
+            ],
+            "P3_Delta_switch": [
+              -0.015443774297722415,
+              0.06194110197202056
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.1724137931034483,
+            "P2_Delta_abs_tempo": 0.30434782608695654,
+            "P3_Delta_switch": 0.23738130934532733
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family12",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 318,
+          "informative_strata": 46,
+          "estimates": {
+            "P1_Delta_tempo": 0.017724297655244435,
+            "P2_Delta_abs_tempo": 0.01904008230250658,
+            "P3_Delta_switch": 0.028307887503946562
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0024547316227421585,
+              0.05193572246512737
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.010785683136763128,
+              0.046774901638316914
+            ],
+            "P3_Delta_switch": [
+              -0.0010640176183684604,
+              0.05048051761425933
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.11244377811094453,
+            "P2_Delta_abs_tempo": 0.054972513743128434,
+            "P3_Delta_switch": 0.16991504247876063
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family13",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 317,
+          "informative_strata": 42,
+          "estimates": {
+            "P1_Delta_tempo": 0.008147113661440749,
+            "P2_Delta_abs_tempo": 0.0033819689095895065,
+            "P3_Delta_switch": 0.004563559349392559
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.009217925179774386,
+              0.023665728610750125
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.009050425855791583,
+              0.00989753632674735
+            ],
+            "P3_Delta_switch": [
+              -0.01743616623688641,
+              0.034666920851834496
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.42278860569715143,
+            "P2_Delta_abs_tempo": 0.7091454272863568,
+            "P3_Delta_switch": 0.895552223888056
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family14",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 315,
+          "informative_strata": 52,
+          "estimates": {
+            "P1_Delta_tempo": 0.0049071480509180415,
+            "P2_Delta_abs_tempo": 0.018102724830454588,
+            "P3_Delta_switch": 0.022787052983466043
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.008471458976869737,
+              0.03221344673105527
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.004745682371282889,
+              0.036618042197898916
+            ],
+            "P3_Delta_switch": [
+              -0.05694727168886238,
+              0.05753581078317065
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.6656671664167916,
+            "P2_Delta_abs_tempo": 0.10094952523738131,
+            "P3_Delta_switch": 0.35582208895552225
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family15",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 303,
+          "informative_strata": 47,
+          "estimates": {
+            "P1_Delta_tempo": 0.0031525608750681148,
+            "P2_Delta_abs_tempo": -0.0005441342560963433,
+            "P3_Delta_switch": -0.005833020721119471
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.01197569014133091,
+              0.024003188171828286
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.01364609872587055,
+              0.017585556234379063
+            ],
+            "P3_Delta_switch": [
+              -0.028921399911526653,
+              0.03165131437429021
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.7946026986506747,
+            "P2_Delta_abs_tempo": 0.9440279860069966,
+            "P3_Delta_switch": 0.8245877061469266
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family16",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 315,
+          "informative_strata": 44,
+          "estimates": {
+            "P1_Delta_tempo": -0.002236918003359764,
+            "P2_Delta_abs_tempo": 0.003770624233542661,
+            "P3_Delta_switch": 0.025270195700619055
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.021129226534409462,
+              0.015792053365626144
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.023893771207516342,
+              0.015270684040759748
+            ],
+            "P3_Delta_switch": [
+              -0.03636162414721607,
+              0.06036532292443759
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.8360819590204898,
+            "P2_Delta_abs_tempo": 0.6916541729135433,
+            "P3_Delta_switch": 0.26636681659170414
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family17",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 293,
+          "informative_strata": 44,
+          "estimates": {
+            "P1_Delta_tempo": 0.011936186199835526,
+            "P2_Delta_abs_tempo": -0.012079785536034877,
+            "P3_Delta_switch": -0.040251933054708235
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.003344735412683152,
+              0.021281115677237658
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.028445807039259006,
+              -0.0005018276399369045
+            ],
+            "P3_Delta_switch": [
+              -0.06472218601348247,
+              0.0351689369641314
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.28235882058970513,
+            "P2_Delta_abs_tempo": 0.21639180409795103,
+            "P3_Delta_switch": 0.07946026986506746
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family18",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 294,
+          "informative_strata": 43,
+          "estimates": {
+            "P1_Delta_tempo": 0.013380890067779233,
+            "P2_Delta_abs_tempo": 0.007544218070886823,
+            "P3_Delta_switch": 0.011347416607307275
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0008339162534935945,
+              0.03546091752502985
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.0237638923377313,
+              0.01979341786168775
+            ],
+            "P3_Delta_switch": [
+              -0.04229068222279472,
+              0.040797185680693744
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.223888055972014,
+            "P2_Delta_abs_tempo": 0.45527236381809094,
+            "P3_Delta_switch": 0.623688155922039
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family19",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 284,
+          "informative_strata": 44,
+          "estimates": {
+            "P1_Delta_tempo": 0.011126125020909379,
+            "P2_Delta_abs_tempo": 0.01208019122862825,
+            "P3_Delta_switch": 0.0018254297327385128
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.007469048804497791,
+              0.027746077738682935
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.007810016621008696,
+              0.020262359167723593
+            ],
+            "P3_Delta_switch": [
+              -0.037398255455250946,
+              0.028437075680056843
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.31084457771114443,
+            "P2_Delta_abs_tempo": 0.20939530234882558,
+            "P3_Delta_switch": 1.0
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        },
+        {
+          "world": "family20",
+          "eligible_transitions": 1090,
+          "overlapped_transitions": 312,
+          "informative_strata": 45,
+          "estimates": {
+            "P1_Delta_tempo": -0.002453221925869708,
+            "P2_Delta_abs_tempo": 0.010770180674152793,
+            "P3_Delta_switch": 0.007943543597789598
+          },
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.01927616843906933,
+              0.023109099421565926
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.006669918299889353,
+              0.026117451017243443
+            ],
+            "P3_Delta_switch": [
+              -0.022615182933713947,
+              0.07088273320191642
+            ]
+          },
+          "p_perm": {
+            "P1_Delta_tempo": 0.8375812093953023,
+            "P2_Delta_abs_tempo": 0.3278360819590205,
+            "P3_Delta_switch": 0.8070964517741129
+          },
+          "alarms": {
+            "P1_Delta_tempo": false,
+            "P2_Delta_abs_tempo": false,
+            "P3_Delta_switch": false
+          }
+        }
+      ]
+    }
+  },
+  "real_s19a": {
+    "meta": {
+      "total_rows": 3933,
+      "post_detachment_rows_excluded": 0,
+      "single_tag_dups_removed": 0,
+      "focal_rows": 1423,
+      "excluded_two_tag_transitions": 103,
+      "eligible_transitions": 1090,
+      "overlapped_transitions": 545,
+      "non_overlapped_transitions": 545,
+      "overlap_pair_col_count": 295
+    },
+    "strata": {
+      "total_strata": 101,
+      "informative_strata": 53,
+      "informative_transitions": 988,
+      "informative_overlapped": 525,
+      "informative_non_overlapped": 463,
+      "informative_dates": [
+        "01-04-2015",
+        "02-03-2015",
+        "07-04-2015",
+        "10-04-2015",
+        "12-04-2016",
+        "12-05-2016",
+        "13-05-2016",
+        "16-04-2014",
+        "19-03-2015",
+        "24-04-2014",
+        "24-04-2016",
+        "26-03-2015",
+        "29-04-2014",
+        "31-03-2015"
+      ],
+      "n_informative_dates": 14,
+      "total_weight": 215.64779210788146
+    },
+    "estimates": {
+      "P1_Delta_tempo": 0.015563463026662862,
+      "P2_Delta_abs_tempo": 0.004056731841076443,
+      "P3_Delta_switch": 0.010177031020708065
+    },
+    "bootstrap": {
+      "n_dates_resampled": 14,
+      "reps": 2000,
+      "valid_boot_draws": 2000,
+      "ci95": {
+        "P1_Delta_tempo": [
+          -0.0068590739649883065,
+          0.04702620886193731
+        ],
+        "P2_Delta_abs_tempo": [
+          -0.012885774520268938,
+          0.024930935973284895
+        ],
+        "P3_Delta_switch": [
+          -0.02120913547146189,
+          0.05150755647953776
+        ]
+      }
+    },
+    "permutation": {
+      "reps": 2000,
+      "p_perm": {
+        "P1_Delta_tempo": 0.18240879560219891,
+        "P2_Delta_abs_tempo": 0.7016491754122939,
+        "P3_Delta_switch": 0.6351824087956022
+      }
+    },
+    "lodo": {
+      "per_date": {
+        "01-04-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.01906537239561418,
+            "P2_Delta_abs_tempo": 0.005250186889864793,
+            "P3_Delta_switch": 0.012349030154484871
+          },
+          "informative_strata": 48
+        },
+        "02-03-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.02109238515109217,
+            "P2_Delta_abs_tempo": 0.006458289493303455,
+            "P3_Delta_switch": 0.020254718067749474
+          },
+          "informative_strata": 44
+        },
+        "07-04-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.012520087078025193,
+            "P2_Delta_abs_tempo": 0.0011392678795981062,
+            "P3_Delta_switch": 0.005076913508060448
+          },
+          "informative_strata": 52
+        },
+        "10-04-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.019362004215365283,
+            "P2_Delta_abs_tempo": 0.004717040517884102,
+            "P3_Delta_switch": 0.009675411091967744
+          },
+          "informative_strata": 49
+        },
+        "12-04-2016": {
+          "estimates": {
+            "P1_Delta_tempo": 0.015083428734470142,
+            "P2_Delta_abs_tempo": 0.00633333710741139,
+            "P3_Delta_switch": 0.016111484775744506
+          },
+          "informative_strata": 51
+        },
+        "12-05-2016": {
+          "estimates": {
+            "P1_Delta_tempo": 0.015029318168894787,
+            "P2_Delta_abs_tempo": 0.004772872605673158,
+            "P3_Delta_switch": 0.014006106781654338
+          },
+          "informative_strata": 51
+        },
+        "13-05-2016": {
+          "estimates": {
+            "P1_Delta_tempo": 0.015406655993004642,
+            "P2_Delta_abs_tempo": 0.0042421420229722595,
+            "P3_Delta_switch": 0.010316563997286683
+          },
+          "informative_strata": 52
+        },
+        "16-04-2014": {
+          "estimates": {
+            "P1_Delta_tempo": 0.013071077244618508,
+            "P2_Delta_abs_tempo": 0.0036152563375699315,
+            "P3_Delta_switch": 0.0034386832958786108
+          },
+          "informative_strata": 46
+        },
+        "19-03-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.02011622629265215,
+            "P2_Delta_abs_tempo": 0.006846933785280783,
+            "P3_Delta_switch": 0.006366420349204879
+          },
+          "informative_strata": 48
+        },
+        "24-04-2014": {
+          "estimates": {
+            "P1_Delta_tempo": 0.015906976045794573,
+            "P2_Delta_abs_tempo": 0.004877949291521745,
+            "P3_Delta_switch": 0.010696150819595775
+          },
+          "informative_strata": 51
+        },
+        "24-04-2016": {
+          "estimates": {
+            "P1_Delta_tempo": 0.0156655758471909,
+            "P2_Delta_abs_tempo": 0.004121686001395123,
+            "P3_Delta_switch": 0.010214925870530299
+          },
+          "informative_strata": 52
+        },
+        "26-03-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.006791201433834555,
+            "P2_Delta_abs_tempo": -0.0010172588315463286,
+            "P3_Delta_switch": 0.003212027418048532
+          },
+          "informative_strata": 46
+        },
+        "29-04-2014": {
+          "estimates": {
+            "P1_Delta_tempo": 0.011531323670007594,
+            "P2_Delta_abs_tempo": -0.00024410334209183505,
+            "P3_Delta_switch": 0.008111073162778724
+          },
+          "informative_strata": 50
+        },
+        "31-03-2015": {
+          "estimates": {
+            "P1_Delta_tempo": 0.018675763446486644,
+            "P2_Delta_abs_tempo": 0.006229648908964125,
+            "P3_Delta_switch": 0.015402134952865609
+          },
+          "informative_strata": 49
+        }
+      },
+      "summary": {
+        "P1_Delta_tempo": {
+          "min": 0.006791201433834555,
+          "max": 0.02109238515109217,
+          "sign_preserved": true
+        },
+        "P2_Delta_abs_tempo": {
+          "min": -0.0010172588315463286,
+          "max": 0.006846933785280783,
+          "sign_preserved": false
+        },
+        "P3_Delta_switch": {
+          "min": 0.003212027418048532,
+          "max": 0.020254718067749474,
+          "sign_preserved": true
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "decision_tree_coda_type": {
+      "meta": {
+        "total_rows": 3933,
+        "post_detachment_rows_excluded": 0,
+        "single_tag_dups_removed": 0,
+        "focal_rows": 1423,
+        "excluded_two_tag_transitions": 103,
+        "eligible_transitions": 1090,
+        "overlapped_transitions": 545,
+        "non_overlapped_transitions": 545,
+        "overlap_pair_col_count": 295
+      },
+      "strata": {
+        "total_strata": 110,
+        "informative_strata": 52,
+        "informative_transitions": 976,
+        "informative_overlapped": 520,
+        "informative_non_overlapped": 456,
+        "informative_dates": [
+          "01-04-2015",
+          "02-03-2015",
+          "07-04-2015",
+          "10-04-2015",
+          "12-04-2016",
+          "12-05-2016",
+          "13-05-2016",
+          "16-04-2014",
+          "19-03-2015",
+          "24-04-2014",
+          "24-04-2016",
+          "26-03-2015",
+          "29-04-2014",
+          "31-03-2015"
+        ],
+        "n_informative_dates": 14,
+        "total_weight": 211.75678105257387
+      },
+      "estimates": {
+        "P1_Delta_tempo": 0.019211325213683024,
+        "P2_Delta_abs_tempo": 0.0030183403048598726,
+        "P3_Delta_switch": -0.0014067376843347578
+      },
+      "bootstrap": {
+        "n_dates_resampled": 14,
+        "reps": 2000,
+        "valid_boot_draws": 2000,
+        "ci95": {
+          "P1_Delta_tempo": [
+            -0.004296361055109031,
+            0.04986408386365482
+          ],
+          "P2_Delta_abs_tempo": [
+            -0.015142034915075545,
+            0.023235497372652007
+          ],
+          "P3_Delta_switch": [
+            -0.030886556828793352,
+            0.03342719209922589
+          ]
+        }
+      },
+      "permutation": {
+        "reps": 2000,
+        "p_perm": {
+          "P1_Delta_tempo": 0.111944027986007,
+          "P2_Delta_abs_tempo": 0.7811094452773614,
+          "P3_Delta_switch": 1.0
+        }
+      }
+    },
+    "max_gap_5s": {
+      "meta": {
+        "total_rows": 3933,
+        "post_detachment_rows_excluded": 0,
+        "single_tag_dups_removed": 0,
+        "focal_rows": 1423,
+        "excluded_two_tag_transitions": 97,
+        "eligible_transitions": 954,
+        "overlapped_transitions": 489,
+        "non_overlapped_transitions": 465,
+        "overlap_pair_col_count": 267
+      },
+      "strata": {
+        "total_strata": 95,
+        "informative_strata": 48,
+        "informative_transitions": 861,
+        "informative_overlapped": 467,
+        "informative_non_overlapped": 394,
+        "informative_dates": [
+          "01-04-2015",
+          "02-03-2015",
+          "07-04-2015",
+          "10-04-2015",
+          "12-04-2016",
+          "12-05-2016",
+          "13-05-2016",
+          "16-04-2014",
+          "19-03-2015",
+          "24-04-2014",
+          "24-04-2016",
+          "26-03-2015",
+          "29-04-2014",
+          "31-03-2015"
+        ],
+        "n_informative_dates": 14,
+        "total_weight": 181.93662663737035
+      },
+      "estimates": {
+        "P1_Delta_tempo": 0.015182349776740585,
+        "P2_Delta_abs_tempo": 0.0035658902269912808,
+        "P3_Delta_switch": 0.01005580776091339
+      },
+      "bootstrap": {
+        "n_dates_resampled": 14,
+        "reps": 2000,
+        "valid_boot_draws": 2000,
+        "ci95": {
+          "P1_Delta_tempo": [
+            -0.006164974789063805,
+            0.037752265302902606
+          ],
+          "P2_Delta_abs_tempo": [
+            -0.016420749303539497,
+            0.017212536524887516
+          ],
+          "P3_Delta_switch": [
+            -0.014218143330799632,
+            0.043778294530254926
+          ]
+        }
+      },
+      "permutation": {
+        "reps": 2000,
+        "p_perm": {
+          "P1_Delta_tempo": 0.20889555222388806,
+          "P2_Delta_abs_tempo": 0.744127936031984,
+          "P3_Delta_switch": 0.704647676161919
+        }
+      }
+    }
+  },
+  "decision": {
+    "verdict": "NULL_OR_NO_ANSWER_ARTIFACT",
+    "destination": "theories/failed/post-overlap-perturbation.md",
+    "alpha_bonferroni": 0.016666666666666666,
+    "per_estimand": {
+      "P1_Delta_tempo": {
+        "calibration_pass": true,
+        "turned_false_alarms": 0,
+        "family_false_alarms": 0,
+        "perm_pass": false,
+        "ci95_excludes_zero": false,
+        "turned_abs_ge_real": 1,
+        "family_abs_ge_real": 1,
+        "exceeds_95pct_nulls": true,
+        "lodo_sign_preserved": true,
+        "supported": false
+      },
+      "P2_Delta_abs_tempo": {
+        "calibration_pass": true,
+        "turned_false_alarms": 1,
+        "family_false_alarms": 0,
+        "perm_pass": false,
+        "ci95_excludes_zero": false,
+        "turned_abs_ge_real": 13,
+        "family_abs_ge_real": 14,
+        "exceeds_95pct_nulls": false,
+        "lodo_sign_preserved": false,
+        "supported": false
+      },
+      "P3_Delta_switch": {
+        "calibration_pass": true,
+        "turned_false_alarms": 0,
+        "family_false_alarms": 0,
+        "perm_pass": false,
+        "ci95_excludes_zero": false,
+        "turned_abs_ge_real": 12,
+        "family_abs_ge_real": 12,
+        "exceeds_95pct_nulls": false,
+        "lodo_sign_preserved": true,
+        "supported": false
+      }
+    }
+  },
+  "attachment_screened": {
+    "cutoff_source": "tools/s06.py:END (sw106a TsTo < 30625.0 s)",
+    "sw106a_cutoff_s": 30625.0,
+    "transitions_excluded_vs_primary": 18,
+    "null_calibration": {
+      "turned": {
+        "any_estimand_false_alarms": 1,
+        "summary": {
+          "P1_Delta_tempo": {
+            "false_alarms": 0,
+            "n_worlds": 20,
+            "calibration_pass": true,
+            "median": -0.0003402124504175325,
+            "min": -0.014697446940060706,
+            "max": 0.018005614403720782,
+            "abs_max": 0.018005614403720782
+          },
+          "P2_Delta_abs_tempo": {
+            "false_alarms": 1,
+            "n_worlds": 20,
+            "calibration_pass": true,
+            "median": 0.008678960617846378,
+            "min": -0.004858059529511538,
+            "max": 0.03316002788439093,
+            "abs_max": 0.03316002788439093
+          },
+          "P3_Delta_switch": {
+            "false_alarms": 0,
+            "n_worlds": 20,
+            "calibration_pass": true,
+            "median": -0.003215686617063547,
+            "min": -0.02410416884978748,
+            "max": 0.03663891403433927,
+            "abs_max": 0.03663891403433927
+          }
+        },
+        "worlds": [
+          {
+            "world": "turned01",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 326,
+            "informative_strata": 41,
+            "estimates": {
+              "P1_Delta_tempo": -0.006283223952816652,
+              "P2_Delta_abs_tempo": -0.004858059529511538,
+              "P3_Delta_switch": -0.021759002051161463
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.020948715498771756,
+                0.025101496182288244
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0211259880094281,
+                0.008555795772583325
+              ],
+              "P3_Delta_switch": [
+                -0.03692490227816746,
+                0.025760535913535873
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.5727136431784108,
+              "P2_Delta_abs_tempo": 0.6231884057971014,
+              "P3_Delta_switch": 0.29985007496251875
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned02",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 311,
+            "informative_strata": 46,
+            "estimates": {
+              "P1_Delta_tempo": -0.001333220645102451,
+              "P2_Delta_abs_tempo": 0.014228504388763049,
+              "P3_Delta_switch": 0.03663891403433927
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.021798763962361117,
+                0.027892190101775707
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0038390219837468815,
+                0.03182070137486344
+              ],
+              "P3_Delta_switch": [
+                0.0002516157251068935,
+                0.05745467673427706
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.9150424787606197,
+              "P2_Delta_abs_tempo": 0.19290354822588707,
+              "P3_Delta_switch": 0.10394802598700649
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned03",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 323,
+            "informative_strata": 50,
+            "estimates": {
+              "P1_Delta_tempo": 0.009990530311189731,
+              "P2_Delta_abs_tempo": 0.00012516374835972247,
+              "P3_Delta_switch": -0.01208114621831324
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.008298117173295603,
+                0.03117827039726661
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.016092097194348422,
+                0.028173947574310233
+              ],
+              "P3_Delta_switch": [
+                -0.04414009519246919,
+                0.018813492710261278
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.3683158420789605,
+              "P2_Delta_abs_tempo": 0.991504247876062,
+              "P3_Delta_switch": 0.6036981509245377
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned04",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 317,
+            "informative_strata": 45,
+            "estimates": {
+              "P1_Delta_tempo": -0.005038249800834222,
+              "P2_Delta_abs_tempo": 0.00029398805636198666,
+              "P3_Delta_switch": 0.027783129597678324
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.016092578898007633,
+                0.028394210648691447
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.011295963922364705,
+                0.029402763749899072
+              ],
+              "P3_Delta_switch": [
+                0.001722570099186464,
+                0.07208680562435808
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.6506746626686657,
+              "P2_Delta_abs_tempo": 0.9790104947526237,
+              "P3_Delta_switch": 0.20189905047476261
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned05",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 327,
+            "informative_strata": 43,
+            "estimates": {
+              "P1_Delta_tempo": -0.012855450574958264,
+              "P2_Delta_abs_tempo": 0.0012983021862729464,
+              "P3_Delta_switch": -0.018769479006935135
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.029168467553677066,
+                0.022142240539274362
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.011744766202460162,
+                0.029721030391957167
+              ],
+              "P3_Delta_switch": [
+                -0.055234833944513284,
+                0.004536051181782623
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.31584207896051975,
+              "P2_Delta_abs_tempo": 0.9140429785107447,
+              "P3_Delta_switch": 0.3683158420789605
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned06",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 307,
+            "informative_strata": 41,
+            "estimates": {
+              "P1_Delta_tempo": 0.013955783780096584,
+              "P2_Delta_abs_tempo": 0.019601145548338878,
+              "P3_Delta_switch": 0.02183308635679439
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.016741821169821956,
+                0.06901089254379199
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.009126417392688395,
+                0.053559425832451976
+              ],
+              "P3_Delta_switch": [
+                -0.0506129313549998,
+                0.044848848678920625
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.21539230384807595,
+              "P2_Delta_abs_tempo": 0.05297351324337831,
+              "P3_Delta_switch": 0.3543228385807096
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned07",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 318,
+            "informative_strata": 40,
+            "estimates": {
+              "P1_Delta_tempo": 0.002235527715389661,
+              "P2_Delta_abs_tempo": -0.002231217426574185,
+              "P3_Delta_switch": -0.02410416884978748
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.024879742690921223,
+                0.013286884245689573
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.014213368912036742,
+                0.010522640132314671
+              ],
+              "P3_Delta_switch": [
+                -0.05874376514108987,
+                0.03491119255617197
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.8220889555222389,
+              "P2_Delta_abs_tempo": 0.8180909545227386,
+              "P3_Delta_switch": 0.3028485757121439
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned08",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 334,
+            "informative_strata": 42,
+            "estimates": {
+              "P1_Delta_tempo": 0.000316658795935895,
+              "P2_Delta_abs_tempo": 0.0034785053696761176,
+              "P3_Delta_switch": 0.0031675739895835574
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.019554154532071096,
+                0.01753601200727524
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.012184998119654344,
+                0.022301383948617238
+              ],
+              "P3_Delta_switch": [
+                -0.04101799307564902,
+                0.0373560573523302
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.9775112443778111,
+              "P2_Delta_abs_tempo": 0.7616191904047976,
+              "P3_Delta_switch": 0.8995502248875562
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned09",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 315,
+            "informative_strata": 42,
+            "estimates": {
+              "P1_Delta_tempo": -0.008950083811585045,
+              "P2_Delta_abs_tempo": 0.012581876825961366,
+              "P3_Delta_switch": -0.0028252890843209083
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.023709831297668193,
+                0.021900052262730042
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.011740500779921509,
+                0.034678836729892915
+              ],
+              "P3_Delta_switch": [
+                -0.03363012776167706,
+                0.05190503313756541
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.4447776111944028,
+              "P2_Delta_abs_tempo": 0.22588705647176413,
+              "P3_Delta_switch": 0.9025487256371814
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned10",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 311,
+            "informative_strata": 45,
+            "estimates": {
+              "P1_Delta_tempo": 0.007486641340008686,
+              "P2_Delta_abs_tempo": 0.016314387749681362,
+              "P3_Delta_switch": -0.006499031913016409
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.016017092434233684,
+                0.026991885915882925
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.008794614604678248,
+                0.03148876560353539
+              ],
+              "P3_Delta_switch": [
+                -0.0464377755695138,
+                0.05419288886570281
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.4702648675662169,
+              "P2_Delta_abs_tempo": 0.07146426786606697,
+              "P3_Delta_switch": 0.8125937031484258
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned11",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 308,
+            "informative_strata": 48,
+            "estimates": {
+              "P1_Delta_tempo": 0.008224100141686152,
+              "P2_Delta_abs_tempo": 0.021774900997872416,
+              "P3_Delta_switch": -0.009458944105800303
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.01432163286455837,
+                0.03968149786608803
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.014603601047547923,
+                0.04051884486427021
+              ],
+              "P3_Delta_switch": [
+                -0.07089719379358002,
+                0.05610454661469897
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.4802598700649675,
+              "P2_Delta_abs_tempo": 0.033483258370814596,
+              "P3_Delta_switch": 0.703648175912044
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned12",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 307,
+            "informative_strata": 42,
+            "estimates": {
+              "P1_Delta_tempo": -0.0030791091719152923,
+              "P2_Delta_abs_tempo": 0.011088239856147061,
+              "P3_Delta_switch": -0.0030046819879927366
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.02353786519276844,
+                0.013681844727183298
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.008163967259487571,
+                0.03632773798291585
+              ],
+              "P3_Delta_switch": [
+                -0.03811633287293944,
+                0.049520096668711905
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.7801099450274862,
+              "P2_Delta_abs_tempo": 0.25787106446776614,
+              "P3_Delta_switch": 0.9025487256371814
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned13",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 302,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": 0.011033621335000628,
+              "P2_Delta_abs_tempo": 0.03316002788439093,
+              "P3_Delta_switch": 0.022719462817474587
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.006426320139636165,
+                0.0471078919834888
+              ],
+              "P2_Delta_abs_tempo": [
+                0.0051555322860028,
+                0.054818886538736115
+              ],
+              "P3_Delta_switch": [
+                -0.028773722100825624,
+                0.06778014984686663
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.3583208395802099,
+              "P2_Delta_abs_tempo": 0.0004997501249375312,
+              "P3_Delta_switch": 0.2978510744627686
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": true,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned14",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 318,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": -0.007354482142347254,
+              "P2_Delta_abs_tempo": 0.013898753771263487,
+              "P3_Delta_switch": -0.019434182286331727
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.035496557884953636,
+                0.03283663904422802
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.01174236048841813,
+                0.03608196282835498
+              ],
+              "P3_Delta_switch": [
+                -0.05526829507884681,
+                0.04770343160444854
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.504247876061969,
+              "P2_Delta_abs_tempo": 0.1724137931034483,
+              "P3_Delta_switch": 0.35082458770614694
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned15",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 322,
+            "informative_strata": 47,
+            "estimates": {
+              "P1_Delta_tempo": 0.0025809063494357763,
+              "P2_Delta_abs_tempo": -0.003978789840033535,
+              "P3_Delta_switch": -0.01911397181075558
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.030345429316490365,
+                0.016994732645938856
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.02595193137572405,
+                0.009679830799385853
+              ],
+              "P3_Delta_switch": [
+                -0.04303979218519024,
+                0.041317947671742634
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.8190904547726137,
+              "P2_Delta_abs_tempo": 0.6601699150424788,
+              "P3_Delta_switch": 0.375312343828086
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned16",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 305,
+            "informative_strata": 46,
+            "estimates": {
+              "P1_Delta_tempo": 0.00876757252032916,
+              "P2_Delta_abs_tempo": 0.02502332749222129,
+              "P3_Delta_switch": 0.01698959431097825
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.0017416110608191359,
+                0.024742030623663147
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.00318342239127498,
+                0.04684356089895924
+              ],
+              "P3_Delta_switch": [
+                -0.027321835257979488,
+                0.05015684975485015
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.3918040979510245,
+              "P2_Delta_abs_tempo": 0.00849575212393803,
+              "P3_Delta_switch": 0.44577711144427784
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned17",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 306,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": -0.0032925001962458614,
+              "P2_Delta_abs_tempo": 0.0030240928658824533,
+              "P3_Delta_switch": -0.0034266912461343576
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.018996122705631936,
+                0.02253032438404558
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.01363129571735529,
+                0.015409228078467624
+              ],
+              "P3_Delta_switch": [
+                -0.03760814256435415,
+                0.04662376307218158
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.760119940029985,
+              "P2_Delta_abs_tempo": 0.7551224387806097,
+              "P3_Delta_switch": 0.8905547226386806
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned18",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 311,
+            "informative_strata": 46,
+            "estimates": {
+              "P1_Delta_tempo": -0.00099708369677096,
+              "P2_Delta_abs_tempo": 0.0062696813795456935,
+              "P3_Delta_switch": -0.002934033326649331
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.01537578546484687,
+                0.029057326166329393
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.022431269208834932,
+                0.027499067201770963
+              ],
+              "P3_Delta_switch": [
+                -0.041180230175446544,
+                0.04674849781387973
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.9355322338830585,
+              "P2_Delta_abs_tempo": 0.5492253873063468,
+              "P3_Delta_switch": 0.9135432283858071
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned19",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 325,
+            "informative_strata": 48,
+            "estimates": {
+              "P1_Delta_tempo": 0.018005614403720782,
+              "P2_Delta_abs_tempo": 0.013739316208435087,
+              "P3_Delta_switch": 0.0018795658513922667
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.004043115017931953,
+                0.040532135919117404
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.000865478530255424,
+                0.03858499310098155
+              ],
+              "P3_Delta_switch": [
+                -0.03473450283465087,
+                0.03221600306662573
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.13943028485757122,
+              "P2_Delta_abs_tempo": 0.2178910544727636,
+              "P3_Delta_switch": 1.0
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "turned20",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 308,
+            "informative_strata": 41,
+            "estimates": {
+              "P1_Delta_tempo": -0.014697446940060706,
+              "P2_Delta_abs_tempo": 0.004204023186430072,
+              "P3_Delta_switch": -0.008480719553060442
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.03329910704387643,
+                0.01678304150907229
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.011965165146308068,
+                0.02958185853872663
+              ],
+              "P3_Delta_switch": [
+                -0.09240449873281661,
+                0.02561858017081501
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.19990004997501248,
+              "P2_Delta_abs_tempo": 0.6826586706646677,
+              "P3_Delta_switch": 0.6936531734132934
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          }
+        ]
+      },
+      "family": {
+        "any_estimand_false_alarms": 0,
+        "summary": {
+          "P1_Delta_tempo": {
+            "false_alarms": 0,
+            "n_worlds": 20,
+            "calibration_pass": true,
+            "median": 0.00569309970759202,
+            "min": -0.014193900491952592,
+            "max": 0.01617396124877658,
+            "abs_max": 0.01617396124877658
+          },
+          "P2_Delta_abs_tempo": {
+            "false_alarms": 0,
+            "n_worlds": 20,
+            "calibration_pass": true,
+            "median": 0.006435261195271307,
+            "min": -0.011876177220173619,
+            "max": 0.022417973471229174,
+            "abs_max": 0.022417973471229174
+          },
+          "P3_Delta_switch": {
+            "false_alarms": 0,
+            "n_worlds": 20,
+            "calibration_pass": true,
+            "median": 0.003085940557208673,
+            "min": -0.04147359874797445,
+            "max": 0.03820059851170815,
+            "abs_max": 0.04147359874797445
+          }
+        },
+        "worlds": [
+          {
+            "world": "family01",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 302,
+            "informative_strata": 38,
+            "estimates": {
+              "P1_Delta_tempo": 0.00695148850736921,
+              "P2_Delta_abs_tempo": 0.022417973471229174,
+              "P3_Delta_switch": 0.03223764514955043
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.005852304159163124,
+                0.02004894264142055
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.00039468411200581897,
+                0.03864671854290506
+              ],
+              "P3_Delta_switch": [
+                -0.020317786460389165,
+                0.06734763145328128
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.5332333833083458,
+              "P2_Delta_abs_tempo": 0.02048975512243878,
+              "P3_Delta_switch": 0.13393303348325838
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family02",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 329,
+            "informative_strata": 40,
+            "estimates": {
+              "P1_Delta_tempo": 0.009388953919353057,
+              "P2_Delta_abs_tempo": 0.007680258928062249,
+              "P3_Delta_switch": 0.003416279444107809
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.029631303889487218,
+                0.02374362633226947
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.020331972638443954,
+                0.03785047222189397
+              ],
+              "P3_Delta_switch": [
+                -0.04536949411338703,
+                0.04651641942858213
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.44177911044477763,
+              "P2_Delta_abs_tempo": 0.511744127936032,
+              "P3_Delta_switch": 0.9120439780109945
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family03",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 303,
+            "informative_strata": 49,
+            "estimates": {
+              "P1_Delta_tempo": 0.004434710907814829,
+              "P2_Delta_abs_tempo": -0.0023183179839453495,
+              "P3_Delta_switch": 0.03820059851170815
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.010090300895041971,
+                0.015885356306191593
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.02015574609576475,
+                0.013958992252494905
+              ],
+              "P3_Delta_switch": [
+                0.004709498503991061,
+                0.10488581947350013
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.6931534232883558,
+              "P2_Delta_abs_tempo": 0.8150924537731135,
+              "P3_Delta_switch": 0.06896551724137931
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family04",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 321,
+            "informative_strata": 49,
+            "estimates": {
+              "P1_Delta_tempo": -0.006526684264320826,
+              "P2_Delta_abs_tempo": 0.004182085602645585,
+              "P3_Delta_switch": -0.0012481583784246589
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.018383805619909984,
+                0.014645236826755807
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.019488988537070435,
+                0.02099215873088643
+              ],
+              "P3_Delta_switch": [
+                -0.036554147688011,
+                0.03472557523227671
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.5617191404297851,
+              "P2_Delta_abs_tempo": 0.6621689155422289,
+              "P3_Delta_switch": 1.0
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family05",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 291,
+            "informative_strata": 42,
+            "estimates": {
+              "P1_Delta_tempo": -0.014193900491952592,
+              "P2_Delta_abs_tempo": 0.012888586718089522,
+              "P3_Delta_switch": -0.017566729195519683
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.03915394657401993,
+                0.030963563104392383
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.009203718509593289,
+                0.025504095986317046
+              ],
+              "P3_Delta_switch": [
+                -0.05265739694250054,
+                -0.0001508377822179511
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.21489255372313842,
+              "P2_Delta_abs_tempo": 0.19940029985007496,
+              "P3_Delta_switch": 0.4642678660669665
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family06",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 313,
+            "informative_strata": 41,
+            "estimates": {
+              "P1_Delta_tempo": 0.009886344147246439,
+              "P2_Delta_abs_tempo": -0.0048929625932320675,
+              "P3_Delta_switch": -0.012913225194355823
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.0073591461308934155,
+                0.025752998506170566
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.013607146851148472,
+                0.012142426734594784
+              ],
+              "P3_Delta_switch": [
+                -0.04245868294403263,
+                0.00215276482502257
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.36431784107946025,
+              "P2_Delta_abs_tempo": 0.6151924037981009,
+              "P3_Delta_switch": 0.6106946526736632
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family07",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 320,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": -0.010647627628835463,
+              "P2_Delta_abs_tempo": -0.0009482338222639589,
+              "P3_Delta_switch": -0.008893635697808933
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.022216227900085223,
+                0.013917912293747628
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0172608364469125,
+                0.01883729886897562
+              ],
+              "P3_Delta_switch": [
+                -0.061945038176611115,
+                0.03189126046533715
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.3313343328335832,
+              "P2_Delta_abs_tempo": 0.9215392303848076,
+              "P3_Delta_switch": 0.6876561719140429
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family08",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 315,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": -0.0020918801876212826,
+              "P2_Delta_abs_tempo": -0.007336279127178283,
+              "P3_Delta_switch": 0.00917652688497163
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.027325575473644923,
+                0.02605234789418435
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.03435182768094941,
+                0.012765210731709687
+              ],
+              "P3_Delta_switch": [
+                -0.022044601112218593,
+                0.04326489537219907
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.8680659670164917,
+              "P2_Delta_abs_tempo": 0.5172413793103449,
+              "P3_Delta_switch": 0.6981509245377311
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family09",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 331,
+            "informative_strata": 47,
+            "estimates": {
+              "P1_Delta_tempo": -0.012202643471757469,
+              "P2_Delta_abs_tempo": -0.007541976923212855,
+              "P3_Delta_switch": -0.009358526550452906
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.03997568796927683,
+                0.026932471398816014
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.03769107242573426,
+                0.02484822419295647
+              ],
+              "P3_Delta_switch": [
+                -0.0803519276880915,
+                0.05447502402785949
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.2938530734632684,
+              "P2_Delta_abs_tempo": 0.48225887056471767,
+              "P3_Delta_switch": 0.7106446776611695
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family10",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 306,
+            "informative_strata": 45,
+            "estimates": {
+              "P1_Delta_tempo": 0.013603718700931517,
+              "P2_Delta_abs_tempo": 0.010122648119306774,
+              "P3_Delta_switch": 0.027682664585931587
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.00304499178228815,
+                0.04536650970202346
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0036727623611071823,
+                0.030910615355886167
+              ],
+              "P3_Delta_switch": [
+                -0.010632417608626602,
+                0.08989305642834702
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.2723638180909545,
+              "P2_Delta_abs_tempo": 0.34132933533233384,
+              "P3_Delta_switch": 0.21639180409795103
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family11",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 310,
+            "informative_strata": 49,
+            "estimates": {
+              "P1_Delta_tempo": 0.014519076950525553,
+              "P2_Delta_abs_tempo": 0.011246433854417832,
+              "P3_Delta_switch": 0.01700109902411473
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.006569749799386964,
+                0.044851308112702305
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0040429947322623665,
+                0.02404245630895254
+              ],
+              "P3_Delta_switch": [
+                -0.031300753299721366,
+                0.04904951578036602
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.21739130434782608,
+              "P2_Delta_abs_tempo": 0.2638680659670165,
+              "P3_Delta_switch": 0.4622688655672164
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family12",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 313,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": 0.01617396124877658,
+              "P2_Delta_abs_tempo": 0.021141853113499764,
+              "P3_Delta_switch": 0.03103351403592593
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.0040113149573514735,
+                0.05096045239423951
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.006368061694571867,
+                0.0488367369838021
+              ],
+              "P3_Delta_switch": [
+                0.001044366092716015,
+                0.055959048240077185
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.13493253373313344,
+              "P2_Delta_abs_tempo": 0.02348825587206397,
+              "P3_Delta_switch": 0.14342828585707146
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family13",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 314,
+            "informative_strata": 41,
+            "estimates": {
+              "P1_Delta_tempo": 0.007473798512521652,
+              "P2_Delta_abs_tempo": 0.004055044732165748,
+              "P3_Delta_switch": 0.0015906432539578876
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.009827165153498785,
+                0.022483281242428713
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.008822784964111693,
+                0.011978698665636039
+              ],
+              "P3_Delta_switch": [
+                -0.019275646366637002,
+                0.022714594879223525
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.47976011994003,
+              "P2_Delta_abs_tempo": 0.638680659670165,
+              "P3_Delta_switch": 1.0
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family14",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 311,
+            "informative_strata": 50,
+            "estimates": {
+              "P1_Delta_tempo": 0.004159985138767253,
+              "P2_Delta_abs_tempo": 0.018802425134413436,
+              "P3_Delta_switch": 0.027756511488057533
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.008912477947424915,
+                0.031094370570087477
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0038809200465276437,
+                0.03810292630117194
+              ],
+              "P3_Delta_switch": [
+                -0.047411617777850995,
+                0.06273454977235655
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.7451274362818591,
+              "P2_Delta_abs_tempo": 0.10044977511244378,
+              "P3_Delta_switch": 0.22688655672163918
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family15",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 297,
+            "informative_strata": 46,
+            "estimates": {
+              "P1_Delta_tempo": 0.0009738683352146278,
+              "P2_Delta_abs_tempo": 0.0014218836252434296,
+              "P3_Delta_switch": -0.008908512882477218
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.013866227028112063,
+                0.018603366789257652
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.011848061847072915,
+                0.02112121806242145
+              ],
+              "P3_Delta_switch": [
+                -0.03208923240873445,
+                0.027741852323868263
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.9215392303848076,
+              "P2_Delta_abs_tempo": 0.8985507246376812,
+              "P3_Delta_switch": 0.6976511744127936
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family16",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 308,
+            "informative_strata": 42,
+            "estimates": {
+              "P1_Delta_tempo": -0.003713533471885668,
+              "P2_Delta_abs_tempo": 0.005190263462480364,
+              "P3_Delta_switch": 0.025621641790522554
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.024651459308530944,
+                0.01399128075606118
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.02207343849829034,
+                0.01611791525932889
+              ],
+              "P3_Delta_switch": [
+                -0.03869052880425692,
+                0.06105169121338243
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.7336331834082959,
+              "P2_Delta_abs_tempo": 0.6201899050474763,
+              "P3_Delta_switch": 0.25487256371814093
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family17",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 290,
+            "informative_strata": 43,
+            "estimates": {
+              "P1_Delta_tempo": 0.011224090348638418,
+              "P2_Delta_abs_tempo": -0.011876177220173619,
+              "P3_Delta_switch": -0.04147359874797445
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.005626476003564577,
+                0.020610092720845206
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.02845776858844831,
+                -0.00012377120128576183
+              ],
+              "P3_Delta_switch": [
+                -0.0650254198602045,
+                0.033682622432738736
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.3188405797101449,
+              "P2_Delta_abs_tempo": 0.22938530734632684,
+              "P3_Delta_switch": 0.0704647676161919
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family18",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 289,
+            "informative_strata": 41,
+            "estimates": {
+              "P1_Delta_tempo": 0.010320432475188327,
+              "P2_Delta_abs_tempo": 0.010479179254144334,
+              "P3_Delta_switch": 0.013943644490521136
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.0010813428976040498,
+                0.024814636269016574
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.021582703920952812,
+                0.023046074327203427
+              ],
+              "P3_Delta_switch": [
+                -0.04229068222279472,
+                0.04951119523236177
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.3743128435782109,
+              "P2_Delta_abs_tempo": 0.3098450774612694,
+              "P3_Delta_switch": 0.5967016491754122
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family19",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 283,
+            "informative_strata": 43,
+            "estimates": {
+              "P1_Delta_tempo": 0.011183337565453382,
+              "P2_Delta_abs_tempo": 0.012137245777146527,
+              "P3_Delta_switch": 0.0027556016703095374
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.007471207234259533,
+                0.02802179930545562
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.007872740892615705,
+                0.020295608498261054
+              ],
+              "P3_Delta_switch": [
+                -0.03633380387656202,
+                0.030809227468009903
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.2908545727136432,
+              "P2_Delta_abs_tempo": 0.18940529735132433,
+              "P3_Delta_switch": 1.0
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          },
+          {
+            "world": "family20",
+            "eligible_transitions": 1072,
+            "overlapped_transitions": 305,
+            "informative_strata": 44,
+            "estimates": {
+              "P1_Delta_tempo": -0.004415872331048153,
+              "P2_Delta_abs_tempo": 0.012648098924137137,
+              "P3_Delta_switch": -0.0010973477133413003
+            },
+            "ci95": {
+              "P1_Delta_tempo": [
+                -0.022795295219760304,
+                0.02081258053352889
+              ],
+              "P2_Delta_abs_tempo": [
+                -0.0029750230469987766,
+                0.029099358021047433
+              ],
+              "P3_Delta_switch": [
+                -0.031617102316277026,
+                0.047770378785891035
+              ]
+            },
+            "p_perm": {
+              "P1_Delta_tempo": 0.7221389305347327,
+              "P2_Delta_abs_tempo": 0.2518740629685157,
+              "P3_Delta_switch": 1.0
+            },
+            "alarms": {
+              "P1_Delta_tempo": false,
+              "P2_Delta_abs_tempo": false,
+              "P3_Delta_switch": false
+            }
+          }
+        ]
+      }
+    },
+    "real_s19a": {
+      "meta": {
+        "total_rows": 3933,
+        "post_detachment_rows_excluded": 65,
+        "single_tag_dups_removed": 0,
+        "focal_rows": 1398,
+        "excluded_two_tag_transitions": 103,
+        "eligible_transitions": 1072,
+        "overlapped_transitions": 539,
+        "non_overlapped_transitions": 533,
+        "overlap_pair_col_count": 292
+      },
+      "strata": {
+        "total_strata": 98,
+        "informative_strata": 52,
+        "informative_transitions": 975,
+        "informative_overlapped": 519,
+        "informative_non_overlapped": 456,
+        "informative_dates": [
+          "01-04-2015",
+          "02-03-2015",
+          "07-04-2015",
+          "10-04-2015",
+          "12-04-2016",
+          "12-05-2016",
+          "13-05-2016",
+          "16-04-2014",
+          "19-03-2015",
+          "24-04-2014",
+          "24-04-2016",
+          "26-03-2015",
+          "29-04-2014",
+          "31-03-2015"
+        ],
+        "n_informative_dates": 14,
+        "total_weight": 212.9454111555005
+      },
+      "estimates": {
+        "P1_Delta_tempo": 0.014617236824441288,
+        "P2_Delta_abs_tempo": 0.004896562311768236,
+        "P3_Delta_switch": 0.01461088510718731
+      },
+      "bootstrap": {
+        "n_dates_resampled": 14,
+        "reps": 2000,
+        "valid_boot_draws": 2000,
+        "ci95": {
+          "P1_Delta_tempo": [
+            -0.007465584410075583,
+            0.04600103079013014
+          ],
+          "P2_Delta_abs_tempo": [
+            -0.012376298824284229,
+            0.026871867627885796
+          ],
+          "P3_Delta_switch": [
+            -0.020334101532430038,
+            0.06620080594255866
+          ]
+        }
+      },
+      "permutation": {
+        "reps": 2000,
+        "p_perm": {
+          "P1_Delta_tempo": 0.2128935532233883,
+          "P2_Delta_abs_tempo": 0.6591704147926037,
+          "P3_Delta_switch": 0.4642678660669665
+        }
+      },
+      "lodo": {
+        "per_date": {
+          "01-04-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.018114766287319103,
+              "P2_Delta_abs_tempo": 0.00615144956750057,
+              "P3_Delta_switch": 0.017051980156991692
+            },
+            "informative_strata": 47
+          },
+          "02-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.01972102768930446,
+              "P2_Delta_abs_tempo": 0.007820639707256976,
+              "P3_Delta_switch": 0.027395521436915003
+            },
+            "informative_strata": 43
+          },
+          "07-04-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.011524853046429756,
+              "P2_Delta_abs_tempo": 0.0019505404628815432,
+              "P3_Delta_switch": 0.009492120138794975
+            },
+            "informative_strata": 51
+          },
+          "10-04-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.01839157491861626,
+              "P2_Delta_abs_tempo": 0.005633642761726109,
+              "P3_Delta_switch": 0.014459892734409693
+            },
+            "informative_strata": 48
+          },
+          "12-04-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.014108446824632328,
+              "P2_Delta_abs_tempo": 0.00722273316938467,
+              "P3_Delta_switch": 0.020727961797544527
+            },
+            "informative_strata": 50
+          },
+          "12-05-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.014063352804853508,
+              "P2_Delta_abs_tempo": 0.005633336312228755,
+              "P3_Delta_switch": 0.018549513753312857
+            },
+            "informative_strata": 50
+          },
+          "13-05-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.014445271966686888,
+              "P2_Delta_abs_tempo": 0.005096020830193567,
+              "P3_Delta_switch": 0.014813786294195526
+            },
+            "informative_strata": 51
+          },
+          "16-04-2014": {
+            "estimates": {
+              "P1_Delta_tempo": 0.013071077244618508,
+              "P2_Delta_abs_tempo": 0.0036152563375699315,
+              "P3_Delta_switch": 0.0034386832958786108
+            },
+            "informative_strata": 46
+          },
+          "19-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.019165488859639056,
+              "P2_Delta_abs_tempo": 0.007783535160077572,
+              "P3_Delta_switch": 0.011059377224183223
+            },
+            "informative_strata": 47
+          },
+          "24-04-2014": {
+            "estimates": {
+              "P1_Delta_tempo": 0.014946005187130242,
+              "P2_Delta_abs_tempo": 0.005745447182240352,
+              "P3_Delta_switch": 0.01522665883222267
+            },
+            "informative_strata": 50
+          },
+          "24-04-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.014717082175604948,
+              "P2_Delta_abs_tempo": 0.00496551087977908,
+              "P3_Delta_switch": 0.014665982731133472
+            },
+            "informative_strata": 51
+          },
+          "26-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.005507792692853507,
+              "P2_Delta_abs_tempo": -7.621129664330987e-05,
+              "P3_Delta_switch": 0.008485541684264047
+            },
+            "informative_strata": 45
+          },
+          "29-04-2014": {
+            "estimates": {
+              "P1_Delta_tempo": 0.010522244368781747,
+              "P2_Delta_abs_tempo": 0.000550345698595557,
+              "P3_Delta_switch": 0.012570339360756215
+            },
+            "informative_strata": 49
+          },
+          "31-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.017619655926827335,
+              "P2_Delta_abs_tempo": 0.007239954343389235,
+              "P3_Delta_switch": 0.02064367137518
+            },
+            "informative_strata": 48
+          }
+        },
+        "summary": {
+          "P1_Delta_tempo": {
+            "min": 0.005507792692853507,
+            "max": 0.01972102768930446,
+            "sign_preserved": true
+          },
+          "P2_Delta_abs_tempo": {
+            "min": -7.621129664330987e-05,
+            "max": 0.007820639707256976,
+            "sign_preserved": false
+          },
+          "P3_Delta_switch": {
+            "min": 0.0034386832958786108,
+            "max": 0.027395521436915003,
+            "sign_preserved": true
+          }
+        }
+      }
+    },
+    "sensitivity": {
+      "decision_tree_coda_type": {
+        "meta": {
+          "total_rows": 3933,
+          "post_detachment_rows_excluded": 65,
+          "single_tag_dups_removed": 0,
+          "focal_rows": 1398,
+          "excluded_two_tag_transitions": 103,
+          "eligible_transitions": 1072,
+          "overlapped_transitions": 539,
+          "non_overlapped_transitions": 533,
+          "overlap_pair_col_count": 292
+        },
+        "strata": {
+          "total_strata": 108,
+          "informative_strata": 51,
+          "informative_transitions": 962,
+          "informative_overlapped": 514,
+          "informative_non_overlapped": 448,
+          "informative_dates": [
+            "01-04-2015",
+            "02-03-2015",
+            "07-04-2015",
+            "10-04-2015",
+            "12-04-2016",
+            "12-05-2016",
+            "13-05-2016",
+            "16-04-2014",
+            "19-03-2015",
+            "24-04-2014",
+            "24-04-2016",
+            "26-03-2015",
+            "29-04-2014",
+            "31-03-2015"
+          ],
+          "n_informative_dates": 14,
+          "total_weight": 208.74029753609037
+        },
+        "estimates": {
+          "P1_Delta_tempo": 0.019262658263022793,
+          "P2_Delta_abs_tempo": 0.004672679774330437,
+          "P3_Delta_switch": 0.0051140023472466736
+        },
+        "bootstrap": {
+          "n_dates_resampled": 14,
+          "reps": 2000,
+          "valid_boot_draws": 2000,
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.004600983328718617,
+              0.05060165694610727
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.013562239705585927,
+              0.025692954882804014
+            ],
+            "P3_Delta_switch": [
+              -0.028505695464833263,
+              0.05545568911345151
+            ]
+          }
+        },
+        "permutation": {
+          "reps": 2000,
+          "p_perm": {
+            "P1_Delta_tempo": 0.10794602698650675,
+            "P2_Delta_abs_tempo": 0.6696651674162919,
+            "P3_Delta_switch": 0.8175912043978011
+          }
+        }
+      },
+      "max_gap_5s": {
+        "meta": {
+          "total_rows": 3933,
+          "post_detachment_rows_excluded": 65,
+          "single_tag_dups_removed": 0,
+          "focal_rows": 1398,
+          "excluded_two_tag_transitions": 97,
+          "eligible_transitions": 943,
+          "overlapped_transitions": 488,
+          "non_overlapped_transitions": 455,
+          "overlap_pair_col_count": 267
+        },
+        "strata": {
+          "total_strata": 92,
+          "informative_strata": 47,
+          "informative_transitions": 855,
+          "informative_overlapped": 466,
+          "informative_non_overlapped": 389,
+          "informative_dates": [
+            "01-04-2015",
+            "02-03-2015",
+            "07-04-2015",
+            "10-04-2015",
+            "12-04-2016",
+            "12-05-2016",
+            "13-05-2016",
+            "16-04-2014",
+            "19-03-2015",
+            "24-04-2014",
+            "24-04-2016",
+            "26-03-2015",
+            "29-04-2014",
+            "31-03-2015"
+          ],
+          "n_informative_dates": 14,
+          "total_weight": 180.83662663737033
+        },
+        "estimates": {
+          "P1_Delta_tempo": 0.015134921416942426,
+          "P2_Delta_abs_tempo": 0.0035621823613849264,
+          "P3_Delta_switch": 0.015093843503329367
+        },
+        "bootstrap": {
+          "n_dates_resampled": 14,
+          "reps": 2000,
+          "valid_boot_draws": 2000,
+          "ci95": {
+            "P1_Delta_tempo": [
+              -0.0063801901600860685,
+              0.03792578823743266
+            ],
+            "P2_Delta_abs_tempo": [
+              -0.016791663051944107,
+              0.01735768968682166
+            ],
+            "P3_Delta_switch": [
+              -0.011141109038211305,
+              0.055457018404643864
+            ]
+          }
+        },
+        "permutation": {
+          "reps": 2000,
+          "p_perm": {
+            "P1_Delta_tempo": 0.20739630184907545,
+            "P2_Delta_abs_tempo": 0.7326336831584208,
+            "P3_Delta_switch": 0.49225387306346824
+          }
+        }
+      }
+    },
+    "decision": {
+      "verdict": "NULL_OR_NO_ANSWER_ARTIFACT",
+      "destination": "theories/failed/post-overlap-perturbation.md",
+      "alpha_bonferroni": 0.016666666666666666,
+      "per_estimand": {
+        "P1_Delta_tempo": {
+          "calibration_pass": true,
+          "turned_false_alarms": 0,
+          "family_false_alarms": 0,
+          "perm_pass": false,
+          "ci95_excludes_zero": false,
+          "turned_abs_ge_real": 2,
+          "family_abs_ge_real": 1,
+          "exceeds_95pct_nulls": false,
+          "lodo_sign_preserved": true,
+          "supported": false
+        },
+        "P2_Delta_abs_tempo": {
+          "calibration_pass": true,
+          "turned_false_alarms": 1,
+          "family_false_alarms": 0,
+          "perm_pass": false,
+          "ci95_excludes_zero": false,
+          "turned_abs_ge_real": 11,
+          "family_abs_ge_real": 14,
+          "exceeds_95pct_nulls": false,
+          "lodo_sign_preserved": false,
+          "supported": false
+        },
+        "P3_Delta_switch": {
+          "calibration_pass": true,
+          "turned_false_alarms": 0,
+          "family_false_alarms": 0,
+          "perm_pass": false,
+          "ci95_excludes_zero": false,
+          "turned_abs_ge_real": 10,
+          "family_abs_ge_real": 9,
+          "exceeds_95pct_nulls": false,
+          "lodo_sign_preserved": true,
+          "supported": false
+        }
+      }
+    }
+  },
+  "raw_date_comparison": {
+    "note": "Original 17-raw-date-string grouping retained for comparison (sw061b split across 02-03-2015 and 02-\u05de\u05e8\u05e5-2015).",
+    "real_s19a": {
+      "meta": {
+        "total_rows": 3933,
+        "post_detachment_rows_excluded": 0,
+        "single_tag_dups_removed": 0,
+        "focal_rows": 1423,
+        "excluded_two_tag_transitions": 103,
+        "eligible_transitions": 1090,
+        "overlapped_transitions": 545,
+        "non_overlapped_transitions": 545,
+        "overlap_pair_col_count": 295
+      },
+      "strata": {
+        "total_strata": 109,
+        "informative_strata": 56,
+        "informative_transitions": 979,
+        "informative_overlapped": 521,
+        "informative_non_overlapped": 458,
+        "informative_dates": [
+          "01-04-2015",
+          "02-03-2015",
+          "02-\u05de\u05e8\u05e5-2015",
+          "07-04-2015",
+          "10-04-2015",
+          "12-04-2016",
+          "12-05-2016",
+          "13-05-2016",
+          "16-04-2014",
+          "19-03-2015",
+          "19-\u05de\u05e8\u05e5-2015",
+          "24-04-2014",
+          "24-04-2016",
+          "26-\u05de\u05e8\u05e5-2015",
+          "29-04-2014",
+          "31-03-2015",
+          "31-\u05de\u05e8\u05e5-2015"
+        ],
+        "n_informative_dates": 17,
+        "total_weight": 212.37299424231287
+      },
+      "estimates": {
+        "P1_Delta_tempo": 0.015520866707163874,
+        "P2_Delta_abs_tempo": 0.004101788721493234,
+        "P3_Delta_switch": 0.008695642697735477
+      },
+      "bootstrap": {
+        "n_dates_resampled": 17,
+        "reps": 2000,
+        "valid_boot_draws": 2000,
+        "ci95": {
+          "P1_Delta_tempo": [
+            -0.012025837667209027,
+            0.041683476564748294
+          ],
+          "P2_Delta_abs_tempo": [
+            -0.012732578525699452,
+            0.02152663848506317
+          ],
+          "P3_Delta_switch": [
+            -0.02489942736737716,
+            0.04602870081942648
+          ]
+        }
+      },
+      "permutation": {
+        "reps": 2000,
+        "p_perm": {
+          "P1_Delta_tempo": 0.1889055472263868,
+          "P2_Delta_abs_tempo": 0.6981509245377311,
+          "P3_Delta_switch": 0.7186406796601699
+        }
+      },
+      "lodo": {
+        "per_date": {
+          "01-04-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.019077394724442205,
+              "P2_Delta_abs_tempo": 0.005317092241742523,
+              "P3_Delta_switch": 0.010822525194920201
+            },
+            "informative_strata": 51
+          },
+          "02-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.02231525089490686,
+              "P2_Delta_abs_tempo": 0.006667335210136647,
+              "P3_Delta_switch": 0.01418847575484908
+            },
+            "informative_strata": 50
+          },
+          "02-\u05de\u05e8\u05e5-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.012795656878087447,
+              "P2_Delta_abs_tempo": 0.003279722129765031,
+              "P3_Delta_switch": 0.01227043868925864
+            },
+            "informative_strata": 50
+          },
+          "07-04-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.012429615133555694,
+              "P2_Delta_abs_tempo": 0.0011393381141790568,
+              "P3_Delta_switch": 0.00350038478753697
+            },
+            "informative_strata": 55
+          },
+          "10-04-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.019379273534200162,
+              "P2_Delta_abs_tempo": 0.004776746324771924,
+              "P3_Delta_switch": 0.008065868289060602
+            },
+            "informative_strata": 52
+          },
+          "12-04-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.015032237094748796,
+              "P2_Delta_abs_tempo": 0.006415412321562333,
+              "P3_Delta_switch": 0.014688437449804572
+            },
+            "informative_strata": 54
+          },
+          "12-05-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.014977792118314587,
+              "P2_Delta_abs_tempo": 0.004829737424129196,
+              "P3_Delta_switch": 0.012564366585582371
+            },
+            "informative_strata": 54
+          },
+          "13-05-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.01536101488315858,
+              "P2_Delta_abs_tempo": 0.0042907251600445145,
+              "P3_Delta_switch": 0.008816728995271982
+            },
+            "informative_strata": 55
+          },
+          "16-04-2014": {
+            "estimates": {
+              "P1_Delta_tempo": 0.012986076957803183,
+              "P2_Delta_abs_tempo": 0.003655380286629941,
+              "P3_Delta_switch": 0.0017756927468304945
+            },
+            "informative_strata": 49
+          },
+          "19-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.017703403150993474,
+              "P2_Delta_abs_tempo": 0.005010880691913863,
+              "P3_Delta_switch": 0.0013401262765268646
+            },
+            "informative_strata": 53
+          },
+          "19-\u05de\u05e8\u05e5-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.017804057823711136,
+              "P2_Delta_abs_tempo": 0.005916683314359344,
+              "P3_Delta_switch": 0.011985267074687642
+            },
+            "informative_strata": 54
+          },
+          "24-04-2014": {
+            "estimates": {
+              "P1_Delta_tempo": 0.015868918079430732,
+              "P2_Delta_abs_tempo": 0.004936843332694313,
+              "P3_Delta_switch": 0.009192800328827218
+            },
+            "informative_strata": 54
+          },
+          "24-04-2016": {
+            "estimates": {
+              "P1_Delta_tempo": 0.015624398998982133,
+              "P2_Delta_abs_tempo": 0.004167918633238961,
+              "P3_Delta_switch": 0.008728522669884576
+            },
+            "informative_strata": 55
+          },
+          "26-\u05de\u05e8\u05e5-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.006575226129358778,
+              "P2_Delta_abs_tempo": -0.0010575532960991497,
+              "P3_Delta_switch": 0.0012828145527880841
+            },
+            "informative_strata": 49
+          },
+          "29-04-2014": {
+            "estimates": {
+              "P1_Delta_tempo": 0.0114253210178274,
+              "P2_Delta_abs_tempo": -0.0002656152069247866,
+              "P3_Delta_switch": 0.00658005353088939
+            },
+            "informative_strata": 53
+          },
+          "31-03-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.01593552247945372,
+              "P2_Delta_abs_tempo": 0.004086670018276732,
+              "P3_Delta_switch": 0.008820238174757768
+            },
+            "informative_strata": 55
+          },
+          "31-\u05de\u05e8\u05e5-2015": {
+            "estimates": {
+              "P1_Delta_tempo": 0.01816221566055279,
+              "P2_Delta_abs_tempo": 0.006302341683071817,
+              "P3_Delta_switch": 0.013546828695590232
+            },
+            "informative_strata": 53
+          }
+        },
+        "summary": {
+          "P1_Delta_tempo": {
+            "min": 0.006575226129358778,
+            "max": 0.02231525089490686,
+            "sign_preserved": true
+          },
+          "P2_Delta_abs_tempo": {
+            "min": -0.0010575532960991497,
+            "max": 0.006667335210136647,
+            "sign_preserved": false
+          },
+          "P3_Delta_switch": {
+            "min": 0.0012828145527880841,
+            "max": 0.014688437449804572,
+            "sign_preserved": true
+          }
+        }
+      }
+    }
+  }
+}

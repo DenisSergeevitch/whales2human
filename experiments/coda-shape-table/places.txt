@@ -1,0 +1,2 @@
+S782M, 4 clicks, gap 1 with gap 2: 21 blocks, p = 9.54e-07, in the table 21 and 9.54e-07
+259 pairs of gaps, the same number of blocks in 259. Up to 22 blocks, where p is exact, the two p differ by a factor of 1.03 at most

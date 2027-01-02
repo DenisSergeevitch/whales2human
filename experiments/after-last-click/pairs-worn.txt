@@ -1,0 +1,26 @@
+dive cycles laid on 118 tags. Summed difference in the numbers of clicks: 0.6% of all in the middle, 5.7% at most
+OFF DOMINICA, 23 tags. Share of watches, %, without a click, without a minute above 2 m, without both. Dives below 300 m of ten minutes without a listed click are left out as holes
+   minutes                                                                                   5               10               20               30               45               60
+   from an hour after the first listed click to the last  no click            33.8 (26.8-39.2) 27.0 (19.4-32.9) 15.0 ( 6.7-21.4) 11.8 ( 4.4-17.8)  9.1 ( 2.7-14.1)  7.3 ( 1.9-11.4)
+                                                          no minute above 2 m 74.0 (71.3-77.3) 63.7 (60.2-67.7) 44.4 (40.9-48.5) 28.0 (24.9-30.8)  6.5 ( 4.3- 8.1)  0.1 ( 0.0- 0.2)
+                                                          neither              9.3 ( 5.2-12.6)  3.3 ( 0.8- 5.6)  0.3 ( 0.0- 1.1)  0.0 ( 0.0- 0.0)  0.0 ( 0.0- 0.0)  0.0 ( 0.0- 0.0)
+                                                          moments of 30 min    46,028, no click 5,428, neither 0
+   while the tag sat on the whale                         no click            38.7 (32.4-43.6) 31.6 (24.6-36.9) 19.5 (11.8-25.5) 15.7 ( 8.4-21.7) 12.7 ( 5.8-18.1) 10.5 ( 4.3-15.3)
+                                                          no minute above 2 m 71.4 (68.9-74.5) 61.1 (58.0-64.7) 43.2 (40.0-47.1) 28.2 (25.1-31.4)  7.2 ( 4.9- 9.1)  0.1 ( 0.0- 0.2)
+                                                          neither             11.5 ( 7.8-15.0)  4.4 ( 2.0- 7.1)  0.6 ( 0.0- 1.7)  0.0 ( 0.0- 0.0)  0.0 ( 0.0- 0.0)  0.0 ( 0.0- 0.0)
+                                                          moments of 30 min    56,693, no click 8,913, neither 0
+      the same, without the first hour                    no click            38.0 (31.8-43.2) 31.0 (24.3-36.7) 18.4 (10.7-24.7) 14.8 ( 7.5-20.9) 12.3 ( 5.5-17.7) 10.5 ( 4.3-15.3)
+                                                          no minute above 2 m 71.9 (69.9-74.4) 61.2 (58.5-64.3) 42.3 (39.3-45.8) 26.8 (23.7-29.6)  6.4 ( 4.2- 8.1)  0.1 ( 0.0- 0.2)
+                                                          neither             11.3 ( 7.3-15.4)  4.5 ( 1.7- 7.7)  0.6 ( 0.0- 1.8)  0.0 ( 0.0- 0.0)  0.0 ( 0.0- 0.0)  0.0 ( 0.0- 0.0)
+                                                          moments of 30 min    52,553, no click 7,769, neither 0
+TWO WHALES, the eight dates of which we know how long the tags sat
+   while both tags sat on the whales                                     30 min: one 18.1%, neither 12.6%, left  70%   5 min: P 0.59 Q 0.74 overlap 0.75
+      the same, dives without listed clicks left out by the depth too    30 min: one 17.7%, neither 12.9%, left  73%   5 min: P 0.59 Q 0.73 overlap 0.76
+         2014-04-16, 3.9 h                                               30 min: one 23.8%, neither  0.0%, left   0%   5 min: P 0.58 Q 0.87 overlap 0.49
+         2014-04-24, 6.0 h                                               30 min: one  8.6%, neither  0.0%, left   0%   5 min: P 0.71 Q 0.96 overlap 0.64
+         2014-04-29, 5.3 h                                               30 min: one  5.8%, neither  4.4%, left  76%   5 min: P 0.65 Q 0.79 overlap 0.78
+         2015-03-02, 4.6 h                                               30 min: one  1.3%, neither  0.8%, left  62%   5 min: P 0.71 Q 0.76 overlap 0.93
+         2015-03-19, 5.6 h                                               30 min: one 30.6%, neither 28.1%, left  92%   5 min: P 0.51 Q 0.63 overlap 0.76
+         2015-03-31, 8.5 h                                               30 min: one 25.3%, neither 24.7%, left  98%   5 min: P 0.53 Q 0.59 overlap 0.89
+         2015-04-01, 6.2 h                                               30 min: one  0.0%, neither  0.0%, left   0%   5 min: P 0.71 Q 0.85 overlap 0.80
+         2015-04-10, 4.4 h                                               30 min: one 49.5%, neither 40.5%, left  82%   5 min: P 0.32 Q 0.45 overlap 0.58

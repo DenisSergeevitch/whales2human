@@ -1,0 +1,51 @@
+FRAM F5-17 Mid-Water Three-Ear Wave 2 Blind Test Results
+Plan commit: a68a22891a  |  Files selected: 420  |  Decode errors: 0  |  Min gap: 6.01 h
+Files with >=1 active 30s window: 151/420
+Total active 30s windows: 499  |  Elapsed: 607.8 s  |  Jitter seed: 20261229
+
+--- PRIMARY (z >= 7.5, w <= 7 ms) ---
+  active_windows : 499
+  real 1e / rz   : 138/499 (27.7%) / 15/499 (3.0%) across 5 months ['2016-08', '2016-09', '2016-10', '2016-11', '2016-12']
+  jitter 1e / rz : 2/499 (0.4%) / 0/499 (0.0%)  [real_only=15, jit_only=0, ratio=infx, p=3.052e-05]
+  swap 1e / rz   : 1/499 (0.2%) / 0/499 (0.0%)  [real_only=15, swap_only=0, ratio=infx, p=3.052e-05]
+  spaced files   : real=10/151 | jit=0/151 [ro=10, jo=0, p=9.766e-04] | swap=0/151 [ro=10, so=0, p=9.766e-04]
+  UTC dates (all): real=9/93 | jit=0/93 (p=1.953e-03) | swap=0/93 (p=1.953e-03)
+  excl W1 dates  : wins=11/324 (jit=0, elig_swap_1e=1, elig_swap_rz=0 p=4.883e-04) | files=8/96 (elig_swap=0 p=3.906e-03) | dates=7/57 (jit=0 p=7.812e-03, elig_swap=0 p=7.812e-03)
+  LOMO min exc/rat vs jitter : 10 / infx
+  LOMO min exc/rat vs swap   : 10 / infx
+  Zone B [1120..1752] (632ms): 3 (0.47 per 100ms)
+  Zone C [1780..2200] (420ms): 0 (0.00 per 100ms)  [exact binom p=2.1682e-01, p0=0.6008]
+  Adj-window continuity (rz) : 4/15 (26.7%) [elig=8] vs xfile pairs 1/97 (1.03%)
+  Solver bound (r>=19990 m)  : 1/15 bound hits | interior=14/15
+  Gate 1 (win+enc excess)    : FAIL
+  Gate 2 (Zone B > Zone C)   : FAIL
+  OVERALL                    : FAIL
+
+--- SECONDARY SENSITIVITY (z >= 6.5, w <= 7 ms) ---
+  active_windows : 499
+  real 1e / rz   : 175/499 (35.1%) / 24/499 (4.8%) across 6 months ['2016-08', '2016-09', '2016-10', '2016-11', '2016-12', '2017-07']
+  jitter 1e / rz : 18/499 (3.6%) / 1/499 (0.2%)  [real_only=24, jit_only=1, ratio=24.00x, p=7.749e-07]
+  swap 1e / rz   : 7/499 (1.4%) / 0/499 (0.0%)  [real_only=24, swap_only=0, ratio=infx, p=5.960e-08]
+  spaced files   : real=18/151 | jit=1/151 [ro=17, jo=0, p=7.629e-06] | swap=0/151 [ro=18, so=0, p=3.815e-06]
+  UTC dates (all): real=15/93 | jit=1/93 (p=6.104e-05) | swap=0/93 (p=3.052e-05)
+  excl W1 dates  : wins=16/324 (jit=1, elig_swap_1e=4, elig_swap_rz=0 p=1.526e-05) | files=13/96 (elig_swap=0 p=1.221e-04) | dates=10/57 (jit=1 p=1.953e-03, elig_swap=0 p=9.766e-04)
+  LOMO min exc/rat vs jitter : 17 / 18.00x
+  LOMO min exc/rat vs swap   : 18 / infx
+  Zone B [1120..1752] (632ms): 7 (1.11 per 100ms)
+  Zone C [1780..2200] (420ms): 2 (0.48 per 100ms)  [exact binom p=2.3322e-01, p0=0.6008]
+  Adj-window continuity (rz) : 4/24 (16.7%) [elig=15] vs xfile pairs 7/267 (2.62%)
+  Solver bound (r>=19990 m)  : 1/24 bound hits | interior=23/24
+  Gate 1 (win+enc excess)    : PASS
+  Gate 2 (Zone B > Zone C)   : FAIL
+  OVERALL                    : PARTIAL
+
+Descriptive Hilbert-peak polarity (sec 1st echo, n=175): median=-0.0074, frac_neg=0.560
+Descriptive cross-echo cepstrum IPI (pri rz, SNR>=2.0): E1 vs Dir [n=12, median_abs_diff=1.094 ms, frac_le_0.5ms=0.250] | E2 vs Dir [n=14, median_abs_diff=1.448 ms, frac_le_0.5ms=0.286]
+
+Monthly breakdown (files / act_files / act_wins / pri_rz / pri_rz_files / sec_rz / pri_B / pri_C / sec_B / sec_C):
+  2016-08: files=70  act_files=31  act= 88  pri_rz= 4 ( 2f)  sec_rz= 6  pri_B= 0  pri_C= 0  sec_B= 1  sec_C= 1
+  2016-09: files=70  act_files=35  act=143  pri_rz= 5 ( 2f)  sec_rz= 6  pri_B= 0  pri_C= 0  sec_B= 0  sec_C= 0
+  2016-10: files=70  act_files=28  act= 93  pri_rz= 2 ( 2f)  sec_rz= 3  pri_B= 3  pri_C= 0  sec_B= 4  sec_C= 1
+  2016-11: files=70  act_files=26  act= 85  pri_rz= 2 ( 2f)  sec_rz= 5  pri_B= 0  pri_C= 0  sec_B= 1  sec_C= 0
+  2016-12: files=70  act_files=13  act= 40  pri_rz= 2 ( 2f)  sec_rz= 3  pri_B= 0  pri_C= 0  sec_B= 0  sec_C= 0
+  2017-07: files=70  act_files=18  act= 50  pri_rz= 0 ( 0f)  sec_rz= 1  pri_B= 0  pri_C= 0  sec_B= 1  sec_C= 0

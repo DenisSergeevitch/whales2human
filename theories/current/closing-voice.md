@@ -78,6 +78,16 @@ and every kept event matches.
 | Unclassified (blank `Focal`, all `sw133b`) | 3 | 0 | — | — | — | — | — |
 | Transfer (`sw103a`) | 0 | 0 | — | — | — | — | — |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the p = .035 goes.
+It is 13 / 5, p = .096, and 12 / 6, p = .24 with the joined codas cut
+apart too. The focal events give 16 / 8, p = .15. With the second
+reference [below](#why-this-does-not-settle-the-question) 18 / 7 becomes
+18 / 8, p = .076, so both references now give the same verdict. Still 0
+far events among the wearer's own.
+
 - **Development focal.** 29 events on 2 March 2015 (ATWOOD, `sw061b`) and one
   on 19 March (FORK). Tail sizes 1, 2 and 3 or more: 2, 21 and 7. W01 held in
   29 of 30. Every tail median sits 0.008–0.054 ms from the coda's core.
@@ -234,5 +244,9 @@ direction separates the same-size companion that pulse spacing could not. It
 would not settle attribution: #914 found that two animals can share a delay,
 and 2.1 µs already exceeds its 2 µs bound for "same direction". The 17 focal
 events without audio would still need a multichannel recording.
+
+*Added 2026-12-24:* the shape of the clicks on both microphones agrees with
+this measurement in all 16 calls ([T-2698](ending-sound.md)). It also shows
+that the long gap of line 52 holds a click that nobody marked.
 
 [Reproduce](../../experiments/README.md#closing-gap-voice-check) · [T03](endings.md) · [W01](../../discoveries/closing.md)

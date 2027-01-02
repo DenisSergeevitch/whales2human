@@ -2,6 +2,8 @@
 
 **Not supported.** People often end a talk with a set phrase. We looked for one in sperm whales. A tagged whale fell silent for a minute after 28 of 460 codas it heard from others, and the kind of coda it had heard did not tell when (p = .80). Adding the kind made held-out forecasts slightly worse. A set phrase that silences one listener in five would very likely have been found. One in ten could have been missed.
 
+*Qualified on 24 December 2026.* [Run on people who say goodbye](../current/goodbye-control.md), this test notices it in 60 of 100 samples with as many decisions, and in 33 with as many silences too. A goodbye hidden in a broad kind is then noticed in 36, or 39 without the listener's own last kind in the model. Separately, other whales called on in 24 of the 28 silences below. So the result is about one listener dropping out and says little about how a whole exchange ends.
+
 @kateryna-che · [#1661](https://github.com/DenisSergeevitch/whales2human/pull/1661) · 22 December 2026 · exploratory, on spent dates. Question, plan, scoring and recount by Claude through Claude Code
 · [plan, public before the score](../../experiments/closing-word/plan.md) · [output](../../experiments/closing-word/output.txt) · [planned checks](../../experiments/closing-word/checks-output.txt) · [replay](../../experiments/README.md#closing-word)
 
@@ -31,6 +33,8 @@ The largest of the four differences is ordinary, **p = .80**. The kind heard cos
 ## A lead that did not survive
 
 Read backwards in time, long codas of others (6 clicks or more) stood before the wearer's *first* coda after a silence more often: +9 points, p = .058, and +12 points, p = .012, with the coverage rule off. That could be an *opening* word. So after the score we asked it forwards: does a wearer that has been silent for a minute start to call after a long coda? In [six variants](../../experiments/closing-word/break-silence-output.txt) the smallest p is .18, the difference runs from −7 to +13 points, and the kind heard worsens the forecast in five of them. The backward excess is not a forecast of a listener.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired this lead is weaker still. The +12 points, p = .012, become +10, p = .049, and +8, p = .23 with the joined codas cut apart too. The planned test gives p = .94 and .95.
 
 ## What this cannot say
 

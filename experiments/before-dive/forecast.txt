@@ -1,0 +1,13 @@
+python3 -IB forecast.py DATA
+new codas tags days 29 16 15
+codas days wins min_training_days baseline adjusted gain clipped_gain outside
+primary 28 14 7 13 +0.2061370 +0.2072467 -0.0011097 -0.0011097 0
+mirror 28 14 6 13 +0.0320810 +0.0333303 -0.0012493 -0.0012493 0
+no trend 29 15 8 14 +0.1981501 +0.1837580 +0.0143921 +0.0143921 0
+later 29 15 7 14 +0.1937083 +0.1992330 -0.0055247 -0.0055247 0
+day omissions and scored 33 33
+omission range codas days 24-28 13-14
+gain range -0.0098876 +0.0143712
+prediction failed
+specificity paired codas days 23 13
+paired gains at onsets / matched control moments +0.0255732 -0.0270019

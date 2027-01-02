@@ -1,0 +1,21 @@
+new_tracks 7053
+bearing_pairs 3762
+echo_pairs 857
+scored_pairs 586
+recorder_days 37
+recorders 4
+drop_echo 2905
+drop_no_comparison 271
+primary 5.883821
+day_spread -154.001545 182.307324
+shift_p 0.4050
+VERDICT inconclusive
+without_empty_kind_primary 2.734203 pairs 388
+without_BLE2018-508_primary 2.464247 pairs 391
+recorder BLE2017-501 pairs 3 primary -1.720076
+recorder BLE2018-384 pairs 199 primary 22.798529
+recorder BLE2018-508 pairs 195 primary 34.095308
+recorder BLE2019-705 pairs 189 primary -25.047171
+raw_close_new -0.980700
+share_close_new_positive 0.501706
+busiest BLE2018-508 20180910 primary_without 5.224671

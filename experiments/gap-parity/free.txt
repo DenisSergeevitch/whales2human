@@ -1,0 +1,32 @@
+Synthetic cases 156 with h negative / zero / positive 76 48 32
+Exact length-four word and answer comparisons 24000
+Exact interpolation grids 12
+Upper construction at r=2, length 10, distinct words per moment 46 88 308 843
+Exact moment checks 624
+N  words  surviving monomials  largest shear degree
+1 2 2 1
+2 12 20 1
+3 72 166 2
+4 432 1226 3
+5 2592 9164 4
+r  n  t  marks from published upper construction  lower-bound target
+2 3 1 10 10
+3 5 2 16 16
+4 7 3 18 18
+5 9 4 24 24
+6 11 5 26 26
+7 13 6 32 32
+8 15 7 34 34
+9 17 8 40 40
+10 19 9 42 42
+r | minimum lengths for J=0,...,r | ranks at J=r without / with E
+2 | 14 10 10 | 0 0
+3 | 20 16 16 16 | 2 1
+4 | 26 22 22 18 18 | 0 0
+5 | 32 28 28 24 24 24 | 4 3
+6 | 38 34 34 30 30 26 26 | 0 0
+7 | 44 40 40 36 36 32 32 32 | 6 5
+8 | 50 46 46 42 42 38 38 34 34 | 0 0
+9 | 56 52 52 48 48 44 44 40 40 40 | 8 7
+10 | 62 58 58 54 54 50 50 46 46 42 42 | 0 0
+63 quota cases | 1160 boundary evaluations, with repeats

@@ -1,0 +1,89 @@
+Blake {'close': 106, 'files': 671, 'incomplete': 264, 'listed': 969, 'missing': 7, 'paced': 261, 'pairs': 133, 'poor fit': 292, 'slow': 6, 'sparse': 18, 'starts': 545, 'tracks': 302}
+scored files, tracks, pairs 32 92 76
+windows by recorder {'BLE2017-501': 150}
+UTC date  windows  pace   level  bearing  (percent correct, ties split)
+20180206       19   78.95   68.42  100.00
+20180217        5   60.00   70.00  100.00
+20180324        1    0.00  100.00  100.00
+20180330        8   75.00   81.25  100.00
+20180331       97   62.89   64.95  100.00
+20180401       11   36.36   54.55  100.00
+20180403        2   50.00  100.00  100.00
+20180430        6   83.33   83.33  100.00
+20180604        1  100.00  100.00  100.00
+150 windows on 9 dates in 7 weeks
+date means 60.73 80.28 100.00
+pace correct/reversed/tied 96 54 0
+level correct/reversed/tied 99 47 4
+bearing correct/reversed/tied 150 0 0
+pace - level -19.55 pp, 95% [-48.50, -1.72]
+omit one week [-24.91, -9.50]
+At least 40 degrees
+77 windows on 7 dates in 5 weeks
+date means 57.81 81.50 100.00
+pace correct/reversed/tied 54 23 0
+level correct/reversed/tied 55 19 3
+bearing correct/reversed/tied 77 0 0
+pace - level -23.69 pp, 95% [-62.18, -3.95]
+omit one week [-30.23, -10.97]
+Both at least 20 dB
+UTC date  windows  pace   level  bearing  (percent correct, ties split)
+20180206        7   85.71   57.14  100.00
+20180217        5   60.00   70.00  100.00
+20180330        2  100.00   75.00  100.00
+20180331       62   69.35   64.52  100.00
+20180430        1  100.00    0.00  100.00
+20180604        1  100.00  100.00  100.00
+78 windows on 6 dates in 5 weeks
+date means 85.84 61.11 100.00
+pace correct/reversed/tied 56 22 0
+level correct/reversed/tied 48 26 4
+bearing correct/reversed/tied 78 0 0
+pace - level +24.74 pp, 95% [+1.64, +60.00]
+omit one week [+9.68, +31.68]
+Fast tracks checked with half their clicks
+33 windows on 6 dates in 5 weeks
+date means 67.78 76.11 100.00
+pace correct/reversed/tied 22 11 0
+level correct/reversed/tied 21 9 3
+bearing correct/reversed/tied 33 0 0
+pace - level -8.33 pp, 95% [-34.00, +10.00]
+omit one week [-21.25, +0.00]
+Window-weighted gain, pp -3.33
+All windows on dates with a loud pair, gain in pp -1.3
+Other {'close': 46, 'files': 2464, 'incomplete': 99, 'listed': 3528, 'missing': 6, 'outside': 61, 'paced': 396, 'pairs': 201, 'poor fit': 922, 'slow': 81, 'sparse': 7, 'starts': 170, 'tracks': 479}
+scored files, tracks, pairs 7 18 9
+windows by recorder {'HAT2018-381': 9, 'WIL2018-379': 3, 'SAV2018-505': 0, 'JAX2018-494': 0}
+UTC date  windows  pace   level  bearing  (percent correct, ties split)
+20180630        2   50.00   25.00  100.00
+20180703        1  100.00  100.00  100.00
+20180830        1    0.00  100.00  100.00
+20180930        2  100.00   50.00  100.00
+20181003        4   75.00   25.00  100.00
+20181005        2  100.00   50.00  100.00
+12 windows on 6 dates in 5 weeks
+date means 70.83 58.33 100.00
+pace correct/reversed/tied 9 3 0
+level correct/reversed/tied 5 6 1
+bearing correct/reversed/tied 12 0 0
+pace - level +12.50 pp, 95% [-45.00, +46.43]
+omit one week [-6.25, +35.00]
+At least 40 degrees
+2 windows on 2 dates in 2 weeks
+date means 50.00 100.00 100.00
+pace correct/reversed/tied 1 1 0
+level correct/reversed/tied 2 0 0
+bearing correct/reversed/tied 2 0 0
+pace - level -50.00 pp, 95% [-100.00, +0.00]
+omit one week [-100.00, +0.00]
+Both at least 20 dB
+no windows
+Fast tracks checked with half their clicks
+6 windows on 2 dates in 2 weeks
+date means 87.50 37.50 100.00
+pace correct/reversed/tied 5 1 0
+level correct/reversed/tied 2 4 0
+bearing correct/reversed/tied 6 0 0
+pace - level +50.00 pp, 95% [+50.00, +50.00]
+omit one week [+50.00, +50.00]
+Window-weighted gain, pp 29.17

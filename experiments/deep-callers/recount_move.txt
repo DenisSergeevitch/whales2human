@@ -1,0 +1,4 @@
+53 readable calls with an echo at 100 ms or more, the way of 27 is known (3 up, 6 down, 18 level) in 11 encounters; 2 passed over because the first program did not choose them for a look
+9 votes: 4 on the move, 1 up, 3 down
+2.5 of 9 would be on the move if they did as hunting whales; p = 0.21; at most 79% of deep callers are on the move
+UNDECIDED

@@ -1,0 +1,23 @@
+ONLY WHERE THE WHALE POINTS, Dominica: +0.32 dB for twice the gap (-0.28 to +0.85), 804 tracks of 23 tags, 16 tags above zero
+ANSWER: cannot tell
+beside it
+  a beam from a source 0.6 m wide, -24 dB to all sides: +0.24 dB for twice the gap (-0.37 to +0.78), 804 tracks of 23 tags, 16 tags above zero
+  a beam from a source 1.0 m wide, -24 dB to all sides: +0.38 dB for twice the gap (-0.06 to +0.76), 804 tracks of 23 tags, 17 tags above zero
+  a beam from a source 0.77 m wide, -15 dB to all sides: +0.15 dB for twice the gap (-0.08 to +0.35), 804 tracks of 23 tags, 17 tags above zero
+  a beam from a source 0.77 m wide, -30 dB to all sides: +0.35 dB for twice the gap (-0.47 to +1.08), 804 tracks of 23 tags, 16 tags above zero
+  the beam 10 degrees below the axis of the body: -0.80 dB for twice the gap (-1.43 to -0.24), 804 tracks of 23 tags, 9 tags above zero
+  the beam 10 degrees above the axis of the body: +1.18 dB for twice the gap (+0.64 to +1.72), 804 tracks of 23 tags, 19 tags above zero
+  males off Norway, train by train: +0.98 dB for twice the gap (-0.07 to +2.63), 507 tracks of 7 tags, 6 tags above zero
+after the count: the beam that Zimmer and others 2005 fitted, 1.1 m wide
+  Dominica: +0.35 dB for twice the gap (-0.01 to +0.67), 804 tracks of 23 tags, 18 tags above zero
+  males off Norway, train by train: +0.47 dB for twice the gap (-0.16 to +1.54), 507 tracks of 7 tags, 5 tags above zero
+after the count: recorders as far below the whale as ours, not at its own height
+  middle -4.0 degrees, half of them -8.0 to +1.0
+  Dominica, 0.77 m: +0.74 dB for twice the gap (+0.16 to +1.27), 804 tracks of 23 tags, 17 tags above zero
+  males off Norway, 0.77 m: +0.92 dB for twice the gap (-0.06 to +2.34), 507 tracks of 7 tags, 6 tags above zero
+  Dominica, 1.1 m: +0.62 dB for twice the gap (+0.28 to +0.95), 804 tracks of 23 tags, 18 tags above zero
+  males off Norway, 1.1 m: +0.47 dB for twice the gap (-0.15 to +1.39), 507 tracks of 7 tags, 6 tags above zero
+  Dominica, 1.1 m, all recorders 8 degrees below the whale: +0.95 dB for twice the gap (+0.60 to +1.29), 804 tracks of 23 tags, 20 tags above zero
+  Dominica, 1.1 m, all recorders 4 degrees below the whale: +0.67 dB for twice the gap (+0.31 to +1.00), 804 tracks of 23 tags, 18 tags above zero
+  Dominica, 1.1 m, all recorders 4 degrees above the whale: -0.01 dB for twice the gap (-0.38 to +0.31), 804 tracks of 23 tags, 13 tags above zero
+  Dominica, 1.1 m, all recorders 8 degrees above the whale: -0.39 dB for twice the gap (-0.78 to -0.06), 804 tracks of 23 tags, 8 tags above zero

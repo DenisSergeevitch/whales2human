@@ -1,0 +1,7 @@
+other places with hunting whales, 8 kHz: a row in 0 of 400 pieces
+VAC2019-510 by day outside July and August: a row in 0 of 165 usable pieces. False share to reckon with 2.2%, so a night of 24 pieces needs 4
+VAC2018-506 by day outside July and August: a row in 0 of 226 usable pieces. False share to reckon with 1.6%, so a night of 24 pieces needs 4
+VAC2018-506, callers planted in 240 pieces without a row: found
+  24 clicks: 12 dB over the background 0%, 15 dB over the background 8%, 18 dB over the background 83%, 21 dB over the background 100%, 24 dB over the background 100%
+  60 clicks: 12 dB over the background 0%, 15 dB over the background 27%, 18 dB over the background 98%, 21 dB over the background 100%, 24 dB over the background 100%
+GATE for VAC2018-506: 60 clicks 18 dB over the background found in 98%, asked for 80%: open

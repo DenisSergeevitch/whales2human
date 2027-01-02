@@ -1,0 +1,32 @@
+panel 21 tags; 21 whale-days; 13 dates; 12 groups
+2014-04-16 {"forecast": 10, "left_truncated_first": 1, "no_completed_previous": 2, "tags": 2, "target": 10, "worn_runs": 13}
+2014-04-24 {"forecast": 9, "left_truncated_first": 2, "no_completed_previous": 2, "tags": 2, "target": 8, "target_unobserved": 1, "worn_runs": 13}
+2014-04-29 {"forecast": 12, "no_completed_previous": 2, "tags": 2, "target": 12, "worn_runs": 14}
+2015-03-02 {"forecast": 6, "no_completed_previous": 1, "tags": 1, "target": 5, "target_unobserved": 1, "worn_runs": 7}
+2015-03-19 {"forecast": 15, "no_completed_previous": 3, "previous_pace": 1, "tags": 3, "target": 15, "worn_runs": 19}
+2015-03-26 {"forecast": 6, "no_completed_previous": 1, "tags": 1, "target": 6, "worn_runs": 7}
+2015-03-31 {"ended_before_cutoff": 1, "forecast": 11, "no_completed_previous": 2, "tags": 2, "target": 11, "worn_runs": 14}
+2015-04-01 {"forecast": 14, "no_completed_previous": 2, "tags": 2, "target": 14, "worn_runs": 16}
+2015-04-07 {"forecast": 6, "no_completed_previous": 1, "tags": 1, "target": 6, "worn_runs": 7}
+2015-04-10 {"forecast": 9, "no_completed_previous": 2, "tags": 2, "target": 9, "worn_runs": 11}
+2016-04-24 {"left_truncated_first": 1, "tags": 1, "worn_runs": 1}
+2016-05-12 {"forecast": 9, "no_completed_previous": 2, "tag_without_clock": 1, "tags": 2, "target": 9, "worn_runs": 11}
+coverage {"ended_before_cutoff": 1, "forecast": 107, "left_truncated_first": 4, "no_completed_previous": 20, "previous_pace": 1, "tag_without_clock": 1, "tags": 21, "target": 105, "target_unobserved": 2, "worn_runs": 133} prefix guards 107
+prospective history gaps {"three_way": 41, "training_groups_missing": 35, "true_history_missing": 29}
+true history hunts/groups/wearers 41 6 5 MAE 0.032899 0.037529
+three-way hunts/groups/wearers 41 6 5 MAE 0.032899 0.037529 0.038500
+same-family hunts/groups/wearers 24 4 3 MAE 0.039984 0.058959 0.045508
+date 2015-03-26 n 6 MAE 0.014738 0.023267 0.018378
+date 2015-03-31 n 5 MAE 0.015004 0.018689 0.016430
+date 2015-04-01 n 8 MAE 0.028210 0.022393 0.032703
+date 2015-04-07 n 6 MAE 0.036650 0.035356 0.041852
+date 2015-04-10 n 7 MAE 0.067603 0.073893 0.065892
+date 2016-05-12 n 9 MAE 0.035190 0.051577 0.055743
+gains -0.004630 +0.000971
+leave-group/whale min/max gain versus context and wrong: -0.014686/+0.000398 -0.011115/+0.007013
+prospective verdict: increment defeated on this panel
+
+verified tags, nominal dates, groups, runs, forecasts, targets: 21 13 12 133 107 105
+verified three-way hunts/groups/wearers: 41 6 5
+independent context/own/wrong MAE: 0.032899324 0.037529101 0.038499734
+own versus context hunt wins/ties/losses: 18 0 23

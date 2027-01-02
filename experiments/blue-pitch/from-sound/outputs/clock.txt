@@ -1,0 +1,4 @@
+ten-minute marks: 1287 on 9 days; largest prediction error at the mark among the top 5% of the piece: 67 (at a place without a mark 60)
+larger than at any place without a mark (9.4 times the usual error): 1: 20220822 at 17400 s, 19.7 times
+midnights: 36; top 5%: 8 (at a place without a join 1), larger than anything else in the piece: 6, larger than at any place without a mark: 3
+  20160916, 20171124, 20180803, 20190904, 20200424, 20201229, 20251115, 20260418

@@ -1,0 +1,140 @@
+--- a/experiments/caller-hunts/callers.py
++++ b/experiments/caller-hunts/callers.py
+@@ -189,7 +189,8 @@
+     for rec, (t, v, w) in clicks(folder, name, sorted(long)).items():
+         for k in [k for k in np.unique(w[w >= 0]) if (w == k).sum() >= 60]:
+             g = v[w == k].mean(0); g /= np.linalg.norm(g); f = steady(t, v, g, long[rec])[0]; z = np.arange(14, len(f)); z = z[f[z - 14] & f[z - 7] & f[z]]
+-            out += [len(z), *((np.searchsorted(s, z) == np.searchsorted(s, z + rule.APART)).sum() for s in (rule.slow(t, v, g), rule.slow(t, v, g, True)))]
++            out += [len(z), *(rule.quiet(rule.neighbours(t, v, g, first), z, z + rule.APART).sum()
++                              for first in (False, True))]
+     return out
+
+
+--- a/experiments/caller-hunts/second.py
++++ b/experiments/caller-hunts/second.py
+@@ -77,16 +77,25 @@
+ def lies(on, x, y): i = bisect.bisect_left(on, x); return i < len(on) and on[i] + 15 <= y             # a window between x and y
+ def begins(on, x, y): i = bisect.bisect_left(on, x); return i < len(on) and on[i] <= y
+ def slow(clicks, u):
+-    """The clicks within 10 degrees of u that have no other within 6 degrees of them more than 0.12 and up to 0.4 s before or after."""
+-    at, out = [t for t, _ in clicks], []
+-    for t, v in clicks:
+-        if within(v, u, 10) and not any(.12 < abs(s - t) <= .4 and within(v, w, 6) for s, w in clicks[bisect.bisect_left(at, t - .41):bisect.bisect_right(at, t + .41)]): out.append(t)
+-    return out
++    return [t for t, _ in clicks], clicks, u
+
+
+-def clicked(t, x, y): i = bisect.bisect_left(t, x); return i < len(t) and t[i] < y
++def clicked(info, x, y, reverse=False):
++    at, clicks, u = info
++    lo, hi = bisect.bisect_left(at, x), bisect.bisect_left(at, y)
++    for t, v in clicks[lo:hi]:
++        if not within(v, u, 10):
++            continue
++        start = lo if reverse else bisect.bisect_left(at, t - .41)
++        stop = bisect.bisect_right(at, t + .41) if reverse else hi
++        if not any(.12 < abs(s-t) <= .4 and within(v, w, 6)
++                   for s, w in clicks[start:stop]):
++            return True
++    return False
++
++
+ def forth(c, a, z): return not lies(c["on"], a - 45, z + 3) and not clicked(c["near"], z, z + 3), begins(c["on"], z + 3, z + 30)
+-def back(c, a, z): return not begins(c["on"], a - 3, z + 30) and not clicked(c["near"], a - 3, a), lies(c["on"], a - 45, a - 3)
++def back(c, a, z): return not begins(c["on"], a - 3, z + 30) and not clicked(c["near"], a - 3, a, reverse=True), lies(c["on"], a - 45, a - 3)
+
+
+ def shifted(c, d, end): a = round((c["a"] + d) % end if d else c["a"], 3); return a, round(a + c["z"] - c["a"], 3)
+--- a/experiments/caller-hunts/second_tags.py
++++ b/experiments/caller-hunts/second_tags.py
+@@ -47,7 +47,15 @@
+     a, z = round(a, 3), round(z, 3)
+     if a < 45 or z + 45 > int(end[tag]): return None
+     on = hunts[tag]; first = lambda x: next(iter(on[bisect.bisect_left(on, x):][:1]), 1e9)                # the first steady second from x on
+-    clicked = lambda x, y: bisect.bisect_left(heard[tag], x) < bisect.bisect_left(heard[tag], y)
++    def clicked(x, y):
++        t = heard[tag]
++        lo, hi = bisect.bisect_left(t, x), bisect.bisect_left(t, y)
++        for mark in t[lo:hi]:
++            start = bisect.bisect_left(t, mark - .41) if forth else lo
++            stop = hi if forth else bisect.bisect_right(t, mark + .41)
++            if not any(.12 < abs(s-mark) <= .4 for s in t[start:stop]):
++                return True
++        return False
+     if forth: return None if first(a - 45) + 15 <= z + 3 or clicked(z, z + 3) else first(z + 3) <= z + 30
+     return None if first(a - 3) <= z + 30 or clicked(a - 3, a) else first(a - 45) + 15 <= a - 3
+
+@@ -55,7 +63,7 @@
+ hunts, heard, end, own, other = {}, {}, {}, {}, {}
+ for tag, rows in codas.items():
+     t = sorted(clicks[tag]); t = [x if x < 6432 else x - 11.23 for x in t if x < 6432 or x > 6443.23] if tag == "sw091a" else t
+-    t = [x for x in t if not any(a - .05 <= x <= z + .05 for a, z, _ in rows)]; end[tag] = max(t[-1], *(z for _, z, _ in rows)); hunts[tag], heard[tag] = steady(t, end[tag]), [x for x in t if not any(.12 < abs(y - x) <= .4 for y in t[bisect.bisect_left(t, x - .41):bisect.bisect_right(t, x + .41)])]
++    t = [x for x in t if not any(a - .05 <= x <= z + .05 for a, z, _ in rows)]; end[tag] = max(t[-1], *(z for _, z, _ in rows)); hunts[tag], heard[tag] = steady(t, end[tag]), t
+     own[tag], other[tag] = ([(a, z) for a, z, o in rows if o == who] for who in (True, False))
+
+
+--- a/experiments/caller-hunts/steady.py
++++ b/experiments/caller-hunts/steady.py
+@@ -48,10 +48,48 @@
+     return t[~quick & (v @ u > cosd(CONE))]
+
+
++def neighbours(t, v, u, first=False):
++    """Store the closest qualifying time on each side of a candidate."""
++    keep = v @ u > cosd(CONE if first else CONE + KIN)
++    t, v = t[keep], v[keep]
++    left, right = np.full(len(t), -np.inf), np.full(len(t), np.inf)
++    for k in range(1, len(t)):
++        gap = t[k:] - t[:-k]
++        match = gap <= SLOW
++        if not match.any():
++            break
++        if not first:
++            match &= (gap > REPEAT) & ((v[k:] * v[:-k]).sum(1) > cosd(KIN))
++        i = np.flatnonzero(match)
++        left[i+k] = np.maximum(left[i+k], t[i])
++        right[i] = np.minimum(right[i], t[i+k])
++    here = v @ u > cosd(CONE)
++    return t[here], left[here], right[here]
++
++
++def quiet(info, x, y, reverse=False):
++    """Check [x,y) against clicks before y or, in reverse, from x on."""
++    if not isinstance(info, tuple):  # empty room-only fixture
++        assert not len(info)
++        return np.ones_like(x, dtype=bool)
++    t, left, right = info
++    i, stop = np.searchsorted(t, x), np.searchsorted(t, y)
++    ok = np.ones_like(i, dtype=bool)
++    while (live := np.flatnonzero(ok & (i < stop))).size:
++        j = i[live]
++        if reverse:
++            slow_now = np.isposinf(right[j]) & (left[j] < x[live])
++        else:
++            slow_now = np.isneginf(left[j]) & (right[j] >= y[live])
++        ok[live] = ~slow_now
++        i[live] += 1
++    return ok
++
++
+ def steady(t, v, u, end):
+     """For every whole second s: does a whale within 10 degrees of u click steadily from s to s + 15? A window lies inside the recording.
+-    Its clicks lie within 3 degrees of one direction. The densest one is tried first, then the densest one 6 degrees away from it, and so on. The second answer is the times of all slow clicks within 10 degrees."""
+-    clicked, near = slow(t, v, u, FIRST), v @ u > cosd(CONE + TIGHT); t, v = t[near], v[near]; out = np.zeros(max(int(end - SPAN) + 1, 0), bool)
++    Its clicks lie within 3 degrees of one direction. The densest one is tried first, then the densest one 6 degrees away from it, and so on. The second answer is a neighbour index for slow clicks."""
++    clicked, near = neighbours(t, v, u, FIRST), v @ u > cosd(CONE + TIGHT); t, v = t[near], v[near]; out = np.zeros(max(int(end - SPAN) + 1, 0), bool)
+     for s in range(len(out)):
+         i, j = np.searchsorted(t, (s, s + SPAN)); q, w = t[i:j], v[i:j]
+         if j - i <= LEAST: continue
+@@ -72,10 +110,9 @@
+     a = np.atleast_1d(np.asarray(a, float)).round(3); z = (a + long).round(3); c = np.r_[0, np.cumsum(flag)]; top = len(flag)
+     lo, hi = np.ceil(a - SILENT).astype(int), np.floor(z + SILENT - SPAN).astype(int); room = (a >= SILENT) & (z + SILENT <= top - 1 + SPAN)      # the last is the length of the recording in whole seconds
+     some = lambda x, y: c[np.clip(y + 1, 0, top)] - c[np.clip(x, 0, top)] > 0                      # a steady window that begins from second x to second y
+-    still = lambda x, y: np.searchsorted(t, x) == np.searchsorted(t, y)                             # no slow click from x to y
+     before, after = some(lo, np.floor(z + APART - SPAN).astype(int)), some(np.ceil(z + APART).astype(int), hi)
+     later, earlier = some(np.ceil(a - APART).astype(int), hi), some(lo, np.floor(a - APART - SPAN).astype(int))
+-    out, back = room & ~before & still(z, z + APART), room & ~later & still(a - APART, a); return np.stack([room, out, out & after, back, back & earlier], -1)
++    out, back = room & ~before & quiet(t, z, z + APART), room & ~later & quiet(t, a - APART, a, reverse=True); return np.stack([room, out, out & after, back, back & earlier], -1)
+
+
+ def moved(clicking, a, long, end):

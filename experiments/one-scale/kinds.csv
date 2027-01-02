@@ -1,0 +1,45 @@
+test,page,compares,what the page sets against what
+F05,fast-listener,kinds,a fast against a slower opening
+T-131,matched-reply,kinds,a reply that copies against one that does not
+T-11,overlap,call or none,another series begins in the last gap against no start there
+T-53,resurfacing,kinds,a slower against a fast opening
+T-38,sixth-click,kinds,a call with a sixth click against one without
+T-403,size-reply,kinds,a caller with a larger against a smaller pulse interval
+T-51,thirdvoice,kinds,two starts of others close together against farther apart
+T-156,timing-risk,kinds,an unusual against a usual interval in the other's call
+T-31,recipient-roll,kinds,a slow against a fast opening
+T-335,caller-acceleration,kinds,a caller that speeds up against a steady or slowing one
+T-386,voice-reply,kinds,a caller with a like against an unlike pulse interval
+T-427,second-sensor,call or none,another whale's coda has just ended against like moments without one
+T-500,phase-entry,call or none,another voice starts in the pause against no such start
+T-211,long-return,kinds,a fast against a slower opening
+T-1317,unanswered,call or none,another voice within ten seconds against none
+T-1832,type-change-turn,kinds,the other changes its type of call against repeats it
+T-2637,same-call-again,call or none,another whale called in between against none did
+T01,within-tag-listener,kinds,a fast against a slower opening
+T-325,paired-stay,kinds,a fast against a slower opening
+T-33,next-role,kinds,a split against another opening
+T-80,recipient-latency,kinds,a fast against a slower opening
+T-1280,repeat-dose,kinds,a type heard twice in a row against one just changed to
+T-697,rhythm-bend,call or none,another whale starts between two calls against none does
+T-135,type-switch,kinds,the other changes its type of call against keeps it
+T-73,opening-instability,kinds,the other changes its pace against keeps it
+T-604,missed-beat,kinds,the other missed its own rhythm (early or late) against kept it
+T-388,first-voice,kinds,a caller with a like against an unlike pulse interval
+T-512,repeat-emphasis,kinds,a repeat with a drawn-out ending against one without
+T-302,slower-restatement,kinds,a brief against a longer call in between
+T-565,click-vowel,call or none,"another whale's click in the gap against no click there. The cue ""another whale's kind of click"" in whales.csv is wrong"
+T-370,deep-cadence,kinds,codas nearby come faster against not faster
+T-446,audience-identity,kinds,two or more other voices against one
+T-416,chorus-join,kinds,two others overlap against a single other
+T-362,deep-rise,call or none,another voice's coda in the last half minute against none
+T-16,split-switch,kinds,a split against another opening
+T-445,vowel-switch,call or none,another voice's coda between two calls against none
+T-417,quiet-recruit,call or none,another whale's coda ended within 3 s against none did
+T-426,stroke-pause,call or none,another whale's coda has just ended against moments without one
+T-1801,keep-five,kinds,a quick against another ending
+T-357,clarification-repeat,kinds,a reply with fewer clicks against an equal one
+T-458,twin-start,kinds,the other wearer began under 1 s ago against 1 to 2.25 s ago
+T-1493,before-answer,call or none,another whale's call after a gap against earlier moments without one
+T-225,overlap-repeat,call or none,another voice enters against matched calls it does not enter
+T02/backchannel,backchannel,kinds,a short against a five-click call in between

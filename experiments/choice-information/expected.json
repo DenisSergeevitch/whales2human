@@ -1,0 +1,2803 @@
+{
+  "adaptive": [
+    613,
+    614
+  ],
+  "audit_half_1e10": [
+    [
+      499993073,
+      499993074
+    ],
+    [
+      8000018514,
+      8000018515
+    ]
+  ],
+  "audit_quarter_1e10": [
+    [
+      20,
+      802,
+      499866142,
+      801,
+      499688900,
+      366,
+      35
+    ],
+    [
+      22,
+      802,
+      8001177125,
+      434,
+      8000696318,
+      0,
+      35
+    ]
+  ],
+  "balanced": {
+    "1/10": 153,
+    "1/20": 617,
+    "1/40": 2471
+  },
+  "clock_omissions": {
+    "donor_either": {
+      "0": [
+        "2015-03-02",
+        238
+      ],
+      "100": [
+        "2015-03-02",
+        239
+      ],
+      "1000": [
+        "2015-03-02",
+        269
+      ],
+      "20": [
+        "2015-03-02",
+        239
+      ],
+      "250": [
+        "2015-03-02",
+        243
+      ],
+      "500": [
+        "2015-03-02",
+        254
+      ]
+    },
+    "donor_late": {
+      "0": [
+        "2015-03-02",
+        238
+      ],
+      "100": [
+        "2015-03-02",
+        239
+      ],
+      "1000": [
+        "2015-03-02",
+        253
+      ],
+      "20": [
+        "2015-03-02",
+        239
+      ],
+      "250": [
+        "2015-03-02",
+        242
+      ],
+      "500": [
+        "2015-03-02",
+        242
+      ]
+    },
+    "near_either": {
+      "0": [
+        "2015-03-02",
+        236
+      ],
+      "100": [
+        "2015-03-02",
+        237
+      ],
+      "1000": [
+        "2015-03-02",
+        269
+      ],
+      "20": [
+        "2015-03-02",
+        237
+      ],
+      "250": [
+        "2015-03-02",
+        241
+      ],
+      "500": [
+        "2015-03-02",
+        252
+      ]
+    },
+    "near_late": {
+      "0": [
+        "2015-03-02",
+        236
+      ],
+      "100": [
+        "2015-03-02",
+        237
+      ],
+      "1000": [
+        "2015-03-02",
+        251
+      ],
+      "20": [
+        "2015-03-02",
+        237
+      ],
+      "250": [
+        "2015-03-02",
+        240
+      ],
+      "500": [
+        "2015-03-02",
+        240
+      ]
+    },
+    "pooled_either": {
+      "0": [
+        "2015-03-02",
+        452
+      ],
+      "100": [
+        "2015-03-02",
+        454
+      ],
+      "1000": [
+        "2015-03-02",
+        531
+      ],
+      "20": [
+        "2015-03-02",
+        454
+      ],
+      "250": [
+        "2015-03-02",
+        463
+      ],
+      "500": [
+        "2015-03-02",
+        489
+      ]
+    },
+    "pooled_late": {
+      "0": [
+        "2015-03-02",
+        452
+      ],
+      "100": [
+        "2015-03-02",
+        453
+      ],
+      "1000": [
+        "2015-03-02",
+        487
+      ],
+      "20": [
+        "2015-03-02",
+        453
+      ],
+      "250": [
+        "2015-03-02",
+        455
+      ],
+      "500": [
+        "2015-03-02",
+        462
+      ]
+    },
+    "primary_either": {
+      "0": [
+        "2015-03-02",
+        289
+      ],
+      "100": [
+        "2015-03-02",
+        290
+      ],
+      "1000": [
+        "2015-03-02",
+        337
+      ],
+      "20": [
+        "2015-03-02",
+        290
+      ],
+      "250": [
+        "2015-03-02",
+        295
+      ],
+      "500": [
+        "2015-03-02",
+        313
+      ]
+    },
+    "primary_late": {
+      "0": [
+        "2015-03-02",
+        289
+      ],
+      "100": [
+        "2015-03-02",
+        290
+      ],
+      "1000": [
+        "2015-03-02",
+        314
+      ],
+      "20": [
+        "2015-03-02",
+        290
+      ],
+      "250": [
+        "2015-03-02",
+        292
+      ],
+      "500": [
+        "2015-03-02",
+        295
+      ]
+    },
+    "unlabelled_either": {
+      "0": [
+        "2015-03-02",
+        922
+      ],
+      "100": [
+        "2015-03-02",
+        942
+      ],
+      "1000": [
+        "2015-03-02",
+        1073
+      ],
+      "20": [
+        "2015-03-02",
+        928
+      ],
+      "250": [
+        "2015-03-02",
+        958
+      ],
+      "500": [
+        "2015-03-02",
+        1002
+      ]
+    },
+    "unlabelled_late": {
+      "0": [
+        "2015-03-02",
+        922
+      ],
+      "100": [
+        "2015-03-02",
+        934
+      ],
+      "1000": [
+        "2015-03-02",
+        1001
+      ],
+      "20": [
+        "2015-03-02",
+        924
+      ],
+      "250": [
+        "2015-03-02",
+        943
+      ],
+      "500": [
+        "2015-03-02",
+        957
+      ]
+    },
+    "wide_either": {
+      "0": [
+        "2015-03-02",
+        452
+      ],
+      "100": [
+        "2015-03-02",
+        454
+      ],
+      "1000": [
+        "2015-03-02",
+        531
+      ],
+      "20": [
+        "2015-03-02",
+        454
+      ],
+      "250": [
+        "2015-03-02",
+        463
+      ],
+      "500": [
+        "2015-03-02",
+        489
+      ]
+    },
+    "wide_late": {
+      "0": [
+        "2015-03-02",
+        452
+      ],
+      "100": [
+        "2015-03-02",
+        453
+      ],
+      "1000": [
+        "2015-03-02",
+        487
+      ],
+      "20": [
+        "2015-03-02",
+        453
+      ],
+      "250": [
+        "2015-03-02",
+        455
+      ],
+      "500": [
+        "2015-03-02",
+        462
+      ]
+    }
+  },
+  "clocks": {
+    "donor_either": [
+      366,
+      367,
+      368,
+      374,
+      389,
+      414
+    ],
+    "donor_late": [
+      366,
+      367,
+      367,
+      371,
+      375,
+      388
+    ],
+    "near_either": [
+      363,
+      364,
+      365,
+      371,
+      386,
+      413
+    ],
+    "near_late": [
+      363,
+      364,
+      364,
+      368,
+      372,
+      385
+    ],
+    "pooled_either": [
+      596,
+      598,
+      599,
+      611,
+      643,
+      694
+    ],
+    "pooled_late": [
+      596,
+      597,
+      597,
+      600,
+      612,
+      641
+    ],
+    "primary_either": [
+      433,
+      434,
+      435,
+      443,
+      467,
+      500
+    ],
+    "primary_late": [
+      433,
+      434,
+      434,
+      437,
+      445,
+      468
+    ],
+    "unlabelled_either": [
+      1199,
+      1205,
+      1225,
+      1248,
+      1303,
+      1392
+    ],
+    "unlabelled_late": [
+      1199,
+      1201,
+      1213,
+      1226,
+      1247,
+      1301
+    ],
+    "wide_either": [
+      596,
+      598,
+      599,
+      611,
+      643,
+      694
+    ],
+    "wide_late": [
+      596,
+      597,
+      597,
+      600,
+      612,
+      641
+    ]
+  },
+  "earlier_end": {
+    "bout/any/active": [
+      356,
+      371,
+      689,
+      673,
+      673,
+      557,
+      430,
+      236,
+      243,
+      437,
+      427,
+      427,
+      365,
+      279
+    ],
+    "bout/any/none": [
+      365,
+      380,
+      722,
+      704,
+      686,
+      568,
+      441,
+      243,
+      249,
+      457,
+      447,
+      436,
+      373,
+      287
+    ],
+    "bout/any/onset_only": [
+      279,
+      290,
+      460,
+      445,
+      445,
+      432,
+      319,
+      188,
+      192,
+      299,
+      289,
+      289,
+      284,
+      210
+    ],
+    "bout/any/quiet": [
+      279,
+      290,
+      460,
+      445,
+      445,
+      432,
+      319,
+      188,
+      192,
+      299,
+      289,
+      289,
+      284,
+      210
+    ],
+    "bout/donor/active": [
+      342,
+      354,
+      659,
+      642,
+      642,
+      533,
+      412,
+      225,
+      230,
+      416,
+      405,
+      405,
+      348,
+      268
+    ],
+    "bout/donor/none": [
+      353,
+      366,
+      691,
+      672,
+      658,
+      545,
+      424,
+      233,
+      238,
+      435,
+      424,
+      416,
+      356,
+      276
+    ],
+    "bout/donor/onset_only": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "bout/donor/quiet": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "bout/near/active": [
+      338,
+      350,
+      654,
+      638,
+      638,
+      528,
+      408,
+      223,
+      228,
+      413,
+      403,
+      403,
+      345,
+      266
+    ],
+    "bout/near/none": [
+      350,
+      363,
+      687,
+      669,
+      654,
+      540,
+      421,
+      231,
+      236,
+      432,
+      422,
+      414,
+      353,
+      274
+    ],
+    "bout/near/onset_only": [
+      268,
+      279,
+      439,
+      424,
+      424,
+      412,
+      305,
+      181,
+      185,
+      286,
+      276,
+      276,
+      271,
+      202
+    ],
+    "bout/near/quiet": [
+      268,
+      279,
+      439,
+      424,
+      424,
+      412,
+      305,
+      181,
+      185,
+      286,
+      276,
+      276,
+      271,
+      202
+    ],
+    "bout/overlap/active": [
+      342,
+      354,
+      659,
+      642,
+      642,
+      533,
+      412,
+      225,
+      230,
+      416,
+      405,
+      405,
+      348,
+      268
+    ],
+    "bout/overlap/none": [
+      353,
+      366,
+      691,
+      672,
+      658,
+      545,
+      424,
+      233,
+      238,
+      435,
+      424,
+      416,
+      356,
+      276
+    ],
+    "bout/overlap/onset_only": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "bout/overlap/quiet": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "bout/primary/active": [
+      395,
+      418,
+      805,
+      784,
+      784,
+      648,
+      488,
+      263,
+      278,
+      524,
+      507,
+      507,
+      430,
+      323
+    ],
+    "bout/primary/none": [
+      410,
+      433,
+      845,
+      822,
+      802,
+      662,
+      502,
+      274,
+      289,
+      550,
+      533,
+      521,
+      441,
+      333
+    ],
+    "bout/primary/onset_only": [
+      313,
+      333,
+      543,
+      525,
+      525,
+      506,
+      363,
+      209,
+      223,
+      359,
+      344,
+      344,
+      333,
+      243
+    ],
+    "bout/primary/quiet": [
+      313,
+      333,
+      543,
+      525,
+      525,
+      506,
+      363,
+      209,
+      223,
+      359,
+      344,
+      344,
+      333,
+      243
+    ],
+    "primary/any/active": [
+      356,
+      371,
+      690,
+      673,
+      673,
+      557,
+      431,
+      236,
+      243,
+      437,
+      427,
+      427,
+      365,
+      279
+    ],
+    "primary/any/none": [
+      365,
+      380,
+      723,
+      704,
+      686,
+      568,
+      442,
+      243,
+      249,
+      457,
+      447,
+      436,
+      373,
+      287
+    ],
+    "primary/any/onset_only": [
+      279,
+      290,
+      460,
+      445,
+      445,
+      432,
+      319,
+      188,
+      192,
+      299,
+      289,
+      289,
+      284,
+      210
+    ],
+    "primary/any/quiet": [
+      279,
+      290,
+      460,
+      445,
+      445,
+      432,
+      319,
+      188,
+      192,
+      299,
+      289,
+      289,
+      284,
+      210
+    ],
+    "primary/donor/active": [
+      342,
+      354,
+      660,
+      642,
+      642,
+      533,
+      413,
+      225,
+      230,
+      416,
+      405,
+      405,
+      348,
+      268
+    ],
+    "primary/donor/none": [
+      353,
+      366,
+      692,
+      672,
+      658,
+      545,
+      425,
+      233,
+      238,
+      435,
+      424,
+      416,
+      356,
+      276
+    ],
+    "primary/donor/onset_only": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "primary/donor/quiet": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "primary/near/active": [
+      338,
+      350,
+      655,
+      638,
+      638,
+      528,
+      409,
+      223,
+      228,
+      413,
+      403,
+      403,
+      345,
+      266
+    ],
+    "primary/near/none": [
+      350,
+      363,
+      688,
+      669,
+      654,
+      540,
+      422,
+      231,
+      236,
+      432,
+      422,
+      414,
+      353,
+      274
+    ],
+    "primary/near/onset_only": [
+      268,
+      279,
+      439,
+      424,
+      424,
+      412,
+      305,
+      181,
+      185,
+      286,
+      276,
+      276,
+      271,
+      202
+    ],
+    "primary/near/quiet": [
+      268,
+      279,
+      439,
+      424,
+      424,
+      412,
+      305,
+      181,
+      185,
+      286,
+      276,
+      276,
+      271,
+      202
+    ],
+    "primary/overlap/active": [
+      342,
+      354,
+      660,
+      642,
+      642,
+      533,
+      413,
+      225,
+      230,
+      416,
+      405,
+      405,
+      348,
+      268
+    ],
+    "primary/overlap/none": [
+      353,
+      366,
+      692,
+      672,
+      658,
+      545,
+      425,
+      233,
+      238,
+      435,
+      424,
+      416,
+      356,
+      276
+    ],
+    "primary/overlap/onset_only": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "primary/overlap/quiet": [
+      272,
+      283,
+      444,
+      429,
+      429,
+      417,
+      309,
+      183,
+      187,
+      289,
+      279,
+      279,
+      274,
+      204
+    ],
+    "primary/primary/active": [
+      394,
+      418,
+      806,
+      784,
+      784,
+      648,
+      489,
+      263,
+      278,
+      524,
+      507,
+      507,
+      430,
+      323
+    ],
+    "primary/primary/none": [
+      408,
+      433,
+      846,
+      822,
+      802,
+      662,
+      503,
+      274,
+      289,
+      550,
+      533,
+      521,
+      441,
+      333
+    ],
+    "primary/primary/onset_only": [
+      313,
+      333,
+      543,
+      525,
+      525,
+      506,
+      363,
+      209,
+      223,
+      359,
+      344,
+      344,
+      333,
+      243
+    ],
+    "primary/primary/quiet": [
+      313,
+      333,
+      543,
+      525,
+      525,
+      506,
+      363,
+      209,
+      223,
+      359,
+      344,
+      344,
+      333,
+      243
+    ]
+  },
+  "first_millis": {
+    "pooled_either": 271,
+    "pooled_late": 541,
+    "wide_either": 271,
+    "wide_late": 541
+  },
+  "impossibility_1e10": [
+    [
+      7996311422,
+      7996311423
+    ],
+    [
+      7998454292,
+      7998454293
+    ]
+  ],
+  "power_enclosures_1e10": {
+    "1": [
+      604238687,
+      604435631
+    ],
+    "153": [
+      3443599116,
+      3444438283
+    ],
+    "2": [
+      677703318,
+      677916426
+    ],
+    "236": [
+      4598384476,
+      4599423089
+    ],
+    "238": [
+      4624221214,
+      4625264009
+    ],
+    "272": [
+      5049390105,
+      5050500176
+    ],
+    "289": [
+      5252110378,
+      5253251746
+    ],
+    "342": [
+      5842842711,
+      5844073341
+    ],
+    "350": [
+      5926690311,
+      5927933490
+    ],
+    "353": [
+      5957780266,
+      5959028108
+    ],
+    "363": [
+      6060032781,
+      6061295910
+    ],
+    "366": [
+      6090296571,
+      6091564219
+    ],
+    "405": [
+      6466746742,
+      6468071038
+    ],
+    "408": [
+      6494420767,
+      6495749266
+    ],
+    "429": [
+      6683135629,
+      6684493013
+    ],
+    "433": [
+      6718100633,
+      6719463434
+    ],
+    "452": [
+      6879983270,
+      6881371401
+    ],
+    "500": [
+      7259071577,
+      7260521480
+    ],
+    "533": [
+      7496109451,
+      7497600511
+    ],
+    "574": [
+      7765603812,
+      7767145230
+    ],
+    "577": [
+      7784283622,
+      7785828710
+    ],
+    "596": [
+      7899423764,
+      7900992037
+    ],
+    "611": [
+      7986551369,
+      7988137935
+    ],
+    "612": [
+      7992244165,
+      7993831953
+    ],
+    "613": [
+      7997922655,
+      7999511659
+    ],
+    "614": [
+      8003586881,
+      8005177100
+    ],
+    "615": [
+      8009236855,
+      8010828287
+    ],
+    "616": [
+      8014872588,
+      8016465264
+    ],
+    "617": [
+      8020494149,
+      8022088029
+    ]
+  },
+  "renewal_details": {
+    "bout/any/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1679,
+        "end1_issues": 882,
+        "end_issues": 1009,
+        "fixed_issues": 648,
+        "onset_issues": 1009,
+        "restart_issues": 710
+      },
+      "without_largest": {
+        "cues": 1002,
+        "end1_issues": 570,
+        "end_issues": 640,
+        "fixed_issues": 419,
+        "onset_issues": 640,
+        "restart_issues": 457
+      }
+    },
+    "bout/any/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1762,
+        "end1_issues": 894,
+        "end_issues": 1022,
+        "fixed_issues": 658,
+        "onset_issues": 1045,
+        "restart_issues": 724
+      },
+      "without_largest": {
+        "cues": 1041,
+        "end1_issues": 578,
+        "end_issues": 649,
+        "fixed_issues": 425,
+        "onset_issues": 663,
+        "restart_issues": 467
+      }
+    },
+    "bout/any/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1361,
+        "end1_issues": 742,
+        "end_issues": 757,
+        "fixed_issues": 561,
+        "onset_issues": 757,
+        "restart_issues": 593
+      },
+      "without_largest": {
+        "cues": 821,
+        "end1_issues": 479,
+        "end_issues": 485,
+        "fixed_issues": 365,
+        "onset_issues": 485,
+        "restart_issues": 385
+      }
+    },
+    "bout/any/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1361,
+        "end1_issues": 742,
+        "end_issues": 757,
+        "fixed_issues": 561,
+        "onset_issues": 757,
+        "restart_issues": 593
+      },
+      "without_largest": {
+        "cues": 821,
+        "end1_issues": 479,
+        "end_issues": 485,
+        "fixed_issues": 365,
+        "onset_issues": 485,
+        "restart_issues": 385
+      }
+    },
+    "bout/donor/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1633,
+        "end1_issues": 855,
+        "end_issues": 975,
+        "fixed_issues": 635,
+        "onset_issues": 975,
+        "restart_issues": 692
+      },
+      "without_largest": {
+        "cues": 968,
+        "end1_issues": 550,
+        "end_issues": 615,
+        "fixed_issues": 409,
+        "onset_issues": 615,
+        "restart_issues": 446
+      }
+    },
+    "bout/donor/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1715,
+        "end1_issues": 869,
+        "end_issues": 991,
+        "fixed_issues": 645,
+        "onset_issues": 1010,
+        "restart_issues": 707
+      },
+      "without_largest": {
+        "cues": 1006,
+        "end1_issues": 559,
+        "end_issues": 626,
+        "fixed_issues": 414,
+        "onset_issues": 637,
+        "restart_issues": 456
+      }
+    },
+    "bout/donor/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1330,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 799,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "bout/donor/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1330,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 799,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "bout/near/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1621,
+        "end1_issues": 850,
+        "end_issues": 968,
+        "fixed_issues": 632,
+        "onset_issues": 968,
+        "restart_issues": 689
+      },
+      "without_largest": {
+        "cues": 959,
+        "end1_issues": 546,
+        "end_issues": 610,
+        "fixed_issues": 406,
+        "onset_issues": 610,
+        "restart_issues": 443
+      }
+    },
+    "bout/near/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1703,
+        "end1_issues": 864,
+        "end_issues": 984,
+        "fixed_issues": 642,
+        "onset_issues": 1004,
+        "restart_issues": 704
+      },
+      "without_largest": {
+        "cues": 997,
+        "end1_issues": 555,
+        "end_issues": 621,
+        "fixed_issues": 411,
+        "onset_issues": 632,
+        "restart_issues": 453
+      }
+    },
+    "bout/near/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1320,
+        "end1_issues": 717,
+        "end_issues": 731,
+        "fixed_issues": 548,
+        "onset_issues": 731,
+        "restart_issues": 578
+      },
+      "without_largest": {
+        "cues": 792,
+        "end1_issues": 461,
+        "end_issues": 467,
+        "fixed_issues": 355,
+        "onset_issues": 467,
+        "restart_issues": 375
+      }
+    },
+    "bout/near/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1320,
+        "end1_issues": 717,
+        "end_issues": 731,
+        "fixed_issues": 548,
+        "onset_issues": 731,
+        "restart_issues": 578
+      },
+      "without_largest": {
+        "cues": 792,
+        "end1_issues": 461,
+        "end_issues": 467,
+        "fixed_issues": 355,
+        "onset_issues": 467,
+        "restart_issues": 375
+      }
+    },
+    "bout/overlap/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1634,
+        "end1_issues": 855,
+        "end_issues": 975,
+        "fixed_issues": 635,
+        "onset_issues": 975,
+        "restart_issues": 692
+      },
+      "without_largest": {
+        "cues": 969,
+        "end1_issues": 550,
+        "end_issues": 615,
+        "fixed_issues": 409,
+        "onset_issues": 615,
+        "restart_issues": 446
+      }
+    },
+    "bout/overlap/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1716,
+        "end1_issues": 869,
+        "end_issues": 991,
+        "fixed_issues": 645,
+        "onset_issues": 1010,
+        "restart_issues": 707
+      },
+      "without_largest": {
+        "cues": 1007,
+        "end1_issues": 559,
+        "end_issues": 626,
+        "fixed_issues": 414,
+        "onset_issues": 637,
+        "restart_issues": 456
+      }
+    },
+    "bout/overlap/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1331,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 800,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "bout/overlap/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1331,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 800,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "bout/primary/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 2022,
+        "end1_issues": 1029,
+        "end_issues": 1179,
+        "fixed_issues": 746,
+        "onset_issues": 1179,
+        "restart_issues": 827
+      },
+      "without_largest": {
+        "cues": 1206,
+        "end1_issues": 668,
+        "end_issues": 756,
+        "fixed_issues": 483,
+        "onset_issues": 756,
+        "restart_issues": 534
+      }
+    },
+    "bout/primary/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 2118,
+        "end1_issues": 1042,
+        "end_issues": 1197,
+        "fixed_issues": 762,
+        "onset_issues": 1223,
+        "restart_issues": 843
+      },
+      "without_largest": {
+        "cues": 1255,
+        "end1_issues": 678,
+        "end_issues": 770,
+        "fixed_issues": 494,
+        "onset_issues": 786,
+        "restart_issues": 545
+      }
+    },
+    "bout/primary/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1657,
+        "end1_issues": 872,
+        "end_issues": 893,
+        "fixed_issues": 657,
+        "onset_issues": 893,
+        "restart_issues": 696
+      },
+      "without_largest": {
+        "cues": 992,
+        "end1_issues": 561,
+        "end_issues": 573,
+        "fixed_issues": 423,
+        "onset_issues": 573,
+        "restart_issues": 451
+      }
+    },
+    "bout/primary/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1657,
+        "end1_issues": 872,
+        "end_issues": 893,
+        "fixed_issues": 657,
+        "onset_issues": 893,
+        "restart_issues": 696
+      },
+      "without_largest": {
+        "cues": 992,
+        "end1_issues": 561,
+        "end_issues": 573,
+        "fixed_issues": 423,
+        "onset_issues": 573,
+        "restart_issues": 451
+      }
+    },
+    "primary/any/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1679,
+        "end1_issues": 881,
+        "end_issues": 1008,
+        "fixed_issues": 647,
+        "onset_issues": 1008,
+        "restart_issues": 709
+      },
+      "without_largest": {
+        "cues": 1002,
+        "end1_issues": 570,
+        "end_issues": 640,
+        "fixed_issues": 419,
+        "onset_issues": 640,
+        "restart_issues": 457
+      }
+    },
+    "primary/any/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1762,
+        "end1_issues": 893,
+        "end_issues": 1021,
+        "fixed_issues": 657,
+        "onset_issues": 1044,
+        "restart_issues": 724
+      },
+      "without_largest": {
+        "cues": 1041,
+        "end1_issues": 578,
+        "end_issues": 649,
+        "fixed_issues": 425,
+        "onset_issues": 663,
+        "restart_issues": 467
+      }
+    },
+    "primary/any/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1361,
+        "end1_issues": 742,
+        "end_issues": 757,
+        "fixed_issues": 561,
+        "onset_issues": 757,
+        "restart_issues": 593
+      },
+      "without_largest": {
+        "cues": 821,
+        "end1_issues": 479,
+        "end_issues": 485,
+        "fixed_issues": 365,
+        "onset_issues": 485,
+        "restart_issues": 385
+      }
+    },
+    "primary/any/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1361,
+        "end1_issues": 742,
+        "end_issues": 757,
+        "fixed_issues": 561,
+        "onset_issues": 757,
+        "restart_issues": 593
+      },
+      "without_largest": {
+        "cues": 821,
+        "end1_issues": 479,
+        "end_issues": 485,
+        "fixed_issues": 365,
+        "onset_issues": 485,
+        "restart_issues": 385
+      }
+    },
+    "primary/donor/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1633,
+        "end1_issues": 854,
+        "end_issues": 974,
+        "fixed_issues": 634,
+        "onset_issues": 974,
+        "restart_issues": 691
+      },
+      "without_largest": {
+        "cues": 968,
+        "end1_issues": 550,
+        "end_issues": 615,
+        "fixed_issues": 409,
+        "onset_issues": 615,
+        "restart_issues": 446
+      }
+    },
+    "primary/donor/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1715,
+        "end1_issues": 868,
+        "end_issues": 990,
+        "fixed_issues": 644,
+        "onset_issues": 1009,
+        "restart_issues": 707
+      },
+      "without_largest": {
+        "cues": 1006,
+        "end1_issues": 559,
+        "end_issues": 626,
+        "fixed_issues": 414,
+        "onset_issues": 637,
+        "restart_issues": 456
+      }
+    },
+    "primary/donor/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1330,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 799,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "primary/donor/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1330,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 799,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "primary/near/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1621,
+        "end1_issues": 849,
+        "end_issues": 967,
+        "fixed_issues": 631,
+        "onset_issues": 967,
+        "restart_issues": 688
+      },
+      "without_largest": {
+        "cues": 959,
+        "end1_issues": 546,
+        "end_issues": 610,
+        "fixed_issues": 406,
+        "onset_issues": 610,
+        "restart_issues": 443
+      }
+    },
+    "primary/near/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1703,
+        "end1_issues": 863,
+        "end_issues": 983,
+        "fixed_issues": 641,
+        "onset_issues": 1003,
+        "restart_issues": 704
+      },
+      "without_largest": {
+        "cues": 997,
+        "end1_issues": 555,
+        "end_issues": 621,
+        "fixed_issues": 411,
+        "onset_issues": 632,
+        "restart_issues": 453
+      }
+    },
+    "primary/near/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1320,
+        "end1_issues": 717,
+        "end_issues": 731,
+        "fixed_issues": 548,
+        "onset_issues": 731,
+        "restart_issues": 578
+      },
+      "without_largest": {
+        "cues": 792,
+        "end1_issues": 461,
+        "end_issues": 467,
+        "fixed_issues": 355,
+        "onset_issues": 467,
+        "restart_issues": 375
+      }
+    },
+    "primary/near/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1320,
+        "end1_issues": 717,
+        "end_issues": 731,
+        "fixed_issues": 548,
+        "onset_issues": 731,
+        "restart_issues": 578
+      },
+      "without_largest": {
+        "cues": 792,
+        "end1_issues": 461,
+        "end_issues": 467,
+        "fixed_issues": 355,
+        "onset_issues": 467,
+        "restart_issues": 375
+      }
+    },
+    "primary/overlap/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1634,
+        "end1_issues": 854,
+        "end_issues": 974,
+        "fixed_issues": 634,
+        "onset_issues": 974,
+        "restart_issues": 691
+      },
+      "without_largest": {
+        "cues": 969,
+        "end1_issues": 550,
+        "end_issues": 615,
+        "fixed_issues": 409,
+        "onset_issues": 615,
+        "restart_issues": 446
+      }
+    },
+    "primary/overlap/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1716,
+        "end1_issues": 868,
+        "end_issues": 990,
+        "fixed_issues": 644,
+        "onset_issues": 1009,
+        "restart_issues": 707
+      },
+      "without_largest": {
+        "cues": 1007,
+        "end1_issues": 559,
+        "end_issues": 626,
+        "fixed_issues": 414,
+        "onset_issues": 637,
+        "restart_issues": 456
+      }
+    },
+    "primary/overlap/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1331,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 800,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "primary/overlap/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1331,
+        "end1_issues": 724,
+        "end_issues": 738,
+        "fixed_issues": 553,
+        "onset_issues": 738,
+        "restart_issues": 583
+      },
+      "without_largest": {
+        "cues": 800,
+        "end1_issues": 466,
+        "end_issues": 472,
+        "fixed_issues": 359,
+        "onset_issues": 472,
+        "restart_issues": 379
+      }
+    },
+    "primary/primary/active": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 2022,
+        "end1_issues": 1027,
+        "end_issues": 1177,
+        "fixed_issues": 745,
+        "onset_issues": 1177,
+        "restart_issues": 824
+      },
+      "without_largest": {
+        "cues": 1206,
+        "end1_issues": 668,
+        "end_issues": 756,
+        "fixed_issues": 483,
+        "onset_issues": 756,
+        "restart_issues": 534
+      }
+    },
+    "primary/primary/none": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 2118,
+        "end1_issues": 1040,
+        "end_issues": 1195,
+        "fixed_issues": 761,
+        "onset_issues": 1221,
+        "restart_issues": 840
+      },
+      "without_largest": {
+        "cues": 1255,
+        "end1_issues": 678,
+        "end_issues": 770,
+        "fixed_issues": 494,
+        "onset_issues": 786,
+        "restart_issues": 545
+      }
+    },
+    "primary/primary/onset_only": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1657,
+        "end1_issues": 871,
+        "end_issues": 892,
+        "fixed_issues": 656,
+        "onset_issues": 892,
+        "restart_issues": 694
+      },
+      "without_largest": {
+        "cues": 992,
+        "end1_issues": 561,
+        "end_issues": 573,
+        "fixed_issues": 423,
+        "onset_issues": 573,
+        "restart_issues": 451
+      }
+    },
+    "primary/primary/quiet": {
+      "largest_by_method": {
+        "best_fixed": "2015-03-02",
+        "cues": "2015-03-02",
+        "distinct": "2015-03-02",
+        "end": "2015-03-02",
+        "end1": "2015-03-02",
+        "end1_issues": "2015-03-02",
+        "end_issues": "2015-03-02",
+        "fixed": "2015-03-02",
+        "fixed_issues": "2015-03-02",
+        "onset": "2015-03-02",
+        "onset_issues": "2015-03-02",
+        "restart": "2015-03-02",
+        "restart_issues": "2015-03-02"
+      },
+      "total": {
+        "cues": 1657,
+        "end1_issues": 871,
+        "end_issues": 892,
+        "fixed_issues": 656,
+        "onset_issues": 892,
+        "restart_issues": 694
+      },
+      "without_largest": {
+        "cues": 992,
+        "end1_issues": 561,
+        "end_issues": 573,
+        "fixed_issues": 423,
+        "onset_issues": 573,
+        "restart_issues": 451
+      }
+    }
+  },
+  "schedule_details": {
+    "bout": {
+      "cues": 2108,
+      "cues_by_day": {
+        "2014-04-16": 32,
+        "2014-04-24": 22,
+        "2014-04-29": 36,
+        "2015-03-02": 859,
+        "2015-03-19": 112,
+        "2015-03-26": 224,
+        "2015-03-31": 191,
+        "2015-04-01": 74,
+        "2015-04-07": 28,
+        "2015-04-10": 118,
+        "2016-04-12": 87,
+        "2016-04-24": 38,
+        "2016-05-12": 21,
+        "2016-05-13": 25,
+        "2018-05-20": 186,
+        "2018-05-23": 55
+      },
+      "cues_without_largest": 1249,
+      "largest": "2015-03-02"
+    },
+    "donor": {
+      "cues": 1715,
+      "cues_by_day": {
+        "2014-04-16": 18,
+        "2014-04-24": 19,
+        "2014-04-29": 34,
+        "2015-03-02": 709,
+        "2015-03-19": 91,
+        "2015-03-26": 189,
+        "2015-03-31": 155,
+        "2015-04-01": 57,
+        "2015-04-07": 22,
+        "2015-04-10": 102,
+        "2016-04-12": 61,
+        "2016-04-24": 30,
+        "2016-05-12": 17,
+        "2016-05-13": 13,
+        "2018-05-20": 157,
+        "2018-05-23": 41
+      },
+      "cues_without_largest": 1006,
+      "largest": "2015-03-02"
+    },
+    "gaps": {
+      "cues": 2108,
+      "cues_by_day": {
+        "2014-04-16": 32,
+        "2014-04-24": 22,
+        "2014-04-29": 36,
+        "2015-03-02": 859,
+        "2015-03-19": 112,
+        "2015-03-26": 224,
+        "2015-03-31": 191,
+        "2015-04-01": 74,
+        "2015-04-07": 28,
+        "2015-04-10": 118,
+        "2016-04-12": 87,
+        "2016-04-24": 38,
+        "2016-05-12": 21,
+        "2016-05-13": 25,
+        "2018-05-20": 186,
+        "2018-05-23": 55
+      },
+      "cues_without_largest": 1249,
+      "largest": "2015-03-02"
+    },
+    "near": {
+      "cues": 1703,
+      "cues_by_day": {
+        "2014-04-16": 18,
+        "2014-04-24": 19,
+        "2014-04-29": 34,
+        "2015-03-02": 706,
+        "2015-03-19": 91,
+        "2015-03-26": 189,
+        "2015-03-31": 154,
+        "2015-04-01": 57,
+        "2015-04-07": 22,
+        "2015-04-10": 102,
+        "2016-04-12": 61,
+        "2016-04-24": 29,
+        "2016-05-12": 17,
+        "2016-05-13": 13,
+        "2018-05-20": 150,
+        "2018-05-23": 41
+      },
+      "cues_without_largest": 997,
+      "largest": "2015-03-02"
+    },
+    "pooled": {
+      "cues": 3028,
+      "cues_by_day": {
+        "2014-04-16": 88,
+        "2014-04-24": 22,
+        "2014-04-29": 76,
+        "2015-03-02": 863,
+        "2015-03-19": 153,
+        "2015-03-26": 228,
+        "2015-03-31": 446,
+        "2015-04-01": 137,
+        "2015-04-07": 29,
+        "2015-04-10": 140,
+        "2016-04-12": 87,
+        "2016-04-24": 38,
+        "2016-05-12": 178,
+        "2016-05-13": 25,
+        "2018-05-20": 463,
+        "2018-05-23": 55
+      },
+      "cues_without_largest": 2165,
+      "largest": "2015-03-02"
+    },
+    "primary": {
+      "cues": 2118,
+      "cues_by_day": {
+        "2014-04-16": 33,
+        "2014-04-24": 22,
+        "2014-04-29": 36,
+        "2015-03-02": 863,
+        "2015-03-19": 112,
+        "2015-03-26": 228,
+        "2015-03-31": 191,
+        "2015-04-01": 74,
+        "2015-04-07": 29,
+        "2015-04-10": 118,
+        "2016-04-12": 87,
+        "2016-04-24": 38,
+        "2016-05-12": 21,
+        "2016-05-13": 25,
+        "2018-05-20": 186,
+        "2018-05-23": 55
+      },
+      "cues_without_largest": 1255,
+      "largest": "2015-03-02"
+    },
+    "unlabelled": {
+      "cues": 4780,
+      "cues_by_day": {
+        "2014-04-16": 173,
+        "2014-04-24": 51,
+        "2014-04-29": 189,
+        "2015-03-02": 1270,
+        "2015-03-19": 254,
+        "2015-03-26": 427,
+        "2015-03-31": 628,
+        "2015-04-01": 247,
+        "2015-04-07": 44,
+        "2015-04-10": 220,
+        "2016-04-12": 134,
+        "2016-04-24": 45,
+        "2016-05-12": 209,
+        "2016-05-13": 42,
+        "2018-05-20": 675,
+        "2018-05-23": 172
+      },
+      "cues_without_largest": 3510,
+      "largest": "2015-03-02"
+    },
+    "wide": {
+      "cues": 3028,
+      "cues_by_day": {
+        "2014-04-16": 88,
+        "2014-04-24": 22,
+        "2014-04-29": 76,
+        "2015-03-02": 863,
+        "2015-03-19": 153,
+        "2015-03-26": 228,
+        "2015-03-31": 446,
+        "2015-04-01": 137,
+        "2015-04-07": 29,
+        "2015-04-10": 140,
+        "2016-04-12": 87,
+        "2016-04-24": 38,
+        "2016-05-12": 178,
+        "2016-05-13": 25,
+        "2018-05-20": 463,
+        "2018-05-23": 55
+      },
+      "cues_without_largest": 2165,
+      "largest": "2015-03-02"
+    }
+  },
+  "schedules": {
+    "bout": [
+      759,
+      409,
+      432,
+      288,
+      683,
+      853
+    ],
+    "donor": [
+      644,
+      353,
+      366,
+      238,
+      577,
+      713
+    ],
+    "gaps": [
+      758,
+      407,
+      432,
+      288,
+      684,
+      861
+    ],
+    "near": [
+      641,
+      350,
+      363,
+      236,
+      574,
+      709
+    ],
+    "pooled": [
+      1067,
+      569,
+      596,
+      452,
+      967,
+      1317
+    ],
+    "primary": [
+      761,
+      408,
+      433,
+      289,
+      687,
+      863
+    ],
+    "unlabelled": [
+      1352,
+      1198,
+      1199,
+      922,
+      2289,
+      3339
+    ],
+    "wide": [
+      1069,
+      569,
+      596,
+      452,
+      967,
+      1256
+    ]
+  }
+}

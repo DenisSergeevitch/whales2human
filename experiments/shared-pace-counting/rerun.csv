@@ -1,0 +1,81 @@
+kind,sea,test,mean,upper
+plain,0,test-other,-0.058,-0.020
+plain,0,test-third,-0.023,0.003
+plain,1,test-other,-0.067,-0.030
+plain,1,test-third,-0.011,0.025
+plain,2,test-other,-0.056,-0.017
+plain,2,test-third,-0.009,0.021
+plain,3,test-other,-0.051,-0.007
+plain,3,test-third,-0.083,-0.050
+plain,4,test-other,-0.036,0.009
+plain,4,test-third,-0.037,-0.011
+plain,5,test-other,-0.029,0.014
+plain,5,test-third,-0.018,0.021
+plain,6,test-other,-0.045,0.001
+plain,6,test-third,-0.027,0.000
+plain,7,test-other,-0.070,-0.024
+plain,7,test-third,-0.074,-0.040
+plain,8,test-other,-0.075,-0.033
+plain,8,test-third,-0.042,-0.008
+plain,9,test-other,-0.071,-0.036
+plain,9,test-third,-0.046,-0.013
+plain,10,test-other,-0.068,-0.021
+plain,10,test-third,-0.070,-0.037
+plain,11,test-other,-0.054,-0.001
+plain,11,test-third,-0.054,-0.017
+plain,12,test-other,-0.061,-0.012
+plain,12,test-third,-0.053,-0.022
+plain,13,test-other,-0.027,0.009
+plain,13,test-third,-0.005,0.015
+plain,14,test-other,-0.056,-0.024
+plain,14,test-third,0.003,0.030
+plain,15,test-other,-0.046,0.003
+plain,15,test-third,-0.060,-0.023
+plain,16,test-other,-0.060,-0.024
+plain,16,test-third,-0.019,0.010
+plain,17,test-other,-0.060,-0.014
+plain,17,test-third,-0.096,-0.054
+plain,18,test-other,-0.007,0.027
+plain,18,test-third,0.006,0.029
+plain,19,test-other,-0.041,-0.006
+plain,19,test-third,-0.012,0.016
+uneven loss,0,test-other,0.003,0.036
+uneven loss,0,test-third,0.060,0.084
+uneven loss,1,test-other,0.035,0.066
+uneven loss,1,test-third,0.043,0.066
+uneven loss,2,test-other,0.003,0.039
+uneven loss,2,test-third,0.051,0.071
+uneven loss,3,test-other,-0.037,0.008
+uneven loss,3,test-third,-0.014,0.023
+uneven loss,4,test-other,-0.005,0.028
+uneven loss,4,test-third,0.052,0.078
+uneven loss,5,test-other,-0.035,0.014
+uneven loss,5,test-third,-0.070,-0.030
+uneven loss,6,test-other,-0.016,0.019
+uneven loss,6,test-third,0.048,0.074
+uneven loss,7,test-other,-0.001,0.042
+uneven loss,7,test-third,-0.075,-0.037
+uneven loss,8,test-other,0.020,0.051
+uneven loss,8,test-third,0.034,0.059
+uneven loss,9,test-other,0.020,0.055
+uneven loss,9,test-third,0.004,0.033
+uneven loss,10,test-other,-0.030,0.018
+uneven loss,10,test-third,-0.026,0.011
+uneven loss,11,test-other,-0.046,0.003
+uneven loss,11,test-third,-0.038,0.005
+uneven loss,12,test-other,-0.032,0.019
+uneven loss,12,test-third,-0.019,0.019
+uneven loss,13,test-other,0.013,0.040
+uneven loss,13,test-third,0.027,0.049
+uneven loss,14,test-other,0.043,0.073
+uneven loss,14,test-third,0.050,0.071
+uneven loss,15,test-other,-0.053,-0.006
+uneven loss,15,test-third,-0.064,-0.028
+uneven loss,16,test-other,-0.037,-0.004
+uneven loss,16,test-third,0.024,0.046
+uneven loss,17,test-other,-0.033,0.015
+uneven loss,17,test-third,-0.059,-0.024
+uneven loss,18,test-other,0.036,0.066
+uneven loss,18,test-third,0.054,0.076
+uneven loss,19,test-other,0.016,0.042
+uneven loss,19,test-third,0.029,0.055

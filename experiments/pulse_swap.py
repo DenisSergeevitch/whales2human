@@ -29,7 +29,7 @@ def inputs():
     parser.add_argument("data", type=Path)
     parser.add_argument("flac", type=Path)
     args = parser.parse_args()
-    reader = pinned("pulse_swap_input", "75467da5e4a53cd5238746bb39cdd0f91e9ce8197a566859ad99e339dc75bef1")
+    reader = pinned("pulse_swap_input", "a8a3861719978be73b008e360ec237c50549c7d4f5081a47f7e76e5efeff4ef4")
     return reader, reader.Release(args.data, args.flac)
 
 

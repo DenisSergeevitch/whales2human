@@ -1,0 +1,12 @@
+# Plan: do our tracks show the new leans of #2986 at Wilmington? 2026-12-25 17:00 UTC
+Written after reading the new leans (recorders.csv and moved.csv at f0f44276e) and after comparing them with our four season verticals (public in #2987 since 14:55 UTC, arrays.json): apart 1.7 (WIL2018-379), 2.1 (WIL2018-504), 5.8 (WIL2017-511) and 6.1 degrees (WIL2019-532). So exploratory.
+Question: the last two have two leans each in the new table (change on 24 May 2018 and on 6 April 2020). Do our own click and echo pairs give two leans too, if cut at the same dates?
+How: the pairs of up3.py (click and echo in 20 s blocks, limits 14 degrees), all days of a period, the fit P.lean of our own (no lean of the table goes into it), started from the mast, from our season vertical and from 15 degrees to the opposite side. The pairs are gathered around our season vertical, once more around the mast.
+Agreement: 3 degrees or less from the new lean of the same period. Fewer than 30 pairs or 2 days: say "too few". For the two others the whole season the same way.
+
+## Second step, written 17:02 UTC after the first (results: work/p-*.txt)
+Our own fits: WIL2019-532 20.4 toward 42 before 6 April 2020 and 9.7 toward 46 after; our tables in #2987 used one vertical for both (12.1 toward 47). So the whales of this recorder are placed once more with one vertical a period, fitted by our own upfit.py on the days of that period (array shape S unchanged, no lean of #2986 goes in). Everything else (rules, turn to the table, both scores, less strangers) by the committed programs, unchanged. Both scores are reported whatever they show, beside the posted ones. The other seven recorders stay.
+
+## Notes added with this folder, 25 December
+
+The text above is unchanged. It was written on our own computer, so nobody else can check its times. The programs of the first step (`up3.py`, `P.lean`, results in `work/p-*.txt`) belong to our check of #2986 and are not here. [leans.py](leans.py) repeats the step with the committed `upfit.py`, for all ten periods, [leans.txt](leans.txt). The first program gave 2.9 and 1.1 degrees at WIL2019-532, this one gives 3.0 and 1.2, so the first of the two, 3.02, lies just over the limit of 3 degrees. [leave.py](leave.py), the scores without one recorder, was not in the plan. It was written after the new scores. Where the text above speaks of a change "on" 24 May 2018 and "on" 6 April 2020, #2986 says less: these are the first days with enough echoes after a change, not the days on which a recorder moved.

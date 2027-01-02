@@ -1,0 +1,10 @@
+A tags/dive counts [('4400837', 75), ('4405841', 76), ('4405843', 21), ('4405963', 54)] matches 201 both neighbours 190
+A score, cosine, own lag -0.04828223 0.27032689 0.40027090
+A column 0 p 0.0001 null [-0.02303087  0.02256543]
+A column 1 p 0.0004 null [-0.16122231  0.17082273]
+rotation check, tau, share 1.5 0.0
+short of 500 distance, cosine, both 17 25 9
+full of 500 distance, cosine, both 18 27 10
+rotation check, tau, share 1.5 0.63
+short of 500 distance, cosine, both 450 349 341
+full of 500 distance, cosine, both 449 353 344

@@ -1,0 +1,8 @@
+deployment_group,second_offset_s,alarms,hits,targets
+sw14_106,5,0,0,21
+sw14_114,5,3,2,32
+sw14_119,-5,4,1,60
+sw15_061,5,0,0,36
+sw15_078,5,2,0,9
+sw15_090,5,1,1,61
+sw15_100,5,1,1,10

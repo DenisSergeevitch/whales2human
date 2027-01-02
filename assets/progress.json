@@ -16,7 +16,7 @@
       "goal": "Split the clicks into calls and tell who made each one.",
       "level": 3,
       "note": "CODAS CATALOGUED IN TWO OCEANS. CALLER OFTEN UNSURE",
-      "status": "Published catalogues sort codas by rhythm and tempo in [Caribbean](SOURCES.md#s01-dominica-dialogues) and [Pacific](SOURCES.md#s02-pacific-codas) recordings. [Where a call ends](theories/current/endings.md) and who made it are still disputed in our own tests."
+      "status": "Published catalogues sort codas by rhythm and tempo in [Caribbean](SOURCES.md#s01-dominica-dialogues) and [Pacific](SOURCES.md#s02-pacific-codas) recordings. An [open list of codas from the Gulf of Mexico and the Pacific Islands](discoveries/coda-catalogue.md), with [331 more from eight other places](discoveries/coda-new-places.md), made by a program, gives the place of each in public sound. [Where a call ends](theories/current/endings.md) and who made it are still disputed in our own tests."
     },
     {
       "name": "PATTERN",
@@ -29,8 +29,8 @@
       "name": "CALLER",
       "goal": "Tie a call to what the caller itself does next.",
       "level": 1,
-      "note": "FAST CLICKS, THEN A LONG DIVE: 19 OF 20. EXPLORATORY",
-      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory, and earlier swimming speed predicted the dive just as well. On [six later dates](discoveries/dive.md#later-dates-sensitivity-check) the unchanged rule was weakened: 9 of 9 fast openings against 4 of 9 slower ones, 14 of 18 right against 16 of 18 for speed. A [planned replication](theories/failed/dive-state.md) of coda type against dive state missed its threshold."
+      "note": "EXPLORATORY: BELOW 10 M, 98% OF FAST CALLS ON WAY DOWN",
+      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory. One possible reason, not tested: off Dominica 98% of 281 fast calls below 10 m are made [on the way down](theories/current/way-down.md), against 17% of 574 slower ones, on the same tags. [Nearer the surface](discoveries/dive.md) another 66 fast calls came from whales that were not going down. Earlier swimming speed predicted the dive just as well. On [six later dates](discoveries/dive.md#later-dates-sensitivity-check) the unchanged rule was weakened: 9 of 9 fast openings against 4 of 9 slower ones, 14 of 18 right against 16 of 18 for speed. [With one tag's clock right](experiments/dive-state-clock/README.md) it is 16 of 20, just held, against 19 of 20. No planned test has passed the check *held* yet: [one on two dates of 2018](theories/current/fast-call-deeper.md) was inconclusive, [another, of call type against dive state,](theories/failed/dive-state.md) missed its threshold, which it [meets with that clock right](experiments/dive-state-clock/README.md) on dates already used, and [in the Gulf of Mexico](theories/failed/gulf-fast-start.md), where echoes and not tags told who was going down, the link was not found. One five-click shape, `5R1`, is also made on [other Caribbean islands and is on tapes of 1990 and 1994](theories/current/dive-call-islands.md), where no depth is known. Neither repeats the forecast of a long dive."
     },
     {
       "name": "LISTENER",
@@ -43,8 +43,8 @@
       "name": "CAUSE",
       "goal": "Show that the call, and not the shared situation, produces the response.",
       "level": 0,
-      "note": "DOES THE CALL CAUSE THE RESPONSE? NOT TESTED YET",
-      "status": "Not started. It needs playback or a natural experiment, and this repository [does not authorize playback](AGENTS.md#credit-and-data-handling)."
+      "note": "TWO TESTS LEFT THE CALL'S EFFECT UNRESOLVED",
+      "status": "Open. Across [four pairs of tags](https://github.com/DenisSergeevitch/whales2human/pull/3272), both tags logged all 160 eligible calls, leaving no missed calls for comparison. [Too few calls overlapped](https://github.com/DenisSergeevitch/whales2human/pull/3473) to tell whether whales copied a call less often when their own clicks might have masked it. This project [does not authorize playback](AGENTS.md#credit-and-data-handling)."
     },
     {
       "name": "MEANING",

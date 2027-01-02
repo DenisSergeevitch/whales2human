@@ -1,0 +1,111 @@
+Two readers agree fresh 302 comparisons 1653
+Two readers agree rest 297 comparisons 1357
+Roster e959f52b593563e549fa7ab1237ea26aa5fe482d067be80f3a985e7a8231366c
+Excluded 3 invalid gaps, no other screen losses, 45 without partner
+551 events on 19 tags, 14593 pairs including 933 same REC and Bout
+Synthetic overlap, pace, onset, nested intervals: zero
+Separated positive example, 100 random challenges, margin 0.02932885
+Level 0 intersect onset pace low retained calls dates groups median common-cost
+8481 0 0 9 6103 473 9 6 0.05077520 0.04212550453
+Retained by date [('14_106', 3), ('15_061', 4223), ('15_078', 70), ('15_085', 389), ('15_090', 1257), ('15_091', 74), ('15_100', 51), ('16_103', 22), ('16_134', 14)]
+LPs solved 6112 failed 0, max errors (nuisance norm gain dual) 2.9e-09 2.7e-09 9.8e-10 9.8e-10
+Level 1 intersect onset pace low retained calls dates groups median common-cost
+8481 0 0 6085 27 31 2 2 0.00098413 2.368973565e-06
+Retained by date [('15_061', 25), ('15_078', 2)]
+LPs solved 6112 failed 0, max errors (nuisance norm gain dual) 3.3e-11 1.3e-11 3.8e-12 9.7e-10
+Level 2 intersect onset pace low retained calls dates groups median common-cost
+8481 0 5280 831 1 2 1 1 0.00850292 1.435372386e-08
+Retained by date [('15_061', 1)]
+LPs solved 832 failed 0, max errors (nuisance norm gain dual) 5.8e-14 0 1.6e-14 6.3e-10
+Separate exact zero-margin check [('chain-1', 815), ('chain-2', 5), ('pace', 5280), ('shared', 8481), ('single-pace', 10), ('two-paces', 1), ('unresolved', 1)]
+Unresolved events 2 dates ['15_061'] groups 1
+Integer witness, center offset bounds in cs 130 161 signed floor 17/3600
+Integer witness, center offset bounds in cs 211 242 signed floor 1/1800
+Unit dip guarantee, all and worst half 1.00000118 1 0.50000059
+Independent unit Y noise SD 30.13334918
+100 random challenges per pair passed 100
+Gain grid, each row varies center offset
+offsets -0.15 -0.073 0.0 0.081 0.15
+width 1 2.06755849 1.89832230 1.69014371 1.34875725 1.00000118
+width 1.37 2.27897173 2.09682412 2.05022867 2.12231273 2.28009902
+width 2 2.55487307 3.04806995 3.51564622 3.79856064 3.83730819
+width 2.63 1.78534049 2.26881607 2.80746562 3.15758763 3.42140204
+width 3 2.40120687 2.09175646 1.68313223 1.30715135 1.00000118
+offsets -0.35 0.35
+width 0.8 2.04876931 0.27648940
+width 3.2 1.94480167 -1.82120125
+Supported False conditional pass False
+M post pre difference -1.28526968 -2.13827113 0.85300145
+Tail 1 / 2
+Date group events pairs numerator denominator deletion coefficient
+14_106 14_106 0 0 0 0 0.85300145
+14_114 14_114 0 0 0 0 0.85300145
+14_119 14_119 0 0 0 0 0.85300145
+15_061 15_061 2 1 0.0001233435098 0.0001445994142 nan
+15_078 15_078 0 0 0 0 0.85300145
+15_085 15_078 0 0 0 0 0.85300145
+15_090 15_078 0 0 0 0 0.85300145
+15_091 14_119 0 0 0 0 0.85300145
+15_097 14_119 0 0 0 0 0.85300145
+15_100 14_114 0 0 0 0 0.85300145
+16_103 16_103 0 0 0 0 0.85300145
+16_115 16_115 0 0 0 0 0.85300145
+16_133 14_114 0 0 0 0 0.85300145
+16_134 14_114 0 0 0 0 0.85300145
+A post pre difference -0.43961747 -0.01688265 -0.42273482
+Same REC and Bout 0 pairs, undefined
+Common shifts -1 to +1 s by .1 7.3084585 6.3322922 6.2622065 7.0831911 5.2221289 4.2514077 3.5020894 -0.5499492 -1.5549437 1.4872798 0.8530014 1.4846982 1.5020565 -0.2474075 0.6987586 -0.6582127 -6.6059386 -8.2447835 -7.3928949 -10.4144323 -4.0766547
+Individual tag shift range -10.4144323 7.3084585
+Raw half-angle check, 21 shifts M unshifted 0.85300145
+Raw half-angle check, 21 shifts A unshifted -0.42273482
+Rotations 1024 distinct reassignments 1
+Omit largest date 15_061 remaining pairs 0
+Worst ties within 1e-10 changed events 1
+setting | positive contrast | positive post | all four | Wilson low high
+none 0 1024 0 0.00000 0.00374
+  no date left
+fixed 0.1 all 0 1024 0 0.00000 0.00374
+random 0.1 all 0 1024 0 0.00000 0.00374
+worst 0.1 all 0 1024 0 0.00000 0.00374
+worst-ties 0.1 all 0 1024 0 0.00000 0.00374
+fixed 0.1 half 0 1024 0 0.00000 0.00374
+random 0.1 half 0 1024 0 0.00000 0.00374
+worst 0.1 half 0 1024 0 0.00000 0.00374
+worst-ties 0.1 half 0 1024 0 0.00000 0.00374
+fixed 0.3 all 1024 1024 0 0.00000 0.00374
+random 0.3 all 384 1024 0 0.00000 0.00374
+worst 0.3 all 0 1024 0 0.00000 0.00374
+worst-ties 0.3 all 0 1024 0 0.00000 0.00374
+fixed 0.3 half 257 1024 0 0.00000 0.00374
+random 0.3 half 92 1024 0 0.00000 0.00374
+  no date left
+worst 0.3 half 0 1024 0 0.00000 0.00374
+worst-ties 0.3 half 0 1024 0 0.00000 0.00374
+fixed 0.7 all 1024 1024 0 0.00000 0.00374
+random 0.7 all 1022 1024 0 0.00000 0.00374
+worst 0.7 all 0 1024 0 0.00000 0.00374
+worst-ties 0.7 all 0 1024 0 0.00000 0.00374
+fixed 0.7 half 790 1024 0 0.00000 0.00374
+random 0.7 half 576 1024 0 0.00000 0.00374
+worst 0.7 half 0 1024 0 0.00000 0.00374
+worst-ties 0.7 half 0 1024 0 0.00000 0.00374
+fixed 1.4 all 1024 1024 0 0.00000 0.00374
+random 1.4 all 1024 1024 0 0.00000 0.00374
+worst 1.4 all 1024 1024 0 0.00000 0.00374
+worst-ties 1.4 all 0 1024 0 0.00000 0.00374
+fixed 1.4 half 790 1024 0 0.00000 0.00374
+random 1.4 half 774 1024 0 0.00000 0.00374
+worst 1.4 half 257 1024 0 0.00000 0.00374
+worst-ties 1.4 half 0 1024 0 0.00000 0.00374
+off-grid 1.37 1024 1024 0 0.00000 0.00374
+off-grid 2.63 1024 1024 0 0.00000 0.00374
+onset rising 0 1024 0 0.00000 0.00374
+onset falling 0 1024 0 0.00000 0.00374
+pace rising 0 1024 0 0.00000 0.00374
+pace falling 0 1024 0 0.00000 0.00374
+late rising 6 1024 0 0.00000 0.00374
+late falling 0 1024 0 0.00000 0.00374
+prefix rising 1024 1024 0 0.00000 0.00374
+prefix falling 0 1024 0 0.00000 0.00374
+reverse 0 1024 0 0.00000 0.00374
+Max no-change or false ending 0 of 1024

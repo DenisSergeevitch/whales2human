@@ -36,9 +36,15 @@ The [first plan](../../experiments/reply-gap-anchor-plan.md) used whole windows 
 | Wearer as caller (13 dates) | 2,033 | 20/34.88 = 0.573 | 12/21.50 = 0.558 | −0.015 [−0.559, +0.838] | Inconclusive |
 | **S05 birth encounter (annotation control)** | 32,943 | 258/208.75 = **1.236** | 121/73.94 = **1.636** | +0.401 [+0.065, +0.724]* | **No shortage to locate** |
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the difference with the wearer as caller is +0.045 (−0.468 to +0.965) on 1,722 gaps. It is inconclusive as before.
+
 \* Interval from resampling the 17 recordings, since S05 is one date.
 
 Whole windows (the original rule): 13 dates 488/717.15 = **0.680** after the end against 460/671.84 = **0.685** after the start, D +0.004 [−0.097, +0.038]. Development dates: 0.732 against 0.764, D +0.032 [−0.013, +0.069]. Both are inconclusive. S05: 3,123/2,460.69 = **1.269** against 1.284.
+
+*Added 24 December 2026 ([T-2618](number-two.md)):* on 2 March 2015 the role numbers start again in each conversation. With each number read inside one conversation, the whole-window shortage on 13 dates is 489/764.8 = 0.64 in place of 0.68. With chance also taken inside the conversation it is 485/927.5 = 0.52. The choice between last and first click stays inconclusive.
+
+*28 December 2026, [fixed-wait audit](gap-deadline.md).* Reading line 3514 as five clicks gives 73/113.29 end-only against the original 74/113.71. D moves from +.022 to +.028 and stays inconclusive. A timer long enough to avoid splitting any contributing call in that reading misses 45 early starts. The comparison uses retrospective endpoints.
 
 **What this shows.**
 

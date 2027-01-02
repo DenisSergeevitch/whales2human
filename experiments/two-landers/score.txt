@@ -1,0 +1,21 @@
+bearings counted the same way 0.93 steady, the other way 0.05
+PLANNED                                              824 windows, 235 whales | landers 281 m apart (273 to 296), 205 degrees in the frame of AMAR384 | scale 0.98 (0.85 to 1.05) CONFIRMED | middle errors 1.0 degrees, 7% of the distance, 1.4 ms
+turn of AMAR384 on 5 November -87.2, AMAR705 begins at -38.2, waves of its frame 0.9 1.1 0.4 0.8, of AMAR384 1.2 -1.2 0.1 -0.8, lean 1.1 -0.4
+held 89 m apart: misfit 587, scale 0.35, middle errors 1.0 degrees, 7%, 4.0 ms
+held 281 m apart: misfit 170, scale 0.98, middle errors 1.0 degrees, 7%, 1.4 ms
+scale held at 0.7: misfit 199.2, landers 273 m apart
+scale held at 0.8: misfit 180.2, landers 277 m apart
+scale held at 0.9: misfit 171.9, landers 279 m apart
+scale held at 1: misfit 170.3, landers 281 m apart
+scale held at 1.1: misfit 172.4, landers 282 m apart
+scale held at 1.25: misfit 178.9, landers 282 m apart
+scale held at 1.4: misfit 186.7, landers 282 m apart
+control, arrivals dealt out again                    824 windows, 235 whales | landers   0 m apart (-0 to 23), 198 degrees in the frame of AMAR384 | scale 0.00 (-0.00 to 0.08) WRONG     | middle errors 1.0 degrees, 6% of the distance, 5.9 ms
+no bent frames of AMAR384                            824 windows, 235 whales | landers 281 m apart (275 to 294), 206 degrees in the frame of AMAR384 | scale 1.06 (0.96 to 1.22) CONFIRMED | middle errors 1.1 degrees, 5% of the distance, 1.4 ms
+without the distances of AMAR705                     824 windows, 235 whales | landers 281 m apart (275 to 292), 205 degrees in the frame of AMAR384 | scale 1.01 (0.85 to 1.11) CONFIRMED | middle errors 1.0 degrees, 6% of the distance, 1.4 ms
+until 4 November                                     654 windows, 188 whales | landers 276 m apart (269 to 280), 205 degrees in the frame of AMAR384 | scale 0.96 (0.87 to 1.05) CONFIRMED | middle errors 1.1 degrees, 6% of the distance, 1.2 ms
+from 5 November                                      170 windows,  47 whales | landers 302 m apart (295 to 435), 281 degrees in the frame of AMAR384 | scale 0.73 (0.57 to 1.16) UNDECIDED | middle errors 0.9 degrees, 7% of the distance, 1.4 ms
+nearer than 3.2 km                                   410 windows, 120 whales | landers 278 m apart (267 to 287), 206 degrees in the frame of AMAR384 | scale 1.01 (0.87 to 1.07) CONFIRMED | middle errors 0.9 degrees, 4% of the distance, 1.2 ms
+farther than 3.2 km                                  414 windows, 134 whales | landers 280 m apart (269 to 316), 205 degrees in the frame of AMAR384 | scale 1.26 (0.44 to 3.45) UNDECIDED | middle errors 1.0 degrees, 9% of the distance, 1.1 ms
+without the day with most windows                    564 windows, 165 whales | landers 283 m apart (272 to 304), 205 degrees in the frame of AMAR384 | scale 0.99 (0.79 to 1.07) UNDECIDED | middle errors 0.8 degrees, 6% of the distance, 1.4 ms
+900 m of water over AMAR705, about                   824 windows, 235 whales | landers 281 m apart (275 to 295), 205 degrees in the frame of AMAR384 | scale 0.99 (0.86 to 1.06) CONFIRMED | middle errors 1.0 degrees, 8% of the distance, 1.4 ms

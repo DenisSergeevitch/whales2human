@@ -1,0 +1,535 @@
+{
+ "note": "All runs here were added after scoring. None is in plan.md.",
+ "draws": 999,
+ "seed": 20261226,
+ "eligible_codas": 17453,
+ "codas_scored": 16888,
+ "coarse_timing": {
+  "rule": "Eligible codas of score.py (named clans, 4 to 8 clicks, no duplicates), all their gaps, rounded to 0.1 ms. On a step: 0 or 15 ms left after division by 25 ms, which is a multiple of 12.5 ms rounded up to 5 ms.",
+  "1992_06_to_1993_04": {
+   "codas": 1329,
+   "gaps": 5770,
+   "on_steps": 4409,
+   "share": 0.7641247833622183
+  },
+  "other_rows": {
+   "codas": 16124,
+   "gaps": 74306,
+   "on_steps": 4293,
+   "share": 0.05777460770328103
+  }
+ },
+ "all": {
+  "repertoires": 185,
+  "clan_place_year_groups": 72,
+  "same_place_pairs": {
+   "GAL": 10421,
+   "CHL_N": 119,
+   "TON": 60,
+   "ECU": 37,
+   "PNG": 17,
+   "PER": 10,
+   "MNP": 2,
+   "MID": 2,
+   "KIR": 2
+  },
+  "same_place_pairs_over_10_years_apart": 6270,
+  "planned_tie_rule": {
+   "matched": 9155,
+   "decided_by_tie_rule": 7741,
+   "distinct_pairs_used": 539,
+   "most_uses_of_one_pair": 369
+  },
+  "observed": {
+   "plain": {
+    "tempo": -0.062440985755778514,
+    "rhythm": -0.014974954106857731
+   },
+   "year_first": {
+    "tempo": -0.005029152524061345,
+    "rhythm": 0.004428487444660916
+   },
+   "year_mean": {
+    "tempo": -0.016416118927755328,
+    "rhythm": -0.0017446762275936023
+   },
+   "spread": {
+    "tempo": 0.1273810357235097,
+    "rhythm": 0.03417276743225061
+   }
+  },
+  "shuffle_repertoires": {
+   "plain": {
+    "tempo": {
+     "null_mean": 0.00057278396759265,
+     "null_sd": 0.04152820370078605,
+     "z": -1.5173728721181947,
+     "p_from_zero": 0.142,
+     "p_from_centre": 0.14
+    },
+    "rhythm": {
+     "null_mean": -6.2419085731149474e-06,
+     "null_sd": 0.009589229238994476,
+     "z": -1.5609922158722145,
+     "p_from_zero": 0.108,
+     "p_from_centre": 0.108
+    }
+   },
+   "year_first": {
+    "tempo": {
+     "null_mean": 0.041318029776376025,
+     "null_sd": 0.02603917730381451,
+     "z": -1.779901943893132,
+     "p_from_zero": 0.954,
+     "p_from_centre": 0.068
+    },
+    "rhythm": {
+     "null_mean": 0.009512358637194476,
+     "null_sd": 0.007031026179711323,
+     "z": -0.7230624751766025,
+     "p_from_zero": 0.781,
+     "p_from_centre": 0.478
+    }
+   },
+   "year_mean": {
+    "tempo": {
+     "null_mean": -0.0018868890520899694,
+     "null_sd": 0.02171898546851333,
+     "z": -0.668964482559686,
+     "p_from_zero": 0.457,
+     "p_from_centre": 0.501
+    },
+    "rhythm": {
+     "null_mean": -0.00037019185610341436,
+     "null_sd": 0.005916127062305777,
+     "z": -0.2323284062385385,
+     "p_from_zero": 0.757,
+     "p_from_centre": 0.798
+    }
+   },
+   "spread": {
+    "tempo": {
+     "null_mean": 0.07308951350754407,
+     "null_sd": 0.03092925621078789,
+     "z": 1.7553452254383395,
+     "p_from_zero": 0.063,
+     "p_from_centre": 0.064
+    },
+    "rhythm": {
+     "null_mean": 0.018138446942977355,
+     "null_sd": 0.007331475481912056,
+     "z": 2.187052323755639,
+     "p_from_zero": 0.036,
+     "p_from_centre": 0.036
+    }
+   }
+  },
+  "shuffle_groups": {
+   "plain": {
+    "tempo": {
+     "null_mean": -0.00929747155898359,
+     "null_sd": 0.057056668813737624,
+     "z": -0.9314163497746906,
+     "p_from_zero": 0.304,
+     "p_from_centre": 0.416
+    },
+    "rhythm": {
+     "null_mean": -0.0034272188825897193,
+     "null_sd": 0.011657951030871295,
+     "z": -0.9905458681108351,
+     "p_from_zero": 0.242,
+     "p_from_centre": 0.371
+    }
+   },
+   "year_first": {
+    "tempo": {
+     "null_mean": 0.04234000997375689,
+     "null_sd": 0.047549175420558254,
+     "z": -0.9962141736181993,
+     "p_from_zero": 0.95,
+     "p_from_centre": 0.348
+    },
+    "rhythm": {
+     "null_mean": 0.011938776555713633,
+     "null_sd": 0.00917029525628903,
+     "z": -0.8189800765577452,
+     "p_from_zero": 0.824,
+     "p_from_centre": 0.435
+    }
+   },
+   "year_mean": {
+    "tempo": {
+     "null_mean": 0.0061437978037823734,
+     "null_sd": 0.04564205641856187,
+     "z": -0.4942791473865966,
+     "p_from_zero": 0.784,
+     "p_from_centre": 0.691
+    },
+    "rhythm": {
+     "null_mean": 0.0020568245834149445,
+     "null_sd": 0.008277057845594755,
+     "z": -0.45928165320625314,
+     "p_from_zero": 0.85,
+     "p_from_centre": 0.659
+    }
+   },
+   "spread": {
+    "tempo": {
+     "null_mean": 0.11257591335899185,
+     "null_sd": 0.03997350488624287,
+     "z": 0.37037338623797095,
+     "p_from_zero": 0.364,
+     "p_from_centre": 0.792
+    },
+    "rhythm": {
+     "null_mean": 0.024885262111647412,
+     "null_sd": 0.008316171217636883,
+     "z": 1.1168006378832505,
+     "p_from_zero": 0.16,
+     "p_from_centre": 0.311
+    }
+   }
+  }
+ },
+ "without_GAL": {
+  "repertoires": 82,
+  "clan_place_year_groups": 46,
+  "same_place_pairs": {
+   "CHL_N": 119,
+   "TON": 60,
+   "ECU": 33,
+   "PNG": 17,
+   "PER": 10,
+   "MNP": 2,
+   "MID": 2,
+   "KIR": 2
+  },
+  "same_place_pairs_over_10_years_apart": 11,
+  "planned_tie_rule": {
+   "matched": 240,
+   "decided_by_tie_rule": 227,
+   "distinct_pairs_used": 68,
+   "most_uses_of_one_pair": 24
+  },
+  "observed": {
+   "plain": {
+    "tempo": -0.19110505652654275,
+    "rhythm": -0.018860488054254887
+   },
+   "year_first": {
+    "tempo": -0.09508393205166529,
+    "rhythm": 0.0035440535036415873
+   },
+   "year_mean": {
+    "tempo": -0.05513265747245239,
+    "rhythm": 0.008232621820660415
+   },
+   "spread": {
+    "tempo": 0.193242783274844,
+    "rhythm": 0.06485421219503805
+   }
+  },
+  "shuffle_repertoires": {
+   "plain": {
+    "tempo": {
+     "null_mean": -3.050796362217939e-05,
+     "null_sd": 0.08279086482463706,
+     "z": -2.3079182584653983,
+     "p_from_zero": 0.004,
+     "p_from_centre": 0.004
+    },
+    "rhythm": {
+     "null_mean": 0.000294911564293782,
+     "null_sd": 0.014755778309400494,
+     "z": -1.2981626056515976,
+     "p_from_zero": 0.22,
+     "p_from_centre": 0.21
+    }
+   },
+   "year_first": {
+    "tempo": {
+     "null_mean": 0.0555894942087205,
+     "null_sd": 0.058748133097041334,
+     "z": -2.564735563792307,
+     "p_from_zero": 0.27,
+     "p_from_centre": 0.009
+    },
+    "rhythm": {
+     "null_mean": 0.003764068369869021,
+     "null_sd": 0.013994920641517819,
+     "z": -0.015721051363073106,
+     "p_from_zero": 0.809,
+     "p_from_centre": 0.99
+    }
+   },
+   "year_mean": {
+    "tempo": {
+     "null_mean": 0.001350842933400507,
+     "null_sd": 0.04373010468849965,
+     "z": -1.291638810567659,
+     "p_from_zero": 0.192,
+     "p_from_centre": 0.181
+    },
+    "rhythm": {
+     "null_mean": -0.002049540119840377,
+     "null_sd": 0.011618085254990177,
+     "z": 0.885013469503025,
+     "p_from_zero": 0.491,
+     "p_from_centre": 0.372
+    }
+   },
+   "spread": {
+    "tempo": {
+     "null_mean": 0.2102603558386266,
+     "null_sd": 0.04633349400509705,
+     "z": -0.36728446514114643,
+     "p_from_zero": 0.617,
+     "p_from_centre": 0.723
+    },
+    "rhythm": {
+     "null_mean": 0.05103189289268924,
+     "null_sd": 0.014956811028383539,
+     "z": 0.9241488226412835,
+     "p_from_zero": 0.155,
+     "p_from_centre": 0.334
+    }
+   }
+  },
+  "shuffle_groups": {
+   "plain": {
+    "tempo": {
+     "null_mean": -0.0491818362701412,
+     "null_sd": 0.09009040230879964,
+     "z": -1.5753422852962342,
+     "p_from_zero": 0.03,
+     "p_from_centre": 0.083
+    },
+    "rhythm": {
+     "null_mean": -0.009791123149061397,
+     "null_sd": 0.015315981134471674,
+     "z": -0.5921504359117467,
+     "p_from_zero": 0.335,
+     "p_from_centre": 0.608
+    }
+   },
+   "year_first": {
+    "tempo": {
+     "null_mean": 0.0368398594940753,
+     "null_sd": 0.06892487719766617,
+     "z": -1.9140228740256295,
+     "p_from_zero": 0.24,
+     "p_from_centre": 0.047
+    },
+    "rhythm": {
+     "null_mean": 0.0007875939441854367,
+     "null_sd": 0.015603135038373876,
+     "z": 0.1766606231809824,
+     "p_from_zero": 0.83,
+     "p_from_centre": 0.869
+    }
+   },
+   "year_mean": {
+    "tempo": {
+     "null_mean": -0.007948941375111176,
+     "null_sd": 0.06471732102764709,
+     "z": -0.7290739997903258,
+     "p_from_zero": 0.406,
+     "p_from_centre": 0.493
+    },
+    "rhythm": {
+     "null_mean": -0.0057394110191568825,
+     "null_sd": 0.013818868124943663,
+     "z": 1.0110837380810638,
+     "p_from_zero": 0.578,
+     "p_from_centre": 0.327
+    }
+   },
+   "spread": {
+    "tempo": {
+     "null_mean": 0.22718701008505215,
+     "null_sd": 0.044825757133922936,
+     "z": -0.7572482648490517,
+     "p_from_zero": 0.743,
+     "p_from_centre": 0.481
+    },
+    "rhythm": {
+     "null_mean": 0.053495336357262786,
+     "null_sd": 0.015301785867190764,
+     "z": 0.7423235389883694,
+     "p_from_zero": 0.161,
+     "p_from_centre": 0.367
+    }
+   }
+  }
+ },
+ "without_1992_06_to_1993_04": {
+  "repertoires": 164,
+  "clan_place_year_groups": 58,
+  "same_place_pairs": {
+   "GAL": 10304,
+   "CHL_N": 97,
+   "TON": 49,
+   "PNG": 17,
+   "ECU": 14,
+   "MNP": 2,
+   "MID": 2
+  },
+  "same_place_pairs_over_10_years_apart": 6142,
+  "planned_tie_rule": {
+   "matched": 7263,
+   "decided_by_tie_rule": 5817,
+   "distinct_pairs_used": 457,
+   "most_uses_of_one_pair": 126
+  },
+  "observed": {
+   "plain": {
+    "tempo": -0.06592876094015747,
+    "rhythm": -0.015345252416260523
+   },
+   "year_first": {
+    "tempo": -0.0003551320141467259,
+    "rhythm": 0.0049159826704537266
+   },
+   "year_mean": {
+    "tempo": -0.013936379113594261,
+    "rhythm": -0.0006303113138560952
+   },
+   "spread": {
+    "tempo": 0.11161455714350628,
+    "rhythm": 0.03504599600565027
+   }
+  },
+  "shuffle_repertoires": {
+   "plain": {
+    "tempo": {
+     "null_mean": -0.0007831211283108567,
+     "null_sd": 0.045735254039266635,
+     "z": -1.424407520638563,
+     "p_from_zero": 0.154,
+     "p_from_centre": 0.16
+    },
+    "rhythm": {
+     "null_mean": -0.0005042680403664228,
+     "null_sd": 0.010303490451328402,
+     "z": -1.4403841538942457,
+     "p_from_zero": 0.142,
+     "p_from_centre": 0.158
+    }
+   },
+   "year_first": {
+    "tempo": {
+     "null_mean": 0.03459332229556724,
+     "null_sd": 0.026000057720152518,
+     "z": -1.3441683355427934,
+     "p_from_zero": 0.997,
+     "p_from_centre": 0.2
+    },
+    "rhythm": {
+     "null_mean": 0.0074926336421996835,
+     "null_sd": 0.007308957367489766,
+     "z": -0.35253331524505777,
+     "p_from_zero": 0.683,
+     "p_from_centre": 0.733
+    }
+   },
+   "year_mean": {
+    "tempo": {
+     "null_mean": 0.0007975557429672513,
+     "null_sd": 0.023999182307419598,
+     "z": -0.613934869439546,
+     "p_from_zero": 0.567,
+     "p_from_centre": 0.538
+    },
+    "rhythm": {
+     "null_mean": -0.001154385894327477,
+     "null_sd": 0.006377125733234312,
+     "z": 0.08218037441855248,
+     "p_from_zero": 0.919,
+     "p_from_centre": 0.942
+    }
+   },
+   "spread": {
+    "tempo": {
+     "null_mean": 0.07809225008447736,
+     "null_sd": 0.032089067850952176,
+     "z": 1.0446644076647498,
+     "p_from_zero": 0.149,
+     "p_from_centre": 0.268
+    },
+    "rhythm": {
+     "null_mean": 0.019745612912621568,
+     "null_sd": 0.007672695051164826,
+     "z": 1.994134132921897,
+     "p_from_zero": 0.043,
+     "p_from_centre": 0.043
+    }
+   }
+  },
+  "shuffle_groups": {
+   "plain": {
+    "tempo": {
+     "null_mean": -0.009331782270153735,
+     "null_sd": 0.06326504830365981,
+     "z": -0.894601050462324,
+     "p_from_zero": 0.348,
+     "p_from_centre": 0.439
+    },
+    "rhythm": {
+     "null_mean": -0.002908259967047235,
+     "null_sd": 0.01299821067827504,
+     "z": -0.9568234241656229,
+     "p_from_zero": 0.279,
+     "p_from_centre": 0.384
+    }
+   },
+   "year_first": {
+    "tempo": {
+     "null_mean": 0.03758220419537942,
+     "null_sd": 0.04272909840551804,
+     "z": -0.8878571658471248,
+     "p_from_zero": 0.994,
+     "p_from_centre": 0.368
+    },
+    "rhythm": {
+     "null_mean": 0.010532111224491348,
+     "null_sd": 0.00946884420945841,
+     "z": -0.5931165863334916,
+     "p_from_zero": 0.778,
+     "p_from_centre": 0.554
+    }
+   },
+   "year_mean": {
+    "tempo": {
+     "null_mean": 0.010225612171913786,
+     "null_sd": 0.044089973483480364,
+     "z": -0.5480155549324852,
+     "p_from_zero": 0.757,
+     "p_from_centre": 0.555
+    },
+    "rhythm": {
+     "null_mean": 0.0011551227820761568,
+     "null_sd": 0.009168661500439925,
+     "z": -0.194732251359327,
+     "p_from_zero": 0.95,
+     "p_from_centre": 0.843
+    }
+   },
+   "spread": {
+    "tempo": {
+     "null_mean": 0.11675212778913571,
+     "null_sd": 0.04081548533332386,
+     "z": -0.12587307497811023,
+     "p_from_zero": 0.49,
+     "p_from_centre": 0.945
+    },
+    "rhythm": {
+     "null_mean": 0.02589948336345092,
+     "null_sd": 0.008962368268336646,
+     "z": 1.020546396705575,
+     "p_from_zero": 0.185,
+     "p_from_centre": 0.359
+    }
+   }
+  }
+ }
+}

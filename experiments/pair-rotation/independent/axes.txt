@@ -1,0 +1,7 @@
+primary degree 6 positive roots 4 after single filters 3 axis pairs left 1
+double degree 6 positive roots 6 after single filters 6 axis pairs left 9
+fresh1 degree 6 positive roots 6 after single filters 3 axis pairs left 1
+fresh2 degree 6 positive roots 5 after single filters 3 axis pairs left 2
+boundary -1 degree 6 positive roots 4 after single filters 2 axis pairs left 1
+boundary 0 degree 6 positive roots 4 after single filters 2 axis pairs left 1
+boundary 1 degree 6 positive roots 4 after single filters 2 axis pairs left 1

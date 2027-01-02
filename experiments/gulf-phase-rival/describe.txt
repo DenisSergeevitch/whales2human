@@ -1,0 +1,68 @@
+eligible 53 scored 50 abstain 3
+PRIMARY rest and quiet, from scores.csv: 50 encounters, mean +0.019 (-0.050 to +0.089), positive 20 of 50
+unmatched, all eligible: 53 encounters, mean +0.028 (-0.041 to +0.096), positive 23 of 53
+unmatched, same scored encounters: 50 encounters, mean +0.009 (-0.059 to +0.073), positive 20 of 50
+fast primary: 29 encounters, mean +0.068 (-0.030 to +0.173), positive 12 of 29
+slower primary: 21 encounters, mean -0.049 (-0.135 to +0.027), positive 8 of 21
+by deployment, primary
+  dep01_s1: 2 encounters, 2 dates, mean +0.006 (+0.000 to +0.012), positive 1 of 2
+  dep01_s6: 8 encounters, 7 dates, mean +0.113 (-0.068 to +0.323), positive 4 of 8
+  dep01_s7: 3 encounters, 3 dates, mean -0.035 (-0.058 to +0.000), positive 0 of 3
+  dep02_s6: 4 encounters, 4 dates, mean +0.042 (-0.298 to +0.382), positive 2 of 4
+  dep02_s7: 4 encounters, 4 dates, mean -0.194 (-0.460 to -0.003), positive 0 of 4
+  dep02_s9_2: 8 encounters, 7 dates, mean +0.056 (-0.163 to +0.305), positive 3 of 8
+  dep03_s1: 3 encounters, 3 dates, mean +0.044 (-0.210 to +0.243), positive 2 of 3
+  dep03_s3: 1 encounters, 1 dates, mean +0.252, positive 1 of 1
+  dep03_s6: 4 encounters, 4 dates, mean +0.008 (-0.140 to +0.132), positive 2 of 4
+  dep03_s7: 2 encounters, 2 dates, mean -0.022 (-0.039 to -0.004), positive 0 of 2
+  dep04_s3: 4 encounters, 4 dates, mean +0.133 (+0.047 to +0.212), positive 3 of 4
+  dep04_s6: 5 encounters, 5 dates, mean -0.049 (-0.100 to +0.034), positive 1 of 5
+  dep04_s7: 1 encounters, 1 dates, mean -0.409, positive 0 of 1
+  dep04_s9: 1 encounters, 1 dates, mean +0.048, positive 1 of 1
+leave one UTC date, primary
+  without 2018-05-21: 49 encounters left, dropped 1, mean +0.021
+  without 2018-06-24: 49 encounters left, dropped 1, mean +0.020
+  without 2018-07-06: 49 encounters left, dropped 1, mean +0.008
+  without 2018-07-27: 49 encounters left, dropped 1, mean +0.019
+  without 2018-07-28: 49 encounters left, dropped 1, mean +0.022
+  without 2018-07-31: 48 encounters left, dropped 2, mean +0.024
+  without 2018-08-01: 49 encounters left, dropped 1, mean +0.007
+  without 2018-08-10: 49 encounters left, dropped 1, mean +0.019
+  without 2018-08-28: 49 encounters left, dropped 1, mean +0.020
+  without 2018-09-08: 48 encounters left, dropped 2, mean +0.021
+  without 2018-09-18: 49 encounters left, dropped 1, mean +0.019
+  without 2018-11-08: 49 encounters left, dropped 1, mean +0.032
+  without 2018-11-18: 49 encounters left, dropped 1, mean +0.029
+  without 2018-11-25: 49 encounters left, dropped 1, mean +0.010
+  without 2018-12-29: 48 encounters left, dropped 2, mean +0.017
+  without 2019-01-12: 49 encounters left, dropped 1, mean +0.004
+  without 2019-02-04: 49 encounters left, dropped 1, mean +0.020
+  without 2019-02-18: 49 encounters left, dropped 1, mean +0.022
+  without 2019-02-22: 49 encounters left, dropped 1, mean +0.013
+  without 2019-02-28: 49 encounters left, dropped 1, mean +0.023
+  without 2019-03-10: 48 encounters left, dropped 2, mean +0.022
+  without 2019-03-26: 49 encounters left, dropped 1, mean +0.029
+  without 2019-04-05: 49 encounters left, dropped 1, mean +0.014
+  without 2019-04-21: 49 encounters left, dropped 1, mean +0.021
+  without 2019-04-22: 49 encounters left, dropped 1, mean +0.021
+  without 2019-05-09: 49 encounters left, dropped 1, mean +0.020
+  without 2019-05-16: 49 encounters left, dropped 1, mean +0.020
+  without 2019-07-03: 49 encounters left, dropped 1, mean +0.024
+  without 2019-07-09: 49 encounters left, dropped 1, mean +0.015
+  without 2019-07-17: 49 encounters left, dropped 1, mean +0.018
+  without 2019-08-02: 49 encounters left, dropped 1, mean +0.014
+  without 2019-08-14: 49 encounters left, dropped 1, mean +0.024
+  without 2019-08-20: 49 encounters left, dropped 1, mean +0.018
+  without 2019-08-30: 49 encounters left, dropped 1, mean +0.016
+  without 2019-09-18: 49 encounters left, dropped 1, mean +0.020
+  without 2019-11-11: 49 encounters left, dropped 1, mean +0.019
+  without 2019-11-17: 49 encounters left, dropped 1, mean +0.021
+  without 2019-12-20: 49 encounters left, dropped 1, mean +0.020
+  without 2019-12-27: 49 encounters left, dropped 1, mean +0.017
+  without 2020-02-01: 49 encounters left, dropped 1, mean +0.015
+  without 2020-02-17: 49 encounters left, dropped 1, mean +0.021
+  without 2020-02-18: 49 encounters left, dropped 1, mean +0.021
+  without 2020-03-03: 49 encounters left, dropped 1, mean +0.028
+  without 2020-03-15: 49 encounters left, dropped 1, mean +0.016
+  without 2020-03-28: 49 encounters left, dropped 1, mean +0.017
+  without 2020-04-18: 49 encounters left, dropped 1, mean +0.022

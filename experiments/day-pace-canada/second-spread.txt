@@ -1,0 +1,15 @@
+$ python3 second.py spread TABLES
+16339 recordings at any hour
+stn13: +0.02265 (-0.01667 to +0.05815) in the logarithm, +2.29% (-1.65 to +5.99), 878 by day, 343 in the evening, 42 weeks
+stn14: +0.14136 (+0.04319 to +0.24025) in the logarithm, +15.18% (+4.41 to +27.16), 216 by day, 85 in the evening, 19 weeks
+stn15: +0.05250 (+0.01534 to +0.10322) in the logarithm, +5.39% (+1.55 to +10.87), 478 by day, 302 in the evening, 39 weeks
+stn16: -0.10462 (-0.13708 to -0.06915) in the logarithm, -9.93% (-12.81 to -6.68), 1365 by day, 711 in the evening, 49 weeks
+stn17: -0.01522 (-0.03721 to +0.00284) in the logarithm, -1.51% (-3.65 to +0.28), 2300 by day, 1521 in the evening, 50 weeks
+stn19: +0.03097 (+0.00386 to +0.05370) in the logarithm, +3.15% (+0.39 to +5.52), 1144 by day, 931 in the evening, 40 weeks
+stn16 if its clock were 3.5 h behind: -0.01353 (-0.04686 to +0.02179) in the logarithm, -1.34% (-4.58 to +2.20), 1181 by day, 791 in the evening, 48 weeks
+each week of a device turned by itself, six stations: apart by 0.0564, by chance 0.0151, 95% below 0.0253, as far or farther 0 of 5000
+each week of a device turned by itself, without station 16: apart by 0.0349, by chance 0.0139, 95% below 0.0250, as far or farther 14 of 5000
+each day by the sun of a device turned by itself, six stations: apart by 0.0564, by chance 0.0131, 95% below 0.0222, as far or farther 0 of 5000
+each day by the sun of a device turned by itself, without station 16: apart by 0.0349, by chance 0.0126, 95% below 0.0228, as far or farther 1 of 5000
+each day in UTC of a device turned by itself, six stations: apart by 0.0564, by chance 0.0133, 95% below 0.0219, as far or farther 0 of 5000
+each day in UTC of a device turned by itself, without station 16: apart by 0.0349, by chance 0.0130, 95% below 0.0227, as far or farther 1 of 5000

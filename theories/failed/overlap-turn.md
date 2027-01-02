@@ -94,7 +94,7 @@ Every single planned sensitivity yielded a negative MSE gain:
 | Immediate turn target `[t_B1, t_pred]` (1 s window) | 427 (121) | 0.484919 | 0.486192 | −0.001272 | +0.08076 |
 | Settled wearers (`prior_path_5s <= 15°`) | 358 (108) | 0.302186 | 0.313048 | −0.010862 | −0.08393 |
 | Strict clean entry (`prior_a_clicking == 0`) | 286 (112) | 0.306281 | 0.317813 | −0.011531 | −0.08187 |
-| IPI-verified distinct callers (`|ΔIPI| >= 0.15 ms`) | 363 (57) | 0.407589 | 0.411421 | −0.003832 | +0.06750 |
+| IPI-verified distinct callers (`\|ΔIPI\| >= 0.15 ms`) | 363 (57) | 0.407589 | 0.411421 | −0.003832 | +0.06750 |
 | Unspaced development anchors (no 5 s spacing) | 686 (217) | 0.351451 | 0.354515 | −0.003064 | −0.06636 |
 | Ridge `lambda = 1.0` / `10.0` / `50.0` | 427 (121) | 0.3914 / 0.3852 / 0.3729 | 0.3971 / 0.3908 / 0.3782 | −0.00568 / −0.00557 / −0.00531 | −0.123 / −0.118 / −0.102 |
 

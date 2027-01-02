@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Score post-peak vs pre-peak acoustic dive duration on S429C."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import math
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
+SHAS = {
+    "clall.txt": "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2",
+    "ListOfTagsUsed.txt": "4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6",
+}
+SEED = 20261226
+N_PERM = 10000
+N_BOOT = 5000
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        while True:
+            chunk = f.read(1 << 20)
+            if not chunk:
+                break
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def load_s429c(data_dir: Path) -> tuple[dict[str, dict[str, str]], dict[str, list[tuple[float, float]]]]:
+    meta: dict[str, dict[str, str]] = {}
+    with (data_dir / "ListOfTagsUsed.txt").open("r", encoding="utf-8", errors="replace") as f:
+        _hdr = f.readline()
+        for line in f:
+            parts = [p.strip('"') for p in line.strip().split()]
+            if len(parts) >= 5:
+                meta[parts[1]] = {"location": parts[2], "year": parts[3], "sex": parts[4]}
+
+    clicks: dict[str, list[tuple[float, float]]] = defaultdict(list)
+    with (data_dir / "clall.txt").open("r", encoding="utf-8", errors="replace") as f:
+        _hdr = f.readline()
+        for line in f:
+            parts = line.strip().split()
+            if len(parts) < 4:
+                continue
+            tag = parts[2].strip('"')
+            try:
+                t = float(parts[1])
+                z = float(parts[3])
+            except ValueError:
+                continue
+            if math.isfinite(t) and math.isfinite(z):
+                clicks[tag].append((t, z))
+    for tag in clicks:
+        clicks[tag].sort(key=lambda x: x[0])
+    return meta, clicks
+
+
+def split_dives(series: list[tuple[float, float]]) -> list[list[tuple[float, float]]]:
+    if not series:
+        return []
+    dives = []
+    s0 = 0
+    for i in range(1, len(series)):
+        if series[i][0] - series[i - 1][0] > 120.0:
+            dives.append(series[s0:i])
+            s0 = i
+    dives.append(series[s0:])
+    return dives
+
+
+def dive_ratios(series: list[tuple[float, float]], min_max_z: float = 200.0, drop_last: bool = False) -> list[float]:
+    dives = split_dives(series)
+    if drop_last and dives:
+        dives = dives[:-1]
+    out = []
+    for dv in dives:
+        if len(dv) < 30:
+            continue
+        t_first = dv[0][0]
+        t_last = dv[-1][0]
+        if t_last - t_first < 300.0:
+            continue
+        max_z = max(p[1] for p in dv)
+        if max_z < min_max_z:
+            continue
+        i_peak = next(i for i, p in enumerate(dv) if p[1] == max_z)
+        if not (0 < i_peak < len(dv) - 1):
+            continue
+        t_pre = dv[i_peak][0] - t_first
+        t_post = t_last - dv[i_peak][0]
+        if t_pre > 0.0 and t_post > 0.0:
+            out.append(math.log(t_post / t_pre))
+    return out
+
+
+def unit_stats(vals: list[float], seed: int) -> dict:
+    if not vals:
+        return {"units": 0, "mean_dt": None, "p_val": None, "pos_units": 0, "ci95": [None, None]}
+    arr = np.asarray(vals, dtype=float)
+    obs = float(np.mean(arr))
+    rng = np.random.default_rng(seed)
+    signs = rng.choice([-1.0, 1.0], size=(N_PERM, len(arr)))
+    perm_means = np.mean(signs * arr[None, :], axis=1)
+    p_val = float((1 + int(np.sum(np.abs(perm_means) >= abs(obs) - 1e-15))) / (N_PERM + 1))
+    b_idx = rng.integers(0, len(arr), size=(N_BOOT, len(arr)))
+    b_means = np.mean(arr[b_idx], axis=1)
+    lo, hi = np.percentile(b_means, [2.5, 97.5])
+    return {
+        "units": len(arr),
+        "mean_dt": obs,
+        "p_val": p_val,
+        "pos_units": int(np.sum(arr > 0.0)),
+        "ci95": [float(lo), float(hi)],
+    }
+
+
+def day_id(tag: str) -> str:
+    return tag[:-1] if tag and tag[-1].isalpha() else tag
+
+
+def evaluate_spec(clicks: dict[str, list[tuple[float, float]]], meta: dict[str, dict[str, str]], spec: str, seed: int) -> dict:
+    min_max_z = 400.0 if spec == "G1" else 200.0
+    drop_last = spec == "G3"
+    use_all = spec == "G4"
+
+    tag_means: dict[str, float] = {}
+    total_dives = 0
+    for tag in sorted(clicks.keys()):
+        if not use_all and tag not in meta:
+            continue
+        ratios = dive_ratios(clicks[tag], min_max_z=min_max_z, drop_last=drop_last)
+        if len(ratios) >= 3:
+            tag_means[tag] = float(np.mean(ratios))
+            total_dives += len(ratios)
+
+    if spec == "G2":
+        by_day: dict[str, list[float]] = defaultdict(list)
+        for tag, m in tag_means.items():
+            by_day[day_id(tag)].append(m)
+        vals = [float(np.mean(by_day[d])) for d in sorted(by_day.keys())]
+        st = unit_stats(vals, seed)
+        st["tags"] = len(tag_means)
+        st["dives"] = total_dives
+        return st
+
+    vals = [tag_means[t] for t in sorted(tag_means.keys())]
+    st = unit_stats(vals, seed)
+    st["dives"] = total_dives
+    if spec == "P1":
+        by_loc: dict[str, list[float]] = defaultdict(list)
+        for tag, m in tag_means.items():
+            by_loc[meta[tag]["location"]].append(m)
+        st["by_region"] = {
+            loc: {
+                "tags": len(v),
+                "mean_dt": float(np.mean(v)),
+                "pos_tags": int(sum(1 for x in v if x > 0.0)),
+            }
+            for loc, v in sorted(by_loc.items())
+        }
+    return st
+
+
+def self_test() -> None:
+    rng = np.random.default_rng(11)
+    clicks: dict[str, list[tuple[float, float]]] = {}
+    meta: dict[str, dict[str, str]] = {}
+    for ti in range(20):
+        tag = f"sw26_{ti:03d}a"
+        meta[tag] = {"location": "Test", "year": "2026", "sex": "UN"}
+        pts = []
+        t = 0.0
+        for _ in range(5):
+            # Peak at 70% of 1000s dive -> t_pre=700, t_post=300 -> ln(300/700) < 0
+            for k in range(100):
+                frac = k / 99.0
+                tt = t + frac * 1000.0
+                z = 800.0 - 600.0 * abs(frac - 0.70) + float(rng.normal(0.0, 2.0))
+                pts.append((tt, max(50.0, z)))
+            t += 1300.0
+        clicks[tag] = pts
+    res = evaluate_spec(clicks, meta, "P1", SEED)
+    assert res["units"] == 20 and res["mean_dt"] < -0.5 and res["p_val"] < 0.005, res
+    print("SELF_TEST_PASS")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data-dir", type=Path)
+    ap.add_argument("--json-out", type=Path)
+    ap.add_argument("--self-test", action="store_true")
+    args = ap.parse_args()
+
+    if args.self_test:
+        self_test()
+        return 0
+    if not args.data_dir:
+        ap.error("--data-dir required unless --self-test")
+
+    for fname, expected in SHAS.items():
+        got = sha256_file(args.data_dir / fname)
+        if got != expected:
+            raise ValueError(f"SHA256 mismatch for {fname}: got {got}, expected {expected}")
+
+    meta, clicks = load_s429c(args.data_dir)
+    specs = ["P1", "G1", "G2", "G3", "G4"]
+    out: dict = {"seed": SEED, "listed_tags": len(meta), "all_tags": len(clicks), "results": {}}
+    for idx, spec in enumerate(specs):
+        out["results"][spec] = evaluate_spec(clicks, meta, spec, SEED + idx * 100)
+
+    p1 = out["results"]["P1"]
+    all_specs = [out["results"][s] for s in specs]
+    if (
+        p1["mean_dt"] is not None
+        and p1["p_val"] is not None
+        and p1["p_val"] < 0.01
+        and all(
+            x["mean_dt"] is not None
+            and x["p_val"] is not None
+            and x["p_val"] < 0.01
+            and (x["mean_dt"] * p1["mean_dt"] > 0.0)
+            for x in all_specs
+        )
+    ):
+        out["verdict"] = "SUPPORTED"
+    else:
+        out["verdict"] = "NOT_SUPPORTED"
+
+    if args.json_out:
+        args.json_out.parent.mkdir(parents=True, exist_ok=True)
+        args.json_out.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(out, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

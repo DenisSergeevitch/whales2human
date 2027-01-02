@@ -1,0 +1,46 @@
+{
+  "cascade": {
+    "clusters_with_dorsal": 205,
+    "cohort_in_horizon": 1,
+    "cohort_outside_horizon": 1,
+    "frozen": 5,
+    "frozen_with_history": 2,
+    "in_horizon_history_abstention": 1,
+    "missing_eligible_fluke": 3,
+    "no_second_in_window": 199,
+    "opening_tie": 1
+  },
+  "cohort_cases": 605,
+  "cohort_clusters": 438,
+  "cohort_dates": 210,
+  "cohort_overlap": 303,
+  "cohort_pairs": 201,
+  "cohort_without_frozen_dorsal": 603,
+  "date_weighted_difference": null,
+  "date_weighted_hits": null,
+  "delete_date": null,
+  "delete_pair": null,
+  "disagreement_dates": 0,
+  "disagreement_pairs": 0,
+  "disagreement_wins": [
+    0,
+    0
+  ],
+  "disagreements": 0,
+  "interval": null,
+  "raw_hits": [
+    0,
+    0
+  ],
+  "scored": 0,
+  "scored_clusters": 0,
+  "scored_dates": 0,
+  "scored_overlap": 0,
+  "scored_pairs": 0,
+  "switched_conflict_wins": [
+    0,
+    0
+  ],
+  "switched_conflicts": 0,
+  "switched_pairs": 0
+}

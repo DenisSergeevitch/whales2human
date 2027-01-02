@@ -1,0 +1,16 @@
+TransferGuard.order (A B earlier registered tolerance G : Rat) (anchor : earlier + tolerance ≤ A)
+  (response : A ≤ B + tolerance) (late : B ≤ registered) (measured : registered - earlier ≤ G) :
+  0 ≤ B - earlier ∧ B - earlier ≤ G
+TransferGuard.displacement (V D e G r s a t d : Rat) (speed : 0 ≤ V) (sub : V < 1450) (nonneg : 0 ≤ r) (later : r ≤ G)
+  (difference : s = r + a - t) (outbound : 1450 * (t - a) ≤ d) (inbound : 1450 * (a - t) ≤ d)
+  (motion : d ≤ V * s + e ∨ d ≤ -V * s + e) (envelope : 1450 * (V * G + e) ≤ (1450 - V) * D) : d ≤ D
+TransferGuard.range (H H0 j Ri D R c : Rat) (height : H0 ≤ H) (pos : 0 < H0) (slope : 0 < j) (old : H ≤ j * Ri)
+  (move : Ri ≤ R + D) (nonneg : 0 ≤ D) (lower : j * (H0 * c + D) ≤ H0) : H * c ≤ R
+TransferGuard.budget (floors : List (Rat × Bool)) (available : Rat) (f : Nat)
+  (limit : (List.filter (fun r => !r.snd) floors).length ≤ f)
+  (response : ∀ (r : Rat × Bool), r ∈ floors → r.snd = true → r.fst ≤ available) :
+  (List.filter (fun r => decide (available < r.fst)) floors).length ≤ f
+'TransferGuard.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferGuard.displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferGuard.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferGuard.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

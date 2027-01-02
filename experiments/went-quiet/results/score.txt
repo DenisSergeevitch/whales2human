@@ -1,0 +1,34 @@
+2016 hours a day with a whale, 5 to 12, 13 to 20, 21 to 28 September: 13.1 2.2 5.1 | by day from the 5th: 5 15 15 14 10 22 13 11 6 0 0 0 0 0 0 12 0 0 19 0 0 0 5 17
+2015 hours a day with a whale, 5 to 12, 13 to 20, 21 to 28 September: 10.5 10.5 6.8 | by day from the 5th: 9 15 0 5 16 6 11 22 14 11 4 11 19 3 8 14 1 0 4 19 16 13 1 0
+STEP 1, is the loss in our table? first to last sonar, pieces with sonar left out: missing +0.901, usual share 0.271, bins 1800. Moved dates rich in whales 167: as large in 0.000; percentiles 5 50 95 max -0.80 +0.10 +0.54 +0.73
+STEP 2, the rules, September 2016
+  T-2706 ship    undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2752 visitor undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2757 boat    undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2774 gale    undecided                          scored    1 of   1  missing +0.307  mirror -0.441  during the sonar hours and between them +0.963
+  block          loss                               scored 1800 of 1800  missing +0.901  mirror +nan
+STEP 3, the same eight days of 2015
+  T-2706 ship    undecided                          scored    5 of  11  missing -0.199  mirror +0.137
+  T-2752 visitor undecided                          scored    5 of  11  missing +0.018  mirror +0.319
+  T-2757 boat    undecided                          scored    8 of  11  missing +0.338  mirror +0.111  only the mirror stops a yes
+  T-2774 gale    undecided                          scored    1 of   1  missing +0.941  mirror -0.026  during the sonar hours and between them +0.282
+  block          undecided                          scored 1800 of 1800  missing +0.173  mirror +nan
+STEP 4, moved dates rich in whales, September of both years included
+  T-2706 ship    loss 0.072  no 15, undecided 140, yes 12
+  T-2752 visitor loss 0.102  fewer 17, more 6, no 4, nothing scored 2, undecided 138
+  T-2757 boat    loss 0.042  fewer, perhaps hidden 2, no 26, undecided 134, yes 5
+  T-2774 gale    loss 0.000  more after 2, no loss of a fifth 1, undecided 164
+  block          loss 0.048  loss 8, undecided 159
+SECOND READINGS, September 2016, no verdict
+ pieces with sonar taken as not recorded
+  T-2706 ship    undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2752 visitor undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2757 boat    nothing scored                     scored    0 of  11  missing +nan  mirror +nan
+  T-2774 gale    undecided                          scored    1 of   1  missing +0.307  mirror -0.441  during the sonar hours and between them +0.960
+  block          loss                               scored 1800 of 1800  missing +0.901  mirror +nan
+ sonar from 3 dB on, 123 pieces, 11 bouts
+  T-2706 ship    undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2752 visitor undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2757 boat    undecided                          scored    1 of  11  missing +1.000  mirror +nan
+  T-2774 gale    undecided                          scored    1 of   1  missing +0.307  mirror -0.441  during the sonar hours and between them +0.966
+  block          loss                               scored 1724 of 1724  missing +0.897  mirror +nan

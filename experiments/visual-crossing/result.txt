@@ -1,0 +1,191 @@
+081356 validated 835
+085315 validated 1261
+unresolved session excluded 1261
+085452 validated 458
+other first exclusion or eligible {'outside': 482}
+scene3 first exclusion or eligible {'eligible': 145, 'no unique link': 49, 'not focal pair': 5, 'label or subset': 3}
+scene4 first exclusion or eligible {'eligible': 135, 'no unique link': 80, 'not focal pair': 73, 'clock': 1}
+scene8 first exclusion or eligible {'not focal pair': 22, 'eligible': 102, 'no unique link': 22, 'clock': 11}
+scene9 first exclusion or eligible {'no unique link': 51, 'eligible': 77, 'not focal pair': 35}
+two resolved sessions {'outside': 482, 'eligible': 459, 'no unique link': 202, 'not focal pair': 135, 'label or subset': 3, 'clock': 12}
+scene marks unpaired_marks same_name_pairs retained_pairs no_hidden_mark windows
+scene3 145 1 32 40 24 756
+scene4 135 15 45 15 10 95
+scene8 102 30 27 9 2 34
+scene9 77 9 19 15 11 94
+stream windows keeps switches longest_keep_s shortest_nonkeep_s abstentions
+after each common line the columns are keeps switches abstentions score
+
+gate_deg 10
+scene3
+head 756 69 7 6.2540078125 0.13425000000 none=464 both=216
+sound 756 32 13 6.96751171875 0.13425000000 none=551 both=160
+joint 756 9 0 5.7781875000 0.13425000000 both_abstain=648 head_abstains=32 sound_abstains=63 disagree=4
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 717 reversed 0 joint_keeps 0 side_ties 0
+joint 9 0 708 9
+side 717 0 0 717
+exchange 0 717 0 -717
+sham 11 0 706 11
+scene4
+head 95 45 0 5.6913984375 0.57505859375 none=50 both=0
+sound 95 11 0 6.0278593750 0.11930078125 none=45 both=39
+joint 95 3 0 4.69053515625 0.11930078125 both_abstain=42 head_abstains=8 sound_abstains=42 disagree=0
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 82 reversed 0 joint_keeps 0 side_ties 0
+joint 3 0 79 3
+side 82 0 0 82
+exchange 0 82 0 -82
+sham 1 0 81 1
+scene8
+head 34 24 0 4.71308984375 0.2224296875 none=3 both=7
+sound 34 10 3 2.1172421875 0.2224296875 none=0 both=21
+joint 34 5 0 2.1172421875 0.2224296875 both_abstain=5 head_abstains=5 sound_abstains=16 disagree=3
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 26 reversed 0 joint_keeps 0 side_ties 0
+joint 4 0 22 4
+side 26 0 0 26
+exchange 0 26 0 -26
+sham 0 1 25 -1
+scene9
+head 94 53 0 3.18591015625 0.97335546875 none=41 both=0
+sound 94 3 12 3.3987421875 0.20511328125 none=42 both=37
+joint 94 0 0 NA 0.20511328125 both_abstain=34 head_abstains=7 sound_abstains=45 disagree=8
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 80 reversed 0 joint_keeps 0 side_ties 0
+joint 0 0 80 0
+side 80 0 0 80
+exchange 0 80 0 -80
+sham 0 0 80 0
+file 081356
+common 799 reversed 0 joint_keeps 0 side_ties 0
+joint 12 0 787 12
+side 799 0 0 799
+exchange 0 799 0 -799
+sham 12 0 787 12
+status untestable
+file 085452
+common 106 reversed 0 joint_keeps 0 side_ties 0
+joint 4 0 102 4
+side 106 0 0 106
+exchange 0 106 0 -106
+sham 0 1 105 -1
+status untestable
+primary untestable
+pooled
+all windows side order {'keep': 979}
+head 979 191 7 6.2540078125 0.13425000000 none=558 both=223
+sound 979 56 28 6.96751171875 0.11930078125 none=638 both=257
+joint 979 17 0 5.7781875000 0.11930078125 both_abstain=729 head_abstains=52 sound_abstains=166 disagree=15
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 905 reversed 0 joint_keeps 0 side_ties 0
+joint 16 0 889 16
+side 905 0 0 905
+exchange 0 905 0 -905
+sham 12 1 892 11
+
+gate_deg 5
+scene3
+head 756 98 0 6.98789843750 0.1354843750 none=650 both=8
+sound 756 69 18 7.0967265625 0.13425000000 none=629 both=40
+joint 756 15 0 6.98789843750 0.13425000000 both_abstain=589 head_abstains=69 sound_abstains=80 disagree=3
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 717 reversed 0 joint_keeps 0 side_ties 0
+joint 15 0 702 15
+side 717 0 0 717
+exchange 0 717 0 -717
+sham 5 0 712 5
+scene4
+head 95 17 0 0.971421875 0.3106796875 none=78 both=0
+sound 95 14 4 1.317562500 0.11930078125 none=73 both=4
+joint 95 6 0 0.939734375 0.11930078125 both_abstain=68 head_abstains=10 sound_abstains=9 disagree=2
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 82 reversed 0 joint_keeps 0 side_ties 0
+joint 5 0 77 5
+side 82 0 0 82
+exchange 0 82 0 -82
+sham 3 0 79 3
+scene8
+head 34 9 0 2.83743750000 0.34830859375 none=25 both=0
+sound 34 7 7 3.29545703125 0.26972265625 none=15 both=5
+joint 34 3 0 0.4910703125 0.26972265625 both_abstain=15 head_abstains=10 sound_abstains=5 disagree=1
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 26 reversed 0 joint_keeps 0 side_ties 0
+joint 3 0 23 3
+side 26 0 0 26
+exchange 0 26 0 -26
+sham 1 1 24 0
+scene9
+head 94 15 0 1.27259375 0.33712109375 none=79 both=0
+sound 94 11 0 2.5433828125 0.20511328125 none=70 both=13
+joint 94 1 0 0.5614843750 0.20511328125 both_abstain=69 head_abstains=10 sound_abstains=14 disagree=0
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 80 reversed 0 joint_keeps 0 side_ties 0
+joint 1 0 79 1
+side 80 0 0 80
+exchange 0 80 0 -80
+sham 0 0 80 0
+pooled
+all windows side order {'keep': 979}
+head 979 139 0 6.98789843750 0.1354843750 none=832 both=8
+sound 979 101 29 7.0967265625 0.11930078125 none=787 both=62
+joint 979 25 0 6.98789843750 0.11930078125 both_abstain=741 head_abstains=99 sound_abstains=108 disagree=6
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 905 reversed 0 joint_keeps 0 side_ties 0
+joint 24 0 881 24
+side 905 0 0 905
+exchange 0 905 0 -905
+sham 9 1 895 8
+
+gate_deg 20
+scene3
+head 756 25 23 9.81605859375 0.13425000000 none=138 both=570
+sound 756 57 29 7.65707421875 0.13425000000 none=450 both=220
+joint 756 0 0 NA 0.13425000000 both_abstain=623 head_abstains=85 sound_abstains=47 disagree=1
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 717 reversed 0 joint_keeps 0 side_ties 0
+joint 0 0 717 0
+side 717 0 0 717
+exchange 0 717 0 -717
+sham 0 0 717 0
+scene4
+head 95 39 0 6.9457109375 0.11930078125 none=0 both=56
+sound 95 5 0 6.403968750 0.11930078125 none=2 both=88
+joint 95 4 0 6.403968750 0.11930078125 both_abstain=55 head_abstains=1 sound_abstains=35 disagree=0
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 82 reversed 0 joint_keeps 0 side_ties 0
+joint 4 0 78 4
+side 82 0 0 82
+exchange 0 82 0 -82
+sham 1 0 81 1
+scene8
+head 34 0 0 NA 0.2224296875 none=0 both=34
+sound 34 0 0 NA 0.2224296875 none=0 both=34
+joint 34 0 0 NA 0.2224296875 both_abstain=34 head_abstains=0 sound_abstains=0 disagree=0
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 26 reversed 0 joint_keeps 0 side_ties 0
+joint 0 0 26 0
+side 26 0 0 26
+exchange 0 26 0 -26
+sham 0 0 26 0
+scene9
+head 94 69 0 3.75108203125 0.20511328125 none=0 both=25
+sound 94 5 0 3.217484375 0.20511328125 none=14 both=75
+joint 94 4 0 3.217484375 0.20511328125 both_abstain=24 head_abstains=1 sound_abstains=65 disagree=0
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 80 reversed 0 joint_keeps 0 side_ties 0
+joint 2 0 78 2
+side 80 0 0 80
+exchange 0 80 0 -80
+sham 1 0 79 1
+pooled
+all windows side order {'keep': 979}
+head 979 133 23 9.81605859375 0.11930078125 none=138 both=685
+sound 979 67 29 7.65707421875 0.11930078125 none=466 both=417
+joint 979 8 0 6.403968750 0.11930078125 both_abstain=736 head_abstains=87 sound_abstains=147 disagree=1
+reversed joint 0 0 0 NA NA both_abstain=0 head_abstains=0 sound_abstains=0 disagree=0
+common 905 reversed 0 joint_keeps 0 side_ties 0
+joint 6 0 899 6
+side 905 0 0 905
+exchange 0 905 0 -905
+sham 2 0 903 2

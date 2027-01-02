@@ -1,0 +1,4 @@
+1368 mixes with 1701 tracks of no whale; without a click table: 0
+found again from the click tables (no whale, interval within 3%): 206; their clicks come from the host: over 90% in 141, 50 to 90% in 37, less in 28; median 100.0%
+all tracks of no whale in the joined tables: 379; from the host over 90% in 203, 50 to 90% in 91, less in 85
+interval comes back with at least two other planted whales: 1249 of 1701 in the same host, 508 against another host of the same group with about as many tracks (200 draws, 341 to 643)

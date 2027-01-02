@@ -1,0 +1,42 @@
+2022 files 3654 steps <,=,>1200s 0 2958 695 min gap ±1s 667 possible 3–30s 0
+2022 series 211 backed 3–30s gaps 1314 with interior hunting mark 924
+2022 {'bouts': 439, 'edge': 102, 'interior': 271, 'close': 27, 'no B': 39}
+2024 files 2695 steps <,=,>1200s 1 2186 507 min gap ±1s 89 possible 3–30s 0
+2024 series 163 backed 3–30s gaps 1029 with interior hunting mark 774
+2024 {'bouts': 298, 'edge': 82, 'interior': 178, 'close': 14, 'no B': 24}
+original files/dates/weeks/cases 417 168 54 1047 counts 3399 3274 / 12564 -0.995 pp [-2.688,+0.481]
+interior files/dates/weeks/cases 417 168 54 1047 counts 3399 3274 / 12564 -0.995 pp [-2.688,+0.481]
+lower 345 files 744 bins -6.917 pp files to margin 108 to zero n/a
+upper 308 files 631 bins +4.027 pp files to margin 305 to zero 28
+WAV choice AMAR511.20220919T210110Z window s 205 blank s 240 signed -6
+without T-2827
+lower 345 files 744 bins -6.917 pp files to margin 108 to zero n/a
+upper 342 files 733 bins +4.839 pp files to margin 237 to zero 26
+511 files/dates/weeks/cases 251 103 30 591 counts 1933 1832 / 7092 -1.424 pp [-3.848,+0.792]
+lower 206 files 422 bins -7.375 pp files to margin 53 to zero n/a
+upper 182 files 341 bins +3.384 pp files to margin None to zero 30
+370 files/dates/weeks/cases 166 65 24 456 counts 1466 1442 / 5472 -0.439 pp [-2.788,+1.459]
+lower 139 files 322 bins -6.323 pp files to margin 55 to zero n/a
+upper 126 files 290 bins +4.861 pp files to margin 83 to zero 4
+omit 2849 files/dates/weeks/cases 391 162 53 966 counts 3164 3025 / 11592 -1.199 pp [-2.918,+0.377]
+lower 325 files 690 bins -7.151 pp files to margin 93 to zero n/a
+upper 290 files 583 bins +3.830 pp files to margin None to zero 35
+whole files/dates/weeks/cases 417 168 54 1047 counts 3113 3016 / 11517 -0.842 pp [-2.644,+0.684]
+lead files/dates/weeks/cases 417 168 54 1047 counts 1697 1702 / 6282 +0.080 pp [-1.704,+1.752]
+witnessed files/dates/weeks/cases 56 41 24 197 counts 999 996 / 2364 -0.127 pp [-3.893,+3.090]
+other files/dates/weeks/cases 48 36 22 106 counts 266 284 / 1272 +1.415 pp [-4.271,+6.081]
+prior only (post hoc) files/dates/weeks/cases 61 42 23 148 counts 351 388 / 1628 +2.273 pp [-3.079,+6.494]
+range 0-71 422254236c5c83fcf90e78d400439971a1d7715c7986f26f85126fc4bfe4db88
+range 39360072-62400071 9b3afb9630ad1399d2110336d4894e7c60024787db5103fc09910303e2605ebe
+flat bins 0 longest run (frames) 1
+flat bins 1 longest run (frames) 80000
+2022 gaps, crossed 1314 924
+2022 original 591 1933 1832 interior 591 1933 1832 witnessed 118 61 changes -422 341
+2022 prior only (post hoc) 77 194 228
+2024 gaps, crossed 1029 774
+2024 original 456 1466 1442 interior 456 1466 1442 witnessed 79 45 changes -322 290
+2024 prior only (post hoc) 71 157 160
+pooled 1047 3399 3274 197 106 numerators -869 506
+direction, margin, files -1 4 108
+direction, margin, files 1 0 28
+direction, margin, files 1 4 305

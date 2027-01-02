@@ -1,0 +1,74 @@
+original pairs rows 98 824
+excluded pairs rows by key 22 222
+
+screen key
+retained pairs rows tracks 76 602 179
+day rows shared_rows
+2019-10-28 30 15
+2019-10-29 2 0
+2019-10-30 87 62
+2019-10-31 122 95
+2019-11-01 42 11
+2019-11-02 170 122
+2019-11-04 8 0
+2019-11-05 59 59
+2019-11-06 68 68
+2019-11-10 4 4
+2019-11-11 10 10
+cell_start elevation early_rows late_rows
+0 <15 69 2
+60 <15 44 1
+240 <15 57 29
+300 <15 123 107
+300 >=15 12 2
+shared dates early late 5 4 cells 5
+250 single all
+false hits failed_fixed failed_step 0 100 0 0
+median p95 metres for fixed_norm step_norm step_projection 8.81 17.28 49.49 60.13 49.09 59.94
+250 single shared
+false hits failed_fixed failed_step 57 55 0 0
+median p95 metres for fixed_norm step_norm step_projection 37.28 176.06 57.86 163.10 31.86 78.28
+false lost gained 0 57
+hits lost gained 45 0
+250 both all
+false hits failed_fixed failed_step 0 98 0 0
+median p95 metres for fixed_norm step_norm step_projection 6.88 16.91 41.17 51.41 40.64 50.81
+250 both shared
+false hits failed_fixed failed_step 41 68 0 0
+median p95 metres for fixed_norm step_norm step_projection 21.25 142.43 45.07 135.99 37.27 75.21
+false lost gained 0 41
+hits lost gained 30 0
+280 single all
+false hits failed_fixed failed_step 0 100 0 0
+median p95 metres for fixed_norm step_norm step_projection 9.03 18.45 50.39 61.40 49.85 61.23
+280 single shared
+false hits failed_fixed failed_step 58 56 0 0
+median p95 metres for fixed_norm step_norm step_projection 38.71 180.92 58.93 165.91 32.43 80.14
+false lost gained 0 58
+hits lost gained 44 0
+280 both all
+false hits failed_fixed failed_step 0 98 0 0
+median p95 metres for fixed_norm step_norm step_projection 7.30 17.71 40.69 51.70 40.35 51.35
+280 both shared
+false hits failed_fixed failed_step 42 67 0 0
+median p95 metres for fixed_norm step_norm step_projection 22.96 149.40 44.86 139.64 36.16 77.12
+false lost gained 0 42
+hits lost gained 31 0
+screen result unresolved
+
+screen date
+retained pairs rows tracks 5 14 7
+day rows shared_rows
+2019-11-10 4 0
+2019-11-11 10 0
+cell_start elevation early_rows late_rows
+shared dates early late 0 0 cells 0
+insufficient support
+
+screen buffer
+retained pairs rows tracks 2 10 4
+day rows shared_rows
+2019-11-11 10 0
+cell_start elevation early_rows late_rows
+shared dates early late 0 0 cells 0
+insufficient support

@@ -1,0 +1,78 @@
+[load] 3933 rows, 23 tags, 14 dates
+early main 872
+classes G X total known hits
+0 0 217 192 108
+0 1 45 44 28
+1 0 428 412 263
+1 1 182 179 135
+sw061b known 62 14 179 111 low high 55/434 1877/19869 bounds +0.084034 +0.172269 +0.072239 +0.117112
+sw078a known 6 2 21 7 low high 2/3 -2/21 bounds +0.571429 +0.714286 -0.154762 -0.029762
+sw085a known 46 8 94 22 low high 3/92 -35/1034 bounds -0.088050 +0.155136 -0.037321 -0.026794
+sw090a known 23 1 13 5 low high -18/23 14/65 bounds -0.791667 -0.750000 +0.171429 +0.242857
+sw090b known 1 2 9 1 low high 0 5/9 bounds +0.000000 +0.000000 +0.555556 +0.555556
+sw100b known 6 5 25 10 low high 1/10 3/10 bounds +0.100000 +0.100000 +0.270370 +0.344444
+sw106a known 10 1 7 1 low high 7/10 3/7 bounds +0.636364 +0.727273 +0.428571 +0.428571
+sw106b known 6 2 12 4 low high 1/3 1/2 bounds +0.125000 +0.375000 +0.500000 +0.500000
+sw134a known 1 2 7 2 low high 0 1/7 bounds +0.000000 +0.000000 +0.125000 +0.250000
+three per cell known/all 3 3
+eligible units, known 9 728
+mean low high difference +0.11616018 +0.11344940 -0.00271078
+all bounds low high difference +0.04922050 +0.17365985 +0.09170572 +0.13398815 -0.08195413 +0.08476765
+ordered reverse tied, ordered/reverse expected by exchange 1 2 2 1.56817061 1.70753407
+sw085a spell order and differences (1, '0') (0, '-1/2') (1, '-1')
+sw106b spell order and differences (1, '2/3') (0, '0') (1, '1/2')
+clusters runs triples possible complete ordered reverse 67 262 150 2 2 0 0
+units with triple and three per cell known/all 1 1
+early disjoint 329
+classes G X total known hits
+0 0 90 86 40
+0 1 14 13 9
+1 0 159 150 95
+1 1 66 65 51
+sw061b known 28 3 62 37 low high 17/84 116/1147 bounds +0.166667 +0.233333 +0.087734 +0.133888
+sw078a known 3 2 9 2 low high 1 -1/18 bounds +1.000000 +1.000000 -0.136364 +0.045455
+sw085a known 17 3 38 9 low high 4/51 2/57 bounds -0.111111 +0.194444 +0.035088 +0.035088
+sw090a known 7 1 7 1 low high -1 3/7 bounds -1.000000 -1.000000 +0.375000 +0.500000
+sw100b known 3 2 7 5 low high 1/2 8/35 bounds +0.500000 +0.500000 +0.228571 +0.228571
+three per cell known/all 2 2
+eligible units, known 5 246
+mean low high difference +0.20955281 +0.10405873 -0.10549408
+all bounds low high difference +0.12589262 +0.25325765 +0.08328580 +0.12743695 -0.16997186 +0.00154432
+ordered reverse tied, ordered/reverse expected by exchange 1 1 0 0.89522124 1.56255455
+clusters runs triples possible complete ordered reverse 67 150 45 0 0 0 0
+units with triple and three per cell known/all 0 0
+[load] 27 worksheets, 758 rows
+May main 230
+classes G X total known hits
+0 0 97 88 40
+0 1 11 10 7
+1 0 88 85 54
+1 1 34 33 23
+sw140a_Coda_15 known 1 1 1 1 low high 0 1 bounds +0.000000 +0.500000 +0.500000 +1.000000
+sw140b_Coda_11 known 2 2 5 6 low high 1/2 -2/15 bounds +0.500000 +0.500000 -0.166667 +0.000000
+sw140b_Coda_13 known 3 2 1 4 low high -1/2 -1/2 bounds -0.500000 -0.500000 -0.500000 -0.500000
+sw143a_Coda_8 known 6 3 6 2 low high 0 -2/3 bounds +0.000000 +0.000000 -0.666667 -0.333333
+three per cell known/all 0 1
+eligible units, known 4 46
+mean low high difference +0.05427417 -0.28418807 -0.33846223
+all bounds low high difference +0.05266580 +0.11768531 -0.33745124 -0.09362809 -0.45513654 -0.14629389
+ordered reverse tied, ordered/reverse expected by exchange 0 1 2 0.42059060 0.69889920
+sw140b_Coda_11 spell order and differences (1, '-1/4') (0, '1/2') (1, '0')
+sw143a_Coda_8 spell order and differences (1, '-1/2') (0, '0') (1, '-1')
+sw143a_Coda_8 spell order and differences (0, '0') (1, '-1') (0, '1')
+clusters runs triples possible complete ordered reverse 22 80 42 3 3 0 0
+units with triple and three per cell known/all 0 1
+May disjoint 89
+classes G X total known hits
+0 0 42 39 13
+0 1 6 5 4
+1 0 32 31 21
+1 1 9 9 7
+sw140b_Coda_11 known 1 2 2 1 low high 0 1/2 bounds +0.000000 +0.000000 +0.500000 +0.500000
+three per cell known/all 0 0
+eligible units, known 1 6
+mean low high difference +0.00000000 +0.50000000 +0.50000000
+all bounds low high difference +0.00000000 +0.00000000 +0.50000000 +0.50000000 +0.50000000 +0.50000000
+ordered reverse tied, ordered/reverse expected by exchange 0 0 1 0.00000000 0.00000000
+clusters runs triples possible complete ordered reverse 22 42 7 0 0 0 0
+units with triple and three per cell known/all 0 0

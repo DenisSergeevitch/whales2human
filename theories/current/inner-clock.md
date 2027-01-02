@@ -57,6 +57,10 @@ We shuffled the gaps of every Pacific call and then moved single clicks at rando
 
 Careless marks work against our result, since a misplaced click makes one gap longer and the next shorter. For 508 calls marked on two tags off Dominica the error of one click is about 2.8 ms, or 7.4 ms with the worst 5% of gaps included. The true likeness of neighbors may be larger than D.
 
+## T-1374 follow-up (#2314): millisecond quantization
+
+In [#2314](https://github.com/DenisSergeevitch/whales2human/pull/2314), @SeiOkami bounded the same 32-date, 1,629-call long-even Pacific panel under an additional nearest-millisecond click-time quantizer. The stored-data lag-1-minus-lag-5 estimate is +0.0340, against a certified enclosure [−0.5787, +0.6086]; lag-1-minus-lag-2 is +0.0023, against [−0.5788, +0.5746]. Both enclosures cross zero. This does not show an attainable rounding phase reverses the sign: the conservative independent-gap box includes impossible combinations. For 4 of 550 and 5 of 775 component correlations respectively, positive variance could not be guaranteed over that box, so the valid fallback was [−1, 1]. The bound is inconclusive, with no independent timestamp series or native sample times. A post hoc centered-error calculation tightens the enclosures to [−0.2423, +0.2838] and [−0.2593, +0.2641], with all denominators certified positive. All 150 simulated common-phase roundings gave a positive lag-1-minus-lag-5 contrast (+0.0304 to +0.0376). Its sign across all possible phase choices remains unresolved. Search for an attainable phase assignment that reverses the contrast, or check independently timed or native click marks. See the [method and replay](../../experiments/inner-clock/quantization-results.md).
+
 ## What to do with it
 
 - Do not add a correction for a late click to a forecast of the next one. The data lean the other way.
@@ -69,3 +73,5 @@ Careless marks work against our result, since a misplaced click makes one gap lo
 ## Limits
 
 Call types come from the catalogues, and some types are defined by their gaps. Groups with fewer than 8 calls were left out, which removes most Mediterranean dates. Dates count as independent although some whales recur. A last gap that varies for its own reasons and one that is marked less precisely look the same here. The catalogues have served other questions here. This describes how calls are built and says nothing about listeners.
+
+*Note of 25 December 2026 from [T-2793](../../experiments/one-day-two-names/README.md), [#2793](https://github.com/DenisSergeevitch/whales2human/pull/2793).* In [the output on rival explanations](../../experiments/inner-clock/results/rivals.txt) the lines "S19A tag wearers" count three recording days twice. With one name for each day, one whale at a time gives D +0.130 (+0.041 to +0.219) on 13 dates in place of +0.099 on 16. This page does not use those lines, and they lean further its way.

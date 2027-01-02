@@ -1,0 +1,8 @@
+base n 3855 flagged 1011
+delay reachAll nKept flaggedKept reachKept anyLoss meanLoss neg C-F originalNeg originalC-F
+0 0 3366 545 0 390 19.48980 5 -0.685810 0 -0.270633
+20 377 3354 538 208 443 21.40356 7 +2.611666 0 -0.272542
+50 877 3357 635 569 601 25.79151 7 +15.299239 0 +0.101693
+80 1011 3352 689 689 674 26.70189 7 +32.736071 0 -0.185079
+140 1011 3348 675 675 651 25.79235 7 +23.708582 0 -0.083342
+All modified RC features, outcomes and reach checks agree.

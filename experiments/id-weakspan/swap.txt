@@ -1,0 +1,15 @@
+pair side eligible nonclean gaps_clear ceiling recent_restored level_restored
+1 A 28 20 15 0 0 0
+1 B 64 42 33 4 4 2
+2 A 141 6 6 0 0 0
+2 B 35 12 8 0 0 0
+3 A 37 35 35 0 0 0
+3 B 35 10 10 5 2 1
+4 A 26 22 22 3 0 1
+4 B 84 67 67 25 9 0
+5 A 49 22 14 0 0 0
+5 B 35 19 15 3 3 3
+6 A 109 16 8 0 0 0
+6 B 106 12 12 0 0 0
+all A 390 121 100 3 0 1
+all B 359 162 145 37 18 6

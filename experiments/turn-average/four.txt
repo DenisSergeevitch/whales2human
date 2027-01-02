@@ -1,0 +1,6 @@
+omitted 0 exact feasible 1/4 numerical t 0.249999990 0.250000010
+omitted 1 exact feasible 251/1000 numerical t 0.304805888 0.304805908
+omitted 2 exact feasible 251/1000 numerical t 0.304805888 0.304805908
+omitted 3 exact feasible 251/1000 numerical t 0.304805888 0.304805908
+omitted 4 exact feasible 251/1000 numerical t 0.304805888 0.304805908
+all principal minors and numerical enclosures passed

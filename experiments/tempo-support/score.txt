@@ -1,0 +1,90 @@
+exhaustive subsets 162 mean 65/162 variance 401/26244
+valid before exclusions 5290
+
+T-1882 exact repeat groups
+all forms
+A calls/days/pairs/tests 5252 57 308 1153 agree/oppose/tie 616 535 2 date/pooled 0.64349871 0.53512576
+D calls/days/pairs/tests 3476 41 161 422 agree/oppose/tie 235 187 0 date/pooled 0.52096335 0.55687204
+gains/losses/unchanged 44 33 345
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.64349871 0.56941691 0.57173800 0.55690347 0.51995182 0.52096335 0.02520239 0.08659524 0.03695165 -0.00101153
+pool 0.53512576 0.52669039 0.52685714 0.53080569 0.53334023 0.55687204 0.01509615 0.00432007 -0.00253454 -0.02353181
+deletions A-D | A-B | half-fall margin +0.1031452 to +0.1340976 +0.0737470 to +0.0980863 +0.0184542 to +0.0397340
+post-score summaries
+deletion share 0.6530919595730488 0.8852236813114057
+variable dates and largest variance share 26 2019-09-06 0.23414703987135096
+omitted dates, equal-date agreement 16 5/6
+largest A date by tests 2004-07-31 203 omitted 0.12102801649172469 0.08676875723246542 0.026254748986603085
+changed 2004-07-31 BAL 71 11 12 ('41', 4) ('52', 5) 0 -> 1
+file medians before and after 0.832 0.8385 0.832 0.843
+file medians before and after 0.6665 0.6655 0.6665 0.672
+different counts
+A calls/days/pairs/tests 5252 47 174 690 agree/oppose/tie 378 312 0 date/pooled 0.59165757 0.54782609
+D calls/days/pairs/tests 3476 38 113 312 agree/oppose/tie 172 140 0 date/pooled 0.52235424 0.55128205
+gains/losses/unchanged 26 20 266
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.59165757 0.57389225 0.58513334 0.55797252 0.52531535 0.52235424 0.02299250 0.03368505 0.03265716 0.00296112
+pool 0.54782609 0.54585799 0.53460208 0.53205128 0.53411124 0.55128205 0.01602083 0.01577480 -0.00205996 -0.01717081
+deletions A-D | A-B | half-fall margin +0.0463086 to +0.0821654 +0.0169741 to +0.0476243 -0.0098034 to +0.0136004
+primary candidate
+clean only calls/days/pairs/tests 4844 54 291 990 agree/oppose/tie 523 465 2 date/pooled 0.61764634 0.52929293
+confidence only calls/days/pairs/tests 3694 42 168 490 agree/oppose/tie 279 211 0 date/pooled 0.58452003 0.56938776
+BAL
+A calls/days/pairs/tests 2714 29 235 701 agree/oppose/tie 382 317 2 date/pooled 0.66078819 0.54636234
+D calls/days/pairs/tests 1653 19 115 198 agree/oppose/tie 124 74 0 date/pooled 0.62230703 0.62626263
+gains/losses/unchanged 28 22 148
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.66078819 0.56997496 0.62000166 0.63329283 0.60924681 0.62230703 0.03868603 0.02749537 0.02404602 -0.01306022
+pool 0.54636234 0.53608247 0.55437100 0.59595960 0.57846310 0.62626263 0.02243133 -0.04959726 0.01749649 -0.04779952
+deletions A-D | A-B | half-fall margin +0.0156034 to +0.0620807 +0.0040072 to +0.0510949 -0.0061754 to +0.0227157
+HEL
+A calls/days/pairs/tests 2538 29 73 452 agree/oppose/tie 234 218 0 date/pooled 0.61600189 0.51769912
+D calls/days/pairs/tests 1823 23 46 224 agree/oppose/tie 111 113 0 date/pooled 0.43715666 0.49553571
+gains/losses/unchanged 16 11 197
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.61600189 0.55930673 0.52921011 0.49214861 0.44576711 0.43715666 0.03159769 0.12385328 0.04638150 0.00861045
+pool 0.51769912 0.51235955 0.49507389 0.47321429 0.49345483 0.49553571 0.02038872 0.04448483 -0.02024055 -0.00208088
+deletions A-D | A-B | half-fall margin +0.1452603 to +0.2008453 +0.1026496 to +0.1458534 +0.0225790 to +0.0605931
+
+T-3340 later copies
+all forms
+A calls/days/pairs/tests 5257 57 315 1197 agree/oppose/tie 637 558 2 date/pooled 0.64372365 0.53299916
+D calls/days/pairs/tests 3479 41 166 438 agree/oppose/tie 241 197 0 date/pooled 0.52172275 0.55022831
+gains/losses/unchanged 45 33 360
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.64372365 0.56972963 0.57100115 0.55446891 0.51983151 0.52172275 0.02520587 0.08925474 0.03463741 -0.00189125
+pool 0.53299916 0.52482877 0.52344602 0.52283105 0.52723936 0.55022831 0.01457155 0.01016811 -0.00440831 -0.02298895
+deletions A-D | A-B | half-fall margin +0.1025958 to +0.1335481 +0.0764714 to +0.1007498 +0.0214533 to +0.0427331
+post-score summaries
+deletion share 0.6787736010843247 0.9165188167422748
+variable dates and largest variance share 26 2019-09-06 0.23408244868874717
+omitted dates, equal-date agreement 16 5/6
+largest A date by tests 2004-07-31 247 omitted 0.12072013471832567 0.0892386532368442 0.028878585877681356
+changed 2004-07-31 BAL 71 11 12 ('41', 4) ('52', 5) 0 -> 1
+file medians before and after 0.832 0.8385 0.832 0.843
+file medians before and after 0.6665 0.6655 0.6665 0.672
+different counts
+A calls/days/pairs/tests 5257 47 181 730 agree/oppose/tie 400 330 0 date/pooled 0.59212420 0.54794521
+D calls/days/pairs/tests 3479 38 118 325 agree/oppose/tie 178 147 0 date/pooled 0.52370752 0.54769231
+gains/losses/unchanged 26 20 279
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.59212420 0.57446940 0.58594285 0.55980375 0.52641124 0.52370752 0.02296525 0.03232044 0.03339251 0.00270373
+pool 0.54794521 0.54608939 0.53571429 0.52923077 0.52966987 0.54769231 0.01555851 0.01871444 -0.00043910 -0.01802244
+deletions A-D | A-B | half-fall margin +0.0453956 to +0.0812889 +0.0155701 to +0.0462203 -0.0107508 to +0.0126530
+sensitivity candidate
+BAL
+A calls/days/pairs/tests 2721 29 242 745 agree/oppose/tie 403 340 2 date/pooled 0.66123032 0.54228188
+D calls/days/pairs/tests 1657 19 120 214 agree/oppose/tie 130 84 0 date/pooled 0.62394574 0.60747664
+gains/losses/unchanged 29 22 163
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.66123032 0.57064979 0.61841161 0.62803931 0.60898718 0.62394574 0.03869658 0.03319101 0.01905213 -0.01495856
+pool 0.54228188 0.53250346 0.54598826 0.57476636 0.56260260 0.60747664 0.02083301 -0.03248448 0.01216375 -0.04487403
+deletions A-D | A-B | half-fall margin +0.0143315 to +0.0608999 +0.0100105 to +0.0568064 +0.0004638 to +0.0293549
+HEL
+A calls/days/pairs/tests 2536 29 73 452 agree/oppose/tie 234 218 0 date/pooled 0.61600189 0.51769912
+D calls/days/pairs/tests 1822 23 46 224 agree/oppose/tie 111 113 0 date/pooled 0.43715666 0.49553571
+gains/losses/unchanged 16 11 197
+A | dates | files | B | C | D | SD(C draw) | A-B | B-C | C-D
+date 0.61600189 0.55930673 0.52921011 0.49214861 0.44576711 0.43715666 0.03159769 0.12385328 0.04638150 0.00861045
+pool 0.51769912 0.51235955 0.49507389 0.47321429 0.49345483 0.49553571 0.02038872 0.04448483 -0.02024055 -0.00208088
+deletions A-D | A-B | half-fall margin +0.1452603 to +0.2008453 +0.1026496 to +0.1458534 +0.0225790 to +0.0605931

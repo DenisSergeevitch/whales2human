@@ -1,0 +1,18 @@
+CB       PDO of the same month: r -0.33. Of 63 other years 2 are as far from zero (3%), 1 as far below it
+CB       PDO  8 months before: r -0.22. Of 63 other years 9 are as far from zero (14%), 8 as far below it
+CB       PDO  9 months before: r -0.29. Of 63 other years 5 are as far from zero (8%), 5 as far below it
+CB       PDO 10 months before: r -0.32. Of 63 other years 4 are as far from zero (6%), 4 as far below it
+CB       PDO 11 months before: r -0.28. Of 63 other years 5 are as far from zero (8%), 3 as far below it
+CB       PDO 12 months before: r -0.20. Of 63 other years 15 are as far from zero (24%), 6 as far below it
+GOA      PDO of the same month: r -0.34. Of 63 other years 8 are as far from zero (13%), 5 as far below it
+GOA      PDO  8 months before: r -0.18. Of 63 other years 25 are as far from zero (40%), 16 as far below it
+GOA      PDO  9 months before: r -0.15. Of 63 other years 32 are as far from zero (51%), 21 as far below it
+GOA      PDO 10 months before: r -0.10. Of 63 other years 39 are as far from zero (62%), 22 as far below it
+GOA      PDO 11 months before: r -0.08. Of 63 other years 44 are as far from zero (70%), 23 as far below it
+GOA      PDO 12 months before: r -0.08. Of 63 other years 47 are as far from zero (75%), 20 as far below it
+All-Site PDO of the same month: r -0.46. Of 62 other years 3 are as far from zero (5%), 1 as far below it
+All-Site PDO  8 months before: r -0.31. Of 62 other years 10 are as far from zero (16%), 8 as far below it
+All-Site PDO  9 months before: r -0.28. Of 62 other years 13 are as far from zero (21%), 10 as far below it
+All-Site PDO 10 months before: r -0.26. Of 62 other years 14 are as far from zero (23%), 8 as far below it
+All-Site PDO 11 months before: r -0.23. Of 62 other years 22 are as far from zero (35%), 11 as far below it
+All-Site PDO 12 months before: r -0.19. Of 62 other years 29 are as far from zero (47%), 15 as far below it

@@ -1,0 +1,5 @@
+scope,comparisons,identical,tag1,tag2,shared,smaller,fraction
+all,11175,0,sw19_241a,sw19_243a,60399,135228,0.446646
+used,3160,0,sw19_241a,sw19_243a,60399,135228,0.446646
+other,8015,0,pm10_227b,sw19_158a,29,1169,0.024808
+flagged,1,0,sw19_241a,sw19_243a,60399,135228,0.446646

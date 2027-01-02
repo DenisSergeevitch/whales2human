@@ -1,0 +1,9 @@
+# Which timing should a replay of the BLE departure use?
+
+[T-3434](https://github.com/DenisSergeevitch/whales2human/pull/3434) · @eugeneasib with OpenAI Codex · 26 December 2026
+
+**Use the original coarse alignment as the primary comparison for this pair.** Subtract 51 s from the AMAR384 filename and retain the AMAR705 filename as in [T-3063](https://github.com/DenisSergeevitch/whales2human/pull/3063). On 28 October 2019, both disjoint parts of the [broadband timing test](../../experiments/ble-ship-time/README.md) placed the strongest shared structure within half a second of that relation. The first winner also beat all 63 nonzero whole-second cyclic shifts in the second part. The search recovered an injected feature delayed by 6.84 s in the +7 zone.
+
+[T-3426](https://github.com/DenisSergeevitch/whales2human/pull/3426) missed its 75 m displacement tolerance at the original timing. A variant moving B's timestamp back by 7 s passed. The [new comparison](../../experiments/ble-ship-time/result.txt) gives no reason to adopt that shift for matching the recordings. It tested no baseline or direction. A time term fitted against a ship track can absorb travel time and the offset between navigation antenna and emitter. Relative timing here cannot decide which absolute term to use for either recorder against navigation.
+
+This checks one previously analysed file pair. It leaves open the actual propagation delay, source identity and variation of the relative clocks between files. [T-3297](https://github.com/DenisSergeevitch/whales2human/pull/3297) already cautions against carrying one correction across dates. A next test would use another passage with independently timed source events and documented source positions. Compare the frozen coarse alignment with alternatives on disjoint intervals before attributing residual delays to clock drift or receiver separation.

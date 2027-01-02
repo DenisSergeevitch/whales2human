@@ -1,0 +1,280 @@
+{
+  "first": [
+    {
+      "histogram": {
+        "6": 1
+      },
+      "minimum": 6,
+      "minimum_omissions": [
+        []
+      ],
+      "n": 1,
+      "reversals": 0,
+      "tie_or_worse": 0
+    },
+    {
+      "histogram": {
+        "-10": 1,
+        "-8": 1,
+        "4": 12,
+        "6": 26,
+        "8": 10
+      },
+      "minimum": -10,
+      "minimum_omissions": [
+        [
+          30
+        ]
+      ],
+      "n": 50,
+      "reversals": 2,
+      "tie_or_worse": 2
+    },
+    {
+      "histogram": {
+        "-12": 9,
+        "-10": 35,
+        "-8": 40,
+        "-6": 13,
+        "0": 2,
+        "2": 69,
+        "4": 313,
+        "6": 450,
+        "8": 257,
+        "10": 37
+      },
+      "minimum": -12,
+      "minimum_omissions": [
+        [
+          5,
+          30
+        ],
+        [
+          6,
+          30
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          13,
+          30
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          30,
+          35
+        ],
+        [
+          30,
+          38
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "n": 1225,
+      "reversals": 97,
+      "tie_or_worse": 99
+    }
+  ],
+  "twelve": [
+    {
+      "histogram": {
+        "6": 1
+      },
+      "minimum": 6,
+      "minimum_omissions": [
+        []
+      ],
+      "n": 1,
+      "reversals": 0,
+      "tie_or_worse": 0
+    },
+    {
+      "histogram": {
+        "4": 13,
+        "6": 27,
+        "8": 10
+      },
+      "minimum": 4,
+      "minimum_omissions": [
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          16
+        ],
+        [
+          27
+        ],
+        [
+          31
+        ],
+        [
+          32
+        ],
+        [
+          36
+        ],
+        [
+          38
+        ],
+        [
+          42
+        ]
+      ],
+      "n": 50,
+      "reversals": 0,
+      "tie_or_worse": 0
+    },
+    {
+      "histogram": {
+        "-10": 1,
+        "-8": 2,
+        "-6": 1,
+        "0": 2,
+        "2": 81,
+        "4": 350,
+        "6": 484,
+        "8": 267,
+        "10": 37
+      },
+      "minimum": -10,
+      "minimum_omissions": [
+        [
+          29,
+          30
+        ]
+      ],
+      "n": 1225,
+      "reversals": 4,
+      "tie_or_worse": 6
+    }
+  ],
+  "two_dropped": {
+    "discarded": [
+      29,
+      30
+    ],
+    "opportunities": 42,
+    "pairs": 2021,
+    "score": -6,
+    "search_h": 25,
+    "search_v": 3.0,
+    "verified_h": 30,
+    "verified_v": 3
+  },
+  "whole": [
+    {
+      "histogram": {
+        "6": 1
+      },
+      "minimum": 6,
+      "minimum_omissions": [
+        []
+      ],
+      "n": 1,
+      "reversals": 0,
+      "tie_or_worse": 0
+    },
+    {
+      "histogram": {
+        "4": 13,
+        "6": 27,
+        "8": 10
+      },
+      "minimum": 4,
+      "minimum_omissions": [
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          16
+        ],
+        [
+          27
+        ],
+        [
+          31
+        ],
+        [
+          32
+        ],
+        [
+          36
+        ],
+        [
+          38
+        ],
+        [
+          42
+        ]
+      ],
+      "n": 50,
+      "reversals": 0,
+      "tie_or_worse": 0
+    },
+    {
+      "histogram": {
+        "-10": 1,
+        "-8": 2,
+        "0": 2,
+        "2": 81,
+        "4": 350,
+        "6": 485,
+        "8": 267,
+        "10": 37
+      },
+      "minimum": -10,
+      "minimum_omissions": [
+        [
+          29,
+          30
+        ]
+      ],
+      "n": 1225,
+      "reversals": 3,
+      "tie_or_worse": 5
+    }
+  ]
+}

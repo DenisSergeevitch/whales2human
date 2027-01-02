@@ -116,6 +116,8 @@ joint). [Full output](w03-part5-date-split-output.txt).
 (p=0.030). The already scored dates show no close excess. At a 2 ms tolerance
 34 copies are removed with the same joint counts.
 
+*Correction of 27 December 2026 ([#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038), @lebedevilya with an AI agent):* the 3 ms rule missed 32 copies that the later list [T-3074](../tools/coda-pairs.md) by @lemonleks names. Without them the development dates give 24/213 vs 17/454 (p=.0003) and the already scored ones 5/77 vs 4/91 (p=.40). Without 2 March 2015 it is 7/102 vs 3/203 (p=.018), but [not shown once whole exchanges are the unit](../discoveries/paired-starts.md#how-far-the-p-can-be-trusted). On the already scored dates the close share is higher too, 6.5% against 4.4%: an excess is not shown there, and not excluded. The AUC of 0.358 and the 84.3% above are values before any copy was removed. Without the 40 they are 0.360 and 84.6%, by the list 0.352 and 85.2%. [Counts under each screen](../discoveries/paired-starts.md#public-label-population-check).
+
 ## Limits
 
 REC-local labels without a voice check; direct paths and zero travel time

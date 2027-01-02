@@ -1,0 +1,22 @@
+Whales lost for each 1% of slower clicking. Real files (crowd-pace/thin.txt): 1.9 and 1.4 with 10 and 20% of the clicks left out, 0.5 and 0.7 with time stretched by 10 and 20%
+   as scored: +0.1, +0.0, +1.3, +1.3
+   angles twice as rough: +0.0, +0.1, +1.2, +1.2
+   angles three times as rough: +0.1, +0.0, +1.2, +1.3
+   whales unheard for 30 s every 2.5 minutes: +0.1, +0.1, +1.2, +1.3
+Slow whales lost by force. Real slope -2.30% (-3.6 to -1.2)
+   0.6% for each 1%, shared 0.9, fades in 4 h: without a link -0.17% (0.06); left -2.1% (-3.4 to -1.0); 909 whales, likeness +0.65
+   0.6% for each 1%, shared 0.9, fades in 48 h: without a link -0.21% (0.07); left -2.1% (-3.4 to -1.0); 914 whales, likeness +0.64
+   0.6% for each 1%, shared 1, fades in 4 h: without a link -0.22% (0.09); left -2.1% (-3.4 to -1.0); 915 whales, likeness +0.78
+   0.6% for each 1%, shared 1, fades in 48 h: without a link -0.29% (0.09); left -2.0% (-3.3 to -0.9); 908 whales, likeness +0.77
+   1.9% for each 1%, shared 0.9, fades in 4 h: without a link -0.59% (0.06); left -1.7% (-3.0 to -0.6); 892 whales, likeness +0.65
+   1.9% for each 1%, shared 0.9, fades in 48 h: without a link -0.61% (0.12); left -1.7% (-3.0 to -0.6); 891 whales, likeness +0.63
+   1.9% for each 1%, shared 1, fades in 4 h: without a link -0.64% (0.08); left -1.7% (-3.0 to -0.6); 883 whales, likeness +0.77
+   1.9% for each 1%, shared 1, fades in 48 h: without a link -0.77% (0.17); left -1.5% (-2.8 to -0.4); 887 whales, likeness +0.77
+   3.0% for each 1%, shared 0.9, fades in 4 h: without a link -0.86% (0.10); left -1.4% (-2.7 to -0.3); 880 whales, likeness +0.65
+   3.0% for each 1%, shared 0.9, fades in 48 h: without a link -0.90% (0.20); left -1.4% (-2.7 to -0.2); 876 whales, likeness +0.66
+   3.0% for each 1%, shared 1, fades in 4 h: without a link -0.99% (0.08); left -1.3% (-2.6 to -0.2); 877 whales, likeness +0.78
+   3.0% for each 1%, shared 1, fades in 48 h: without a link -1.03% (0.28); left -1.3% (-2.6 to -0.1); 873 whales, likeness +0.75
+   4.0% for each 1%, shared 0.9, fades in 4 h: without a link -0.95% (0.11); left -1.3% (-2.6 to -0.2); 859 whales, likeness +0.64
+   4.0% for each 1%, shared 0.9, fades in 48 h: without a link -0.94% (0.21); left -1.4% (-2.7 to -0.2); 861 whales, likeness +0.62
+   4.0% for each 1%, shared 1, fades in 4 h: without a link -1.16% (0.15); left -1.1% (-2.4 to +0.0); 866 whales, likeness +0.77
+   4.0% for each 1%, shared 1, fades in 48 h: without a link -1.20% (0.27); left -1.1% (-2.5 to +0.1); 860 whales, likeness +0.76

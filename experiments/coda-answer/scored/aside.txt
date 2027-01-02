@@ -1,0 +1,13 @@
+The true moments
+
+within 3 degrees, as in the plan
+  silent: 72 of 402 listeners in 17 encounters, usually 16.62% of 404809
+  +0.0122 (95% -0.0775 to +0.1018) beside the usual +0.1669, p 0.523
+and all later clicks of its own track, from wherever
+  silent: 68 of 402 listeners in 17 encounters, usually 15.49% of 404809
+  +0.0133 (95% -0.0712 to +0.0979) beside the usual +0.1558, p 0.477
+  same sign as in the plan and at least 0.50 of its size: yes
+and all later clicks within 10 degrees
+  silent: 39 of 402 listeners in 17 encounters, usually 9.33% of 404809
+  +0.0028 (95% -0.0491 to +0.0546) beside the usual +0.0942, p 0.848
+  same sign as in the plan and at least 0.25 of its size: no

@@ -1,0 +1,13 @@
+25 recordings of the Gulf. Sure: |up| of .6 or more
+
+height laid in   minutes   readings   sure   right   wrong
+          0.06         3        132    132     132       0
+          0.06         5         78     78      78       0
+          0.06         8         21     21      21       0
+          0.12         3        134    134     134       0
+          0.12         5         78     78      78       0
+          0.12         8         21     21      21       0
+          0.20         3        134    134     134       0
+          0.20         5         78     78      78       0
+          0.20         8         21     21      21       0
+all 697 readings, wrong 0

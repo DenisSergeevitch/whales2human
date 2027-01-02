@@ -1,0 +1,20 @@
+Trial, files edited, deletions, pairs, D, weeks, pp, low, high, inside
+isolated- 55 168 1030 -202 54 -1.634304 -3.276873 -0.201712 True
+isolated+ 39 68 1030 -87 54 -0.703883 -2.454991 +0.776054 True
+six- 56 180 1029 -208 54 -1.684483 -3.338655 -0.240659 True
+six+ 41 107 1029 -82 54 -0.664075 -2.418362 +0.820027 True
+either- 60 194 1029 -213 54 -1.724976 -3.379509 -0.270554 True
+either+ 43 134 1029 -77 54 -0.623583 -2.384705 +0.852189 True
+broad- 71 327 1029 -243 54 -1.967930 -3.599366 -0.526224 True
+broad+ 57 215 1028 -56 54 -0.453956 -2.229193 +1.026248 True
+{'possible winners': 1414, 'remaining sets': 1925}
+Reselection enclosure. N, D, weeks, pp, outer interval
+grid 1022 1045 -247 -51 54 -2.015 -0.406 -3.654 1.074
+aligned 1022 1045 -243 -31 54 -1.982 -0.247 -3.597 1.2
+Merging on the aligned grid. UTC, begin centiseconds, centre, D before, frozen, reselected
+20220812T180110Z 18228 30 2 -1 -1
+20220901T100110Z 26568 -122 -1 1 1
+20240612T202124Z 24259 163 -3 1 1
+20240708T132124Z 15351 -18 -1 1 1
+20240818T130124Z 33099 -153 -1 4 lost
+20240901T020124Z 31688 -63 -1 1 1

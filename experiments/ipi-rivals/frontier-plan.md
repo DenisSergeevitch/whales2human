@@ -1,0 +1,5 @@
+# Could a different tolerance rescue the rule?
+
+Post hoc after seeing the 0.15 ms failure. Keep the two original pools (all eligible, or q gate with unchanged denominator) and the unique-match rule. Enumerate zero and every distinct absolute primary peak difference to any eligible candidate on either ocean. Include all ties. These thresholds enumerate all distinct outcomes under a nonnegative common tolerance. At each threshold check precision ≥90%, coverage ≥25% and removal rate ≤10% with the original denominators, in each ocean separately and jointly. Empty answers fail precision.
+
+Report counts of passing thresholds, highest attainable precision with at least 25% coverage and no more than 10% removals, and most correct decisions satisfying 90% precision and the removal constraint. Also report maximum coverage subject to the removal constraint alone. Check the original tolerance against counts.csv. This is a retrospective upper bound for these rules only. No threshold recommendation or independent test.

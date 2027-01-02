@@ -1,0 +1,91 @@
+All pairs of counts are E/D. Tempo columns 384 705 both. Ratio columns 1.1 1.3 1.5 2.
+pilot flagged {'minutes': 111, 'linked': 2796, 'centres': 2216, '384 echo': 1200, '705 echo': 1177}
+centres eligible {'D': 780, 'E': 801} matched 86 files 11 days 2 ratio 10/83 1/61 1/33 0/15
+flanks eligible {'D': 780, 'E': 294} matched 53 files 10 days 2 pace 1/51 2/51 1/51
+pilot geometry {'minutes': 111, 'linked': 2796, 'centres': 2216, '384 echo': 1282, '705 echo': 1174}
+centres eligible {'D': 780, 'E': 780} matched 92 files 11 days 2 ratio 17/89 4/68 3/35 2/15
+flanks eligible {'D': 780, 'E': 217} matched 52 files 10 days 2 pace 0/51 2/51 0/51
+date n files    rejections E/D on 384, 705, both
+20191030 25 5 0/25 1/25 0/25
+20191031 27 5 0/26 1/26 0/26
+384 equal dates, leave-one range 98.15 96.30 100.00
+705 equal dates, leave-one range 94.30 92.59 96.00
+non-increasing series E/D 0/0
+0.5 ms per pick, pace 0/51 3/51 0/51 centres ratios 1.1 1.3 1.5 2 25/90 4/69 3/36 2/15 flips D 8
+1 ms per pick, pace 0/51 2/51 0/51 centres ratios 1.1 1.3 1.5 2 17/89 4/68 3/35 2/15 flips D 8
+2 ms per pick, pace 0/49 1/49 0/49 centres ratios 1.1 1.3 1.5 2 8/87 4/67 3/34 2/14 flips D 8
+4 ms per pick, pace 0/47 1/47 0/47 centres ratios 1.1 1.3 1.5 2 5/86 4/59 3/32 2/13 flips D 8
+30 m/s 0/47 1/47 0/47 span only 384 0/48
+no mark reuse 34 0/33 2/33 0/33
+centres gap change beyond 89/280 m 2/47 0/0
+centres both plausible at 280 m 92 17/89 4/68 3/35 2/15
+centres four extra returns in D 6 0/6 0/5 0/3 0/2
+flanks gap change beyond 89/280 m 0/24 0/0
+flanks both plausible at 280 m 52 0/51 2/51 0/51
+flanks four extra returns in D 8 0/8 0/8 0/8
+pace exception 25 E ('20191030T110618Z', '20191030T105958Z') gaps in samples [1843, 1849, 1847] [1871, 1585, 1867]
+pace exception 31 D ('20191031T094618Z', '20191031T093958Z') gaps in samples [7808, 7633, 7602] [10916, 10736, 10705]
+pace exception 50 E ('20191031T114618Z', '20191031T113956Z') gaps in samples [3435, 3431, 3437] [5205, 3839, 3831]
+raw centres {'E': 67, 'D': 92} common 67 table 12/65 3/50 2/24 1/9 1 ms 12/65 3/50 2/24 1/9 2 ms 4/64 3/50 2/23 1/9
+one channel, E/D by >=6 repeats, +50, +100 and >=6 dB 53/15 21/24 15/20 56/16
+E wins/ties/losses: repeats, attenuation, fainter second 69/11/12 76/0/16 84/0/8
+within 3 dB attenuation 17 11/4 13/1/3
+within 3 dB level 12 9/2 9/2/1
+raw pace 384 support E/D 37 52 common 37 table 0/36 raw 1/2ms 0/36 0/36
+raw pace 705 support E/D 41 52 common 41 table 2/40 raw 1/2ms 2/40 1/39
+raw flanks {'E': 34, 'D': 52} common 34 table 0/33 1/33 0/33 1 ms 0/33 1/33 0/33 2 ms 0/33 0/33 0/33
+20191030 16 5 0/16 1/16 0/16
+20191031 18 4 0/17 0/17 0/17
+384 equal dates, leave-one range 97.22 94.44 100.00
+705 equal dates, leave-one range 94.10 93.75 94.44
+other flagged {'minutes': 459, 'linked': 8086, 'centres': 6454, '384 echo': 2541, '705 echo': 2611}
+centres eligible {'D': 1551, 'E': 1582} matched 97 files 17 days 5 ratio 14/88 1/54 1/44 1/27
+flanks eligible {'D': 1551, 'E': 512} matched 72 files 15 days 5 pace 2/72 1/72 1/72
+other geometry {'minutes': 459, 'linked': 8086, 'centres': 6454, '384 echo': 2829, '705 echo': 2688}
+centres eligible {'D': 1551, 'E': 1676} matched 111 files 19 days 6 ratio 27/102 11/68 8/53 7/32
+flanks eligible {'D': 1551, 'E': 485} matched 67 files 15 days 5 pace 2/66 0/66 0/66
+date n files    rejections E/D on 384, 705, both
+20191028 1 1 0/1 0/1 0/1
+20191101 33 3 0/33 0/33 0/33
+20191102 16 5 1/15 0/15 0/15
+20191105 12 4 0/12 0/12 0/12
+20191111 5 2 1/5 0/5 0/5
+384 equal dates, leave-one range 93.50 91.88 96.88
+705 equal dates, leave-one range 98.75 98.44 100.00
+non-increasing series E/D 0/0
+0.5 ms per pick, pace 2/66 0/66 0/66 centres ratios 1.1 1.3 1.5 2 34/102 11/70 8/53 7/32 flips D 17
+1 ms per pick, pace 2/66 0/66 0/66 centres ratios 1.1 1.3 1.5 2 27/102 11/68 8/53 7/32 flips D 17
+2 ms per pick, pace 2/65 0/65 0/65 centres ratios 1.1 1.3 1.5 2 16/99 11/65 8/50 7/32 flips D 17
+4 ms per pick, pace 2/64 0/64 0/64 centres ratios 1.1 1.3 1.5 2 13/97 11/62 8/47 7/28 flips D 17
+30 m/s 2/64 0/64 0/64 span only 384 2/61
+no mark reuse 46 1/45 0/45 0/45
+centres gap change beyond 89/280 m 6/45 1/3
+centres both plausible at 280 m 108 26/100 10/67 7/52 6/31
+centres four extra returns in D 12 3/10 1/7 1/6 1/5
+flanks gap change beyond 89/280 m 0/31 0/1
+flanks both plausible at 280 m 66 2/65 0/65 0/65
+flanks four extra returns in D 9 0/9 0/9 0/9
+pace exception 42 D ('20191102T094618Z', '20191102T093956Z') gaps in samples [3808, 3700, 3685] [3356, 3249, 3235]
+pace exception 49 E ('20191102T150618Z', '20191102T145956Z') gaps in samples [3213, 3217, 4487] [3022, 3034, 3036]
+pace exception 67 E ('20191111T150618Z', '20191111T145956Z') gaps in samples [2310, 7552, 7549] [7209, 7214, 7234]
+centres (6, 16, 15) alternate E, D, D either (384/705/both) 61/64/41 2/3/2 3/4/3
+centres (180, 16, 15) alternate E, D, D either (384/705/both) 74/78/59 19/17/5 34/25/10
+centres (180, 64, 30) alternate E, D, D either (384/705/both) 88/93/77 64/62/45 83/76/65
+flanks (6, 16, 15) alternate E, D, D either (384/705/both) 64/67/64 2/3/2 2/3/2
+flanks (180, 16, 15) alternate E, D, D either (384/705/both) 65/67/65 15/8/3 24/12/5
+flanks (180, 64, 30) alternate E, D, D either (384/705/both) 67/67/67 41/39/27 50/48/40
+raw centres {'E': 86, 'D': 108} common 83 table 17/76 7/53 6/41 6/24 1 ms 18/76 7/54 6/41 6/24 2 ms 9/76 7/49 6/38 6/24
+one channel, E/D by >=6 repeats, +50, +100 and >=6 dB 55/14 17/7 9/10 64/16
+E wins/ties/losses: repeats, attenuation, fainter second 67/29/15 90/0/21 95/0/16
+within 3 dB attenuation 28 14/0 18/7/3
+within 3 dB level 23 16/2 16/6/1
+raw pace 384 support E/D 55 66 common 54 table 1/53 raw 1/2ms 1/53 1/52
+raw pace 705 support E/D 53 67 common 53 table 0/52 raw 1/2ms 0/52 0/52
+raw flanks {'E': 44, 'D': 66} common 43 table 0/42 0/42 0/42 1 ms 0/42 0/42 0/42 2 ms 0/42 0/42 0/42
+20191028 1 1 0/1 0/1 0/1
+20191101 20 3 0/20 0/20 0/20
+20191102 11 4 0/10 0/10 0/10
+20191105 9 4 0/9 0/9 0/9
+20191111 2 1 0/2 0/2 0/2
+384 equal dates, leave-one range 98.18 97.73 100.00
+705 equal dates, leave-one range 98.18 97.73 100.00

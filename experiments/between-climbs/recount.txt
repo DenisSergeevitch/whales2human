@@ -1,0 +1,18 @@
+S429C end IDs A B 2273476 2252877
+B end lag 233.2 start lag 626.97
+T-1799 B rise 10.72 False
+10 s X-C Y-C Y-X -35.41 -34.25 1.16
+20 s X-C Y-C Y-X -41.41 -38.25 3.16
+c prior 16.91
+c internal surface 5340 5345 590.73 591.87
+b prior 16.03
+b internal surface 8885 8890 616.18 618.18
+b internal surface 9510 9515 727.12 728.5
+S429C end IDs A B 2277600 2256662
+B end lag 30.73 start lag 252.35
+T-1799 B rise 58.25 True
+10 s X-C Y-C Y-X -7.59 -96.43 -88.84
+20 s X-C Y-C Y-X -14.59 -100.43 -85.84
+c prior 1.68
+c internal surface 7955 7960 596.09 599.11
+b prior 58.37

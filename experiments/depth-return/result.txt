@@ -1,0 +1,39 @@
+Sequential counts {'all': 15832, 'pace': 2204, 'fit': 19, 'other': 240} retained 13369
+With a usable minute 4046 usable minutes 16468 with 4 consecutive 1920 candidate pairs 13493
+Files 303 recorders 8
+Main pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.029951 -0.009301 +0.004131 +0.054170 +2.775813 -2.603811
+Unadjusted equal-date Y +0.02927807
+Blocks 42 with +/- 36 30
+Omit 2633 D +0.02406388
+Omit 2580 D +0.03411781
+Undefined draws 0
+G central 95% -0.01844436 -0.00120444
+D central 95% +0.00783558 +0.05278206
+Screen: prediction failed
+Extreme Y BLE2019-705 20200609T011956Z 6 1 2 3 4 -0.451524 +1.742163
+Extreme Y BLE2018-384 20181125T050618Z 2 1 2 5 6 +0.691025 -4.065476
+BLE2017-501 pairs +/- 2 3 dates 4 D G Y+ Y- T+ T- +0.054313 -0.061820 -0.064696 +0.189581 +1.925113 -2.188108
+BLE2018-384 pairs +/- 73 54 dates 29 D G Y+ Y- T+ T- +0.005184 -0.004641 -0.007478 +0.017096 +2.728160 -2.566504
+BLE2018-508 pairs +/- 77 62 dates 12 D G Y+ Y- T+ T- +0.030572 -0.001469 +0.026411 +0.034618 +2.831763 -2.754037
+BLE2019-705 pairs +/- 67 58 dates 20 D G Y+ Y- T+ T- +0.052908 -0.014513 +0.010053 +0.091619 +2.952875 -2.667313
+SAV2017-510 pairs +/- 1 0 dates 1 D G Y+ Y- T+ T- +nan +nan -0.021374 +nan +2.000000 +nan
+SAV2018-509 pairs +/- 3 1 dates 3 D G Y+ Y- T+ T- +0.038819 -0.020872 -0.016745 +0.080765 +2.662050 -2.009615
+SAV2019-679 pairs +/- 3 0 dates 2 D G Y+ Y- T+ T- +nan +nan +0.042451 +nan +2.527835 +nan
+WIL2018-379 pairs +/- 0 1 dates 1 D G Y+ Y- T+ T- +nan +nan +nan -0.050435 +nan -3.000000
+Blake pairs +/- 219 177 dates 58 D G Y+ Y- T+ T- +0.030870 -0.009598 +0.003951 +0.055903 +2.804646 -2.608212
+elsewhere pairs +/- 7 2 dates 7 D G Y+ Y- T+ T- +0.010560 -0.001838 +0.006008 +0.015165 +2.475954 -2.504808
+through 2018 pairs +/- 95 83 dates 27 D G Y+ Y- T+ T- +0.029624 -0.010284 +0.003193 +0.056422 +2.570042 -2.605748
+later pairs +/- 131 96 dates 38 D G Y+ Y- T+ T- +0.030060 -0.008677 +0.004766 +0.052641 +2.915011 -2.602497
+S day pairs +/- 145 113 dates 46 D G Y+ Y- T+ T- +0.030976 -0.009612 +0.003612 +0.055650 +2.846817 -2.566925
+pulses pairs +/- 74 66 dates 39 D G Y+ Y- T+ T- +0.028922 -0.008450 +0.005611 +0.050613 +2.758679 -2.566943
+one track pairs +/- 11 10 dates 19 D G Y+ Y- T+ T- +0.038611 -0.015748 -0.004728 +0.078545 +2.752032 -2.535799
+30 clicks pairs +/- 215 168 dates 63 D G Y+ Y- T+ T- +0.026689 -0.008358 +0.004157 +0.048088 +2.695963 -2.560448
+one recorder pairs +/- 164 141 dates 58 D G Y+ Y- T+ T- +0.030765 -0.009474 +0.004545 +0.055379 +2.767464 -2.598025
+step 36 width 10 pairs +/- 100 79 dates 44 D G Y+ Y- T+ T- +0.034587 -0.008561 +0.008919 +0.058644 +2.998287 -2.810291
+step 18 width 20 pairs +/- 165 148 dates 58 D G Y+ Y- T+ T- +0.040754 -0.008667 +0.015589 +0.063274 +2.903570 -2.598344
+step 36 width 20 pairs +/- 92 71 dates 43 D G Y+ Y- T+ T- +0.042066 -0.009763 +0.013349 +0.069217 +2.941242 -2.780941
+Linear control, invariance and +.05 injection passed
+Valid under all 16 endpoint stresses 242
+Stresses undefined 0
+D 0.017983 0.029207 0.040328
+Unchanged pairs 303.000000 317.000000 331.000000

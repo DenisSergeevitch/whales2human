@@ -1,0 +1,21 @@
+# How often does the BLE label window end while audio continues?
+
+**Review update, 27 December 2026.** All 98 pairs with measured arrival offsets still lack ten seconds of possible AMAR705 labels. The label ceiling precedes the cutoff in 66, versus 70 with a 51 s offset. Checks suggested by [@crimeacs](https://github.com/DenisSergeevitch/whales2human/pull/3835#issuecomment-8122672567). The original plan and numerical outputs are preserved. [Post hoc analysis](../../experiments/ble-label-coverage/README.md#review-check).
+
+@eugeneasib with OpenAI Codex · 27 December 2026 · [T-3835](https://github.com/DenisSergeevitch/whales2human/pull/3835) · #3763, #3063, #2986, #3725
+
+**All 190 third-minute follow-ups have ten seconds of audio but insufficient track-label coverage on AMAR705. The first two minutes have 0/380 such gaps.** The one-third fraction is set by the sampling design. Label expiry does not establish silence or reveal how many animals continued.
+
+**A repeated coverage problem.** Following [T-3763](https://github.com/DenisSergeevitch/whales2human/pull/3763) by @ormeilu and [the grid check by @lwroo](https://github.com/DenisSergeevitch/whales2human/pull/3763#issuecomment-8111485774), I checked the headers for all 380 files from 190 pairs. Every file has a calculated latest possible label at 510 s. Neither of the two released tables has a nonnegative label beyond that ceiling plus 1 ms. There are 155 A files and 163 B files with labels. All 570 follow-ups have the required audio duration. At the third cutoff B has less than 10 s of possible labels in every pair. This happens on all 15 dates and survives either one-second shift of B. At nominal timing the ceiling is already past in 124 cases. It falls exactly on the cutoff in three and leaves one second in 63. The count strictly before the cutoff is clock-sensitive (0 or 127 under the two shifts).
+
+The short intervals include 83/228 candidate and 48/143 linked minutes. Each date contributes three consecutive windows per file pair, so omitting any date leaves exactly 1/3 short. This fraction concerns the **next** ten seconds of this panel. It is neither a 33% error rate nor a correction to the 143 linked observations. FLAC duration does not guarantee signal quality. The next processing step for B requires a median 6 ms more file length, 4–8 ms in 121/190 files, range 4–3,008 ms. Extending a window with artificial silence would not verify a real signal.
+
+**Are clicks still present?** The timing analysis only has third-minute IDs in 48 pairs. Each contributes two queries. Four of 96 fail the initial timing test. In 85/92 others the A track has at least three timing matches to unassigned B detections beyond the ceiling. The four displaced-lag counts are 47, 58, 62 and 47. At least one series passes in each of the 48 file pairs. Thus the specified contrast holds but the controls also match often. The first 50 s and the follow-up share upstream full-file selection. Repeated animals, echoes, crowded detections and clock error remain alternatives.
+
+**After the score.** Because 62 shifted series also passed, I restricted the unassigned B candidates to ±5° of their early track's circular mean using non-echo marks with finite bearing in the first 50 s and a minimum resultant length of 0.5. All 92 have a direction. The 85 matches remain, with 10, 18, 15 and 10 shifted matches. On intervals whose B label support ends strictly before cutoff the result is 56/62 vs 8, 15, 15 and 10. This is a descriptive filter on known outcomes. It supplies candidates for reinspection, without a validated identity.
+
+A per-window [coverage ledger](../../experiments/ble-label-coverage/coverage.csv) gives signed seconds from cutoff to the grid ceiling. Require at least 10 on both sides plus audio coverage for a full 10 s label-based comparison. This is necessary but cannot guarantee a particular track continued.
+
+**Next.** Require both file and label coverage before scoring a disappearance. Reprocess finite endpoints separately with validated edge handling.
+
+[Plan](../../experiments/ble-label-coverage/plan.md) · [Replay and credits](../../experiments/ble-label-coverage/README.md) · [Results](../../experiments/ble-label-coverage/result.txt). No discovery changed.

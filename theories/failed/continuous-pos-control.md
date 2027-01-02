@@ -57,6 +57,8 @@ Random quiet-period pseudo-exposure FPR (`1,000` draws, seed `0`, Gate 2 limit `
 
 ## Power and minimum detectable effect size (`MDE80`)
 
+At 25% planted deletion, [follow-up #2383](../../experiments/continuous-pos-control-full-gate/README.md) found 498/500 passes of the four count checks and 405/500 after also requiring a positive held-out log-loss gain on the same simulated draws.
+
 Planted buzz thinning on real untouched pure `Baseline` recordings under the frozen rule (`>= 20` usable contiguous baseline minutes after 5 prior baseline minutes, capped at 41 min per tag) draws from **32 clusters** (**9** in `S23`, **14** in `S148M 16–17`, **9** in `S160W`; **40 tags**, **1,640 minutes** total — distinct from the **27-cluster** FPR pool above). These power windows average **51.25 min/cluster** (median `41`, range `41–123`; `41.00` in `S23`, `46.86` in `S148M`, `68.33` in `S160W`), compared with **122.21 min/cluster** (`3,422 / 28`, median `123`, range `16–245`) in the real active exposures. Each cell runs `500` replicates (seed `0`) in the frozen primary script, comparing **realistic lag-propagated thinning** (silenced buzzes enter `b1..b5` at subsequent minutes, lowering later `E` alongside `O`) against **non-propagated thinning** (diagnostic only).
 
 ### Expected `O/E` per retention level (32-cluster power pool, 2,000 draws)
@@ -120,4 +122,10 @@ Notice also the baseline buzz persistence differs across collections: raw `Basel
 - **Limits:** **No positive control has passed yet** — this flat-pass design missed a known exposure effect (`FAIL_DETECTION`). One-minute bins are coarser than 10 Hz tag kinematics; loud naval sonar and killer-whale playbacks are external stimuli and would validate the statistical instrument, not conspecific coda responses; all three datasets are reused from published studies.
 - **Next decisive test:** Dose dilution is a post hoc hypothesis, and **these three datasets (`S23`, `S148M` 2016–2017, `S160W`) cannot serve as fresh evidence for a dose-gated test**. Confirming a dose-gated positive control requires independent exposure recordings not already examined here, frozen before scoring, with `MDE80` reported on both the `O/E` and buzz-deletion scales alongside window length.
 
+*Added 2026-12-25 by @NikitaZhidkov.* [T-2865](../current/went-quiet.md) tries a known loss on a recorder and not on tags: eight days of naval sonar off Nova Scotia, 90% of the usual sperm whale time missing. Four recorder rules of ours do not notice it, a count over the whole exercise does. That is one case, chosen because the loss was known to be huge. It is no pass for a positive control on tags, and nothing on this page changes.
+
 [Plan](../../experiments/continuous-pos-control-plan.md) · [Replay](../../experiments/README.md#continuous-positive-control) · [Log](../../LOG.md) · [S23](../../SOURCES.md#s23-norway-sonar-states) · [S148M](../../SOURCES.md#s148m-norwegian-minute-records) · [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags)
+
+## Two parent rules on narwhals
+
+25 December 2026, [#2797](https://github.com/DenisSergeevitch/whales2human/pull/2797). [Narwhals known to stop hunting near a ship](../current/narwhal-control.md) were given to the rules of T-478 and T-89. T-478 says "yes", but without its control half and not without one of the six whales. So this is no firm pass of a positive control. The rule of this page needs depth and could not be run.

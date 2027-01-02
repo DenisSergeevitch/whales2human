@@ -1,0 +1,27 @@
+depth: +0.40 on 1994 pairs, 754 later whales
+  the 100 loudest pairs, 5%, bring +0.264 of it
+  without 2%, 40 pairs: at random +0.40 (lowest 2.5% +0.39), smallest difference of size +0.40, ahead and nearest +0.40, loudest +0.29 (+0.18 to +0.40)
+  without 5%, 100 pairs: at random +0.40 (lowest 2.5% +0.39), smallest difference of size +0.40, ahead and nearest +0.39, loudest +0.20 (+0.09 to +0.30)
+  without 10%, 200 pairs: at random +0.40 (lowest 2.5% +0.38), smallest difference of size +0.38, ahead and nearest +0.38, loudest +0.08 (-0.01 to +0.17)
+  without 17%, 339 pairs: at random +0.40 (lowest 2.5% +0.37), smallest difference of size +0.38, ahead and nearest +0.37, loudest -0.07 (-0.15 to +0.01)
+  the 100 loudest taken from all dates but one, each of 50 dates kept once: lower end of the interval from +0.049 to +0.114
+    lowest when all pairs of 20191105 stay: +0.245 (+0.053 to +0.434), 100,000 draws
+  nothing is left when the 273 loudest pairs, 14%, are taken out
+sideways: +0.32 on 960 pairs, 457 later whales
+  the 68 loudest pairs, 7%, bring +0.329 of it
+  without 2%, 20 pairs: at random +0.32 (lowest 2.5% +0.31), smallest difference of size +0.31, ahead and nearest +0.31, loudest +0.19 (+0.06 to +0.32)
+  without 7%, 68 pairs: at random +0.32 (lowest 2.5% +0.29), smallest difference of size +0.30, ahead and nearest +0.28, loudest -0.01 (-0.18 to +0.17)
+  without 10%, 96 pairs: at random +0.32 (lowest 2.5% +0.28), smallest difference of size +0.31, ahead and nearest +0.27, loudest -0.09 (-0.27 to +0.11)
+  without 17%, 164 pairs: at random +0.31 (lowest 2.5% +0.27), smallest difference of size +0.29, ahead and nearest +0.27, loudest -0.28 (-0.47 to -0.07)
+  the 68 loudest taken from all dates but one, each of 41 dates kept once: lower end of the interval from -0.207 to -0.142
+    lowest when all pairs of 20200626 stay: +0.024 (-0.200 to +0.252), 100,000 draws
+  nothing is left when the 67 loudest pairs, 7%, are taken out
+pace: +0.14 on 1459 pairs, 622 later whales
+  the 73 loudest pairs, 5%, bring +0.180 of it
+  without 2%, 30 pairs: at random +0.14 (lowest 2.5% +0.13), smallest difference of size +0.14, ahead and nearest +0.14, loudest +0.03 (-0.09 to +0.17)
+  without 5%, 73 pairs: at random +0.14 (lowest 2.5% +0.13), smallest difference of size +0.14, ahead and nearest +0.12, loudest -0.05 (-0.18 to +0.08)
+  without 10%, 146 pairs: at random +0.14 (lowest 2.5% +0.12), smallest difference of size +0.14, ahead and nearest +0.12, loudest -0.17 (-0.29 to -0.03)
+  without 17%, 249 pairs: at random +0.14 (lowest 2.5% +0.11), smallest difference of size +0.12, ahead and nearest +0.14, loudest -0.27 (-0.39 to -0.15)
+  the 73 loudest taken from all dates but one, each of 48 dates kept once: lower end of the interval from -0.199 to -0.152
+    lowest when all pairs of 20191102 stay: -0.046 (-0.200 to +0.128), 100,000 draws
+  nothing is left when the 42 loudest pairs, 3%, are taken out

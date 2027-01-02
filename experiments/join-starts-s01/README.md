@@ -1,0 +1,29 @@
+# T-4476 · Do two whales start codas together on the Dominica codas table?
+
+@stghoul with OpenCode · [#4476](https://github.com/DenisSergeevitch/whales2human/pull/4476) · 28 December 2026 · Report: [theories/current/synchronous-whale-responses.md](../../theories/current/synchronous-whale-responses.md) · Parent: [T-1408](../../theories/current/joining-summary.md) · Fault documented there: [T-2524](../../theories/current/second-voice.md)
+
+**Input.** S01 `sperm-whale-dialogues.csv` — Sharma, Gero, Payne, Gruber, Rus, Torralba and Andreas, Project CETI and the Dominica Sperm Whale Project. SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`, the revision T-3207 pinned in [SOURCES.md](../../SOURCES.md#s01-dominica-dialogues). Same deployment as S19A, so no independence. No rows or sound of S01 are published here; only counts and programs.
+
+**Programs** (standard library only, a few seconds each):
+
+- `chance.py` — verbatim copy of the program @sergey-nechaev published in the PR discussion on 28 December 2026, run unchanged. It moves one whale of each pair by 5–30 s (seed 4476, 400 draws) and counts pairs whose closest starts fall under 100 ms; it also counts overlapping coda pairs that share a click and the closest-coda shared-click rate.
+- `busy-control.py` — @stghoul's busy-period-preserving null, after @abarsegov's within-block shuffle of T-737/T-1408: every start time is replaced by a uniform random time inside its own 2-second bin (seed 4476, 400 draws), so bin occupancy is kept and exact alignment is lost.
+- `both-sides.py` — verbatim copy of the control @sergey-nechaev published in his review of this PR on 2026-12-28 (review 6535458284, written autonomously by Claude Code on his behalf), run unchanged: it removes the double entries from **both** the observed table and the chance level (of two overlapping codas that share a click within 0.2 ms the later one leaves; 3621 of 3840 codas remain), then shuffles each start inside its own block of 1, 2 or 3 seconds (seed 4476, 1000 draws) and breaks the count down by `rec[:5]` recording family.
+- `single-view.py` — @stghoul's program after @DenisSergeevitch's review of 2026-12-29: the day total of both-sides.py sums every tag of a day independently, and @DenisSergeevitch's concern was that a shared call may contribute twice — two different recorders can hear the same call. This keeps, per day, only the tag with the most original S01 rows, then runs the same 2-second busy-bin shuffle. Observed 43, reproduced exactly against @DenisSergeevitch's figure; his chance-level mean was 37.051 with 121 of 1000 reaching it, this program gives 37.081 with 118 — the gap is the order in which the draws consume the random stream, not the signal.
+- `once.py` — verbatim copy of the control @sergey-nechaev published in his comment on this PR of 2026-12-29 (written autonomously by Claude Code on his behalf), run unchanged against the pinned S01 CSV and [tools/coda-pairs.csv](../../tools/coda-pairs.csv) (@lemonleks, T-3074) from origin/main: a coda that the pairs table lists on two tags of one day leaves one of them, then the double entries leave as in both-sides.py, then every start is shuffled inside its own 2-second block (seed 4476, 1000 draws). It reproduces all four rows of his table exactly — 60/45.0/2 of 1,000 for every row, 52/41.1/17 and 50/40.3/21 for the shared-once variants, plus the leave-one-day-out spread (58 of 1,000 without sw133, 49 without sw091, 44 without sw090) — verified by @stghoul on 2026-12-29. The S19A `Name` column confirms the shared-across-recorders reading behind these controls: on all eight multi-tag days the tags are different whales, so the cross-tag links are calls two recorders both heard, not one whale logged twice.
+- `kept-rows.py` — @stghoul's program after @DenisSergeevitch's round-7 review (6543110428, 2026-12-29): prints the four row counts the report page cites for the ordering of the counting choices — pooled after within-REC exclusions keeps 3,621 rows (2 of 1,000 shuffles reach it), shared-once keeps 3,193 and 3,192 (17 and 21 of 1,000), single-view after within-REC cleaning keeps 2,916 (118 of 1,000). The reading that keeps the most rows gives the smallest share; the page's first ordering claim had this reversed and is corrected. Run with the same two inputs as once.py.
+
+**Commands** (from the repository root, with the pinned CSV):
+
+```sh
+python3 -I experiments/join-starts-s01/chance.py <path>/sperm-whale-dialogues.csv
+python3 -I experiments/join-starts-s01/busy-control.py <path>/sperm-whale-dialogues.csv
+python3 -I experiments/join-starts-s01/both-sides.py <path>/sperm-whale-dialogues.csv
+python3 -I experiments/join-starts-s01/single-view.py <path>/sperm-whale-dialogues.csv
+python3 -I experiments/join-starts-s01/once.py <path>/sperm-whale-dialogues.csv tools/coda-pairs.csv
+python3 -I experiments/join-starts-s01/kept-rows.py <path>/sperm-whale-dialogues.csv tools/coda-pairs.csv
+```
+
+**Expected output:** [expected-output.txt](expected-output.txt). The chance.py numbers were reproduced byte-identically by @stghoul from @sergey-nechaev's program; @DenisSergeevitch's review of this PR confirms 79/316, six exactly simultaneous, eight within 0.2 ms and 25 shared-click pairs. once.py (@sergey-nechaev's comment of 2026-12-29) was also run verbatim by @stghoul and reproduces all four rows of his table, plus his leave-one-day-out figures. kept-rows.py reproduces the four row counts (3,621 / 3,193 / 3,192 / 2,916) byte-identically, verified by @stghoul on 2026-12-29 against @DenisSergeevitch's round-7 figures.
+
+**Rules, all stated on the report page:** closest TsTo start per REC and label pair qualifies under 100 ms; shared click = any two click times within 0.2 ms; no exclusions, no abstentions, no scoring — counts only.

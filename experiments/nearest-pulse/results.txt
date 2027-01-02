@@ -1,0 +1,251 @@
+#4653 split checked at both rates
+Hz 10 mean split peak and energy, listed then unrelated
+[[0.37487309 0.16661706]
+ [0.37483741 0.16658413]]
+nearest both schedules, peak and energy 0.5 0.25
+Hz 10 shape (32, 3, 2, 3, 3, 48, 2, 2) ties 0
+D2 fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[49.47917 51.75781 50.94401]
+ [49.21875 48.86068 48.73047]
+ [51.79036 49.05599 50.16276]]
+D and 95% pp [-1.02539 -4.3359   2.28512] positive 12 omit [-1.5457  -0.35282]
+matched -1 changed % 20.34505 gains losses total 303 322 3072 first gain/loss [[0, 2, 1]] [[0, 1, 1]]
+matched 1 changed % 21.58203 gains losses total 342 321 3072 first gain/loss [[0, 0, 1]] [[0, 1, 1]]
+listed neutral False
+[[92.67578 31.67318 32.12891]
+ [32.7474  92.87109 35.67708]
+ [30.59896 34.96094 93.03385]]
+D and 95% pp [61.0026 58.1449 63.8603] positive 32 omit [60.55108 61.60954]
+matched -1 changed % 5.07812 gains losses total 81 75 3072 first gain/loss [[0, 38, 0]] [[0, 6, 0]]
+matched 1 changed % 5.56641 gains losses total 91 80 3072 first gain/loss [[0, 41, 0]] [[1, 21, 0]]
+unrelated neutral True
+[[48.47005 52.50651 50.87891]
+ [49.2513  49.47917 48.5026 ]
+ [51.92057 48.89323 49.34896]]
+D and 95% pp [-2.11589 -5.09907  0.8673 ] positive 13 omit [-2.67137 -1.5457 ]
+matched -1 changed % 20.86589 gains losses total 336 305 3072 first gain/loss [[0, 2, 1]] [[0, 8, 0]]
+matched 1 changed % 21.58203 gains losses total 345 318 3072 first gain/loss [[0, 0, 1]] [[0, 8, 1]]
+D listed minus noise pp [62.02799 57.47098 66.58501]
+D listed minus unrelated pp [63.11849 58.83659 67.40039]
+alignment, opposite corners yes yes
+I fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[51.13932 50.35807 51.07422]
+ [51.98568 50.19531 49.2513 ]
+ [51.95312 49.28385 50.68359]]
+D and 95% pp [-0.83008 -3.46024  1.80008] positive 14 omit [-1.41129 -0.38642]
+matched -1 changed % 24.12109 gains losses total 356 385 3072 first gain/loss [[0, 6, 0]] [[0, 1, 0]]
+matched 1 changed % 23.63281 gains losses total 356 370 3072 first gain/loss [[0, 2, 1]] [[0, 0, 1]]
+listed neutral False
+[[94.07552 41.27604 42.44792]
+ [40.95052 94.01042 35.38411]
+ [40.39714 34.73307 92.9362 ]]
+D and 95% pp [53.40169 49.87637 56.92702] positive 32 omit [52.90659 54.21707]
+matched -1 changed % 4.03646 gains losses total 61 63 3072 first gain/loss [[1, 4, 1]] [[0, 6, 1]]
+matched 1 changed % 4.78516 gains losses total 56 91 3072 first gain/loss [[0, 31, 1]] [[0, 5, 1]]
+unrelated neutral True
+[[49.60938 51.69271 51.17188]
+ [50.45573 49.41406 49.80469]
+ [51.46484 49.64193 49.80469]]
+D and 95% pp [-1.35091 -3.90917  1.20734] positive 14 omit [-1.91532 -0.94086]
+matched -1 changed % 28.32031 gains losses total 432 438 3072 first gain/loss [[0, 5, 0]] [[0, 3, 1]]
+matched 1 changed % 26.69271 gains losses total 413 407 3072 first gain/loss [[0, 1, 1]] [[0, 5, 1]]
+D listed minus noise pp [54.23177 49.7461  58.71744]
+D listed minus unrelated pp [54.7526  50.15325 59.35196]
+alignment, opposite corners yes yes
+D listed D2 minus I pp [ 7.60091  4.9977  10.20412]
+lower both schedules, peak and energy 0.40824829 0.16666667
+Hz 10 shape (32, 3, 2, 3, 3, 48, 2, 2) ties 0
+D2 fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[49.47917 51.75781 50.94401]
+ [49.21875 48.86068 48.73047]
+ [51.79036 49.05599 50.16276]]
+D and 95% pp [-1.02539 -4.3359   2.28512] positive 12 omit [-1.5457  -0.35282]
+matched -1 changed % 20.34505 gains losses total 303 322 3072 first gain/loss [[0, 2, 1]] [[0, 1, 1]]
+matched 1 changed % 21.58203 gains losses total 342 321 3072 first gain/loss [[0, 0, 1]] [[0, 1, 1]]
+listed neutral False
+[[87.92318 35.25391 35.44922]
+ [36.10026 87.23958 38.41146]
+ [33.39844 37.63021 88.15104]]
+D and 95% pp [53.17383 50.17337 56.17428] positive 32 omit [52.72177 53.84745]
+matched -1 changed % 6.02214 gains losses total 82 103 3072 first gain/loss [[0, 38, 0]] [[0, 6, 0]]
+matched 1 changed % 7.12891 gains losses total 113 106 3072 first gain/loss [[0, 41, 0]] [[0, 13, 1]]
+unrelated neutral True
+[[48.69792 52.3112  50.97656]
+ [49.38151 49.44661 48.53516]
+ [51.69271 48.79557 49.73958]]
+D and 95% pp [-1.83919 -4.87418  1.1958 ] positive 14 omit [-2.36895 -1.27688]
+matched -1 changed % 20.41016 gains losses total 325 302 3072 first gain/loss [[0, 2, 1]] [[0, 1, 1]]
+matched 1 changed % 21.48438 gains losses total 346 314 3072 first gain/loss [[0, 0, 1]] [[0, 1, 1]]
+D listed minus noise pp [54.19922 49.61121 58.78723]
+D listed minus unrelated pp [55.01302 50.67377 59.35227]
+alignment, opposite corners yes yes
+I fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[51.13932 50.35807 51.07422]
+ [51.98568 50.19531 49.2513 ]
+ [51.95312 49.28385 50.68359]]
+D and 95% pp [-0.83008 -3.46024  1.80008] positive 14 omit [-1.41129 -0.38642]
+matched -1 changed % 24.12109 gains losses total 356 385 3072 first gain/loss [[0, 6, 0]] [[0, 1, 0]]
+matched 1 changed % 23.63281 gains losses total 356 370 3072 first gain/loss [[0, 2, 1]] [[0, 0, 1]]
+listed neutral False
+[[89.0625  42.80599 44.30339]
+ [42.38281 89.42057 37.82552]
+ [42.1875  37.59766 88.34635]]
+D and 95% pp [46.77734 43.25026 50.30443] positive 32 omit [46.35417 47.68145]
+matched -1 changed % 6.67318 gains losses total 108 97 3072 first gain/loss [[0, 43, 0]] [[0, 7, 0]]
+matched 1 changed % 7.7474 gains losses total 108 130 3072 first gain/loss [[0, 6, 0]] [[0, 5, 1]]
+unrelated neutral True
+[[49.9349  51.5625  51.52995]
+ [50.52083 49.21875 49.70703]
+ [51.82292 50.13021 49.57682]]
+D and 95% pp [-1.23698 -3.9818   1.50784] positive 14 omit [-1.96573 -0.85685]
+matched -1 changed % 27.47396 gains losses total 411 433 3072 first gain/loss [[0, 5, 0]] [[0, 3, 1]]
+matched 1 changed % 25.42318 gains losses total 385 396 3072 first gain/loss [[0, 1, 1]] [[0, 5, 1]]
+D listed minus noise pp [47.60742 43.14231 52.07253]
+D listed minus unrelated pp [48.01432 43.4503  52.57835]
+alignment, opposite corners yes yes
+D listed D2 minus I pp [6.39648 3.81857 8.97439]
+paired 10 D2 mean and 95% interval
+D nearest minus split pp [15.15299 13.51432 16.79167]
+D lower minus split pp [7.32422 6.15208 8.49636]
+D lower minus nearest pp [-7.82878 -8.69586 -6.96169]
+nearest minus split at 0 0 pp [5.63151 4.59152 6.67151]
+nearest minus split at -1 1 pp [4.45964 2.77674 6.14254]
+nearest minus split at 1 -1 pp [5.24089 3.82122 6.66055]
+center changed, gains, losses, total 185 179 6 3072 first gain/loss [[0, 7, 0]] [[6, 39, 1]]
+paired 10 I mean and 95% interval
+D nearest minus split pp [13.50911 11.82082 15.19741]
+D lower minus split pp [6.88477 5.47008 8.29945]
+D lower minus nearest pp [-6.62435 -7.71537 -5.53333]
+nearest minus split at 0 0 pp [4.55729 3.71077 5.40382]
+nearest minus split at -1 1 pp [1.6276  0.31292 2.94228]
+nearest minus split at 1 -1 pp [2.08333 1.20905 2.95762]
+center changed, gains, losses, total 142 141 1 3072 first gain/loss [[0, 6, 1]] [[20, 5, 0]]
+Hz 12.5 mean split peak and energy, listed then unrelated
+[[0.37515197 0.16673486]
+ [0.37515504 0.16675467]]
+nearest both schedules, peak and energy 0.5 0.25
+Hz 12.5 shape (32, 3, 2, 3, 3, 48, 2, 2) ties 0
+D2 fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[49.12109 50.13021 48.30729]
+ [48.3724  49.1862  50.58594]
+ [47.6888  50.68359 50.26042]]
+D and 95% pp [ 1.09049 -1.39171  3.5727 ] positive 17 omit [0.65524 1.6129 ]
+matched -1 changed % 22.46094 gains losses total 346 344 3072 first gain/loss [[0, 4, 1]] [[0, 6, 0]]
+matched 1 changed % 20.67057 gains losses total 335 300 3072 first gain/loss [[0, 1, 1]] [[0, 0, 0]]
+listed neutral False
+[[92.08984 37.53255 30.76172]
+ [30.76172 92.54557 37.95573]
+ [37.10938 37.46745 93.32682]]
+D and 95% pp [58.1543  56.17182 60.13677] positive 32 omit [57.8125  58.46774]
+matched -1 changed % 4.23177 gains losses total 72 58 3072 first gain/loss [[1, 0, 1]] [[0, 2, 1]]
+matched 1 changed % 4.88281 gains losses total 94 56 3072 first gain/loss [[0, 9, 1]] [[0, 2, 1]]
+unrelated neutral True
+[[49.44661 49.08854 47.23307]
+ [48.60026 49.2513  50.58594]
+ [47.39583 50.71615 49.96745]]
+D and 95% pp [ 1.44857 -1.33083  4.22797] positive 17 omit [0.97446 1.93212]
+matched -1 changed % 21.22396 gains losses total 323 329 3072 first gain/loss [[0, 8, 0]] [[0, 1, 1]]
+matched 1 changed % 19.85677 gains losses total 313 297 3072 first gain/loss [[0, 3, 0]] [[0, 0, 1]]
+D listed minus noise pp [57.0638  54.32181 59.80579]
+D listed minus unrelated pp [56.70573 53.69075 59.7207 ]
+alignment, opposite corners yes yes
+I fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[49.2513  49.9349  49.51172]
+ [49.47917 48.01432 52.14844]
+ [47.6888  50.78125 49.64193]]
+D and 95% pp [ 0.66732 -1.13459  2.46922] positive 17 omit [0.40323 0.99126]
+matched -1 changed % 24.86979 gains losses total 363 401 3072 first gain/loss [[0, 12, 0]] [[0, 2, 0]]
+matched 1 changed % 24.41406 gains losses total 381 369 3072 first gain/loss [[0, 6, 0]] [[0, 2, 0]]
+listed neutral False
+[[93.6849  49.28385 45.21484]
+ [44.53125 93.48958 37.95573]
+ [48.76302 39.51823 93.97786]]
+D and 95% pp [47.03776 44.52455 49.55097] positive 32 omit [46.57258 47.47984]
+matched -1 changed % 4.6875 gains losses total 69 75 3072 first gain/loss [[0, 12, 0]] [[0, 18, 1]]
+matched 1 changed % 4.58984 gains losses total 75 66 3072 first gain/loss [[0, 2, 1]] [[0, 18, 1]]
+unrelated neutral True
+[[49.77214 48.56771 49.96745]
+ [49.60937 48.63281 52.99479]
+ [47.10286 50.42318 49.83724]]
+D and 95% pp [ 1.41602 -0.62728  3.45931] positive 21 omit [0.99126 1.83132]
+matched -1 changed % 24.12109 gains losses total 353 388 3072 first gain/loss [[0, 0, 0]] [[0, 3, 1]]
+matched 1 changed % 25.52083 gains losses total 393 391 3072 first gain/loss [[0, 1, 1]] [[0, 3, 0]]
+D listed minus noise pp [46.37044 43.42233 49.31855]
+D listed minus unrelated pp [45.62174 42.69246 48.55103]
+alignment, opposite corners yes yes
+D listed D2 minus I pp [11.11654  8.93258 13.30049]
+lower both schedules, peak and energy 0.40824829 0.16666667
+Hz 12.5 shape (32, 3, 2, 3, 3, 48, 2, 2) ties 0
+D2 fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[49.12109 50.13021 48.30729]
+ [48.3724  49.1862  50.58594]
+ [47.6888  50.68359 50.26042]]
+D and 95% pp [ 1.09049 -1.39171  3.5727 ] positive 17 omit [0.65524 1.6129 ]
+matched -1 changed % 22.46094 gains losses total 346 344 3072 first gain/loss [[0, 4, 1]] [[0, 6, 0]]
+matched 1 changed % 20.67057 gains losses total 335 300 3072 first gain/loss [[0, 1, 1]] [[0, 0, 0]]
+listed neutral False
+[[87.07682 40.78776 34.01693]
+ [33.88672 87.23958 40.72266]
+ [39.74609 39.71354 87.53255]]
+D and 95% pp [50.26042 48.00151 52.51933] positive 32 omit [49.84879 50.67204]
+matched -1 changed % 6.60807 gains losses total 104 99 3072 first gain/loss [[1, 22, 0]] [[0, 3, 0]]
+matched 1 changed % 6.38021 gains losses total 105 91 3072 first gain/loss [[0, 9, 1]] [[0, 3, 0]]
+unrelated neutral True
+[[49.34896 49.51172 47.6237 ]
+ [48.79557 49.38151 50.61849]
+ [47.39583 50.48828 50.13021]]
+D and 95% pp [ 1.25326 -1.40487  3.91138] positive 16 omit [0.73925 1.71371]
+matched -1 changed % 21.64714 gains losses total 333 332 3072 first gain/loss [[0, 8, 0]] [[0, 1, 1]]
+matched 1 changed % 19.98698 gains losses total 319 295 3072 first gain/loss [[0, 2, 1]] [[0, 0, 1]]
+D listed minus noise pp [49.16992 46.47989 51.85995]
+D listed minus unrelated pp [49.00716 46.11913 51.89519]
+alignment, opposite corners yes yes
+I fit rows, test columns 0 -1 +1, percent
+noise neutral True
+[[49.2513  49.9349  49.51172]
+ [49.47917 48.01432 52.14844]
+ [47.6888  50.78125 49.64193]]
+D and 95% pp [ 0.66732 -1.13459  2.46922] positive 17 omit [0.40323 0.99126]
+matched -1 changed % 24.86979 gains losses total 363 401 3072 first gain/loss [[0, 12, 0]] [[0, 2, 0]]
+matched 1 changed % 24.41406 gains losses total 381 369 3072 first gain/loss [[0, 6, 0]] [[0, 2, 0]]
+listed neutral False
+[[88.89974 49.54427 45.83333]
+ [44.95443 89.55078 41.04818]
+ [49.2513  41.56901 89.45312]]
+D and 95% pp [41.79688 39.12375 44.47   ] positive 32 omit [41.28024 42.27151]
+matched -1 changed % 6.70573 gains losses total 113 93 3072 first gain/loss [[0, 3, 0]] [[0, 1, 1]]
+matched 1 changed % 7.19401 gains losses total 119 102 3072 first gain/loss [[0, 8, 1]] [[0, 28, 1]]
+unrelated neutral True
+[[49.2513  48.63281 49.57682]
+ [49.77214 48.04687 53.97135]
+ [47.29818 51.30208 49.9349 ]]
+D and 95% pp [ 0.71615 -1.60718  3.03947] positive 18 omit [0.20161 1.27688]
+matched -1 changed % 24.31641 gains losses total 355 392 3072 first gain/loss [[0, 0, 0]] [[0, 6, 1]]
+matched 1 changed % 25.87891 gains losses total 408 387 3072 first gain/loss [[0, 1, 1]] [[0, 9, 0]]
+D listed minus noise pp [41.12956 38.13931 44.11981]
+D listed minus unrelated pp [41.08073 37.91701 44.24445]
+alignment, opposite corners yes yes
+D listed D2 minus I pp [ 8.46354  5.85547 11.07162]
+paired 12.5 D2 mean and 95% interval
+D nearest minus split pp [16.17839 14.76998 17.58679]
+D lower minus split pp [8.28451 7.06348 9.50553]
+D lower minus nearest pp [-7.89388 -8.99308 -6.79468]
+nearest minus split at 0 0 pp [5.37109 4.37011 6.37208]
+nearest minus split at -1 1 pp [5.5013  3.56449 7.43811]
+nearest minus split at 1 -1 pp [6.73828 4.56722 8.90935]
+center changed, gains, losses, total 173 169 4 3072 first gain/loss [[0, 2, 1]] [[2, 45, 0]]
+paired 12.5 I mean and 95% interval
+D nearest minus split pp [12.76042 11.61075 13.91009]
+D lower minus split pp [7.51953 6.42778 8.61128]
+D lower minus nearest pp [-5.24089 -6.44179 -4.03998]
+nearest minus split at 0 0 pp [3.74349 3.04994 4.43704]
+nearest minus split at -1 1 pp [1.66016 0.51203 2.80828]
+nearest minus split at 1 -1 pp [2.47396 1.22017 3.72774]
+center changed, gains, losses, total 115 115 0 3072 first gain/loss [[0, 3, 0]] []

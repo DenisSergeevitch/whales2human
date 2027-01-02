@@ -1,0 +1,7 @@
+# Denominators and controls before scoring
+
+> Historical scoring note. The public replay covers the MBARC transfer. The marked-chain mask and excision concerned a separate development archive.
+
+Always evaluate one archive at a time. Check this in the reader, count **all** blocks or files with and without forecasts, report rates by case, by file (local) or ocean-week (MBARC), and by deployment. Give no fake accuracy for a silent or ineligible block. Show also timing windows with the complete peak detector support strictly after issuance. That means even the earliest control has 4 ms flank plus 1.15 ms filter support after p4+3 ms. In samples the earliest nominal edge must be ≥600+800+230 ticks after P4. The earlier 15 ms screen already implies this. Do not compare the two centres after changing the support.
+
+The 510 ms skip prevents new grouping during the outcome window. As the static review notes, **later background medians may include earlier outcomes**. Also the original marked signals enter the active detector state even for a disjoint test window. These are reasons to avoid treating nearby events as independent. Test localization separately after physically excising all known chains expanded by one second, starting fresh on each side. That will be a stress test, never a substitute for the original comparison. Decoy templates from a different file need not be from a different individual. Rotate within archive, exposure (overlapping, disjoint), ocean and delay band. Also give the support and count of available distinct files.

@@ -1,0 +1,229 @@
+Offset change 0 isolated False
+  B=119b t=10260 A60=90.85 priorMax=-4.45 steps 17.57 30.66 18.66 first cycle earlier cycle False short 0 sustained False
+  B=119b t=24180 A60=108.47 priorMax=-4.71 steps -65.79 -63.77 9.75 gap earlier cycle True short 0 sustained False
+  B=119a t=6690 A60=52.60 priorMax=1.07 steps 72.93 86.05 92.73 copy earlier cycle False short 1 sustained True
+119 replay 310 3 39 1 {'history': 138, 'motion': 1454, 'marks': 316}
+  gap covered/short/sustained 3 1 1 lost 0 {'first cycle': 1, 'gap': 1, 'copy': 1}
+  other covered/short/sustained 290 38 16 lost 17 {'copy': 12, 'wear/history': 12, 'start?': 22, 'prior': 42, 'control': 219}
+  B=061c t=11760 A60=23.94 priorMax=-2.22 steps -38.86 -57.42 -101.14 gap earlier cycle True short 0 sustained False
+061 replay 384 1 57 0 {'history': 256, 'motion': 1056, 'marks': 80}
+  gap covered/short/sustained 1 0 0 lost 0 {'gap': 1}
+  other covered/short/sustained 383 57 20 lost 0 {'copy': 26, 'control': 286, 'prior': 71}
+  B=078b t=11790 A60=73.47 priorMax=-0.55 steps -25.38 18.29 13.75 first cycle earlier cycle False short 0 sustained False
+  B=078b t=12870 A60=-87.38 priorMax=-0.76 steps 35.30 5.31 -9.54 repeat earlier cycle False short 1 sustained False
+  B=078b t=18690 A60=97.48 priorMax=1.15 steps -28.71 21.07 3.30 gap earlier cycle True short 0 sustained False
+  B=078a t=13530 A60=63.72 priorMax=-2.20 steps 11.52 14.73 2.69 copy earlier cycle True short 0 sustained False
+078 replay 149 4 23 1 {'history': 106, 'motion': 1020, 'marks': 55}
+  gap covered/short/sustained 4 1 0 lost 0 {'first cycle': 1, 'repeat': 1, 'gap': 1, 'copy': 1}
+  other covered/short/sustained 145 22 4 lost 0 {'control': 119, 'prior': 26}
+  B=090b t=30060 A60=-70.08 priorMax=-11.23 steps -60.41 -55.99 -31.52 copy earlier cycle True short 0 sustained False
+  B=090a t=30120 A60=-60.41 priorMax=-8.83 steps -51.77 -30.28 -15.95 gap earlier cycle True short 0 sustained False
+090 replay 444 2 80 0 {'history': 98, 'motion': 1614, 'marks': 94}
+  gap covered/short/sustained 2 0 0 lost 0 {'copy': 1, 'gap': 1}
+  other covered/short/sustained 442 80 31 lost 0 {'control': 335, 'prior': 81, 'copy': 26}
+119b 24180 A rising True age/left (s) 480 2940 hit False
+    both 090a@26070:7.60/0 078b@18030:8.51/0 061b@8340:9.41/0 078b@14640:10.60/0 078a@12960:10.70/0
+    B 090a@30210:0.59/0 078b@14790:1.70/0 090a@10200:1.85/0 090a@25860:2.37/0 061b@8430:2.55/0
+    past 119b@20250:2.21/0 119b@9120:3.75/0
+061c 11760 A rising True age/left (s) 630 2070 hit False
+    both 078b@18360:0.44/0 078a@13230:0.82/0 090b@30660:1.80/0 090a@22110:1.94/0 119a@22560:2.25/0
+    B 078b@18330:0.25/0 078a@13380:0.58/0 119a@28770:0.65/1 090a@22110:0.95/0 090b@6360:1.06/0
+    past 061c@4830:2.46/0 061c@8670:3.43/0
+078b 18690 A rising True age/left (s) 1110 1785 hit False
+    both 061c@8700:2.54/0 061b@12300:3.60/0 119a@22620:4.07/0 061b@23130:4.56/0 090a@22110:5.38/0
+    B 061b@12240:0.18/0 061c@8670:0.40/0 119a@29070:0.55/0 061b@19830:0.83/0 061c@19920:0.98/0
+    past 078b@11760:3.01/0 078b@15060:4.82/0
+090a 30120 A rising False age/left (s) 300 2880 hit False
+    both 061b@19080:2.66/0 061b@11520:2.96/0 061b@4710:3.51/0 061c@19080:3.82/0 061c@11520:4.41/0
+    B 119b@20130:0.63/0 119b@24000:0.68/0 078b@14640:1.40/0 061b@8310:1.56/0 119a@28380:1.96/0
+    past 090a@21780:1.51/0 090a@6150:2.11/0 090a@10200:2.87/0 090a@25830:5.75/0 090a@2790:20.93/0
+common N 4 observed, both, B, prior dives
+   119 [0. 0. 0. 0.]
+   061 [0.  0.  0.2 0. ]
+   078 [0. 0. 0. 0.]
+   090 [0. 0. 0. 0.]
+  equal dates [0.   0.   0.05 0.  ]
+  omit 119 [0.         0.         0.06666667 0.        ]
+  omit 061 [0. 0. 0. 0.]
+  omit 078 [0.         0.         0.06666667 0.        ]
+  omit 090 [0.         0.         0.06666667 0.        ]
+A not rising N 1 observed, both, B, prior dives
+   090 [0. 0. 0. 0.]
+  equal dates [0. 0. 0. 0.]
+Offset change -3 isolated False
+  B=119b t=10260 A60=90.85 priorMax=-3.71 steps 20.57 30.06 18.76 first cycle earlier cycle False short 1 sustained False
+  B=119b t=24180 A60=108.47 priorMax=-4.84 steps -67.32 -61.03 12.79 gap earlier cycle True short 0 sustained False
+  B=119a t=6690 A60=54.16 priorMax=1.07 steps 72.93 86.05 92.73 first cycle earlier cycle False short 1 sustained True
+119 replay 305 3 38 2 {'history': 138, 'motion': 1458, 'marks': 317}
+  gap covered/short/sustained 3 2 1 lost 0 {'first cycle': 2, 'gap': 1}
+  other covered/short/sustained 285 36 13 lost 17 {'control': 223, 'wear/history': 12, 'start?': 23, 'prior': 43, 'sparse': 1}
+  B=061c t=11760 A60=23.94 priorMax=-2.05 steps -41.34 -58.69 -99.93 gap earlier cycle True short 0 sustained False
+  B=061b t=22470 A60=-61.28 priorMax=-10.08 steps -59.03 -58.59 -44.09 copy earlier cycle True short 0 sustained False
+061 replay 383 2 60 0 {'history': 256, 'motion': 1057, 'marks': 80}
+  gap covered/short/sustained 2 0 0 lost 0 {'gap': 1, 'copy': 1}
+  other covered/short/sustained 381 60 22 lost 0 {'copy': 14, 'control': 295, 'prior': 72}
+  B=078b t=11790 A60=73.47 priorMax=-0.13 steps -23.08 15.14 16.59 first cycle earlier cycle False short 0 sustained False
+  B=078b t=12870 A60=-87.38 priorMax=-4.88 steps 41.27 0.92 -10.86 repeat earlier cycle False short 1 sustained False
+  B=078b t=18690 A60=97.48 priorMax=0.79 steps -26.20 21.71 2.17 gap earlier cycle True short 0 sustained False
+  B=078a t=13530 A60=66.46 priorMax=-2.20 steps 11.52 14.73 2.69 gap earlier cycle True short 0 sustained False
+078 replay 149 4 23 1 {'history': 106, 'motion': 1022, 'marks': 53}
+  gap covered/short/sustained 4 1 0 lost 0 {'first cycle': 1, 'repeat': 1, 'gap': 2}
+  other covered/short/sustained 145 22 5 lost 0 {'control': 117, 'prior': 28}
+  B=090b t=30060 A60=-70.08 priorMax=-10.81 steps -60.35 -54.75 -30.29 copy earlier cycle True short 0 sustained False
+  B=090a t=8220 A60=60.42 priorMax=-5.83 steps -29.17 24.99 55.06 gap earlier cycle True short 0 sustained False
+  B=090a t=30120 A60=-60.35 priorMax=-8.83 steps -51.77 -30.28 -15.95 gap earlier cycle True short 0 sustained False
+090 replay 439 3 80 0 {'history': 98, 'motion': 1619, 'marks': 94}
+  gap covered/short/sustained 3 0 0 lost 0 {'copy': 1, 'gap': 2}
+  other covered/short/sustained 436 80 34 lost 0 {'prior': 76, 'control': 346, 'copy': 14}
+119b 24180 A rising True age/left (s) 480 2940 hit False
+    both 090a@26070:7.48/0 078b@18030:8.58/0 061b@8340:9.36/0 078b@14640:10.34/0 078a@12960:10.90/0
+    B 090a@30210:0.61/0 090a@10200:1.84/0 078b@14790:1.91/0 090a@25860:2.40/0 061b@8430:2.57/0
+    past 119b@20250:2.33/0 119b@9120:3.88/0
+061c 11760 A rising True age/left (s) 630 2070 hit False
+    both 078b@18360:0.54/0 078a@13230:0.88/0 090b@30660:1.80/0 090a@22110:2.01/0 119a@22560:2.41/0
+    B 078b@18330:0.29/0 078a@13380:0.65/0 119a@28770:0.66/1 090a@22110:0.90/0 090b@6360:0.97/0
+    past 061c@4830:2.43/0 061c@8670:3.77/0
+078b 18690 A rising True age/left (s) 1110 1800 hit False
+    both 061c@8700:2.87/0 061b@12300:3.46/0 119a@22620:3.87/0 061b@23130:4.63/0 090a@22110:5.10/0
+    B 061b@12240:0.15/0 119a@29070:0.50/0 061b@19830:0.74/0 061c@8520:0.86/0 061c@19890:1.04/0
+    past 078b@11760:2.97/0 078b@15060:4.56/0
+078a 13530 A rising True age/left (s) 870 1800 hit False
+    both 090a@22110:1.48/0 061b@23130:1.71/0 119a@22620:1.97/0 061c@8700:2.06/0 061b@12300:2.49/0
+    B 119a@29070:0.11/0 061b@12090:0.58/0 090b@30660:0.73/0 061c@8520:0.73/0 090b@6780:0.76/0
+    past 078a@11670:23.73/1
+090a 8220 A rising True age/left (s) 2430 180 hit False
+    both 061b@13380:5.77/0 061b@6420:6.38/0 078a@15000:8.48/1 061c@13530:9.85/1 061b@24090:9.87/0
+    B 061b@6600:2.17/1 119a@20460:3.08/0 061b@13440:3.23/1 078a@18300:3.39/0 119a@23940:3.70/1
+    past 090a@3720:10.17/1
+090a 30120 A rising False age/left (s) 300 2880 hit False
+    both 061b@22410:2.09/0 061c@22410:2.62/0 061b@19080:2.67/0 061b@11520:2.96/0 061b@4710:3.51/0
+    B 119b@20130:0.64/0 119b@24030:0.68/0 078b@14640:1.47/0 061b@8310:1.56/0 078b@17910:1.85/0
+    past 090a@6120:0.84/0 090a@21780:1.48/0 090a@10200:2.77/0 090a@25830:5.51/0 090a@2640:12.46/0
+common N 6 observed, both, B, prior dives
+   119 [0. 0. 0. 0.]
+   061 [0.  0.  0.2 0. ]
+   078 [0.  0.  0.  0.5]
+   090 [0.  0.2 0.3 0.5]
+  equal dates [0.    0.05  0.125 0.25 ]
+  omit 119 [0.         0.06666667 0.16666667 0.33333333]
+  omit 061 [0.         0.06666667 0.1        0.33333333]
+  omit 078 [0.         0.06666667 0.16666667 0.16666667]
+  omit 090 [0.         0.         0.06666667 0.16666667]
+A not rising N 1 observed, both, B, prior dives
+   090 [0. 0. 0. 0.]
+  equal dates [0. 0. 0. 0.]
+Offset change 3 isolated False
+  B=119b t=10260 A60=90.85 priorMax=-3.44 steps 14.63 31.46 17.99 first cycle earlier cycle False short 0 sustained False
+  B=119b t=24180 A60=108.47 priorMax=-4.64 steps -64.51 -65.80 6.09 gap earlier cycle True short 0 sustained False
+  B=119a t=6690 A60=51.28 priorMax=1.07 steps 72.93 86.05 92.73 first cycle earlier cycle False short 1 sustained True
+119 replay 310 3 37 1 {'history': 138, 'motion': 1447, 'marks': 323}
+  gap covered/short/sustained 3 1 1 lost 0 {'first cycle': 2, 'gap': 1}
+  other covered/short/sustained 291 36 14 lost 16 {'copy': 10, 'wear/history': 12, 'start?': 22, 'prior': 43, 'control': 220}
+  B=061c t=11760 A60=23.94 priorMax=-1.82 steps -36.58 -55.92 -102.47 gap earlier cycle True short 0 sustained False
+  B=061b t=22500 A60=-55.42 priorMax=-9.98 steps -57.17 -55.60 -33.06 copy earlier cycle True short 0 sustained False
+061 replay 380 2 55 0 {'history': 256, 'motion': 1062, 'marks': 78}
+  gap covered/short/sustained 2 0 0 lost 0 {'gap': 1, 'copy': 1}
+  other covered/short/sustained 378 55 18 lost 0 {'control': 305, 'prior': 61, 'copy': 12}
+  B=078b t=11790 A60=73.47 priorMax=-0.75 steps -27.57 20.73 11.12 first cycle earlier cycle False short 0 sustained False
+  B=078b t=12870 A60=-87.38 priorMax=3.11 steps 29.59 9.72 -8.28 repeat earlier cycle False short 1 sustained False
+  B=078b t=18690 A60=97.48 priorMax=0.50 steps -30.36 20.41 4.25 gap earlier cycle True short 0 sustained False
+  B=078a t=13530 A60=60.88 priorMax=-2.20 steps 11.52 14.73 2.69 gap earlier cycle True short 0 sustained False
+  B=078a t=16800 A60=71.43 priorMax=6.31 steps -35.54 35.66 31.40 prior earlier cycle True short 0 sustained False
+078 replay 150 5 23 1 {'history': 106, 'motion': 1020, 'marks': 54}
+  gap covered/short/sustained 5 1 0 lost 0 {'first cycle': 1, 'repeat': 1, 'gap': 2, 'prior': 1}
+  other covered/short/sustained 145 22 4 lost 0 {'control': 119, 'prior': 26}
+  B=090b t=30060 A60=-70.08 priorMax=-11.40 steps -60.72 -57.21 -32.52 copy earlier cycle True short 0 sustained False
+  B=090a t=8250 A60=66.67 priorMax=-6.70 steps 5.10 51.64 2.76 gap earlier cycle True short 0 sustained False
+  B=090a t=30120 A60=-60.72 priorMax=-8.83 steps -51.77 -30.28 -15.95 gap earlier cycle True short 0 sustained False
+090 replay 442 3 80 0 {'history': 98, 'motion': 1615, 'marks': 95}
+  gap covered/short/sustained 3 0 0 lost 0 {'copy': 1, 'gap': 2}
+  other covered/short/sustained 439 80 29 lost 0 {'control': 352, 'prior': 75, 'copy': 12}
+119b 24180 A rising True age/left (s) 480 2925 hit False
+    both 090a@26070:7.52/0 078b@18030:8.17/0 061b@8340:9.29/0 078a@12960:10.40/0 090a@10380:10.75/0
+    B 090a@30210:0.52/0 078b@14790:1.65/0 090a@10200:1.74/0 090a@25860:2.21/0 061b@8430:2.40/0
+    past 119b@20250:2.14/0 119b@9120:3.65/0
+061c 11760 A rising True age/left (s) 630 2070 hit False
+    both 078b@18360:0.40/0 078a@13230:0.76/0 090b@30660:1.70/0 090a@22110:1.92/0 119a@22560:2.13/0
+    B 078b@18330:0.28/0 078a@13230:0.53/0 119a@28770:0.67/1 090a@22110:1.02/0 090b@6360:1.16/0
+    past 061c@4830:2.53/0 061c@8670:3.46/0
+078b 18690 A rising True age/left (s) 1110 1785 hit False
+    both 061c@8700:2.58/0 061b@12300:3.80/0 119a@22620:4.23/0 061b@23130:4.48/0 090a@22110:5.56/0
+    B 061b@12240:0.24/0 061c@8670:0.40/0 119a@29070:0.59/0 061b@19830:0.89/0 061c@19950:0.97/0
+    past 078b@11760:2.95/0 078b@15060:4.82/0
+078a 13530 A rising True age/left (s) 870 1800 hit False
+    both 090a@22110:1.38/0 061b@23130:1.45/0 061c@8700:1.59/0 090b@30660:2.06/0 119a@22620:2.16/0
+    B 119a@29070:0.11/0 061b@12090:0.58/0 061c@8520:0.62/0 090b@30660:0.75/0 090b@6780:0.77/0
+    past 078a@11670:22.55/1
+090a 8250 A rising True age/left (s) 2460 150 hit False
+    both 061b@13410:7.10/0 061b@6420:8.97/0 078a@15000:11.28/1 061c@13530:12.08/1 119b@30150:12.73/1
+    B 061b@6540:3.41/0 119a@20460:3.97/0 119a@23940:4.79/1 061b@13440:4.84/1 078a@18300:4.84/0
+    past 090a@3720:11.72/1
+090a 30120 A rising False age/left (s) 300 2880 hit False
+    both 061b@4620:1.94/0 061b@19080:2.65/0 061b@11520:2.96/0 061c@19080:3.71/0 061c@11520:4.67/0
+    B 119b@24000:0.61/0 119b@20130:0.64/0 078b@14640:1.41/0 061b@8310:1.56/0 061b@4560:1.67/0
+    past 090a@21660:0.19/0 090a@6150:2.11/0 090a@10200:3.05/0 090a@25830:6.05/0 090a@2790:21.12/0
+common N 6 observed, both, B, prior dives
+   119 [0. 0. 0. 0.]
+   061 [0.  0.  0.2 0. ]
+   078 [0.  0.  0.  0.5]
+   090 [0.  0.3 0.2 0.5]
+  equal dates [0.    0.075 0.1   0.25 ]
+  omit 119 [0.         0.1        0.13333333 0.33333333]
+  omit 061 [0.         0.1        0.06666667 0.33333333]
+  omit 078 [0.         0.1        0.13333333 0.16666667]
+  omit 090 [0.         0.         0.06666667 0.16666667]
+A not rising N 1 observed, both, B, prior dives
+   090 [0. 0. 0. 0.]
+  equal dates [0. 0. 0. 0.]
+Offset change 0 isolated True
+  B=119b t=10260 A60=90.85 priorMax=-4.45 steps 17.57 30.66 18.66 first cycle earlier cycle False short 0 sustained False
+  B=119b t=24180 A60=108.47 priorMax=-4.71 steps -65.79 -63.77 9.75 gap earlier cycle True short 0 sustained False
+  B=119a t=6690 A60=52.60 priorMax=1.07 steps 72.93 86.05 92.73 copy earlier cycle False short 1 sustained True
+119 replay 310 3 39 1 {'history': 138, 'motion': 1454, 'marks': 316}
+  gap covered/short/sustained 3 1 1 lost 0 {'first cycle': 1, 'gap': 1, 'copy': 1}
+  other covered/short/sustained 290 38 16 lost 17 {'copy': 12, 'wear/history': 12, 'start?': 22, 'prior': 42, 'control': 219}
+  B=061c t=11760 A60=23.94 priorMax=-2.22 steps -38.86 -57.42 -101.14 gap earlier cycle True short 0 sustained False
+061 replay 384 1 57 0 {'history': 256, 'motion': 1056, 'marks': 80}
+  gap covered/short/sustained 1 0 0 lost 0 {'gap': 1}
+  other covered/short/sustained 383 57 20 lost 0 {'copy': 26, 'control': 286, 'prior': 71}
+  B=078b t=11790 A60=73.47 priorMax=-0.55 steps -25.38 18.29 13.75 first cycle earlier cycle False short 0 sustained False
+  B=078b t=12870 A60=-87.38 priorMax=-0.76 steps 35.30 5.31 -9.54 repeat earlier cycle False short 1 sustained False
+  B=078b t=18690 A60=97.48 priorMax=1.15 steps -28.71 21.07 3.30 gap earlier cycle True short 0 sustained False
+  B=078a t=13530 A60=63.72 priorMax=-2.20 steps 11.52 14.73 2.69 copy earlier cycle True short 0 sustained False
+078 replay 149 4 23 1 {'history': 106, 'motion': 1020, 'marks': 55}
+  gap covered/short/sustained 4 1 0 lost 0 {'first cycle': 1, 'repeat': 1, 'gap': 1, 'copy': 1}
+  other covered/short/sustained 145 22 4 lost 0 {'control': 119, 'prior': 26}
+  B=090b t=30060 A60=-70.08 priorMax=-11.23 steps -60.41 -55.99 -31.52 copy earlier cycle True short 0 sustained False
+  B=090a t=30120 A60=-60.41 priorMax=-8.83 steps -51.77 -30.28 -15.95 gap earlier cycle True short 0 sustained False
+090 replay 444 2 80 0 {'history': 98, 'motion': 1614, 'marks': 94}
+  gap covered/short/sustained 2 0 0 lost 0 {'copy': 1, 'gap': 1}
+  other covered/short/sustained 442 80 31 lost 0 {'control': 335, 'prior': 81, 'copy': 26}
+119b 24180 A rising True age/left (s) 480 2940 hit False
+    both 090a@26070:7.60/0 078b@18030:8.51/0 061b@8340:9.41/0 078b@14640:10.60/0 078a@12960:10.70/0
+    B 090a@30210:0.59/0 078b@14790:1.70/0 090a@10200:1.85/0 090a@25860:2.37/0 061b@8430:2.55/0
+    past 119b@20250:2.21/0 119b@9120:3.75/0
+061c 11760 A rising True age/left (s) 630 2070 hit False
+    both 078b@18360:0.44/0 078a@13230:0.82/0 090b@30660:1.80/0 090a@22110:1.94/0 119a@22560:2.25/0
+    B 078b@18330:0.25/0 078a@13380:0.58/0 119a@28770:0.65/1 090a@22110:0.95/0 090b@6360:1.06/0
+    past 061c@4830:2.46/0 061c@8670:3.43/0
+078b 18690 A rising True age/left (s) 1110 1785 hit False
+    both 061c@8700:2.54/0 061b@12300:3.60/0 119a@22620:4.07/0 061b@23130:4.56/0 090a@22110:5.38/0
+    B 061b@12240:0.18/0 061c@8670:0.40/0 119a@29070:0.55/0 061b@19830:0.83/0 061c@19920:0.98/0
+    past 078b@11760:3.01/0 078b@15060:4.82/0
+090a 30120 A rising False age/left (s) 300 2880 hit False
+    both 061b@19080:2.66/0 061b@11520:2.96/0 061b@4710:3.51/0 061c@19080:3.82/0 061c@11520:4.41/0
+    B 119b@20130:0.63/0 119b@24000:0.68/0 078b@14640:1.40/0 061b@8310:1.56/0 119a@28380:1.96/0
+    past 090a@21780:1.51/0 090a@6150:2.11/0 090a@10200:2.87/0 090a@25830:5.75/0 090a@2790:20.93/0
+common N 4 observed, both, B, prior dives
+   119 [0. 0. 0. 0.]
+   061 [0.  0.  0.2 0. ]
+   078 [0. 0. 0. 0.]
+   090 [0. 0. 0. 0.]
+  equal dates [0.   0.   0.05 0.  ]
+  omit 119 [0.         0.         0.06666667 0.        ]
+  omit 061 [0. 0. 0. 0.]
+  omit 078 [0.         0.         0.06666667 0.        ]
+  omit 090 [0.         0.         0.06666667 0.        ]
+A not rising N 1 observed, both, B, prior dives
+   090 [0. 0. 0. 0.]
+  equal dates [0. 0. 0. 0.]

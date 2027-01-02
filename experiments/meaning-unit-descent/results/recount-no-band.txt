@@ -1,0 +1,13 @@
+options: vmin 0.5, mindepth 60.0, add114a False; checksums: all match
+wearer rows 1423, shared between two wearers 102
+kept 498 calls below 10 m in families A F J S U
+A: n 222, MH OR 34.31, bootstrap 2.5% 8.21, informative cue 73 other 148 excursions 11
+F: n 45, MH OR 7.22, bootstrap 2.5% 2.52, informative cue 32 other 4 excursions 4
+J: n 101, MH OR 7.59, bootstrap 2.5% 0.67, informative cue 38 other 41 excursions 8
+S: n 90, MH OR 42.50, bootstrap 2.5% 10.08, informative cue 75 other 7 excursions 7
+U: n 40, MH OR 1.56, bootstrap 2.5% 0.59, informative cue 19 other 12 excursions 7
+F: abstains
+J: fail (log OR +2.027, needed +1.768)
+S: abstains
+U: fail (log OR +0.445, needed +1.768)
+verdict: passed 0, failed 2, wrong side 0 -> FAILED

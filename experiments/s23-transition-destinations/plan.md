@@ -1,0 +1,19 @@
+# T-3967 · Do sonar-period state changes reach unusual destinations?
+
+2026-12-29 · @SeiOkami with Codex · Exploratory, reused records.
+
+Once a published state changes, does its destination during active ship sonar differ from ordinary transitions with the same origin and preceding dive motion? An exposure-specific change may favor destinations that were unusual in Baseline. Ordinary dive progression predicts comparable destination surprise. The tag wearer is the possible recipient. The scheduled labels give neither arrival time nor audibility. The retrospective state labels can incorporate later observations. Conditioning on transitions selects on an event that exposure might affect, so the comparison is descriptive.
+
+## Input and eligibility
+
+Use [S23](../../SOURCES.md#s23-norway-sonar-states), Isojunno et al. (2016), [Dryad](https://doi.org/10.5061/dryad.241m4), CC0, SHA-256 `a799d02b8ef790b66005969f33911f926817a714216d50e3bd691a710e8e6797`. Reuse the 12 tags from [#2058](https://github.com/DenisSergeevitch/whales2human/pull/2058): sw05_196a, sw05_199a/b/c, sw08_152a, sw09_141a/142a/153a/160a and sw10_147a/149a/150a. Group by campaign 2005/08/09/10, including the whole 2005 trio together. Exact dates and repeated individuals remain unresolved. Only published summaries and the source digest were checked before freezing.
+
+Trim `tagid,experiment`. Round `sfromtot` to integer seconds within 0.01 s and require a multiple of 60. Reject duplicate tag/minute keys, invalid times or unexpected tags. Use consecutive rows t−4…t+1 with one exact regime label, state codes 1–6 throughout, and finite nonnegative depth at t−4…t. Anchor at the end of t and retain changes from t to t+1. Eligible regimes are Baseline and SON 05, MFAS, LFAS or LFAS-DS. For Baseline the entire window must precede the tag's first active sonar, Control approach, Killer whale sound PB or Noise control PB row. Stratify by state at t, median depth over t−4…t (<100, 100–<500, ≥500 m) and depth change from t−4 to t divided by four (<−10, −10…+10, >+10 m/min).
+
+## Comparison
+
+For each held-out campaign count preceding-rule Baseline destinations in the other campaigns by stratum. For each possible destination distinct from the origin, use probability (its count + 1)/(stratum count + 5); empty strata give 1/5. Surprise is −log₂ probability. On each held-out tag retain strata represented in both regimes. For each active transition subtract the mean surprise of all same-tag Baseline transitions in that stratum. Average residuals over active transitions within each tag, then equally over supported tags within campaign and equally over supported campaigns. Report arm and support counts by campaign, all campaign contrasts, training-empty strata and each leave-one-campaign-out mean. Repeat the entire comparison requiring t+2 contiguous, in the same regime and state as t+1, to screen one-minute labels.
+
+Require at least two supported campaigns in each comparison. The registered pattern needs ≥0.25 bits in the primary comparison, with positive contrast on every supported campaign in both comparisons. Smaller or unstable differences fail this descriptive benchmark. Sparse support is inconclusive. With at most four campaigns even unanimity has one-sided sign probability ≥1/16, so report no population-level significance.
+
+[#3967](https://github.com/DenisSergeevitch/whales2human/pull/3967) examined change probability; here the destination is the outcome. [#4845](https://github.com/DenisSergeevitch/whales2human/pull/4845) leaves pass order and earlier exposure unresolved. Run `python -I experiments/s23-transition-destinations/score.py CSV PRIVATE_JSON` and `python -I experiments/s23-transition-destinations/check.py CSV PRIVATE_JSON`. Both verify the digest. The checker independently rebuilds transition counts and contrasts. Publish only aggregates.

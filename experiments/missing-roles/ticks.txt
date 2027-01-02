@@ -1,0 +1,16 @@
+slope 6 -88/29 binding eligible
+slope 5 -28/29 binding half
+slope 4 -88/29 binding half
+slope 3 0 binding free
+slope 2 -1318/319 binding half
+slope 1 1603/3509 binding zero
+lower 251891/77198
+tick 1 hazard 0 eligible 2/11 accept eligible 0 0 0
+tick 2 hazard 1/2 eligible 85/121 accept eligible 121/170 1 1/2
+tick 3 hazard 75203/308792 eligible 746/1331 accept eligible 75203/173072 75203/154396 75203/308792
+tick 4 hazard 1/2 eligible 42946/77863 accept eligible 77863/85892 1 1/2
+tick 5 hazard 1/2 eligible 644564/856493 accept eligible 856493/1289128 1 1/2
+tick 6 hazard 4679992/9421423 eligible 4679992/9421423 accept eligible 1 9359984/9421423 4679992/9421423
+tick 7 hazard 1/2 eligible 9/11 accept eligible 11/18 1 1/2
+tick 8 hazard 50/121 eligible 50/121 accept eligible 1 100/121 50/121
+joint switch 1/4 mean 251891/77198 rate 77198/251891 tail ratio 71/242

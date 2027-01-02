@@ -1,0 +1,4413 @@
+{
+  "comparisons": {
+    "all": {
+      "drop": {
+        "R": {
+          "affine": [
+            -2,
+            12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -4,
+            14
+          ],
+          "separate": [
+            -22,
+            24
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -6,
+            22
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            26
+          ],
+          "separate": [
+            -46,
+            46
+          ]
+        },
+        "S": {
+          "affine": [
+            -10,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            6
+          ],
+          "separate": [
+            -22,
+            24
+          ]
+        },
+        "change_R": {
+          "affine": [
+            8,
+            30
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            6,
+            30
+          ],
+          "separate": [
+            -24,
+            46
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -6,
+            38
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            38
+          ],
+          "separate": [
+            -70,
+            70
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -18,
+            -10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -20,
+            -8
+          ],
+          "separate": [
+            -30,
+            10
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -16,
+            0
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -20,
+            4
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -10,
+            -2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            0
+          ],
+          "separate": [
+            -30,
+            10
+          ]
+        },
+        "two_tags": 2,
+        "two_tags_pre": -20
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            0,
+            12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -2,
+            14
+          ],
+          "separate": [
+            -20,
+            22
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -2,
+            22
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            26
+          ],
+          "separate": [
+            -42,
+            42
+          ]
+        },
+        "S": {
+          "affine": [
+            -10,
+            2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            4
+          ],
+          "separate": [
+            -20,
+            22
+          ]
+        },
+        "change_R": {
+          "affine": [
+            8,
+            24
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            8,
+            28
+          ],
+          "separate": [
+            -22,
+            44
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -6,
+            26
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            34
+          ],
+          "separate": [
+            -66,
+            66
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -16,
+            -6
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -16,
+            -6
+          ],
+          "separate": [
+            -30,
+            10
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -12,
+            8
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            8
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -14,
+            -4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -14,
+            -4
+          ],
+          "separate": [
+            -30,
+            10
+          ]
+        },
+        "two_tags": 2,
+        "two_tags_pre": -20
+      },
+      "n": 44,
+      "rise": {
+        "R": {
+          "affine": [
+            -16,
+            -12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -24,
+            -10
+          ],
+          "separate": [
+            -34,
+            6
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -20,
+            8
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "S": {
+          "affine": [
+            -16,
+            -12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -18,
+            -4
+          ],
+          "separate": [
+            -34,
+            6
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -26,
+            -16
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -32,
+            -12
+          ],
+          "separate": [
+            -50,
+            20
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -22,
+            -2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -34,
+            6
+          ],
+          "separate": [
+            -70,
+            70
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            2,
+            10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            0,
+            12
+          ],
+          "separate": [
+            -20,
+            22
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            2,
+            18
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -2,
+            22
+          ],
+          "separate": [
+            -42,
+            42
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -8,
+            0
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            2
+          ],
+          "separate": [
+            -20,
+            22
+          ]
+        },
+        "two_tags": -28,
+        "two_tags_pre": 2
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -26,
+            -12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -28,
+            -12
+          ],
+          "separate": [
+            -34,
+            4
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -22,
+            6
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -26,
+            6
+          ],
+          "separate": [
+            -38,
+            38
+          ]
+        },
+        "S": {
+          "affine": [
+            -18,
+            -4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -18,
+            -2
+          ],
+          "separate": [
+            -34,
+            4
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -24,
+            -10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -28,
+            -6
+          ],
+          "separate": [
+            -48,
+            20
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -20,
+            8
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -28,
+            16
+          ],
+          "separate": [
+            -68,
+            68
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -6,
+            -2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            4
+          ],
+          "separate": [
+            -24,
+            22
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -10,
+            -2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -18,
+            10
+          ],
+          "separate": [
+            -46,
+            46
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            0,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            8
+          ],
+          "separate": [
+            -24,
+            22
+          ]
+        },
+        "two_tags": -30,
+        "two_tags_pre": -2
+      }
+    },
+    "all_baseline": {
+      "drop": {
+        "R": {
+          "affine": [
+            1,
+            9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            11
+          ],
+          "separate": [
+            -15,
+            19
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -2,
+            14
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            18
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "S": {
+          "affine": [
+            -5,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -7,
+            7
+          ],
+          "separate": [
+            -15,
+            19
+          ]
+        },
+        "change_R": {
+          "affine": [
+            6,
+            20
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            2,
+            20
+          ],
+          "separate": [
+            -18,
+            34
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -4,
+            24
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            24
+          ],
+          "separate": [
+            -52,
+            52
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -11,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -13,
+            -3
+          ],
+          "separate": [
+            -23,
+            11
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -10,
+            2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -14,
+            6
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -7,
+            -1
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -9,
+            1
+          ],
+          "separate": [
+            -23,
+            11
+          ]
+        },
+        "two_tags": 4,
+        "two_tags_pre": -12
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            3,
+            11
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -1,
+            13
+          ],
+          "separate": [
+            -13,
+            19
+          ]
+        },
+        "R-S": {
+          "affine": [
+            0,
+            16
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -8,
+            20
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "S": {
+          "affine": [
+            -5,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -7,
+            7
+          ],
+          "separate": [
+            -13,
+            19
+          ]
+        },
+        "change_R": {
+          "affine": [
+            12,
+            22
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            8,
+            26
+          ],
+          "separate": [
+            -14,
+            38
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            0,
+            20
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -8,
+            28
+          ],
+          "separate": [
+            -52,
+            52
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -13,
+            -7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -13,
+            -7
+          ],
+          "separate": [
+            -25,
+            7
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -8,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -8,
+            4
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -11,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -11,
+            -5
+          ],
+          "separate": [
+            -25,
+            7
+          ]
+        },
+        "two_tags": 6,
+        "two_tags_pre": -18
+      },
+      "n": 37,
+      "rise": {
+        "R": {
+          "affine": [
+            -15,
+            -9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -19,
+            -7
+          ],
+          "separate": [
+            -27,
+            1
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            8
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            12
+          ],
+          "separate": [
+            -28,
+            28
+          ]
+        },
+        "S": {
+          "affine": [
+            -17,
+            -11
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -19,
+            -7
+          ],
+          "separate": [
+            -27,
+            1
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -16,
+            -12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -22,
+            -10
+          ],
+          "separate": [
+            -36,
+            10
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -6,
+            2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -18,
+            6
+          ],
+          "separate": [
+            -46,
+            46
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            1,
+            5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -1,
+            7
+          ],
+          "separate": [
+            -15,
+            15
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            2,
+            10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -2,
+            14
+          ],
+          "separate": [
+            -30,
+            30
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -5,
+            -1
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -7,
+            1
+          ],
+          "separate": [
+            -15,
+            15
+          ]
+        },
+        "two_tags": -26,
+        "two_tags_pre": 0
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -23,
+            -13
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -25,
+            -11
+          ],
+          "separate": [
+            -29,
+            -1
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -16,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -20,
+            8
+          ],
+          "separate": [
+            -28,
+            28
+          ]
+        },
+        "S": {
+          "affine": [
+            -17,
+            -7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -19,
+            -5
+          ],
+          "separate": [
+            -29,
+            -1
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -20,
+            -12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -24,
+            -6
+          ],
+          "separate": [
+            -40,
+            10
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -10,
+            6
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -18,
+            18
+          ],
+          "separate": [
+            -50,
+            50
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -7,
+            -1
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -9,
+            3
+          ],
+          "separate": [
+            -19,
+            19
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -14,
+            -2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -18,
+            6
+          ],
+          "separate": [
+            -38,
+            38
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            1,
+            7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            9
+          ],
+          "separate": [
+            -19,
+            19
+          ]
+        },
+        "two_tags": -30,
+        "two_tags_pre": 0
+      }
+    },
+    "all_submerged": {
+      "drop": {
+        "R": {
+          "affine": [
+            -1,
+            11
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            15
+          ],
+          "separate": [
+            -19,
+            21
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            20
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -8,
+            28
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "S": {
+          "affine": [
+            -9,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -13,
+            5
+          ],
+          "separate": [
+            -19,
+            21
+          ]
+        },
+        "change_R": {
+          "affine": [
+            6,
+            26
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            4,
+            28
+          ],
+          "separate": [
+            -18,
+            38
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -8,
+            32
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -12,
+            36
+          ],
+          "separate": [
+            -56,
+            56
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -15,
+            -7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -17,
+            -5
+          ],
+          "separate": [
+            -25,
+            7
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -12,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -16,
+            8
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -11,
+            -3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -13,
+            -1
+          ],
+          "separate": [
+            -25,
+            7
+          ]
+        },
+        "two_tags": 2,
+        "two_tags_pre": -18
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            -1,
+            9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            13
+          ],
+          "separate": [
+            -17,
+            19
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            16
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -8,
+            24
+          ],
+          "separate": [
+            -36,
+            36
+          ]
+        },
+        "S": {
+          "affine": [
+            -7,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -11,
+            5
+          ],
+          "separate": [
+            -17,
+            19
+          ]
+        },
+        "change_R": {
+          "affine": [
+            6,
+            20
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            6,
+            24
+          ],
+          "separate": [
+            -16,
+            38
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -10,
+            18
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            26
+          ],
+          "separate": [
+            -54,
+            54
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -15,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -15,
+            -5
+          ],
+          "separate": [
+            -27,
+            7
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -10,
+            10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -10,
+            10
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -15,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -15,
+            -5
+          ],
+          "separate": [
+            -27,
+            7
+          ]
+        },
+        "two_tags": 2,
+        "two_tags_pre": -20
+      },
+      "n": 39,
+      "rise": {
+        "R": {
+          "affine": [
+            -15,
+            -11
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -23,
+            -9
+          ],
+          "separate": [
+            -29,
+            5
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -6,
+            2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -22,
+            6
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "S": {
+          "affine": [
+            -13,
+            -9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -15,
+            -1
+          ],
+          "separate": [
+            -29,
+            5
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -22,
+            -12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -28,
+            -8
+          ],
+          "separate": [
+            -42,
+            18
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -20,
+            0
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -32,
+            8
+          ],
+          "separate": [
+            -60,
+            60
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -1,
+            7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            9
+          ],
+          "separate": [
+            -17,
+            17
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -2,
+            14
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            18
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -7,
+            1
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -9,
+            3
+          ],
+          "separate": [
+            -17,
+            17
+          ]
+        },
+        "two_tags": -24,
+        "two_tags_pre": 0
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -23,
+            -11
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -25,
+            -11
+          ],
+          "separate": [
+            -31,
+            3
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -18,
+            6
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -22,
+            6
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "S": {
+          "affine": [
+            -17,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -17,
+            -3
+          ],
+          "separate": [
+            -31,
+            3
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -20,
+            -8
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -24,
+            -4
+          ],
+          "separate": [
+            -42,
+            16
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -14,
+            10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -22,
+            18
+          ],
+          "separate": [
+            -58,
+            58
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -7,
+            -3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -11,
+            3
+          ],
+          "separate": [
+            -21,
+            19
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -12,
+            -4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -20,
+            8
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            1,
+            5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -5,
+            9
+          ],
+          "separate": [
+            -21,
+            19
+          ]
+        },
+        "two_tags": -28,
+        "two_tags_pre": -2
+      }
+    },
+    "all_thin": {
+      "drop": {
+        "R": {
+          "affine": [
+            1,
+            9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            1,
+            11
+          ],
+          "separate": [
+            -11,
+            19
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -6,
+            10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            14
+          ],
+          "separate": [
+            -30,
+            30
+          ]
+        },
+        "S": {
+          "affine": [
+            -1,
+            7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            7
+          ],
+          "separate": [
+            -11,
+            19
+          ]
+        },
+        "change_R": {
+          "affine": [
+            10,
+            22
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            10,
+            24
+          ],
+          "separate": [
+            -10,
+            34
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -4,
+            20
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -4,
+            24
+          ],
+          "separate": [
+            -44,
+            44
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -15,
+            -9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -15,
+            -7
+          ],
+          "separate": [
+            -21,
+            5
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -14,
+            -2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -14,
+            2
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -7,
+            -1
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -9,
+            -1
+          ],
+          "separate": [
+            -21,
+            5
+          ]
+        },
+        "two_tags": 8,
+        "two_tags_pre": -16
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            1,
+            13
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            1,
+            13
+          ],
+          "separate": [
+            -13,
+            19
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            20
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -4,
+            20
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "S": {
+          "affine": [
+            -7,
+            5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -7,
+            5
+          ],
+          "separate": [
+            -13,
+            19
+          ]
+        },
+        "change_R": {
+          "affine": [
+            8,
+            22
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            8,
+            22
+          ],
+          "separate": [
+            -14,
+            36
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -6,
+            22
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            22
+          ],
+          "separate": [
+            -50,
+            50
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -11,
+            -7
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -11,
+            -5
+          ],
+          "separate": [
+            -21,
+            5
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            2
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -6,
+            6
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -9,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -11,
+            -5
+          ],
+          "separate": [
+            -21,
+            5
+          ]
+        },
+        "two_tags": 6,
+        "two_tags_pre": -16
+      },
+      "n": 29,
+      "rise": {
+        "R": {
+          "affine": [
+            -13,
+            -5
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -15,
+            -5
+          ],
+          "separate": [
+            -23,
+            7
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            6
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -14,
+            6
+          ],
+          "separate": [
+            -30,
+            30
+          ]
+        },
+        "S": {
+          "affine": [
+            -11,
+            -3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -11,
+            -1
+          ],
+          "separate": [
+            -23,
+            7
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -20,
+            -8
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -24,
+            -8
+          ],
+          "separate": [
+            -38,
+            16
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -18,
+            6
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -26,
+            6
+          ],
+          "separate": [
+            -54,
+            54
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            3,
+            9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            1,
+            11
+          ],
+          "separate": [
+            -13,
+            19
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            0,
+            12
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -4,
+            16
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -3,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -5,
+            5
+          ],
+          "separate": [
+            -13,
+            19
+          ]
+        },
+        "two_tags": -16,
+        "two_tags_pre": 6
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -21,
+            -9
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -21,
+            -9
+          ],
+          "separate": [
+            -25,
+            3
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -20,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -20,
+            4
+          ],
+          "separate": [
+            -28,
+            28
+          ]
+        },
+        "S": {
+          "affine": [
+            -13,
+            -1
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -13,
+            -1
+          ],
+          "separate": [
+            -25,
+            3
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -24,
+            -10
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -24,
+            -8
+          ],
+          "separate": [
+            -40,
+            16
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -24,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -24,
+            8
+          ],
+          "separate": [
+            -56,
+            56
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -1,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -3,
+            3
+          ],
+          "separate": [
+            -15,
+            17
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -4,
+            4
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -8,
+            4
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -1,
+            3
+          ],
+          "as_named_and_swapped": null,
+          "full": [
+            -1,
+            5
+          ],
+          "separate": [
+            -15,
+            17
+          ]
+        },
+        "two_tags": -22,
+        "two_tags_pre": 2
+      }
+    },
+    "initial": {
+      "drop": {
+        "R": {
+          "affine": [
+            4,
+            14
+          ],
+          "as_named_and_swapped": [
+            14,
+            -2
+          ],
+          "full": [
+            2,
+            16
+          ],
+          "separate": [
+            -10,
+            22
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            -16
+          ],
+          "full": [
+            -8,
+            20
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "S": {
+          "affine": [
+            -2,
+            8
+          ],
+          "as_named_and_swapped": [
+            -2,
+            14
+          ],
+          "full": [
+            -4,
+            10
+          ],
+          "separate": [
+            -10,
+            22
+          ]
+        },
+        "change_R": {
+          "affine": [
+            12,
+            24
+          ],
+          "as_named_and_swapped": [
+            24,
+            0
+          ],
+          "full": [
+            10,
+            26
+          ],
+          "separate": [
+            -10,
+            34
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            0,
+            24
+          ],
+          "as_named_and_swapped": [
+            24,
+            -24
+          ],
+          "full": [
+            -4,
+            28
+          ],
+          "separate": [
+            -44,
+            44
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -10,
+            -8
+          ],
+          "as_named_and_swapped": [
+            -10,
+            -2
+          ],
+          "full": [
+            -10,
+            -6
+          ],
+          "separate": [
+            -18,
+            6
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -8,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -8,
+            8
+          ],
+          "full": [
+            -8,
+            0
+          ],
+          "separate": [
+            -24,
+            24
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -4,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -2,
+            -10
+          ],
+          "full": [
+            -6,
+            -2
+          ],
+          "separate": [
+            -18,
+            6
+          ]
+        },
+        "two_tags": 12,
+        "two_tags_pre": -12
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            2,
+            12
+          ],
+          "as_named_and_swapped": [
+            12,
+            -2
+          ],
+          "full": [
+            0,
+            14
+          ],
+          "separate": [
+            -10,
+            20
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -6,
+            14
+          ],
+          "as_named_and_swapped": [
+            14,
+            -14
+          ],
+          "full": [
+            -10,
+            18
+          ],
+          "separate": [
+            -30,
+            30
+          ]
+        },
+        "S": {
+          "affine": [
+            -2,
+            8
+          ],
+          "as_named_and_swapped": [
+            -2,
+            12
+          ],
+          "full": [
+            -4,
+            10
+          ],
+          "separate": [
+            -10,
+            20
+          ]
+        },
+        "change_R": {
+          "affine": [
+            2,
+            18
+          ],
+          "as_named_and_swapped": [
+            18,
+            -2
+          ],
+          "full": [
+            2,
+            18
+          ],
+          "separate": [
+            -14,
+            30
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -12,
+            20
+          ],
+          "as_named_and_swapped": [
+            20,
+            -20
+          ],
+          "full": [
+            -12,
+            20
+          ],
+          "separate": [
+            -44,
+            44
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -6,
+            0
+          ],
+          "as_named_and_swapped": [
+            -6,
+            0
+          ],
+          "full": [
+            -6,
+            2
+          ],
+          "separate": [
+            -16,
+            10
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            6
+          ],
+          "as_named_and_swapped": [
+            -6,
+            6
+          ],
+          "full": [
+            -6,
+            10
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -6,
+            0
+          ],
+          "as_named_and_swapped": [
+            0,
+            -6
+          ],
+          "full": [
+            -8,
+            0
+          ],
+          "separate": [
+            -16,
+            10
+          ]
+        },
+        "two_tags": 10,
+        "two_tags_pre": -6
+      },
+      "n": 26,
+      "rise": {
+        "R": {
+          "affine": [
+            -16,
+            -8
+          ],
+          "as_named_and_swapped": [
+            -16,
+            -6
+          ],
+          "full": [
+            -16,
+            -8
+          ],
+          "separate": [
+            -22,
+            0
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            6
+          ],
+          "as_named_and_swapped": [
+            -10,
+            10
+          ],
+          "full": [
+            -10,
+            6
+          ],
+          "separate": [
+            -22,
+            22
+          ]
+        },
+        "S": {
+          "affine": [
+            -14,
+            -6
+          ],
+          "as_named_and_swapped": [
+            -6,
+            -16
+          ],
+          "full": [
+            -14,
+            -6
+          ],
+          "separate": [
+            -22,
+            0
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -20,
+            -10
+          ],
+          "as_named_and_swapped": [
+            -20,
+            0
+          ],
+          "full": [
+            -20,
+            -10
+          ],
+          "separate": [
+            -32,
+            12
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -20,
+            0
+          ],
+          "as_named_and_swapped": [
+            -20,
+            20
+          ],
+          "full": [
+            -20,
+            0
+          ],
+          "separate": [
+            -44,
+            44
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            2,
+            4
+          ],
+          "as_named_and_swapped": [
+            4,
+            -6
+          ],
+          "full": [
+            0,
+            4
+          ],
+          "separate": [
+            -14,
+            12
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            6,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            -10
+          ],
+          "full": [
+            2,
+            10
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -6,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -6,
+            4
+          ],
+          "full": [
+            -6,
+            -2
+          ],
+          "separate": [
+            -14,
+            12
+          ]
+        },
+        "two_tags": -22,
+        "two_tags_pre": -2
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -16,
+            -6
+          ],
+          "as_named_and_swapped": [
+            -16,
+            -4
+          ],
+          "full": [
+            -16,
+            -6
+          ],
+          "separate": [
+            -20,
+            0
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -12,
+            8
+          ],
+          "as_named_and_swapped": [
+            -12,
+            12
+          ],
+          "full": [
+            -12,
+            8
+          ],
+          "separate": [
+            -20,
+            20
+          ]
+        },
+        "S": {
+          "affine": [
+            -14,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -4,
+            -16
+          ],
+          "full": [
+            -14,
+            -4
+          ],
+          "separate": [
+            -20,
+            0
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -12,
+            0
+          ],
+          "as_named_and_swapped": [
+            -12,
+            0
+          ],
+          "full": [
+            -12,
+            0
+          ],
+          "separate": [
+            -30,
+            18
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -12,
+            12
+          ],
+          "as_named_and_swapped": [
+            -12,
+            12
+          ],
+          "full": [
+            -12,
+            12
+          ],
+          "separate": [
+            -48,
+            48
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -6,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -4,
+            -4
+          ],
+          "full": [
+            -10,
+            -2
+          ],
+          "separate": [
+            -20,
+            12
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -4,
+            0
+          ],
+          "as_named_and_swapped": [
+            0,
+            0
+          ],
+          "full": [
+            -12,
+            4
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -4,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -4,
+            -4
+          ],
+          "full": [
+            -6,
+            2
+          ],
+          "separate": [
+            -20,
+            12
+          ]
+        },
+        "two_tags": -20,
+        "two_tags_pre": -8
+      }
+    },
+    "initial_baseline": {
+      "drop": {
+        "R": {
+          "affine": [
+            5,
+            11
+          ],
+          "as_named_and_swapped": [
+            11,
+            1
+          ],
+          "full": [
+            3,
+            13
+          ],
+          "separate": [
+            -5,
+            17
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -2,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            -10
+          ],
+          "full": [
+            -6,
+            14
+          ],
+          "separate": [
+            -22,
+            22
+          ]
+        },
+        "S": {
+          "affine": [
+            1,
+            7
+          ],
+          "as_named_and_swapped": [
+            1,
+            11
+          ],
+          "full": [
+            -1,
+            9
+          ],
+          "separate": [
+            -5,
+            17
+          ]
+        },
+        "change_R": {
+          "affine": [
+            10,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            2
+          ],
+          "full": [
+            8,
+            18
+          ],
+          "separate": [
+            -6,
+            24
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            2,
+            14
+          ],
+          "as_named_and_swapped": [
+            14,
+            -14
+          ],
+          "full": [
+            -2,
+            18
+          ],
+          "separate": [
+            -30,
+            30
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -5,
+            -5
+          ],
+          "as_named_and_swapped": [
+            -5,
+            -1
+          ],
+          "full": [
+            -5,
+            -3
+          ],
+          "separate": [
+            -13,
+            7
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -4,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -4,
+            4
+          ],
+          "full": [
+            -4,
+            0
+          ],
+          "separate": [
+            -20,
+            20
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -1,
+            -1
+          ],
+          "as_named_and_swapped": [
+            -1,
+            -5
+          ],
+          "full": [
+            -3,
+            -1
+          ],
+          "separate": [
+            -13,
+            7
+          ]
+        },
+        "two_tags": 12,
+        "two_tags_pre": -6
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            5,
+            11
+          ],
+          "as_named_and_swapped": [
+            11,
+            1
+          ],
+          "full": [
+            3,
+            13
+          ],
+          "separate": [
+            -5,
+            17
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -2,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            -10
+          ],
+          "full": [
+            -6,
+            14
+          ],
+          "separate": [
+            -22,
+            22
+          ]
+        },
+        "S": {
+          "affine": [
+            1,
+            7
+          ],
+          "as_named_and_swapped": [
+            1,
+            11
+          ],
+          "full": [
+            -1,
+            9
+          ],
+          "separate": [
+            -5,
+            17
+          ]
+        },
+        "change_R": {
+          "affine": [
+            6,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            0
+          ],
+          "full": [
+            6,
+            16
+          ],
+          "separate": [
+            -8,
+            24
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -4,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            -16
+          ],
+          "full": [
+            -4,
+            16
+          ],
+          "separate": [
+            -32,
+            32
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -5,
+            -1
+          ],
+          "as_named_and_swapped": [
+            -5,
+            1
+          ],
+          "full": [
+            -5,
+            1
+          ],
+          "separate": [
+            -13,
+            9
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            2
+          ],
+          "as_named_and_swapped": [
+            -6,
+            6
+          ],
+          "full": [
+            -6,
+            6
+          ],
+          "separate": [
+            -22,
+            22
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -3,
+            1
+          ],
+          "as_named_and_swapped": [
+            1,
+            -5
+          ],
+          "full": [
+            -5,
+            1
+          ],
+          "separate": [
+            -13,
+            9
+          ]
+        },
+        "two_tags": 12,
+        "two_tags_pre": -4
+      },
+      "n": 21,
+      "rise": {
+        "R": {
+          "affine": [
+            -13,
+            -9
+          ],
+          "as_named_and_swapped": [
+            -13,
+            -7
+          ],
+          "full": [
+            -13,
+            -9
+          ],
+          "separate": [
+            -17,
+            -3
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -6,
+            2
+          ],
+          "as_named_and_swapped": [
+            -6,
+            6
+          ],
+          "full": [
+            -6,
+            2
+          ],
+          "separate": [
+            -14,
+            14
+          ]
+        },
+        "S": {
+          "affine": [
+            -11,
+            -7
+          ],
+          "as_named_and_swapped": [
+            -7,
+            -13
+          ],
+          "full": [
+            -11,
+            -7
+          ],
+          "separate": [
+            -17,
+            -3
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -14,
+            -10
+          ],
+          "as_named_and_swapped": [
+            -14,
+            -2
+          ],
+          "full": [
+            -14,
+            -10
+          ],
+          "separate": [
+            -22,
+            6
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -12,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -12,
+            12
+          ],
+          "full": [
+            -12,
+            -4
+          ],
+          "separate": [
+            -28,
+            28
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            1,
+            1
+          ],
+          "as_named_and_swapped": [
+            1,
+            -5
+          ],
+          "full": [
+            -1,
+            1
+          ],
+          "separate": [
+            -11,
+            7
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            6,
+            6
+          ],
+          "as_named_and_swapped": [
+            6,
+            -6
+          ],
+          "full": [
+            2,
+            6
+          ],
+          "separate": [
+            -18,
+            18
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -5,
+            -5
+          ],
+          "as_named_and_swapped": [
+            -5,
+            1
+          ],
+          "full": [
+            -5,
+            -3
+          ],
+          "separate": [
+            -11,
+            7
+          ]
+        },
+        "two_tags": -20,
+        "two_tags_pre": -4
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -15,
+            -9
+          ],
+          "as_named_and_swapped": [
+            -15,
+            -7
+          ],
+          "full": [
+            -15,
+            -9
+          ],
+          "separate": [
+            -17,
+            -5
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -8,
+            4
+          ],
+          "as_named_and_swapped": [
+            -8,
+            8
+          ],
+          "full": [
+            -8,
+            4
+          ],
+          "separate": [
+            -12,
+            12
+          ]
+        },
+        "S": {
+          "affine": [
+            -13,
+            -7
+          ],
+          "as_named_and_swapped": [
+            -7,
+            -15
+          ],
+          "full": [
+            -13,
+            -7
+          ],
+          "separate": [
+            -17,
+            -5
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -10,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -10,
+            -4
+          ],
+          "full": [
+            -10,
+            -4
+          ],
+          "separate": [
+            -24,
+            10
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -6,
+            6
+          ],
+          "as_named_and_swapped": [
+            -6,
+            6
+          ],
+          "full": [
+            -6,
+            6
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -7,
+            -5
+          ],
+          "as_named_and_swapped": [
+            -5,
+            -3
+          ],
+          "full": [
+            -9,
+            -3
+          ],
+          "separate": [
+            -17,
+            9
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -2,
+            2
+          ],
+          "full": [
+            -10,
+            2
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -3,
+            -1
+          ],
+          "as_named_and_swapped": [
+            -3,
+            -5
+          ],
+          "full": [
+            -5,
+            1
+          ],
+          "separate": [
+            -17,
+            9
+          ]
+        },
+        "two_tags": -22,
+        "two_tags_pre": -8
+      }
+    },
+    "initial_submerged": {
+      "drop": {
+        "R": {
+          "affine": [
+            3,
+            13
+          ],
+          "as_named_and_swapped": [
+            13,
+            -3
+          ],
+          "full": [
+            1,
+            15
+          ],
+          "separate": [
+            -9,
+            19
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -4,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            -16
+          ],
+          "full": [
+            -8,
+            20
+          ],
+          "separate": [
+            -28,
+            28
+          ]
+        },
+        "S": {
+          "affine": [
+            -3,
+            7
+          ],
+          "as_named_and_swapped": [
+            -3,
+            13
+          ],
+          "full": [
+            -5,
+            9
+          ],
+          "separate": [
+            -9,
+            19
+          ]
+        },
+        "change_R": {
+          "affine": [
+            10,
+            22
+          ],
+          "as_named_and_swapped": [
+            22,
+            0
+          ],
+          "full": [
+            8,
+            24
+          ],
+          "separate": [
+            -6,
+            28
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -2,
+            22
+          ],
+          "as_named_and_swapped": [
+            22,
+            -22
+          ],
+          "full": [
+            -6,
+            26
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -9,
+            -7
+          ],
+          "as_named_and_swapped": [
+            -9,
+            -3
+          ],
+          "full": [
+            -9,
+            -5
+          ],
+          "separate": [
+            -15,
+            3
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -6,
+            6
+          ],
+          "full": [
+            -6,
+            2
+          ],
+          "separate": [
+            -18,
+            18
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -5,
+            -3
+          ],
+          "as_named_and_swapped": [
+            -3,
+            -9
+          ],
+          "full": [
+            -7,
+            -3
+          ],
+          "separate": [
+            -15,
+            3
+          ]
+        },
+        "two_tags": 10,
+        "two_tags_pre": -12
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            -1,
+            9
+          ],
+          "as_named_and_swapped": [
+            9,
+            -1
+          ],
+          "full": [
+            -3,
+            11
+          ],
+          "separate": [
+            -9,
+            17
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            -10
+          ],
+          "full": [
+            -14,
+            14
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "S": {
+          "affine": [
+            -1,
+            9
+          ],
+          "as_named_and_swapped": [
+            -1,
+            9
+          ],
+          "full": [
+            -3,
+            11
+          ],
+          "separate": [
+            -9,
+            17
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -2,
+            14
+          ],
+          "as_named_and_swapped": [
+            14,
+            0
+          ],
+          "full": [
+            -2,
+            14
+          ],
+          "separate": [
+            -10,
+            24
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -18,
+            14
+          ],
+          "as_named_and_swapped": [
+            14,
+            -14
+          ],
+          "full": [
+            -18,
+            14
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -5,
+            1
+          ],
+          "as_named_and_swapped": [
+            -5,
+            -1
+          ],
+          "full": [
+            -5,
+            3
+          ],
+          "separate": [
+            -13,
+            7
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -4,
+            8
+          ],
+          "as_named_and_swapped": [
+            -4,
+            4
+          ],
+          "full": [
+            -4,
+            12
+          ],
+          "separate": [
+            -20,
+            20
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -7,
+            -1
+          ],
+          "as_named_and_swapped": [
+            -1,
+            -5
+          ],
+          "full": [
+            -9,
+            -1
+          ],
+          "separate": [
+            -13,
+            7
+          ]
+        },
+        "two_tags": 8,
+        "two_tags_pre": -6
+      },
+      "n": 23,
+      "rise": {
+        "R": {
+          "affine": [
+            -15,
+            -7
+          ],
+          "as_named_and_swapped": [
+            -15,
+            -5
+          ],
+          "full": [
+            -15,
+            -7
+          ],
+          "separate": [
+            -19,
+            -1
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            6
+          ],
+          "as_named_and_swapped": [
+            -10,
+            10
+          ],
+          "full": [
+            -10,
+            6
+          ],
+          "separate": [
+            -18,
+            18
+          ]
+        },
+        "S": {
+          "affine": [
+            -13,
+            -5
+          ],
+          "as_named_and_swapped": [
+            -5,
+            -15
+          ],
+          "full": [
+            -13,
+            -5
+          ],
+          "separate": [
+            -19,
+            -1
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -18,
+            -8
+          ],
+          "as_named_and_swapped": [
+            -18,
+            0
+          ],
+          "full": [
+            -18,
+            -8
+          ],
+          "separate": [
+            -26,
+            8
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -18,
+            2
+          ],
+          "as_named_and_swapped": [
+            -18,
+            18
+          ],
+          "full": [
+            -18,
+            2
+          ],
+          "separate": [
+            -34,
+            34
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            1,
+            3
+          ],
+          "as_named_and_swapped": [
+            3,
+            -5
+          ],
+          "full": [
+            -1,
+            3
+          ],
+          "separate": [
+            -11,
+            9
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            4,
+            8
+          ],
+          "as_named_and_swapped": [
+            8,
+            -8
+          ],
+          "full": [
+            0,
+            8
+          ],
+          "separate": [
+            -20,
+            20
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -5,
+            -3
+          ],
+          "as_named_and_swapped": [
+            -5,
+            3
+          ],
+          "full": [
+            -5,
+            -1
+          ],
+          "separate": [
+            -11,
+            9
+          ]
+        },
+        "two_tags": -20,
+        "two_tags_pre": -2
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -13,
+            -3
+          ],
+          "as_named_and_swapped": [
+            -13,
+            -3
+          ],
+          "full": [
+            -13,
+            -3
+          ],
+          "separate": [
+            -17,
+            1
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            10
+          ],
+          "as_named_and_swapped": [
+            -10,
+            10
+          ],
+          "full": [
+            -10,
+            10
+          ],
+          "separate": [
+            -18,
+            18
+          ]
+        },
+        "S": {
+          "affine": [
+            -13,
+            -3
+          ],
+          "as_named_and_swapped": [
+            -3,
+            -13
+          ],
+          "full": [
+            -13,
+            -3
+          ],
+          "separate": [
+            -17,
+            1
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -8,
+            4
+          ],
+          "as_named_and_swapped": [
+            -8,
+            0
+          ],
+          "full": [
+            -8,
+            4
+          ],
+          "separate": [
+            -24,
+            16
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -8,
+            16
+          ],
+          "as_named_and_swapped": [
+            -8,
+            8
+          ],
+          "full": [
+            -8,
+            16
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -7,
+            -5
+          ],
+          "as_named_and_swapped": [
+            -5,
+            -3
+          ],
+          "full": [
+            -11,
+            -3
+          ],
+          "separate": [
+            -17,
+            9
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -2,
+            2
+          ],
+          "full": [
+            -14,
+            2
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -3,
+            -1
+          ],
+          "as_named_and_swapped": [
+            -3,
+            -5
+          ],
+          "full": [
+            -5,
+            3
+          ],
+          "separate": [
+            -17,
+            9
+          ]
+        },
+        "two_tags": -16,
+        "two_tags_pre": -8
+      }
+    },
+    "initial_thin": {
+      "drop": {
+        "R": {
+          "affine": [
+            6,
+            12
+          ],
+          "as_named_and_swapped": [
+            12,
+            0
+          ],
+          "full": [
+            4,
+            14
+          ],
+          "separate": [
+            -8,
+            20
+          ]
+        },
+        "R-S": {
+          "affine": [
+            0,
+            12
+          ],
+          "as_named_and_swapped": [
+            12,
+            -12
+          ],
+          "full": [
+            -4,
+            16
+          ],
+          "separate": [
+            -28,
+            28
+          ]
+        },
+        "S": {
+          "affine": [
+            0,
+            6
+          ],
+          "as_named_and_swapped": [
+            0,
+            12
+          ],
+          "full": [
+            -2,
+            8
+          ],
+          "separate": [
+            -8,
+            20
+          ]
+        },
+        "change_R": {
+          "affine": [
+            14,
+            22
+          ],
+          "as_named_and_swapped": [
+            22,
+            2
+          ],
+          "full": [
+            12,
+            24
+          ],
+          "separate": [
+            -8,
+            32
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            4,
+            20
+          ],
+          "as_named_and_swapped": [
+            20,
+            -20
+          ],
+          "full": [
+            0,
+            24
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -10,
+            -8
+          ],
+          "as_named_and_swapped": [
+            -10,
+            -2
+          ],
+          "full": [
+            -10,
+            -6
+          ],
+          "separate": [
+            -18,
+            6
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -8,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -8,
+            8
+          ],
+          "full": [
+            -8,
+            0
+          ],
+          "separate": [
+            -24,
+            24
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -4,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -2,
+            -10
+          ],
+          "full": [
+            -6,
+            -2
+          ],
+          "separate": [
+            -18,
+            6
+          ]
+        },
+        "two_tags": 12,
+        "two_tags_pre": -12
+      },
+      "drop_last": {
+        "R": {
+          "affine": [
+            4,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            0
+          ],
+          "full": [
+            2,
+            12
+          ],
+          "separate": [
+            -8,
+            18
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -2,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            -10
+          ],
+          "full": [
+            -6,
+            14
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "S": {
+          "affine": [
+            0,
+            6
+          ],
+          "as_named_and_swapped": [
+            0,
+            10
+          ],
+          "full": [
+            -2,
+            8
+          ],
+          "separate": [
+            -8,
+            18
+          ]
+        },
+        "change_R": {
+          "affine": [
+            4,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            0
+          ],
+          "full": [
+            4,
+            16
+          ],
+          "separate": [
+            -12,
+            28
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -8,
+            16
+          ],
+          "as_named_and_swapped": [
+            16,
+            -16
+          ],
+          "full": [
+            -8,
+            16
+          ],
+          "separate": [
+            -40,
+            40
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -6,
+            0
+          ],
+          "as_named_and_swapped": [
+            -6,
+            0
+          ],
+          "full": [
+            -6,
+            2
+          ],
+          "separate": [
+            -16,
+            10
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            6
+          ],
+          "as_named_and_swapped": [
+            -6,
+            6
+          ],
+          "full": [
+            -6,
+            10
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -6,
+            0
+          ],
+          "as_named_and_swapped": [
+            0,
+            -6
+          ],
+          "full": [
+            -8,
+            0
+          ],
+          "separate": [
+            -16,
+            10
+          ]
+        },
+        "two_tags": 10,
+        "two_tags_pre": -6
+      },
+      "n": 24,
+      "rise": {
+        "R": {
+          "affine": [
+            -14,
+            -6
+          ],
+          "as_named_and_swapped": [
+            -14,
+            -4
+          ],
+          "full": [
+            -14,
+            -6
+          ],
+          "separate": [
+            -20,
+            2
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            6
+          ],
+          "as_named_and_swapped": [
+            -10,
+            10
+          ],
+          "full": [
+            -10,
+            6
+          ],
+          "separate": [
+            -22,
+            22
+          ]
+        },
+        "S": {
+          "affine": [
+            -12,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -4,
+            -14
+          ],
+          "full": [
+            -12,
+            -4
+          ],
+          "separate": [
+            -20,
+            2
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -18,
+            -8
+          ],
+          "as_named_and_swapped": [
+            -18,
+            2
+          ],
+          "full": [
+            -18,
+            -8
+          ],
+          "separate": [
+            -30,
+            14
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -20,
+            0
+          ],
+          "as_named_and_swapped": [
+            -20,
+            20
+          ],
+          "full": [
+            -20,
+            0
+          ],
+          "separate": [
+            -44,
+            44
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            2,
+            4
+          ],
+          "as_named_and_swapped": [
+            4,
+            -6
+          ],
+          "full": [
+            0,
+            4
+          ],
+          "separate": [
+            -14,
+            12
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            6,
+            10
+          ],
+          "as_named_and_swapped": [
+            10,
+            -10
+          ],
+          "full": [
+            2,
+            10
+          ],
+          "separate": [
+            -26,
+            26
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -6,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -6,
+            4
+          ],
+          "full": [
+            -6,
+            -2
+          ],
+          "separate": [
+            -14,
+            12
+          ]
+        },
+        "two_tags": -18,
+        "two_tags_pre": -2
+      },
+      "rise_last": {
+        "R": {
+          "affine": [
+            -14,
+            -6
+          ],
+          "as_named_and_swapped": [
+            -14,
+            -4
+          ],
+          "full": [
+            -14,
+            -6
+          ],
+          "separate": [
+            -18,
+            0
+          ]
+        },
+        "R-S": {
+          "affine": [
+            -10,
+            6
+          ],
+          "as_named_and_swapped": [
+            -10,
+            10
+          ],
+          "full": [
+            -10,
+            6
+          ],
+          "separate": [
+            -18,
+            18
+          ]
+        },
+        "S": {
+          "affine": [
+            -12,
+            -4
+          ],
+          "as_named_and_swapped": [
+            -4,
+            -14
+          ],
+          "full": [
+            -12,
+            -4
+          ],
+          "separate": [
+            -18,
+            0
+          ]
+        },
+        "change_R": {
+          "affine": [
+            -12,
+            0
+          ],
+          "as_named_and_swapped": [
+            -12,
+            0
+          ],
+          "full": [
+            -12,
+            0
+          ],
+          "separate": [
+            -30,
+            18
+          ]
+        },
+        "difference_in_differences": {
+          "affine": [
+            -12,
+            12
+          ],
+          "as_named_and_swapped": [
+            -12,
+            12
+          ],
+          "full": [
+            -12,
+            12
+          ],
+          "separate": [
+            -48,
+            48
+          ]
+        },
+        "pre_R": {
+          "affine": [
+            -6,
+            -2
+          ],
+          "as_named_and_swapped": [
+            -2,
+            -4
+          ],
+          "full": [
+            -8,
+            -2
+          ],
+          "separate": [
+            -18,
+            12
+          ]
+        },
+        "pre_R-S": {
+          "affine": [
+            -6,
+            2
+          ],
+          "as_named_and_swapped": [
+            2,
+            -2
+          ],
+          "full": [
+            -10,
+            2
+          ],
+          "separate": [
+            -30,
+            30
+          ]
+        },
+        "pre_S": {
+          "affine": [
+            -4,
+            0
+          ],
+          "as_named_and_swapped": [
+            -4,
+            -2
+          ],
+          "full": [
+            -4,
+            2
+          ],
+          "separate": [
+            -18,
+            12
+          ]
+        },
+        "two_tags": -18,
+        "two_tags_pre": -6
+      }
+    }
+  },
+  "distinct_affine_masks": 25,
+  "panels": {
+    "all": {
+      "both_grids": 44,
+      "repeated_pre": [
+        0,
+        0
+      ],
+      "shared_history_pairs": [
+        11,
+        12
+      ],
+      "total": 50,
+      "unique": 44
+    },
+    "initial": {
+      "both_grids": 26,
+      "repeated_pre": [
+        0,
+        0
+      ],
+      "shared_history_pairs": [
+        3,
+        3
+      ],
+      "total": 26,
+      "unique": 26
+    }
+  },
+  "six_second_guard_unchanged": true,
+  "unavailable": {
+    "no_history": 6
+  }
+}

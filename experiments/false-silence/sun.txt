@@ -1,0 +1,2 @@
+as published: -9.80 hours from universal time (-10.35 to -9.25). One by one: St Hawaii -10.3, Tt_Pe Hawaii -8.7, Sb Hawaii -9.0, Gm Hawaii -8.0, St Kauai -11.0, Tt_Pe Kauai -9.4, Sb Kauai -9.1, Gm Kauai -10.3, St Manawai -9.7, Tt_Pe Manawai -10.0, Sb Manawai -11.1, Gm Manawai -10.7
+mended: -9.97 hours from universal time (-10.47 to -9.45). One by one: St Hawaii -10.3, Tt_Pe Hawaii -9.5, Sb Hawaii -10.4, Gm Hawaii -8.0, St Kauai -11.0, Tt_Pe Kauai -9.4, Sb Kauai -9.1, Gm Kauai -10.3, St Manawai -9.7, Tt_Pe Manawai -10.0, Sb Manawai -11.1, Gm Manawai -10.7

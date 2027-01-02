@@ -1,0 +1,34 @@
+2014-04-29 links 60 comparisons 12 agree 12
+2015-03-31 links 140 comparisons 36 agree 36
+2015-04-01 links 46 comparisons 20 agree 20
+Planned comparison: fail
+all middle_forced 133 3 0 136 0 -0.030556
+all middle_gate 133 3 0 52 84 0.577778
+all masked_forced 136 0 0 136 0 0.000000
+all masked_gate 136 0 0 14 122 0.868750
+all masked_veto 135 0 1 9 127 0.908333
+2014-04-29 middle_forced 23 1 0 24 0 -0.041667
+2014-04-29 middle_gate 23 1 0 8 16 0.625000
+2014-04-29 masked_forced 24 0 0 24 0 0.000000
+2014-04-29 masked_gate 24 0 0 3 21 0.875000
+2014-04-29 masked_veto 24 0 0 2 22 0.916667
+2015-03-31 middle_forced 71 1 0 72 0 -0.013889
+2015-03-31 middle_gate 71 1 0 18 54 0.736111
+2015-03-31 masked_forced 72 0 0 72 0 0.000000
+2015-03-31 masked_gate 72 0 0 0 72 1.000000
+2015-03-31 masked_veto 72 0 0 0 72 1.000000
+2015-04-01 middle_forced 39 1 0 40 0 -0.025000
+2015-04-01 middle_gate 39 1 0 26 14 0.325000
+2015-04-01 masked_forced 40 0 0 40 0 0.000000
+2015-04-01 masked_gate 40 0 0 11 29 0.725000
+2015-04-01 masked_veto 39 0 1 7 33 0.800000
+omit_2014 middle_forced 110 2 0 112 0 -0.019444
+omit_2014 middle_gate 110 2 0 44 68 0.530556
+omit_2014 masked_forced 112 0 0 112 0 0.000000
+omit_2014 masked_gate 112 0 0 11 101 0.862500
+omit_2014 masked_veto 111 0 1 7 105 0.900000
+omit_2015 middle_forced 23 1 0 24 0 -0.041667
+omit_2015 middle_gate 23 1 0 8 16 0.625000
+omit_2015 masked_forced 24 0 0 24 0 0.000000
+omit_2015 masked_gate 24 0 0 3 21 0.875000
+omit_2015 masked_veto 24 0 0 2 22 0.916667

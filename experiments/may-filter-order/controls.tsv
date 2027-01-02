@@ -1,0 +1,9 @@
+mode	n	a15_rail	b19_rail	joint_rail	a15_gate	b19_gate	joint_gate	a15_cycle_gate	b19_cycle_gate	joint_cycle_gate	any_rail	missing
+stable	24	0	0	0	23	16	16	0	0	0	0	0
+cycle	24	0	0	0	0	0	0	23	16	16	0	0
+repeat	24	0	0	0	0	0	0	0	0	0	0	0
+sign	24	0	0	0	23	19	19	0	0	0	0	0
+spacing	24	0	0	0	0	0	0	0	0	0	0	0
+quiet	24	0	0	0	13	9	7	0	0	0	0	1
+quiet_cycle	24	0	0	0	0	0	0	13	7	6	0	1
+quiet_repeat	24	0	0	0	0	0	0	0	0	0	0	1

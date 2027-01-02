@@ -5,13 +5,27 @@ T01 · @Nafarion with OpenAI Codex · [#2034](https://github.com/DenisSergeevitc
 · [Plan with prior local scores](https://github.com/Nafarion/whales2human/blob/f58816b69f2e5997bbf95e5de85ba10584e89aa0/experiments/vertical-persistence/plan.md)
 · [Post hoc crossing check](https://github.com/Nafarion/whales2human/blob/6770d7528c632c9738ee6389712f27ee0e1863e1/experiments/vertical-persistence/plan.md)
 
-**The apparent protection against separation has no support in
-our movement matches.** When two tagged whales are within 10 m of
+**One matched separation cannot establish a protective effect.** When two tagged whales are within 10 m of
 each other in depth, will their depths differ by at least 30 m one
 minute later? With a recent coda listing the answer was yes **0/41**
 times, without one **37/311**. Match their prior motion on the same
-date and the numbers become **0/17 on each side**. The comparison
-now has no events to distinguish the forecasts.
+date and the numbers become **0/19 with a listing and 1/19 without**.
+
+There was little opportunity to see a difference. Using all eligible
+controls for each of the 19 listed minutes, [the reviewer](https://github.com/DenisSergeevitch/whales2human/pull/3945#pullrequestreview-6521458587)
+estimated 0.64 splits. Under independent draws with replacement,
+zero would occur about 52% of the time. [What that assumes and
+what three dates can show](../../experiments/vertical-persistence/pitch.md#how-surprising-is-zero).
+
+**Correction, 27 December 2026 · [#3945](https://github.com/DenisSergeevitch/whales2human/pull/3945).**
+@sergey-nechaev [reported](https://github.com/DenisSergeevitch/whales2human/pull/2034#issuecomment-8044416469)
+that correcting [pitch drift](../../discoveries/drifting-posture.md)
+changes which minutes match. The [original](https://github.com/Nafarion/whales2human/blob/97e3a92c93cfdc94707b6a8d17f5c3b86e6ba797/theories/failed/vertical-persistence.md)
+had 0/17 on both sides. The [paired recount](../../experiments/vertical-persistence/pitch.md)
+reproduces [the audit](../../experiments/posture-audit/README.md)
+and updates the pitch-dependent comparisons below. None of the 352
+close-depth minutes changed outcome. See also the
+[guide to movement and hunting](../current/listener-summary.md).
 
 This was a secondary question. The original question about joint
 departure had hardly any joint departures. We kept both failures.
@@ -33,7 +47,7 @@ Coda boundaries, validity and wear are given retrospectively.
 | --- | ---: | ---: | ---: | ---: |
 | 2014-04-29 119ab | 1870.1730 | — | 12/25 | 0 |
 | 2015-03-02 061bc | 3833.8352 | 0/20 | 6/59 | 9 |
-| 2015-03-31 090ab | 1449.8021 | 0/17 | 10/192 | 7 |
+| 2015-03-31 090ab | 1449.8021 | 0/17 | 10/192 | 9 |
 | 2015-04-01 091ab | 2000.2433 | 0/4 | 9/35 | 1 |
 
 Only three dates have both exposures. Removing any one leaves the
@@ -42,14 +56,16 @@ from a day without a single marked opportunity. The equal-date
 contrast on days with both exposures is −13.7 percentage points.
 119/999 rotations of the marks over eligible minutes give at least
 this absolute difference. Rotations compress gaps and may break
-dive phase. Whole-day sign exchanges on the matched rates tie 8/8.
+dive phase. Only one matched control splits, on March 2. Dropping that
+date removes the difference. All eight whole-day sign exchanges
+give the same absolute difference.
 119b and 091a may be the same animal. Dropping both dates gives
 −7.7 points before matching.
 
 The [matching rules](../../experiments/vertical-persistence/plan.md)
 balance both depths, speeds, pitches and 30 s changes with at least
 two minutes between the members of a pair. Median standardized
-distance .51. Only 17 of 41 marked and 17 of 311 unmarked minutes
+distance .60. Only 19 of 41 marked and 19 of 311 unmarked minutes
 have a partner under this rule. Different pairs can still sample the
 same dive. At a pivot, changes in depth or posture might have started
 even before the mark. Matching them asks about incremental prediction
@@ -59,20 +75,21 @@ at the pivot, not the causal effect of an earlier call.
   minute with the five seconds ending at the pivot. A gap of ≥30 m
   before the listing window occurs in 1/41 marked and 34/311 unmarked
   cases. Thus the contrast is already visible in the past. In the
-  matched set this becomes 1/17 on both sides. The backward interval
+  matched set this becomes 1/19 on both sides. The backward interval
   between means is 55 s, the forward interval 60 s.
 * **Use metres.** Predict the next gap by the current one. Absolute
   error is 2.06 vs 8.89 m across all marked and unmarked pivots,
-  then 1.73 vs .72 m matched. With equal contribution per matched
-  date the latter difference is +.57 m. The change in error from
-  backward to forward is 1.93 m larger for marked windows on average
-  across dates, with different signs by date. This fails the proposed
-  stabilisation criterion.
+  then 2.00 vs 2.83 m matched. With equal weight per matched date
+  the latter difference is −.66 m. The change in error from backward
+  to forward is .86 m smaller after a listing on average but larger
+  on March 31. This fails the planned all-date criterion. Removing
+  the only pair with a split after seeing the results reverses both
+  signs (+.55 and +.27 m).
 * **Move the grid.** None of the 60 integer phases has a marked
   split (38–46 eligible marked minutes per phase). Unmarked rates
-  range from 6.3% to 12.5%. Only 21 grids have even one split in
+  range from 6.3% to 12.5%. Only 28 grids have even one split in
   the motion matches. The matched absolute error favours marked in
-  31/60 grids and the before-to-after contrast in 49/60. These
+  43/60 grids and the before-to-after contrast in 52/60. These
   grids share observations. Combining eligible marked pivot seconds
   into runs separated by >60 s gives just 7, 9 and 2 runs on 061,
   090 and 091. None includes a split. This robustness to the clock
@@ -97,8 +114,8 @@ matters for attribution even though the any-listing comparison holds.
 
 For any listing, every minute keeps its group. The per-date counts,
 forward 0/41 vs 37/311, backward 1/41 vs 34/311, forward persistence
-errors 2.06 vs 8.89 m, all 17 match identities and all 999 rotation
-contrasts are unchanged. Joint departure remains 0/19 vs 2/187 and
+errors 2.06 vs 8.89 m, all 19 repaired match identities and all 999 rotation
+contrasts are unchanged. Joint departure remains 0/19 vs 2/195 and
 return to similar depth 0/34 vs 36/876. No recent A window lost a row
 in the 970 auxiliary minutes. This does not settle who was heard.
 
@@ -134,15 +151,16 @@ for all 41 marked cases.
 Among the four acoustically aligned days, start both whales shallower than
 30 m, excluding an ongoing
 steep pitch or downward speed on either. Require both depths ≥30 m
-and both increases ≥20 m after 60 s. **0/19** marked versus **2/187**
-unmarked qualify. Calling every marked window a joint departure
+and both increases ≥20 m after 60 s. **0/19** marked versus **2/195**
+unmarked qualify. Pitch repair added eight unmarked windows to
+the original 187, none with a joint departure. Calling every marked window a joint departure
 gives 19 false alarms and misses both events. Both crossing times
 are tied within 2 s. In six unmarked cases just one trajectory
 qualifies. In all 19 marked cases neither qualifies. Only 11 of
 the 19 have both roles on A (six agreeing endings), nine allow
 a same-role tempo comparison (one accelerates). No variation in
 their joint outcome to predict. Dropping the pitch and speed check
-gives 0/21 vs 6/251. In 16 original matched pairs the count is
+gives 0/21 vs 6/251. In 16 motion-matched pairs the count is
 0 vs 1. The equal-date timing contrast was matched or exceeded in
 799/999 rotations. Auxiliary dates add 169 valid opportunities
 with no mark and no joint departure. One 114a opportunity lost
@@ -262,6 +280,10 @@ do
   python -I "$E/$name.py" "$D" "$PWD"
 done
 ```
+
+The block above reproduces the original pitch. For the corrected
+comparisons run [these commands](../../experiments/vertical-persistence/pitch.md#recount-in-3945)
+with the same D. The two assignment algorithms agree on every pair.
 
 The wear file is copied from [this checkout](../../experiments/behaviour-labels/deployments.csv).
 Its S1639B hash is unchanged. The review script prints total minutes,

@@ -1,0 +1,4 @@
+depth  mean +12.1%, single draws +7.8 to +18.3%. Mean ends of the 95% interval +4.8 to +19.4. Interval above 0 in 40 of 40 draws
+side   mean +2.3%, single draws +0.5 to +5.4%. Mean ends of the 95% interval +0.0 to +4.7. Interval above 0 in 24 of 40 draws
+rate   mean +2.5%, single draws -1.0 to +5.6%. Mean ends of the 95% interval -3.6 to +8.2. Interval above 0 in 1 of 40 draws
+pace   mean +3.0%, single draws +1.5 to +4.5%. Mean ends of the 95% interval -1.2 to +7.1. Interval above 0 in 2 of 40 draws

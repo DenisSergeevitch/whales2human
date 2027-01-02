@@ -89,7 +89,7 @@ def features(row, rows):
     row['y'] = log(latency)
 
 
-def fit(train, indices, *, transform=lambda y: min(5., max(.1, exp(y)))):
+def fit(train, indices, *, transform=lambda y: min(5., max(.1, exp(y))), tolerance=1e-11):
     # Coordinate descent on centered, unscaled columns. Equivalent penalty
     # for each column is 10 * population variance on the training rows.
     means = [mean(c['x'][i] for c in train) for i in indices]
@@ -108,7 +108,7 @@ def fit(train, indices, *, transform=lambda y: min(5., max(.1, exp(y)))):
             residual = [r-change*x for r,x in zip(residual,col)]
             w[j] = update
             max_step = max(max_step,abs(change))
-        if max_step<1e-11:
+        if max_step<tolerance:
             break
     else:
         raise ArithmeticError('No convergence')

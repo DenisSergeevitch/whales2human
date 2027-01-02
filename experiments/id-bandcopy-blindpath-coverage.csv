@@ -1,0 +1,4 @@
+exact_start_views,exact_gap_views,peer_brackets,both_peer_brackets,events,views,mapped,comparable_views,within_2ms_views,missing,ambiguous_map,count_change,other_count,incomplete,outer,mode,no_bracket,section,time,clock,offset,projection,ambiguous_link,pass,edges,longest
+16,16,8,6,8,16,16,16,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,7,8
+20,20,10,8,10,20,20,20,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,9,10
+6,6,2,1,3,6,6,6,6,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2,1,2

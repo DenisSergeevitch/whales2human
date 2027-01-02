@@ -1,0 +1,13 @@
+first pass displaced 127 ahead, 104 behind, 2 equal of 233, 59 owners: 54.9% (48.0 to 62.4), owners mostly ahead 31, mostly behind 24
+first pass unheard   27 ahead, 48 behind, 1 equal of 76, 32 owners: 36.2% (24.2 to 49.2), owners mostly ahead 9, mostly behind 19
+corrected  displaced 136 ahead, 110 behind, 2 equal of 248, 60 owners: 55.2% (48.4 to 62.4), owners mostly ahead 32, mostly behind 24
+corrected  unheard   46 ahead, 59 behind, 1 equal of 106, 36 owners: 43.9% (35.7 to 53.3), owners mostly ahead 11, mostly behind 18
+third pass displaced 142 ahead, 111 behind, 2 equal of 255, 61 owners: 56.1% (49.4 to 63.1), owners mostly ahead 34, mostly behind 23
+third pass unheard   55 ahead, 69 behind, 2 equal of 126, 41 owners: 44.4% (37.2 to 54.5), owners mostly ahead 15, mostly behind 18
+
+first pass tails: 75 of 137 below .5, 14 at or below .05 where 7 are expected. Other scores: 52 of 96 ahead
+corrected  tails: 75 of 137 below .5, 15 at or below .05 where 7 are expected. Other scores: 61 of 111 ahead
+third pass tails: 77 of 139 below .5, 16 at or below .05 where 7 are expected. Other scores: 65 of 116 ahead
+
+displaced first pass 129 ahead, 104 behind. Found later 13 ahead, 7 behind. p = 0.485
+unheard   first pass 27 ahead, 48 behind. Found later 28 ahead, 21 behind. p = 0.027

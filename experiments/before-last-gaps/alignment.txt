@@ -1,0 +1,28 @@
+Day flags across all candidate scenes {'sperm': 45}
+calls 14 last matches 10
+  same, shifted, absent 16 23 3
+  endings all anchor times, also all ranks 11 2
+  strict steady original snapped true 11 11 14
+  total absolute error original snapped 2.506437 2.507364
+  early late us 2100 2100 edits: frequency [(0, 2), (1, 6), (2, 4), (3, 1), (4, 1)]
+  early late us 2100 12000 edits: frequency [(0, 2), (1, 6), (2, 5), (3, 1)]
+  early late us 12000 12000 edits: frequency [(0, 2), (1, 6), (2, 5), (3, 1)]
+buzzes 14 last matches 11
+  same, shifted, absent 14 24 4
+  endings all anchor times, also all ranks 10 2
+  strict steady original snapped true 1 1 4
+  total absolute error original snapped 2.870210 2.866729
+  early late us 2100 2100 edits: frequency [(0, 1), (1, 5), (2, 4), (3, 3), (4, 1)]
+  early late us 2100 12000 edits: frequency [(0, 1), (1, 5), (2, 4), (3, 3), (4, 1)]
+  early late us 12000 12000 edits: frequency [(0, 1), (1, 5), (2, 4), (3, 3), (4, 1)]
+all 28 last matches 21
+  same, shifted, absent 30 47 7
+  endings all anchor times, also all ranks 21 4
+  strict steady original snapped true 12 12 18
+  total absolute error original snapped 5.376648 5.374093
+  early late us 2100 2100 edits: frequency [(0, 3), (1, 11), (2, 8), (3, 4), (4, 2)]
+  early late us 2100 12000 edits: frequency [(0, 3), (1, 11), (2, 9), (3, 4), (4, 1)]
+  early late us 12000 12000 edits: frequency [(0, 3), (1, 11), (2, 9), (3, 4), (4, 1)]
+Error ratio, no-edit share, joint criterion 0.999525 0.107143 True
+Delete one day, error low high, no-edit low high 0.999452 0.999723 0.041667 0.125000
+Snapped call / real, same panel 1.048166

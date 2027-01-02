@@ -1,0 +1,4 @@
+main with cap False change required, single verified, within 0.2 s 2 43 43
+main with cap True change required, single verified, within 0.2 s 2 43 43
+peaks with cap False change required, single verified, within 0.2 s 0 45 45
+peaks with cap True change required, single verified, within 0.2 s 0 45 45

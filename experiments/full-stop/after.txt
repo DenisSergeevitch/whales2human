@@ -1,0 +1,120 @@
+OUR VOICE, delays up to 13.2 ms
+  low marks: 0.258 from rows minutes apart (9709 pairs), 0.351 from rows at the same time (567)
+  how alike a row and its neighbours are, by the seconds between them (number of neighbours):
+    before 0.6 to 1 s 0.36 (582), 1 to 1.5 s 0.39 (748), 1.5 to 2 s 0.39 (739), 2 to 3 s 0.36 (1339), 3 to 5 s 0.34 (2401), 5 to 10 s 0.32 (5302), 10 to 20 s 0.30 (8261), 20 to 30 s 0.28 (6389)
+    after  0.6 to 1 s 0.36 (538), 1 to 1.5 s 0.38 (762), 1.5 to 2 s 0.40 (765), 2 to 3 s 0.35 (1413), 3 to 5 s 0.34 (2485), 5 to 10 s 0.32 (5374), 10 to 20 s 0.29 (8735), 20 to 30 s 0.27 (6672)
+  what is left, by the low mark. In brackets own rows after and before slow ends, after and before ends at full pace
+    0.000           1.15 (0.95 to 1.30) | 0.879 and 0.775, 0.830 and 0.843 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.100           1.13 (0.93 to 1.29) | 0.641 and 0.562, 0.611 and 0.604 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.200           1.07 (0.87 to 1.30) | 0.402 and 0.348, 0.393 and 0.365 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.258 minutes   1.00 (0.76 to 1.33) | 0.264 and 0.225, 0.266 and 0.226 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.280           0.95 (0.64 to 1.35) | 0.212 and 0.178, 0.218 and 0.173 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.290           0.92 (0.54 to 1.37) | 0.188 and 0.156, 0.196 and 0.149 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.300           0.87 (0.35 to 1.39) | 0.164 and 0.135, 0.174 and 0.125 | by the rules of the plan: OPEN
+    0.320           0.75 (0.00 to 1.49) | 0.116 and 0.092, 0.130 and 0.077 | by the rules of the plan: OPEN
+    0.340           0.47 (-0.04 to 1.73) | 0.069 and 0.050, 0.087 and 0.029 | by the rules of the plan: OPEN
+    0.351 same time 0.08 (0.05 to 1.90) | 0.042 and 0.026, 0.062 and 0.003 | by the rules of the plan: OPEN
+  without encounter 77: at a mark of 0.26 1.02 (0.76 to 1.38) NO SIGN OF A FULL STOP, at a mark of 0.30 0.96 (0.66 to 1.46) NO SIGN OF A FULL STOP, at a mark of 0.32 0.92 (0.58 to 1.54) NO SIGN OF A FULL STOP, at a mark of 0.35 0.78 (0.23 to 1.82) OPEN
+  how firm the two are
+    first mark: without any one of 20 encounters 0.96 to 1.05, and 0 times no number. Without encounter 77: 1.02 (0.76 to 1.38)
+        if lots say which ends are slow: no number in 0 of 100, else 95% of them from 0.76 to 1.35
+    second mark: without any one of 20 encounters 0.02 to 0.78, and 7 times no number. Without encounter 77: 0.78 (0.23 to 1.82)
+        if lots say which ends are slow: no number in 50 of 100, else 95% of them from 0.02 to 21.05
+  are the marks right for rows seconds apart?
+    in the 109 stretches that hold all three, 33 encounters: rows at the same time 0.34 (0.31 to 0.42), all rows 3 to 10 s away 0.30 (0.28 to 0.37), rows minutes apart 0.22 (0.20 to 0.27)
+    the first less the second 0.04 (0.01 to 0.07), the first less the third 0.12 (0.10 to 0.16)
+
+THE VOICE OF T-3086, delays up to 6.6 ms
+  low marks: 0.198 from rows minutes apart (9709 pairs), 0.206 from rows at the same time (567)
+  how alike a row and its neighbours are, by the seconds between them (number of neighbours):
+    before 0.6 to 1 s 0.27 (582), 1 to 1.5 s 0.28 (748), 1.5 to 2 s 0.30 (739), 2 to 3 s 0.27 (1339), 3 to 5 s 0.24 (2401), 5 to 10 s 0.22 (5302), 10 to 20 s 0.20 (8261), 20 to 30 s 0.19 (6389)
+    after  0.6 to 1 s 0.26 (538), 1 to 1.5 s 0.29 (762), 1.5 to 2 s 0.30 (765), 2 to 3 s 0.27 (1413), 3 to 5 s 0.24 (2485), 5 to 10 s 0.22 (5374), 10 to 20 s 0.19 (8735), 20 to 30 s 0.19 (6672)
+  what is left, by the low mark. In brackets own rows after and before slow ends, after and before ends at full pace
+    0.000           1.24 (0.95 to 1.55) | 0.584 and 0.501, 0.491 and 0.525 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.100           1.25 (0.91 to 1.69) | 0.384 and 0.323, 0.315 and 0.331 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.198 minutes   1.25 (0.77 to 3.40) | 0.188 and 0.149, 0.142 and 0.140 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.200           1.25 (0.77 to 3.60) | 0.184 and 0.146, 0.139 and 0.137 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.206 same time 1.25 (0.75 to 4.18) | 0.172 and 0.135, 0.128 and 0.125 | by the rules of the plan: NO SIGN OF A FULL STOP
+    0.280           nan (nan to nan) | 0.025 and 0.003, -0.002 and -0.018 | by the rules of the plan: OPEN
+    0.290           nan (nan to nan) | 0.005 and -0.014, -0.020 and -0.038 | by the rules of the plan: OPEN
+    0.300           nan (nan to nan) | -0.015 and -0.032, -0.037 and -0.057 | by the rules of the plan: OPEN
+    0.320           nan (nan to nan) | -0.055 and -0.068, -0.073 and -0.096 | by the rules of the plan: OPEN
+    0.340           nan (nan to nan) | -0.095 and -0.103, -0.108 and -0.135 | by the rules of the plan: OPEN
+  without encounter 77: at a mark of 0.20 1.18 (0.80 to 2.07) NO SIGN OF A FULL STOP, at a mark of 0.30 0.98 (0.15 to 2.94) OPEN, at a mark of 0.32 0.58 (0.07 to 2.88) OPEN, at a mark of 0.21 1.17 (0.79 to 2.17) NO SIGN OF A FULL STOP
+  how firm the two are
+    first mark: without any one of 20 encounters 1.14 to 1.35, and 0 times no number. Without encounter 77: 1.18 (0.80 to 2.07)
+        if lots say which ends are slow: no number in 0 of 100, else 95% of them from 0.60 to 1.68
+    second mark: without any one of 20 encounters 1.13 to 1.36, and 0 times no number. Without encounter 77: 1.17 (0.79 to 2.17)
+        if lots say which ends are slow: no number in 0 of 100, else 95% of them from 0.56 to 1.78
+  are the marks right for rows seconds apart?
+    in the 101 stretches that hold all three, 31 encounters: rows at the same time 0.18 (0.14 to 0.34), all rows 3 to 10 s away 0.19 (0.14 to 0.37), rows minutes apart 0.13 (0.10 to 0.24)
+    the first less the second -0.01 (-0.05 to 0.01), the first less the third 0.05 (0.03 to 0.12)
+
+ROWS THAT SOUND AT THE SAME TIME, how alike:  557 pairs, ours 0.35, T-3086 0.21
+    together for 0.15 to 0.3 s:  157 pairs, ours 0.35, T-3086 0.23
+    together for 0.3 to 0.5 s:  172 pairs, ours 0.36, T-3086 0.18
+    together for 0.5 to 1 s:  163 pairs, ours 0.37, T-3086 0.21
+    together for 1 to 99 s:   59 pairs, ours 0.32, T-3086 0.26
+    Could they be one whale, cut in two, or one noise? paces that differ by 15% or more:  340 pairs, ours 0.36, T-3086 0.24
+    both rows 28 dB or more:  185 pairs, ours 0.36, T-3086 0.23
+    both rows 28 dB or more, and paces that differ by 15% or more:   98 pairs, ours 0.38, T-3086 0.26
+    Do the clicks of the one stand in the voice of the other? 203 pairs, voices only from clicks outside the time in which both sound: 0.32 and not 0.35, less by 0.03 (0.02 to 0.06)
+        the control, 195 pairs of rows 3 to 10 s apart that lose as many clicks: 0.32 and not 0.34, less by 0.01 (0.00 to 0.03)
+        in the 64 stretches that hold all kinds, 18 encounters: at the same time 0.33 (0.30 to 0.41), from these clicks only 0.31 (0.28 to 0.39), all rows 3 to 10 s away 0.31 (0.28 to 0.40), minutes apart 0.22 (0.20 to 0.30)
+        from these clicks only, less all rows 3 to 10 s away -0.00 (-0.06 to 0.04), less rows minutes apart 0.08 (0.03 to 0.13)
+
+THE PARTS OF OUR VOICE, how alike: halves of one row | next to each other, .6 to 3 s | at the same time | minutes apart
+    all                               0.71 | 0.41 | 0.35 | 0.26
+    outline at 1.6 to 6.6 ms          0.73 | 0.43 | 0.32 | 0.27
+    outline at 6.6 to 13.2 ms         0.72 | 0.47 | 0.37 | 0.30
+    wave at .1 to 1.6 ms, the pitch   0.70 | 0.38 | 0.38 | 0.23
+    wave at 1.6 to 6.6 ms             0.53 | 0.20 | 0.17 | 0.06
+    wave at 6.6 to 13.2 ms            0.58 | 0.26 | 0.20 | 0.01
+
+ARE THE KINDS OF END MIXED UP? Laid rows with a known end, and the end that was read
+    all, laid with slow end, 881: slow 645 (73%), not found 69 (8%), too short 63 (7%), open 59 (7%), pace 24 (3%), between 16 (2%), went_on 5 (1%)
+    all, laid with end at full pace, 876: pace 674 (77%), not found 82 (9%), too short 60 (7%), open 20 (2%), between 19 (2%), slow 16 (2%), went_on 5 (1%)
+    only ends that count as sure, laid with slow end, 679: slow 596 (88%), open 49 (7%), pace 17 (3%), between 13 (2%), went_on 4 (1%)
+    only ends that count as sure, laid with end at full pace, 642: pace 591 (92%), between 18 (3%), open 16 (2%), slow 13 (2%), went_on 4 (1%)
+    these with five other rows or more within 10 s, laid with slow end, 32: slow 30 (94%), pace 1 (3%), between 1 (3%)
+    these with five other rows or more within 10 s, laid with end at full pace, 30: pace 27 (90%), between 2 (7%), slow 1 (3%)
+
+IS ANYBODY HEARD AT ALL? Rows whose end is sure, no voice needed
+    somebody begins a row within 10 s after 75% of the slow ends and 79% of the others, and has ended one within 10 s before 78% and 81%. After less before, slow ends less the others: -1 points (-11 to +6)
+    other rows within 10 s before and after: 4.7 around slow ends and 6.1 around the others, on the mean. Around the laid rows 1.4
+
+ROWS OF ANYBODY, rows whose end is sure: how many end (before) or begin (after) in a second, around 610 slow ends and 629 ends at full pace, and the one divided by the other
+    before 20 to 30 s: 0.18 and 0.19, 0.92 (0.71 to 1.10)
+    before 10 to 20 s: 0.21 and 0.25, 0.84 (0.69 to 0.93)
+    before 5 to 10 s: 0.26 and 0.32, 0.83 (0.74 to 0.90)
+    before 3 to 5 s: 0.28 and 0.36, 0.78 (0.61 to 0.89)
+    before 2 to 3 s: 0.36 and 0.37, 0.99 (0.69 to 1.21)
+    before 1.5 to 2 s: 0.33 and 0.44, 0.76 (0.50 to 1.02)
+    before 1 to 1.5 s: 0.31 and 0.39, 0.80 (0.55 to 1.04)
+    before 0.6 to 1 s: 0.30 and 0.29, 1.00 (0.60 to 1.49)
+    after  0.6 to 1 s: 0.32 and 0.32, 1.01 (0.64 to 1.49)
+    after  1 to 1.5 s: 0.32 and 0.37, 0.88 (0.58 to 1.18)
+    after  1.5 to 2 s: 0.37 and 0.45, 0.83 (0.61 to 1.00)
+    after  2 to 3 s: 0.36 and 0.35, 1.04 (0.86 to 1.36)
+    after  3 to 5 s: 0.33 and 0.32, 1.01 (0.68 to 1.19)
+    after  5 to 10 s: 0.30 and 0.27, 1.08 (0.82 to 1.24)
+    after  10 to 20 s: 0.26 and 0.24, 1.08 (0.80 to 1.25)
+    after  20 to 30 s: 0.21 and 0.21, 1.00 (0.67 to 1.24)
+
+ROWS OF ANYBODY, all rows: how many end (before) or begin (after) in a second, around 789 slow ends and 1252 ends at full pace, and the one divided by the other
+    before 20 to 30 s: 0.20 and 0.21, 0.94 (0.76 to 1.05)
+    before 10 to 20 s: 0.24 and 0.27, 0.87 (0.72 to 0.95)
+    before 5 to 10 s: 0.31 and 0.36, 0.86 (0.74 to 0.92)
+    before 3 to 5 s: 0.33 and 0.41, 0.80 (0.66 to 0.86)
+    before 2 to 3 s: 0.43 and 0.46, 0.93 (0.68 to 1.10)
+    before 1.5 to 2 s: 0.42 and 0.51, 0.84 (0.66 to 0.99)
+    before 1 to 1.5 s: 0.40 and 0.53, 0.76 (0.52 to 0.93)
+    before 0.6 to 1 s: 0.36 and 0.49, 0.73 (0.59 to 1.06)
+    after  0.6 to 1 s: 0.36 and 0.50, 0.72 (0.58 to 1.00)
+    after  1 to 1.5 s: 0.42 and 0.50, 0.84 (0.62 to 1.00)
+    after  1.5 to 2 s: 0.46 and 0.56, 0.83 (0.65 to 0.97)
+    after  2 to 3 s: 0.45 and 0.47, 0.96 (0.86 to 1.20)
+    after  3 to 5 s: 0.40 and 0.43, 0.94 (0.75 to 1.10)
+    after  5 to 10 s: 0.37 and 0.34, 1.07 (0.84 to 1.18)
+    after  10 to 20 s: 0.30 and 0.28, 1.04 (0.81 to 1.24)
+    after  20 to 30 s: 0.23 and 0.22, 1.03 (0.72 to 1.20)

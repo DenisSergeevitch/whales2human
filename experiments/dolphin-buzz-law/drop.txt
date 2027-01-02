@@ -1,0 +1,21 @@
+listed calls {2: 14, 4: 2, 5: 5, 6: 1, 7: 2, 9: 3, 10: 0, 11: 11, 12: 88, 13: 18, 15: 1} 145
+pieces {2: 166, 4: 7, 5: 4, 6: 1, 7: 55, 9: 27, 10: 315, 11: 79, 12: 69, 13: 323, 15: 59} 1105
+A. Published recipe without tag 14
+  all: slope -0.437 (-0.470 to -0.404), pieces 1105, gaps dropped 0.0%, whole dolphins dropped []
+ A1. as many pieces as listed calls
+  by product of length and gap: slope -0.380 (-0.414 to -0.345), pieces 980, gaps dropped 15.3%, whole dolphins dropped [5, 6, 12]
+  by pull on the line: slope -0.388 (-0.423 to -0.353), pieces 980, gaps dropped 9.7%, whole dolphins dropped [5, 6, 12]
+  by pull, chosen again after every piece: slope -0.387 (-0.422 to -0.352), pieces 980, gaps dropped 9.2%, whole dolphins dropped [5, 6, 12]
+  twice as many pieces, chosen again after every piece: slope -0.353 (-0.389 to -0.317), pieces 929, gaps dropped 12.9%, whole dolphins dropped [5, 6, 12]
+ A2. as many pieces as fit into the time of the listed calls, most support for each second first
+  durations as listed, by product: slope -0.301 (-0.340 to -0.263), pieces 844, gaps dropped 13.4%, whole dolphins dropped [5, 6]
+  durations as listed, by pull: slope -0.299 (-0.334 to -0.264), pieces 886, gaps dropped 8.0%, whole dolphins dropped [5, 6]
+  0.1 s more each, by product: slope -0.294 (-0.333 to -0.255), pieces 826, gaps dropped 15.7%, whole dolphins dropped [5, 6]
+  0.1 s more each, by pull: slope -0.291 (-0.327 to -0.255), pieces 863, gaps dropped 10.2%, whole dolphins dropped [5, 6]
+  0.83 s each, by product: slope -0.268 (-0.308 to -0.229), pieces 778, gaps dropped 21.6%, whole dolphins dropped [5, 6]
+  0.83 s each, by pull: slope -0.271 (-0.307 to -0.235), pieces 811, gaps dropped 15.7%, whole dolphins dropped [5, 6]
+B. Test 2 at other places, mean over dolphins (95%)
+  gaps 1 to 10: -0.056 (-0.178 to +0.065) | dolphins 7 pieces 320
+  gaps 11 to 20: -0.103 (-0.224 to +0.019) | dolphins 7 pieces 320
+  last ten gaps: -0.314 (-0.417 to -0.211) | dolphins 7 pieces 320
+  whole piece: -0.306 (-0.422 to -0.190) | dolphins 7 pieces 320

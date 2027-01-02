@@ -1,0 +1,20 @@
+all pairs: +0.21, reached by turned whales in 0.15%, 430 pairs
+
+Share of clicks that match at one delay, middle of the pairs, beside chance
+   12 to  20 degrees: 17% and 17%, highest tenth from 21% and 20%, 100 of 100 pairs
+   20 to  30 degrees: 16% and 16%, highest tenth from 20% and 18%, 75 of 75 pairs
+   30 to  60 degrees: 17% and 16%, highest tenth from 20% and 19%, 135 of 135 pairs
+   60 to 180 degrees: 16% and 17%, highest tenth from 23% and 20%, 120 of 120 pairs
+  only pairs with a share below 20%, which nine of ten have by chance: +0.20, reached by turned whales in 0.70%, 364 pairs
+
+By how steeply the click of the flatter one of the two comes in, from above or below
+  0 to 2 degrees: +0.14, reached by turned whales in 4.32%, 354 pairs
+  2 to 5 degrees: +0.35, reached by turned whales in 4.67%, 54 pairs
+  5 to 90 degrees: +0.77, reached by turned whales in 0.32%, 22 pairs
+
+The same, whales less than 60 degrees apart
+  0 to 2 degrees: +0.16, reached by turned whales in 3.71%, 264 pairs
+  2 to 5 degrees: +0.43, reached by turned whales in 4.46%, 29 pairs
+  5 to 90 degrees: +0.77, reached by turned whales in 0.59%, 17 pairs
+
+A whale moves by 0.114 degrees a minute in the middle, one of ten by more than 0.48

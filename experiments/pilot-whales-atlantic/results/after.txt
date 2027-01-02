@@ -1,0 +1,45 @@
+1. Other settings of the rule
+  as planned: visits 923, missing -0.028 (-0.113 to +0.058); mirror +0.016; loss minus mirror, 5 and 95% points -0.134 +0.043
+  visits end after 60 min: visits 1876, missing +0.012 (-0.039 to +0.064); mirror +0.034; loss minus mirror, 5 and 95% points -0.077 +0.034
+  visits end after 75 min: visits 1669, missing +0.026 (-0.031 to +0.086); mirror +0.020; loss minus mirror, 5 and 95% points -0.054 +0.069
+  visits end after 120 min: visits 1226, missing +0.004 (-0.060 to +0.072); mirror +0.024; loss minus mirror, 5 and 95% points -0.089 +0.052
+  visits end after 360 min: visits 477, missing -0.046 (-0.151 to +0.058); mirror -0.001; loss minus mirror, 5 and 95% points -0.165 +0.073
+  single pieces too: visits 1570, missing +0.011 (-0.052 to +0.073); mirror +0.005; loss minus mirror, 5 and 95% points -0.056 +0.070
+  at least 3 pieces: visits 682, missing -0.027 (-0.122 to +0.063); mirror +0.019; loss minus mirror, 5 and 95% points -0.142 +0.053
+  visits up to 24 h: visits 992, missing -0.035 (-0.118 to +0.049); mirror +0.009; loss minus mirror, 5 and 95% points -0.131 +0.041
+  comparison 2 to 14 days away: visits 548, missing -0.021 (-0.110 to +0.070); mirror -0.010; loss minus mirror, 5 and 95% points -0.108 +0.088
+  comparison 2 to 60 days away: visits 1156, missing -0.003 (-0.083 to +0.076); mirror +0.012; loss minus mirror, 5 and 95% points -0.103 +0.070
+  comparison within 2 h of the clock time: visits 1066, missing -0.013 (-0.091 to +0.065); mirror +0.007; loss minus mirror, 5 and 95% points -0.105 +0.066
+  right from the last click, 0 to 120 min: visits 923, missing -0.033 (-0.118 to +0.053); mirror +0.027; loss minus mirror, 5 and 95% points -0.151 +0.028
+  the first 15 min alone: visits 923, missing -0.061 (-0.170 to +0.046); mirror +0.054; loss minus mirror, 5 and 95% points -0.234 -0.002
+  15 to 375 min: visits 923, missing +0.002 (-0.074 to +0.081); mirror -0.023; loss minus mirror, 5 and 95% points -0.050 +0.098
+2. Longer blocks than a week
+  2 weeks: visits 923, missing -0.028 (-0.106 to +0.054); mirror +0.016; loss minus mirror, 5 and 95% points -0.141 +0.050
+  4 weeks: visits 923, missing -0.028 (-0.096 to +0.041); mirror +0.016; loss minus mirror, 5 and 95% points -0.135 +0.039
+  8 weeks: visits 923, missing -0.028 (-0.113 to +0.053); mirror +0.016; loss minus mirror, 5 and 95% points -0.150 +0.053
+3. Did the comparison times start alike? Pieces with sperm whales in the 2 h before, real visits against comparison times
+  missing before -0.034; mean share of pieces, real 0.343, comparison 0.332; after: real 0.272, expected 0.265
+4. Kinds of visits
+  five northern recorders (Heezen to Wilmington): visits 589, missing -0.041 (-0.146 to +0.066); mirror -0.017; loss minus mirror, 5 and 95% points -0.134 +0.090
+  Norfolk, Hatteras and the four southern ones, where the pilot whale is most likely the short-finned kind: visits 334, missing -0.006 (-0.136 to +0.124); mirror +0.073; loss minus mirror, 5 and 95% points -0.200 +0.042
+  Hatteras and the south alone: visits 172, missing -0.029 (-0.203 to +0.138); mirror +0.003; loss minus mirror, 5 and 95% points -0.190 +0.104
+  May 2016 to April 2017: visits 307, missing -0.006 (-0.176 to +0.154); mirror -0.019; loss minus mirror, 5 and 95% points -0.166 +0.189
+  May 2017 to April 2018: visits 297, missing -0.004 (-0.119 to +0.104); mirror -0.003; loss minus mirror, 5 and 95% points -0.144 +0.130
+  May 2018 to April 2019: visits 319, missing -0.068 (-0.241 to +0.097); mirror +0.058; loss minus mirror, 5 and 95% points -0.267 +0.026
+  first click 0 to 12 h UTC (evening and night): visits 398, missing -0.078 (-0.203 to +0.047); mirror +0.043; loss minus mirror, 5 and 95% points -0.273 +0.033
+  first click 12 to 24 h UTC (day): visits 525, missing +0.005 (-0.101 to +0.103); mirror +0.000; loss minus mirror, 5 and 95% points -0.100 +0.107
+  loudest quarter at each recorder: visits 190, missing -0.017 (-0.220 to +0.165); mirror +0.037; loss minus mirror, 5 and 95% points -0.295 +0.180
+  longer than 1 h: visits 486, missing -0.017 (-0.132 to +0.090); mirror -0.007; loss minus mirror, 5 and 95% points -0.140 +0.122
+  up to 1 h: visits 437, missing -0.041 (-0.156 to +0.071); mirror +0.041; loss minus mirror, 5 and 95% points -0.211 +0.049
+  no dolphins from 1 h before to 1 h after: visits 220, missing -0.084 (-0.248 to +0.060); mirror -0.012; loss minus mirror, 5 and 95% points -0.270 +0.119
+  with dolphins: visits 703, missing -0.010 (-0.107 to +0.088); mirror +0.026; loss minus mirror, 5 and 95% points -0.135 +0.066
+  sperm whales in more than half of the last hour before: visits 219, missing -0.049 (-0.175 to +0.067)
+  in up to half of it: visits 536, missing -0.003 (-0.123 to +0.119)
+  only in the hour before that: visits 168, missing -0.085 (-0.538 to +0.291)
+5. What the range allows
+  share of drawn weeks with a loss of 12.4% or more: 0.0003, of 10%: 0.0025, of 5%: 0.0365; upper 95% end one-sided +0.043
+6. The same rule told to find a planted loss at the REAL visits: this share of them empties the time from the first click to 135 min after
+  6%: loss found +0.030 (without it -0.028)
+  12%: loss found +0.099 (without it -0.028)
+  18%: loss found +0.152 (without it -0.028)
+  25%: loss found +0.221 (without it -0.028)

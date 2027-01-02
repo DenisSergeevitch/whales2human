@@ -1,0 +1,3997 @@
+{
+  "experiment": "frequency-precision-law",
+  "plan_commit": "ab3f1f050",
+  "parameters": {
+    "min_clicks": 3,
+    "min_ici_sec": 0.015,
+    "dedup_tol_sec": 0.002,
+    "min_type_n": 15,
+    "rarefy_k": 10,
+    "rarefy_draws": 200,
+    "date_bal_k": 5,
+    "date_bal_draws": 200,
+    "min_cohort_types": 5,
+    "n_perms": 999,
+    "base_seed": 20261226
+  },
+  "inputs": {
+    "S02": {
+      "filename": "pacific_coda_data.csv",
+      "sha256": "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
+      "hygiene": {
+        "total_rows": 24237,
+        "drop_bad_cohort": 682,
+        "drop_bad_type": 726,
+        "drop_bad_ici": 47,
+        "drop_bad_date": 36,
+        "drop_near_dup": 1060,
+        "kept_rows": 21686
+      }
+    },
+    "S782M": {
+      "filename": "data_MedSpermWhales_AnalysedCodas.csv",
+      "sha256": "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71",
+      "hygiene": {
+        "total_rows": 5291,
+        "drop_contam": 412,
+        "drop_bad_ici": 1,
+        "drop_near_dup": 103,
+        "kept_rows": 4775
+      }
+    },
+    "S01": {
+      "filename": "DominicaCodas.csv",
+      "sha256": "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
+      "hygiene": {
+        "total_rows": 8719,
+        "drop_bad_type": 600,
+        "drop_bad_ici": 13,
+        "drop_near_dup": 436,
+        "kept_rows": 7670
+      }
+    }
+  },
+  "verdicts": {
+    "tempo_mad": "NULL_OR_MIXED",
+    "rhythm_l2": "NULL_OR_MIXED",
+    "overall": "NULL_OR_MIXED"
+  },
+  "cross_cohort": {
+    "ln_count_vs_tempo_mad": {
+      "n_cohorts": 11,
+      "mean_r_partial": -0.21438960880582147,
+      "median_r_partial": -0.15120865655260568,
+      "n_positive": 2,
+      "n_negative": 9,
+      "n_sig_pos_p05": 0,
+      "n_sig_neg_p05": 2,
+      "p_sign_two_sided": 0.0654296875,
+      "p_meta_perm_two_sided": 0.008,
+      "ocean_means": {
+        "Caribbean": -0.07069944368905329,
+        "Mediterranean": -0.14221558265445663,
+        "Pacific": -0.27606509202528806
+      },
+      "ocean_counts": {
+        "Caribbean": 2,
+        "Mediterranean": 2,
+        "Pacific": 7
+      }
+    },
+    "ln_count_vs_rhythm_l2": {
+      "n_cohorts": 11,
+      "mean_r_partial": -0.3458439573379119,
+      "median_r_partial": -0.5325110508226729,
+      "n_positive": 3,
+      "n_negative": 8,
+      "n_sig_pos_p05": 0,
+      "n_sig_neg_p05": 5,
+      "p_sign_two_sided": 0.2265625,
+      "p_meta_perm_two_sided": 0.001,
+      "ocean_means": {
+        "Caribbean": -0.4201741252798113,
+        "Mediterranean": -0.21343373136305638,
+        "Pacific": -0.36243825963304216
+      },
+      "ocean_counts": {
+        "Caribbean": 2,
+        "Mediterranean": 2,
+        "Pacific": 7
+      }
+    },
+    "date_prevalence_vs_tempo_mad": {
+      "n_cohorts": 11,
+      "mean_r_partial": 0.06224844393660911,
+      "median_r_partial": 0.013582375617610725,
+      "n_positive": 7,
+      "n_negative": 4,
+      "n_sig_pos_p05": 1,
+      "n_sig_neg_p05": 1,
+      "p_sign_two_sided": 0.548828125,
+      "p_meta_perm_two_sided": 0.407,
+      "ocean_means": {
+        "Caribbean": 0.15620425360883827,
+        "Mediterranean": 0.1280344477460721,
+        "Pacific": 0.01660792579898278
+      },
+      "ocean_counts": {
+        "Caribbean": 2,
+        "Mediterranean": 2,
+        "Pacific": 7
+      }
+    },
+    "date_prevalence_vs_rhythm_l2": {
+      "n_cohorts": 11,
+      "mean_r_partial": -0.11649990673112892,
+      "median_r_partial": -0.12319976716012845,
+      "n_positive": 5,
+      "n_negative": 6,
+      "n_sig_pos_p05": 1,
+      "n_sig_neg_p05": 3,
+      "p_sign_two_sided": 1.0,
+      "p_meta_perm_two_sided": 0.124,
+      "ocean_means": {
+        "Caribbean": -0.17256629160192627,
+        "Mediterranean": 0.0035178351968239707,
+        "Pacific": -0.13477172303317336
+      },
+      "ocean_counts": {
+        "Caribbean": 2,
+        "Mediterranean": 2,
+        "Pacific": 7
+      }
+    }
+  },
+  "date_balanced_cross_cohort": {
+    "ln_count_vs_tempo_mad": {
+      "n_cohorts": 11,
+      "mean_r_partial": -0.32394196233477435,
+      "median_r_partial": -0.22398794424218482,
+      "n_positive": 2,
+      "n_negative": 9,
+      "n_sig_pos_p05": 0,
+      "n_sig_neg_p05": 3,
+      "p_sign_two_sided": 0.0654296875,
+      "p_meta_perm_two_sided": 0.001,
+      "ocean_means": {
+        "Caribbean": -0.346546029286058,
+        "Mediterranean": -0.14531666608459742,
+        "Pacific": -0.36851945642017236
+      },
+      "ocean_counts": {
+        "Caribbean": 2,
+        "Mediterranean": 2,
+        "Pacific": 7
+      }
+    },
+    "ln_count_vs_rhythm_l2": {
+      "n_cohorts": 11,
+      "mean_r_partial": -0.37047337984593065,
+      "median_r_partial": -0.4482200123732307,
+      "n_positive": 2,
+      "n_negative": 9,
+      "n_sig_pos_p05": 0,
+      "n_sig_neg_p05": 4,
+      "p_sign_two_sided": 0.0654296875,
+      "p_meta_perm_two_sided": 0.001,
+      "ocean_means": {
+        "Caribbean": -0.5785493203342938,
+        "Mediterranean": -0.16853248777287666,
+        "Pacific": -0.368720508870128
+      },
+      "ocean_counts": {
+        "Caribbean": 2,
+        "Mediterranean": 2,
+        "Pacific": 7
+      }
+    }
+  },
+  "cohorts": [
+    {
+      "cohort_id": "S01:EC1",
+      "n_calls_kept": 6828,
+      "n_dates_kept": 91,
+      "n_types_total": 24,
+      "n_types_eligible": 22,
+      "n_types_date_balanced": 21,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": 0.29496527031114206,
+          "p_perm": 0.205,
+          "r_pearson": 0.2628691032232732,
+          "rho_spearman": 0.16158194669187648,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.10623119363581521,
+          "p_perm": 0.683,
+          "r_pearson": -0.09457599062333283,
+          "rho_spearman": -0.10564973437545769,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.38626815910179424,
+          "p_perm": 0.099,
+          "r_pearson": 0.48870089871421335,
+          "rho_spearman": 0.47850747619993733,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": 0.14963781123365724,
+          "p_perm": 0.534,
+          "r_pearson": 0.30550841561793896,
+          "rho_spearman": 0.40158428853659045,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": 0.10163674553124435,
+          "p_perm": 0.66,
+          "r_pearson": 0.14017110110795364,
+          "rho_spearman": 0.1364522705207775,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.1924916140143492,
+          "p_perm": 0.436,
+          "r_pearson": -0.13670078150577505,
+          "rho_spearman": -0.041585453872998855,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "1+1+3",
+          "nclicks": 5,
+          "n_calls": 3383,
+          "ln_count": 8.12651816878071,
+          "n_dates": 68,
+          "date_prevalence": 0.7472527472527473,
+          "mean_ln_dur": 0.039312526747571956,
+          "tempo_mad": 0.21421440353002755,
+          "rhythm_l2": 0.05641597687546753
+        },
+        {
+          "coda_type": "1+31",
+          "nclicks": 4,
+          "n_calls": 51,
+          "ln_count": 3.9318256327243257,
+          "n_dates": 15,
+          "date_prevalence": 0.16483516483516483,
+          "mean_ln_dur": -0.3333710485212856,
+          "tempo_mad": 0.06321978940271412,
+          "rhythm_l2": 0.1076135858231616
+        },
+        {
+          "coda_type": "1+32",
+          "nclicks": 4,
+          "n_calls": 63,
+          "ln_count": 4.143134726391533,
+          "n_dates": 4,
+          "date_prevalence": 0.04395604395604396,
+          "mean_ln_dur": -0.9296930714715997,
+          "tempo_mad": 0.019450569942473846,
+          "rhythm_l2": 0.03263299596437225
+        },
+        {
+          "coda_type": "10i",
+          "nclicks": 10,
+          "n_calls": 48,
+          "ln_count": 3.871201010907891,
+          "n_dates": 25,
+          "date_prevalence": 0.27472527472527475,
+          "mean_ln_dur": -0.9064762348516965,
+          "tempo_mad": 0.18610269520819636,
+          "rhythm_l2": 0.08778288015609617
+        },
+        {
+          "coda_type": "2+3",
+          "nclicks": 5,
+          "n_calls": 73,
+          "ln_count": 4.290459441148391,
+          "n_dates": 11,
+          "date_prevalence": 0.12087912087912088,
+          "mean_ln_dur": -0.4232961087352924,
+          "tempo_mad": 0.034810167711899064,
+          "rhythm_l2": 0.07161196060724698
+        },
+        {
+          "coda_type": "3D",
+          "nclicks": 3,
+          "n_calls": 55,
+          "ln_count": 4.007333185232471,
+          "n_dates": 8,
+          "date_prevalence": 0.08791208791208792,
+          "mean_ln_dur": -1.1193332832912866,
+          "tempo_mad": 0.09484987672077713,
+          "rhythm_l2": 0.08984186319103393
+        },
+        {
+          "coda_type": "3R",
+          "nclicks": 3,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 9,
+          "date_prevalence": 0.0989010989010989,
+          "mean_ln_dur": -1.9809359556117105,
+          "tempo_mad": 0.1535529013521846,
+          "rhythm_l2": 0.06597630589025233
+        },
+        {
+          "coda_type": "4D",
+          "nclicks": 4,
+          "n_calls": 210,
+          "ln_count": 5.3471075307174685,
+          "n_dates": 23,
+          "date_prevalence": 0.25274725274725274,
+          "mean_ln_dur": -0.6499954582197988,
+          "tempo_mad": 0.03314078729072804,
+          "rhythm_l2": 0.03952813139718303
+        },
+        {
+          "coda_type": "4R1",
+          "nclicks": 4,
+          "n_calls": 82,
+          "ln_count": 4.406719247264253,
+          "n_dates": 29,
+          "date_prevalence": 0.31868131868131866,
+          "mean_ln_dur": -1.426099989681432,
+          "tempo_mad": 0.25912070754698296,
+          "rhythm_l2": 0.12939981350165122
+        },
+        {
+          "coda_type": "4R2",
+          "nclicks": 4,
+          "n_calls": 301,
+          "ln_count": 5.707110264748875,
+          "n_dates": 13,
+          "date_prevalence": 0.14285714285714285,
+          "mean_ln_dur": -0.029085726674183406,
+          "tempo_mad": 0.16674488331034273,
+          "rhythm_l2": 0.031293302148148766
+        },
+        {
+          "coda_type": "5R1",
+          "nclicks": 5,
+          "n_calls": 1354,
+          "ln_count": 7.21081845347222,
+          "n_dates": 69,
+          "date_prevalence": 0.7582417582417582,
+          "mean_ln_dur": -1.1080147047355735,
+          "tempo_mad": 0.04939768930676898,
+          "rhythm_l2": 0.0657636628766888
+        },
+        {
+          "coda_type": "5R2",
+          "nclicks": 5,
+          "n_calls": 259,
+          "ln_count": 5.556828061699537,
+          "n_dates": 22,
+          "date_prevalence": 0.24175824175824176,
+          "mean_ln_dur": -0.6736569478891054,
+          "tempo_mad": 0.056917744335518036,
+          "rhythm_l2": 0.039475468154810144
+        },
+        {
+          "coda_type": "5R3",
+          "nclicks": 5,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 6,
+          "date_prevalence": 0.06593406593406594,
+          "mean_ln_dur": 0.07860519622172306,
+          "tempo_mad": 0.07122897845199859,
+          "rhythm_l2": 0.05253812898731006
+        },
+        {
+          "coda_type": "6i",
+          "nclicks": 6,
+          "n_calls": 180,
+          "ln_count": 5.19295685089021,
+          "n_dates": 48,
+          "date_prevalence": 0.5274725274725275,
+          "mean_ln_dur": -1.0359401189847044,
+          "tempo_mad": 0.22494175969368932,
+          "rhythm_l2": 0.12164633309837422
+        },
+        {
+          "coda_type": "7D1",
+          "nclicks": 7,
+          "n_calls": 171,
+          "ln_count": 5.14166355650266,
+          "n_dates": 16,
+          "date_prevalence": 0.17582417582417584,
+          "mean_ln_dur": 0.17016629475302972,
+          "tempo_mad": 0.11709672100759827,
+          "rhythm_l2": 0.06187296925207795
+        },
+        {
+          "coda_type": "7D2",
+          "nclicks": 7,
+          "n_calls": 30,
+          "ln_count": 3.4011973816621555,
+          "n_dates": 9,
+          "date_prevalence": 0.0989010989010989,
+          "mean_ln_dur": 0.39639930554569586,
+          "tempo_mad": 0.05981009023249082,
+          "rhythm_l2": 0.05313714177697186
+        },
+        {
+          "coda_type": "7i",
+          "nclicks": 7,
+          "n_calls": 136,
+          "ln_count": 4.912654885736052,
+          "n_dates": 46,
+          "date_prevalence": 0.5054945054945055,
+          "mean_ln_dur": -1.0832715440009215,
+          "tempo_mad": 0.25552226412436757,
+          "rhythm_l2": 0.11617051432891394
+        },
+        {
+          "coda_type": "8D",
+          "nclicks": 8,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 8,
+          "date_prevalence": 0.08791208791208792,
+          "mean_ln_dur": 0.45103207721407995,
+          "tempo_mad": 0.09983472520738927,
+          "rhythm_l2": 0.05769879335519124
+        },
+        {
+          "coda_type": "8R",
+          "nclicks": 8,
+          "n_calls": 40,
+          "ln_count": 3.6888794541139363,
+          "n_dates": 15,
+          "date_prevalence": 0.16483516483516483,
+          "mean_ln_dur": 0.21931579823612085,
+          "tempo_mad": 0.057558309988209724,
+          "rhythm_l2": 0.10141602469425255
+        },
+        {
+          "coda_type": "8i",
+          "nclicks": 8,
+          "n_calls": 173,
+          "ln_count": 5.153291594497779,
+          "n_dates": 45,
+          "date_prevalence": 0.4945054945054945,
+          "mean_ln_dur": -1.04632718486209,
+          "tempo_mad": 0.13212334470382708,
+          "rhythm_l2": 0.08471245775194132
+        },
+        {
+          "coda_type": "9R",
+          "nclicks": 9,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 9,
+          "date_prevalence": 0.0989010989010989,
+          "mean_ln_dur": 0.25805331714652346,
+          "tempo_mad": 0.03946921753988315,
+          "rhythm_l2": 0.056815230790118416
+        },
+        {
+          "coda_type": "9i",
+          "nclicks": 9,
+          "n_calls": 127,
+          "ln_count": 4.844187086458591,
+          "n_dates": 40,
+          "date_prevalence": 0.43956043956043955,
+          "mean_ln_dur": -0.9400594891440295,
+          "tempo_mad": 0.16951703608644395,
+          "rhythm_l2": 0.08308312928359031
+        }
+      ],
+      "source_id": "S01",
+      "ocean": "Caribbean",
+      "label": "EC1"
+    },
+    {
+      "cohort_id": "S01:EC2",
+      "n_calls_kept": 842,
+      "n_dates_kept": 6,
+      "n_types_total": 15,
+      "n_types_eligible": 8,
+      "n_types_date_balanced": 7,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.43636415768924863,
+          "p_perm": 0.362,
+          "r_pearson": 0.3671019774324168,
+          "rho_spearman": 0.5542570966186618,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.7341170569238074,
+          "p_perm": 0.101,
+          "r_pearson": -0.5828448269769626,
+          "rho_spearman": -0.8313856449279928,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": -0.0738596518841177,
+          "p_perm": 0.92,
+          "r_pearson": 0.5083637193784484,
+          "rho_spearman": 0.45643546458763845,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": -0.49477039443750975,
+          "p_perm": 0.272,
+          "r_pearson": -0.7927345301065176,
+          "rho_spearman": -0.7302967433402215,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.7947288041033603,
+          "p_perm": 0.149,
+          "r_pearson": 0.11517796315604767,
+          "rho_spearman": 0.40006613209931935,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.9646070266542386,
+          "p_perm": 0.018,
+          "r_pearson": -0.23505421647766836,
+          "rho_spearman": -0.21821789023599236,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "1+1+3",
+          "nclicks": 5,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 1,
+          "date_prevalence": 0.16666666666666666,
+          "mean_ln_dur": -0.2664979401335267,
+          "tempo_mad": 0.05888739971204378,
+          "rhythm_l2": 0.05068403729018311
+        },
+        {
+          "coda_type": "10R",
+          "nclicks": 10,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 5,
+          "date_prevalence": 0.8333333333333334,
+          "mean_ln_dur": 0.45662479205345635,
+          "tempo_mad": 0.06544522195664479,
+          "rhythm_l2": 0.027789927138148728
+        },
+        {
+          "coda_type": "4R2",
+          "nclicks": 4,
+          "n_calls": 37,
+          "ln_count": 3.6109179126442243,
+          "n_dates": 6,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": -0.08739066998620341,
+          "tempo_mad": 0.11398148477176234,
+          "rhythm_l2": 0.03725818139059262
+        },
+        {
+          "coda_type": "5R3",
+          "nclicks": 5,
+          "n_calls": 616,
+          "ln_count": 6.423246963533519,
+          "n_dates": 6,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": 0.15159857933467033,
+          "tempo_mad": 0.10384781924066971,
+          "rhythm_l2": 0.02030037413330311
+        },
+        {
+          "coda_type": "6R",
+          "nclicks": 6,
+          "n_calls": 64,
+          "ln_count": 4.1588830833596715,
+          "n_dates": 6,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": 0.37070068086998326,
+          "tempo_mad": 0.14106598468202175,
+          "rhythm_l2": 0.02349998579836492
+        },
+        {
+          "coda_type": "7R",
+          "nclicks": 7,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 5,
+          "date_prevalence": 0.8333333333333334,
+          "mean_ln_dur": 0.39291773281240905,
+          "tempo_mad": 0.0992578290469877,
+          "rhythm_l2": 0.02738708660152058
+        },
+        {
+          "coda_type": "8R",
+          "nclicks": 8,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 5,
+          "date_prevalence": 0.8333333333333334,
+          "mean_ln_dur": 0.38968107879127645,
+          "tempo_mad": 0.12401776218434872,
+          "rhythm_l2": 0.04050498136202428
+        },
+        {
+          "coda_type": "9R",
+          "nclicks": 9,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 6,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": 0.40035260232885844,
+          "tempo_mad": 0.062229011533093015,
+          "rhythm_l2": 0.024481223535456068
+        }
+      ],
+      "source_id": "S01",
+      "ocean": "Caribbean",
+      "label": "EC2"
+    },
+    {
+      "cohort_id": "S02:FP",
+      "n_calls_kept": 2465,
+      "n_dates_kept": 27,
+      "n_types_total": 72,
+      "n_types_eligible": 31,
+      "n_types_date_balanced": 27,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.07779318542889177,
+          "p_perm": 0.697,
+          "r_pearson": -0.1493652611164938,
+          "rho_spearman": -0.03328626794785445,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": 0.002169828645406016,
+          "p_perm": 0.992,
+          "r_pearson": -0.02110988965280617,
+          "rho_spearman": 0.01896308598241405,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.33948767734386276,
+          "p_perm": 0.08,
+          "r_pearson": 0.3455906026202352,
+          "rho_spearman": 0.4821053524861205,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": 0.4789427952600024,
+          "p_perm": 0.013,
+          "r_pearson": 0.5010569352925921,
+          "rho_spearman": 0.49808115904920924,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.22398794424218482,
+          "p_perm": 0.276,
+          "r_pearson": -0.2575605790295188,
+          "rho_spearman": -0.1500153395215238,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.1274057984743467,
+          "p_perm": 0.543,
+          "r_pearson": -0.13082133932388776,
+          "rho_spearman": -0.10693557807033263,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "311",
+          "nclicks": 3,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 10,
+          "date_prevalence": 0.37037037037037035,
+          "mean_ln_dur": -0.6405466000459398,
+          "tempo_mad": 0.10590839760107292,
+          "rhythm_l2": 0.12306991150352692
+        },
+        {
+          "coda_type": "312",
+          "nclicks": 3,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 6,
+          "date_prevalence": 0.2222222222222222,
+          "mean_ln_dur": -0.8277087760501882,
+          "tempo_mad": 0.07643627731143138,
+          "rhythm_l2": 0.047100891583882844
+        },
+        {
+          "coda_type": "315",
+          "nclicks": 3,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 5,
+          "date_prevalence": 0.18518518518518517,
+          "mean_ln_dur": -0.6459954892965135,
+          "tempo_mad": 0.03737111349967445,
+          "rhythm_l2": 0.03621233129358465
+        },
+        {
+          "coda_type": "34",
+          "nclicks": 3,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 4,
+          "date_prevalence": 0.14814814814814814,
+          "mean_ln_dur": -0.37950214450721936,
+          "tempo_mad": 0.014342799017889674,
+          "rhythm_l2": 0.019052488152961174
+        },
+        {
+          "coda_type": "35",
+          "nclicks": 3,
+          "n_calls": 152,
+          "ln_count": 5.0238805208462765,
+          "n_dates": 14,
+          "date_prevalence": 0.5185185185185185,
+          "mean_ln_dur": -0.43549177046201465,
+          "tempo_mad": 0.08842460355527935,
+          "rhythm_l2": 0.06538304108436375
+        },
+        {
+          "coda_type": "38",
+          "nclicks": 3,
+          "n_calls": 28,
+          "ln_count": 3.332204510175204,
+          "n_dates": 8,
+          "date_prevalence": 0.2962962962962963,
+          "mean_ln_dur": 0.13108968615373076,
+          "tempo_mad": 0.045306405384937916,
+          "rhythm_l2": 0.046215420557470056
+        },
+        {
+          "coda_type": "410",
+          "nclicks": 4,
+          "n_calls": 31,
+          "ln_count": 3.4339872044851463,
+          "n_dates": 4,
+          "date_prevalence": 0.14814814814814814,
+          "mean_ln_dur": -0.16003147617284755,
+          "tempo_mad": 0.03712857558800868,
+          "rhythm_l2": 0.023672167309513426
+        },
+        {
+          "coda_type": "411",
+          "nclicks": 4,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 11,
+          "date_prevalence": 0.4074074074074074,
+          "mean_ln_dur": -0.5957491441941895,
+          "tempo_mad": 0.344931353464573,
+          "rhythm_l2": 0.17951149470275365
+        },
+        {
+          "coda_type": "414",
+          "nclicks": 4,
+          "n_calls": 88,
+          "ln_count": 4.477336814478207,
+          "n_dates": 15,
+          "date_prevalence": 0.5555555555555556,
+          "mean_ln_dur": -0.22480409579882207,
+          "tempo_mad": 0.296256032379525,
+          "rhythm_l2": 0.11067419261320134
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 164,
+          "ln_count": 5.099866427824199,
+          "n_dates": 14,
+          "date_prevalence": 0.5185185185185185,
+          "mean_ln_dur": -0.665828755791887,
+          "tempo_mad": 0.15863101640681265,
+          "rhythm_l2": 0.03957066215033066
+        },
+        {
+          "coda_type": "43",
+          "nclicks": 4,
+          "n_calls": 29,
+          "ln_count": 3.367295829986474,
+          "n_dates": 10,
+          "date_prevalence": 0.37037037037037035,
+          "mean_ln_dur": -0.06310186464042954,
+          "tempo_mad": 0.3120601193663849,
+          "rhythm_l2": 0.06672378685998492
+        },
+        {
+          "coda_type": "45",
+          "nclicks": 4,
+          "n_calls": 66,
+          "ln_count": 4.189654742026425,
+          "n_dates": 12,
+          "date_prevalence": 0.4444444444444444,
+          "mean_ln_dur": -0.969295370542588,
+          "tempo_mad": 0.16825799013473067,
+          "rhythm_l2": 0.11234913910575543
+        },
+        {
+          "coda_type": "48",
+          "nclicks": 4,
+          "n_calls": 26,
+          "ln_count": 3.258096538021482,
+          "n_dates": 5,
+          "date_prevalence": 0.18518518518518517,
+          "mean_ln_dur": 0.1253469734362152,
+          "tempo_mad": 0.044236413113804884,
+          "rhythm_l2": 0.06443306234848128
+        },
+        {
+          "coda_type": "49",
+          "nclicks": 4,
+          "n_calls": 114,
+          "ln_count": 4.736198448394496,
+          "n_dates": 13,
+          "date_prevalence": 0.48148148148148145,
+          "mean_ln_dur": 0.035273528452250916,
+          "tempo_mad": 0.28690164289145476,
+          "rhythm_l2": 0.1099317796291531
+        },
+        {
+          "coda_type": "511",
+          "nclicks": 5,
+          "n_calls": 72,
+          "ln_count": 4.276666119016055,
+          "n_dates": 16,
+          "date_prevalence": 0.5925925925925926,
+          "mean_ln_dur": -0.025524600805305345,
+          "tempo_mad": 0.3094424905623601,
+          "rhythm_l2": 0.18312736477750804
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 29,
+          "ln_count": 3.367295829986474,
+          "n_dates": 9,
+          "date_prevalence": 0.3333333333333333,
+          "mean_ln_dur": 0.013208144734942733,
+          "tempo_mad": 0.2752681775148163,
+          "rhythm_l2": 0.15373689411049798
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 27,
+          "ln_count": 3.295836866004329,
+          "n_dates": 14,
+          "date_prevalence": 0.5185185185185185,
+          "mean_ln_dur": -0.10578701925417391,
+          "tempo_mad": 0.17858462107267348,
+          "rhythm_l2": 0.1378171052849927
+        },
+        {
+          "coda_type": "53",
+          "nclicks": 5,
+          "n_calls": 16,
+          "ln_count": 2.772588722239781,
+          "n_dates": 9,
+          "date_prevalence": 0.3333333333333333,
+          "mean_ln_dur": -0.8769912955054598,
+          "tempo_mad": 0.31298823813148735,
+          "rhythm_l2": 0.16453617552617128
+        },
+        {
+          "coda_type": "54",
+          "nclicks": 5,
+          "n_calls": 136,
+          "ln_count": 4.912654885736052,
+          "n_dates": 11,
+          "date_prevalence": 0.4074074074074074,
+          "mean_ln_dur": 0.28367165880335377,
+          "tempo_mad": 0.06241990749886584,
+          "rhythm_l2": 0.102765144665596
+        },
+        {
+          "coda_type": "55",
+          "nclicks": 5,
+          "n_calls": 83,
+          "ln_count": 4.418840607796598,
+          "n_dates": 14,
+          "date_prevalence": 0.5185185185185185,
+          "mean_ln_dur": 0.3397443977894127,
+          "tempo_mad": 0.06079362553906016,
+          "rhythm_l2": 0.131829817804851
+        },
+        {
+          "coda_type": "57",
+          "nclicks": 5,
+          "n_calls": 160,
+          "ln_count": 5.075173815233827,
+          "n_dates": 17,
+          "date_prevalence": 0.6296296296296297,
+          "mean_ln_dur": 0.07285584705256061,
+          "tempo_mad": 0.09082226220082168,
+          "rhythm_l2": 0.1043112500611863
+        },
+        {
+          "coda_type": "610",
+          "nclicks": 6,
+          "n_calls": 50,
+          "ln_count": 3.912023005428146,
+          "n_dates": 17,
+          "date_prevalence": 0.6296296296296297,
+          "mean_ln_dur": 0.27847555237220706,
+          "tempo_mad": 0.20316832444176794,
+          "rhythm_l2": 0.2632688859989302
+        },
+        {
+          "coda_type": "611",
+          "nclicks": 6,
+          "n_calls": 346,
+          "ln_count": 5.846438775057725,
+          "n_dates": 20,
+          "date_prevalence": 0.7407407407407407,
+          "mean_ln_dur": 0.26655710932454696,
+          "tempo_mad": 0.09444295009655936,
+          "rhythm_l2": 0.06639251771750905
+        },
+        {
+          "coda_type": "612",
+          "nclicks": 6,
+          "n_calls": 69,
+          "ln_count": 4.23410650459726,
+          "n_dates": 2,
+          "date_prevalence": 0.07407407407407407,
+          "mean_ln_dur": 0.4777136693864514,
+          "tempo_mad": 0.039009769331145,
+          "rhythm_l2": 0.023306107634115784
+        },
+        {
+          "coda_type": "614",
+          "nclicks": 6,
+          "n_calls": 236,
+          "ln_count": 5.4638318050256105,
+          "n_dates": 19,
+          "date_prevalence": 0.7037037037037037,
+          "mean_ln_dur": 0.5191939386677236,
+          "tempo_mad": 0.06399174376801452,
+          "rhythm_l2": 0.07893899404422255
+        },
+        {
+          "coda_type": "65",
+          "nclicks": 6,
+          "n_calls": 43,
+          "ln_count": 3.7612001156935624,
+          "n_dates": 2,
+          "date_prevalence": 0.07407407407407407,
+          "mean_ln_dur": 0.5980881017118125,
+          "tempo_mad": 0.030395868933836643,
+          "rhythm_l2": 0.025126000673258434
+        },
+        {
+          "coda_type": "66",
+          "nclicks": 6,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 12,
+          "date_prevalence": 0.4444444444444444,
+          "mean_ln_dur": 0.13548408983073398,
+          "tempo_mad": 0.3711836872095504,
+          "rhythm_l2": 0.0797641159113858
+        },
+        {
+          "coda_type": "710",
+          "nclicks": 7,
+          "n_calls": 65,
+          "ln_count": 4.174387269895637,
+          "n_dates": 11,
+          "date_prevalence": 0.4074074074074074,
+          "mean_ln_dur": 0.3729896550232937,
+          "tempo_mad": 0.1409729587948454,
+          "rhythm_l2": 0.1139786065625975
+        },
+        {
+          "coda_type": "714",
+          "nclicks": 7,
+          "n_calls": 47,
+          "ln_count": 3.8501476017100584,
+          "n_dates": 11,
+          "date_prevalence": 0.4074074074074074,
+          "mean_ln_dur": 0.6894171814097008,
+          "tempo_mad": 0.057225819599224355,
+          "rhythm_l2": 0.046595006547206504
+        },
+        {
+          "coda_type": "77",
+          "nclicks": 7,
+          "n_calls": 21,
+          "ln_count": 3.044522437723423,
+          "n_dates": 7,
+          "date_prevalence": 0.25925925925925924,
+          "mean_ln_dur": 0.2967625517369683,
+          "tempo_mad": 0.132964766016097,
+          "rhythm_l2": 0.100097386727302
+        },
+        {
+          "coda_type": "79",
+          "nclicks": 7,
+          "n_calls": 41,
+          "ln_count": 3.713572066704308,
+          "n_dates": 10,
+          "date_prevalence": 0.37037037037037035,
+          "mean_ln_dur": 0.38986429249980414,
+          "tempo_mad": 0.13610450247951197,
+          "rhythm_l2": 0.14175959367804947
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "FP"
+    },
+    {
+      "cohort_id": "S02:PALI",
+      "n_calls_kept": 2038,
+      "n_dates_kept": 15,
+      "n_types_total": 64,
+      "n_types_eligible": 27,
+      "n_types_date_balanced": 26,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.5669199010245818,
+          "p_perm": 0.006,
+          "r_pearson": -0.5510798956947396,
+          "rho_spearman": -0.5668041516974979,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.5935863956260706,
+          "p_perm": 0.003,
+          "r_pearson": -0.5373192227377311,
+          "rho_spearman": -0.6211636015909001,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": -0.246448773995666,
+          "p_perm": 0.237,
+          "r_pearson": -0.19280691310571635,
+          "rho_spearman": -0.14176301753169016,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": -0.44485961959019094,
+          "p_perm": 0.03,
+          "r_pearson": -0.3329374895196975,
+          "rho_spearman": -0.4145027360437462,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.5838339210878505,
+          "p_perm": 0.009,
+          "r_pearson": -0.5790258959140272,
+          "rho_spearman": -0.6314350070067527,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.5500215623745802,
+          "p_perm": 0.008,
+          "r_pearson": -0.5005586720695724,
+          "rho_spearman": -0.5168463139692325,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "1011",
+          "nclicks": 10,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 9,
+          "date_prevalence": 0.6,
+          "mean_ln_dur": -0.2281126561483922,
+          "tempo_mad": 0.22446589917349521,
+          "rhythm_l2": 0.09824144379096625
+        },
+        {
+          "coda_type": "102",
+          "nclicks": 10,
+          "n_calls": 50,
+          "ln_count": 3.912023005428146,
+          "n_dates": 9,
+          "date_prevalence": 0.6,
+          "mean_ln_dur": -0.48129276573827284,
+          "tempo_mad": 0.08563674923668899,
+          "rhythm_l2": 0.06228454648020918
+        },
+        {
+          "coda_type": "315",
+          "nclicks": 3,
+          "n_calls": 35,
+          "ln_count": 3.5553480614894135,
+          "n_dates": 4,
+          "date_prevalence": 0.26666666666666666,
+          "mean_ln_dur": -0.7599864152075676,
+          "tempo_mad": 0.050874792713935406,
+          "rhythm_l2": 0.0406629790463393
+        },
+        {
+          "coda_type": "35",
+          "nclicks": 3,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 8,
+          "date_prevalence": 0.5333333333333333,
+          "mean_ln_dur": -0.42825033978748545,
+          "tempo_mad": 0.0891864373184501,
+          "rhythm_l2": 0.08455114503133969
+        },
+        {
+          "coda_type": "411",
+          "nclicks": 4,
+          "n_calls": 399,
+          "ln_count": 5.988961416889864,
+          "n_dates": 15,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": -0.40204618195036884,
+          "tempo_mad": 0.12452413863590384,
+          "rhythm_l2": 0.06495139070438526
+        },
+        {
+          "coda_type": "412",
+          "nclicks": 4,
+          "n_calls": 154,
+          "ln_count": 5.0369526024136295,
+          "n_dates": 11,
+          "date_prevalence": 0.7333333333333333,
+          "mean_ln_dur": -0.49742666338897457,
+          "tempo_mad": 0.08036773701361201,
+          "rhythm_l2": 0.053554949319177314
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 9,
+          "date_prevalence": 0.6,
+          "mean_ln_dur": -0.7827765907007436,
+          "tempo_mad": 0.4040853548191869,
+          "rhythm_l2": 0.06859995785236263
+        },
+        {
+          "coda_type": "45",
+          "nclicks": 4,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 5,
+          "date_prevalence": 0.3333333333333333,
+          "mean_ln_dur": -0.9233770672580434,
+          "tempo_mad": 0.157576016930021,
+          "rhythm_l2": 0.135353143680086
+        },
+        {
+          "coda_type": "48",
+          "nclicks": 4,
+          "n_calls": 64,
+          "ln_count": 4.1588830833596715,
+          "n_dates": 10,
+          "date_prevalence": 0.6666666666666666,
+          "mean_ln_dur": -0.006661471579920762,
+          "tempo_mad": 0.052619424423534386,
+          "rhythm_l2": 0.03804658864970246
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 16,
+          "ln_count": 2.772588722239781,
+          "n_dates": 8,
+          "date_prevalence": 0.5333333333333333,
+          "mean_ln_dur": -0.39938176295365324,
+          "tempo_mad": 0.2529257982512557,
+          "rhythm_l2": 0.2212111673190096
+        },
+        {
+          "coda_type": "514",
+          "nclicks": 5,
+          "n_calls": 194,
+          "ln_count": 5.267858159063328,
+          "n_dates": 8,
+          "date_prevalence": 0.5333333333333333,
+          "mean_ln_dur": -0.5215311294606215,
+          "tempo_mad": 0.10693494885237236,
+          "rhythm_l2": 0.08716060092031461
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 38,
+          "ln_count": 3.6375861597263857,
+          "n_dates": 7,
+          "date_prevalence": 0.4666666666666667,
+          "mean_ln_dur": -0.07099358634279918,
+          "tempo_mad": 0.1381917612893105,
+          "rhythm_l2": 0.08052899127305571
+        },
+        {
+          "coda_type": "53",
+          "nclicks": 5,
+          "n_calls": 26,
+          "ln_count": 3.258096538021482,
+          "n_dates": 8,
+          "date_prevalence": 0.5333333333333333,
+          "mean_ln_dur": -0.7767152272256299,
+          "tempo_mad": 0.21654102101243072,
+          "rhythm_l2": 0.11399443822294736
+        },
+        {
+          "coda_type": "61",
+          "nclicks": 6,
+          "n_calls": 55,
+          "ln_count": 4.007333185232471,
+          "n_dates": 10,
+          "date_prevalence": 0.6666666666666666,
+          "mean_ln_dur": -0.3594124391796881,
+          "tempo_mad": 0.10898451439673977,
+          "rhythm_l2": 0.1299086615964783
+        },
+        {
+          "coda_type": "610",
+          "nclicks": 6,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 5,
+          "date_prevalence": 0.3333333333333333,
+          "mean_ln_dur": -0.10620750010552273,
+          "tempo_mad": 0.32760681646413475,
+          "rhythm_l2": 0.2414918597127307
+        },
+        {
+          "coda_type": "64",
+          "nclicks": 6,
+          "n_calls": 34,
+          "ln_count": 3.5263605246161616,
+          "n_dates": 11,
+          "date_prevalence": 0.7333333333333333,
+          "mean_ln_dur": -0.7988661690487606,
+          "tempo_mad": 0.16188964177469642,
+          "rhythm_l2": 0.10152210853999694
+        },
+        {
+          "coda_type": "67",
+          "nclicks": 6,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 8,
+          "date_prevalence": 0.5333333333333333,
+          "mean_ln_dur": -0.20437612273905648,
+          "tempo_mad": 0.10203207873524772,
+          "rhythm_l2": 0.159814618297394
+        },
+        {
+          "coda_type": "711",
+          "nclicks": 7,
+          "n_calls": 134,
+          "ln_count": 4.897839799950911,
+          "n_dates": 11,
+          "date_prevalence": 0.7333333333333333,
+          "mean_ln_dur": -0.14335097232216268,
+          "tempo_mad": 0.13993197958035475,
+          "rhythm_l2": 0.06528779383583642
+        },
+        {
+          "coda_type": "715",
+          "nclicks": 7,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 6,
+          "date_prevalence": 0.4,
+          "mean_ln_dur": -0.7628369338898802,
+          "tempo_mad": 0.24501358468554726,
+          "rhythm_l2": 0.12238557390889132
+        },
+        {
+          "coda_type": "72",
+          "nclicks": 7,
+          "n_calls": 25,
+          "ln_count": 3.2188758248682006,
+          "n_dates": 10,
+          "date_prevalence": 0.6666666666666666,
+          "mean_ln_dur": -0.6714021582224415,
+          "tempo_mad": 0.16715063557063592,
+          "rhythm_l2": 0.06838744799366482
+        },
+        {
+          "coda_type": "73",
+          "nclicks": 7,
+          "n_calls": 180,
+          "ln_count": 5.19295685089021,
+          "n_dates": 14,
+          "date_prevalence": 0.9333333333333333,
+          "mean_ln_dur": -0.4179787454025336,
+          "tempo_mad": 0.07598410289825197,
+          "rhythm_l2": 0.06812876935339529
+        },
+        {
+          "coda_type": "82",
+          "nclicks": 8,
+          "n_calls": 108,
+          "ln_count": 4.68213122712422,
+          "n_dates": 12,
+          "date_prevalence": 0.8,
+          "mean_ln_dur": -0.4188097564962994,
+          "tempo_mad": 0.12746835712644908,
+          "rhythm_l2": 0.08355684256289228
+        },
+        {
+          "coda_type": "83",
+          "nclicks": 8,
+          "n_calls": 29,
+          "ln_count": 3.367295829986474,
+          "n_dates": 10,
+          "date_prevalence": 0.6666666666666666,
+          "mean_ln_dur": -0.0264990487207219,
+          "tempo_mad": 0.2748640569951387,
+          "rhythm_l2": 0.2146999025077486
+        },
+        {
+          "coda_type": "85",
+          "nclicks": 8,
+          "n_calls": 30,
+          "ln_count": 3.4011973816621555,
+          "n_dates": 7,
+          "date_prevalence": 0.4666666666666667,
+          "mean_ln_dur": -0.6730765477730285,
+          "tempo_mad": 0.08891678718169067,
+          "rhythm_l2": 0.10326925778238101
+        },
+        {
+          "coda_type": "88",
+          "nclicks": 8,
+          "n_calls": 16,
+          "ln_count": 2.772588722239781,
+          "n_dates": 9,
+          "date_prevalence": 0.6,
+          "mean_ln_dur": 0.03442406607833587,
+          "tempo_mad": 0.4129639486490346,
+          "rhythm_l2": 0.19342903080957868
+        },
+        {
+          "coda_type": "94",
+          "nclicks": 9,
+          "n_calls": 58,
+          "ln_count": 4.060443010546419,
+          "n_dates": 10,
+          "date_prevalence": 0.6666666666666666,
+          "mean_ln_dur": -0.5526476317112636,
+          "tempo_mad": 0.10253536887012608,
+          "rhythm_l2": 0.048338597742300767
+        },
+        {
+          "coda_type": "95",
+          "nclicks": 9,
+          "n_calls": 92,
+          "ln_count": 4.5217885770490405,
+          "n_dates": 11,
+          "date_prevalence": 0.7333333333333333,
+          "mean_ln_dur": -0.3181868906781556,
+          "tempo_mad": 0.11239052633528361,
+          "rhythm_l2": 0.07420620229197976
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "PALI"
+    },
+    {
+      "cohort_id": "S02:PO",
+      "n_calls_kept": 1979,
+      "n_dates_kept": 15,
+      "n_types_total": 54,
+      "n_types_eligible": 18,
+      "n_types_date_balanced": 18,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.7286635983681693,
+          "p_perm": 0.003,
+          "r_pearson": -0.716926371679244,
+          "rho_spearman": -0.7585139318885449,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.592498657486511,
+          "p_perm": 0.01,
+          "r_pearson": -0.49596109797855675,
+          "rho_spearman": -0.5149638802889577,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": -0.6248264408123776,
+          "p_perm": 0.015,
+          "r_pearson": -0.5985914067325944,
+          "rho_spearman": -0.7103700254503343,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": -0.5477071344027984,
+          "p_perm": 0.01,
+          "r_pearson": -0.40096134937740896,
+          "rho_spearman": -0.3557050493470195,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.8329629025241748,
+          "p_perm": 0.001,
+          "r_pearson": -0.8251345318469681,
+          "rho_spearman": -0.8142414860681114,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.6142054022566665,
+          "p_perm": 0.007,
+          "r_pearson": -0.5201638932845953,
+          "rho_spearman": -0.5500515995872033,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "1012",
+          "nclicks": 10,
+          "n_calls": 18,
+          "ln_count": 2.8903717578961645,
+          "n_dates": 6,
+          "date_prevalence": 0.4,
+          "mean_ln_dur": 0.5282774298132791,
+          "tempo_mad": 0.2770364641393205,
+          "rhythm_l2": 0.08821074823023435
+        },
+        {
+          "coda_type": "414",
+          "nclicks": 4,
+          "n_calls": 29,
+          "ln_count": 3.367295829986474,
+          "n_dates": 5,
+          "date_prevalence": 0.3333333333333333,
+          "mean_ln_dur": -0.15474470551544717,
+          "tempo_mad": 0.2141228453219294,
+          "rhythm_l2": 0.06583290234327846
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 5,
+          "date_prevalence": 0.3333333333333333,
+          "mean_ln_dur": -0.46542031574943554,
+          "tempo_mad": 0.18803820923371944,
+          "rhythm_l2": 0.030868332353845566
+        },
+        {
+          "coda_type": "43",
+          "nclicks": 4,
+          "n_calls": 167,
+          "ln_count": 5.117993812416755,
+          "n_dates": 15,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": -0.13650511607956858,
+          "tempo_mad": 0.06620663029836389,
+          "rhythm_l2": 0.03574676551878934
+        },
+        {
+          "coda_type": "51",
+          "nclicks": 5,
+          "n_calls": 52,
+          "ln_count": 3.9512437185814275,
+          "n_dates": 11,
+          "date_prevalence": 0.7333333333333333,
+          "mean_ln_dur": -0.2804896814870393,
+          "tempo_mad": 0.1229170120546967,
+          "rhythm_l2": 0.03710900335273103
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 7,
+          "date_prevalence": 0.4666666666666667,
+          "mean_ln_dur": 0.10290918212231658,
+          "tempo_mad": 0.20472022753851257,
+          "rhythm_l2": 0.07053906827682896
+        },
+        {
+          "coda_type": "515",
+          "nclicks": 5,
+          "n_calls": 437,
+          "ln_count": 6.07993319509559,
+          "n_dates": 15,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": 0.19153967077359593,
+          "tempo_mad": 0.046631938815761026,
+          "rhythm_l2": 0.024026822376895702
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 69,
+          "ln_count": 4.23410650459726,
+          "n_dates": 14,
+          "date_prevalence": 0.9333333333333333,
+          "mean_ln_dur": 0.02169862131800992,
+          "tempo_mad": 0.12353989628291755,
+          "rhythm_l2": 0.07834227279673214
+        },
+        {
+          "coda_type": "610",
+          "nclicks": 6,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 7,
+          "date_prevalence": 0.4666666666666667,
+          "mean_ln_dur": 0.3293192745157828,
+          "tempo_mad": 0.23543439143312078,
+          "rhythm_l2": 0.19335050107540486
+        },
+        {
+          "coda_type": "613",
+          "nclicks": 6,
+          "n_calls": 223,
+          "ln_count": 5.407171771460119,
+          "n_dates": 14,
+          "date_prevalence": 0.9333333333333333,
+          "mean_ln_dur": 0.19457481804494395,
+          "tempo_mad": 0.04320868511585345,
+          "rhythm_l2": 0.03204854413623472
+        },
+        {
+          "coda_type": "66",
+          "nclicks": 6,
+          "n_calls": 40,
+          "ln_count": 3.6888794541139363,
+          "n_dates": 11,
+          "date_prevalence": 0.7333333333333333,
+          "mean_ln_dur": -0.17395073148994863,
+          "tempo_mad": 0.33440146877490773,
+          "rhythm_l2": 0.0455420706987067
+        },
+        {
+          "coda_type": "68",
+          "nclicks": 6,
+          "n_calls": 165,
+          "ln_count": 5.10594547390058,
+          "n_dates": 15,
+          "date_prevalence": 1.0,
+          "mean_ln_dur": 0.33147003317025786,
+          "tempo_mad": 0.09331192963964714,
+          "rhythm_l2": 0.04274755290685843
+        },
+        {
+          "coda_type": "712",
+          "nclicks": 7,
+          "n_calls": 110,
+          "ln_count": 4.700480365792417,
+          "n_dates": 13,
+          "date_prevalence": 0.8666666666666667,
+          "mean_ln_dur": -0.2636843812657211,
+          "tempo_mad": 0.0890755308532794,
+          "rhythm_l2": 0.037606729344871616
+        },
+        {
+          "coda_type": "79",
+          "nclicks": 7,
+          "n_calls": 123,
+          "ln_count": 4.812184355372417,
+          "n_dates": 14,
+          "date_prevalence": 0.9333333333333333,
+          "mean_ln_dur": 0.4887309190681211,
+          "tempo_mad": 0.1478081994202179,
+          "rhythm_l2": 0.06742752622278565
+        },
+        {
+          "coda_type": "86",
+          "nclicks": 8,
+          "n_calls": 32,
+          "ln_count": 3.4657359027997265,
+          "n_dates": 8,
+          "date_prevalence": 0.5333333333333333,
+          "mean_ln_dur": 0.23585345643761657,
+          "tempo_mad": 0.10356651702652925,
+          "rhythm_l2": 0.06998352305970724
+        },
+        {
+          "coda_type": "88",
+          "nclicks": 8,
+          "n_calls": 50,
+          "ln_count": 3.912023005428146,
+          "n_dates": 13,
+          "date_prevalence": 0.8666666666666667,
+          "mean_ln_dur": 0.60723853795139,
+          "tempo_mad": 0.1634237313163615,
+          "rhythm_l2": 0.07423792569161773
+        },
+        {
+          "coda_type": "89",
+          "nclicks": 8,
+          "n_calls": 187,
+          "ln_count": 5.231108616854587,
+          "n_dates": 13,
+          "date_prevalence": 0.8666666666666667,
+          "mean_ln_dur": -0.14472348000612262,
+          "tempo_mad": 0.11800294835711103,
+          "rhythm_l2": 0.03778229354206527
+        },
+        {
+          "coda_type": "91",
+          "nclicks": 9,
+          "n_calls": 66,
+          "ln_count": 4.189654742026425,
+          "n_dates": 12,
+          "date_prevalence": 0.8,
+          "mean_ln_dur": 0.29617600291321394,
+          "tempo_mad": 0.26253008168491954,
+          "rhythm_l2": 0.0829763892982657
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "PO"
+    },
+    {
+      "cohort_id": "S02:REG",
+      "n_calls_kept": 8017,
+      "n_dates_kept": 50,
+      "n_types_total": 74,
+      "n_types_eligible": 36,
+      "n_types_date_balanced": 33,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.32620952022778893,
+          "p_perm": 0.07,
+          "r_pearson": -0.3273534622657195,
+          "rho_spearman": -0.31052463790530443,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.6633864656837544,
+          "p_perm": 0.001,
+          "r_pearson": -0.66410332303707,
+          "rho_spearman": -0.7149018715954211,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": -0.02311528933706,
+          "p_perm": 0.904,
+          "r_pearson": -0.07760235170929845,
+          "rho_spearman": -0.026652935172814786,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": -0.5776872963915689,
+          "p_perm": 0.001,
+          "r_pearson": -0.5547986673956569,
+          "rho_spearman": -0.6561514861867833,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.3828220740476381,
+          "p_perm": 0.026,
+          "r_pearson": -0.4064726030767617,
+          "rho_spearman": -0.34439524867128796,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.6199520186117015,
+          "p_perm": 0.001,
+          "r_pearson": -0.6340760281458744,
+          "rho_spearman": -0.6889576795021252,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "105",
+          "nclicks": 10,
+          "n_calls": 38,
+          "ln_count": 3.6375861597263857,
+          "n_dates": 19,
+          "date_prevalence": 0.38,
+          "mean_ln_dur": 0.9234256716068446,
+          "tempo_mad": 0.03487577597480512,
+          "rhythm_l2": 0.01348089198423794
+        },
+        {
+          "coda_type": "108",
+          "nclicks": 10,
+          "n_calls": 77,
+          "ln_count": 4.343805421853684,
+          "n_dates": 27,
+          "date_prevalence": 0.54,
+          "mean_ln_dur": 0.7727840751539664,
+          "tempo_mad": 0.05369866917011061,
+          "rhythm_l2": 0.018302089612117177
+        },
+        {
+          "coda_type": "109",
+          "nclicks": 10,
+          "n_calls": 49,
+          "ln_count": 3.8918202981106265,
+          "n_dates": 26,
+          "date_prevalence": 0.52,
+          "mean_ln_dur": 0.532474393532543,
+          "tempo_mad": 0.09118260889796975,
+          "rhythm_l2": 0.020830272786706808
+        },
+        {
+          "coda_type": "312",
+          "nclicks": 3,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 9,
+          "date_prevalence": 0.18,
+          "mean_ln_dur": -0.8886679935682352,
+          "tempo_mad": 0.10812311641840172,
+          "rhythm_l2": 0.07160160574086195
+        },
+        {
+          "coda_type": "313",
+          "nclicks": 3,
+          "n_calls": 30,
+          "ln_count": 3.4011973816621555,
+          "n_dates": 10,
+          "date_prevalence": 0.2,
+          "mean_ln_dur": -1.1847650897642055,
+          "tempo_mad": 0.1217763360934093,
+          "rhythm_l2": 0.04959494798423949
+        },
+        {
+          "coda_type": "411",
+          "nclicks": 4,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 11,
+          "date_prevalence": 0.22,
+          "mean_ln_dur": -0.5544651342202238,
+          "tempo_mad": 0.12036216368429749,
+          "rhythm_l2": 0.03531173313556074
+        },
+        {
+          "coda_type": "414",
+          "nclicks": 4,
+          "n_calls": 22,
+          "ln_count": 3.091042453358316,
+          "n_dates": 16,
+          "date_prevalence": 0.32,
+          "mean_ln_dur": -0.11669731313762215,
+          "tempo_mad": 0.33365784759018824,
+          "rhythm_l2": 0.0907520944391396
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 96,
+          "ln_count": 4.564348191467836,
+          "n_dates": 24,
+          "date_prevalence": 0.48,
+          "mean_ln_dur": -0.6456843923857358,
+          "tempo_mad": 0.313974476005049,
+          "rhythm_l2": 0.04915557914455083
+        },
+        {
+          "coda_type": "51",
+          "nclicks": 5,
+          "n_calls": 1163,
+          "ln_count": 7.0587581525186645,
+          "n_dates": 49,
+          "date_prevalence": 0.98,
+          "mean_ln_dur": -0.25814685978429236,
+          "tempo_mad": 0.1015597506000079,
+          "rhythm_l2": 0.032237872494714215
+        },
+        {
+          "coda_type": "510",
+          "nclicks": 5,
+          "n_calls": 1936,
+          "ln_count": 7.568379267836522,
+          "n_dates": 23,
+          "date_prevalence": 0.46,
+          "mean_ln_dur": -0.3497442529457218,
+          "tempo_mad": 0.07908939425349341,
+          "rhythm_l2": 0.024245421073459776
+        },
+        {
+          "coda_type": "512",
+          "nclicks": 5,
+          "n_calls": 208,
+          "ln_count": 5.337538079701318,
+          "n_dates": 39,
+          "date_prevalence": 0.78,
+          "mean_ln_dur": 0.1780369664167964,
+          "tempo_mad": 0.16802313557845738,
+          "rhythm_l2": 0.011832979557951855
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 61,
+          "ln_count": 4.110873864173311,
+          "n_dates": 23,
+          "date_prevalence": 0.46,
+          "mean_ln_dur": -0.0606077487352165,
+          "tempo_mad": 0.21161073259330768,
+          "rhythm_l2": 0.10242151481875833
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 40,
+          "ln_count": 3.6888794541139363,
+          "n_dates": 14,
+          "date_prevalence": 0.28,
+          "mean_ln_dur": -0.14381497065277238,
+          "tempo_mad": 0.18208443989032666,
+          "rhythm_l2": 0.14558696412803
+        },
+        {
+          "coda_type": "53",
+          "nclicks": 5,
+          "n_calls": 43,
+          "ln_count": 3.7612001156935624,
+          "n_dates": 8,
+          "date_prevalence": 0.16,
+          "mean_ln_dur": -0.8152997519876451,
+          "tempo_mad": 0.24318428439077722,
+          "rhythm_l2": 0.08574370076028304
+        },
+        {
+          "coda_type": "58",
+          "nclicks": 5,
+          "n_calls": 126,
+          "ln_count": 4.836281906951478,
+          "n_dates": 2,
+          "date_prevalence": 0.04,
+          "mean_ln_dur": -1.1360116489565681,
+          "tempo_mad": 0.09738112798787281,
+          "rhythm_l2": 0.03816108934762967
+        },
+        {
+          "coda_type": "59",
+          "nclicks": 5,
+          "n_calls": 701,
+          "ln_count": 6.55250788703459,
+          "n_dates": 26,
+          "date_prevalence": 0.52,
+          "mean_ln_dur": -0.6112507531560594,
+          "tempo_mad": 0.10283666803572497,
+          "rhythm_l2": 0.027884746394142134
+        },
+        {
+          "coda_type": "61",
+          "nclicks": 6,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 7,
+          "date_prevalence": 0.14,
+          "mean_ln_dur": -0.27087505921890853,
+          "tempo_mad": 0.18754764628702877,
+          "rhythm_l2": 0.20252978314254938
+        },
+        {
+          "coda_type": "610",
+          "nclicks": 6,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 8,
+          "date_prevalence": 0.16,
+          "mean_ln_dur": 0.10236402311520082,
+          "tempo_mad": 0.22784934395511947,
+          "rhythm_l2": 0.23980649517553332
+        },
+        {
+          "coda_type": "62",
+          "nclicks": 6,
+          "n_calls": 412,
+          "ln_count": 6.021023349349527,
+          "n_dates": 47,
+          "date_prevalence": 0.94,
+          "mean_ln_dur": 0.28708087124682746,
+          "tempo_mad": 0.18532572506543896,
+          "rhythm_l2": 0.013783136436563474
+        },
+        {
+          "coda_type": "63",
+          "nclicks": 6,
+          "n_calls": 170,
+          "ln_count": 5.135798437050262,
+          "n_dates": 10,
+          "date_prevalence": 0.2,
+          "mean_ln_dur": -0.12418059887538518,
+          "tempo_mad": 0.0540569455648944,
+          "rhythm_l2": 0.02166641654117263
+        },
+        {
+          "coda_type": "64",
+          "nclicks": 6,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 7,
+          "date_prevalence": 0.14,
+          "mean_ln_dur": -0.9109033791237467,
+          "tempo_mad": 0.30450841903958975,
+          "rhythm_l2": 0.15363716238246922
+        },
+        {
+          "coda_type": "66",
+          "nclicks": 6,
+          "n_calls": 204,
+          "ln_count": 5.318119993844216,
+          "n_dates": 38,
+          "date_prevalence": 0.76,
+          "mean_ln_dur": -0.07300940671061502,
+          "tempo_mad": 0.21791710103873613,
+          "rhythm_l2": 0.050254302290563116
+        },
+        {
+          "coda_type": "67",
+          "nclicks": 6,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 6,
+          "date_prevalence": 0.12,
+          "mean_ln_dur": -0.014818691662363655,
+          "tempo_mad": 0.05552776525504608,
+          "rhythm_l2": 0.16334242599448184
+        },
+        {
+          "coda_type": "71",
+          "nclicks": 7,
+          "n_calls": 506,
+          "ln_count": 6.226536669287466,
+          "n_dates": 48,
+          "date_prevalence": 0.96,
+          "mean_ln_dur": 0.17688839764832065,
+          "tempo_mad": 0.11043114033099584,
+          "rhythm_l2": 0.019184454159613132
+        },
+        {
+          "coda_type": "713",
+          "nclicks": 7,
+          "n_calls": 39,
+          "ln_count": 3.6635616461296463,
+          "n_dates": 3,
+          "date_prevalence": 0.06,
+          "mean_ln_dur": -0.30852934256604964,
+          "tempo_mad": 0.08988275610330561,
+          "rhythm_l2": 0.04068063311494959
+        },
+        {
+          "coda_type": "74",
+          "nclicks": 7,
+          "n_calls": 257,
+          "ln_count": 5.54907608489522,
+          "n_dates": 41,
+          "date_prevalence": 0.82,
+          "mean_ln_dur": 0.5394370041290149,
+          "tempo_mad": 0.07423997776222055,
+          "rhythm_l2": 0.01145029658490639
+        },
+        {
+          "coda_type": "76",
+          "nclicks": 7,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 14,
+          "date_prevalence": 0.28,
+          "mean_ln_dur": 0.3171139372825615,
+          "tempo_mad": 0.3047964135183934,
+          "rhythm_l2": 0.11929706207510407
+        },
+        {
+          "coda_type": "78",
+          "nclicks": 7,
+          "n_calls": 53,
+          "ln_count": 3.970291913552122,
+          "n_dates": 1,
+          "date_prevalence": 0.02,
+          "mean_ln_dur": 0.060786686613276915,
+          "tempo_mad": 0.05274978208406536,
+          "rhythm_l2": 0.06752711848763715
+        },
+        {
+          "coda_type": "79",
+          "nclicks": 7,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 12,
+          "date_prevalence": 0.24,
+          "mean_ln_dur": 0.3079310568802183,
+          "tempo_mad": 0.18242555793990614,
+          "rhythm_l2": 0.11143483585819684
+        },
+        {
+          "coda_type": "81",
+          "nclicks": 8,
+          "n_calls": 595,
+          "ln_count": 6.38856140554563,
+          "n_dates": 46,
+          "date_prevalence": 0.92,
+          "mean_ln_dur": 0.4324651190244761,
+          "tempo_mad": 0.1738697011953466,
+          "rhythm_l2": 0.018575971224292123
+        },
+        {
+          "coda_type": "84",
+          "nclicks": 8,
+          "n_calls": 421,
+          "ln_count": 6.042632833682381,
+          "n_dates": 17,
+          "date_prevalence": 0.34,
+          "mean_ln_dur": 0.09881109275293533,
+          "tempo_mad": 0.04708640826040687,
+          "rhythm_l2": 0.014223098896063064
+        },
+        {
+          "coda_type": "86",
+          "nclicks": 8,
+          "n_calls": 63,
+          "ln_count": 4.143134726391533,
+          "n_dates": 28,
+          "date_prevalence": 0.56,
+          "mean_ln_dur": 0.4018042783227769,
+          "tempo_mad": 0.11622118277102386,
+          "rhythm_l2": 0.04927646214548442
+        },
+        {
+          "coda_type": "88",
+          "nclicks": 8,
+          "n_calls": 26,
+          "ln_count": 3.258096538021482,
+          "n_dates": 9,
+          "date_prevalence": 0.18,
+          "mean_ln_dur": 0.13739768291808183,
+          "tempo_mad": 0.1696986892737937,
+          "rhythm_l2": 0.12784698548361828
+        },
+        {
+          "coda_type": "91",
+          "nclicks": 9,
+          "n_calls": 44,
+          "ln_count": 3.784189633918261,
+          "n_dates": 18,
+          "date_prevalence": 0.36,
+          "mean_ln_dur": 0.1876820051368386,
+          "tempo_mad": 0.33333647435358393,
+          "rhythm_l2": 0.11240952098804405
+        },
+        {
+          "coda_type": "92",
+          "nclicks": 9,
+          "n_calls": 176,
+          "ln_count": 5.170483995038151,
+          "n_dates": 36,
+          "date_prevalence": 0.72,
+          "mean_ln_dur": 0.43833251989065725,
+          "tempo_mad": 0.09892733661126664,
+          "rhythm_l2": 0.019824349785884873
+        },
+        {
+          "coda_type": "96",
+          "nclicks": 9,
+          "n_calls": 142,
+          "ln_count": 4.955827057601261,
+          "n_dates": 33,
+          "date_prevalence": 0.66,
+          "mean_ln_dur": 0.7476164670099217,
+          "tempo_mad": 0.07546888333038448,
+          "rhythm_l2": 0.014075178884491588
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "REG"
+    },
+    {
+      "cohort_id": "S02:RI",
+      "n_calls_kept": 1732,
+      "n_dates_kept": 19,
+      "n_types_total": 79,
+      "n_types_eligible": 28,
+      "n_types_date_balanced": 22,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.07883720226108479,
+          "p_perm": 0.685,
+          "r_pearson": 0.04195238728809699,
+          "rho_spearman": 0.04819938141849832,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": 0.07212751592370145,
+          "p_perm": 0.719,
+          "r_pearson": 0.15643879785792253,
+          "rho_spearman": 0.18458172202311288,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.24831159100038655,
+          "p_perm": 0.239,
+          "r_pearson": 0.2974425167394253,
+          "rho_spearman": 0.28359680336822396,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": 0.2534654346428895,
+          "p_perm": 0.197,
+          "r_pearson": 0.3313803724118,
+          "rho_spearman": 0.3446030924648768,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.20373836786010704,
+          "p_perm": 0.387,
+          "r_pearson": -0.17536423345499033,
+          "rho_spearman": -0.06214690257379864,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": 0.0016368571482361875,
+          "p_perm": 0.995,
+          "r_pearson": -0.03749881741367205,
+          "rho_spearman": -0.07231639572223841,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "311",
+          "nclicks": 3,
+          "n_calls": 56,
+          "ln_count": 4.02535169073515,
+          "n_dates": 12,
+          "date_prevalence": 0.631578947368421,
+          "mean_ln_dur": -0.6839708916968197,
+          "tempo_mad": 0.09608723427387562,
+          "rhythm_l2": 0.1294234815344158
+        },
+        {
+          "coda_type": "312",
+          "nclicks": 3,
+          "n_calls": 53,
+          "ln_count": 3.970291913552122,
+          "n_dates": 14,
+          "date_prevalence": 0.7368421052631579,
+          "mean_ln_dur": -0.860792200496296,
+          "tempo_mad": 0.07844133050215076,
+          "rhythm_l2": 0.06789343806385054
+        },
+        {
+          "coda_type": "313",
+          "nclicks": 3,
+          "n_calls": 30,
+          "ln_count": 3.4011973816621555,
+          "n_dates": 12,
+          "date_prevalence": 0.631578947368421,
+          "mean_ln_dur": -1.3435240920737284,
+          "tempo_mad": 0.23820362436815024,
+          "rhythm_l2": 0.21962011452704705
+        },
+        {
+          "coda_type": "314",
+          "nclicks": 3,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 5,
+          "date_prevalence": 0.2631578947368421,
+          "mean_ln_dur": -1.8629493838319646,
+          "tempo_mad": 0.09500976334206675,
+          "rhythm_l2": 0.05637183447833344
+        },
+        {
+          "coda_type": "34",
+          "nclicks": 3,
+          "n_calls": 36,
+          "ln_count": 3.58351893845611,
+          "n_dates": 6,
+          "date_prevalence": 0.3157894736842105,
+          "mean_ln_dur": -0.3568858914551043,
+          "tempo_mad": 0.027253497782561916,
+          "rhythm_l2": 0.016595076073538936
+        },
+        {
+          "coda_type": "411",
+          "nclicks": 4,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 7,
+          "date_prevalence": 0.3684210526315789,
+          "mean_ln_dur": -0.6726951717106183,
+          "tempo_mad": 0.2091619697072617,
+          "rhythm_l2": 0.15483496505448271
+        },
+        {
+          "coda_type": "414",
+          "nclicks": 4,
+          "n_calls": 33,
+          "ln_count": 3.4965075614664802,
+          "n_dates": 9,
+          "date_prevalence": 0.47368421052631576,
+          "mean_ln_dur": -0.6045694385344227,
+          "tempo_mad": 0.31279372852358217,
+          "rhythm_l2": 0.2338884080141337
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 51,
+          "ln_count": 3.9318256327243257,
+          "n_dates": 14,
+          "date_prevalence": 0.7368421052631579,
+          "mean_ln_dur": -1.220791565457485,
+          "tempo_mad": 0.43789058541227177,
+          "rhythm_l2": 0.10258912966066795
+        },
+        {
+          "coda_type": "45",
+          "nclicks": 4,
+          "n_calls": 311,
+          "ln_count": 5.739792912179234,
+          "n_dates": 18,
+          "date_prevalence": 0.9473684210526315,
+          "mean_ln_dur": -1.003973104121445,
+          "tempo_mad": 0.1920102138686096,
+          "rhythm_l2": 0.16745571012840746
+        },
+        {
+          "coda_type": "47",
+          "nclicks": 4,
+          "n_calls": 75,
+          "ln_count": 4.31748811353631,
+          "n_dates": 9,
+          "date_prevalence": 0.47368421052631576,
+          "mean_ln_dur": -1.0688019307420902,
+          "tempo_mad": 0.24179221631297168,
+          "rhythm_l2": 0.18761877130853502
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 24,
+          "ln_count": 3.1780538303479458,
+          "n_dates": 6,
+          "date_prevalence": 0.3157894736842105,
+          "mean_ln_dur": -0.42687348137780873,
+          "tempo_mad": 0.2527639173381865,
+          "rhythm_l2": 0.13985592314909542
+        },
+        {
+          "coda_type": "514",
+          "nclicks": 5,
+          "n_calls": 28,
+          "ln_count": 3.332204510175204,
+          "n_dates": 10,
+          "date_prevalence": 0.5263157894736842,
+          "mean_ln_dur": -0.6921678496386908,
+          "tempo_mad": 0.10199101299439044,
+          "rhythm_l2": 0.11095767729842321
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 9,
+          "date_prevalence": 0.47368421052631576,
+          "mean_ln_dur": -0.0896186582580268,
+          "tempo_mad": 0.24517269885864196,
+          "rhythm_l2": 0.17479918930462796
+        },
+        {
+          "coda_type": "53",
+          "nclicks": 5,
+          "n_calls": 106,
+          "ln_count": 4.663439094112067,
+          "n_dates": 13,
+          "date_prevalence": 0.6842105263157895,
+          "mean_ln_dur": -0.8793157155927075,
+          "tempo_mad": 0.22233208045713598,
+          "rhythm_l2": 0.12220920956642942
+        },
+        {
+          "coda_type": "56",
+          "nclicks": 5,
+          "n_calls": 59,
+          "ln_count": 4.07753744390572,
+          "n_dates": 8,
+          "date_prevalence": 0.42105263157894735,
+          "mean_ln_dur": -1.282629470757151,
+          "tempo_mad": 0.11176869306761604,
+          "rhythm_l2": 0.12630556018817699
+        },
+        {
+          "coda_type": "611",
+          "nclicks": 6,
+          "n_calls": 22,
+          "ln_count": 3.091042453358316,
+          "n_dates": 3,
+          "date_prevalence": 0.15789473684210525,
+          "mean_ln_dur": 0.19538085683685658,
+          "tempo_mad": 0.07575206044658417,
+          "rhythm_l2": 0.0857636177715208
+        },
+        {
+          "coda_type": "64",
+          "nclicks": 6,
+          "n_calls": 137,
+          "ln_count": 4.919980925828125,
+          "n_dates": 15,
+          "date_prevalence": 0.7894736842105263,
+          "mean_ln_dur": -0.9099656177206078,
+          "tempo_mad": 0.20707620438371221,
+          "rhythm_l2": 0.13572438826379446
+        },
+        {
+          "coda_type": "66",
+          "nclicks": 6,
+          "n_calls": 29,
+          "ln_count": 3.367295829986474,
+          "n_dates": 8,
+          "date_prevalence": 0.42105263157894735,
+          "mean_ln_dur": -0.6201369249068698,
+          "tempo_mad": 0.20974599149603118,
+          "rhythm_l2": 0.10696661584091723
+        },
+        {
+          "coda_type": "67",
+          "nclicks": 6,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 3,
+          "date_prevalence": 0.15789473684210525,
+          "mean_ln_dur": 0.2717253780717119,
+          "tempo_mad": 0.03232676505248785,
+          "rhythm_l2": 0.06794656825610108
+        },
+        {
+          "coda_type": "715",
+          "nclicks": 7,
+          "n_calls": 111,
+          "ln_count": 4.709530201312334,
+          "n_dates": 13,
+          "date_prevalence": 0.6842105263157895,
+          "mean_ln_dur": -0.7090048939838386,
+          "tempo_mad": 0.13855540704333136,
+          "rhythm_l2": 0.08546510750724391
+        },
+        {
+          "coda_type": "72",
+          "nclicks": 7,
+          "n_calls": 29,
+          "ln_count": 3.367295829986474,
+          "n_dates": 10,
+          "date_prevalence": 0.5263157894736842,
+          "mean_ln_dur": -0.926019626724663,
+          "tempo_mad": 0.4641833983583773,
+          "rhythm_l2": 0.12604503656133142
+        },
+        {
+          "coda_type": "82",
+          "nclicks": 8,
+          "n_calls": 44,
+          "ln_count": 3.784189633918261,
+          "n_dates": 8,
+          "date_prevalence": 0.42105263157894735,
+          "mean_ln_dur": -0.5867282541655823,
+          "tempo_mad": 0.1728558345858253,
+          "rhythm_l2": 0.0990625497824316
+        },
+        {
+          "coda_type": "85",
+          "nclicks": 8,
+          "n_calls": 57,
+          "ln_count": 4.04305126783455,
+          "n_dates": 10,
+          "date_prevalence": 0.5263157894736842,
+          "mean_ln_dur": -0.7717515170825936,
+          "tempo_mad": 0.2664602744391313,
+          "rhythm_l2": 0.13213779338434375
+        },
+        {
+          "coda_type": "88",
+          "nclicks": 8,
+          "n_calls": 16,
+          "ln_count": 2.772588722239781,
+          "n_dates": 4,
+          "date_prevalence": 0.21052631578947367,
+          "mean_ln_dur": -0.05045818006175178,
+          "tempo_mad": 0.20953545610296279,
+          "rhythm_l2": 0.13452974184870028
+        },
+        {
+          "coda_type": "91",
+          "nclicks": 9,
+          "n_calls": 26,
+          "ln_count": 3.258096538021482,
+          "n_dates": 8,
+          "date_prevalence": 0.42105263157894735,
+          "mean_ln_dur": -0.39322292611241855,
+          "tempo_mad": 0.22795687530705866,
+          "rhythm_l2": 0.12276547728452389
+        },
+        {
+          "coda_type": "93",
+          "nclicks": 9,
+          "n_calls": 28,
+          "ln_count": 3.332204510175204,
+          "n_dates": 4,
+          "date_prevalence": 0.21052631578947367,
+          "mean_ln_dur": 0.2817360548745155,
+          "tempo_mad": 0.03722276836529655,
+          "rhythm_l2": 0.07321619107324055
+        },
+        {
+          "coda_type": "94",
+          "nclicks": 9,
+          "n_calls": 19,
+          "ln_count": 2.9444389791664403,
+          "n_dates": 4,
+          "date_prevalence": 0.21052631578947367,
+          "mean_ln_dur": -0.795648393514319,
+          "tempo_mad": 0.3010201849623145,
+          "rhythm_l2": 0.10155903995202778
+        },
+        {
+          "coda_type": "95",
+          "nclicks": 9,
+          "n_calls": 16,
+          "ln_count": 2.772588722239781,
+          "n_dates": 3,
+          "date_prevalence": 0.15789473684210525,
+          "mean_ln_dur": -0.39655199618865655,
+          "tempo_mad": 0.14383026550266328,
+          "rhythm_l2": 0.10134547007676618
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "RI"
+    },
+    {
+      "cohort_id": "S02:SH",
+      "n_calls_kept": 4350,
+      "n_dates_kept": 53,
+      "n_types_total": 85,
+      "n_types_eligible": 45,
+      "n_types_date_balanced": 42,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.0028235803138941945,
+          "p_perm": 0.986,
+          "r_pearson": -0.08543697299705376,
+          "rho_spearman": -0.1532935850937436,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.17554537094871747,
+          "p_perm": 0.254,
+          "r_pearson": -0.31759740746884096,
+          "rho_spearman": -0.3111345723248339,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.409264340776123,
+          "p_perm": 0.011,
+          "r_pearson": 0.32816261394691953,
+          "rho_spearman": 0.3123209774471397,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": 0.26709270409510033,
+          "p_perm": 0.086,
+          "r_pearson": 0.14015062070536474,
+          "rho_spearman": 0.18941139126547066,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.19253840986503945,
+          "p_perm": 0.219,
+          "r_pearson": -0.34900133718974935,
+          "rho_spearman": -0.36084317199552934,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.10166665249736098,
+          "p_perm": 0.518,
+          "r_pearson": -0.3223800901360627,
+          "rho_spearman": -0.3564653846920563,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "1010",
+          "nclicks": 10,
+          "n_calls": 25,
+          "ln_count": 3.2188758248682006,
+          "n_dates": 10,
+          "date_prevalence": 0.18867924528301888,
+          "mean_ln_dur": 0.20930093152928989,
+          "tempo_mad": 0.11295296890303243,
+          "rhythm_l2": 0.08321456377583683
+        },
+        {
+          "coda_type": "31",
+          "nclicks": 3,
+          "n_calls": 144,
+          "ln_count": 4.969813299576001,
+          "n_dates": 21,
+          "date_prevalence": 0.39622641509433965,
+          "mean_ln_dur": -0.6893280882265793,
+          "tempo_mad": 0.05917348212463176,
+          "rhythm_l2": 0.04720565905198515
+        },
+        {
+          "coda_type": "310",
+          "nclicks": 3,
+          "n_calls": 122,
+          "ln_count": 4.804021044733257,
+          "n_dates": 18,
+          "date_prevalence": 0.33962264150943394,
+          "mean_ln_dur": -0.23501116323594876,
+          "tempo_mad": 0.12259685082994999,
+          "rhythm_l2": 0.06864911502802398
+        },
+        {
+          "coda_type": "311",
+          "nclicks": 3,
+          "n_calls": 324,
+          "ln_count": 5.780743515792329,
+          "n_dates": 40,
+          "date_prevalence": 0.7547169811320755,
+          "mean_ln_dur": -0.6346471244448347,
+          "tempo_mad": 0.09369592294618335,
+          "rhythm_l2": 0.06505813752146632
+        },
+        {
+          "coda_type": "312",
+          "nclicks": 3,
+          "n_calls": 223,
+          "ln_count": 5.407171771460119,
+          "n_dates": 27,
+          "date_prevalence": 0.5094339622641509,
+          "mean_ln_dur": -0.8777595395469707,
+          "tempo_mad": 0.07269423211937703,
+          "rhythm_l2": 0.05273675223830158
+        },
+        {
+          "coda_type": "313",
+          "nclicks": 3,
+          "n_calls": 347,
+          "ln_count": 5.849324779946859,
+          "n_dates": 37,
+          "date_prevalence": 0.6981132075471698,
+          "mean_ln_dur": -1.1865991619412641,
+          "tempo_mad": 0.10470166458159014,
+          "rhythm_l2": 0.06821563654612958
+        },
+        {
+          "coda_type": "32",
+          "nclicks": 3,
+          "n_calls": 95,
+          "ln_count": 4.553876891600541,
+          "n_dates": 12,
+          "date_prevalence": 0.22641509433962265,
+          "mean_ln_dur": -1.239345016300197,
+          "tempo_mad": 0.06329723088541746,
+          "rhythm_l2": 0.02701949371706764
+        },
+        {
+          "coda_type": "33",
+          "nclicks": 3,
+          "n_calls": 394,
+          "ln_count": 5.976350909297934,
+          "n_dates": 26,
+          "date_prevalence": 0.49056603773584906,
+          "mean_ln_dur": -0.9671126708824284,
+          "tempo_mad": 0.08367144515205986,
+          "rhythm_l2": 0.04254343016555867
+        },
+        {
+          "coda_type": "34",
+          "nclicks": 3,
+          "n_calls": 33,
+          "ln_count": 3.4965075614664802,
+          "n_dates": 16,
+          "date_prevalence": 0.3018867924528302,
+          "mean_ln_dur": -0.40009410511772747,
+          "tempo_mad": 0.03526815653332234,
+          "rhythm_l2": 0.0238657631661482
+        },
+        {
+          "coda_type": "35",
+          "nclicks": 3,
+          "n_calls": 30,
+          "ln_count": 3.4011973816621555,
+          "n_dates": 16,
+          "date_prevalence": 0.3018867924528302,
+          "mean_ln_dur": -0.4356739467398974,
+          "tempo_mad": 0.33136256535071384,
+          "rhythm_l2": 0.1577088324422113
+        },
+        {
+          "coda_type": "37",
+          "nclicks": 3,
+          "n_calls": 159,
+          "ln_count": 5.0689042022202315,
+          "n_dates": 19,
+          "date_prevalence": 0.3584905660377358,
+          "mean_ln_dur": -0.7892073871432925,
+          "tempo_mad": 0.03929639259389875,
+          "rhythm_l2": 0.020637941951539715
+        },
+        {
+          "coda_type": "411",
+          "nclicks": 4,
+          "n_calls": 75,
+          "ln_count": 4.31748811353631,
+          "n_dates": 28,
+          "date_prevalence": 0.5283018867924528,
+          "mean_ln_dur": -0.6113389872954942,
+          "tempo_mad": 0.1477146252296269,
+          "rhythm_l2": 0.11667976038356467
+        },
+        {
+          "coda_type": "414",
+          "nclicks": 4,
+          "n_calls": 150,
+          "ln_count": 5.0106352940962555,
+          "n_dates": 35,
+          "date_prevalence": 0.660377358490566,
+          "mean_ln_dur": -0.4317093775995878,
+          "tempo_mad": 0.39233268435469776,
+          "rhythm_l2": 0.1726530255245411
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 106,
+          "ln_count": 4.663439094112067,
+          "n_dates": 28,
+          "date_prevalence": 0.5283018867924528,
+          "mean_ln_dur": -0.8849257906364916,
+          "tempo_mad": 0.3157225417274044,
+          "rhythm_l2": 0.06450894100581181
+        },
+        {
+          "coda_type": "43",
+          "nclicks": 4,
+          "n_calls": 127,
+          "ln_count": 4.844187086458591,
+          "n_dates": 25,
+          "date_prevalence": 0.4716981132075472,
+          "mean_ln_dur": -0.31086191328910207,
+          "tempo_mad": 0.06462776733866096,
+          "rhythm_l2": 0.061526287287473336
+        },
+        {
+          "coda_type": "44",
+          "nclicks": 4,
+          "n_calls": 86,
+          "ln_count": 4.454347296253507,
+          "n_dates": 8,
+          "date_prevalence": 0.1509433962264151,
+          "mean_ln_dur": -0.9614741764966325,
+          "tempo_mad": 0.13277068492195876,
+          "rhythm_l2": 0.05312699868282048
+        },
+        {
+          "coda_type": "45",
+          "nclicks": 4,
+          "n_calls": 81,
+          "ln_count": 4.394449154672439,
+          "n_dates": 26,
+          "date_prevalence": 0.49056603773584906,
+          "mean_ln_dur": -0.961735931798536,
+          "tempo_mad": 0.16205535153742642,
+          "rhythm_l2": 0.1771879924132977
+        },
+        {
+          "coda_type": "46",
+          "nclicks": 4,
+          "n_calls": 155,
+          "ln_count": 5.043425116919247,
+          "n_dates": 11,
+          "date_prevalence": 0.20754716981132076,
+          "mean_ln_dur": -0.14497833480011485,
+          "tempo_mad": 0.03828229777576762,
+          "rhythm_l2": 0.06276627432455623
+        },
+        {
+          "coda_type": "47",
+          "nclicks": 4,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 3,
+          "date_prevalence": 0.05660377358490566,
+          "mean_ln_dur": -1.058256755997709,
+          "tempo_mad": 0.10421361572399337,
+          "rhythm_l2": 0.1842354745071419
+        },
+        {
+          "coda_type": "48",
+          "nclicks": 4,
+          "n_calls": 18,
+          "ln_count": 2.8903717578961645,
+          "n_dates": 2,
+          "date_prevalence": 0.03773584905660377,
+          "mean_ln_dur": 0.0035863622127223047,
+          "tempo_mad": 0.03917657804850285,
+          "rhythm_l2": 0.04783812271843244
+        },
+        {
+          "coda_type": "49",
+          "nclicks": 4,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 11,
+          "date_prevalence": 0.20754716981132076,
+          "mean_ln_dur": -0.08774554947581711,
+          "tempo_mad": 0.08736422067185211,
+          "rhythm_l2": 0.1363413935567568
+        },
+        {
+          "coda_type": "51",
+          "nclicks": 5,
+          "n_calls": 123,
+          "ln_count": 4.812184355372417,
+          "n_dates": 22,
+          "date_prevalence": 0.41509433962264153,
+          "mean_ln_dur": -0.31148956548662793,
+          "tempo_mad": 0.13962425621063057,
+          "rhythm_l2": 0.04964884740940831
+        },
+        {
+          "coda_type": "511",
+          "nclicks": 5,
+          "n_calls": 42,
+          "ln_count": 3.7376696182833684,
+          "n_dates": 14,
+          "date_prevalence": 0.2641509433962264,
+          "mean_ln_dur": -0.2159552296532508,
+          "tempo_mad": 0.11039392728936395,
+          "rhythm_l2": 0.1372133107591609
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 93,
+          "ln_count": 4.532599493153256,
+          "n_dates": 28,
+          "date_prevalence": 0.5283018867924528,
+          "mean_ln_dur": -0.544826993130005,
+          "tempo_mad": 0.35150388742128313,
+          "rhythm_l2": 0.17010276005303238
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 79,
+          "ln_count": 4.3694478524670215,
+          "n_dates": 28,
+          "date_prevalence": 0.5283018867924528,
+          "mean_ln_dur": -0.11072364342322724,
+          "tempo_mad": 0.21756531421191627,
+          "rhythm_l2": 0.14972952740206852
+        },
+        {
+          "coda_type": "53",
+          "nclicks": 5,
+          "n_calls": 62,
+          "ln_count": 4.127134385045092,
+          "n_dates": 28,
+          "date_prevalence": 0.5283018867924528,
+          "mean_ln_dur": -0.8195990133225819,
+          "tempo_mad": 0.2502301060340882,
+          "rhythm_l2": 0.1581870799806827
+        },
+        {
+          "coda_type": "57",
+          "nclicks": 5,
+          "n_calls": 58,
+          "ln_count": 4.060443010546419,
+          "n_dates": 11,
+          "date_prevalence": 0.20754716981132076,
+          "mean_ln_dur": 0.046886700644659454,
+          "tempo_mad": 0.0438117788843796,
+          "rhythm_l2": 0.06649484096708831
+        },
+        {
+          "coda_type": "59",
+          "nclicks": 5,
+          "n_calls": 78,
+          "ln_count": 4.356708826689592,
+          "n_dates": 14,
+          "date_prevalence": 0.2641509433962264,
+          "mean_ln_dur": -0.8126413574661377,
+          "tempo_mad": 0.16113204561254865,
+          "rhythm_l2": 0.04972789276407918
+        },
+        {
+          "coda_type": "61",
+          "nclicks": 6,
+          "n_calls": 89,
+          "ln_count": 4.48863636973214,
+          "n_dates": 23,
+          "date_prevalence": 0.4339622641509434,
+          "mean_ln_dur": -0.20888452263153848,
+          "tempo_mad": 0.10965859409204173,
+          "rhythm_l2": 0.1613595278411924
+        },
+        {
+          "coda_type": "610",
+          "nclicks": 6,
+          "n_calls": 43,
+          "ln_count": 3.7612001156935624,
+          "n_dates": 22,
+          "date_prevalence": 0.41509433962264153,
+          "mean_ln_dur": 0.04107929606501353,
+          "tempo_mad": 0.25494953437107076,
+          "rhythm_l2": 0.2517551965371467
+        },
+        {
+          "coda_type": "64",
+          "nclicks": 6,
+          "n_calls": 46,
+          "ln_count": 3.828641396489095,
+          "n_dates": 19,
+          "date_prevalence": 0.3584905660377358,
+          "mean_ln_dur": -0.7368137199999296,
+          "tempo_mad": 0.3470344632312172,
+          "rhythm_l2": 0.10703267382223869
+        },
+        {
+          "coda_type": "66",
+          "nclicks": 6,
+          "n_calls": 112,
+          "ln_count": 4.718498871295094,
+          "n_dates": 27,
+          "date_prevalence": 0.5094339622641509,
+          "mean_ln_dur": -0.4473777972300393,
+          "tempo_mad": 0.29462645343523947,
+          "rhythm_l2": 0.10698487243379391
+        },
+        {
+          "coda_type": "67",
+          "nclicks": 6,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 14,
+          "date_prevalence": 0.2641509433962264,
+          "mean_ln_dur": 0.11117848906122553,
+          "tempo_mad": 0.14680511770441707,
+          "rhythm_l2": 0.1167146137094965
+        },
+        {
+          "coda_type": "71",
+          "nclicks": 7,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 9,
+          "date_prevalence": 0.16981132075471697,
+          "mean_ln_dur": -0.001184188415096409,
+          "tempo_mad": 0.20653485207573133,
+          "rhythm_l2": 0.05226139144376213
+        },
+        {
+          "coda_type": "710",
+          "nclicks": 7,
+          "n_calls": 32,
+          "ln_count": 3.4657359027997265,
+          "n_dates": 4,
+          "date_prevalence": 0.07547169811320754,
+          "mean_ln_dur": 0.34587064511461163,
+          "tempo_mad": 0.05640960211758874,
+          "rhythm_l2": 0.09893140096640295
+        },
+        {
+          "coda_type": "715",
+          "nclicks": 7,
+          "n_calls": 21,
+          "ln_count": 3.044522437723423,
+          "n_dates": 8,
+          "date_prevalence": 0.1509433962264151,
+          "mean_ln_dur": -0.6359426312261607,
+          "tempo_mad": 0.20661404083513818,
+          "rhythm_l2": 0.10630693718680334
+        },
+        {
+          "coda_type": "72",
+          "nclicks": 7,
+          "n_calls": 47,
+          "ln_count": 3.8501476017100584,
+          "n_dates": 21,
+          "date_prevalence": 0.39622641509433965,
+          "mean_ln_dur": -0.538909697414428,
+          "tempo_mad": 0.3167413335368662,
+          "rhythm_l2": 0.08985977521699849
+        },
+        {
+          "coda_type": "77",
+          "nclicks": 7,
+          "n_calls": 112,
+          "ln_count": 4.718498871295094,
+          "n_dates": 27,
+          "date_prevalence": 0.5094339622641509,
+          "mean_ln_dur": 0.010099015545885747,
+          "tempo_mad": 0.12304764891307687,
+          "rhythm_l2": 0.10727733573286077
+        },
+        {
+          "coda_type": "79",
+          "nclicks": 7,
+          "n_calls": 37,
+          "ln_count": 3.6109179126442243,
+          "n_dates": 20,
+          "date_prevalence": 0.37735849056603776,
+          "mean_ln_dur": 0.23271437485734908,
+          "tempo_mad": 0.14756793281705016,
+          "rhythm_l2": 0.1513686082597583
+        },
+        {
+          "coda_type": "82",
+          "nclicks": 8,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 10,
+          "date_prevalence": 0.18867924528301888,
+          "mean_ln_dur": -0.4881747726075743,
+          "tempo_mad": 0.14894195962211834,
+          "rhythm_l2": 0.09885244710273364
+        },
+        {
+          "coda_type": "83",
+          "nclicks": 8,
+          "n_calls": 32,
+          "ln_count": 3.4657359027997265,
+          "n_dates": 18,
+          "date_prevalence": 0.33962264150943394,
+          "mean_ln_dur": 0.07985286426033827,
+          "tempo_mad": 0.14977265485477378,
+          "rhythm_l2": 0.1398895501872831
+        },
+        {
+          "coda_type": "85",
+          "nclicks": 8,
+          "n_calls": 23,
+          "ln_count": 3.1354942159291497,
+          "n_dates": 7,
+          "date_prevalence": 0.1320754716981132,
+          "mean_ln_dur": -0.45466869591801307,
+          "tempo_mad": 0.21931312072501696,
+          "rhythm_l2": 0.09886860790600661
+        },
+        {
+          "coda_type": "88",
+          "nclicks": 8,
+          "n_calls": 44,
+          "ln_count": 3.784189633918261,
+          "n_dates": 21,
+          "date_prevalence": 0.39622641509433965,
+          "mean_ln_dur": 0.1230857654734281,
+          "tempo_mad": 0.14881826082968527,
+          "rhythm_l2": 0.12339628991480048
+        },
+        {
+          "coda_type": "91",
+          "nclicks": 9,
+          "n_calls": 79,
+          "ln_count": 4.3694478524670215,
+          "n_dates": 25,
+          "date_prevalence": 0.4716981132075472,
+          "mean_ln_dur": 0.060123550787268276,
+          "tempo_mad": 0.27083706462203094,
+          "rhythm_l2": 0.1364335915110041
+        },
+        {
+          "coda_type": "93",
+          "nclicks": 9,
+          "n_calls": 26,
+          "ln_count": 3.258096538021482,
+          "n_dates": 9,
+          "date_prevalence": 0.16981132075471697,
+          "mean_ln_dur": 0.26444099856757625,
+          "tempo_mad": 0.11426886834840241,
+          "rhythm_l2": 0.12546785578634037
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "SH"
+    },
+    {
+      "cohort_id": "S02:SI",
+      "n_calls_kept": 1105,
+      "n_dates_kept": 16,
+      "n_types_total": 60,
+      "n_types_eligible": 14,
+      "n_types_date_balanced": 14,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.15120865655260568,
+          "p_perm": 0.637,
+          "r_pearson": -0.2657265857488547,
+          "rho_spearman": -0.08360841142930597,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.5863482722553491,
+          "p_perm": 0.043,
+          "r_pearson": -0.2845526979558883,
+          "rho_spearman": -0.2178219139868761,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.013582375617610725,
+          "p_perm": 0.961,
+          "r_pearson": -0.18995442264848153,
+          "rho_spearman": -0.15232323659851724,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": -0.3726489448456476,
+          "p_perm": 0.218,
+          "r_pearson": -0.28550202768274324,
+          "rho_spearman": -0.3270469491674047,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.15975257531421191,
+          "p_perm": 0.648,
+          "r_pearson": -0.31496753204296785,
+          "rho_spearman": -0.0792079687225004,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.5694289850244764,
+          "p_perm": 0.064,
+          "r_pearson": -0.29596801601867234,
+          "rho_spearman": -0.14081416661777849,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "311",
+          "nclicks": 3,
+          "n_calls": 47,
+          "ln_count": 3.8501476017100584,
+          "n_dates": 12,
+          "date_prevalence": 0.75,
+          "mean_ln_dur": -0.7846753978404919,
+          "tempo_mad": 0.05123121241208372,
+          "rhythm_l2": 0.09694760192409686
+        },
+        {
+          "coda_type": "33",
+          "nclicks": 3,
+          "n_calls": 100,
+          "ln_count": 4.605170185988092,
+          "n_dates": 12,
+          "date_prevalence": 0.75,
+          "mean_ln_dur": -0.9030521937028533,
+          "tempo_mad": 0.054797507807197506,
+          "rhythm_l2": 0.03466580758361498
+        },
+        {
+          "coda_type": "39",
+          "nclicks": 3,
+          "n_calls": 190,
+          "ln_count": 5.247024072160486,
+          "n_dates": 13,
+          "date_prevalence": 0.8125,
+          "mean_ln_dur": -0.32551747244674994,
+          "tempo_mad": 0.020702629922202335,
+          "rhythm_l2": 0.016846532406118855
+        },
+        {
+          "coda_type": "413",
+          "nclicks": 4,
+          "n_calls": 191,
+          "ln_count": 5.25227342804663,
+          "n_dates": 14,
+          "date_prevalence": 0.875,
+          "mean_ln_dur": 0.04861814904690084,
+          "tempo_mad": 0.01921355414003527,
+          "rhythm_l2": 0.018345807775032908
+        },
+        {
+          "coda_type": "414",
+          "nclicks": 4,
+          "n_calls": 54,
+          "ln_count": 3.9889840465642745,
+          "n_dates": 12,
+          "date_prevalence": 0.75,
+          "mean_ln_dur": -0.014654885159308864,
+          "tempo_mad": 0.1305803119290843,
+          "rhythm_l2": 0.06765081740567779
+        },
+        {
+          "coda_type": "511",
+          "nclicks": 5,
+          "n_calls": 21,
+          "ln_count": 3.044522437723423,
+          "n_dates": 7,
+          "date_prevalence": 0.4375,
+          "mean_ln_dur": -0.2031674324863204,
+          "tempo_mad": 0.05222412632744046,
+          "rhythm_l2": 0.08515960070922357
+        },
+        {
+          "coda_type": "513",
+          "nclicks": 5,
+          "n_calls": 46,
+          "ln_count": 3.828641396489095,
+          "n_dates": 13,
+          "date_prevalence": 0.8125,
+          "mean_ln_dur": 0.22895165015134486,
+          "tempo_mad": 0.101698541175471,
+          "rhythm_l2": 0.06670193269986646
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 43,
+          "ln_count": 3.7612001156935624,
+          "n_dates": 12,
+          "date_prevalence": 0.75,
+          "mean_ln_dur": 0.11098556321051027,
+          "tempo_mad": 0.056696520599455964,
+          "rhythm_l2": 0.05680668569951517
+        },
+        {
+          "coda_type": "612",
+          "nclicks": 6,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 10,
+          "date_prevalence": 0.625,
+          "mean_ln_dur": 0.5882108598213688,
+          "tempo_mad": 0.013960804661414054,
+          "rhythm_l2": 0.02416670880283659
+        },
+        {
+          "coda_type": "66",
+          "nclicks": 6,
+          "n_calls": 58,
+          "ln_count": 4.060443010546419,
+          "n_dates": 14,
+          "date_prevalence": 0.875,
+          "mean_ln_dur": 0.2589990178719152,
+          "tempo_mad": 0.028194551473771198,
+          "rhythm_l2": 0.02345068724566687
+        },
+        {
+          "coda_type": "69",
+          "nclicks": 6,
+          "n_calls": 92,
+          "ln_count": 4.5217885770490405,
+          "n_dates": 10,
+          "date_prevalence": 0.625,
+          "mean_ln_dur": 0.15401332917104033,
+          "tempo_mad": 0.0297496153168163,
+          "rhythm_l2": 0.039549954250286276
+        },
+        {
+          "coda_type": "72",
+          "nclicks": 7,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 9,
+          "date_prevalence": 0.5625,
+          "mean_ln_dur": 0.02364421243499724,
+          "tempo_mad": 0.0821008103405278,
+          "rhythm_l2": 0.04922526554486137
+        },
+        {
+          "coda_type": "88",
+          "nclicks": 8,
+          "n_calls": 20,
+          "ln_count": 2.995732273553991,
+          "n_dates": 9,
+          "date_prevalence": 0.5625,
+          "mean_ln_dur": 0.393054332973484,
+          "tempo_mad": 0.20030903081927673,
+          "rhythm_l2": 0.06967808265966412
+        },
+        {
+          "coda_type": "96",
+          "nclicks": 9,
+          "n_calls": 15,
+          "ln_count": 2.70805020110221,
+          "n_dates": 9,
+          "date_prevalence": 0.5625,
+          "mean_ln_dur": 0.8761327412885651,
+          "tempo_mad": 0.011153022706672636,
+          "rhythm_l2": 0.013477834324560092
+        }
+      ],
+      "source_id": "S02",
+      "ocean": "Pacific",
+      "label": "SI"
+    },
+    {
+      "cohort_id": "S782M:BAL",
+      "n_calls_kept": 2542,
+      "n_dates_kept": 71,
+      "n_types_total": 22,
+      "n_types_eligible": 13,
+      "n_types_date_balanced": 13,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": 0.11149263933087526,
+          "p_perm": 0.766,
+          "r_pearson": -0.2747766125213091,
+          "rho_spearman": -0.26373626373626374,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": 0.10564358809656017,
+          "p_perm": 0.76,
+          "r_pearson": -0.3238795196812765,
+          "rho_spearman": -0.35714285714285715,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.24594241179851975,
+          "p_perm": 0.473,
+          "r_pearson": -0.19072231895665184,
+          "rho_spearman": -0.19283819729436802,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": 0.1302354375537764,
+          "p_perm": 0.714,
+          "r_pearson": -0.31073531726157716,
+          "rho_spearman": -0.34159909235002334,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": 0.13334160696222497,
+          "p_perm": 0.694,
+          "r_pearson": -0.3185592335003827,
+          "rho_spearman": -0.21978021978021978,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": 0.1111550368274774,
+          "p_perm": 0.737,
+          "r_pearson": -0.36190572154886286,
+          "rho_spearman": -0.3956043956043956,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "31",
+          "nclicks": 3,
+          "n_calls": 151,
+          "ln_count": 5.017279836814924,
+          "n_dates": 31,
+          "date_prevalence": 0.43661971830985913,
+          "mean_ln_dur": -0.8520241718998609,
+          "tempo_mad": 0.2870831626426816,
+          "rhythm_l2": 0.11511540487252443
+        },
+        {
+          "coda_type": "33",
+          "nclicks": 3,
+          "n_calls": 141,
+          "ln_count": 4.948759890378168,
+          "n_dates": 19,
+          "date_prevalence": 0.2676056338028169,
+          "mean_ln_dur": -0.92632557047676,
+          "tempo_mad": 0.04593442497485707,
+          "rhythm_l2": 0.04140837215854984
+        },
+        {
+          "coda_type": "41",
+          "nclicks": 4,
+          "n_calls": 365,
+          "ln_count": 5.8998973535824915,
+          "n_dates": 41,
+          "date_prevalence": 0.5774647887323944,
+          "mean_ln_dur": -0.047351997782164146,
+          "tempo_mad": 0.0818784056039892,
+          "rhythm_l2": 0.043679263958901836
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 326,
+          "ln_count": 5.786897381366708,
+          "n_dates": 41,
+          "date_prevalence": 0.5774647887323944,
+          "mean_ln_dur": -0.1835761155255185,
+          "tempo_mad": 0.10076072776397542,
+          "rhythm_l2": 0.04669203573410991
+        },
+        {
+          "coda_type": "43",
+          "nclicks": 4,
+          "n_calls": 838,
+          "ln_count": 6.731018100482083,
+          "n_dates": 42,
+          "date_prevalence": 0.5915492957746479,
+          "mean_ln_dur": -0.5151678550419304,
+          "tempo_mad": 0.16133394157916287,
+          "rhythm_l2": 0.07051149671328023
+        },
+        {
+          "coda_type": "44",
+          "nclicks": 4,
+          "n_calls": 17,
+          "ln_count": 2.833213344056216,
+          "n_dates": 12,
+          "date_prevalence": 0.16901408450704225,
+          "mean_ln_dur": -1.3136537321311201,
+          "tempo_mad": 0.15915359961476802,
+          "rhythm_l2": 0.08052188001929346
+        },
+        {
+          "coda_type": "45",
+          "nclicks": 4,
+          "n_calls": 217,
+          "ln_count": 5.37989735354046,
+          "n_dates": 29,
+          "date_prevalence": 0.4084507042253521,
+          "mean_ln_dur": -0.08602977017703428,
+          "tempo_mad": 0.07694349106615264,
+          "rhythm_l2": 0.05092085664076179
+        },
+        {
+          "coda_type": "46",
+          "nclicks": 4,
+          "n_calls": 267,
+          "ln_count": 5.58724865840025,
+          "n_dates": 33,
+          "date_prevalence": 0.4647887323943662,
+          "mean_ln_dur": -0.7835942752299799,
+          "tempo_mad": 0.2036034742158858,
+          "rhythm_l2": 0.13788642700344636
+        },
+        {
+          "coda_type": "48",
+          "nclicks": 4,
+          "n_calls": 25,
+          "ln_count": 3.2188758248682006,
+          "n_dates": 11,
+          "date_prevalence": 0.15492957746478872,
+          "mean_ln_dur": -0.4996050746335748,
+          "tempo_mad": 0.11273721330612613,
+          "rhythm_l2": 0.05369677143577069
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 28,
+          "ln_count": 3.332204510175204,
+          "n_dates": 9,
+          "date_prevalence": 0.1267605633802817,
+          "mean_ln_dur": -0.36696495907399945,
+          "tempo_mad": 0.24359476101249602,
+          "rhythm_l2": 0.14963858752161568
+        },
+        {
+          "coda_type": "54",
+          "nclicks": 5,
+          "n_calls": 18,
+          "ln_count": 2.8903717578961645,
+          "n_dates": 12,
+          "date_prevalence": 0.16901408450704225,
+          "mean_ln_dur": -0.998547634270091,
+          "tempo_mad": 0.2070782246208797,
+          "rhythm_l2": 0.10561440455200195
+        },
+        {
+          "coda_type": "55",
+          "nclicks": 5,
+          "n_calls": 41,
+          "ln_count": 3.713572066704308,
+          "n_dates": 8,
+          "date_prevalence": 0.11267605633802817,
+          "mean_ln_dur": -0.7443289242115932,
+          "tempo_mad": 0.12444753503041187,
+          "rhythm_l2": 0.07748602722662111
+        },
+        {
+          "coda_type": "61",
+          "nclicks": 6,
+          "n_calls": 50,
+          "ln_count": 3.912023005428146,
+          "n_dates": 14,
+          "date_prevalence": 0.19718309859154928,
+          "mean_ln_dur": -0.5664079127367297,
+          "tempo_mad": 0.230095224022813,
+          "rhythm_l2": 0.11779721267180385
+        }
+      ],
+      "source_id": "S782M",
+      "ocean": "Mediterranean",
+      "label": "BAL"
+    },
+    {
+      "cohort_id": "S782M:HEL",
+      "n_calls_kept": 2233,
+      "n_dates_kept": 41,
+      "n_types_total": 37,
+      "n_types_eligible": 20,
+      "n_types_date_balanced": 19,
+      "eligible_for_partial": true,
+      "metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.39592380463978855,
+          "p_perm": 0.118,
+          "r_pearson": -0.1927002610604053,
+          "rho_spearman": -0.21218967632098518,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.5325110508226729,
+          "p_perm": 0.022,
+          "r_pearson": -0.20428823011356598,
+          "rho_spearman": -0.26185108992802425,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_tempo_mad": {
+          "r_partial": 0.010126483693624424,
+          "p_perm": 0.963,
+          "r_pearson": 0.04168668241091264,
+          "rho_spearman": 0.1416198368213377,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "date_prevalence_vs_rhythm_l2": {
+          "r_partial": -0.12319976716012845,
+          "p_perm": 0.625,
+          "r_pearson": 0.08344344894511653,
+          "rho_spearman": 0.094915422550471,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "date_balanced_metrics": {
+        "ln_count_vs_tempo_mad": {
+          "r_partial": -0.4239749391314198,
+          "p_perm": 0.079,
+          "r_pearson": -0.2515788270436034,
+          "rho_spearman": -0.3081651758374509,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        },
+        "ln_count_vs_rhythm_l2": {
+          "r_partial": -0.4482200123732307,
+          "p_perm": 0.069,
+          "r_pearson": -0.19231247544444632,
+          "rho_spearman": -0.15364360618676326,
+          "covariates": [
+            "intercept",
+            "nclicks",
+            "mean_ln_dur"
+          ]
+        }
+      },
+      "types": [
+        {
+          "coda_type": "31",
+          "nclicks": 3,
+          "n_calls": 34,
+          "ln_count": 3.5263605246161616,
+          "n_dates": 15,
+          "date_prevalence": 0.36585365853658536,
+          "mean_ln_dur": -0.7661536599042801,
+          "tempo_mad": 0.45827368860787876,
+          "rhythm_l2": 0.12874820768655804
+        },
+        {
+          "coda_type": "32",
+          "nclicks": 3,
+          "n_calls": 62,
+          "ln_count": 4.127134385045092,
+          "n_dates": 21,
+          "date_prevalence": 0.5121951219512195,
+          "mean_ln_dur": -1.657393866228639,
+          "tempo_mad": 0.40799517994691487,
+          "rhythm_l2": 0.2128994748700519
+        },
+        {
+          "coda_type": "41",
+          "nclicks": 4,
+          "n_calls": 68,
+          "ln_count": 4.219507705176107,
+          "n_dates": 3,
+          "date_prevalence": 0.07317073170731707,
+          "mean_ln_dur": -0.1001457164806942,
+          "tempo_mad": 0.05317116315596555,
+          "rhythm_l2": 0.03390604945893735
+        },
+        {
+          "coda_type": "42",
+          "nclicks": 4,
+          "n_calls": 47,
+          "ln_count": 3.8501476017100584,
+          "n_dates": 14,
+          "date_prevalence": 0.34146341463414637,
+          "mean_ln_dur": -0.2786213273656231,
+          "tempo_mad": 0.06342612269906704,
+          "rhythm_l2": 0.04186141009995884
+        },
+        {
+          "coda_type": "44",
+          "nclicks": 4,
+          "n_calls": 72,
+          "ln_count": 4.276666119016055,
+          "n_dates": 22,
+          "date_prevalence": 0.5365853658536586,
+          "mean_ln_dur": -1.4394320233362377,
+          "tempo_mad": 0.23031251684463316,
+          "rhythm_l2": 0.08783929148886621
+        },
+        {
+          "coda_type": "45",
+          "nclicks": 4,
+          "n_calls": 65,
+          "ln_count": 4.174387269895637,
+          "n_dates": 21,
+          "date_prevalence": 0.5121951219512195,
+          "mean_ln_dur": -0.02874770746098528,
+          "tempo_mad": 0.09408736955855666,
+          "rhythm_l2": 0.05107609570474968
+        },
+        {
+          "coda_type": "46",
+          "nclicks": 4,
+          "n_calls": 39,
+          "ln_count": 3.6635616461296463,
+          "n_dates": 16,
+          "date_prevalence": 0.3902439024390244,
+          "mean_ln_dur": -0.9144362175547508,
+          "tempo_mad": 0.13013733133190974,
+          "rhythm_l2": 0.1519088820363269
+        },
+        {
+          "coda_type": "47",
+          "nclicks": 4,
+          "n_calls": 347,
+          "ln_count": 5.849324779946859,
+          "n_dates": 34,
+          "date_prevalence": 0.8292682926829268,
+          "mean_ln_dur": -1.5461639718950113,
+          "tempo_mad": 0.33796466260203123,
+          "rhythm_l2": 0.1509168431556994
+        },
+        {
+          "coda_type": "48",
+          "nclicks": 4,
+          "n_calls": 72,
+          "ln_count": 4.276666119016055,
+          "n_dates": 17,
+          "date_prevalence": 0.4146341463414634,
+          "mean_ln_dur": -0.49164329075050234,
+          "tempo_mad": 0.08378036368151168,
+          "rhythm_l2": 0.037110197903193136
+        },
+        {
+          "coda_type": "49",
+          "nclicks": 4,
+          "n_calls": 436,
+          "ln_count": 6.077642243349034,
+          "n_dates": 32,
+          "date_prevalence": 0.7804878048780488,
+          "mean_ln_dur": -1.3434112392663624,
+          "tempo_mad": 0.0820804158669955,
+          "rhythm_l2": 0.041522233260926696
+        },
+        {
+          "coda_type": "51",
+          "nclicks": 5,
+          "n_calls": 24,
+          "ln_count": 3.1780538303479458,
+          "n_dates": 14,
+          "date_prevalence": 0.34146341463414637,
+          "mean_ln_dur": -0.25634377297406125,
+          "tempo_mad": 0.458747778728004,
+          "rhythm_l2": 0.18941427548794068
+        },
+        {
+          "coda_type": "52",
+          "nclicks": 5,
+          "n_calls": 62,
+          "ln_count": 4.127134385045092,
+          "n_dates": 23,
+          "date_prevalence": 0.5609756097560976,
+          "mean_ln_dur": 0.03657989863233078,
+          "tempo_mad": 0.2654969870029222,
+          "rhythm_l2": 0.12507692122637096
+        },
+        {
+          "coda_type": "53",
+          "nclicks": 5,
+          "n_calls": 81,
+          "ln_count": 4.394449154672439,
+          "n_dates": 25,
+          "date_prevalence": 0.6097560975609756,
+          "mean_ln_dur": -0.1774632083729787,
+          "tempo_mad": 0.11242406694713686,
+          "rhythm_l2": 0.04693726137058515
+        },
+        {
+          "coda_type": "54",
+          "nclicks": 5,
+          "n_calls": 213,
+          "ln_count": 5.3612921657094255,
+          "n_dates": 34,
+          "date_prevalence": 0.8292682926829268,
+          "mean_ln_dur": -0.832043973147576,
+          "tempo_mad": 0.2332248870306445,
+          "rhythm_l2": 0.09460339255563921
+        },
+        {
+          "coda_type": "55",
+          "nclicks": 5,
+          "n_calls": 42,
+          "ln_count": 3.7376696182833684,
+          "n_dates": 19,
+          "date_prevalence": 0.4634146341463415,
+          "mean_ln_dur": -0.5880811486256251,
+          "tempo_mad": 0.13426046064900826,
+          "rhythm_l2": 0.10084220624152353
+        },
+        {
+          "coda_type": "61",
+          "nclicks": 6,
+          "n_calls": 105,
+          "ln_count": 4.653960350157523,
+          "n_dates": 31,
+          "date_prevalence": 0.7560975609756098,
+          "mean_ln_dur": -0.20682600192331732,
+          "tempo_mad": 0.24402464869190318,
+          "rhythm_l2": 0.09377782560496441
+        },
+        {
+          "coda_type": "62",
+          "nclicks": 6,
+          "n_calls": 118,
+          "ln_count": 4.770684624465665,
+          "n_dates": 33,
+          "date_prevalence": 0.8048780487804879,
+          "mean_ln_dur": -0.4991047813820045,
+          "tempo_mad": 0.1634424888158593,
+          "rhythm_l2": 0.11245030287069727
+        },
+        {
+          "coda_type": "71",
+          "nclicks": 7,
+          "n_calls": 131,
+          "ln_count": 4.875197323201151,
+          "n_dates": 28,
+          "date_prevalence": 0.6829268292682927,
+          "mean_ln_dur": -0.27981269064575964,
+          "tempo_mad": 0.11657322657582973,
+          "rhythm_l2": 0.09515884873046643
+        },
+        {
+          "coda_type": "72",
+          "nclicks": 7,
+          "n_calls": 33,
+          "ln_count": 3.4965075614664802,
+          "n_dates": 16,
+          "date_prevalence": 0.3902439024390244,
+          "mean_ln_dur": 0.002642900578702463,
+          "tempo_mad": 0.1475189408421112,
+          "rhythm_l2": 0.06647608879443878
+        },
+        {
+          "coda_type": "82",
+          "nclicks": 8,
+          "n_calls": 90,
+          "ln_count": 4.499809670330265,
+          "n_dates": 28,
+          "date_prevalence": 0.6829268292682927,
+          "mean_ln_dur": -0.11223017393316148,
+          "tempo_mad": 0.07416709935463707,
+          "rhythm_l2": 0.07256239339673143
+        }
+      ],
+      "source_id": "S782M",
+      "ocean": "Mediterranean",
+      "label": "HEL"
+    }
+  ]
+}

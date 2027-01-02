@@ -1,0 +1,19 @@
+{'rows': 6650, 'slowrows': 82} cases 75 whales 17 dive within 5 min: seen 7 expected 7.3
+  sw16_134a 1 0 0.0
+  sw16_134b 11 2 1.2
+  sw16_135a 1 0 0.1
+  sw17_179a 10 0 0.0
+  sw17_180a 4 0 0.4
+  sw17_182a 10 0 0.0
+  sw17_182b 15 1 1.0
+  sw17_184a 4 0 0.2
+  sw17_186b 2 0 0.5
+  sw17_188a 3 1 0.8
+  sw19_241a 1 0 0.0
+  sw19_241b 2 1 0.8
+  sw19_244a 1 0 0.0
+  sw19_250b 5 1 1.1
+  sw19_253c 1 1 0.9
+  sw19_254a 3 0 0.1
+  sw19_259b 1 0 0.1
+whales sooner 4 later 7; signflip sooner 0.8330 later 0.1675

@@ -1,0 +1,6 @@
+2016-05-12 sw16_133a->sw16_133b: Focal 31, double 9, mapped 4, worn 0, deep 0, gap-pass 0, scored 0
+primary undefined
+shift p undefined
+VERDICT inconclusive
+clock move -1 bound: scored 0
+clock move +1 bound: scored 0

@@ -1,0 +1,43 @@
+python3 -IB price.py
+low nats per 100000 answers 2814
+root ask bound in billionths -28677
+required mean answers > 94 certified floor in millionths 94171822
+radius 80 low
+risk at most in millionths 49811
+answers at most in millionths 111318560
+radius 83 low
+risk at most in millionths 47709
+answers at most in millionths 123721634
+high nats per 100000 answers 2406
+root ask bound in billionths -147129
+required mean answers > 110 certified floor in millionths 110141108
+radius 80 high
+risk at most in millionths 48821
+answers at most in millionths 127876183
+radius 83 high
+risk at most in millionths 48864
+answers at most in millionths 143081493
+radius (0 for original), error and drift in thousandths, low/high risks in 1e-8
+0 200 0 (4534685, 4534686) (3337552, 3337553)
+0 201 0 (4563118, 4563119) (3354320, 3354321)
+0 210 0 (4838930, 4838931) (3524871, 3524872)
+0 200 1 (4673761, 4673762) (3546060, 3546061)
+0 200 10 (6134241, 6134242) (5946850, 5946851)
+0 210 1 (4986073, 4986074) (3742681, 3742682)
+80 200 0 (4981079, 4981080) (4882064, 4882065)
+80 201 0 (5009847, 5009848) (4904179, 4904180)
+80 210 0 (5288186, 5288187) (5128462, 5128463)
+80 200 1 (5121660, 5121661) (5156245, 5156246)
+80 200 10 (6579680, 6579681) (8208239, 8208240)
+80 210 1 (5436157, 5436158) (5413228, 5413229)
+81 210 1 (5151734, 5151735) (5244974, 5244975)
+82 210 1 (4929977, 4929978) (5038946, 5038947)
+83 210 1 (4770893, 4770894) (4886341, 4886342)
+
+python3 -IB price-check.py
+False root gain rounded up in billionths -28677
+False risk in billionths 49810798 49810799
+False answers in billionths 111318559483 111318559484
+True root gain rounded up in billionths -147129
+True risk in billionths 48820646 48820647
+True answers in billionths 127876182149 127876182150

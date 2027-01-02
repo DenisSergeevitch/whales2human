@@ -1,0 +1,15 @@
+The rhythm score of other.py
+   real beginnings with a faint train by the gate: mean +0.25 of 198, 50% in one row
+   the loud train cut at a click 30 s after the beginning: mean +0.34 of 342, 55% in one row
+   made faint, 5.8 dB. The same whale: mean +0.29 of 214, 49% in one row. Another whale: mean -0.11 of 180, 19% in one row
+      another whale, and the same one only for the last 3 s: mean +0.23 of 187, 45% in one row. Read as the same whale: 85%
+      another whale, and the same one only for the last 6 s: mean +0.26 of 202, 47% in one row. Read as the same whale: 93%
+      another whale, and the same one only for the last 12 s: mean +0.28 of 215, 49% in one row. Read as the same whale: 99%
+   made faint, 8.8 dB. The same whale: mean +0.39 of 289, 55% in one row. Another whale: mean -0.17 of 272, 19% in one row
+      another whale, and the same one only for the last 3 s: mean +0.35 of 296, 51% in one row. Read as the same whale: 94%
+      another whale, and the same one only for the last 6 s: mean +0.37 of 292, 54% in one row. Read as the same whale: 97%
+      another whale, and the same one only for the last 12 s: mean +0.38 of 293, 55% in one row. Read as the same whale: 98%
+   the same whale as loud as the real trains +0.36, another -0.15. So the same whale: 78% (50% to 101%) of the trains whose rhythm can be read
+By direction, trains 60 to 30 s before the beginning, share of them 3 to 5 degrees off. In the tables a beginner lies 0.9 degrees off its direction 30 to 60 s after the beginning and 1.9 degrees 60 to 90 s after
+   5.8 dB: real 25%, another whale 45%, the same 14%, the same moved on as far as beginners move 24%. The same whale: 65% (43% to 92%), with that move 96% (70% to 142%)
+   8.8 dB: real 25%, another whale 52%, the same 6%, the same moved on as far as beginners move 22%. The same whale: 59% (48% to 71%), with that move 90% (75% to 111%)

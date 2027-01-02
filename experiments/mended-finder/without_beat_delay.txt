@@ -1,0 +1,35 @@
+lines: 311 of 4888 rows are the beat
+back: 292 of 1187 rows are the beat
+tails: 156 of 2188 rows are the beat
+
+as on the page
+  tail against steepness (height over period squared, asked afterwards): +0.45, chance 0.00048
+
+without the beat
+  tail against steepness (height over period squared, asked afterwards): +0.45, chance 0.00047
+
+Every line of the count that changes, as on the page (-) and without the beat (+)
+- 305 recordings, 108 clean: BLE 47 of 80, CHB 4 of 9, HAT 2 of 40, JAX 6 of 40, SAV 14 of 33, VAC 20 of 40, WIL 15 of 63
++ 305 recordings, 110 clean: BLE 47 of 80, CHB 4 of 9, HAT 2 of 40, JAX 6 of 40, SAV 14 of 33, VAC 22 of 40, WIL 15 of 63
+- false, time turned round: 58 of 1416 = 4.1 of 100 (2.3 to 6.3), 121 recordings, 100 days
++ false, time turned round: 43 of 1430 = 3.0 of 100 (1.4 to 5.0), 122 recordings, 101 days
+-   one look only: 67 of 1249 = 5.4 of 100 (3.3 to 7.5), 111 recordings, 91 days
++   one look only: 61 of 1299 = 4.7 of 100 (2.7 to 6.8), 113 recordings, 92 days
+-   VAC: false 17 of 259 = 6.6 of 100 (2.6 to 12.7), 23 recordings, 22 days | true 109 of 219 = 49.8 of 100 (35.9 to 63.4), 19 recordings, 18 days | 100 ms longer 0 of 76 = 0.0 of 100 (0.0 to 0.0), 13 recordings, 13 days
++   VAC: false 2 of 273 = 0.7 of 100 (0.0 to 1.9), 24 recordings, 23 days | true 117 of 228 = 51.3 of 100 (37.6 to 64.4), 21 recordings, 20 days | 100 ms longer 0 of 74 = 0.0 of 100 (0.0 to 0.0), 14 recordings, 14 days
+-   VAC: 17 whales, +0.98, 0.84
++   VAC: 19 whales, +0.98, 0.83
+- tail against height: +0.24, chance 0.04156, 57 days: BLE2019-705 26, CHB2019-706 3, SAV2019-679 12, VAC2019-510 9, WIL2019-532 5, WIL2020-371 2
++ tail against height: +0.28, chance 0.02578, 56 days: BLE2019-705 26, CHB2019-706 3, SAV2019-679 12, VAC2019-510 8, WIL2019-532 5, WIL2020-371 2
+- tail against wind: +0.51, chance 0.00011, 57 days: BLE2019-705 26, CHB2019-706 3, SAV2019-679 12, VAC2019-510 9, WIL2019-532 5, WIL2020-371 2
++ tail against wind: +0.48, chance 0.00038, 56 days: BLE2019-705 26, CHB2019-706 3, SAV2019-679 12, VAC2019-510 8, WIL2019-532 5, WIL2020-371 2
+-   without BLE2019-705: +0.38, chance 0.0262
++   without BLE2019-705: +0.45, chance 0.0114
+-   without CHB2019-706: +0.24, chance 0.0503
++   without CHB2019-706: +0.27, chance 0.0287
+-   without SAV2019-679: +0.13, chance 0.2146
++   without SAV2019-679: +0.17, chance 0.1488
+-   without WIL2019-532: +0.22, chance 0.0702
++   without WIL2019-532: +0.25, chance 0.0437
+-   without WIL2020-371: +0.23, chance 0.0517
++   without WIL2020-371: +0.27, chance 0.0310

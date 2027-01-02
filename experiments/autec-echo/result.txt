@@ -1,0 +1,50 @@
+BCE minutes 20
+synthetic marker_ms model_CRPS_ms supported 264 0.306 1
+B files all kept 4 1292 1164
+C files all kept 4 1494 1337
+all three inputs have >=6 supporting pairs 10
+E files all kept 4 2292 2076
+primary markers scored blocks 14 10 4
+model history gain best_shift shifts_beaten total_shifts
+204.091 120.200 -83.891 166.508 7 19
+block n model history gain_omit
+0 3 236.596 151.667 -83.446
+1 1 159.547 121.000 -88.929
+2 5 211.225 116.600 -73.157
+3 1 115.449 43.000 -85.162
+pass False
+loose markers scored blocks 20 19 4
+model history gain best_shift shifts_beaten total_shifts
+195.005 120.579 -74.426 181.459 14 19
+block n model history gain_omit
+0 4 211.522 137.750 -74.601
+1 5 162.330 121.000 -86.246
+2 5 211.225 116.600 -67.213
+3 5 198.247 110.400 -69.633
+pass False
+GHI minutes 25
+synthetic marker_ms model_CRPS_ms supported 251 0.180 1
+G files all kept 5 2774 2538
+H files all kept 5 1776 1621
+all three inputs have >=6 supporting pairs 4
+I files all kept 5 1764 1615
+primary markers scored blocks 22 19 5
+model history gain best_shift shifts_beaten total_shifts
+205.418 301.947 96.530 189.394 21 24
+block n model history gain_omit
+0 3 346.029 244.000 133.759
+1 5 151.501 260.400 92.112
+2 5 156.214 305.800 77.581
+3 4 155.624 280.500 88.971
+4 2 351.889 526.000 87.402
+pass False
+loose markers scored blocks 25 24 5
+model history gain best_shift shifts_beaten total_shifts
+220.949 299.375 78.426 187.132 19 24
+block n model history gain_omit
+0 4 357.355 277.500 110.082
+1 5 151.501 260.400 70.407
+2 5 156.214 305.800 59.700
+3 5 160.609 229.400 80.962
+4 5 306.347 419.400 69.314
+pass False

@@ -1,0 +1,5 @@
+# Which transfer cases share earlier recordings?
+
+Audit the [transfer panel](transfer-plan.md) on the same #3833 exports and [parent modes](../peak-restarts/plan.md). Known matched counts include 230 primary events. Reconstruct every event with M close but no M wide, plus subsets outside all primary matched ten-minute blocks or evenings. Count events, close windows, singleton windows and earlier visibility decisions via [the frozen rule](history-plan.md). Do not score prediction accuracy.
+
+For M, B, S, N, F and their union, include every matched event with both arms regardless of hits. Count transfer events sharing exact local event, either local train, site-minute, UTC minute, UTC ten-minute block or UTC evening with each pool. Also check the union after excluding all its blocks. Match by exported train line and ordinal for events and by line for trains. No identifiers leave memory. Any shared block limits a claim of fresh recording coverage. Distinct blocks alone cannot certify independent encounters or unseen data.

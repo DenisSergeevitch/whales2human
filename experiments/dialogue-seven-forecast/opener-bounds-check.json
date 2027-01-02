@@ -1,0 +1,45 @@
+{
+  "independent_prediction_max_abs_difference": 3.341771304121721e-14,
+  "n": 45,
+  "opener_ids_sha256": "b41329072564f94817185e13e82d4631610595b7bd32c1fad01fff885861f12f",
+  "primary": {
+    "absolute_gain_analytic": [
+      0.061681108807734086,
+      0.2641501948096289
+    ],
+    "fractional_residual_at_extrema": [
+      -1.3235550486547301e-15,
+      6.539606807736287e-16
+    ]
+  },
+  "recorded_fixed": {
+    "absolute_gain_analytic": [
+      0.08735367750150858,
+      0.10108876647435089
+    ],
+    "fractional_residual_at_extrema": [
+      -1.441972795779723e-15,
+      -1.1462134545539918e-15
+    ]
+  },
+  "without_largest": {
+    "absolute_gain_analytic": [
+      0.0705040468848786,
+      0.2738277500003208
+    ],
+    "fractional_residual_at_extrema": [
+      -1.4744539682080837e-15,
+      5.807325649011263e-16
+    ]
+  },
+  "without_largest_recorded_fixed": {
+    "absolute_gain_analytic": [
+      0.09041364739415414,
+      0.10133098923448686
+    ],
+    "fractional_residual_at_extrema": [
+      -1.5125636745709492e-15,
+      -1.0755759889506666e-15
+    ]
+  }
+}

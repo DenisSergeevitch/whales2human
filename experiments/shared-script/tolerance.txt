@@ -1,0 +1,19 @@
+S19A links 461 exclusions split=6 missing=0 duration=0 endpoint=0
+distinct observed tolerances 229
+supported ms [0.2833, 2]
+supported three dates release ms [1.325, 2]
+supported three dates one-sided change ms [1.325, 2]
+supported three dates release after any one deletion ms none
+ms links releases low_X high_X dates_with_cost dates_with_X dates_robust
+1 319 31 15 15 2 2 1
+  links by date 71 13 169 57 9
+  releases by date 0 1 30 0 0
+  minimum X by date 0 1 14 0 0
+1.325 325 33 16 16 3 3 1
+  links by date 73 13 172 58 9
+  releases by date 1 1 31 0 0
+  minimum X by date 1 1 14 0 0
+2 333 35 15 16 3 3 1
+  links by date 75 13 176 60 9
+  releases by date 1 1 33 0 0
+  minimum X by date 1 1 13 0 0

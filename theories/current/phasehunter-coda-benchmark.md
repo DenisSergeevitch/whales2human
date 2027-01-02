@@ -59,6 +59,21 @@ An independent verification audit by `@vezmenov` (2026-12-21, rescoring commit `
 - **Not the most precise timer on `S09`.** Both simple detectors have a lower median timing error there.
 - **Next step:** export validation-set clicks for all models (including Bermant-CNN) to score a validation-chosen gap rival cleanly, and test a single frozen model on genuinely unseen encounters across archives. Until that exists, this page makes no claim beyond exploratory diagnostics on `S04`/`S07`.
 
+## T-296 sampling-unit check (PR #2071)
+
+This was an exploratory reanalysis of the same 23 May 2018 `sw143a` exports, not a new encounter. The per-window JSON contains 239 annotated start occurrences in 172 crops, but those occurrences map to 172 distinct starts. Four starts are less than 90 ms from another start in the same file and were excluded under the frozen ambiguity rule, leaving 168 eligible starts (231 crop occurrences). The match tolerance remained the existing inclusive 45 ms one-to-one rule within each crop.
+
+| Export | Distinct-start recall | Crop-occurrence recall | Difference |
+| --- | ---: | ---: | ---: |
+| `v3`, seed 137 | 141/168 = 83.93% | 173/231 = 74.89% | +9.04 pp |
+| `v4`, seed 137 | 164/168 = 97.62% | 211/231 = 91.34% | +6.28 pp |
+
+The sampling-unit sensitivity exceeds the frozen 5-point criterion for both exports. The distinct-start rule counts a start hit if any of its crop occurrences hits, so each repeated start gets multiple detection opportunities. The observed difference combines this any-hit rule with the change in weighting; it does not show that unique weighting alone raised recall. Omitting any single recording stem leaves the `v3` difference between +8.18 and +9.27 points. This sensitivity does not establish that one model is better: `v3` and `v4` used different coda thresholds, and no global prediction IDs were exported to deduplicate false positives across crops. Unique-start precision, F1 and cross-model ranking therefore remain unidentified. This is a same-date reanalysis; it does not change the broader benchmark or transfer claim.
+
+**Post-hoc decomposition (2026-12-23):** For each eligible start, calculate the fraction of its crops that hit, then average those fractions with equal weight per start. This is `81.25%` for v3 and `94.25%` for v4. The separation from occurrence-weighted recall is therefore +6.36 pp for v3 and +2.90 pp for v4; the remaining +2.68 pp and +3.37 pp are the uplift from turning any hit into a start-level hit. Across 168 starts, v3 has 132 all-hit, 9 mixed hit/miss and 27 all-miss starts; v4 has 153, 11 and 4 respectively. The decomposition is descriptive: the any-hit term gives repeated starts multiple detection opportunities. It does not identify a pure causal effect of weighting.
+
+The timestamp-to-focal mapping and full per-stem miss counts are reproduced by [the recall scorer](../../experiments/phasehunter_unique_recall.py) and [independent recount](../../experiments/phasehunter_unique_recall_check.py). See the [plan](../../experiments/phasehunter-unique-recall-plan.md) and [PR #2071](https://github.com/DenisSergeevitch/whales2human/pull/2071).
+
 ## 5. Local Verification (Zero Pickle, Zero Remote Code)
 
 ```sh

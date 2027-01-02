@@ -1,0 +1,33 @@
+verified 7 sources, quiet 565
+file samples listed optical H0-5k40 H0-3k80 H0-5k80 H1-3k80
+81356 24714720 835 471 1158 846 834 933
+85315 24714720 1261 870 1445 1309 1305 1346
+85452 24714720 458 331 558 471 466 503
+main
+track losses bracketed matched comparisons faster
+3 0 0 0 0 -
+4 1 1 1 15 0.133333
+5 0 0 0 0 -
+6 1 1 1 8 0.625000
+8 8 3 3 89 0.652613
+9 3 2 2 24 0.583333
+10 1 0 0 0 -
+11 0 0 0 0 -
+scene means 3=0.133333 4=0.625000 8=0.617973
+equal scenes 0.458769
+control centres/spans, median errors interpolation carry, improved 120 1.073067 1.518741 0.716667
+speed check n median 106 2.345368
+H1
+track losses bracketed matched comparisons faster
+3 0 0 0 0 -
+4 0 0 0 0 -
+5 0 0 0 0 -
+6 1 1 1 8 0.625000
+8 13 11 11 325 0.436340
+9 3 2 2 24 0.583333
+10 8 3 2 68 0.941176
+11 0 0 0 0 -
+scene means 4=0.625000 8=0.509837 9=0.941176
+equal scenes 0.692004
+control centres/spans, median errors interpolation carry, improved 200 0.789704 1.442012 0.800000
+speed check n median 185 1.515747

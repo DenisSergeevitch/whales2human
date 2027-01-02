@@ -1,0 +1,9 @@
+recount rival coefficients: [-0.0249  0.0476  0.0172  0.2513 -0.0826]
+  sw05_196a: scored dives 27, marked 17, difference -0.391
+  sw05_199a: scored dives 21, marked 1, difference +0.544
+  sw05_199b: scored dives 15, marked 0, abstain
+  sw05_199c: scored dives 7, marked 2, difference +0.256
+  sw10_147a: scored dives 14, marked 10, difference +0.390
+  sw10_149a: scored dives 23, marked 2, difference +0.648
+whales 5, mean +0.290, positive 4, sign-flip p 0.1250, min mean without one whale +0.200
+NOT HELD by the whale sign test

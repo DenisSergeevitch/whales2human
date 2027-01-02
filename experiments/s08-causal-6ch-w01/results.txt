@@ -1,0 +1,114 @@
+=== S08 CAUSAL 6-CH W01 REPORT: STRATUM_A ===
+--- STRATUM_A :: r1_raw ---
+  Eligible (1s covered): 5 (all incl edge=5), issued k>=9: 4 across 3 enc, issued k>=12: 0, trains with probed clicks: 0
+  Raw h10 hit rate (k>=9):   2/4 = 0.5000 [0.0000, 1.0000], LOEO_min=0.3333
+  Raw end60 hit rate (k>=9): 1/4 = 0.2500 [0.0000, 1.0000]
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+  Suffix-perm h10 (k>=9): obs=0.5000 vs null=0.3264 (n=4, p=0.2979)
+  Attribution audit (1.0s post-trig): same_clicks_mean=4.75, ambig(0.2-0.5ms) in 0/4 (flips<=2->0), rival(>0.5ms) in 2/4 (flips<=2->1)
+
+--- STRATUM_A :: r1_prb ---
+  Eligible (1s covered): 5 (all incl edge=5), issued k>=9: 4 across 3 enc, issued k>=12: 0, trains with probed clicks: 0
+  Raw h10 hit rate (k>=9):   2/4 = 0.5000 [0.0000, 1.0000], LOEO_min=0.3333
+  Raw end60 hit rate (k>=9): 1/4 = 0.2500 [0.0000, 1.0000]
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+  Suffix-perm h10 (k>=9): obs=0.5000 vs null=0.3264 (n=4, p=0.2979)
+  Attribution audit (1.0s post-trig): same_clicks_mean=4.75, ambig(0.2-0.5ms) in 0/4 (flips<=2->0), rival(>0.5ms) in 2/4 (flips<=2->1)
+
+--- STRATUM_A :: r2 ---
+  Eligible (1s covered): 5 (all incl edge=5), issued k>=9: 5 across 4 enc, issued k>=12: 2, trains with probed clicks: 0
+  Raw h10 hit rate (k>=9):   2/5 = 0.4000 [0.0000, 0.7500], LOEO_min=0.2500
+  Raw end60 hit rate (k>=9): 2/5 = 0.4000 [0.0000, 0.7500]
+  Raw h10 hit rate (k>=12):  0/2 = 0.0000 [0.0000, 0.0000] (2 enc, LOEO_min=0.0000)
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+  Suffix-perm h10 (k>=9): obs=0.4000 vs null=0.4028 (n=5, p=1)
+  Suffix-perm h10 (k>=12): obs=0.0000 vs null=0.0068 (n=2, p=1)
+  Attribution audit (1.0s post-trig): same_clicks_mean=5.20, ambig(0.2-0.5ms) in 0/5 (flips<=2->0), rival(>0.5ms) in 2/5 (flips<=2->1)
+
+--- Per-encounter breakdown (STRATUM_A, r1_prb) ---
+  1705-392  : elig=  1, issued_k9=  1 (hits=  1), issued_k12= 0 (hits= 0)
+  1705-420  : elig=  2, issued_k9=  2 (hits=  0), issued_k12= 0 (hits= 0)
+  1706-176  : elig=  1, issued_k9=  0 (hits=  0), issued_k12= 0 (hits= 0)
+  1706-77   : elig=  1, issued_k9=  1 (hits=  1), issued_k12= 0 (hits= 0)
+=== S08 CAUSAL 6-CH W01 REPORT: STRATUM_B ===
+--- STRATUM_B :: r1_raw ---
+  Eligible (1s covered): 0 (all incl edge=0), issued k>=9: 0 across 0 enc, issued k>=12: 0, trains with probed clicks: 0
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+
+--- STRATUM_B :: r1_prb ---
+  Eligible (1s covered): 0 (all incl edge=0), issued k>=9: 0 across 0 enc, issued k>=12: 0, trains with probed clicks: 0
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+
+--- STRATUM_B :: r2 ---
+  Eligible (1s covered): 0 (all incl edge=0), issued k>=9: 0 across 0 enc, issued k>=12: 0, trains with probed clicks: 0
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+
+--- Per-encounter breakdown (STRATUM_B, r1_prb) ---
+=== S08 CAUSAL 6-CH W01 REPORT: POOLED_A_PLUS_B ===
+--- POOLED_A_PLUS_B :: r1_raw ---
+  Eligible (1s covered): 5 (all incl edge=5), issued k>=9: 4 across 3 enc, issued k>=12: 0, trains with probed clicks: 0
+  Raw h10 hit rate (k>=9):   2/4 = 0.5000 [0.0000, 1.0000], LOEO_min=0.3333
+  Raw end60 hit rate (k>=9): 1/4 = 0.2500 [0.0000, 1.0000]
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+  Suffix-perm h10 (k>=9): obs=0.5000 vs null=0.3264 (n=4, p=0.2979)
+  Attribution audit (1.0s post-trig): same_clicks_mean=4.75, ambig(0.2-0.5ms) in 0/4 (flips<=2->0), rival(>0.5ms) in 2/4 (flips<=2->1)
+
+--- POOLED_A_PLUS_B :: r1_prb ---
+  Eligible (1s covered): 5 (all incl edge=5), issued k>=9: 4 across 3 enc, issued k>=12: 0, trains with probed clicks: 0
+  Raw h10 hit rate (k>=9):   2/4 = 0.5000 [0.0000, 1.0000], LOEO_min=0.3333
+  Raw end60 hit rate (k>=9): 1/4 = 0.2500 [0.0000, 1.0000]
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+  Suffix-perm h10 (k>=9): obs=0.5000 vs null=0.3264 (n=4, p=0.2979)
+  Attribution audit (1.0s post-trig): same_clicks_mean=4.75, ambig(0.2-0.5ms) in 0/4 (flips<=2->0), rival(>0.5ms) in 2/4 (flips<=2->1)
+
+--- POOLED_A_PLUS_B :: r2 ---
+  Eligible (1s covered): 5 (all incl edge=5), issued k>=9: 5 across 4 enc, issued k>=12: 2, trains with probed clicks: 0
+  Raw h10 hit rate (k>=9):   2/5 = 0.4000 [0.0000, 0.7500], LOEO_min=0.2500
+  Raw end60 hit rate (k>=9): 2/5 = 0.4000 [0.0000, 0.7500]
+  Raw h10 hit rate (k>=12):  0/2 = 0.0000 [0.0000, 0.0000] (2 enc, LOEO_min=0.0000)
+  Std W01 peers h10 (k>=9)    : 0 matched
+  Std W01 peers end60 (k>=9)  : 0 matched
+  Std W01 peers h10 (k>=12)   : 0 matched
+  Prev-gap +-10ms h10 (k>=9)  : 0 matched
+  Prev-gap +-10ms h10 (k>=12) : 0 matched
+  Suffix-perm h10 (k>=9): obs=0.4000 vs null=0.4028 (n=5, p=1)
+  Suffix-perm h10 (k>=12): obs=0.0000 vs null=0.0068 (n=2, p=1)
+  Attribution audit (1.0s post-trig): same_clicks_mean=5.20, ambig(0.2-0.5ms) in 0/5 (flips<=2->0), rival(>0.5ms) in 2/5 (flips<=2->1)
+
+--- Per-encounter breakdown (POOLED_A_PLUS_B, r1_prb) ---
+  1705-392  : elig=  1, issued_k9=  1 (hits=  1), issued_k12= 0 (hits= 0)
+  1705-420  : elig=  2, issued_k9=  2 (hits=  0), issued_k12= 0 (hits= 0)
+  1706-176  : elig=  1, issued_k9=  0 (hits=  0), issued_k12= 0 (hits= 0)
+  1706-77   : elig=  1, issued_k9=  1 (hits=  1), issued_k12= 0 (hits= 0)

@@ -1,0 +1,77 @@
+{
+ "dev": {
+  "cue_shares_outgoing_coda": 663,
+  "n": 1020,
+  "table_cue_by_outcome": {
+   "late": {
+    "late": 47,
+    "near": 55,
+    "overlap": 231
+   },
+   "near": {
+    "late": 58,
+    "near": 95,
+    "overlap": 75
+   },
+   "overlap": {
+    "late": 230,
+    "near": 79,
+    "overlap": 150
+   }
+  }
+ },
+ "dev_cue_only_coef": -0.8898333136359762,
+ "gain_over_constant": {
+  "later": {
+   "cue_only": -0.04435926576748729,
+   "rival": 0.12527680837302846
+  },
+  "may": {
+   "cue_only": 0.00300472547702323,
+   "rival": 0.04307349522672099
+  }
+ },
+ "later": {
+  "cue_shares_outgoing_coda": 81,
+  "n": 207,
+  "table_cue_by_outcome": {
+   "late": {
+    "late": 15,
+    "near": 17,
+    "overlap": 28
+   },
+   "near": {
+    "late": 16,
+    "near": 28,
+    "overlap": 18
+   },
+   "overlap": {
+    "late": 31,
+    "near": 14,
+    "overlap": 40
+   }
+  }
+ },
+ "may": {
+  "cue_shares_outgoing_coda": 88,
+  "n": 147,
+  "table_cue_by_outcome": {
+   "late": {
+    "late": 7,
+    "near": 8,
+    "overlap": 27
+   },
+   "near": {
+    "late": 11,
+    "near": 17,
+    "overlap": 12
+   },
+   "overlap": {
+    "late": 26,
+    "near": 16,
+    "overlap": 23
+   }
+  }
+ },
+ "note": "POST HOC, after result.json"
+}

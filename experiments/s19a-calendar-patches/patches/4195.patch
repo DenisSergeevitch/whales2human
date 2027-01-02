@@ -1,0 +1,29 @@
+--- a/experiments/s19a-turn-partner-vs-recipient-ipi/check.py
++++ b/experiments/s19a-turn-partner-vs-recipient-ipi/check.py
+@@ -90,4 +90,6 @@
+         for r in csv.DictReader(f):
+             dt, tag = (r.get("Date") or "").strip(), (r.get("Tag") or "").strip()
++            # S19A uses two month formats on four days (T-2793).
++            dt = dt.replace("-מרץ-", "-03-").replace("-מאי-", "-05-")
+             if not dt or not tag:
+                 continue
+@@ -129,5 +131,7 @@
+         assert u == s["units"], f"{spec} units: {u} vs {s['units']}"
+         assert it == s["items"], f"{spec} items: {it} vs {s['items']}"
+-        if m is not None and s["mean_stat"] is not None:
++        if (m is None) != (s["mean_stat"] is None):
++            raise ValueError(f"{spec} mean availability mismatch")
++        if m is not None:
+             max_diff = max(max_diff, abs(m - s["mean_stat"]))
+     assert max_diff < 1e-12, f"max_diff too large: {max_diff}"
+--- a/experiments/s19a-turn-partner-vs-recipient-ipi/score.py
++++ b/experiments/s19a-turn-partner-vs-recipient-ipi/score.py
+@@ -49,6 +49,8 @@
+     with p.open("r", encoding="utf-8-sig", newline="") as f:
+         for r in csv.DictReader(f):
+             dt, tag = (r.get("Date") or "").strip(), (r.get("Tag") or "").strip()
++            # S19A uses two month formats on four days (T-2793).
++            dt = dt.replace("-מרץ-", "-03-").replace("-מאי-", "-05-")
+             if not dt or not tag:
+                 continue
+             dtc[dt][tag] += 1

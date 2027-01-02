@@ -1,0 +1,26 @@
+listed calls that lie whole in a clip: 152; heard at 17 dB or more: 152; lowest tenth 28, middle 35 dB
+  by whale: north 72 of 72, south, ahead 25 of 25, south, behind 55 of 55
+calls planted after another whale's listed call: 0 to 5 s after it was made: heard 60 of 63; 5 to 10 s after it was made: heard 47 of 64; 10 to 15 s after it was made: heard 44 of 57; 15 to 20 s after it was made: heard 48 of 50
+5 to 30 s after a neighbour's call arrived: listened 1658 s, due 4.6, sounds at the whale's place that are not listed: 1, of these a call from there (best place within 5 km): 1
+0 to 5 s after: listened 1195 s, due 3.3, sounds at the whale's place that are not listed: 7, of these a call from there (best place within 5 km): 4
+neighbour's call still on its way: listened 2358 s, due 6.4, sounds at the whale's place that are not listed: 9, of these a call from there (best place within 5 km): 3
+any other time: listened 6259 s, due 16.2, sounds at the whale's place that are not listed: 1, of these a call from there (best place within 5 km): 0
+every sound not listed: time, whale, dB, class, clip, best dB anywhere, km from the whale
+   15:36:02 south, ahead 27 5 to 30 s after a neighbour's call arrived 2015_01_29_15_35_41 21 1
+   15:59:15 north 34 neighbour's call still on its way 2015_01_29_15_59_03 35 0
+   15:59:19 north 20 0 to 5 s after 2015_01_29_15_59_03 35 0
+   16:20:12 south, ahead 27 neighbour's call still on its way 2015_01_29_16_20_00 32 12
+   16:24:26 south, ahead 18 0 to 5 s after 2015_01_29_16_24_10 22 2
+   16:45:01 south, ahead 31 neighbour's call still on its way 2015_01_29_16_44_51 33 12
+   16:45:05 south, ahead 18 0 to 5 s after 2015_01_29_16_44_51 28 1
+   17:10:11 north 22 0 to 5 s after 2015_01_29_17_09_51 20 1
+   17:18:15 north 38 neighbour's call still on its way 2015_01_29_17_18_04 35 12
+   17:18:15 north 37 neighbour's call still on its way 2015_01_29_17_18_11 35 12
+   17:22:50 south, ahead 25 neighbour's call still on its way 2015_01_29_17_22_41 30 11
+   17:34:52 north 28 neighbour's call still on its way 2015_01_29_17_34_45 30 2
+   18:22:38 south, behind 28 neighbour's call still on its way 2015_01_29_18_22_26 34 13
+   18:40:38 north 18 any other time 2015_01_29_18_40_36 32 13
+   18:50:26 south, behind 19 0 to 5 s after 2015_01_29_18_50_11 29 10
+   18:59:53 north 37 neighbour's call still on its way 2015_01_29_18_59_45 36 0
+   19:15:59 north 20 0 to 5 s after 2015_01_29_19_15_40 21 13
+   20:26:02 north 17 0 to 5 s after 2015_01_29_20_25_46 17 5

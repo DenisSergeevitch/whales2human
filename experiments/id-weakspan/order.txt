@@ -1,0 +1,32 @@
+pair samples bits_different max_abs changed_times_default recent level
+pair side method changed_base changed_full AB_restored spoiled base_pack full_pack BA_restored spoiled base_pack full_pack
+1 7936000 0 0.0 0 0 0
+1 A recent 0 0 0 0 2 2 0 0 2 2
+1 A level 0 0 0 0 2 2 0 0 2 2
+1 B recent 0 0 4 0 7 8 4 0 7 8
+1 B level 0 0 2 0 7 8 2 0 7 8
+2 7936000 0 0.0 0 0 0
+2 A recent 0 0 0 2 27 27 0 2 27 27
+2 A level 0 0 0 0 27 27 0 0 27 27
+2 B recent 0 0 0 0 6 6 0 0 6 6
+2 B level 0 0 0 0 6 6 0 0 6 6
+3 7936000 0 0.0 0 0 0
+3 A recent 0 0 0 0 1 1 0 0 1 1
+3 A level 0 0 0 0 1 1 0 0 1 1
+3 B recent 0 0 2 0 6 6 2 0 6 6
+3 B level 0 0 1 0 6 6 1 0 6 6
+4 7936000 0 0.0 0 0 0
+4 A recent 0 0 0 0 1 1 0 0 1 1
+4 A level 0 0 1 0 1 2 1 0 1 2
+4 B recent 0 0 9 0 3 6 9 0 3 6
+4 B level 0 0 0 0 3 3 0 0 3 3
+5 7936000 0 0.0 0 0 0
+5 A recent 0 0 0 0 7 7 0 0 7 7
+5 A level 0 0 0 0 7 7 0 0 7 7
+5 B recent 0 0 3 0 4 4 3 0 4 4
+5 B level 0 0 3 0 4 4 3 0 4 4
+6 7936000 0 0.0 0 0 0
+6 A recent 0 0 0 0 22 22 0 0 22 22
+6 A level 0 0 0 0 22 22 0 0 22 22
+6 B recent 0 0 0 0 19 19 0 0 19 19
+6 B level 0 0 0 0 19 19 0 0 19 19

@@ -1,0 +1,24 @@
+coefficients [(1, 1226), (2, 2432), (3, 1756), (4, 1248), (5, 948), (6, 728), (7, 560), (8, 416), (9, 308), (10, 236), (11, 184), (12, 144), (13, 108), (14, 80), (15, 60), (16, 52), (17, 44), (18, 36), (19, 32), (20, 28), (21, 24), (22, 20), (23, 16), (24, 12), (25, 8), (26, 4)] sum squared changes 198
+coefficients [(1, 1250)] sum squared changes 13994
+t bracket 11996326848607/17592186044416 5998163424305/8796093022208
+t rounded 0.6819122318 0.6819122318
+worst variance ratio bracket in units of 1e-8 687124211 687124212 under nine True
+p/t 1 t 1/4 ratios 38515365302.85858917 1.00000000 under nine False
+p/t 125/341 t 341/500 ratios 6.86737314 6.87243520 under nine True
+p/t 3/8 t 2/3 ratios 7.58800585 6.66400000 under nine True
+p/t 5/14 t 7/10 ratios 6.12860716 7.11712000 under nine True
+p/t 1/4 t 1 ratios 1.00000000 11.19520000 under nine False
+omit 106a 7.08826483 7.02677196 under nine True
+omit 114a 6.87124211 6.87124211 under nine True
+omit 119a 6.85856861 6.91285060 under nine True
+omit 061b 6.62481073 6.19690758 under nine True
+omit 078a 6.86364807 7.11216813 under nine True
+omit 085a 6.47514689 6.30526286 under nine True
+omit 090a 7.12241844 6.94382302 under nine True
+omit 091a 6.79716582 6.99390330 under nine True
+omit 097a 6.78351307 6.89416692 under nine True
+omit 100a 6.74107276 6.91023125 under nine True
+omit 103a 7.10990016 7.01831472 under nine True
+omit 115b 6.75791146 6.77954836 under nine True
+omit 133a 7.15120604 6.95453633 under nine True
+omit 134a 6.87582723 6.93122191 under nine True

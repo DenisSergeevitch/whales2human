@@ -40,6 +40,8 @@ Without 2015-03-02 the heard-coda gain is −0.121. The wearer-only forecast M0 
 
 **Post hoc, after review (2026-12-22): disputed wearer credits.** On 2014-04-29 and 2015-03-31 some codas are marked `Focal = 1` on both tags of the day with matching intervals (for example S19A rows 3495 on sw119a and 3590 on sw119b), so at least one credit is wrong. The rules in [Which recordings count](../../experiments/README.md#which-recordings-count) say wearer studies must exclude them; the frozen plan did not. They supplied **76 of the 991 targets** (64 of 98 on 2014-04-29, 12 of 157 on 2015-03-31). Matching rule: equal click count and every gap within 2 ms on another tag of the same date. Dropping those targets (`--drop-disputed`) leaves 915 opportunities (398 with a heard cue). Heard coda M2−M1 **−0.135** (2/7 dates; 200 shifts, 95th percentile −0.020, share 0.945), placebo −0.152, sensitivity −0.081. On the reused dates 16 targets were dropped (240 left) and the heard-coda gain is −0.010 (2/7). The verdict still **fails**. The table above keeps the original 991-target scores.
 
+**31 December 2026 · [History audit](../../experiments/count-history/README.md).** In every affected recording section all focal calls were disputed. Checking both earlier focal calls therefore removed zero additional returns. The seven-date replay recovered −0.134688 bits against baseline.
+
 **Planned sensitivity.** Possible double credits and cues that started within 0.5 s of the wearer's previous start were removed, leaving 260 cues. The gain was −0.073, positive on 3 of 7 dates. It still fails.
 
 **Post hoc: is the loss just overfitting?** Rare classes make the one-hot features easy to overfit, so we reran with stronger penalties. These runs are not part of the frozen rule.
@@ -59,6 +61,10 @@ Even under the heaviest penalty, the heard coda reaches only a tenth of the plan
 | --- | ---: | ---: | ---: |
 | All 406 with a heard cue | 0.808 | 0.611 | |
 | 156 where the cue class differed from the wearer's last class | **101** | **21** | 34 |
+
+*25 December 2026, [T-3092](count-roles.md) by @Waland2.* On those same 156 disagreements, always guessing five hits 104. Fixing how often each role gives each of the two choices within a recording section constrains the repeat lead to 64–82 hits under any reassignment. This limits what the 80-hit lead can tell us about repetition. The fitted comparison above is unchanged.
+
+*26 December 2026, [T-3378](count-at-entry.md) by @ormeilu.* Choosing the last completed row uses later marks. Hiding them changed the cue class or availability on 225 of the 991 returns, including 144 of 779 with complete intervals. The original fitted scores stand as retrospective comparisons.
 
 The wearer repeated itself far more often than it copied. Persistence explains most of the agreement with the cue, because most codas on both sides were five-click codas. The ten worst losses are all cases where a heard 4- or 6-click coda pulled the forecast away from what the wearer did. For example, S19A rows 735→738 on 2015-03-02 (heard 5, wearer 5 then 4, −7.47 bits) and 3333→3336 on 2014-04-16 (heard 6, wearer 4 then 4, −7.25 bits).
 

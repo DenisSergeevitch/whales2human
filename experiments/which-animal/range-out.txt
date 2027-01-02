@@ -1,0 +1,46 @@
+2019-2020, planned
+ all days
+  same minute                        +0.364 (+0.157 to +0.803), widened +0.029 to +1.075, 1818 pair-minutes, 30 days
+  range taken out                    +0.172 (+0.040 to +0.501), widened -0.042 to +0.704, 1818 pair-minutes, 30 days
+  less strangers at the same range   +0.121 (-0.139 to +0.516), widened -0.306 to +0.769, 1764 pair-minutes, 26 days
+ without doubtful days
+  same minute                        +0.359 (+0.146 to +0.875), widened -0.009 to +1.248, 1712 pair-minutes, 24 days
+  range taken out                    +0.074 (-0.008 to +0.285), widened -0.068 to +0.438, 1712 pair-minutes, 24 days
+    leaves out 6% of the weight. As low after random days 0.006
+  less strangers at the same range   +0.123 (-0.076 to +0.520), widened -0.224 to +0.814, 1674 pair-minutes, 22 days
+ without days called other
+  same minute                        +0.359 (+0.149 to +0.841), widened +0.012 to +1.156, 1713 pair-minutes, 25 days
+  range taken out                    +0.074 (-0.009 to +0.279), widened -0.064 to +0.413, 1713 pair-minutes, 25 days
+  less strangers at the same range   +0.123 (-0.077 to +0.519), widened -0.225 to +0.812, 1674 pair-minutes, 22 days
+2017-2018
+ all days
+  same minute                        +0.239 (+0.165 to +0.587), widened +0.109 to +0.849, 1730 pair-minutes, 25 days
+  range taken out                    +0.223 (+0.155 to +0.516), widened +0.104 to +0.737, 1730 pair-minutes, 25 days
+  less strangers at the same range   +0.222 (+0.157 to +0.562), widened +0.107 to +0.818, 1690 pair-minutes, 25 days
+ without doubtful days
+  same minute                        +0.211 (+0.133 to +0.559), widened +0.072 to +0.828, 1709 pair-minutes, 17 days
+  range taken out                    +0.184 (+0.115 to +0.403), widened +0.061 to +0.574, 1709 pair-minutes, 17 days
+    leaves out 1% of the weight. As low after random days 0.000
+  less strangers at the same range   +0.185 (+0.107 to +0.516), widened +0.043 to +0.785, 1663 pair-minutes, 17 days
+ without days called other
+  same minute                        +0.239 (+0.165 to +0.587), widened +0.109 to +0.849, 1730 pair-minutes, 25 days
+  range taken out                    +0.223 (+0.155 to +0.516), widened +0.104 to +0.737, 1730 pair-minutes, 25 days
+  less strangers at the same range   +0.222 (+0.157 to +0.562), widened +0.107 to +0.818, 1690 pair-minutes, 25 days
+2018-2019, exploring
+ all days
+  same minute                        +0.398 (+0.187 to +0.622), widened +0.094 to +0.721, 2023 pair-minutes, 38 days
+  range taken out                    +0.371 (+0.158 to +0.575), widened +0.064 to +0.666, 2023 pair-minutes, 38 days
+  less strangers at the same range   +0.413 (+0.202 to +0.632), widened +0.104 to +0.733, 1965 pair-minutes, 37 days
+ without doubtful days
+  same minute                        +0.317 (+0.126 to +0.570), widened +0.025 to +0.702, 1533 pair-minutes, 25 days
+  range taken out                    +0.292 (+0.107 to +0.515), widened +0.010 to +0.632, 1533 pair-minutes, 25 days
+    leaves out 24% of the weight. As low after random days 0.082
+  less strangers at the same range   +0.329 (+0.134 to +0.567), widened +0.024 to +0.702, 1482 pair-minutes, 24 days
+ without days called other
+  same minute                        +0.378 (+0.177 to +0.599), widened +0.074 to +0.712, 1960 pair-minutes, 31 days
+  range taken out                    +0.350 (+0.144 to +0.550), widened +0.039 to +0.652, 1960 pair-minutes, 31 days
+  less strangers at the same range   +0.382 (+0.175 to +0.590), widened +0.074 to +0.691, 1909 pair-minutes, 30 days
+all three seasons, less strangers at the same range, every day alike
+  all days                           +0.288 (+0.132 to +0.446), widened +0.120 to +0.458, 88 days
+  without doubtful days              +0.229 (+0.048 to +0.412), widened +0.030 to +0.430, 63 days
+  without days called other          +0.291 (+0.121 to +0.456), widened +0.105 to +0.471, 77 days

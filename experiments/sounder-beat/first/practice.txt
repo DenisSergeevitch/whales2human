@@ -1,0 +1,39 @@
+60 recordings; wrong clocks reach 25 in 0
+class beat: beat heard in 23 of 23
+class short: beat heard in 0 of 4
+class none: beat heard in 1 of 33
+  HAT2018-501: beat 7 of 7, short 0 of 1, none 0 of 7 last ping less due, s: -2 -2 -2 -2 -4 -2 -2
+  HAT2019-378: beat 2 of 2, short 0 of 2, none 1 of 11 last ping less due, s: -14 -13
+  VAC2018-510: beat 6 of 6, short 0 of 1, none 0 of 8 last ping less due, s: -12 -10 -10 -10 -10 +13
+  VAC2019-510: beat 8 of 8, short 0 of 0, none 0 of 7 last ping less due, s: +14 +17 +14 +19 +11 +18 +13 +13
+last ping within 30 s of the time due: 23 of 23, middle -1.6 s, farthest +18.9 s
+
+heard, or in the classes beat and short
+HAT2018-501_20190807T010105Z beat strength 308.560 due 308.1 last ping 306.471 share 1.000 0.000 period 2.99989 gap 0.55013 wrong clock -1.000
+HAT2018-501_20190530T220105Z beat strength 197.718 due 197.9 last ping 196.334 share 1.000 0.018 period 2.99989 gap 0.55005 wrong clock -1.000
+HAT2018-501_20190809T120105Z beat strength 215.183 due 312.1 last ping 310.425 share 0.837 0.000 period 2.99989 gap 0.54984 wrong clock -1.000
+HAT2018-501_20190609T030105Z beat strength 204.497 due 212.8 last ping 211.224 share 0.986 0.046 period 2.99989 gap 0.55110 wrong clock -1.000
+HAT2018-501_20190622T200105Z beat strength 200.372 due 235.0 last ping 231.012 share 0.936 0.020 period 2.99988 gap 0.55129 wrong clock -1.000
+HAT2018-501_20190129T170105Z short strength -1.000 due 1.9 last ping nan share 0.000 0.000 period 0.00000 gap 0.00000 wrong clock -1.000
+HAT2018-501_20190731T190105Z beat strength 288.043 due 298.0 last ping 296.340 share 0.990 0.000 period 2.99989 gap 0.55022 wrong clock -1.000
+HAT2018-501_20190729T230105Z beat strength 277.930 due 295.0 last ping 292.590 share 0.980 0.000 period 2.99989 gap 0.54966 wrong clock -1.000
+HAT2019-378_20200127T230103Z short strength 18.007 due 31.9 last ping 22.136 share 0.875 0.058 period 3.00002 gap 0.54933 wrong clock -1.000
+HAT2019-378_20201123T060101Z none strength 509.274 due  last ping 507.339 share 1.000 0.000 period 2.99989 gap 0.54958 wrong clock -1.000
+HAT2019-378_20200129T030101Z short strength 13.965 due 35.8 last ping 30.248 share 0.636 0.000 period 2.99984 gap 0.55100 wrong clock -1.000
+HAT2019-378_20200817T220103Z beat strength 181.071 due 360.1 last ping 346.130 share 0.716 0.016 period 2.99989 gap 0.54994 wrong clock 9.840
+HAT2019-378_20200721T230103Z beat strength 126.326 due 316.5 last ping 303.312 share 0.627 0.000 period 2.99989 gap 0.55064 wrong clock -1.000
+VAC2018-510_20190224T010139Z short strength -1.000 due 7.2 last ping nan share 0.000 0.000 period 0.00000 gap 0.00000 wrong clock -1.000
+VAC2018-510_20190524T230139Z beat strength 140.799 due 152.6 last ping 140.386 share 0.979 0.174 period 2.99990 gap 0.54343 wrong clock 16.305
+VAC2018-510_20190404T160139Z beat strength 55.946 due 71.3 last ping 61.432 share 0.952 0.013 period 2.99992 gap 0.54323 wrong clock 9.840
+VAC2018-510_20190328T190139Z beat strength 50.927 due 60.2 last ping 50.448 share 1.000 0.043 period 2.99991 gap 0.54324 wrong clock 9.840
+VAC2018-510_20190402T060139Z beat strength 53.000 due 67.4 last ping 57.496 share 0.950 0.019 period 2.99995 gap 0.54354 wrong clock 11.449
+VAC2018-510_20190329T130139Z beat strength 53.923 due 61.4 last ping 50.997 share 1.000 0.012 period 2.99989 gap 0.54291 wrong clock -1.000
+VAC2018-510_20190505T000139Z beat strength 110.842 due 120.3 last ping 133.028 share 0.889 0.060 period 2.99989 gap 0.54335 wrong clock -1.000
+VAC2019-510_20200503T070213Z beat strength 137.804 due 120.8 last ping 134.655 share 1.000 0.000 period 2.99990 gap 0.54899 wrong clock -1.000
+VAC2019-510_20200526T070211Z beat strength 171.714 due 160.0 last ping 177.352 share 0.983 0.075 period 2.99990 gap 0.54881 wrong clock -1.000
+VAC2019-510_20200304T110101Z beat strength 110.842 due 96.1 last ping 109.890 share 1.000 0.028 period 2.99990 gap 0.54901 wrong clock -1.000
+VAC2019-510_20200222T230101Z beat strength 92.868 due 79.1 last ping 97.959 share 0.970 0.075 period 2.99990 gap 0.54897 wrong clock -1.000
+VAC2019-510_20200411T140213Z beat strength 98.859 due 85.7 last ping 97.035 share 1.000 0.007 period 2.99990 gap 0.54896 wrong clock -1.000
+VAC2019-510_20200525T090211Z beat strength 176.748 due 158.6 last ping 176.125 share 1.000 0.025 period 2.99990 gap 0.54876 wrong clock -1.000
+VAC2019-510_20200223T000101Z beat strength 95.863 due 79.2 last ping 91.973 share 1.000 0.054 period 2.99990 gap 0.54892 wrong clock -1.000
+VAC2019-510_20200309T180101Z beat strength 119.829 due 104.7 last ping 117.876 share 1.000 0.036 period 2.99990 gap 0.54884 wrong clock -1.000

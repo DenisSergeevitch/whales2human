@@ -1,0 +1,24 @@
+All dates
+orders offered and kept 3692 2532 batches with multiple merged orders 79 movable outside B 58
+membership probability before fixing T 2.75723e-48
+rest W N T 109 35 56
+  free variable dates 6 range 19 38 mean 28.161111 excess 6.838889 upper 0.000970986
+  T variable dates 4 range 23 37 mean 30.121298 excess 4.878702 upper 0.005129148
+B W N T 481 38 78
+  free variable dates 9 range 7 77 mean 35.461418 excess 2.538582 upper 0.305176676
+  T variable dates 9 range 9 71 mean 39.961023 excess -1.961023 upper 0.776207427
+A W N T 590 73 134
+  free variable dates 12 range 26 115 mean 63.622529 excess 9.377471 upper 0.026536063
+  T variable dates 11 range 30 109 mean 69.867963 excess 3.132037 upper 0.241021944
+Without the largest date
+orders offered and kept 2062 1480 batches with multiple merged orders 46 movable outside B 32
+membership probability before fixing T 1.49197e-25
+rest W N T 57 21 29
+  free variable dates 5 range 14 22 mean 17.416667 excess 3.583333 upper 0.013888889
+  T variable dates 3 range 16 21 mean 18.533333 excess 2.466667 upper 0.035555556
+B W N T 285 18 37
+  free variable dates 8 range 4 38 mean 18.021140 excess -0.021140 upper 0.567342655
+  T variable dates 8 range 6 32 mean 19.332692 excess -1.332692 upper 0.798682715
+A W N T 342 39 66
+  free variable dates 11 range 18 60 mean 35.437807 excess 3.562193 upper 0.168409336
+  T variable dates 10 range 22 54 mean 37.703267 excess 1.296733 upper 0.376531730

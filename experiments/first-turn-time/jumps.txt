@@ -1,0 +1,16 @@
+listed dives with a tag in the sample: sw14_106b
+whole removed risk seconds and marks before matching 0 0
+full  3.90 (1.56 to 9.71), 27 seen, 10.3 expected, 12 dates
+  matched risk seconds and marks, exposed and reference 1432 96840 27 397
+only after  1.91 (0.99 to 3.68), 35 seen, 21.9 expected, 14 dates
+  matched risk seconds and marks, exposed and reference 2408 129460 35 647
+omit 115b and jumps removed risk seconds and marks before matching 2862 27
+full  3.72 (1.35 to 10.26), 26 seen, 10.3 expected, 12 dates
+  matched risk seconds and marks, exposed and reference 1413 96833 26 396
+only after  1.84 (0.93 to 3.64), 34 seen, 21.8 expected, 13 dates
+  matched risk seconds and marks, exposed and reference 2401 129325 34 646
+also omit dives removed risk seconds and marks before matching 4942 68
+full  3.72 (1.35 to 10.26), 26 seen, 10.3 expected, 12 dates
+  matched risk seconds and marks, exposed and reference 1413 96833 26 396
+only after  1.85 (0.93 to 3.66), 34 seen, 21.8 expected, 13 dates
+  matched risk seconds and marks, exposed and reference 2401 129110 34 641

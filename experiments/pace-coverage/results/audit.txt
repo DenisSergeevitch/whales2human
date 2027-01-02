@@ -1,0 +1,10 @@
+Rebuilt 386 issues, parent links, second assignments and guards
+original 165 mean gain -0.272800
+additions 4 mean gain +0.381938
+combined 169 mean gain -0.257303
+later_entrance 34 mean gain -1.780605
+Minimum issues to cross zero, perfect / retaining measured gains: 8 50
+216 groups and omissions checked
+original ceiling -0.753484153
+guarded ceiling -0.650761638
+generous ceiling -0.419139215

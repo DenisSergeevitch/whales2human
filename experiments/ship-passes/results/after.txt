@@ -1,0 +1,112 @@
+1. The two planned lines that the program did not reach (no fishing vessel among the passages)
+   fishing vessels among lone passages: {'MC-2015': 0, 'MC-2016': 0, 'N-2015': 0, 'S-2015': 0, 'W-2015': 0, 'S-2016': 0}
+   ships of 100 m or longer: undecided. passages 173 (mirror 174), weeks 38. missing +0.044 (-0.189 to +0.245); mirror +0.146; difference, 5% point -0.346; smallest without one recording -0.037
+   passages within 3 km: undecided. passages 376 (mirror 383), weeks 66. missing +0.038 (-0.159 to +0.208); mirror -0.006; difference, 5% point -0.194; smallest without one recording -0.016
+2. Clicks around the closest approach against other days at the same hour, no state asked for: ratio (95% range)
+   N, S and W, ships within 3 km, 772 passages: -60 to -45 min 1.07 (0.91 to 1.20); -45 to -30 min 1.01 (0.85 to 1.16); -30 to -15 min 1.00 (0.86 to 1.17); -15 to +0 min 0.84 (0.72 to 1.00); +0 to +15 min 0.75 (0.61 to 0.90); +15 to +30 min 1.10 (0.93 to 1.30); +30 to +45 min 1.08 (0.89 to 1.27); +45 to +60 min 1.08 (0.89 to 1.27)
+   N, S and W, ships within 3 km, 772 passages: -180 to -120 min 1.02 (0.88 to 1.19); -120 to -60 min 1.02 (0.88 to 1.17); -60 to +0 min 0.98 (0.86 to 1.11); +0 to +60 min 1.00 (0.85 to 1.16); +60 to +120 min 1.04 (0.86 to 1.23); +120 to +180 min 1.01 (0.85 to 1.18)
+   N, S and W, ships at 3 to 6 km, 983 passages: -60 to -45 min 1.03 (0.85 to 1.20); -45 to -30 min 0.98 (0.85 to 1.11); -30 to -15 min 0.89 (0.74 to 1.05); -15 to +0 min 0.92 (0.76 to 1.07); +0 to +15 min 1.00 (0.84 to 1.16); +15 to +30 min 0.96 (0.77 to 1.16); +30 to +45 min 0.99 (0.79 to 1.22); +45 to +60 min 1.01 (0.80 to 1.21)
+   N, S and W, ships at 3 to 6 km, 983 passages: -180 to -120 min 1.01 (0.86 to 1.16); -120 to -60 min 0.95 (0.83 to 1.08); -60 to +0 min 0.96 (0.82 to 1.10); +0 to +60 min 0.99 (0.82 to 1.18); +60 to +120 min 1.02 (0.85 to 1.20); +120 to +180 min 0.97 (0.80 to 1.15)
+   N, S and W, 100 m or longer within 6 km, 497 passages: -60 to -45 min 0.92 (0.71 to 1.13); -45 to -30 min 0.92 (0.77 to 1.08); -30 to -15 min 0.84 (0.66 to 1.04); -15 to +0 min 0.87 (0.67 to 1.09); +0 to +15 min 0.87 (0.69 to 1.08); +15 to +30 min 0.94 (0.67 to 1.22); +30 to +45 min 0.87 (0.64 to 1.11); +45 to +60 min 0.87 (0.62 to 1.14)
+   N, S and W, 100 m or longer within 6 km, 497 passages: -180 to -120 min 1.05 (0.83 to 1.28); -120 to -60 min 0.97 (0.76 to 1.14); -60 to +0 min 0.89 (0.73 to 1.04); +0 to +60 min 0.89 (0.70 to 1.08); +60 to +120 min 0.93 (0.71 to 1.17); +120 to +180 min 0.95 (0.71 to 1.25)
+   MC, within 6 km, 468 passages: -60 to -45 min 0.91 (0.62 to 1.26); -45 to -30 min 0.88 (0.61 to 1.20); -30 to -15 min 0.90 (0.60 to 1.27); -15 to +0 min 1.11 (0.67 to 1.61); +0 to +15 min 1.06 (0.70 to 1.42); +15 to +30 min 0.89 (0.65 to 1.16); +30 to +45 min 0.90 (0.64 to 1.22); +45 to +60 min 0.93 (0.63 to 1.29)
+   MC, within 6 km, 468 passages: -180 to -120 min 0.80 (0.55 to 1.13); -120 to -60 min 0.86 (0.60 to 1.15); -60 to +0 min 0.90 (0.62 to 1.26); +0 to +60 min 0.90 (0.66 to 1.18); +60 to +120 min 0.91 (0.68 to 1.17); +120 to +180 min 0.84 (0.62 to 1.10)
+3. As in 2001: clicks in the 35 min after against the 35 min before the closest approach, same passages; and 17.5 min nearest before against 35 to 17.5 before (bins of 5 min, so 15 min pieces)
+   N, S and W, after / before, 35 min: 1.04 (0.96 to 1.11), 652 passages
+   N, S and W, 0 to 15 before / 15 to 30 before: 0.93 (0.83 to 1.04), 652 passages
+   N, S and W, 45 to 105 after / before: 1.03 (0.92 to 1.13), 652 passages
+   W alone, their place, after / before, 35 min: 1.08 (0.95 to 1.22), 222 passages
+   W alone, their place, 0 to 15 before / 15 to 30 before: 1.06 (0.98 to 1.18), 222 passages
+   W alone, their place, 45 to 105 after / before: 1.04 (0.90 to 1.18), 222 passages
+   MC, after / before, 35 min: 1.01 (0.84 to 1.27), 441 passages
+   MC, 0 to 15 before / 15 to 30 before: 0.99 (0.86 to 1.12), 336 passages
+   MC, 45 to 105 after / before: 1.05 (0.80 to 1.41), 445 passages
+4. Clicks taken away after the real passages: what would the rule have said?
+   12% gone: yes 0.00, no 0.00, undecided 1.00, measured +0.128
+   15% gone: yes 0.13, no 0.00, undecided 0.87, measured +0.158
+   20% gone: yes 1.00, no 0.00, undecided 0.00, measured +0.208
+   23% gone: yes 1.00, no 0.00, undecided 0.00, measured +0.238
+   32% gone: yes 1.00, no 0.00, undecided 0.00, measured +0.327
+5. Other settings of the planned line
+   comparison days up to 14 days off: no. passages 681 (mirror 694), weeks 67. missing +0.044 (-0.116 to +0.182); mirror +0.002; difference, 5% point -0.139; smallest without one recording -0.056
+   same hour within 20 min: no. passages 737 (mirror 755), weeks 71. missing +0.022 (-0.135 to +0.160); mirror +0.009; difference, 5% point -0.179; smallest without one recording -0.044
+   ships of 50 m or longer: undecided. passages 618 (mirror 635), weeks 69. missing +0.062 (-0.105 to +0.205); mirror +0.067; difference, 5% point -0.197; smallest without one recording -0.033
+   10 knots or more: no. passages 514 (mirror 524), weeks 66. missing -0.029 (-0.215 to +0.143); mirror +0.055; difference, 5% point -0.291; smallest without one recording -0.067
+   closest approach seen, not bridged: no. passages 407 (mirror 421), weeks 63. missing +0.004 (-0.189 to +0.186); mirror +0.110; difference, 5% point -0.301; smallest without one recording -0.100
+   N, S and W only: no. passages 599 (mirror 598), weeks 33. missing -0.017 (-0.136 to +0.099); mirror -0.005; difference, 5% point -0.133; smallest without one recording -0.066
+   MC only: undecided. passages 158 (mirror 177), weeks 59. missing +0.034 (-0.245 to +0.262); mirror +0.061; difference, 5% point -0.351; smallest without one recording -0.205
+   square root of clicks: no. passages 757 (mirror 774), weeks 71. missing +0.002 (-0.076 to +0.076); mirror +0.015; difference, 5% point -0.099; smallest without one recording -0.014
+6. Cut-out times at Mississippi Canyon, full tracks and holes apart
+   MC-2015, 0 to 2 km, full track: ships 79, cut-out within 20 min 61 = 0.77 (2 and 3 days off 0.04), the nearest one 20 to 90 min away 0.04 (days off 0.16); matched ones: middle +0 min, middle half -2 to +2, 10 to 90% -5 to +2
+   MC-2015, 0 to 2 km, over a hole: ships 68, cut-out within 20 min 55 = 0.81 (2 and 3 days off 0.06), the nearest one 20 to 90 min away 0.00 (days off 0.21); matched ones: middle +0 min, middle half -2 to +2, 10 to 90% -5 to +2
+   MC-2015, 2 to 4 km, full track: ships 55, cut-out within 20 min 26 = 0.47 (2 and 3 days off 0.04), the nearest one 20 to 90 min away 0.13 (days off 0.17); matched ones: middle +0 min, middle half -2 to +0, 10 to 90% -5 to +4
+   MC-2015, 2 to 4 km, over a hole: ships 39, cut-out within 20 min 30 = 0.77 (2 and 3 days off 0.04), the nearest one 20 to 90 min away 0.03 (days off 0.17); matched ones: middle +0 min, middle half -2 to +2, 10 to 90% -3 to +2
+   MC-2016, 0 to 2 km, full track: ships 27, cut-out within 20 min 5 = 0.19 (2 and 3 days off 0.03), the nearest one 20 to 90 min away 0.26 (days off 0.12); matched ones: middle +0 min, middle half -2 to +10, 10 to 90% -6 to +13
+   MC-2016, 0 to 2 km, over a hole: ships 21, cut-out within 20 min 3 = 0.14 (2 and 3 days off 0.08), the nearest one 20 to 90 min away 0.10 (days off 0.11); matched ones: middle +0 min, middle half +0 to +2, 10 to 90% +0 to +4
+   MC-2016, 2 to 4 km, full track: ships 15, no cut-out within 20 min
+   MC-2016, 2 to 4 km, over a hole: ships 20, cut-out within 20 min 2 = 0.10 (2 and 3 days off 0.05), the nearest one 20 to 90 min away 0.05 (days off 0.14); matched ones: middle -2 min, middle half -4 to -1, 10 to 90% -4 to -0
+7. The planned line for full tracks and for ships over a hole apart, and with the window moved
+   all passages, as planned: no. passages 757 (mirror 775), weeks 71. missing +0.008 (-0.144 to +0.140); mirror +0.027; difference, 5% point -0.194; smallest without one recording -0.043
+      by recording: MC-2015 123 passages +0.084, MC-2016 35 passages -0.205, N-2015 116 passages +0.017, S-2015 135 passages -0.203, W-2015 210 passages +0.071, S-2016 138 passages -0.053
+   full tracks alone: no. passages 407 (mirror 421), weeks 63. missing +0.004 (-0.189 to +0.186); mirror +0.110; difference, 5% point -0.301; smallest without one recording -0.100
+      by recording: MC-2015 69 passages +0.147, MC-2016 21 passages -0.505, N-2015 60 passages -0.113, S-2015 60 passages -0.177, W-2015 132 passages +0.117, S-2016 65 passages -0.101
+   over a hole alone: no. passages 350 (mirror 354), weeks 60. missing +0.013 (-0.178 to +0.183); mirror -0.081; difference, 5% point -0.179; smallest without one recording -0.014
+      by recording: MC-2015 54 passages -0.007, MC-2016 14 passages +0.425, N-2015 56 passages +0.127, S-2015 75 passages -0.223, W-2015 78 passages -0.014, S-2016 73 passages -0.007
+   full tracks, 15 to 105 min after: no. passages 406 (mirror 419), weeks 62. missing +0.009 (-0.174 to +0.182); mirror +0.088; difference, 5% point -0.272; smallest without one recording -0.101
+   over a hole, 15 to 105 min after: no. passages 350 (mirror 353), weeks 60. missing +0.016 (-0.177 to +0.181); mirror -0.062; difference, 5% point -0.173; smallest without one recording +0.004
+   N, S and W within 3 km, clicks around the closest approach over other days at the same hour (does the clock agree, and is the time good over a hole?)
+   full tracks, 401 passages: -180 0.98 (0.75 to 1.23); -150 1.00 (0.77 to 1.23); -120 1.05 (0.81 to 1.30); -90 0.93 (0.71 to 1.15); -60 1.09 (0.88 to 1.31); -30 0.99 (0.79 to 1.21); +0 1.02 (0.82 to 1.24); +30 1.11 (0.88 to 1.37); +60 1.07 (0.84 to 1.30); +90 1.01 (0.79 to 1.23); +120 1.10 (0.89 to 1.31); +150 0.99 (0.79 to 1.23)
+   over a hole, 371 passages: -180 1.05 (0.85 to 1.27); -150 1.05 (0.82 to 1.30); -120 1.02 (0.82 to 1.24); -90 1.08 (0.87 to 1.33); -60 0.98 (0.78 to 1.19); -30 0.85 (0.73 to 0.98); +0 0.82 (0.67 to 0.99); +30 1.05 (0.83 to 1.27); +60 1.01 (0.80 to 1.23); +90 1.05 (0.80 to 1.34); +120 0.97 (0.74 to 1.24); +150 0.98 (0.73 to 1.25)
+8. Do ships add false clicks? Passages with no click from 105 to 45 min before, against comparison times that began the same way
+   N, S and W: clicks per 5 min expected after a planned passage 22.7
+   N, S and W, -45 to -15 min, 39 passages: share of bins with a click 0.09 against 0.08, difference +0.01 (-0.03 to +0.07); clicks per bin 0.24 against 0.31, difference -0.00 (-0.01 to +0.01) of the clicks expected
+   N, S and W, -15 to +15 min, 39 passages: share of bins with a click 0.40 against 0.12, difference +0.28 (+0.18 to +0.38); clicks per bin 6.38 against 0.82, difference +0.25 (+0.11 to +0.40) of the clicks expected
+   N, S and W, +15 to +45 min, 39 passages: share of bins with a click 0.25 against 0.15, difference +0.10 (+0.03 to +0.18); clicks per bin 5.15 against 1.36, difference +0.17 (-0.03 to +0.53) of the clicks expected
+   N, S and W, +45 to +105 min, 39 passages: share of bins with a click 0.23 against 0.20, difference +0.03 (-0.06 to +0.13); clicks per bin 2.11 against 2.50, difference -0.02 (-0.14 to +0.13) of the clicks expected
+   MC: clicks per 5 min expected after a planned passage 82.8
+   MC, -45 to -15 min, 226 passages: share of bins with a click 0.02 against 0.02, difference -0.00 (-0.01 to +0.01); clicks per bin 0.14 against 0.22, difference -0.00 (-0.00 to +0.00) of the clicks expected
+   MC, -15 to +15 min, 122 passages: share of bins with a click 0.07 against 0.04, difference +0.03 (-0.01 to +0.07); clicks per bin 1.02 against 0.92, difference +0.00 (-0.01 to +0.01) of the clicks expected
+   MC, +15 to +45 min, 210 passages: share of bins with a click 0.07 against 0.07, difference +0.00 (-0.03 to +0.04); clicks per bin 1.36 against 2.26, difference -0.01 (-0.02 to +0.00) of the clicks expected
+   MC, +45 to +105 min, 226 passages: share of bins with a click 0.09 against 0.10, difference -0.01 (-0.04 to +0.02); clicks per bin 2.72 against 4.47, difference -0.02 (-0.04 to -0.00) of the clicks expected
+9. The clock of the second table: the same share of bins with a click within 15 min of the ship, after an hour without clicks, if the click times were wrong by up to 12 h, steps of 30 min
+   N-2015 S-2015 W-2015 S-2016: as given 0.41 (53 passages), the highest of 48 wrong clocks 0.23 at +11.5 h (42), middle one 0.14
+   N-2015: as given 0.17 (5 passages), the highest of 48 wrong clocks 0.31 at -8.0 h (8), middle one 0.13
+   S-2015: as given 0.30 (23 passages), the highest of 48 wrong clocks 0.35 at +9.0 h (14), middle one 0.12
+   W-2015: as given 0.47 (12 passages), the highest of 48 wrong clocks 0.38 at -4.5 h (10), middle one 0.17
+   S-2016: as given 0.64 (13 passages), the highest of 48 wrong clocks 0.83 at +1.0 h (1), middle one 0.15
+   the clock as given, full tracks: 0.36 (33 passages)
+   the clock as given, over a hole: 0.48 (20 passages)
+10. The planned line by how much was heard before: a few false clicks matter least where there were many true ones
+   expected  10.4 clicks per bin all, lowest third: no. passages 243 (mirror 264), weeks 55. missing -0.149 (-0.502 to +0.192); mirror +0.049; difference, 5% point -0.537; smallest without one recording -0.204
+   expected  34.7 clicks per bin all, middle third: no. passages 273 (mirror 247), weeks 59. missing -0.054 (-0.331 to +0.168); mirror -0.000; difference, 5% point -0.350; smallest without one recording -0.124
+   expected  60.9 clicks per bin all, highest third: undecided. passages 241 (mirror 264), weeks 55. missing +0.076 (-0.091 to +0.224); mirror +0.039; difference, 5% point -0.142; smallest without one recording -0.115
+   expected   7.6 clicks per bin N, S and W, lowest third: undecided. passages 196 (mirror 199), weeks 32. missing +0.016 (-0.324 to +0.290); mirror -0.135; difference, 5% point -0.186; smallest without one recording -0.050
+   expected  24.9 clicks per bin N, S and W, middle third: undecided. passages 215 (mirror 184), weeks 31. missing +0.066 (-0.116 to +0.231); mirror +0.008; difference, 5% point -0.116; smallest without one recording -0.015
+   expected  36.0 clicks per bin N, S and W, highest third: no. passages 188 (mirror 215), weeks 32. missing -0.090 (-0.203 to +0.022); mirror +0.012; difference, 5% point -0.210; smallest without one recording -0.146
+   expected  22.2 clicks per bin MC, lowest third: undecided. passages 47 (mirror 65), weeks 34. missing -0.386 (-1.315 to +0.325); mirror +0.166; difference, 5% point -1.171; smallest without one recording -0.556
+   expected  71.4 clicks per bin MC, middle third: undecided. passages 58 (mirror 63), weeks 39. missing -0.210 (-0.796 to +0.224); mirror -0.008; difference, 5% point -0.807; smallest without one recording -0.240
+   expected 149.2 clicks per bin MC, highest third: undecided. passages 53 (mirror 49), weeks 33. missing +0.218 (-0.077 to +0.468); mirror +0.076; difference, 5% point -0.184; smallest without one recording -0.242
+11. Clicks taken away and false clicks put in, 0 to 105 min after the real passages at N, S and W: what would the rule have said?
+   0% gone, 0 false clicks per 5 min added: yes 0.00, no 1.00, undecided 0.00, measured +0.008
+   23% gone, 0 false clicks per 5 min added: yes 1.00, no 0.00, undecided 0.00, measured +0.238
+   23% gone, 1 false clicks per 5 min added: yes 1.00, no 0.00, undecided 0.00, measured +0.216
+   23% gone, 2 false clicks per 5 min added: yes 0.40, no 0.00, undecided 0.60, measured +0.194
+   23% gone, 4 false clicks per 5 min added: yes 0.00, no 0.00, undecided 1.00, measured +0.146
+   32% gone, 2 false clicks per 5 min added: yes 1.00, no 0.00, undecided 0.00, measured +0.283
+   32% gone, 4 false clicks per 5 min added: yes 1.00, no 0.00, undecided 0.00, measured +0.236
+12. Power with the real passages: their weeks drawn again, clicks after the ship cut by a fixed share, 400 sets a row
+   cut from the counts as they are, 0% gone: yes 0.00, no 0.83, undecided 0.17, passages 758
+   cut from the counts as they are, 12% gone: yes 0.26, no 0.22, undecided 0.52, passages 762
+   cut from the counts as they are, 15% gone: yes 0.32, no 0.12, undecided 0.56, passages 761
+   cut from the counts as they are, 20% gone: yes 0.60, no 0.02, undecided 0.37, passages 750
+   cut from the counts as they are, 23% gone: yes 0.73, no 0.00, undecided 0.26, passages 754
+   cut from the counts as they are, 32% gone: yes 0.95, no 0.00, undecided 0.04, passages 764
+   the 0.8% seen put back first, 0% gone: yes 0.01, no 0.87, undecided 0.12, passages 751
+   the 0.8% seen put back first, 12% gone: yes 0.19, no 0.31, undecided 0.51, passages 753
+   the 0.8% seen put back first, 15% gone: yes 0.36, no 0.16, undecided 0.48, passages 759
+   the 0.8% seen put back first, 20% gone: yes 0.56, no 0.04, undecided 0.41, passages 751
+   the 0.8% seen put back first, 23% gone: yes 0.69, no 0.01, undecided 0.31, passages 762
+   the 0.8% seen put back first, 32% gone: yes 0.95, no 0.00, undecided 0.05, passages 762
+13. As part 3, 35 min after / 35 min before, ships of 100 m or longer
+   N, S and W: 1.04 (0.91 to 1.20), 173 passages
+   W alone, their place: 1.12 (0.90 to 1.39), 84 passages

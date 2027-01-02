@@ -1,0 +1,4 @@
+16 recorders, mean share of hours 0.669
+Saturday and Sunday against Thu, Fri, Mon, Tue +0.7%, error 1.2%, p 0.589, 986 site-weekends
+false week of 6 days -0.8%, error 0.9%, p 0.398, 1151 site-weekends
+false week of 8 days -0.2%, error 1.2%, p 0.873, 865 site-weekends

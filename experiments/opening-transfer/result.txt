@@ -1,0 +1,85 @@
+a15 rows/valid/marks 17 17 111
+a16 rows/valid/marks 23 23 118
+a2 rows/valid/marks 32 32 160
+a3 rows/valid/marks 16 16 80
+b19 rows/valid/marks 13 13 82
+b21 rows/valid/marks 19 19 88
+b26 rows/valid/marks 57 57 348
+a15 b19 candidates/unique 9 9
+offset -1/0/+1 0 9 0
+a16 b21 candidates/unique 13 13
+offset -1/0/+1 0 13 0
+gain columns: raw pre adjusted shifted same-role ceiling
+a15 b19
+cuts 0 allow_clip False n 6 short/intersect/other/clip/zero 0 0 0 3 0
+order all 15 pre/adjusted +0.633333 +0.666667
+order deletion min/max +0.500000 +0.600000 +0.750000 +0.800000
+order same-role 2 pre/adjusted +1.000000 +1.000000
+order deletion min/max +1.000000 +1.000000 +1.000000 +1.000000
+returns {'same credit': 3, 'overlap': 2, 'scored': 1}
+return high a RPX/b RPX 1 0 1 1 0 1
+gain a RPX/b RPX +0.192645 -0.321928 +0.192645 +0.192645 -0.321928 +0.192645
+planted high a/b 5 6 adjustment changes 0
+gain +0.248371 -0.501629 +0.248371 +0.248371 +0.248371 +0.415037
+omit one min +0.215037 -0.584963 +0.215037 +0.215037 +0.215037 +0.415037
+omit one max +0.415037 -0.484963 +0.415037 +0.415037 +0.415037 +0.415037
+a16 b21
+cuts 0 allow_clip False n 10 short/intersect/other/clip/zero 0 0 0 3 0
+order all 45 pre/adjusted +0.500000 +0.244444
+order deletion min/max +0.458333 +0.166667 +0.611111 +0.277778
+order same-role 18 pre/adjusted +0.555556 +0.277778
+order deletion min/max +0.461538 +0.187500 +0.625000 +0.384615
+returns {'same credit': 6, 'scored': 3, 'no target': 1}
+return high a RPX/b RPX 3 0 3 3 0 3
+gain a RPX/b RPX -0.325760 +0.169382 -0.325760 -0.325760 +0.169382 -0.325760
+planted high a/b 9 10 adjustment changes 0
+gain +0.315037 -0.534963 +0.315037 +0.315037 +0.315037 +0.415037
+omit one min +0.303926 -0.584963 +0.303926 +0.303926 +0.303926 +0.415037
+omit one max +0.415037 -0.529407 +0.415037 +0.415037 +0.415037 +0.415037
+equal windows +0.281704 -0.518296 +0.281704 +0.281704 +0.281704 +0.415037
+inconclusive: support
+pooled returns 4 -0.196159 +0.046555 -0.196159 -0.196159 +0.046555 -0.196159
+pooled omit one min -0.399891 -0.163951 -0.399891 -0.399891 -0.163951 -0.399891
+pooled omit one max +0.007573 +0.257060 +0.007573 +0.007573 +0.257060 +0.007573
+a15 b19
+cuts 0 allow_clip True n 9 short/intersect/other/clip/zero 0 0 0 0 0
+planted high a/b 7 8 adjustment changes 0
+gain +0.303926 -0.418296 +0.303926 +0.109482 +0.081704 +0.415037
+omit one min +0.290037 -0.522463 +0.290037 +0.075752 +0.040037 +0.415037
+omit one max +0.415037 -0.397463 +0.415037 +0.290037 +0.290037 +0.415037
+a16 b21
+cuts 0 allow_clip True n 13 short/intersect/other/clip/zero 0 0 0 0 0
+planted high a/b 12 13 adjustment changes 0
+gain +0.338114 -0.546501 +0.338114 +0.338114 +0.338114 +0.415037
+omit one min +0.331704 -0.584963 +0.331704 +0.331704 +0.331704 +0.415037
+omit one max +0.415037 -0.543296 +0.415037 +0.415037 +0.415037 +0.415037
+equal windows +0.321020 -0.482398 +0.321020 +0.223798 +0.209909 +0.415037
+inconclusive: support
+a15 b19
+cuts -60 allow_clip False n 4 short/intersect/other/clip/zero 0 0 0 5 0
+planted high a/b 3 4 adjustment changes 0
+gain +0.165037 -0.459963 +0.165037 +0.165037 +0.165037 +0.415037
+omit one min +0.081704 -0.584963 +0.081704 +0.081704 +0.081704 +0.415037
+omit one max +0.415037 -0.418296 +0.415037 +0.415037 +0.415037 +0.415037
+a16 b21
+cuts -60 allow_clip False n 8 short/intersect/other/clip/zero 0 0 0 5 0
+planted high a/b 7 8 adjustment changes 0
+gain +0.290037 -0.522463 +0.290037 +0.290037 +0.290037 +0.415037
+omit one min +0.272180 -0.584963 +0.272180 +0.272180 +0.272180 +0.415037
+omit one max +0.415037 -0.513534 +0.415037 +0.415037 +0.415037 +0.415037
+equal windows +0.227537 -0.491213 +0.227537 +0.227537 +0.227537 +0.415037
+inconclusive: support
+a15 b19
+cuts 60 allow_clip False n 9 short/intersect/other/clip/zero 0 0 0 0 0
+planted high a/b 8 7 adjustment changes 2
+gain +0.303926 -0.418296 +0.303926 +0.206704 +0.303926 +0.415037
+omit one min +0.290037 -0.522463 +0.290037 +0.182895 +0.290037 +0.415037
+omit one max +0.415037 -0.397463 +0.352537 +0.352537 +0.352537 +0.415037
+a16 b21
+cuts 60 allow_clip False n 12 short/intersect/other/clip/zero 0 0 0 1 0
+planted high a/b 10 11 adjustment changes 1
+gain +0.165037 -0.459963 +0.206704 +0.221856 +0.206704 +0.415037
+omit one min +0.142310 -0.494053 +0.187765 +0.205947 +0.187765 +0.415037
+omit one max +0.233219 -0.448599 +0.278674 +0.287765 +0.278674 +0.415037
+equal windows +0.234482 -0.439129 +0.255315 +0.214280 +0.255315 +0.415037
+transfer failed

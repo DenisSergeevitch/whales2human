@@ -1,0 +1,8 @@
+850 and 1856 pairs, 1000 worlds each. Likeness within the hour 0.35, a whale with itself 0.68
+Likeness fades with a scale of 6 h, which alone makes +0.039
+  days even       , being together adds 0.00: middle +0.042 (uncorrected -0.004), heard twice 12.3%, middle half width 0.101; range holds the truth 94.7%; more alike 1%, little or nothing 36%, open 63%
+  days even       , being together adds 0.12: middle +0.160 (uncorrected +0.114), heard twice 12.3%, middle half width 0.108; range holds the truth 95.3%; more alike 50%, little or nothing 0%, open 50%
+  days even       , being together adds 0.20: middle +0.240 (uncorrected +0.194), heard twice 12.3%, middle half width 0.114; range holds the truth 95.5%; more alike 93%, little or nothing 0%, open 7%
+  days very uneven, being together adds 0.00: middle +0.046 (uncorrected -0.004), heard twice 12.3%, middle half width 0.214; range holds the truth 96.1%; more alike 1%, little or nothing 13%, open 86%
+  days very uneven, being together adds 0.12: middle +0.163 (uncorrected +0.119), heard twice 12.3%, middle half width 0.234; range holds the truth 95.2%; more alike 16%, little or nothing 1%, open 83%
+  days very uneven, being together adds 0.20: middle +0.242 (uncorrected +0.197), heard twice 12.3%, middle half width 0.241; range holds the truth 95.0%; more alike 34%, little or nothing 0%, open 66%

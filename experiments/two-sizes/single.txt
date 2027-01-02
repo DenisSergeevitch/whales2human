@@ -1,0 +1,4 @@
+1295 whales with a clear spacing
+  first against second half of one track, 535 with both clear: within 0.1 ms 75.3%, more than 0.3 ms apart 11.0%
+  two tracks within 5 min, 5 degrees and 5% of the pace, mostly one whale, 36: within 0.1 ms 77.8%, more than 0.3 ms apart 8.3%
+  two whales at random: within 0.1 ms 9.5%, more than 0.3 ms apart 74.4%

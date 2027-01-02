@@ -1,0 +1,247 @@
+T-4042. All scenes synthetic. pair = two simulated direct sources.
+
+fit.py --controls
+Python 3.12.14
+numpy 2.3.5 scipy 1.16.2
+side 0.3844870446202531 0.2654109301336345 1.9403864302165312
+pair 1.2796178929920075 0.36624883046197454 2.0984651833953927
+
+summary.py
+All scenes synthetic. pair = two simulated direct sources.
+
+side
+primary 280 m n 244
+image physical, selected capped, starts capped / 976 244 0 0
+two physical, selected capped, starts capped / 976 244 0 0
+both uncapped, both physical, quality 244 244 244
+median loss (image, two, constant) 0.47617095 0.30859002 1.700107
+max loss (image, two) 1.3061366 0.86661221
+raw, margin, raised, relative, margin with quality 222 134 130 125 134
+largest gain 0.514391926 at (-4, -4, -1)
+nearest gain minus 0.119075 at (2, -1, 0.5) +1.11448662e-06
+nearest gain minus 0.129075 at (-1, -2, 1) +0.000618242464
+conditional 250 m n 134
+image physical, selected capped, starts capped / 536 134 2 66
+two physical, selected capped, starts capped / 536 134 1 61
+both uncapped, both physical, quality 131 134 131
+median loss (image, two, constant) 0.98212208 0.88828413 1.8127405
+max loss (image, two) 1.6879591 1.4717027
+raw, margin, raised, relative, margin with quality 117 48 40 0 47
+largest gain 0.285239997 at (-4, -4, -1)
+conditional 89.037 m n 47
+image physical, selected capped, starts capped / 188 47 47 188
+two physical, selected capped, starts capped / 188 47 47 188
+both uncapped, both physical, quality 0 47 0
+median loss (image, two, constant) 12.967578 12.948151 3.4948918
+max loss (image, two) 16.885495 16.888695
+raw, margin, raised, relative, margin with quality 0 0 0 0 0
+largest gain 0.0271754085 at (-4, -4, -0.5)
+vx n raw margin raised both both_good all_three
+-4 35 34 30 30 27 27 0
+-2 35 28 20 19 1 1 0
+-1 35 24 13 13 0 0 0
+0 34 34 1 0 0 0 0
+1 35 32 13 13 0 0 0
+2 35 35 22 20 0 0 0
+4 35 35 35 35 20 19 0
+no penalty 280 m n 244
+image physical, selected capped, starts capped / 976 244 0 0
+two physical, selected capped, starts capped / 976 244 0 0
+both uncapped, both physical, quality 244 244 244
+median loss (image, two, constant) 5.1443225e-14 3.6543569e-13 1.700107
+max loss (image, two) 2.1144395e-12 4.3959639e-12
+raw, margin, raised, relative, margin with quality 66 0 0 57 0
+largest gain 2.05799836e-12 at (-2, -4, -0.5)
+loss below 1e-8 for both 244
+raw lost, added 156 0
+margin lost, added 134 0
+quality margin lost, added 134 0
+
+surface
+primary 280 m n 244
+image physical, selected capped, starts capped / 976 244 0 0
+two physical, selected capped, starts capped / 976 10 0 0
+both uncapped, both physical, quality 244 10 10
+median loss (image, two, constant) 0.39394775 0.35945934 1.799549
+max loss (image, two) 0.99345511 0.88466552
+raw, margin, raised, relative, margin with quality 191 44 38 12 0
+largest gain 0.249888161 at (4, 4, -1)
+nearest gain minus 0.119075 at (0, -4, -1) +0.000285255598
+nearest gain minus 0.129075 at (2, 2, 0) -0.00111191842
+conditional 250 m n 44
+image physical, selected capped, starts capped / 176 44 0 0
+two physical, selected capped, starts capped / 176 0 0 0
+both uncapped, both physical, quality 44 0 0
+median loss (image, two, constant) 0.67953836 0.47672308 1.4438757
+max loss (image, two) 0.8499351 0.65733911
+raw, margin, raised, relative, margin with quality 44 39 35 8 0
+largest gain 0.246471247 at (4, 4, -1)
+conditional 89.037 m n 0
+vx n raw margin raised both both_good all_three
+-4 35 12 0 0 0 0 0
+-2 35 25 6 5 6 0 0
+-1 35 33 6 6 6 0 0
+0 34 34 7 4 2 0 0
+1 35 34 6 6 6 0 0
+2 35 28 9 7 9 0 0
+4 35 25 10 10 10 0 0
+no penalty 280 m n 244
+image physical, selected capped, starts capped / 976 244 0 0
+two physical, selected capped, starts capped / 976 0 0 0
+both uncapped, both physical, quality 244 0 0
+median loss (image, two, constant) 5.3424125e-14 3.6343251e-14 1.799549
+max loss (image, two) 5.4403561e-11 1.0318666e-13
+raw, margin, raised, relative, margin with quality 166 0 0 136 0
+largest gain 5.43846212e-11 at (-4, -4, -0.5)
+loss below 1e-8 for both 244
+raw lost, added 57 32
+margin lost, added 44 0
+quality margin lost, added 0 0
+
+pair
+primary 280 m n 244
+image physical, selected capped, starts capped / 976 244 0 0
+two physical, selected capped, starts capped / 976 244 0 0
+both uncapped, both physical, quality 244 244 244
+median loss (image, two, constant) 0.92081876 0.37876346 1.8328472
+max loss (image, two) 1.8686938 0.84750332
+raw, margin, raised, relative, margin with quality 239 211 211 201 211
+largest gain 1.23108718 at (4, -4, 1)
+nearest gain minus 0.119075 at (-2, 4, 0.5) -0.00299843925
+nearest gain minus 0.129075 at (-2, 4, -1) +0.00205685778
+conditional 250 m n 211
+image physical, selected capped, starts capped / 844 211 1 66
+two physical, selected capped, starts capped / 844 211 2 2
+both uncapped, both physical, quality 208 211 208
+median loss (image, two, constant) 1.2439293 0.97015997 1.8122394
+max loss (image, two) 2.4194378 1.5487814
+raw, margin, raised, relative, margin with quality 211 188 183 40 186
+largest gain 0.87065643 at (4, -4, -1)
+conditional 89.037 m n 186
+image physical, selected capped, starts capped / 744 186 186 744
+two physical, selected capped, starts capped / 744 186 186 744
+both uncapped, both physical, quality 0 186 0
+median loss (image, two, constant) 13.975472 13.955942 2.0055772
+max loss (image, two) 16.225844 16.172092
+raw, margin, raised, relative, margin with quality 0 0 0 0 0
+largest gain 0.0573049817 at (4, -4, 0)
+vx n raw margin raised both both_good all_three
+-4 35 35 35 35 35 35 0
+-2 35 34 20 20 16 16 0
+-1 35 31 22 22 16 16 0
+0 34 34 29 29 21 20 0
+1 35 35 35 35 30 30 0
+2 35 35 35 35 35 34 0
+4 35 35 35 35 35 35 0
+common record (fixed), margin at 280, both good 186 153 128
+post hoc: same geometry, no penalty, margin, margin with quality 174 174
+common record (free), margin at 280, both good 227 194 169
+post hoc: same geometry, no penalty, margin, margin with quality 215 215
+post hoc: clean pair compatible with side (fixed), total, quality wins, no penalty quality wins 94 63 82
+largest such gain without penalty (-4, -1, 0.5) degrees, ms, baseline and changed gains 4.546834659346373 2.3436118529954513 0.3948075691992834 0.5950115311563292
+post hoc: clean pair compatible with side (free), total, quality wins, no penalty quality wins 122 89 110
+no penalty 280 m n 244
+image physical, selected capped, starts capped / 976 242 0 0
+two physical, selected capped, starts capped / 976 244 0 0
+both uncapped, both physical, quality 244 242 242
+median loss (image, two, constant) 0.50023605 5.2841118e-13 1.8328472
+max loss (image, two) 1.3518154 4.0904903e-12
+raw, margin, raised, relative, margin with quality 244 232 232 244 230
+largest gain 1.3518154 at (4, -4, -1)
+loss below 1e-8 for both 0
+raw lost, added 0 5
+margin lost, added 5 26
+quality margin lost, added 7 26
+
+rays.py
+All scenes synthetic. pair = two simulated direct sources.
+side rank pass, common bisector 244 244 max score 3.190271613e-17
+surface rank pass, common bisector 244 244 max score 4.560540368e-17
+pair rank pass, common bisector 0 0 max score 0.001722785116
+pair exact passes []
+common motion (2, -1, 0.5) rank pass True common bisector False
+common motion (0, -1, 0.5) rank pass True common bisector True
+degrees 0.01 side exclusions plain /244 and rotated /24400 0 0
+degrees 0.01 surface exclusions plain /244 and rotated /24400 0 0
+degrees 0.01 pair exclusions plain /244 and rotated /24400 159 16768
+degrees 0.1 side exclusions plain /244 and rotated /24400 0 0
+degrees 0.1 surface exclusions plain /244 and rotated /24400 0 0
+degrees 0.1 pair exclusions plain /244 and rotated /24400 0 0
+degrees 1 side exclusions plain /244 and rotated /24400 0 0
+degrees 1 surface exclusions plain /244 and rotated /24400 0 0
+degrees 1 pair exclusions plain /244 and rotated /24400 0 0
+degrees 5 side exclusions plain /244 and rotated /24400 0 0
+degrees 5 surface exclusions plain /244 and rotated /24400 0 0
+degrees 5 pair exclusions plain /244 and rotated /24400 0 0
+rays alone 227
+fixed common records 186
+first case v, degrees, ms, optimal offset (-4, -4, -1) 6.991562693497968 9.772928059261176 3.7816626482867832
+free common records 227
+first case v, degrees, ms, optimal offset (-4, -4, -1) 6.991562693497968 9.772928059261176 3.7816626482867832
+
+oracle.py
+side 244 maximum baseline change 0
+added 0
+baseline 134
+baseline_quality 134
+fifth 134
+fifth_quality 134
+image_fifth 59
+image_worse 0
+image_worse_win 0
+lost 0
+two_fifth 70
+two_worse 0
+two_worse_win 0
+surface 244 maximum baseline change 0
+added 0
+baseline 44
+baseline_quality 0
+fifth 44
+fifth_quality 0
+image_fifth 86
+image_worse 0
+image_worse_win 0
+lost 0
+two_fifth 72
+two_worse 0
+two_worse_win 0
+
+conditioning.py
+All scenes synthetic. pair = two simulated direct sources.
+finite-difference step 0.0001 (min median max)
+side image resolved 244 / 244 sigma_min 0.002660191 0.002809142 0.003386791 condition 398.1899 480.564 507.5169
+late/early 0.9945633 1.809875 5.892245 max relative deviation 2.834749e-08
+side two resolved 244 / 244 sigma_min 0.002650142 0.002659389 0.002672949 condition 504.5354 507.6649 509.2911
+late/early 0.8644467 1.117659 2.31583 max relative deviation 3.751945e-08
+surface image resolved 244 / 244 sigma_min 0.004960443 0.004993414 0.005118632 condition 269.394 275.9705 277.9709
+late/early 0.6636989 1.090279 1.559677 max relative deviation 1.369654e-08
+surface two resolved 244 / 244 sigma_min 0.004939019 0.004961625 0.005018126 condition 274.44 277.8902 279.1738
+late/early 0.8052331 1.10633 2.588647 max relative deviation 2.492677e-08
+pair two resolved 244 / 244 sigma_min 0.002664089 0.002665007 0.00267168 condition 504.714 506.5701 507.1014
+late/early 0.8864424 0.9294719 1.444232 max relative deviation 7.980864e-09
+finite-difference step 1e-05 (min median max)
+side image resolved 244 / 244 sigma_min 0.002660191 0.002809142 0.003386791 condition 398.1899 480.564 507.5169
+late/early 0.9945629 1.809875 5.892246 max relative deviation 1.783706e-07
+side two resolved 244 / 244 sigma_min 0.002650142 0.002659389 0.002672949 condition 504.5354 507.6649 509.2911
+late/early 0.8644465 1.117659 2.315831 max relative deviation 2.847628e-07
+surface image resolved 244 / 244 sigma_min 0.004960443 0.004993414 0.005118632 condition 269.394 275.9705 277.9709
+late/early 0.6636989 1.09028 1.559677 max relative deviation 6.944564e-08
+surface two resolved 244 / 244 sigma_min 0.004939019 0.004961625 0.005018126 condition 274.44 277.8902 279.1738
+late/early 0.8052332 1.10633 2.588647 max relative deviation 1.589005e-07
+pair two resolved 244 / 244 sigma_min 0.002664089 0.002665007 0.00267168 condition 504.714 506.5701 507.1014
+late/early 0.8864429 0.9294724 1.444233 max relative deviation 1.14087e-07
+
+exact.py
+All scenes synthetic. pair = two simulated direct sources.
+pair rank exclusions, angle, fixed, free, post hoc direct fixed and free 244 227 186 227 94 122
+side raw margin raised both admissible all3 222 134 130 48 47 0
+surface raw margin raised both admissible all3 191 44 38 39 0 0
+pair raw margin raised both admissible all3 239 211 211 188 186 0
+pair margin and common-fixed common-free 153 194
+post hoc: quality margin and direct fixed free 63 89
+side no penalty margin and quality margin 0 0
+surface no penalty margin and quality margin 0 0
+pair no penalty margin and quality margin 232 230
+post hoc: quality margin and common-fixed common-free 174 215
+post hoc: quality margin and direct fixed free 82 110

@@ -1,0 +1,41 @@
+python3 -I check.py
+Unknown direction
+first P01 P10 5/21 20/21 d 5/16 5/12 coverage 1/3 change 8/21 length 3/16
+second P01 P10 55/63 10/21 d 5/8 5/44 coverage 5/17 change 220/357 length 3/16
+absolute separation 4/17 0.23529412
+Known coverage, negative eigenvalue
+first P01 P10 5/8 5/8 d 5/6 5/24 coverage 25/48 change 5/8 length 37/256
+second P01 P10 10/73 70/73 d 10/21 5/6 coverage 25/48 change 35/146 length 37/292
+absolute separation 225/584 0.38527397
+Known coverage, positive eigenvalue
+first P01 P10 1/4 1/4 d 1/12 1/2 coverage 7/24 change 1/4 length 119/800
+second P01 P10 95/119 5/119 d 5/6 5/19 coverage 7/24 change 19/238 length 1/4
+absolute separation 81/476 0.17016807
+Sharp family e=1/10
+first P01 P10 2/3 2/3 d 13/15 2/15 coverage 1/2 change 2/3 length 9/100
+second P01 P10 10/91 90/91 d 13/27 2/3 coverage 1/2 change 18/91 length 27/364
+absolute separation 128/273 0.46886447
+Finite sample TV <= 999999/250000000 smaller success <= 250999999/500000000 0.501999998
+Sharp family e=1/100
+first P01 P10 2/3 2/3 d 74/75 1/75 coverage 1/2 change 2/3 length 99/10000
+second P01 P10 100/9901 9900/9901 d 148/297 2/3 coverage 1/2 change 198/9901 length 297/39604
+absolute separation 19208/29703 0.64666869
+Sharp family e=1/1000
+first P01 P10 2/3 2/3 d 749/750 1/750 coverage 1/2 change 2/3 length 999/1000000
+second P01 P10 1000/999001 999000/999001 d 1498/2997 2/3 coverage 1/2 change 1998/999001 length 2997/3996004
+absolute separation 1992008/2997003 0.66466667
+Clock example origin P01 P10 1/5 3/10 d 1/2 3/4 coverage 3/5 change 6/25 length 2
+1/10000 enclosure in millionths 236402 243644
+1/1000 enclosure in millionths 205991 278615
+1/100 enclosure in millionths 49163 590545
+Clock example destination P01 P10 1/5 3/10 d 1/2 3/4 coverage 3/5 change 6/25 length 2
+1/10000 enclosure in millionths 236402 243644
+1/1000 enclosure in millionths 205991 278615
+1/100 enclosure in millionths 49163 590545
+
+python3 -I independent.py
+Scalar renewal check at nine frequencies for three families
+Rate separations 128/273 19208/29703 1992008/2997003
+
+python3 -I check-coverage.py
+21 coverage values, 84 pairs, 6 transform arguments each. C=1 check passed.

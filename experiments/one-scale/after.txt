@@ -1,0 +1,41 @@
+1. Half of the geese's link, x3.91
+  as planned, dates as on the pages                                          enough in 11 of 45 (24%), middle test finds it in 63%
+  as planned, cases spread evenly                                            enough in 23 of 45 (51%), middle test finds it in 82%
+  other random numbers, pages                                                enough in 11 of 45 (24%), middle test finds it in 67%
+  other random numbers, even                                                 enough in 23 of 45 (51%), middle test finds it in 83%
+  other random numbers, pages                                                enough in 11 of 45 (24%), middle test finds it in 64%
+  other random numbers, even                                                 enough in 23 of 45 (51%), middle test finds it in 81%
+  either direction: the act more common or rarer, pages                      enough in 12 of 45 (27%), middle test finds it in 64%
+  either direction, even                                                     enough in 23 of 45 (51%), middle test finds it in 82%
+  cases in runs of four, pages                                               enough in  5 of 45 (11%), middle test finds it in 32%
+  cases in runs of four, even                                                enough in  8 of 45 (18%), middle test finds it in 34%
+  usual chance alike on all dates, pages                                     enough in 14 of 45 (31%), middle test finds it in 67%
+  usual chance alike on all dates, even                                      enough in 25 of 45 (56%), middle test finds it in 88%
+  only tests whose cases by date stand on their page, pages                  enough in  9 of 39 (23%), middle test finds it in 55%
+  the same, even                                                             enough in 20 of 39 (51%), middle test finds it in 82%
+  only tests with five or more dates that hold both kinds, pages             enough in 11 of 30 (37%), middle test finds it in 72%
+  the same, even                                                             enough in 21 of 30 (70%), middle test finds it in 93%
+  limit 50% instead of 80%: pages 26, even 33 of 45
+  limit 70% instead of 80%: pages 18, even 26 of 45
+  limit 90% instead of 80%: pages 9, even 18 of 45
+2. The geese inside their dates give x7.71, not the pooled x15.30. Half of that is x2.78
+  x2.78, pages                                                               enough in  8 of 45 (18%), middle test finds it in 45%
+  x2.78, even                                                                enough in 10 of 45 (22%), middle test finds it in 62%
+3. What takes the supply away? Half of the geese's link, middle test
+  every case by itself     95%, enough in 27
+  dates as on the pages    63%, enough in 11
+  even spread              82%, enough in 23
+4. Largest link still found in 80% by the middle whale test (pages / even)
+  pages: x8.0
+  even: x4.0
+5. Prediction 3 again: dates needed, five sets of random numbers
+  Geese: a neighbour that answers flies along                25 25 25 25 25
+  Penguins: a group that answers comes                       5 5 5 5 5
+  Bonobos: others begin something after a yelp, not a peep   None None None None None
+  Meerkats: one leaves after two others called               30 30 30 30 30
+  Meerkats: a companion comes to the caller                  None None None None None
+  Humpbacks: a group leaps after another group               1000 1000 1000 1000 1000
+  Goats: a companion comes to the caller                     500 300 300 300 500
+  Geese with the five kin put back: odds x9.67, dates needed 25 25 25 25 25
+  Geese, if the 21 dates had been others like them: dates needed, middle 80% of 60 tries 12 to 40
+6. How many of the 21 goose dates hold both an answering and a silent neighbour? 9

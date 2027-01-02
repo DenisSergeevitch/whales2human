@@ -1,0 +1,42 @@
+BLE2017-501  forwards   14, reversed   1, days   6  enters
+BLE2018-508  forwards   73, reversed   3, days   9  enters
+BLE2019-705  forwards   25, reversed  12, days   6
+2022         forwards   21, reversed   5, days  17  enters
+2023         forwards   11, reversed   8, days   8
+2024         forwards   12, reversed  12, days  10
+AE22023-705  forwards   22, reversed  12, days  18
+CHB2017-507  forwards    0, reversed   1, days   0
+CHB2018-493  forwards   33, reversed  36, days  20
+CHB2018-507  forwards  360, reversed 330, days  72
+CHB2019-706  forwards   31, reversed  29, days  21
+HAT2017-509  forwards    1, reversed   1, days   1
+HAT2018-381  forwards    7, reversed   8, days   7
+HAT2018-501  forwards   41, reversed  30, days  21
+HAT2019-378  forwards   45, reversed  36, days  32
+JAX2017-504  forwards    1, reversed   1, days   1
+JAX2018-494  forwards   28, reversed  26, days  13
+JAX2018-511  forwards   63, reversed  57, days  39
+JAX2020-495  forwards   83, reversed  60, days  41
+SAV2017-510  forwards    0, reversed   0, days   0
+SAV2018-505  forwards    0, reversed   0, days   0
+SAV2018-509  forwards   11, reversed   6, days   7
+SAV2019-679  forwards    6, reversed   6, days   5
+VAC2018-506  forwards    3, reversed   2, days   3
+VAC2018-510  forwards  223, reversed 102, days  78
+VAC2019-510  forwards  172, reversed  71, days  62
+WIL2017-511  forwards    4, reversed   5, days   1
+WIL2018-379  forwards   17, reversed   9, days  11
+WIL2018-504  forwards   35, reversed  27, days  20
+WIL2019-532  forwards   39, reversed  36, days  24
+WIL2020-371  forwards   43, reversed  39, days  23
+202: 41 encounters, more forwards in 23, more reversed in 13, sign test p = 0.13; without the largest 40 forwards
+AE2: 14 encounters, more forwards in 9, more reversed in 4, sign test p = 0.27; without the largest 16 forwards
+BLE (tested): 25 encounters, more forwards in 16, more reversed in 9, sign test p = 0.23; without the largest 62 forwards
+CHB: 69 encounters, more forwards in 31, more reversed in 27, sign test p = 0.69; without the largest 250 forwards
+HAT: 63 encounters, more forwards in 32, more reversed in 29, sign test p = 0.8; without the largest 69 forwards
+JAX: 89 encounters, more forwards in 41, more reversed in 29, sign test p = 0.19; without the largest 157 forwards
+SAV: 15 encounters, more forwards in 8, more reversed in 6, sign test p = 0.79; without the largest 14 forwards
+VAC: 53 encounters, more forwards in 35, more reversed in 14, sign test p = 0.0038; without the largest 328 forwards
+WIL: 79 encounters, more forwards in 33, more reversed in 33, sign test p = 1; without the largest 130 forwards
+enter the listener test: BLE2017-501 BLE2018-508 2022 
+45 of 108 codas there have another within 30 s

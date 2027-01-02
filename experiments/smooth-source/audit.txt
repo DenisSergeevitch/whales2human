@@ -1,0 +1,7 @@
+2092 speed 5 conflicts 3 indices 71 74 excess ms 1.571842000
+2092 speed 10 conflicts 3 indices 71 74 excess ms 1.343884000
+returns 3 distinct emissions 156 min gap ms 31.347230124
+2173 speed 5 conflicts 19 indices 117 120 excess ms 2.291476333
+2173 speed 10 conflicts 9 indices 117 120 excess ms 2.149252667
+returns 15 distinct emissions 226 min gap ms 11.359476501
+returns 14 distinct emissions 226 min gap ms 11.453586225

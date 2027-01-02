@@ -1,0 +1,8 @@
+old: 1819 lines, 4.0 of 100 follow at a delay 73 ms later
+   backed by four microphones: 853, follow 81 of 100, follow and no beat 55
+   not backed: 559, follow 55 of 100, follow and no beat 37
+   cannot be asked: 407, follow 66 of 100, follow and no beat 45
+new: 3488 lines, 5.3 of 100 follow at a delay 73 ms later
+   backed by four microphones: 1722, follow 76 of 100, follow and no beat 51
+   not backed: 933, follow 46 of 100, follow and no beat 36
+   cannot be asked: 833, follow 42 of 100, follow and no beat 37

@@ -1,0 +1,5 @@
+19200 rows put into 4148 recordings, at whales with 0, 1, 2 and 3 or more others near
+   0: 9462 rows, found 93%, found as a steady row 84%
+   1: 4935 rows, found 95%, found as a steady row 90%
+   2: 3318 rows, found 92%, found as a steady row 88%
+   3 or more: 1485 rows, found 89%, found as a steady row 85%

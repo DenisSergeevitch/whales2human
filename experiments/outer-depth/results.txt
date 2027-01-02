@@ -1,0 +1,42 @@
+forward
+train runs 91 [('3+ tracks', 514), ('after track and day filters', 423), ('days', 143), ('issued', 56), ('measured 0', 2), ('measured 1', 11), ('measured 2', 43)]
+out runs 2 [('3+ tracks', 293), ('days', 14)]
+test runs 46 [('3+ tracks', 152), ('after track and day filters', 131), ('days', 64), ('issued', 38), ('measured 1', 7), ('measured 2', 31)]
+train runs with issue, with complete outcome 12 11
+test runs with issue, with complete outcome 6 6
+episodes, runs, gain (shallow, deep, closure) m2, closure % 31 6 -87.202308 43.140891 -88.122833 -4.029691
+MSE shallow deep closure
+fixed 1984.283333 1146.733333 4286.583333
+continue 508.183333 2009.750000 1942.100000
+half return 11996.019484 7090.036449 11357.633333
+ridge 1660.420291 1737.229862 2186.838537
+pace 1747.622599 1694.088971 2274.961369
+positive runs and leave-one range 2 -166.187684 -16.222092
+bootstrap closure gain 2.5%,97.5% -302.818287 129.059967
+clipped, mean absolute proposed closure m 4 6.061812
+gain after 1x,2x and neutral k 2.556131 93.235095 0.971811
+endpoint perturbation threshold m 3.634344
+issued-test sharp lower, upper m2 -1486.347262 1847.347062
+known days
+episodes, runs, gain (shallow, deep, closure) m2, closure % 31 6 -87.202308 43.140891 -88.122833 -4.029691
+first issue in each run
+episodes, runs, gain (shallow, deep, closure) m2, closure % 5 5 -39.250045 -42.442956 -163.386002 -7.971564
+reverse
+train runs 91 [('3+ tracks', 514), ('after track and day filters', 423), ('days', 143), ('issued', 58), ('measured 0', 4), ('measured 1', 18), ('measured 2', 36)]
+out runs 2 [('3+ tracks', 293), ('days', 14)]
+test runs 46 [('3+ tracks', 152), ('after track and day filters', 131), ('days', 64), ('issued', 38), ('measured 1', 6), ('measured 2', 32)]
+train runs with issue, with complete outcome 12 10
+test runs with issue, with complete outcome 6 5
+episodes, runs, gain (shallow, deep, closure) m2, closure % 32 5 -104.483083 -136.357655 -481.681475 -7.718304
+MSE shallow deep closure
+fixed 1589.525253 904.761616 2385.183838
+continue 1305.292929 1300.916162 3170.697980
+half return 17143.994291 7266.870614 18300.608586
+ridge 3157.878586 2039.685936 6240.768484
+pace 3262.361669 2176.043590 6722.449959
+positive runs and leave-one range 1 -615.275490 -218.850257
+bootstrap closure gain 2.5%,97.5% -1015.406050 -109.389849
+clipped, mean absolute proposed closure m 12 6.886384
+gain after 1x,2x and neutral k -362.051746 -242.422016 4.026436
+endpoint perturbation threshold m 17.486734
+issued-test sharp lower, upper m2 -1521.921291 740.247795

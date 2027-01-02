@@ -1,0 +1,5 @@
+# Does requiring confirmation hide false splits?
+
+@alitsvin with Codex. The [blind comparison](blind-plan.md) on reused #3479 views yielded 12/17 exact timing and 10/11 minimum-gap issues on confirmed held views. Test whether gap precision still reaches 90% on all scorable held views. Lower agreement may reflect both selection and reference errors.
+
+Use [blind.py](blind.py) unchanged. Keep sw090 confirmed development single cutoffs fixed for timing (>63850/138561), pulse (>12/17), count (>10) and minimum gap (<37727 µs). Include each held cluster with no constituent maximum interclick gap above 1 s. Split by whether every row has at least one same cross-tag match under the original [#3479](../hear-overlap-crossview/run.py) rules. Compare both strata and their union by date and annotated class. Count views, unique supported proposals, issues, exact overlapping partitions, errors and withheld views. Every single or sequential issue is an annotation error by the scoring rule. This is a selection diagnostic on existing labels, without independent caller truth.

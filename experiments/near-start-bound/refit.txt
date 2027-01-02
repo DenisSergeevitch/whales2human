@@ -1,0 +1,24 @@
+original codas 2559 pairs [116, 181, 192] expected 48.351625 135.399596 138.347644 ratios 2.399092 1.336784 1.387808
+  tuned primary: g 1.247 p_w 0.059 p_o 0.069 | codas 2595 of 2559, before 1.36, after 1.41 (targets 1.34, 1.39)
+primary: R near 2.40; planted median 1.06, 95% 0.81 to 1.33; p 0.0010
+original fit True at least observed 0 of 1000
+merge-all codas 2486 pairs [46, 179, 191] expected 44.197857 123.873836 126.567547 ratios 1.040774 1.445019 1.509076
+  tuned primary: g 1.290 p_w 0.076 p_o 0.072 | codas 2458 of 2486, before 1.45, after 1.48 (targets 1.45, 1.51)
+primary: R near 1.04; planted median 1.08, 95% 0.80 to 1.35; p 0.6044
+merge-all fit True at least observed 604 of 1000
+merge-wearer-first codas 2523 pairs [81, 180, 192] expected 46.242882 129.602696 132.344101 ratios 1.751621 1.388860 1.450764
+  tuned primary: g 1.269 p_w 0.065 p_o 0.074 | codas 2539 of 2523, before 1.38, after 1.47 (targets 1.39, 1.45)
+primary: R near 1.75; planted median 1.07, 95% 0.80 to 1.35; p 0.0010
+merge-wearer-first fit True at least observed 0 of 1000
+omit-original codas 1353 pairs [65, 87, 106] expected 23.556111 65.532859 68.191274 ratios 2.759369 1.327578 1.554451
+  tuned primary: g 1.082 p_w 0.066 p_o 0.104 | codas 1344 of 1353, before 1.31, after 1.55 (targets 1.33, 1.55)
+primary: R near 2.76; planted median 1.07, 95% 0.71 to 1.48; p 0.0010
+omit-original fit True at least observed 0 of 1000
+omit-merge codas 1320 pairs [32, 87, 106] expected 21.915568 60.962528 63.513012 ratios 1.460149 1.427106 1.668949
+  tuned primary: g 1.094 p_w 0.092 p_o 0.124 | codas 1317 of 1320, before 1.42, after 1.69 (targets 1.43, 1.67)
+primary: R near 1.46; planted median 1.08, 95% 0.68 to 1.50; p 0.0400
+omit-merge fit True at least observed 39 of 1000
+merge-56 codas 2500 pairs [60, 179, 191] expected 45.344875 126.931380 129.805266 ratios 1.323193 1.410211 1.471435
+  tuned primary: g 1.271 p_w 0.075 p_o 0.076 | codas 2521 of 2500, before 1.44, after 1.49 (targets 1.41, 1.47)
+primary: R near 1.32; planted median 1.07, 95% 0.80 to 1.36; p 0.0420
+merge-56 fit True at least observed 41 of 1000

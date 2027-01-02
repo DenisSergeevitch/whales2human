@@ -1,0 +1,100 @@
+1. WHERE THE OWN CODAS WENT
+own codas in the table: 1423 on 22 tags
+  in a long stay: 630
+  inside a foraging dive: 508
+  in a stay shorter than 30 min: 151
+  credited to two wearers: 102
+  after the repaired end of the record: 25
+  in a long stay without one eligible second (115b): 7
+of the 630 in long stays:
+  Unit A: 216 = 105 scored (active 15, quiet 90) + 15 middle third + 96 not eligible (2 in the first minute of the stay, 94 deeper than 20 m); scored share 49%
+  test units: 414 = 63 scored (active 26, quiet 37) + 308 middle third + 43 not eligible (3 in the first minute of the stay, 40 deeper than 20 m); scored share 15%
+  all: 630 = 168 scored (active 41, quiet 127) + 323 middle third + 139 not eligible (5 in the first minute of the stay, 134 deeper than 20 m); scored share 27%
+
+2. OWN CODA TYPES IN LONG STAYS, eligible seconds (20 m or shallower): active / middle / quiet
+  A  061b  ATWOOD    120 codas, 7 types: 1+1+3 14/13/65, 10i 0/2/15, 6i 0/0/7, 9R 1/0/0, 6R 0/0/1, 5R1 0/0/1, 10R 0/0/1
+  A  106a  FRUIT       0 codas, 0 types: -
+  F  078c  TWEAK       8 codas, 1 types: 1+1+3 5/0/3
+  F  090a  PINCHY     70 codas, 4 types: 1+1+3 7/57/0, 5R2 0/3/0, 9i 0/2/0, 7i 0/1/0
+  J  100b  SOPH       26 codas, 2 types: 1+1+3 0/23/0, 10i 0/3/0
+  J  133a  JOCASTA     0 codas, 0 types: -
+  S  091b  SAM         0 codas, 0 types: -
+  S  119a  SALLY      22 codas, 3 types: 1+1+3 0/3/12, 5R2 0/5/0, 3R 0/2/0
+  S  119b  TBB        17 codas, 1 types: 1+1+3 8/6/3
+  U  078a  FORK       66 codas, 8 types: 1+1+3 6/46/0, 6i 0/3/0, 9i 0/3/0, 9R 0/2/0, 10i 0/2/0, 6R 0/2/0, 8R 0/1/0, 10R 0/1/0
+  U  085a  FORK      162 codas, 9 types: 1+1+3 0/125/8, 5R2 0/4/6, 6i 0/5/1, 7D2 0/4/1, 10R 0/1/2, 8R 0/1/1, 9i 0/1/0, 6R 0/1/0, 9R 0/1/0
+own codas in long stays at seconds that are not eligible, by tag:
+  A  061b  1+1+3 86, 4R2 3, 10i 2, 6i 2, 7D2 1
+  A  106a  4R2 2
+  J  133a  5R1 15, 7D2 1, 6i 1
+  S  091b  5R1 11
+  U  085a  1+1+3 15
+types on eligible seconds in more than one unit (codas per unit):
+  1+1+3  A 92 (79 scored), F 72 (15 scored), J 23 (0 scored), S 32 (23 scored), U 185 (14 scored)
+  10i    A 17 (15 scored), J 3 (0 scored), U 2 (0 scored)
+  5R2    F 3 (0 scored), S 5 (0 scored), U 10 (6 scored)
+  6i     A 7 (7 scored), U 9 (1 scored)
+  9i     F 2 (0 scored), U 4 (0 scored)
+  10R    A 1 (1 scored), U 4 (2 scored)
+  6R     A 1 (1 scored), U 3 (0 scored)
+  9R     A 1 (1 scored), U 3 (0 scored)
+`10i` when activity is cut in halves, active / quiet: 061b 0/17, 078a 0/2, 100b 3/0
+ATWOOD's own `10i` in the long stay: 19 = active 0, middle 2, quiet 15, not eligible 2
+`4R2` on sw061b: 195 of all callers, 3 of them the wearer's own; own `4R2` in the table by wearer, up to the repaired end of each record: SOURSOP 12, FRUIT 10, UNID 5, ATWOOD 3, NALGENE 1, PINCHY 1, SOPH 1
+
+3. COULD THE GATE BE PASSED BY A QUIET-ONLY TYPE OF 15 CODAS?
+all 4194 allowed shifts of ATWOOD's stay (L = 4793 s): observed |log OR| 1.851 (10i), share at or above it 0.154, 95th percentile 2.839
+with 15 active and 90 quiet codas, a type with 0 active and 15 quiet codas reaches |log OR| 1.851 and no more: 0 of 15 is already complete separation in that direction. For how many codas would do, see 10.
+
+4. BOUTS of active or quiet own codas (a new bout after a gap of more than 300 s)
+  Unit A: 4 bouts, 2 with both active and quiet codas; 061b 5/45; 061b 0/1; 061b 10/36; 061b 0/8 (active/quiet)
+  test units: 11 bouts, 2 with both active and quiet codas; 078a 6/0; 078c 5/3; 085a 0/3; 085a 0/3; 085a 0/4; 085a 0/3; 085a 0/6; 090a 7/0; 119a 0/12; 119b 7/3; 119b 1/0 (active/quiet)
+  quiet `10i` codas per Unit A bout: 14, 0, 1, 0
+
+5. RULE 12 WHEN THE TIE IS PERFECT (made-up codas on four tags, no whale data)
+  T 0 active / 10 quiet on each tag: MH log OR in the quiet direction +nan; `obs > 0` is False
+  the same with one T coda moved to active: MH log OR in the quiet direction +3.664; `obs > 0` is True
+  so score.py would have printed FAILED for a perfect tie, and it drops the most extreme null draws as undefined. No effect here: the gate failed first.
+
+6. HOW DEEP THE LONG STAYS WITH OWN CODAS GO
+  061b    80 min, deepest  174 m,  1370 s below 20 m,   789 s below 100 m, 214 own codas, 105 scored
+  078a   157 min, deepest   28 m,   652 s below 20 m,     0 s below 100 m, 66 own codas, 6 scored
+  078c   119 min, deepest   23 m,    77 s below 20 m,     0 s below 100 m, 8 own codas, 8 scored
+  085a    45 min, deepest   20 m,     0 s below 20 m,     0 s below 100 m, 86 own codas, 6 scored
+  085a    92 min, deepest   21 m,    54 s below 20 m,     0 s below 100 m, 53 own codas, 7 scored
+  085a    42 min, deepest   27 m,   198 s below 20 m,     0 s below 100 m, 38 own codas, 6 scored
+  090a    34 min, deepest   21 m,    13 s below 20 m,     0 s below 100 m, 49 own codas, 7 scored
+  090a   146 min, deepest   25 m,   328 s below 20 m,     0 s below 100 m, 21 own codas, 0 scored
+  091b    35 min, deepest  594 m,  1490 s below 20 m,  1425 s below 100 m, 11 own codas, 0 scored; dive cut off by the record end, 594 m seen
+  100b   161 min, deepest   25 m,   170 s below 20 m,     0 s below 100 m, 26 own codas, 0 scored
+  106a    50 min, deepest  504 m,  2559 s below 20 m,  2502 s below 100 m, 2 own codas, 0 scored; dive cut off by the record end, 504 m seen
+  119a    73 min, deepest   63 m,  1443 s below 20 m,     0 s below 100 m, 22 own codas, 12 scored
+  119b    42 min, deepest   62 m,   886 s below 20 m,     0 s below 100 m, 17 own codas, 11 scored
+  133a    46 min, deepest  514 m,  2075 s below 20 m,  2001 s below 100 m, 17 own codas, 0 scored; dive cut off by the record end, 514 m seen
+
+7. GATE WHEN ONLY THE ELIGIBLE SECONDS ARE SHIFTED (the same codas in every shift)
+  120 codas, 3363 eligible seconds, 2764 shifts: share at or above 1.851 = 0.305
+
+8. ALL CALLERS, WHEN ONE COPY OF A CODA HEARD BY TWO TAGS IS KEPT
+  score.py --any drops both copies: 694 rows, 0 of them on 061b; left on 119a in its long stay: 17 codas of all callers, against 22 of the wearer alone
+  both copies dropped, as run: 694 rows dropped, 1907 codas in long stays, T* 4R2, log OR -2.948, gate p 0.0615
+  copy on the first tag of the day kept: 351 rows dropped, 2002 codas in long stays, T* 4R2, log OR -2.948, gate p 0.0615
+  copy on the last tag of the day kept: 347 rows dropped, 2010 codas in long stays, T* 4R2, log OR -2.948, gate p 0.0615
+  nothing dropped: 0 rows dropped, 2109 codas in long stays, T* 4R2, log OR -2.948, gate p 0.0615
+
+9. SIGN RULE ON 8 TAGS, chance of at least k of 8 with a fair coin
+  k=6 0.145, k=7 0.035, k=8 0.004
+
+10. HOW MANY QUIET-ONLY `10i` WOULD HAVE PASSED THE GATE? (made-up labels on ATWOOD's own codas)
+  Quiet `1+1+3` codas are renamed `10i` until n quiet codas carry the name; times and activity stay. The null over all allowed shifts is computed anew each time,
+  because it takes the largest value over types and widens when `10i` has more codas. Renamed codas: one run in time, at every possible place, or drawn at random (20 draws).
+  n=15: in one run, p 0.154 / 0.154 / 0.154 (smallest / median / largest), below .05 at 0 of 1 places; at random, p 0.154 / 0.154 / 0.154, below .05 in 0 of 1
+  n=20: in one run, p 0.065 / 0.140 / 0.199 (smallest / median / largest), below .05 at 0 of 61 places; at random, p 0.062 / 0.103 / 0.149, below .05 in 0 of 20
+  n=25: in one run, p 0.055 / 0.104 / 0.230 (smallest / median / largest), below .05 at 0 of 56 places; at random, p 0.032 / 0.059 / 0.099, below .05 in 6 of 20
+  n=32: in one run, p 0.041 / 0.085 / 0.194 (smallest / median / largest), below .05 at 4 of 49 places; at random, p 0.021 / 0.032 / 0.065, below .05 in 17 of 20
+  n=35: in one run, p 0.048 / 0.070 / 0.166 (smallest / median / largest), below .05 at 3 of 46 places; at random, p 0.010 / 0.027 / 0.050, below .05 in 19 of 20
+  n=40: in one run, p 0.041 / 0.055 / 0.126 (smallest / median / largest), below .05 at 9 of 41 places; at random, p 0.005 / 0.017 / 0.046, below .05 in 20 of 20
+  n=45: in one run, p 0.028 / 0.049 / 0.067 (smallest / median / largest), below .05 at 19 of 36 places; at random, p 0.002 / 0.009 / 0.042, below .05 in 20 of 20
+  n=50: in one run, p 0.022 / 0.039 / 0.054 (smallest / median / largest), below .05 at 28 of 31 places; at random, p 0.001 / 0.006 / 0.021, below .05 in 20 of 20
+  n=55: in one run, p 0.020 / 0.032 / 0.047 (smallest / median / largest), below .05 at 26 of 26 places; at random, p 0.001 / 0.006 / 0.022, below .05 in 20 of 20
+  n=60: in one run, p 0.017 / 0.031 / 0.040 (smallest / median / largest), below .05 at 21 of 21 places; at random, p 0.000 / 0.007 / 0.015, below .05 in 20 of 20

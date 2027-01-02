@@ -1,0 +1,16 @@
+4782 calm minutes on 58 days: 33% of a way is kept. Had every B turned straight to A: +1.66 degrees a minute more
+387 buzzes of A with 808 neighbours B, 94% at Blake Escarpment. Shares of a full turn of every neighbour towards A:
+   A falls silent for 10 to 40 s without a buzz: 867 on 53 days. After less before -5% (-13% to 2%), beyond what is kept -1% (-7% to 4%)
+   All: 808 on 48 days. After less before -4% (-32% to 13%), beyond what is kept -14% (-38% to 3%)
+   no buzz of any whale in the 95 s before: 273 on 44 days. After less before 10% (-3% to 24%), beyond what is kept -2% (-16% to 13%)
+   both readers call it certain, and A's usual clicks stop: 304 on 35 days. After less before 5% (-12% to 24%), beyond what is kept -6% (-24% to 12%)
+   both readers call it certain: 493 on 42 days. After less before -9% (-52% to 16%), beyond what is kept -19% (-57% to 3%)
+   15 to 45 degrees apart: 411 on 42 days. After less before -11% (-66% to 16%), beyond what is kept -17% (-67% to 9%)
+   45 to 120 degrees apart: 397 on 38 days. After less before 3% (-11% to 19%), beyond what is kept -11% (-23% to 3%)
+   1,000 m apart or less, where it is known: 82 on 21 days. After less before 5% (-33% to 44%), beyond what is kept -7% (-33% to 22%)
+   more than 1,000 m: 409 on 36 days. After less before 1% (-9% to 12%), beyond what is kept -6% (-16% to 5%)
+   Blake Escarpment: 762 on 38 days. After less before -4% (-35% to 14%), beyond what is kept -15% (-42% to 3%)
+   elsewhere: 46 on 10 days. After less before 2% (-16% to 38%), beyond what is kept 1% (-16% to 58%)
+   The 90 s before the buzz, against calm minutes: -15% (-28% to -1%)
+   All, with every reading beyond 5 degrees a minute cut to 5, by which calm minutes keep 48%: after less before 2% (-10% to 13%), beyond what is kept -5% (-17% to 5%)
+By the plan: no prompt turning towards it on balance

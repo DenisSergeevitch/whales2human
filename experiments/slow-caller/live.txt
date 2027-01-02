@@ -1,0 +1,11 @@
+live diagnostic, exploratory
+call 5: baseline n=17 last_after9_ms=616  new n=18 last_after9_ms=770
+  baseline after9 45 94 150 212 287 386 502 616
+  new after9      45 94 150 212 287 386 502 616 770
+  eye further     45 94 150 212 287 386 502 616 770 949 1143 1350 1537 1733 1938 2133
+  eye clicks after baseline end 8; recovered by new walk 1
+call 47: baseline n=12 last_after9_ms=265  new n=12 last_after9_ms=265
+  baseline after9 109 183 265
+  new after9      109 183 265
+  eye further     109 184 274 482 686 1038 1482
+  eye clicks after baseline end 5; recovered by new walk 0

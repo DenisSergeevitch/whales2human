@@ -1,0 +1,43 @@
+all pairs, as T-2637: pairs 1183, repeats nobody 459/568, somebody 492/615
+  effect +0.0086 (chance median -0.0081, half width 0.0380) p 0.3833; beyond neighbours +0.0152 p 0.4353
+LISTED, 2 to 200 m (the planned number): pairs 987, repeats nobody 380/456, somebody 423/531
+  effect +0.0223 (chance median +0.0002, half width 0.0419) p 0.3013; beyond neighbours +0.0364 p 0.2264
+  without 2015-03-02: +0.0021
+  VERDICT: no
+  one date left out: 14 groups, standard error 0.0289, 95% range -0.0345 to +0.0790, lowest +0.0021, highest +0.0348
+  one whale left out: 15 groups, standard error 0.0282, 95% range -0.0331 to +0.0776, lowest +0.0021, highest +0.0375
+surface, shallower than 2 m: pairs 59, repeats nobody 21/26, somebody 28/33
+  effect -0.0721 (chance median +0.0308, half width 0.2049) p 0.3208; beyond neighbours -0.0999 p 0.2489
+listed minus surface +0.0944 (chance median -0.0337) p 0.2229
+every other pair: pairs 137, repeats nobody 58/86, somebody 41/51
+  effect -0.0472 (chance median -0.0478, half width 0.1509) p 0.9930; beyond neighbours -0.0620 p 0.5692
+listed, 5 to 200 m: pairs 809, repeats nobody 315/371, somebody 355/438
+  effect +0.0223 (chance median -0.0009, half width 0.0462) p 0.3188; beyond neighbours +0.0300 p 0.2924
+listed by the one sample at the start of a: pairs 1010, repeats nobody 390/468, somebody 433/542
+  effect +0.0204 (chance median -0.0014, half width 0.0409) p 0.2969; beyond neighbours +0.0323 p 0.2394
+listed, without 078b: pairs 986, repeats nobody 380/455, somebody 423/531
+  effect +0.0229 (chance median +0.0011, half width 0.0419) p 0.3048; beyond neighbours +0.0372 p 0.2349
+listed, answers only after a has ended (500 draws): pairs 987, repeats nobody 508/616, somebody 295/371
+  effect +0.0208 (chance median +0.0004, half width 0.0414) p 0.3313; beyond neighbours +0.0490 p 0.1098
+repeats by date, listed pairs: nobody, somebody
+  2014-04-16 9/18 5/11
+  2014-04-24 5/7 2/2
+  2014-04-29 25/25 8/9
+  2015-03-02 99/125 167/220
+  2015-03-19 13/22 34/42
+  2015-03-26 72/83 79/97
+  2015-03-31 75/83 44/49
+  2015-04-01 29/31 30/34
+  2015-04-07 1/3 6/8
+  2015-04-10 25/28 27/31
+  2016-04-12 14/16 9/15
+  2016-04-24 1/1 5/5
+  2016-05-12 9/10 4/4
+  2016-05-13 3/4 3/4
+repeats by band: nobody, somebody
+  listed: 380/456 423/531
+  deeper than 200 m: 37/50 26/31
+  surface: 21/26 28/33
+  after the end of the record: 7/14 6/9
+  crosses the upper limit: 8/10 9/11
+  clock unsure: 6/12 0/0

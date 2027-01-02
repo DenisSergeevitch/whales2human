@@ -1,0 +1,26 @@
+exhaustive graph and subset-size checks 4306
+dialogues positive / candidates / pre-filter 3023 66 69
+published membership agrees using floating arithmetic
+baseline (30, 63, 18, 368)
+original sharp reached / sharp / mild reached / mild 30 63 18 368
+original-pool all 30 66 observed 0.08537302 free 0.10135565 can match False no reuse 0.11118341 can match False date supply deficit >= 1
+original-pool target-cut 12 66 observed 0.09711834 free 0.05347018 can match True no reuse 0.05660350 can match True date supply deficit >= 1
+original-pool both-cut 12 31 observed 0.09711834 free 0.08965450 can match True no reuse 0.11473355 can match False date supply deficit >= 1
+pre-filter all 30 69 observed 0.08537302 free 0.06276340 can match True no reuse 0.11118341 can match False date supply deficit >= 1
+pre-filter target-cut 12 69 observed 0.09711834 free 0.02039079 can match True no reuse 0.05660350 can match True date supply deficit >= 1
+pre-filter both-cut 12 34 observed 0.09711834 free 0.02039079 can match True no reuse 0.11473355 can match False date supply deficit >= 1
+dialogues sharp reached / sharp / mild reached / mild 30 62 18 363
+original-pool all 30 66 observed 0.08537302 free 0.10135565 can match False no reuse 0.11118341 can match False date supply deficit >= 1
+original-pool target-cut 12 66 observed 0.09711834 free 0.05347018 can match True no reuse 0.05660350 can match True date supply deficit >= 1
+original-pool both-cut 12 31 observed 0.09711834 free 0.08965450 can match True no reuse 0.11473355 can match False date supply deficit >= 1
+pre-filter all 30 69 observed 0.08537302 free 0.06276340 can match True no reuse 0.11118341 can match False date supply deficit >= 1
+pre-filter target-cut 12 69 observed 0.09711834 free 0.02039079 can match True no reuse 0.05660350 can match True date supply deficit >= 1
+pre-filter both-cut 12 34 observed 0.09711834 free 0.02039079 can match True no reuse 0.11473355 can match False date supply deficit >= 1
+S19A positive / candidates / pre-filter 2979 64 66
+S19A sharp reached / sharp / mild reached / mild 29 61 20 360
+original-pool all 29 64 observed 0.08419812 free 0.10135565 can match False no reuse 0.11118341 can match False date supply deficit >= 1
+original-pool target-cut 12 64 observed 0.09711834 free 0.05347018 can match True no reuse 0.05660350 can match True date supply deficit >= 1
+original-pool both-cut 12 31 observed 0.09711834 free 0.08965450 can match True no reuse 0.11473355 can match False date supply deficit >= 1
+pre-filter all 29 66 observed 0.08419812 free 0.06812560 can match True no reuse 0.11118341 can match False date supply deficit >= 1
+pre-filter target-cut 12 66 observed 0.09711834 free 0.04597946 can match True no reuse 0.05660350 can match True date supply deficit >= 1
+pre-filter both-cut 12 33 observed 0.09711834 free 0.04597946 can match True no reuse 0.11473355 can match False date supply deficit >= 1

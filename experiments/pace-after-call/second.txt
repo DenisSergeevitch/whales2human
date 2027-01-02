@@ -1,0 +1,7 @@
+listeners when the calls begin: 370 here, 370 in listeners.csv, 370 the same
+places without a call: 357 listeners; mean change -0.185 in 100 (ln) at 170 calls, chance 0.6903
+after the calls: 370 listeners; mean change -0.621 in 100 (ln) at 168 calls, chance 0.9435
+the first less the second: -0.436, chance 0.7518
+clicks behind over before, mean ln: -0.015 at the calls, +0.072 without a call, +0.009 there with 0.5 dB less
+places with as many clicks missing: mean change -0.278 at 165 calls, chance 0.7710; the calls less these: -0.342, chance 0.6978
+rows: 1084 here, 1084 in rows.csv, 1084 the same (steps, and the change to within .0001)

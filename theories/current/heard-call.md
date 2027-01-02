@@ -66,6 +66,8 @@ The last column is **not a limit on real responses**. We added turns on top of w
 - **It is not special to the call.** With the clock moved, the same test gives *p* ≤ .05 at 9 of 20 other times between −20 and +20 s, some of them entirely before the call. Calls are simply more variable than their comparisons.
 - **The leading measure hardly looks after the call.** It was *less* rotation at 2 to 4 s, scoring 38.4%. But it subtracts two earlier changes, and three of its four terms come from before the call.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* with either [repair of the wrong compasses](../../experiments/compass-audit/README.md#same-verdict-but-a-number-to-know) the change from before to after the call has *p* = .055, not .038. This page had already withdrawn that claim. The planned test stays inconclusive: movement after the call is still unusual (*p* = .0044, before .0041), but not clearly more so than before the call.
+
 | Rotation, 131 calls | Score (chance 50%) | *p*, whole dates |
 | --- | ---: | ---: |
 | The published change | 38.4% | .005 |
@@ -100,6 +102,8 @@ The first two were restless before the call, though the first is set mostly agai
 - **Silence is not documented.** It means no *marked* coda. Only **22 of the 603** comparison moments, and 13 of 345 with 8 s of silence, fall between the first and last marked coda of any excerpt (`REC`) on their tag. These excerpts are short, 27 s in the middle case, so few quiet moments could. For the rest the table does not show that anyone checked the audio. @vezmenov raised this. Unmarked codas at comparison moments would hide a response, and unmarked codas before a call could explain the movement before it.
 - **Two flaws in our plan.** It treated calls as independent. The planted responses were independent too, so none of our sensitivity figures shows what real bunching does. And net swing and roll are amounts, not changes, so a restless period raises them as much as a response does. The before-call score and the gains above handle this. A new test should score the change directly and count dates, not calls.
 - **Scope.** Isolated calls only, eight seconds only, movement only. Replies in sound and slower responses are not tested. Animals off Dominica, 2014 to 2016.
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) it is 1 of 603, and none of 345. The other 21 and 13 lay in the silences between two conversations of `sw061b00`. So this limit is stronger than written here. The result does not change.
 
 A [second program](../../experiments/heard_call_check.py), written by another agent from the plan without seeing the first, found the same 131 calls and 603 comparisons and the same verdict (61.7% and *p* = .0046 after, 65.3% and .0001 before). @vezmenov rebuilt the sets a third time from the raw files and got the same counts, swing scores and rounded examples.
 

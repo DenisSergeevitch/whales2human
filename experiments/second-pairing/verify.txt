@@ -1,0 +1,10 @@
+analytic cases and 50 complex comparisons passed
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+pairs clip=2 eligible=25 overlap=1 retained=22 blocks 5
+outside role started first 19
+isolated clip=3 eligible=101 retained=98 blocks 5
+eligible references 59 89 reference blocks 4 4
+integer center reconstruction and direct Fourier sums agree for 284 pulses
+no shared peak signatures inside held-out and reference cuts
+second eigensolver confirms 44 assignment costs and 264 gain and lag checks within 1e-7
+classification both=1 listed=11 neither=8 reversed=2

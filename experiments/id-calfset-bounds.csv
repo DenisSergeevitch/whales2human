@@ -1,0 +1,13 @@
+group,sizes,metric,low,high
+all,2749,issued,0,146
+all,2749,rhythm_adult_error,0,146
+all,2749,majority_adult_error,0,146
+all,2749,paired_difference,-146,146
+F,291,issued,0,123
+F,291,rhythm_adult_error,0,101
+F,291,majority_adult_error,0,112
+F,291,paired_difference,-13,2
+F_counts,234|57,issued,17,123
+F_counts,234|57,rhythm_adult_error,0,101
+F_counts,234|57,majority_adult_error,6,112
+F_counts,234|57,paired_difference,-13,2

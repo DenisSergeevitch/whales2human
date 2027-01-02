@@ -1,0 +1,20 @@
+VAC2018-510: 165 moves, 112 trains, 67 nights, degrees left 0.59, middle of the wrong dates 0.59
+VAC2019-510: 138 moves, 119 trains, 59 nights, degrees left 0.93, middle of the wrong dates 0.95
+GAP, % per degree
+  step 2         -4.72 [-5.53, -3.90]
+  step 3         -4.79 [-5.62, -3.96]
+  VAC2018-510    -4.11 [-4.99, -3.23]
+  VAC2019-510    -5.33 [-6.65, -4.02]
+  6, 12, 24 h earlier  -2.74  -2.86  -2.87
+  pairs          -4.40, 372 pairs
+PACE, % per degree
+  step 2         -9.75 [-11.66, -7.84]
+  step 3         -9.08 [-11.13, -7.03]
+  VAC2018-510    -8.83 [-12.12, -5.54]
+  VAC2019-510    -10.29 [-12.55, -8.02]
+  6, 12, 24 h earlier  -7.56  -7.46  -7.58
+  pairs          -10.61, 372 pairs
+VERDICT, gap     it follows, closer together when warmer
+  wrong dates    0.0000% as low, 100.0000% as high, of 22770
+  -3.0 to -5.5%  touches step 2
+  second test    0.0000% as low, also among callers of one place (only for a yes)

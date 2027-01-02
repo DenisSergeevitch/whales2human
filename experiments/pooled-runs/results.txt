@@ -1,0 +1,55 @@
+python3 -IB check.py
+example p q b theta 1/4 5/6 3/4 1/3
+d -7/64 true shares 3/13 15/26 5/26 true rate 15/26
+  1/6 25/96 55/96
+  1/4 21/32 3/32
+  1/4 23/32 1/32
+ lambda mu BAB BBB -1/12 -1/16 13/32 25/36
+ H3, H8 -5/2496 -6791294365/1695975211008
+d -1/64 true shares 3/13 15/26 5/26 true rate 15/26
+  1/6 55/96 25/96
+  1/4 19/32 5/32
+  1/4 17/32 7/32
+ lambda mu BAB BBB -1/12 1/16 19/32 23/36
+ H3, H8 5/2496 7539383035/1695975211008
+sharp endpoints n 3 mu -1/12 1/6 H -0.0026709402 0.0053418803
+sharp endpoints n 8 mu -1/12 1/6 H -0.0052519168 0.0130405166
+sharp endpoints n 100 mu -1/12 1/6 H -0.0067014460 0.0173746017
+perturbation 1/10000 H3..H8 still opposite, H100 0.00047305 0.01137872
+ H200 0.00619304 0.01720605
+perturbation -1/10000 H3..H8 still opposite, H100 -0.01072039 0.00022018
+ H200 -0.01653771 -0.00548941
+binary words 237150
+cases 465
+equal outside shares 189
+invalid entry probabilities 210
+no BB changes 27
+repeated roots 46
+true paths at n=3 to 8 4570020
+verified excesses 2790
+zero transitions 300
+all word, audit and path comparisons exact
+
+python3 -IB sample.py
+BAB high means positive excess
+n 400 declare low <= 179 high >= 221
+success at the two alternatives 0.95775000 0.95775000
+BBB high means negative excess
+n 4000 declare low <= 2607 high >= 2726
+success at the two alternatives 0.95663893 0.96324252
+BBB 23/36 versus 25/36 best equal-prior error at n 400 0.11901312
+BBB 23/36 versus 2/3 best equal-prior error at n 2800 0.06129880
+mean triples screened with independent starts
+BAB 400 2496 BBB 4000 83200/9
+
+python3 -IB returns.py
+common both ways 180
+complex pair 28
+forward only 450
+lag checks 2 to 8 8022
+repeated pair 24
+reverse only 388
+unequal both ways 128
+departure 1/4096 lag-three difference 2.526101612e-05 H3 -0.0019059513 0.0020736303
+departure 1/40960 lag-three difference 2.541428521e-06 H3 -0.0019934797 0.0020102476
+departure 1/409600 lag-three difference 2.542961211e-07 H3 -0.0020022326 0.0020039094

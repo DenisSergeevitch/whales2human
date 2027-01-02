@@ -1,0 +1,16 @@
+planned_pairs 586
+planned_days 37
+equal_day_mean 5.883821
+day_p025 -154.001545
+day_p975 182.307324
+seed 20261228
+draws 20000
+mean_p025 -21.923594
+mean_p975 37.901553
+without_comparison_screens_pairs 595
+without_comparison_screens_days 37
+without_comparison_screens_recorders 4
+without_comparison_screens_primary 3.789792
+without_comparison_screens_shift_p 0.4320
+without_comparison_screens_drop_no_comparison 262
+planned_score_unchanged yes

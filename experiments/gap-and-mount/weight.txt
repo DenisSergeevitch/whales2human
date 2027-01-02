@@ -1,0 +1,9 @@
+contrast min_cases n dates groups equal_groups equal_cases
+R/O 1 196 11 9 0.45599 0.52367
+R/O 5 195 10 8 0.51299 0.52635
+same_dates 1 159 7 7 0.52669 0.53594
+same_dates 5 159 7 7 0.52669 0.53594
+shared_O 1 38 7 7 0.60790 0.57334
+shared_O 5 31 3 3 0.53206 0.54869
+shared_L 1 38 7 7 0.60805 0.56579
+shared_L 5 31 3 3 0.54379 0.54839

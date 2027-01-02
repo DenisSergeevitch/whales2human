@@ -1,0 +1,33 @@
+Local pure groups and allocations verified 1142 366210
+Local mixed allocations verified 318100
+Deletion checks 16306 including splits 728
+Original blocks 221
+fixed exact 211 0.582340480 -0.422787725 joins 0 paid 0 blocks taking additions 38
+full exact 195 0.150340197 -0.856965274 joins 20 paid 21 blocks taking additions 38
+guaranteed at 28 bad rows 92
+full relaxed 178 0.648396945 -0.410426584 joins 42 paid 46 blocks taking additions 41
+single exact 208 0.869369138 -0.132524802 joins 1 paid 1 blocks taking additions 38
+single relaxed 208 0.263308532 -0.738585408 joins 1 paid 1 blocks taking additions 38
+cheap exact 190 0.684217840 -0.342520128 joins 26 paid 26 blocks taking additions 37
+cheap relaxed 168 0.777405785 -0.261055753 joins 53 paid 53 blocks taking additions 37
+cap exact 195 0.150795882 -0.856509589 joins 19 paid 19 blocks taking additions 39
+cap relaxed 179 0.752976780 -0.305224278 joins 40 paid 40 blocks taking additions 42
+Blocks 221 row budget 28 initial omission budget 135
+First by flips 117 protected including deletions 116
+  omissions 116 attained score 0.9628155615 restoration bound 0.9628155615 d 0 d>0 bound 1.8248845271 edits misses joins paid changed-groups 28 116 20 21 31
+  omissions 117 attained score -0.1196368698 restoration bound -0.1196368698 d 0 d>0 bound 0.7424320958 edits misses joins paid changed-groups 28 117 20 21 31
+Original blocks 150
+fixed exact 120 0.488443259 -0.511556741 joins 0 paid 0 blocks taking additions 27
+full exact 115 0.960040472 -0.039959528 joins 6 paid 6 blocks taking additions 28
+guaranteed at 16 bad rows 55
+full relaxed 113 0.256339597 -0.743660403 joins 13 paid 13 blocks taking additions 29
+single exact 119 0.288443259 -0.711556741 joins 1 paid 1 blocks taking additions 27
+single relaxed 119 0.288443259 -0.711556741 joins 1 paid 1 blocks taking additions 27
+cheap exact 115 0.960040472 -0.039959528 joins 6 paid 6 blocks taking additions 28
+cheap relaxed 113 0.256339597 -0.743660403 joins 13 paid 13 blocks taking additions 29
+cap exact 115 0.960040472 -0.039959528 joins 6 paid 6 blocks taking additions 28
+cap relaxed 113 0.256339597 -0.743660403 joins 13 paid 13 blocks taking additions 29
+Blocks 150 row budget 16 initial omission budget 77
+First by flips 73 protected including deletions 72
+  omissions 72 attained score 0.8102154016 restoration bound 0.8102154016 d 0 d>0 bound 1.3657709572 edits misses joins paid changed-groups 16 72 6 6 25
+  omissions 73 attained score -0.2486081278 restoration bound -0.2486081278 d 0 d>0 bound 0.3069474277 edits misses joins paid changed-groups 16 73 6 6 25

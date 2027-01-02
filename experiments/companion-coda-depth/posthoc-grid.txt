@@ -1,0 +1,22 @@
+listener-clock grid, gap-pass cues
+  grid 2014-04-29 sw14_119a->sw14_119b: ok moments 1956
+  grid 2014-04-29 sw14_119b->sw14_119a: ok moments 1958
+  grid 2015-03-19 sw15_078a->sw15_078c: ok moments 698
+  grid 2015-03-19 sw15_078c->sw15_078a: ok moments 694
+  grid 2015-03-31 sw15_090a->sw15_090b: ok moments 1521
+    cue sw15_090a->sw15_090b tC=2343.4 gap=520.6 dL=887.6 n_match=0
+  grid 2015-03-31 sw15_090b->sw15_090a: ok moments 1520
+  grid 2015-04-01 sw15_091a->sw15_091b: ok moments 1483
+  grid 2015-04-01 sw15_091b->sw15_091a: ok moments 1484
+    cue sw15_091b->sw15_091a tC=28086.1 gap=312.5 dL=383.8 n_match=0
+    cue sw15_091b->sw15_091a tC=28091.1 gap=312.4 dL=389.2 n_match=0
+    cue sw15_091b->sw15_091a tC=28096.9 gap=312.3 dL=395.0 n_match=0
+    cue sw15_091b->sw15_091a tC=28103.1 gap=312.4 dL=400.7 n_match=0
+    cue sw15_091b->sw15_091a tC=28108.2 gap=311.9 dL=405.2 n_match=0
+    cue sw15_091b->sw15_091a tC=28112.8 gap=310.9 dL=409.0 n_match=0
+    cue sw15_091b->sw15_091a tC=28118.4 gap=309.0 dL=413.4 n_match=0
+    cue sw15_091b->sw15_091a tC=28123.4 gap=307.3 dL=417.3 n_match=0
+    cue sw15_091b->sw15_091a tC=28131.2 gap=304.4 dL=423.1 n_match=0
+    cue sw15_091b->sw15_091a tC=28135.3 gap=302.3 dL=426.3 n_match=0
+    cue sw15_091b->sw15_091a tC=28139.5 gap=300.2 dL=429.6 n_match=0
+gap-pass total 12 with >=8 listener-grid controls 0

@@ -9,7 +9,8 @@ from none: HR 1.49 (0.89–2.50) per tag and 1.38 (0.82–2.30) per voice. This 
 question, not a discovery. *Added 23 December 2026:* by [a stricter rule](one-whale-ranges.md)
 the per-voice range is 0.97–3.83 and includes 1. One day makes it that wide: 2 March 2015 gives
 1.52 and the other days 2.65 (1.81–3.88). Whether joining weakens when other whales are already
-calling is [not shown](joining-when-busy.md), for lack of data. (Earlier versions of this status
+calling is [not shown](joining-when-busy.md), for lack of data. *Added 24 December 2026:* with each
+caller number read [inside one conversation](number-two.md) the per-voice ratio is 2.01 (1.15–3.51). (Earlier versions of this status
 line: "supported on reused recordings (exploratory)", then the same status without the per-voice
 numbers.)
 
@@ -24,6 +25,8 @@ but that baseline does not control a voice's own rhythm (see the
 this sentence, from the pooled-by-tag baseline: "Other voices … start a coda in the first
 second after a tag wearer's coda onset about twice as often as their own calling rhythm
 predicts.")
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the ratio without those 827 codas is 1.49 (1.004 to 2.20) per voice and 1.57 (1.03 to 2.41) per tag, just above none. With Student's t, as in [#1935](one-whale-ranges.md), both ranges still include 1 (0.96 to 2.29 and 0.98 to 2.51). As many cuts at other codas of that day lift the range per tag above 1 in none of 20 copies, and the range per voice in 3. With the doubled clicks put right as well, both include 1 again (0.99 to 2.23 and 0.99 to 2.47). The status stays the same.
 
 Earlier work found that other voices start inside
 an ongoing coda more often than rotated trains predict
@@ -453,6 +456,9 @@ same per-voice counts.
   [T-124](reply-gap.md#addendum--near-coincident-codas-no-copied-sequences-the-overlap-excess-is-fragile)
   found no complete copies, which weighs against whole-coda echoes but not partial or
   mislabelled copies.
+  *Later (2026-12-24):* [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) finds two directions in 24 of 28 overlapping
+  pairs whose second voice has the wearer's interval, on two stereo hours of 2 March 2015. There the
+  IPI check removes mostly real other whales. This was chosen after its score.
 - **Annotation and assignment.** Other voices are annotated local roles, not identified
   whales. Annotators might mark faint other-voice codas more readily when they overlap a
   wearer coda, or the wearer's loud clicks might hide them. Either would bias the cue
@@ -482,3 +488,6 @@ localized pairs). Those should show no excess if joining is a reaction. Also tes
 the joiner's coda matches the type of the coda it joined, as
 [Schulz et al. (2008)](../../SOURCES.md#s81o-coda-overlap-study) reported for overlapping
 codas.
+
+The one-cue-per-event follow-up is documented in the exploratory
+[opportunity-cap audit](join-cycle-opportunity-cap.md) ([#2057](https://github.com/DenisSergeevitch/whales2human/pull/2057)); it leaves the next test above unchanged.

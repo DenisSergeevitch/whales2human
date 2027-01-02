@@ -1,0 +1,17 @@
+Synthetic fixed hunter, near window [-120,0) s, same earlier bearings and IDs
+160 direct marks, 120 earlier, echo delay 0.371 s
+Variants 1 and 2 differ only in later bearings (max 1 degree). Speeds in m/s.
+
+160 accepted pairs, bracketing times -0.5 and +0.5 s
+Last earlier paired echo at -0.129 s
+Changed earlier estimates 2, first at -1.5 s, max difference 0.180369 degrees
+Filter input   along 1/2       across 1/2
+Full           0.000/0.000     1.020/1.018
+Earlier only   0.000/0.000     1.010/1.010
+
+140 accepted pairs, bracketing times -10.5 and +10.5 s
+Last earlier paired echo at -10.129 s
+Changed earlier estimates 10, first at -9.5 s, max difference 0.476190 degrees
+Filter input   along 1/2       across 1/2
+Full           0.000/0.000     1.024/1.002
+Earlier only   0.000/0.000     0.980/0.980

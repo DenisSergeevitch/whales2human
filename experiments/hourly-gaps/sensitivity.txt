@@ -1,0 +1,18 @@
+period +/- 0.18 offset +/- 5 center width 23.4751 cells 36
+cycle:full_span_s -4:36.9151 -3:36.5551 -2:36.1951 -1:35.8351 1:35.8351 2:36.1951 3:36.5551
+  drop 0 groups tested 1 cells excluded 36 unresolved singles 0 witness False
+  drop 1 groups tested 1 cells excluded 36 unresolved singles 0 witness False
+False marks per interruption: lower, upper 19 19
+example threshold c_rel -9.91865 P 3599.825 table_shift -4.591 target_also True jitter -4=0 -3=-0.609 -2=0 -1=-0.512 0=0 1=0 2=0 3=0
+period +/- 0.18 offset +/- 30 center width 73.4751 cells 36
+cycle:full_span_s -4:86.9151 -3:86.5551 -2:86.1951 -1:85.8351 1:85.8351 2:86.1951 3:86.5551
+  drop 0 groups tested 1 cells excluded 36 unresolved singles 0 witness False
+  drop 1 groups tested 1 cells excluded 36 unresolved singles 0 witness False
+period +/- 60 offset +/- 5 center width 23.4751 cells 12000
+cycle:full_span_s -4:515.4751 -3:395.4751 -2:275.4751 -1:155.4751 1:155.4751 2:275.4751 3:395.4751
+  drop 0 groups tested 73 cells excluded 12000 unresolved singles 0 witness False
+  drop 1 groups tested 101 cells excluded 12000 unresolved singles 0 witness False
+period +/- 60 offset +/- 30 center width 73.4751 cells 12000
+cycle:full_span_s -4:565.4751 -3:445.4751 -2:325.4751 -1:205.4751 1:205.4751 2:325.4751 3:445.4751
+  drop 0 groups tested 77 cells excluded 12000 unresolved singles 0 witness False
+  drop 1 groups tested 127 cells excluded 12000 unresolved singles 0 witness False

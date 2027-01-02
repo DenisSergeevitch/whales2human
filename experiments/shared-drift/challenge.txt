@@ -1,0 +1,45 @@
+ideal simultaneous and 57 min, 1.5 h, 63%: 0.630000 0.334416
+A 1.5 0.63 exponential
+raw common same theory 0.58524 measured 0.57965 MCSE 0.00398
+raw common beside theory 0.41208 measured 0.40702 MCSE 0.00375
+dist -0.03955 cos 0.19143 own 0.35375 dist_yes 0.89900 cos_yes 0.71300 yes 0.69150 both_as 0.14100 tail2 0.66150 tail3 0.76700
+A 1.5 0.63 smooth
+raw common same theory 0.62505 measured 0.61791 MCSE 0.00440
+raw common beside theory 0.51109 measured 0.50422 MCSE 0.00404
+dist -0.02770 cos 0.09251 own 0.46233 dist_yes 0.76200 cos_yes 0.28900 yes 0.28400 both_as 0.01200 tail2 0.11400 tail3 0.17150
+A 1.5 0.75 exponential
+raw common same theory 0.69671 measured 0.69006 MCSE 0.00474
+raw common beside theory 0.49057 measured 0.48455 MCSE 0.00446
+dist -0.05045 cos 0.27014 own 0.42953 dist_yes 0.98950 cos_yes 0.93250 yes 0.92950 both_as 0.39050 tail2 0.98300 tail3 0.99150
+omit 4405843 cases 154 observed -0.03793 0.21536 joint yes 0.8955
+A 1.5 0.75 smooth
+raw common same theory 0.74410 measured 0.73560 MCSE 0.00524
+raw common beside theory 0.60844 measured 0.60026 MCSE 0.00481
+dist -0.03563 cos 0.14785 own 0.56222 dist_yes 0.94050 cos_yes 0.54700 yes 0.54500 both_as 0.04600 tail2 0.37400 tail3 0.12200
+A 1.5 0.75 rank
+dist -0.05244 cos 0.24583 own 0.39718 dist_yes 0.97750 cos_yes 0.88150 yes 0.87800 both_as 0.34750 tail2 0.74250 tail3 0.88000
+Reference score checks passed for 8 simulations per setting.
+B 1.5 0.63 exponential
+raw common same theory 0.56153 measured 0.56616 MCSE 0.00311
+raw common beside theory 0.33129 measured 0.33659 MCSE 0.00277
+same 0.42650 near 0.13741 diff 0.28909 own 0.09365 yes 0.57550 diff_as 0.51800 tail2 0.01200 tail3 0.00450
+B 1.5 0.63 smooth
+raw common same theory 0.61584 measured 0.62094 MCSE 0.00339
+raw common beside theory 0.40538 measured 0.41064 MCSE 0.00292
+same 0.47825 near 0.22556 diff 0.25269 own 0.18986 yes 0.56450 diff_as 0.39000 tail2 0.20500 tail3 0.09400
+B 4.0 0.9 exponential
+raw common same theory 0.86112 measured 0.87082 MCSE 0.00621
+raw common beside theory 0.70087 measured 0.71055 MCSE 0.00602
+same 0.64793 near 0.30039 diff 0.34753 own 0.31598 yes 0.87750 diff_as 0.74200 tail2 0.81000 tail3 0.88450
+omit same 0.57514 pm10_228 to 0.69759 sw15_078
+omit adjacent 0.27620 pm10_228 to 0.44491 sw03_253
+omit difference 0.18094 sw03_253 to 0.32009 sw15_078
+omit p 0.00195 sw21_215 to 0.02539 pm10_222
+omit yes 0.81450 pm10_228 to 0.87250 sw14_114
+B 4.0 0.9 smooth
+raw common same theory 0.89708 measured 0.90896 MCSE 0.00713
+raw common beside theory 0.83373 measured 0.84481 MCSE 0.00692
+same 0.61395 near 0.50492 diff 0.10904 own 0.51813 yes 0.31450 diff_as 0.01650 tail2 0.06050 tail3 0.04100
+B 4.0 0.9 rank
+same 0.55053 near 0.24554 diff 0.30499 own 0.23600 yes 0.69200 diff_as 0.57450 tail2 0.47800 tail3 0.37150
+Reference score checks passed for 8 simulations per setting.

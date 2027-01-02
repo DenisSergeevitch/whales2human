@@ -1,0 +1,22 @@
+2019-11-05T18:46:27Z A B, matches, lag ms, raw hits and elevations A/B, shifted hits, possible peaks n and lag ms
+0 10 74 542.5035 72 [13.08, 10.3] 1 [(74, 542.5035), (15, -21.129), (15, 1107.315), (12, -1915.102)]
+1 2 23 21.996 18 [-0.97, 71.9] 0 [(23, 21.996)]
+direct compatible 0 None
+bin contrast_ms min_baseline_m nearest_A_pair_ms
+0 528.335 388.751 126.999
+1 522.828 384.621 7.996
+2 517.441 380.581 32.379
+3 503.944 370.458 62.934
+4 504.592 370.944 64.003
+over 5 of 5 median ms 517.441
+2019-11-05T18:47:27Z A B, matches, lag ms, raw hits and elevations A/B, shifted hits, possible peaks n and lag ms
+0 10 55 544.114 52 [11.15, 7.99] 0 [(55, 544.114), (13, 46.143), (13, 984.131)]
+1 2 22 74.6235 22 [-1.76, 69.33] 0 [(22, 74.6235)]
+direct compatible 0 None
+bin contrast_ms min_baseline_m nearest_A_pair_ms
+0 480.2165 352.662 55.313
+1 473.3425 347.507 83.115
+2 457.924 335.943 185.882
+3 453.506 332.63 155.121
+5 459.7165 337.287 136.81
+over 5 of 5 median ms 459.7165

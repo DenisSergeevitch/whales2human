@@ -1,0 +1,3 @@
+degrees, n, correct, wrong, held, substitutes, failed omissions 2.5 178 94 3 81 12 ['20191102', '20191105', '20191106']
+degrees, n, correct, wrong, held, substitutes, failed omissions 5 178 100 3 75 12 ['20191102']
+degrees, n, correct, wrong, held, substitutes, failed omissions 7.5 178 103 3 72 12 []

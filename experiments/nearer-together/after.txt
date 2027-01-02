@@ -1,0 +1,22 @@
+A without the mean speed away: -0.27 (-0.98 to 0.48) of the tide
+  by the second model of the tide: 0.02 (-0.65 to 0.76)
+  the speed across, as known: 0.37 (0.22 to 0.50)
+  tide of -3.1 hours: -1.32 (-1.89 to -0.74)
+  tide of -1.0 hours: -0.94 (-1.69 to -0.25)
+  tide of +1.0 hours: 0.36 (-0.31 to 1.12)
+  tide of +3.1 hours: 1.34 (0.73 to 1.96)
+  tide of +6.2 hours: 0.31 (-0.43 to 1.04)
+B, square of the common speed, m2/s2
+  as planned: +0.447 (+0.187 to +0.690), widened +0.132 to +0.741, p 0.0065, without the heaviest run +0.386, p 0.0121, 382 pairs
+  without the mean speed away of each recorder: +0.225 (-0.015 to +0.422), widened -0.065 to +0.462, p 0.0466, without the heaviest run +0.170, p 0.0886, 382 pairs
+  the same, pairs 20 degrees apart or more: +0.209 (-0.045 to +0.403), widened -0.099 to +0.444, p 0.0705, without the heaviest run +0.137, p 0.1382, 311 pairs
+  the same, pairs 30 degrees apart or more: +0.144 (-0.164 to +0.344), widened -0.235 to +0.390, p 0.1837, without the heaviest run +0.043, p 0.3818, 241 pairs
+  the same, only distances called sure: +0.168 (-0.348 to +0.541), widened -0.535 to +0.676, p 0.2494, without the heaviest run +0.037, p 0.4463, 81 pairs
+  the same, 85 km inside: +0.080 (-0.349 to +0.764), widened -0.444 to +0.914, p 0.4099, without the heaviest run +0.395, p 0.0303, 95 pairs
+  the same, Jordan Basin: +0.272 (+0.058 to +0.449), widened -0.034 to +0.524, p 0.0249, without the heaviest run +0.215, p 0.0506, 287 pairs
+  only r r, as planned: +1.398, p 0.0055
+  only r r, without the mean: +0.368, p 0.1373
+  whales of other days in the place of both, as planned: +0.036, 97.5% of draws below +0.321, as high as the real pairs in 0.3%
+  whales of other days in the place of both, without the mean: +0.016, 97.5% of draws below +0.283, as high as the real pairs in 5.7%
+C without the mean speed away: common speed 0.53 m/s; water, mean: as strong in 2.2%, without the heaviest run 4.1%; water, top: as strong in 7.2%, without the heaviest run 10.1%
+D without the mean speed away: 0.57 (0.02 to 1.19) of the measured tide, from r alone 1.15 (-0.69 to 2.49), from t alone 0.48 (-0.05 to 1.10)

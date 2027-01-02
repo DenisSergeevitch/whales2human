@@ -1,0 +1,17 @@
+common 443 votes 11 edges 434
+distinct 7
+shift change ms 0.150000000 0.150000000 lower m 2.844682297
+shift focal marks 70 upper m 2.907666594 evaluated m 2.905815812
+block0 change ms 0.043502464 0.043956610 lower m 3.003546304
+block1 change ms 0.016152603 0.016401574 lower m 3.044592384
+block2 change ms 0.042493000 0.042741971 lower m 3.005213490
+block3 same clock as block1
+block4 change ms -0.078813471 -0.078158210 lower m 3.186283540
+block5 same clock as block4
+block6 change ms 0.119870981 0.120334505 lower m 2.889368148
+block6 focal marks 70 upper m 2.950267709 evaluated m 2.948393781
+block7 change ms -0.104280310 -0.103636547 lower m 3.224364798
+block8 same clock as block7
+block9 change ms 0.121763780 0.122236681 lower m 2.886531190
+block9 focal marks 70 upper m 2.947563387 evaluated m 2.945690955
+block10 same clock as block9

@@ -1,0 +1,7 @@
+beginnings clean 104 faint 89
+excess cases clean 62 faint 29
+paired days 6
+no beginner 114
+primary contrast 0.153141
+bootstrap 0.027481 0.320934
+VERDICT inconclusive

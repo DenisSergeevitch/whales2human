@@ -1,0 +1,31 @@
+L, timestamp error in ms, uniform upper in m, guaranteed exclusion
+31 0.0 17.1401274 True
+31 0.25 - False
+31 0.5 - False
+31 1.0 - False
+31 5.0 - False
+50 0.0 15.7242726 True
+50 0.25 29.0915780 True
+50 0.5 45.3974774 False
+50 1.0 115.2445320 False
+50 5.0 - False
+100 0.0 15.1716521 True
+100 0.25 22.2913896 True
+100 0.5 29.6301552 True
+primary exact squared bound 1265749298000/1441716411 vs 900
+100 1.0 45.2834113 False
+100 5.0 - False
+200 0.0 15.0423663 True
+200 0.25 20.7895828 True
+200 0.5 26.6001852 True
+200 1.0 38.4455742 False
+200 5.0 156.0299068 False
+500 0.0 15.0067546 True
+500 0.25 20.1484960 True
+500 0.5 25.3103684 True
+500 1.0 35.6978633 False
+500 5.0 122.7458002 False
+0.5 ms at L=100. position error in m, upper in m, guaranteed exclusion
+0.25 35.0480403 False
+1.0 52.5448005 False
+5.0 394.1628312 False

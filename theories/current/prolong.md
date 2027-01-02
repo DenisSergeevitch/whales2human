@@ -13,9 +13,20 @@ expected outcome even with no effect at all (see [Power](#power-post-hoc)). This
 reanalysis of [#42](https://github.com/DenisSergeevitch/whales2human/pull/42)'s recordings
 with a different method, not an independent check.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click
+listed once](../../experiments/s19a-rows/README.md) the odds ratio is 0.94 (0.72–1.23) and
+the verdict stays. With the joined codas cut apart too it is 1.03 (0.76–1.40), which
+excludes the frozen bound of 0.75, and the program says "refuted". So the word hangs on
+where two codas in one row are parted. The split into early and late entries loses its
+contrast with the cut, too: 1.24 (0.81–1.91) and 0.61 (0.31–1.20) instead of 1.39
+(1.06–1.82) and 0.43 (0.25–0.73).
+
 Owner @Takexito · [#532](https://github.com/DenisSergeevitch/whales2human/pull/532) ·
 [frozen plan](../../experiments/prolong-plan.md) · [scorer](../../experiments/prolong.py) ·
 [independent checker](../../experiments/prolong_check.py)
+
+**Later, 2026-12-24.** [T-2506](../failed/called-over.md) ([#2506](https://github.com/DenisSergeevitch/whales2human/pull/2506)) asked this again on partly the same tags, with codas matched on their whole rhythm and all callers. Of 485 codas in which the whale clicked on after the entry, 6 ran on (9.2 expected) and 4 stopped early (6.8 expected). That narrows the question for such codas. A stop at once and a change of rhythm stay untested, and nothing on this page changes.
 
 ## What was asked
 
@@ -157,6 +168,8 @@ pulse-interval rule (coda IPI = median nonzero `IPI1`–`IPI40`; wearer signatur
 over ≥ 10 wearer rows on the tag; same voice if within 2δ, δ = 0.05 ms here),
 **115 of 259** scorable first entries (44%) have the wearer's own pulse interval. They may be
 echoes, double annotations or a whale of similar size. Timing does not tell which.
+
+**Later, 2026-12-24.** [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) looked at the direction of the sound in two stereo hours of 2 March 2015, after its own planned test was undecided. Of 28 overlapping pairs in which the other voice has the wearer's interval, 24 come from two directions. There most of them are another whale. The 115 entries were not checked one by one.
 
 **Early and late entries fitted separately** (post hoc split at 0.5 s after c_1; cue
 replaced by two indicators; same model, jackknife and rotations):

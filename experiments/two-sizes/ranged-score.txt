@@ -1,0 +1,33 @@
+depth, different size, 1 to 45 min: +0.40 (+0.28 to +0.51), days turned as high 0.0000, 1994 pairs, 754 later whales, 50 days worth 20.7
+  without 20191031: +0.43 (+0.30 to +0.54), days turned as high 0.0000, 1669 pairs, 671 later whales, 49 days worth 21.9
+  PASSES
+  whole runs of dates turned as high: 0.0000, without the heaviest run 0.0000. 37 runs worth 9.1
+without a vote
+  different size, 1 to 12 min: +0.56 (+0.41 to +0.68), days turned as high 0.0000, 300 pairs, 235 later whales, 34 days worth 15.3
+  different size, 12 to 25 min: +0.38 (+0.24 to +0.50), days turned as high 0.0000, 732 pairs, 446 later whales, 45 days worth 16.6
+  different size, 25 to 45 min: +0.29 (+0.19 to +0.38), days turned as high 0.0000, 962 pairs, 544 later whales, 43 days worth 18.9
+  different size, 45 to 90 min: +0.28 (+0.11 to +0.45), days turned as high 0.0013, 1678 pairs, 631 later whales, 40 days worth 18.2
+  one size, 1 to 45 min, so partly one whale: +0.39 (+0.27 to +0.51), days turned as high 0.0000, 1278 pairs, 649 later whales, 65 days worth 21.7
+  different size, 3 to 15 days apart: +0.00 (-0.05 to +0.06), days turned as high 0.4848, 25694 pairs, 836 later whales, 68 days worth 22.5
+  different size, 0 to 15 degrees apart: +0.52 (+0.39 to +0.63), days turned as high 0.0000, 388 pairs, 267 later whales, 38 days worth 18.3
+  different size, 15 to 60 degrees apart: +0.43 (+0.30 to +0.55), days turned as high 0.0000, 805 pairs, 463 later whales, 47 days worth 18.4
+  different size, 60 to 180 degrees apart: +0.25 (+0.13 to +0.37), days turned as high 0.0003, 801 pairs, 380 later whales, 32 days worth 15.4
+  AMAR384: +0.39 (+0.27 to +0.51), days turned as high 0.0003, 807 pairs, 321 later whales, 22 days worth 12.4
+  AMAR705: +0.40 (+0.20 to +0.59), days turned as high 0.0001, 1106 pairs, 392 later whales, 27 days worth 12.8
+  AMAR679: +0.56 (-0.32 to +0.72), days turned as high 0.2539, 50 pairs, 22 later whales, 3 days worth 2.3
+sideways, different size, 1 to 45 min: +0.32 (+0.20 to +0.45), days turned as high 0.0000, 960 pairs, 457 later whales, 41 days worth 18.8
+  without 20191031: +0.34 (+0.20 to +0.47), days turned as high 0.0001, 852 pairs, 414 later whales, 40 days worth 18.5
+  PASSES
+  whole runs of dates turned as high: 0.0000, without the heaviest run 0.0001. 30 runs worth 8.7
+without a vote
+  different size, 1 to 12 min: +0.38 (+0.16 to +0.56), days turned as high 0.0040, 175 pairs, 134 later whales, 27 days worth 12.9
+  different size, 12 to 25 min: +0.33 (+0.10 to +0.51), days turned as high 0.0112, 319 pairs, 223 later whales, 34 days worth 15.3
+  different size, 25 to 45 min: +0.35 (+0.22 to +0.48), days turned as high 0.0003, 466 pairs, 321 later whales, 35 days worth 17.5
+  different size, 45 to 90 min: +0.06 (-0.07 to +0.22), days turned as high 0.2150, 843 pairs, 393 later whales, 32 days worth 17.2
+  one size, 1 to 45 min, so partly one whale: +0.40 (+0.25 to +0.53), days turned as high 0.0001, 718 pairs, 405 later whales, 49 days worth 20.1
+  different size, 3 to 15 days apart: -0.00 (-0.07 to +0.07), days turned as high 0.5163, 13037 pairs, 544 later whales, 48 days worth 18.1
+  different size, 0 to 15 degrees apart: +0.32 (+0.15 to +0.46), days turned as high 0.0024, 175 pairs, 140 later whales, 30 days worth 15.1
+  different size, 15 to 60 degrees apart: +0.28 (+0.11 to +0.43), days turned as high 0.0064, 393 pairs, 249 later whales, 34 days worth 15.1
+  different size, 60 to 180 degrees apart: +0.32 (+0.10 to +0.59), days turned as high 0.0094, 392 pairs, 231 later whales, 28 days worth 15.7
+  AMAR384: +0.20 (+0.03 to +0.35), days turned as high 0.0308, 336 pairs, 175 later whales, 21 days worth 12.0
+  AMAR705: +0.41 (+0.20 to +0.60), days turned as high 0.0033, 598 pairs, 263 later whales, 23 days worth 11.4

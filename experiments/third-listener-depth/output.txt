@@ -1,0 +1,15 @@
+2015-03-02 sw15_061b->sw15_061a: Focal 405, double 0, mapped 107, worn 107, deep 70, gap-pass 70, scored 70
+2015-03-02 sw15_061b->sw15_061c: Focal 405, double 0, mapped 356, worn 347, deep 207, gap-pass 138, scored 138
+2015-03-19 sw15_078a->sw15_078b: Focal 70, double 0, mapped 51, worn 51, deep 4, gap-pass 4, scored 4
+2015-03-19 sw15_078c->sw15_078b: Focal 22, double 0, mapped 8, worn 8, deep 3, gap-pass 3, scored 3
+2015-03-31 sw15_090a->sw15_090c: Focal 142, double 8, mapped 84, worn 63, deep 48, gap-pass 25, scored 25
+2015-03-31 sw15_090b->sw15_090c: Focal 40, double 8, mapped 21, worn 15, deep 7, gap-pass 6, scored 6
+total Focal 1084, double 16, mapped 627, worn 591, deep 339, gap-pass 246, scored 246
+date means excess {'2015-03-02': -5.3687, '2015-03-19': 8.7044, '2015-03-31': -40.3889}
+date means towards {'2015-03-02': -2.246, '2015-03-19': 9.8404, '2015-03-31': 25.0511}
+date means placebo {'2015-03-02': 3.1227, '2015-03-19': 1.1359, '2015-03-31': 65.4401}
+primary -12.351068
+shift p 0.8500 empty_shifts 0
+VERDICT failed
+clock move -1 bound: scored 247
+clock move +1 bound: scored 252

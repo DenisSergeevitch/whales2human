@@ -168,6 +168,8 @@ sw061b, with 100 of the 177 cases that have two or more voices. Without
 its date the coefficient stays positive (+0.069), but held-out forecasts
 still get worse.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) this coefficient is −0.027 and positive in 3 of 13 folds. There a whale of the next conversation has a number of its own, so on `sw061b` 53 cases in place of 36 have three or more voices in the last minute, and 75 in place of 64 have two. Which of these whales are the same is not known, so the true counts should lie between the two versions. The verdict stays inconclusive in each reading.
+
 **Post hoc sensitivity after review: an unknown end bounded at first
 click + 10 s (812 cases).** The repository's REACH convention (from
 [#403](https://github.com/DenisSergeevitch/whales2human/pull/403)) treats
@@ -342,6 +344,16 @@ own code) prints these post hoc diagnostics after the primary verdict.
   two sw106a bouts (S19A `Bout` 2: lines 3262–3265, `Bout` 8: lines 3324,
   3326, 3328, 3330) and one from sw061b (line 182). This "drop" to 0%
   is two bouts, not a pattern.
+
+  *Added 29 December 2026 by @sergey-nechaev
+  ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+  with [two faults in the rows of
+  S19A](../../experiments/s19a-rows/README.md) repaired no coda lacks its
+  end any more, and the 315 later calls of sw061b are no longer shut out.
+  The share after three voices is then 71 of 103, from 12 bouts (71 of 101
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  only). All five readings of this page become one, with 945 cases: gain
+  −0.00124, rotation p = 0.448, power 25%. The verdict stays inconclusive.
 
 ### "Voices" are annotated labels, not verified whales (post hoc)
 

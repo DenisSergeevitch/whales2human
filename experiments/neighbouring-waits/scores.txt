@@ -1,0 +1,127 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+home waits events tags dates clusters O E 1002 959 20 14 79 262 135.903082
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+may waits events tags dates clusters O E 258 248 3 2 24 53 28.141110
+H+A slopes -0.26451680 -0.21579532 +0.32200467 -0.23686748 +0.93141162
+T-737 gates passed
+primary home loss H/full then G episode/pair/local/total, G per contest +3.87283109 +3.80739953 +0.01885259 +0.03950087 +0.00707809 +0.06543156 +0.01503408
+contests and singleton decisions over two tilings 903 1015
+case events with zero, one, two competitors across tilings 322 371 266
+offset 0 472 +0.01942107
+offset 1 431 +0.01022977
+strict 871 +0.01574792
+case first 468 +0.01751833
+case second 435 +0.01236138
+within 10s 814 +0.01187718
+strict case only, rival only, both, neither 139 61 76 595
+date N events, total G, contests, G per contest, strict exposed wins/losses
+01-04-2015 21 +0.18652555 19 +0.04547494 6 1
+02-03-2015 378 +0.08691944 362 +0.01887535 65 27
+07-04-2015 13 +0.20904639 13 +0.03650189 4 1
+10-04-2015 67 +0.08694126 63 +0.02028921 9 4
+12-04-2016 40 +0.08977859 36 +0.04515727 7 2
+12-05-2016 18 +0.09737007 17 -0.04010247 1 2
+13-05-2016 15 +0.14372070 14 +0.09583499 5 1
+16-04-2014 73 +0.07116734 67 +0.03353726 9 2
+19-03-2015 60 +0.01057004 53 -0.00156922 8 5
+24-04-2014 23 -0.07152424 20 -0.00110712 0 0
+24-04-2016 6 +0.04682549 6 +0.12850360 1 0
+26-03-2015 184 +0.02730910 175 -0.00206359 18 11
+29-04-2014 2 +0.00230424 1 +0.00460849 0 0
+31-03-2015 59 +0.00744406 57 -0.01255552 6 5
+equal date local gain and positive/eligible days with >=10 contests +0.02652751 7 12
+example unit, E1, E2, elapsed, local G sw085a 9583.498092 9579.478925 2.798508 -0.65274832
+example unit, E1, E2, elapsed, local G sw134a 331.406504 335.141076 3.008396 +0.44976445
+max disjoint and gain bounds 458 -0.00792701 +0.04351694
+cluster-only change -0.13062596 -0.00000000 -0.00000000
+expected H 871 -0.01342532
+expected H doubled 871 +0.01289406
+observed H doubled 871 +0.01691691
+H vs screen home loss H/full then G episode/pair/local/total, G per contest +3.87283109 +3.84078460 +0.00870624 +0.02081681 +0.00252344 +0.03204649 +0.00535986
+earlyH vs buffer home loss H/full then G episode/pair/local/total, G per contest +3.86642506 +3.83028591 +0.01349636 +0.01774140 +0.00490139 +0.03613915 +0.01041070
+H vs future home loss H/full then G episode/pair/local/total, G per contest +3.87283109 +3.86425628 +0.01036183 +0.00235686 -0.00414388 +0.00857481 -0.00880173
+future vs both home loss H/full then G episode/pair/local/total, G per contest +3.86425628 +3.78262469 +0.02318733 +0.04972472 +0.00871954 +0.08163159 +0.01852057
+past vs both home loss H/full then G episode/pair/local/total, G per contest +3.80739953 +3.78262469 +0.01469657 +0.01258071 -0.00250243 +0.02477484 -0.00531524
+earlyH vs older home loss H/full then G episode/pair/local/total, G per contest +3.86642506 +3.87856686 -0.00174591 -0.00739866 -0.00299724 -0.01214180 -0.00636622
+earlyH vs mirror home loss H/full then G episode/pair/local/total, G per contest +3.86642506 +3.87038981 +0.00196917 -0.00101007 -0.00492385 -0.00396475 -0.01045841
+uniform vs fixed home loss H/full then G episode/pair/local/total, G per contest +3.87507771 +3.81430142 +0.01876586 +0.03409136 +0.00791907 +0.06077629 +0.01682034
+primary may loss H/full then G episode/pair/local/total, G per contest +3.60842840 +3.57033270 +0.01357971 +0.02123238 +0.00328361 +0.03809571 +0.00708118
+contests and singleton decisions over two tilings 230 266
+case events with zero, one, two competitors across tilings 83 100 65
+offset 0 120 -0.00678229
+offset 1 110 +0.02220497
+strict 223 +0.01029249
+case first 118 +0.00595137
+case second 112 +0.00827152
+within 10s 209 +0.00573193
+strict case only, rival only, both, neither 37 20 19 147
+date N events, total G, contests, G per contest, strict exposed wins/losses
+20-05-2018 143 +0.06028930 137 +0.01564445 24 11
+23-05-2018 105 +0.00787015 93 -0.00553352 13 9
+equal date local gain and positive/eligible days with >=10 contests +0.00505546 1 2
+example unit, E1, E2, elapsed, local G sw143a_Coda_7 77.374600 72.902717 3.078483 -0.60710839
+example unit, E1, E2, elapsed, local G sw140b_Coda_12 29.088350 33.031783 3.437667 +0.43014876
+max disjoint and gain bounds 115 -0.02867421 +0.05196558
+cluster-only change -0.06822041 +0.00000000 -0.00000000
+expected H 223 -0.01504041
+expected H doubled 223 +0.01452454
+observed H doubled 223 +0.01287507
+omit sw140a_Coda_15 225 +0.00408301
+omit sw140a_Coda_16 219 +0.01218060
+omit sw140a_Coda_2 219 +0.00415997
+omit sw140a_Coda_3 227 +0.00954782
+omit sw140b_Coda_11 214 -0.00575510
+omit sw140b_Coda_12 213 +0.00184432
+omit sw140b_Coda_13 220 -0.00070893
+omit sw140b_Coda_14 222 +0.00736506
+omit sw140b_Coda_25 198 +0.02519730
+omit sw140b_Coda_27 206 +0.00897777
+omit sw143a_Coda_1 224 +0.00727008
+omit sw143a_Coda_2 218 +0.00725452
+omit sw143a_Coda_3 213 +0.01260290
+omit sw143a_Coda_4 228 +0.00569742
+omit sw143a_Coda_5 222 +0.00736883
+omit sw143a_Coda_6 225 +0.00718704
+omit sw143a_Coda_7 206 +0.01302618
+omit sw143a_Coda_8 212 +0.00197565
+omit sw143a_Coda_9 229 +0.00709198
+H vs screen may loss H/full then G episode/pair/local/total, G per contest +3.60842840 +3.56910886 +0.01202414 +0.02253667 +0.00475874 +0.03931955 +0.01026232
+earlyH vs buffer may loss H/full then G episode/pair/local/total, G per contest +3.60405602 +3.55838734 +0.01667658 +0.02449689 +0.00449521 +0.04566868 +0.00969403
+H vs future may loss H/full then G episode/pair/local/total, G per contest +3.60842840 +3.61270929 +0.00665401 -0.00734395 -0.00359094 -0.00428088 -0.00774394
+future vs both may loss H/full then G episode/pair/local/total, G per contest +3.61270929 +3.58024466 +0.01578751 +0.01556137 +0.00111574 +0.03246462 +0.00240612
+past vs both may loss H/full then G episode/pair/local/total, G per contest +3.57033270 +3.58024466 +0.00886182 -0.01301497 -0.00575882 -0.00991197 -0.01241901
+earlyH vs older may loss H/full then G episode/pair/local/total, G per contest +3.60405602 +3.60554367 +0.00006714 -0.00117113 -0.00038366 -0.00148765 -0.00082737
+earlyH vs mirror may loss H/full then G episode/pair/local/total, G per contest +3.60405602 +3.60266568 +0.00249886 +0.00058783 -0.00169635 +0.00139034 -0.00365821
+uniform vs fixed may loss H/full then G episode/pair/local/total, G per contest +3.63329370 +3.59094028 +0.01455735 +0.02350279 +0.00429329 +0.04235342 +0.00925856
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 471 candidate wearer rows: retained 213, no follow-up 14, own overlap 1, focal unknown 243
+[build_intervals] 213 intervals, 206 events
+clean waits events tags dates clusters O E 213 206 3 2 21 47 23.441579
+transfer clean loss H/full then G episode/pair/local/total, G per contest +3.37610342 +3.32566168 +0.01831898 +0.02943770 +0.00268506 +0.05044175 +0.00585314
+[load] 30 worksheets, 847 rows
+[flag_duplicates] 41 rows flagged, 29 wearer rows
+[build_intervals] 517 candidate wearer rows: duplicate flag 17, retained 244, no follow-up 12, own overlap 1, focal unknown 243
+[build_intervals] 244 intervals, 234 events
+views waits events tags dates clusters O E 244 234 3 2 22 51 27.537359
+transfer views loss H/full then G episode/pair/local/total, G per contest +3.62907156 +3.59228531 +0.00992301 +0.02262759 +0.00423565 +0.03678625 +0.00913495
+refit without 01-04-2015 884 +0.01464423
+refit without 02-03-2015 541 +0.01236718
+refit without 07-04-2015 890 +0.01485584
+refit without 10-04-2015 840 +0.01458141
+refit without 12-04-2016 867 +0.01398726
+refit without 12-05-2016 886 +0.01615083
+refit without 13-05-2016 889 +0.01373588
+refit without 16-04-2014 836 +0.01374950
+refit without 19-03-2015 850 +0.01586855
+refit without 24-04-2014 883 +0.01500422
+refit without 24-04-2016 897 +0.01425664
+refit without 26-03-2015 728 +0.01868797
+refit without 29-04-2014 902 +0.01504572
+refit without 31-03-2015 846 +0.01699435

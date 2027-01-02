@@ -1,0 +1,75 @@
+omitted May rows {'sw140b_Coda_27': 84, 'no_role': 243, 'sw143a_Coda_8': 32}
+sw106a all views 175 selected 107 files 8 {'potential_B': 50, 'no_unique_prior_pair': 3, 'same_role': 17, 'short_B': 18, 'issued': 8, 'short_A': 3, 'lag': 1}
+sw114b all views 51 selected 50 files 6 {'potential_B': 28, 'no_unique_prior_pair': 5, 'issued': 12, 'same_role': 10, 'lag': 1}
+sw119a all views 189 selected 95 files 8 {'potential_B': 59, 'disputed_B': 37, 'short_B': 2, 'issued': 3, 'lag': 1, 'no_unique_prior_pair': 2, 'late_A': 3, 'same_role': 11}
+sw061b all views 1284 selected 1284 files 23 {'potential_B': 413, 'no_unique_prior_pair': 11, 'same_role': 112, 'late_A': 54, 'short_A': 89, 'lag': 24, 'issued': 120, 'short_B': 3}
+sw078a all views 264 selected 185 files 8 {'potential_B': 71, 'no_unique_prior_pair': 3, 'same_role': 21, 'issued': 28, 'late_A': 13, 'lag': 5, 'short_A': 1}
+sw085a all views 436 selected 436 files 27 {'potential_B': 203, 'late_A': 21, 'no_unique_prior_pair': 15, 'same_role': 73, 'lag': 6, 'issued': 86, 'short_A': 2}
+sw090a all views 631 selected 334 files 23 {'potential_B': 142, 'no_unique_prior_pair': 8, 'issued': 47, 'same_role': 60, 'late_A': 14, 'disputed_B': 9, 'lag': 2, 'short_A': 1, 'short_B': 1}
+sw140b all views 259 selected 171 files 5 {'potential_B': 92, 'no_unique_prior_pair': 2, 'late_A': 12, 'issued': 30, 'same_role': 16, 'short_B': 28, 'lag': 1, 'short_A': 3}
+sw143a all views 140 selected 140 files 8 {'potential_B': 97, 'no_unique_prior_pair': 6, 'same_role': 53, 'issued': 12, 'lag': 2, 'short_A': 19, 'late_A': 1, 'short_B': 4}
+distinct file-row keys 692
+sample all n dates files blocks movable A6 B6 both 346 9 57 83 124 57 57 20
+mixed all 13 maximizing offset tuples 737280
+count all block n 346 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+null block 16=0.00109817 17=0.01390746 18=0.06216224 19=0.14368165 20=0.21090324 21=0.22820732 22=0.18699071 23=0.10628298 24=0.03799860 25=0.00788522 26=0.00084706 27=0.00003537
+count all file n 346 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+null file 16=0.00109817 17=0.01390746 18=0.06216224 19=0.14368165 20=0.21090324 21=0.22820732 22=0.18699071 23=0.10628298 24=0.03799860 25=0.00788522 26=0.00084706 27=0.00003537
+count all date n 346 J 20 range 16 27 tail 0.730933 cut 25 block_cut_size 0.098299 means 20.8037 22.5797 24.0055 27.0000 pass 0.034033 0.160008 0.423762 1.000000
+null date 16=0.01278409 17=0.05093344 18=0.07643398 19=0.12891520 20=0.16936832 21=0.18806367 22=0.15939596 23=0.11580617 24=0.06426662 25=0.02678571 26=0.00661022 27=0.00063662
+variable joint count: blocks pairs files dates 7 100 7 4
+variable blocks by date {'sw061b': 2, 'sw078a': 1, 'sw085a': 1, 'sw140b': 3} observed joints in fixed-count blocks 14
+count omit_sw106a block n 338 J 18 range 14 25 tail 0.779150 cut 22 block_cut_size 0.046766 means 18.8037 20.5797 22.0055 25.0000 pass 0.046766 0.280729 0.666013 1.000000
+count omit_sw114b block n 334 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+count omit_sw119a block n 343 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+count omit_sw061b block n 226 J 15 range 14 21 tail 0.995130 cut 20 block_cut_size 0.021284 means 17.2056 18.1344 19.0201 21.0000 pass 0.021284 0.114342 0.343500 1.000000
+count omit_sw078a block n 318 J 20 range 16 26 tail 0.750141 cut 24 block_cut_size 0.030321 means 20.6218 22.2720 23.5349 26.0000 pass 0.030321 0.200356 0.537696 1.000000
+count omit_sw085a block n 260 J 16 range 13 23 tail 0.903616 cut 21 block_cut_size 0.025755 means 17.5537 19.1797 20.4340 23.0000 pass 0.025755 0.178039 0.502065 1.000000
+count omit_sw090a block n 299 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+count omit_sw140b block n 316 J 13 range 9 15 tail 0.132464 cut 14 block_cut_size 0.020833 means 11.0299 12.1529 13.0274 15.0000 pass 0.020833 0.115458 0.332851 1.000000
+count omit_sw143a block n 334 J 18 range 14 25 tail 0.779150 cut 22 block_cut_size 0.046766 means 18.8037 20.5797 22.0055 25.0000 pass 0.046766 0.280729 0.666013 1.000000
+recorded all gain -0.00353837 wins 5 slope +0.08229298
+first all 1 J 22 gain -0.00617655 wins 7 slope +0.22926456
+draws all 1 2000 mean_J 20.7995 mean_gain -0.00641629 gain_only 0 all_three 0 wilson 0.000000 0.001917
+first all 2 J 23 gain -0.00664542 wins 7 slope +0.26034130
+draws all 2 2000 mean_J 22.5235 mean_gain -0.00753555 gain_only 0 all_three 0 wilson 0.000000 0.001917
+first all 4 J 23 gain -0.00666092 wins 7 slope +0.30443434
+draws all 4 2000 mean_J 24.0240 mean_gain -0.00846009 gain_only 0 all_three 0 wilson 0.000000 0.001917
+first all max J 27 gain -0.00778491 wins 8 slope +0.51983861
+draws all max 2000 mean_J 27.0000 mean_gain -0.01004755 gain_only 0 all_three 0 wilson 0.000000 0.001917
+sample release n dates files blocks movable A6 B6 both 342 9 56 82 124 53 57 20
+mixed release 13 maximizing offset tuples 737280
+count release block n 342 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+count release file n 342 J 20 range 16 27 tail 0.779150 cut 24 block_cut_size 0.046766 means 20.8037 22.5797 24.0055 27.0000 pass 0.046766 0.280729 0.666013 1.000000
+count release date n 342 J 20 range 16 27 tail 0.730933 cut 25 block_cut_size 0.098299 means 20.8037 22.5797 24.0055 27.0000 pass 0.034033 0.160008 0.423762 1.000000
+recorded release gain +0.00016573 wins 6 slope +0.16066780
+first release max J 27 gain +0.00862693 wins 7 slope +0.60782832
+draws release max 2000 mean_J 27.0000 mean_gain +0.00543707 gain_only 1202 all_three 1157 wilson 0.556728 0.599971
+sample six_dates n dates files blocks movable A6 B6 both 132 6 28 36 50 26 26 9
+mixed six_dates 8 maximizing offset tuples 3072
+count six_dates block n 132 J 9 range 9 15 tail 1.000000 cut 15 block_cut_size 0.005772 means 11.9556 12.7344 13.4487 15.0000 pass 0.005772 0.036299 0.135465 1.000000
+count six_dates file n 132 J 9 range 9 15 tail 1.000000 cut 15 block_cut_size 0.005772 means 11.9556 12.7344 13.4487 15.0000 pass 0.005772 0.036299 0.135465 1.000000
+count six_dates date n 132 J 9 range 9 15 tail 1.000000 cut 15 block_cut_size 0.025974 means 11.9556 12.7344 13.4487 15.0000 pass 0.025974 0.087912 0.221453 1.000000
+recorded six_dates gain -0.00015854 wins 2 slope -0.00229620
+first six_dates max J 15 gain +0.00266808 wins 4 slope +0.47803433
+draws six_dates max 2000 mean_J 15.0000 mean_gain +0.00359980 gain_only 399 all_three 399 wilson 0.182569 0.217583
+post hoc
+date_max sw106a full release -0.13529581 -0.00860689
+date_max sw114b full release +0.00034288 +0.00039739
+date_max sw119a full release +0.00254983 +0.00298166
+date_max sw061b full release +0.00539590 +0.00780225
+date_max sw078a full release +0.00259553 +0.00231857
+date_max sw085a full release +0.00105478 -0.00177310
+date_max sw090a full release +0.00520079 -0.00235270
+date_max sw140b full release +0.02661042 +0.03529529
+date_max sw143a full release +0.00111770 +0.01287117
+April 16 retained disputed -0.00860689 -0.26198473
+equal-date change April other +0.01407655 +0.00140808
+sample omit_april16 n dates files blocks movable A6 B6 both 338 8 55 81 120 51 53 18
+mixed omit_april16 12 maximizing offset tuples 184320
+count omit_april16 block n 338 J 18 range 14 25 tail 0.779150 cut 22 block_cut_size 0.046766 means 18.8037 20.5797 22.0055 25.0000 pass 0.046766 0.280729 0.666013 1.000000
+count omit_april16 file n 338 J 18 range 14 25 tail 0.779150 cut 22 block_cut_size 0.046766 means 18.8037 20.5797 22.0055 25.0000 pass 0.046766 0.280729 0.666013 1.000000
+count omit_april16 date n 338 J 18 range 14 25 tail 0.730933 cut 23 block_cut_size 0.098299 means 18.8037 20.5797 22.0055 25.0000 pass 0.034033 0.160008 0.423762 1.000000
+recorded omit_april16 gain +0.00014415 wins 5 slope +0.15528379
+first omit_april16 max J 25 gain +0.00644487 wins 6 slope +0.56195685
+draws omit_april16 max 2000 mean_J 25.0000 mean_gain +0.00695323 gain_only 1807 all_three 1743 wilson 0.856118 0.885458

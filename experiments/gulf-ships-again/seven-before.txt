@@ -1,0 +1,16 @@
+154 new whales in 67 encounters. From their hunters to them 228 s in the middle, 95% from 177 to 281, south alone 225
+times taken for the recordings: {180: 24, 210: 29, 240: 81, 270: 9, 300: 1, 360: 3}
+all 154 whales: likeness +0.328. As high as the whales in, whole encounters swapped:
+    no turn 0.4%
+    turns of 0.55 degrees a minute, alike by 0: 0.1%, 0.25: 1.0%, 0.5: 4.4%, 0.75: 17.4%, 1: 43.2%
+    turns of 0.7 degrees a minute, alike by 0: 0.1%, 0.25: 1.1%, 0.5: 7.0%, 0.75: 28.0%, 1: 64.4%
+Gulf of Maine, 83: likeness +0.411. As high as the whales in, whole encounters swapped:
+    no turn 1.0%
+    turns of 0.55 degrees a minute, alike by 0: 0.3%, 0.25: 1.7%, 0.5: 6.0%, 0.75: 19.8%, 1: 44.5%
+    turns of 0.7 degrees a minute, alike by 0: 0.2%, 0.25: 1.6%, 0.5: 7.7%, 0.75: 26.3%, 1: 59.3%
+south of it, 71: likeness +0.250. As high as the whales in, whole encounters swapped:
+    no turn 6.8%
+    turns of 0.55 degrees a minute, alike by 0: 4.9%, 0.25: 9.4%, 0.5: 16.1%, 0.75: 26.4%, 1: 39.2%
+    turns of 0.7 degrees a minute, alike by 0: 4.7%, 0.25: 10.5%, 0.5: 20.8%, 0.75: 36.2%, 1: 54.8%
+ships, Gulf: 180 s 415 pairs on 61 days, 210 s 342 pairs on 61 days, 240 s 274 pairs on 54 days, 270 s 212 pairs on 49 days, 300 s 158 pairs on 46 days, 330 s 106 pairs on 45 days, 360 s 53 pairs on 44 days
+ships, south: 180 s 428 pairs on 52 days, 210 s 366 pairs on 44 days, 240 s 313 pairs on 41 days, 270 s 264 pairs on 35 days, 300 s 224 pairs on 32 days, 330 s 187 pairs on 29 days, 360 s 151 pairs on 27 days

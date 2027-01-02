@@ -1,0 +1,14 @@
+dev A15/B19 16 {'switch': 16} signed hits 16
+dev A16/B21 16 {'switch': 16} signed hits 16
+smooth_splice A15/B19 16 {'stable': 16} signed hits 0
+smooth_splice A16/B21 16 {'stable': 16} signed hits 0
+smooth_steady A15/B19 16 {'stable': 16} signed hits 0
+smooth_steady A16/B21 16 {'stable': 16} signed hits 0
+smooth_swap A15/B19 16 {'switch': 16} signed hits 16
+smooth_swap A16/B21 16 {'switch': 16} signed hits 16
+white_splice A15/B19 16 {'stable': 16} signed hits 0
+white_splice A16/B21 16 {'stable': 16} signed hits 0
+white_steady A15/B19 16 {'stable': 16} signed hits 0
+white_steady A16/B21 16 {'stable': 16} signed hits 0
+white_swap A15/B19 16 {'switch': 16} signed hits 16
+white_swap A16/B21 16 {'switch': 16} signed hits 16

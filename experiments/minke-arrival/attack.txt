@@ -1,0 +1,48 @@
+louder only | ratio 0.97 | all s 0.25 gain 59 whale-rec -314 | pair s 1.50 gain 48 whale-rec -242
+louder only | ratio 0.96 | all s 0.90 gain 67 whale-rec -325 | pair s 1.10 gain 63 whale-rec -251
+louder only | ratio 0.97 | all s 1.25 gain 94 whale-rec -316 | pair s 0.80 gain 88 whale-rec -245
+louder only | ratio 0.96 | all s 0.70 gain 47 whale-rec -324 | pair s 0.35 gain 45 whale-rec -253
+louder only | ratio 0.97 | all s 1.50 gain 76 whale-rec -391 | pair s 1.50 gain 64 whale-rec -292
+louder only | ratio 0.97 | all s 1.25 gain 61 whale-rec -311 | pair s 1.50 gain 56 whale-rec -268
+reach 30 km | ratio 0.81 | all s 0.55 gain 236 whale-rec -1257 | pair s 0.40 gain 176 whale-rec -822
+reach 30 km | ratio 0.80 | all s 0.45 gain 280 whale-rec -1452 | pair s 0.45 gain 210 whale-rec -937
+reach 30 km | ratio 0.81 | all s 0.70 gain 286 whale-rec -1476 | pair s 0.70 gain 210 whale-rec -904
+reach 30 km | ratio 0.81 | all s 0.55 gain 209 whale-rec -1351 | pair s 0.55 gain 168 whale-rec -886
+reach 30 km | ratio 0.81 | all s 0.55 gain 259 whale-rec -1461 | pair s 0.50 gain 182 whale-rec -961
+reach 30 km | ratio 0.81 | all s 0.45 gain 265 whale-rec -1316 | pair s 0.45 gain 211 whale-rec -905
+needs 24 recorders | ratio 0.79 | all s 0.55 gain 125 whale-rec -777 | pair s 0.45 gain 90 whale-rec -501
+needs 24 recorders | ratio 0.78 | all s 0.30 gain 134 whale-rec -845 | pair s 0.30 gain 120 whale-rec -456
+needs 24 recorders | ratio 0.79 | all s 1.10 gain 115 whale-rec -1020 | pair s 0.80 gain 91 whale-rec -619
+needs 24 recorders | ratio 0.79 | all s 0.55 gain 142 whale-rec -820 | pair s 0.35 gain 125 whale-rec -502
+needs 24 recorders | ratio 0.79 | all s 0.55 gain 147 whale-rec -843 | pair s 0.35 gain 116 whale-rec -541
+needs 24 recorders | ratio 0.79 | all s 0.55 gain 123 whale-rec -946 | pair s 0.45 gain 114 whale-rec -591
+needs 4 recorders | ratio 0.89 | all s 0.55 gain 360 whale-rec -480 | pair s 0.55 gain 262 whale-rec -326
+needs 4 recorders | ratio 0.88 | all s 0.55 gain 394 whale-rec -463 | pair s 0.45 gain 321 whale-rec -258
+needs 4 recorders | ratio 0.89 | all s 0.55 gain 437 whale-rec -524 | pair s 0.55 gain 340 whale-rec -300
+needs 4 recorders | ratio 0.89 | all s 0.55 gain 329 whale-rec -510 | pair s 0.55 gain 271 whale-rec -327
+needs 4 recorders | ratio 0.90 | all s 0.55 gain 403 whale-rec -526 | pair s 0.55 gain 309 whale-rec -323
+needs 4 recorders | ratio 0.89 | all s 0.55 gain 414 whale-rec -481 | pair s 0.55 gain 346 whale-rec -333
+deep fault | ratio 0.86 | all s 0.55 gain 324 whale-rec -803 | pair s 0.55 gain 244 whale-rec -525
+deep fault | ratio 0.86 | all s 0.55 gain 377 whale-rec -810 | pair s 0.45 gain 306 whale-rec -498
+deep fault | ratio 0.87 | all s 0.55 gain 377 whale-rec -916 | pair s 0.55 gain 299 whale-rec -547
+deep fault | ratio 0.87 | all s 0.55 gain 313 whale-rec -806 | pair s 0.55 gain 253 whale-rec -538
+deep fault | ratio 0.87 | all s 0.55 gain 377 whale-rec -851 | pair s 0.55 gain 284 whale-rec -562
+deep fault | ratio 0.87 | all s 0.55 gain 357 whale-rec -838 | pair s 0.45 gain 304 whale-rec -539
+deep same moment | ratio 0.89 | all s 1.20 gain 57 whale-rec 7 | pair s 0.95 gain 51 whale-rec -12
+deep same moment | ratio 0.89 | all s 1.45 gain 53 whale-rec -24 | pair s 1.45 gain 66 whale-rec -15
+deep same moment | ratio 0.90 | all s 1.25 gain 43 whale-rec -26 | pair s 1.05 gain 55 whale-rec -10
+deep same moment | ratio 0.89 | all s 1.40 gain 60 whale-rec -9 | pair s 1.45 gain 47 whale-rec -19
+deep same moment | ratio 0.90 | all s 0.25 gain 41 whale-rec -19 | pair s 0.25 gain 46 whale-rec -26
+deep same moment | ratio 0.90 | all s 1.10 gain 63 whale-rec -19 | pair s 1.10 gain 52 whale-rec -25
+deep listening | ratio 0.88 | all s 0.55 gain 1730 whale-rec 1450 | pair s 0.55 gain 1203 whale-rec 1006
+deep listening | ratio 0.88 | all s 0.55 gain 1521 whale-rec 1299 | pair s 0.55 gain 1036 whale-rec 887
+deep listening | ratio 0.89 | all s 0.55 gain 1663 whale-rec 1393 | pair s 0.55 gain 1158 whale-rec 983
+deep listening | ratio 0.89 | all s 0.55 gain 1523 whale-rec 1289 | pair s 0.55 gain 1056 whale-rec 898
+deep listening | ratio 0.89 | all s 0.55 gain 1780 whale-rec 1479 | pair s 0.55 gain 1248 whale-rec 1035
+deep listening | ratio 0.89 | all s 0.55 gain 1512 whale-rec 1245 | pair s 0.70 gain 1011 whale-rec 820
+noisy minutes | ratio 1.02 | all s 1.40 gain 43 whale-rec -14 | pair s 0.70 gain 39 whale-rec -31
+noisy minutes | ratio 1.01 | all s 1.50 gain 41 whale-rec -19 | pair s 1.45 gain 49 whale-rec -8
+noisy minutes | ratio 1.02 | all s 1.25 gain 53 whale-rec -9 | pair s 0.80 gain 49 whale-rec -5
+noisy minutes | ratio 1.02 | all s 0.75 gain 59 whale-rec 7 | pair s 0.40 gain 50 whale-rec -5
+noisy minutes | ratio 1.02 | all s 0.90 gain 61 whale-rec -3 | pair s 0.90 gain 48 whale-rec -21
+noisy minutes | ratio 1.02 | all s 1.25 gain 33 whale-rec -24 | pair s 1.40 gain 38 whale-rec -15

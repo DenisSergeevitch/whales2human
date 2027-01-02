@@ -1,0 +1,55 @@
+half,setting,false_per_100h,source,marked,found,dolphin_matches_per_hour
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",1,CETI remote,22,16,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",1,May 2018 boats,24,20,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",1,short clips,11,2,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",7,CETI remote,22,19,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",7,May 2018 boats,24,21,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",7,short clips,11,4,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",10,CETI remote,22,19,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",10,May 2018 boats,24,21,
+first (setting chosen here),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",10,short clips,11,5,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",1,CETI remote,22,5,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",1,May 2018 boats,24,12,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",1,short clips,11,0,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",7,CETI remote,22,9,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",7,May 2018 boats,24,14,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",7,short clips,11,1,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",10,CETI remote,22,9,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",10,May 2018 boats,24,17,
+first (setting chosen here),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",10,short clips,11,1,
+first (setting chosen here),rhythm only: 0.8 s,1,CETI remote,22,5,
+first (setting chosen here),rhythm only: 0.8 s,1,May 2018 boats,24,16,
+first (setting chosen here),rhythm only: 0.8 s,1,short clips,11,2,
+first (setting chosen here),rhythm only: 0.8 s,7,CETI remote,22,10,
+first (setting chosen here),rhythm only: 0.8 s,7,May 2018 boats,24,17,
+first (setting chosen here),rhythm only: 0.8 s,7,short clips,11,3,
+first (setting chosen here),rhythm only: 0.8 s,10,CETI remote,22,10,
+first (setting chosen here),rhythm only: 0.8 s,10,May 2018 boats,24,17,
+first (setting chosen here),rhythm only: 0.8 s,10,short clips,11,3,
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",1,CETI remote,13,7,6.9
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",1,May 2018 boats,30,19,6.9
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",1,short clips,21,0,6.9
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",7,CETI remote,13,8,16.2
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",7,May 2018 boats,30,21,16.2
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",7,short clips,21,1,16.2
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",10,CETI remote,13,8,19.0
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",10,May 2018 boats,30,21,19.0
+second (last test),"chosen: 0.48 s, 200 bits, scaled, rhythm and sound",10,short clips,21,2,19.0
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",1,CETI remote,13,4,3.7
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",1,May 2018 boats,30,15,3.7
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",1,short clips,21,0,3.7
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",7,CETI remote,13,5,5.5
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",7,May 2018 boats,30,16,5.5
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",7,short clips,21,0,5.5
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",10,CETI remote,13,5,6.2
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",10,May 2018 boats,30,16,6.2
+second (last test),"full scan: 0.8 s, 200 bits, not scaled, rhythm and sound",10,short clips,21,0,6.2
+second (last test),rhythm only: 0.8 s,1,CETI remote,13,3,3.7
+second (last test),rhythm only: 0.8 s,1,May 2018 boats,30,20,3.7
+second (last test),rhythm only: 0.8 s,1,short clips,21,0,3.7
+second (last test),rhythm only: 0.8 s,7,CETI remote,13,5,7.5
+second (last test),rhythm only: 0.8 s,7,May 2018 boats,30,20,7.5
+second (last test),rhythm only: 0.8 s,7,short clips,21,1,7.5
+second (last test),rhythm only: 0.8 s,10,CETI remote,13,5,8.2
+second (last test),rhythm only: 0.8 s,10,May 2018 boats,30,20,8.2
+second (last test),rhythm only: 0.8 s,10,short clips,21,1,8.2

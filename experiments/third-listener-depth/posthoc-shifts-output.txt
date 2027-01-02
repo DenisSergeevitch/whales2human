@@ -1,0 +1,14 @@
+posthoc does not change the verdict; observed scored 246 primary -12.351068
+replayed shift p 0.8500
+shifts with 3 of 3 dates: 942
+shifts with 2 of 3 dates: 57
+shifts with 1 of 3 dates: 0
+shifts with 0 of 3 dates: 0
+shifts with no eligible cue on 2015-03-02: 0
+shifts with no eligible cue on 2015-03-19: 56
+shifts with no eligible cue on 2015-03-31: 1
+shifts reaching the observed statistic: 849, of which 802 kept all 3 dates
+clock move -1 bound: scored 247 primary -6.196375
+  date means excess {'2015-03-02': -1.9594, '2015-03-19': 8.8734, '2015-03-31': -25.5031}
+clock move +1 bound: scored 252 primary -15.254253
+  date means excess {'2015-03-02': -8.9252, '2015-03-19': 8.5931, '2015-03-31': -45.4306}

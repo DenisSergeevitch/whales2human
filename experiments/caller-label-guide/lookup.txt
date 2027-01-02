@@ -1,0 +1,15 @@
+theories/current/caller-label-summary.md
+  126 numbers on 28 lines with a linked file: 126 found, 0 found rounded, 0 not found
+  not looked up: 30 years or days of a date, 5 numbers on lines without a linked file
+  92 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 9 lead to a file with more than 1000 different numbers, which is not used
+  line 3: 47 has no linked file on its line
+  line 7: 1 has no linked file on its line
+  line 7: 0 has no linked file on its line
+  line 12: 1 has no linked file on its line
+  line 12: 0 has no linked file on its line
+
+What a found number is worth
+  numbers of one or two digits: on a file linked on another line of the guide 2446 of 4096 (60%); still found with the last digit raised by one 61 of 82 (74%)
+  numbers of three digits or more: on a file linked on another line of the guide 195 of 2192 (9%); still found with the last digit raised by one 7 of 44 (16%)
+
+1 pages, 0 numbers or links to look at by hand.

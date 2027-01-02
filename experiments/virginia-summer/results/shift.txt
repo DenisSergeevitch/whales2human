@@ -1,0 +1,2 @@
+night, VAC2019-510: no piece with a row
+night, VAC2018-506: 620 pieces with a row, double pulses 10/50/90% 49/97/167. Moved at random by up to 2 s they keep a row in 23%. The 519 with fewer than 150 double pulses keep it in 14%

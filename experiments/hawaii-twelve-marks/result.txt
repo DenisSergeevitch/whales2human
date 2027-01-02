@@ -1,0 +1,51 @@
+row 803 marks ms [3329.6, 3623.0, 3817.2, 4191.0, 4317.6] delay -11.631 spacing 4.096 upright 1 third 0.893 old index 1306 old IPI34 4.060 reliable 1
+row 804 marks ms [3903.0, 4071.2, 4244.8, 4421.1, 4595.6, 4772.4, 5175.4] delay -2.148 spacing 3.912 upright 0 third 0.062 old index 1307 old IPI34 3.860 reliable 0
+overlap ms 414.6 nearest ms 53.8
+drift bound ms/s 0 matches 2
+drift bound ms/s 5 matches 2
+band Hz (2000, 18000)
+width 2 shift 0
+mark 3329.6 lag ms, score, error ms ch0 -12.886 0.9465 -0.0294 ch1 -12.562 0.9626 -0.0118
+mark 3623.0 lag ms, score, error ms ch0 -12.878 0.9584 -0.0214 ch1 -12.574 0.9462 -0.0238
+mark 3817.2 lag ms, score, error ms ch0 -12.886 0.9421 -0.0294 ch1 -12.576 0.9197 -0.0258
+mark 4191.0 lag ms, score, error ms ch0 -12.884 0.9442 -0.0274 ch1 -12.566 0.9651 -0.0158
+mark 4317.6 lag ms, score, error ms ch0 -12.872 0.9435 -0.0154 ch1 -12.560 0.9402 -0.0098
+803 joint hits 5 of 5 other 0
+mark 3903.0 lag ms, score, error ms ch0 -2.392 0.9094 -0.0177 ch1 -2.326 0.8708 -0.0082
+mark 4071.2 lag ms, score, error ms ch0 -2.382 0.9125 -0.0077 ch1 -2.320 0.8296 -0.0022
+mark 4244.8 lag ms, score, error ms ch0 -2.370 0.9465 +0.0043 ch1 -2.302 0.8982 +0.0158
+mark 4421.1 lag ms, score, error ms ch0 -2.350 0.9132 +0.0243 ch1 -2.294 0.9380 +0.0238
+mark 4595.6 lag ms, score, error ms ch0 -2.342 0.9030 +0.0323 ch1 -2.280 0.8508 +0.0378
+mark 4772.4 lag ms, score, error ms ch0 -2.328 0.9225 +0.0463 ch1 -2.268 0.9055 +0.0498
+mark 5175.4 lag ms, score, error ms ch0 5.218 0.5414 +7.5923 ch1 -7.914 0.5593 -5.5962
+804 joint hits 6 of 7 other 0
+width 2 shift -30
+803 joint hits 0 of 5 other 0
+804 joint hits 0 of 7 other 0
+width 2 shift 30
+803 joint hits 0 of 5 other 0
+804 joint hits 0 of 7 other 0
+width 1 shift 0
+803 joint hits 5 of 5 other 0
+804 joint hits 6 of 7 other 0
+width 4 shift 0
+803 joint hits 5 of 5 other 0
+804 joint hits 6 of 7 other 0
+803 channel 0 peak ms 4.12 score 0.6117 omit each [4.12, 4.12, 4.12, 4.12, 4.12]
+803 channel 1 peak ms 4.13 score 0.54 omit each [4.12, 4.12, 4.01, 4.12, 2.1]
+803 channel 5 peak ms 4.01 score 0.4947 omit each [1.86, 4.0, 4.01, 1.86, 4.0]
+stable False
+804 channel 0 peak ms 4.91 score 0.3582 omit each [4.92, 4.92, 4.91, 4.92, 4.91, 4.92, 4.91]
+804 channel 1 peak ms 6.36 score 0.3282 omit each [2.69, 2.82, 6.36, 2.69, 2.82, 6.36, 2.82]
+804 channel 5 peak ms 2.0 score 0.266 omit each [2.01, 4.94, 2.0, 2.2, 2.01, 2.01, 2.18]
+stable False
+band Hz (4000, 15000)
+width 2 shift 0
+803 joint hits 5 of 5 other 0
+804 joint hits 1 of 7 other 0
+width 2 shift -30
+803 joint hits 0 of 5 other 0
+804 joint hits 0 of 7 other 0
+width 2 shift 30
+803 joint hits 0 of 5 other 0
+804 joint hits 0 of 7 other 0

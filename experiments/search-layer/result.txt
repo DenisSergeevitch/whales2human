@@ -1,0 +1,88 @@
+sw05_199a 1539 2005-07-18T11:35:47.200000+00:00 2005-07-19T13:14:47.200000+00:00
+sw05_199b 799 2005-07-18T13:13:15.200000+00:00 2005-07-19T02:32:15.200000+00:00
+sw05_199c 772 2005-07-18T15:27:12.200000+00:00 2005-07-19T04:19:12.200000+00:00
+sw17_182a 1208 2017-07-01T17:36:35+00:00 2017-07-02T13:44:35+00:00
+sw17_182b 743 2017-07-01T17:36:16.200000+00:00 2017-07-02T05:59:16.200000+00:00
+sw17_186a 1004 2017-07-05T19:00:51.200000+00:00 2017-07-06T11:44:51.200000+00:00
+sw17_186b 830 2017-07-05T23:40:58.200000+00:00 2017-07-06T13:30:58.200000+00:00
+sw05_199 0 6220 {'B history': 1044, 'A activity': 1125, 'B activity': 2862, 'graded 1': 248, 'graded 0': 510, 'clock': 425, 'A history': 6} unique B 640
+sw17_182 0 1951 {'B history': 1257, 'graded 0': 104, 'graded 1': 31, 'B activity': 423, 'A activity': 136} unique B 135
+both 57 marked 11 cue/lag differ 41
+pre unmarked/marked 50.22981 51.04194
+own base fresh older plus [113.950023 114.45544  115.256196 113.903865]
+context base fresh older plus [110.353106 110.797251 111.736623 110.36822 ]
+layer base fresh older plus [108.99155  109.301978 110.303114 109.14038 ]
+both [94.891563 94.410256 97.444105 95.758835]
+cue 0 [113.176079 113.176079 114.498111 113.176079]
+cue 1 [94.953128 96.304995 96.229576 95.601261]
+wins losses ties 12 19 104
+worst ba 2017-07-01T21:47:35+00:00 prediction actual 48.4051 60.0
+hindsight 0.0 108.99155
+sw17_186 0 1834 {'B history': 778, 'A activity': 137, 'graded 0': 104, 'B activity': 380, 'graded 1': 65, 'ungraded 0': 1, 'clock': 191, 'A history': 178} unique B 169
+both 66 marked 32 cue/lag differ 40
+pre unmarked/marked 40.06635 44.61231
+own base fresh older plus [147.055747 145.383674 146.691616 149.497051]
+context base fresh older plus [144.449919 142.86934  144.083689 146.79973 ]
+layer base fresh older plus [144.298797 143.189676 144.422561 146.177149]
+both [230.280746 226.006162 227.876755 235.525027]
+cue 0 [119.801685 119.801685 120.253009 119.801685]
+cue 1 [183.494177 180.610461 183.093846 188.377893]
+wins losses ties 24 41 104
+worst ba 2017-07-06T03:24:51.200000+00:00 prediction actual 34.7004 57.0
+hindsight 1.9 142.849159
+sw05_199 -20 6220 {'B history': 1044, 'A activity': 1123, 'B activity': 2862, 'graded 1': 244, 'graded 0': 514, 'clock': 427, 'A history': 6} unique B 639
+issues lost/new, changed A row/mark on common issues 42 42 491 122
+sw17_182 -20 1951 {'B history': 1257, 'graded 0': 104, 'graded 1': 31, 'B activity': 423, 'A activity': 136} unique B 135
+issues lost/new, changed A row/mark on common issues 0 0 0 0
+both 57 marked 11 cue/lag differ 41
+pre unmarked/marked 50.22981 51.04194
+own base fresh older plus [116.35795  116.910622 117.677479 116.264538]
+context base fresh older plus [112.990412 113.545424 114.400777 112.89466 ]
+layer base fresh older plus [110.929347 111.369652 112.27893  110.948301]
+both [96.053776 95.624588 98.619175 96.868928]
+cue 0 [114.884839 114.884839 116.210327 114.884839]
+cue 1 [97.659308 99.576764 99.089726 97.741852]
+wins losses ties 12 19 104
+worst ba 2017-07-01T21:47:35+00:00 prediction actual 48.101 60.0
+hindsight 0.0 110.929347
+sw17_186 -20 1834 {'B history': 778, 'A activity': 137, 'graded 0': 104, 'B activity': 380, 'graded 1': 65, 'ungraded 0': 1, 'clock': 191, 'A history': 178} unique B 169
+issues lost/new, changed A row/mark on common issues 0 0 0 0
+both 66 marked 32 cue/lag differ 40
+pre unmarked/marked 40.06635 44.61231
+own base fresh older plus [145.32074  143.846167 145.110743 147.564544]
+context base fresh older plus [143.983604 142.685913 143.705775 146.050526]
+layer base fresh older plus [146.003315 144.727724 145.852812 148.048137]
+both [233.931214 229.344559 231.148298 239.487567]
+cue 0 [118.523443 118.523443 118.675458 118.523443]
+cue 1 [189.971109 186.654572 189.336579 195.287646]
+wins losses ties 25 40 104
+worst ba 2017-07-06T03:24:51.200000+00:00 prediction actual 34.3099 57.0
+hindsight 2.2 144.212399
+sw05_199 20 6220 {'B history': 1044, 'A activity': 1126, 'B activity': 2862, 'graded 1': 249, 'graded 0': 508, 'clock': 425, 'A history': 6} unique B 638
+issues lost/new, changed A row/mark on common issues 8 7 101 23
+sw17_182 20 1951 {'B history': 1257, 'graded 0': 106, 'graded 1': 30, 'B activity': 423, 'A activity': 135} unique B 136
+issues lost/new, changed A row/mark on common issues 2 3 65 16
+both 58 marked 11 cue/lag differ 42
+pre unmarked/marked 49.51981 53.29667
+own base fresh older plus [114.148055 115.062662 115.871588 113.674625]
+context base fresh older plus [111.740615 112.64905  113.5579   111.273357]
+layer base fresh older plus [111.269829 112.089159 112.999397 110.891675]
+both [102.339939 102.855689 104.564638 102.2035  ]
+cue 0 [117.530833 117.530833 119.460702 117.530833]
+cue 1 [89.147614 92.86191  90.169452 87.433317]
+wins losses ties 12 18 106
+worst ab 2017-07-01T18:24:16.200000+00:00 prediction actual 47.6748 60.0
+hindsight 0.0 111.269829
+sw17_186 20 1834 {'B history': 778, 'A activity': 136, 'graded 0': 104, 'B activity': 380, 'graded 1': 67, 'ungraded 0': 1, 'clock': 192, 'A history': 176} unique B 171
+issues lost/new, changed A row/mark on common issues 2 4 84 26
+both 66 marked 33 cue/lag differ 39
+pre unmarked/marked 41.06154 43.23582
+own base fresh older plus [153.606478 151.07205  153.289481 156.924531]
+context base fresh older plus [150.572582 148.029638 150.254556 153.899152]
+layer base fresh older plus [148.169572 146.106014 148.287479 151.016756]
+both [200.402671 194.565496 197.106992 207.239846]
+cue 0 [114.475075 114.475075 115.722274 114.475075]
+cue 1 [200.471478 195.204784 198.836454 207.738171]
+wins losses ties 30 37 104
+worst ba 2017-07-06T02:15:51.200000+00:00 prediction actual 40.0647 60.0
+hindsight 3.1 144.323244

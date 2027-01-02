@@ -1,0 +1,55 @@
+ab shared cluster / meetings, pair then trio 0 0 0 0
+ac shared cluster / meetings, pair then trio 2 11 0 0
+bc shared cluster / meetings, pair then trio 0 0 0 0
+trio dates 0
+B a margin b minus c 0 deletion range None
+B b margin a minus c 0 deletion range None
+B c margin a minus b 0 deletion range None
+rows 254 clicks 1501 excluded {('outside', 'components'): 74, ('outside', 'rows'): 74, ('repeat', 'components'): 1, ('repeat', 'rows'): 4, ('gaps', 'components'): 4, ('gaps', 'rows'): 5, ('spread', 'components'): 1, ('spread', 'rows'): 2}
+kept 148 patterns {'a': 103, 'abc': 3, 'ac': 14, 'b': 9, 'bc': 1, 'c': 18}
+number of focal credits {0: 81, 1: 67}
+  pressure delay bounds 2 [0.1887, 0.1925, 0.1967, 0.2046, 0.2099, 0.2119, 0.2138, 0.3929, 0.386]
+  pressure delay bounds 30 [0.1573, 0.1602, 0.1631, 0.1695, 0.1743, 0.1763, 0.178, 0.3619, 0.3546]
+bc both, first only, second only, neither [4, 9, 32, 103]
+a third 103 clear (.2 .5 -30 +30) [99, 98, 97, 96]
+a both >=2m 0 clear (.2 .5 -30 +30) [0, 0, 0, 0]
+ac both, first only, second only, neither [17, 103, 19, 9]
+b third 9 clear (.2 .5 -30 +30) [9, 9, 9, 9]
+b both >=2m 9 clear (.2 .5 -30 +30) [9, 9, 9, 9]
+ab both, first only, second only, neither [3, 117, 10, 18]
+c third 18 clear (.2 .5 -30 +30) [18, 18, 16, 18]
+c both >=2m 1 clear (.2 .5 -30 +30) [1, 1, 1, 1]
+B a links by missing view {('c', '-'): 3, ('b', 'A'): 64, ('c', 'A'): 59, ('b', 'B'): 9, ('b', 'AB'): 13, ('c', 'B'): 5}
+  through observed {}
+  through B {'any': 72}
+  through A {'any': 3121, (1, '-', 'A'): 6, (2, 'A', 'A'): 299, (2, 'A', 'B'): 12}
+  through AB {'any': 3992, (1, '-', 'A'): 6, (2, '-', 'AB'): 2, (2, 'A', 'A'): 299, (3, 'A', 'AB'): 34, (2, 'A', 'B'): 12, (3, 'AB', 'B'): 20}
+  decisions {'history': 3}
+  abstain
+  decisions including guesses {'history': 11, 'overlap': 67, 'retained b': 24, 'retained c': 24}
+  pairs by guesses after B checks {(2, 'prior'): 63, (2, 'age'): 11, (2, 'depth and motion'): 7}
+  guessed endpoints, allowed tags and marked target [(1383, 'bc', 0), (1384, 'bc', 1), (1388, 'bc', 1), (1390, 'bc', 0), (1412, 'bc', 0), (1413, 'bc', 0), (1427, 'bc', 0), (1428, 'bc', 0), (1429, 'bc', 0), (1434, 'bc', 1)]
+  pairs [(1383, 1388), (1383, 1390), (1384, 1388), (1384, 1390), (1412, 1428), (1413, 1429), (1427, 1434)]
+  simultaneous pairs: assignments {0: 16, 1: 48, 2: 144, 3: 304, 4: 304, 5: 144, 6: 48, 7: 16}
+  maximum roster b minus c, numerator range -1 1 of 7
+  abstain
+B b links by missing view {('c', 'B'): 8, ('a', 'B'): 50, ('c', 'AB'): 59, ('a', 'A'): 1, ('a', 'AB'): 13}
+  through observed {}
+  through B {'any': 400, (2, 'B', 'B'): 65}
+  through A {'any': 408, (2, 'B', 'B'): 65}
+  through AB {'any': 4288, (2, 'B', 'B'): 65, (3, 'AB', 'B'): 419, (3, 'A', 'AB'): 7, (4, 'AB', 'AB'): 34}
+  decisions {}
+  abstain
+  decisions including guesses {'history': 1}
+  pairs by guesses after B checks {}
+  abstain
+B c links by missing view {('a', '-'): 6, ('a', 'B'): 44, ('b', 'AB'): 59, ('b', 'A'): 18, ('a', 'A'): 14, ('b', 'B'): 9}
+  through observed {}
+  through B {'any': 450}
+  through A {'any': 1637, (2, 'A', 'B'): 106, (1, '-', 'A'): 37, (2, 'A', 'A'): 40}
+  through AB {'any': 5413, (3, 'AB', 'B'): 386, (2, 'A', 'B'): 106, (3, 'A', 'AB'): 41, (2, '-', 'AB'): 11, (1, '-', 'A'): 37, (2, 'A', 'A'): 40}
+  decisions {'retained a': 1, 'history': 2, 'overlap': 3}
+  abstain
+  decisions including guesses {'retained a': 4, 'history': 15, 'overlap': 16, 'retained b': 3}
+  pairs by guesses after B checks {(2, 'prior'): 1}
+  abstain

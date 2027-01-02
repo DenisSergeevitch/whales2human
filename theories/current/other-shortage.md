@@ -4,13 +4,15 @@
 
 *The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
 
-**Inconclusive by the frozen rule, narrowly.** In the 2 s after the tag wearer's coda ended, other whales on the 2014–2016 tags started **93 codas where their own calling cycle predicts 140**, a hazard ratio of 0.63. Four of the plan's five conditions hold:
+**Inconclusive by the frozen rule.** In the 2 s after the tag wearer's coda ended, other whales on the 2014–2016 tags started **93 codas where their own calling cycle predicts 140**, a hazard ratio of 0.63. Four of the plan's five conditions hold:
 - fewer starts than expected;
 - none of 499 rotations of the wearer's codas gives a coefficient as low (p 0.002);
 - the term improves the forecast on held-out dates;
 - the sign holds without the busiest date.
 
 The fifth does not. The plan required the date interval to stay below 1, and it is **0.39–1.02**.
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) three of the five conditions hold. The hazard ratio is 0.68 (0.37 to 1.25), and the term no longer improves the forecast on held-out dates (−0.0004 in place of +0.0023 nats per start). The answer stays inconclusive, and no longer narrowly. @lemonleks [ran the same program](https://github.com/DenisSergeevitch/whales2human/pull/1083#issuecomment-8287733649) on 20 copies with the borders at other codas of that day. There the ratio lies between 0.58 and 0.69, and the gain between −0.0003 and +0.0073, above zero in 17.
 
 ## Why this test
 

@@ -1,0 +1,13 @@
+day side subset n inside rivals multi time_ok other hold hidden four_ok other hold hidden
+sw119 A all 86 86 3 0 83 0 3 3 76 0 10 0
+sw119 A close 3 3 3 0 0 0 3 3 3 0 0 0
+sw119 B all 86 86 3 0 83 0 3 3 76 0 10 0
+sw119 B close 3 3 3 0 0 0 3 3 2 0 1 0
+sw090 A all 216 216 21 0 195 0 21 21 195 0 21 0
+sw090 A close 21 21 21 0 0 0 21 21 18 0 3 0
+sw090 B all 216 216 22 0 194 0 22 22 195 0 21 0
+sw090 B close 22 22 22 0 0 0 22 22 18 0 4 0
+sw091 A all 64 64 9 0 55 0 9 9 60 0 4 0
+sw091 A close 9 9 9 0 0 0 9 9 6 0 3 0
+sw091 B all 64 64 8 0 56 0 8 8 60 0 4 0
+sw091 B close 8 8 8 0 0 0 8 8 6 0 2 0

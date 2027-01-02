@@ -43,7 +43,7 @@ With five times the film of the 2020 paper, a doubling was found in 69 to 81% of
 
 ## What would move this forward
 
-1. **A log with start times** of approaches, touches and codas, with codas noted through whole films. We wrote to the authors of the Mauritius log on 22 December ([#26](https://github.com/DenisSergeevitch/whales2human/pull/26#issuecomment-7963319074)), and on the same day to the Dalhousie team that filmed off the Galápagos in 2023. On 23 December we asked the team that flew drones over [tagged whales](https://doi.org/10.1002/ece3.72472) off the Azores. Delivery is not confirmed, and there is no reply yet.
+1. **A log with start times** of approaches, touches and codas, with codas noted through whole films. The [plan](../../experiments/next-approach/plan.md#which-logs) names the films that could give one. Requests to the teams that hold them are listed in [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062).
 2. **If the answer is yes, films that show who called.** Three hydrophones and a camera can match clicks to whales ([S130](../../SOURCES.md#s130-mauritius-sparring)). Only that can show that one whale's call goes before *another* whale's move.
 3. **Then an experiment:** play a call and watch. Only that can show that the call itself matters. It needs a team with permits.
 

@@ -1,0 +1,5 @@
+# What can survive without any clock restriction?
+
+27 December 2026 · @alitsvin with Codex. The original [four-mark retrieval](near-plan.md) counts are known. For every [deletion trial](drop-plan.md) on 366 listed pairs, compare only the four observed query marks to all five ordered four-mark subsets of the designated offer. Count a compatible pair if any offset span is ≤1 ms inclusive, using decimal times and no clock or rival veto. This is a ceiling for both rules.
+
+For each query deletion i, check the alignment omitting the same ordinal i from the offer. Its residual span equals the range of the original five same-index offsets excluding i. Report the full five-mark range ≤1 ms, equal-index successes, matches available only through unequal omissions, and failures by date, direction and position. Separate pairs failing every deletion from losses on pairs passing at least once. Count pairs surviving all five. Expect full-range passes to survive every deletion and no recoveries beyond the ceiling. Test whether unequal omissions ever increase support. Repeated deletions are dependent synthetic tests with catalogue-defined targets, without source labels.

@@ -1,0 +1,31 @@
+Synthetic covers 648 short, long, exact boundary and singular layout passed
+Simultaneous choices checked by all subsets on 3413 artificial graphs
+Synthetic stationary pulse sequence, displaced buoy and reversed order passed
+History files screened and present 5 5
+Gate passed {'ambiguous_0.5': 19, 'ambiguous_1.0': 30, 'ambiguous_2.5': 51, 'ambiguous_in_margin': 40, 'fail_witness': 51, 'fit_0.5': 112, 'fit_1.0': 128, 'fit_2.5': 140, 'fitted': 140, 'margin': 117, 'pass_witness': 140, 'safe': 11, 'simultaneous': 47, 'spans_full_second': 43, 'windows': 140}
+  Ambiguous by date, largest first [21, 19, 11, 0]
+  Ambiguous after one date omitted 30 51
+  Segments, pairs within segments, largest pair count 6 34 4
+Other windows {'ambiguous_0.5': 12, 'ambiguous_1.0': 21, 'ambiguous_2.5': 41, 'ambiguous_in_margin': 0, 'fail_witness': 62, 'fit_0.5': 58, 'fit_1.0': 61, 'fit_2.5': 62, 'fitted': 62, 'margin': 0, 'pass_witness': 41, 'safe': 0, 'simultaneous': 38, 'spans_full_second': 30, 'windows': 62}
+  Ambiguous by date, largest first [29, 9, 2, 1]
+  Ambiguous after one date omitted 12 40
+  Segments, pairs within segments, largest pair count 6 28 5
+Timing snapshots checked against navigation 140
+Gate passed history tolerance 1.0 ms {'ambiguous': 12, 'ambiguous_in_margin': 9, 'available': 140, 'fail_witness': 12, 'fitted': 39, 'in_original_ambiguities': 12, 'margin': 117, 'pass_witness': 39, 'simultaneous': 11, 'spans_full_second': 9}
+  Ambiguous by date and after dropping a date [6, 5, 1, 0] 6 12
+  Segments, directed pairs, largest group 4 9 3
+Gate passed history tolerance 0.5 ms {'ambiguous': 3, 'ambiguous_in_margin': 3, 'available': 140, 'fail_witness': 3, 'fitted': 5, 'in_original_ambiguities': 3, 'margin': 117, 'pass_witness': 5, 'simultaneous': 3, 'spans_full_second': 3}
+  Ambiguous by date and after dropping a date [3, 0, 0, 0] 0 3
+  Segments, directed pairs, largest group 1 2 2
+Gate passed history tolerance 3.0 ms {'ambiguous': 45, 'ambiguous_in_margin': 34, 'available': 140, 'fail_witness': 45, 'fitted': 129, 'in_original_ambiguities': 45, 'margin': 117, 'pass_witness': 129, 'simultaneous': 41, 'spans_full_second': 36}
+  Ambiguous by date and after dropping a date [18, 17, 10, 0] 27 45
+  Segments, directed pairs, largest group 6 31 4
+Other windows history tolerance 1.0 ms {'ambiguous': 12, 'ambiguous_in_margin': 0, 'available': 62, 'fail_witness': 18, 'fitted': 18, 'in_original_ambiguities': 12, 'margin': 0, 'pass_witness': 12, 'simultaneous': 11, 'spans_full_second': 8}
+  Ambiguous by date and after dropping a date [11, 1, 0, 0] 1 12
+  Segments, directed pairs, largest group 3 9 2
+Other windows history tolerance 0.5 ms {'ambiguous': 2, 'ambiguous_in_margin': 0, 'available': 62, 'fail_witness': 3, 'fitted': 4, 'in_original_ambiguities': 2, 'margin': 0, 'pass_witness': 3, 'simultaneous': 2, 'spans_full_second': 2}
+  Ambiguous by date and after dropping a date [2, 0, 0, 0] 0 2
+  Segments, directed pairs, largest group 1 2 1
+Other windows history tolerance 3.0 ms {'ambiguous': 34, 'ambiguous_in_margin': 0, 'available': 62, 'fail_witness': 54, 'fitted': 55, 'in_original_ambiguities': 33, 'margin': 0, 'pass_witness': 35, 'simultaneous': 32, 'spans_full_second': 24}
+  Ambiguous by date and after dropping a date [24, 8, 1, 1] 10 33
+  Segments, directed pairs, largest group 6 24 5

@@ -1,0 +1,4 @@
+inconsistent, reversed, colocated, moving, sharp boundary and direct examples passed
+direct separation 10, time available 3, metric ceiling 1. Radius at ceiling in ticks 120000000 120000000
+radical order tests 23409
+artificial panels 120, LP comparisons 360, shortest-path arms 80 widest formula interval in ticks 1/2

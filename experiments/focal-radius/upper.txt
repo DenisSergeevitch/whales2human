@@ -1,0 +1,10 @@
+echo False step 250 spacing_m 18.718706 pressure_error_m 0.206273
+speed_m_s 4.604816 accel_m_s2 1.995026
+at_some_knot_spacing_at_most_m 0.187439
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.065708 min_triangle_slack_mm 1.999868
+sufficient_m 3.128591 index 140 a_line 2187
+echo True step 250 spacing_m 18.745608 pressure_error_m 0.598909
+speed_m_s 0.389609 accel_m_s2 0.133873
+at_some_knot_spacing_at_most_m 1.522791
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.068861 min_triangle_slack_mm 1.999848
+sufficient_m 1.702667 index 183 a_line 2199

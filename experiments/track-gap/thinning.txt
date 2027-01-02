@@ -1,0 +1,43 @@
+All nonempty masks passed for n = 2 through 7
+depth-ahead/whales.csv recorder b 0.3579642164 initial 634 +0.11877520 later with retained partners 362
+original/common +0.11778161 +0.04723325 +0.20026266
+observed +0.03026891 -0.05045409 +0.18149670
+observed minus original -0.08751270 -0.12285914 -0.01218394
+uniform +0.09125306 +0.02720147 +0.18526483
+observed minus uniform -0.06098415 -0.09119338 +0.00203313
+stratified +0.09011611 +0.00853084 +0.18450943
+observed minus stratified -0.05984720 -0.08872636 +0.00297928
+undefined 0
+post hoc ceiling on same targets (original, duration) 0.12708410 0.04312064
+changes to normalized cross-product and square -0.0727431181 +0.2765278974
+affected targets, dates, on two busy dates 275 17 234
+equal date weights -0.03750620 -0.09316526 +0.00371786
+omit one date -0.10721773 -0.03997200
+lander-moved/tables/whales.csv recorder b 0.4108559262 initial 634 +0.12317869 later with retained partners 362
+original/common +0.12371699 +0.03992957 +0.21386437
+observed +0.01726448 -0.07600524 +0.18747129
+observed minus original -0.10645251 -0.14711461 -0.01922577
+uniform +0.08876970 +0.01238642 +0.19415816
+observed minus uniform -0.07150522 -0.10519746 -0.00045802
+stratified +0.08693250 -0.00981827 +0.19267436
+observed minus stratified -0.06966802 -0.10178076 +0.00077040
+undefined 0
+post hoc ceiling on same targets (original, duration) 0.12708410 0.04312064
+changes to normalized cross-product and square -0.0727431181 +0.2765278974
+affected targets, dates, on two busy dates 275 17 234
+equal date weights -0.04451808 -0.10852167 +0.00274018
+omit one date -0.12856070 -0.05082545
+lander-moved/tables/whales.csv site b 0.4143104887 initial 634 +0.12753478 later with retained partners 362
+original/common +0.13554909 +0.07351281 +0.22351162
+observed +0.02536518 -0.05561981 +0.19832287
+observed minus original -0.11018391 -0.15244892 -0.01859675
+uniform +0.10072281 +0.04210137 +0.20424363
+observed minus uniform -0.07535763 -0.11035110 +0.00012082
+stratified +0.09776807 +0.02577466 +0.20151021
+observed minus stratified -0.07240289 -0.10523703 +0.00192046
+undefined 0
+post hoc ceiling on same targets (original, duration) 0.14008396 0.04878351
+changes to normalized cross-product and square -0.0779517250 +0.2656022524
+affected targets, dates, on two busy dates 275 17 234
+equal date weights -0.03874130 -0.10007826 +0.00342241
+omit one date -0.13168306 -0.05170691

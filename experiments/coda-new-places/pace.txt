@@ -1,0 +1,5 @@
+clear: middle gap 99 ms; 0 to 100 ms 619 of 1425 = 43.4, 100 to 200 ms 477 of 1257 = 37.9, 200 to 1000 ms 1 of 58 = 1.7
+unsure: middle gap 96 ms; 0 to 100 ms 288 of 1249 = 23.1, 100 to 200 ms 275 of 945 = 29.1, 200 to 1000 ms 2 of 48 = 4.2
+pieces of rows: middle gap 72 ms; 0 to 100 ms 16 of 325 = 4.9, 100 to 200 ms 24 of 119 = 20.2, 200 to 1000 ms 0 of 16 = 0.0
+two steps of pace: 2242 of 2242 unsure codas have pieces of their kind; of these unsure codas 25.2 of 100 have a known rhythm, of the pieces weighted like them 12.5 (8.6 to 16.2 with their 112 recordings drawn again)
+four steps of pace: 2238 of 2242 unsure codas have pieces of their kind; of these unsure codas 25.2 of 100 have a known rhythm, of the pieces weighted like them 16.5 (11.7 to 21.2 with their 112 recordings drawn again)

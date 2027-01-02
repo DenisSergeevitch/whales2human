@@ -1,0 +1,24 @@
+repeats sw061b sw078a sw085a sw090a sw100b sw103a sw106a sw119a
+strict sw061b sw078a sw085a
+intersection sw061b sw078a sw085a
+view                   dir n    K / n3   E(count) excess  Δ   E(role)   excess  Δ
+S03                     F 14   57/ 190    51.681 +0.02800  0
+S03                     R 14   55/ 182    50.345 +0.02558 12
+all strict pooled       F 11  233/ 482   193.607 +0.08173  0    205.844 +0.05634  0
+all strict pooled       R 11  235/ 480   189.600 +0.09458  9    202.504 +0.06770 10
+repeat matched pooled   F  8  537/ 961   409.865 +0.13229  0    422.601 +0.11904  0
+repeat matched pooled   R  8  537/ 961   409.865 +0.13229  0    424.322 +0.11725  8
+repeat matched focal    F  8   87/ 216    86.286 +0.00331  0
+repeat matched focal    R  8   87/ 216    86.286 +0.00331  0
+repeat common pooled    F  3  405/ 714   305.368 +0.13954  0    313.330 +0.12839  0
+repeat common pooled    R  3  405/ 714   305.368 +0.13954  0    314.534 +0.12670  3
+repeat common focal     F  3   62/ 158    62.886 -0.00560  0
+repeat common focal     R  3   62/ 158    62.886 -0.00560  0
+strict matched pooled   F  3  127/ 304    99.953 +0.08897  0    110.535 +0.05416  0
+strict matched pooled   R  3  132/ 296   100.350 +0.10693  3    110.392 +0.07300  3
+strict matched focal    F  3   19/  67    19.711 -0.01061  0
+strict matched focal    R  3   18/  68    17.034 +0.01421  3
+strict common pooled    F  3  127/ 304    99.953 +0.08897  0    110.535 +0.05416  0
+strict common pooled    R  3  132/ 296   100.350 +0.10693  3    110.392 +0.07300  3
+strict common focal     F  3   19/  67    19.711 -0.01061  0
+strict common focal     R  3   18/  68    17.034 +0.01421  3

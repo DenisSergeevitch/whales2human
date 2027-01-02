@@ -1,0 +1,38 @@
+078a at the fluke photographs of its wearer (5151) on 19 March 2015, metres
+  7:38  written time tag not on (camera off by up to ten minutes: tag not on), an hour added tag not on (tag not on)
+  9:54  written time 16 to 28 (camera off by up to ten minutes: 0 to 28), an hour added 0 to 18 (0 to 27)
+  10:21  written time 0 to 234 (camera off by up to ten minutes: 0 to 592), an hour added 0 to 23 (0 to 26)
+  10:49  written time 611 to 688 (camera off by up to ten minutes: 611 to 869), an hour added 0 to 28 (0 to 28)
+Month in the column Date of S19A, tags of 19 March to 10 April 2015
+  078a  a number, an hour early
+  078b  a name
+  078c  a name
+  085a  a name
+  090a  a name
+  090b  a number, an hour early
+  091a  a number, an hour early
+  091b  a number, an hour early
+  097a  a number, an hour early
+  100a  a number, an hour early
+  100b  a number, an hour early
+Rows of S58B by the day in tagondt. A day that is no day of a tag has day and month in the wrong places
+  2014-04-16   36 rows
+  2014-04-24   27 rows
+  2014-04-29   51 rows
+  2015-01-04   97 rows, tag day 2015-04-01
+  2015-02-03  137 rows, tag day 2015-03-02
+  2015-03-02  215 rows
+  2015-03-19   82 rows
+  2015-03-26  190 rows
+  2015-03-31  166 rows
+  2015-07-04   14 rows, tag day 2015-04-07
+  2015-10-04   36 rows, tag day 2015-04-10
+  2016-04-24    6 rows
+  2016-05-13   14 rows
+  2016-12-05   26 rows, tag day 2016-05-12
+  wrong places: 310 of 1097
+  start as in S19A: 18 of 19 tags. No time in S19A: 133a
+Upright rest (T-1666) by six hours of the local clock, tag on the whale, an hour added for the seven tags
+  6-12 h  10.7% of 21.8 h
+  12-18 h  5.3% of 90.5 h
+  18-24 h  0.0% of 13.8 h

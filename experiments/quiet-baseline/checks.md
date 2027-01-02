@@ -1,0 +1,14 @@
+# Secondary checks after the primary comparison
+
+27 December 2026 · [#3946](https://github.com/DenisSergeevitch/whales2human/pull/3946)
+
+The independent implementation and ours agree on every real count and anchor count. We already know the main result. The fitted adjustment reduces squared error at control times by 5.78% against the best fixed rule. At the 906 real cases the change is −5.31%, with 46 negative individual fitted counts. In 176 cases the earlier counts fall outside at least one of the two ranges at matched times. Those observations motivate these checks. This note precedes the calculations below. None can rescue or overturn the primary decision.
+
+Keep the [original rules](plan.md), training weights and test cases. Use the following variations to describe fragility.
+
+* **Nonnegative counts.** At every target, the expected count equals the mean Y at its references plus the adjustment for differences in L and E. Replace each negative expectation by zero, for all four models. Report squared errors at controls and ratios at cues on the same cases. Count the negative forecasts before truncating.
+* **Earlier support.** Keep a real case only if its own controls include the same activity state and their ranges cover its L and E, endpoints included. Use all its original controls. These separate coordinate checks do not establish joint support.
+* **Earlier references.** Keep only the original controls whose complete spans end by the beginning of the target's E. Require at least one earlier reference per target. Average within each case then over cases with such targets for the control error. For the real cues compare with the original estimate on exactly the subset retaining an earlier reference. Earlier references do not make the track labels prospective.
+* **A look before the cue.** Use the last four bins before the first mark as a comparison outcome. Move the whole real span back by a+4−j bins, retaining its phase and delay. Require the shifted start to pass the original 60 s guard. Exclude overlap of this shifted span with any [bout begin, end+30 s), and of the real span with the same intervals of *other* bouts. Keep the original controls disjoint from both spans and with at least one other such disjoint partner. Use exactly this common reference set for the two contrasts. A change of a comparable size already before the cue would be a warning about interpreting a change after it.
+
+Report untruncated estimates except for the explicit floor check. For the exploratory ratios resample each subset's whole test weeks in sorted order with replacement, 9,999 replicates using default_rng(394627) restarted for each subset. Keep trained weights fixed, share draws across paired rows and report 2.5 and 97.5 linear percentiles. Keep any unsupported rows visible. No new decisions or claims of a whale response.

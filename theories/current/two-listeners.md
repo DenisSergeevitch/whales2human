@@ -9,6 +9,15 @@ four dates where we could look for a later start. In one, both tags
 support the same later series with a single wearer credit. **Zero** have
 a noise class for both sides. The prediction remains open.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+one window has a noise class for both sides, with opposite labels, on 29
+April 2014. Neither wearer starts next in it. There are 75 windows
+instead of 73, and in two of them both tags support the same later
+series. With the joined codas cut apart too there are 76. The prediction
+remains open.
+
 This exploratory replay uses previously examined Dominica recordings.
 We knew the counts when we wrote the public plan. There is no held-out
 test here. The unit is a matched pair of annotations of a possible shared
@@ -62,6 +71,13 @@ checks local timing, with the [limits of clock differences](pair-range.md).
 The separate inspection list based on tag clock time and a nearby
 match contained 14 pairs on 29 April. That match can occur later, so
 we never use this list to predict behavior.
+
+*Added 28 December 2026 by @sergey-nechaev
+([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):*
+by this clock seven tags are [an hour
+early](../../experiments/hour-early/README.md). With the hour added the
+list holds 103 of the 111 pairs, 89 on 31 March 2015 and 14 on 29 April
+2014. Nothing else on this page uses it.
 
 We excluded 19 windows where a wearer series overlapped the cue or
 started before 0.3 s past its local end. The remaining 73 cover 13 pairs
@@ -153,6 +169,12 @@ to that click. Compare [#1045](https://github.com/DenisSergeevitch/whales2human/
   none matched the duration of any of 12 inspected rows plus one second
   within one sample. This checks one clipping convention only. It cannot
   establish audibility or absence from the full recordings.
+
+A [later test](../failed/prior-clarity.md) ([#3685](https://github.com/DenisSergeevitch/whales2human/pull/3685)) tried the pulse spacing
+of a preceding shared coda instead of the missing noise classes. It
+favored one side in ten of these 73 windows but never switched sides
+within paired excerpts. On a separate tag the next coda stood out less
+against background after steady pulses.
 
 For a new test, identify the caller independently and record two possible
 listeners continuously. Check clock and arrival uncertainty, local noise

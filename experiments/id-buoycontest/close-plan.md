@@ -1,0 +1,5 @@
+# Does a nearby offered delay defeat unique assignment?
+
+Follow [the contest plan](plan.md) on the same S09 snapshots and [#3588 reader and geometry](../bearing-neighbors/check.py). Preselect queries with at least one other track whose reference-relative delay at the omitted receiver differs from the designated track by ≤30 ms, including equality, in either direction. Use exact decimal subtraction for this screen. The radius follows #3588's displacement magnitude. This requires the hidden value, so it only defines an evaluation stratum. Never narrow the offer list.
+
+For both expanded surface and triangle bounds apply the parent rules to all and close queries. Count unique correct, wrong, abstentions, any rival admitted and unique substitute after deletion, by date and pooled. Report equal-date rates, coverage and leave-date-out gain over bounds. Expect reduced unique recovery on close queries. Check parent targets without adjustment. Tracks are selected using all receivers and artificial alignment does not identify independent callers.
