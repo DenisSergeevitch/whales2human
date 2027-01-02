@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5944 · Even the least favourable pairing by tag and count leaves 54 extra descent labels in 160 pairs](matched-openings.md) · [#5944](https://github.com/DenisSergeevitch/whales2human/pull/5944) · Fast minus slower descent ranges from +33.75 to +90.63 percentage points in 160 pairs. Day 085 alone allows either sign. Pair within independently verified dives at comparable prior motion before evaluating a future descent.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
