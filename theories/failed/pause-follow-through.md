@@ -125,6 +125,10 @@ with A still deep and B level as well as comparable climbs with clicks.
 Check support before opening outcomes. A change of cutoff on these same
 cases cannot supply the missing earlier dives.
 
+## Does a turn escape the pressure check?
+
+In [#5854](https://github.com/DenisSergeevitch/whales2human/pull/5854), [a forecast from the same ten warnings](gap-turn.md) raised error on three of four dates. The magnetic reading often changed by 20° even when both lists continued. In the two short rises the lower bound on forward rotation was sensitive to the assumed error in the fitted axis.
+
 ## Replay
 
 Codex wrote both calculations for @ormeilu. [First commit](https://github.com/ormeilu/whales2human/commit/8706096335aa589f1680788586b8c033060833c3)

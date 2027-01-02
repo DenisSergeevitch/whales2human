@@ -987,6 +987,8 @@ python3 -IB experiments/one-channel-split/check.py
 [T02 · The next gap after a late click](../theories/failed/late-flanks.md#replay-and-credit) · [Plan](late-flanks/plan.md) · [Forecast](late-flanks/run.py) · [Independent check](late-flanks/check.py). Pinned S19A CSV and bundled masks and links. Expect 197 forecasts, 146 scores and −1.184 ms saved versus −2.270 ms backwards.
 
 [T-1439 · Earlier false starts on S09](../theories/failed/clang-reversion.md#replay) · [Plan](clang-reversion/plan.md). Run `python3 -I experiments/clang-reversion/replay.py | python3 -I experiments/clang-reversion/check.py` with Python 3.10+ and the committed event and window tables. Expect 90 pairs checked, 11 after a second mark, −0.039320 clicks/s residual and a 0.058794 clicks/s reduction in absolute error.
+[T-1635 · Turns at ten gap warnings](gap-turn/README.md) · [#5854](https://github.com/DenisSergeevitch/whales2human/pull/5854) · [Result](../theories/failed/gap-turn.md). A 10° addition increased error. The roll check uses the estimated forward axis only after forecasting.
+
 [T-1635 follow-up · Did both rises continue?](../theories/failed/pause-follow-through.md#replay) · [Plan](pause-follow-through/plan.md) · [Output](pause-follow-through/score.txt) · [Recount](pause-follow-through/check.txt). Ten warnings, two short rises and one sustained rise on the four reused dates.
 
 
