@@ -1,0 +1,12 @@
+one click
+SM label 6 4 5 unreachable
+required 3
+S label unreachable 4 unreachable unreachable
+M label unreachable unreachable unreachable unreachable
+SM day 3 2 3 unreachable
+binary
+SM label 4 4 5 5
+required 38
+S label 7 4 5 5
+M label 4 4 5 5
+SM day 1 1 1 3

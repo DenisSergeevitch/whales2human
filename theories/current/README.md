@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5797 · Which seventh clicks to verify](seventh-checks.md) · [#5797](https://github.com/DenisSergeevitch/whales2human/pull/5797) · One terminal error per ID permits failure after four edits. Three specific confirmations suffice. Arbitrary seven-click label reversals still require four but protection needs 38.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
