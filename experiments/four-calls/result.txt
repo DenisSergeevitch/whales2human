@@ -1,0 +1,49 @@
+Later switch and direct conflicts (current lines, histories)
+2015-04-10 (3018, 3019, 3016, 3017) change 0
+2015-04-10 (3020, 3021, 3019, 3018) change 1
+2015-04-10 (3022, 3023, 3021, 3020) change 0
+development raw (trials, both, changes) close then farther ((213, 24, 3), (454, 17, 1))
+reserve 4 usable 667 components 141 largest 23 keep 347
+change distinct tables 217 undefined 0
+  1/131 - 1/216 = +0.3004 pp
+  3/88 - 0/259 = +3.4091 pp
+both distinct tables 1754 undefined 0
+  9/124 - 13/223 = +1.4285 pp
+  13/92 - 4/255 = +12.5618 pp
+reserve 2 usable 667 components 590 largest 5 keep 605
+change distinct tables 21 undefined 0
+  3/208 - 1/397 = +1.1904 pp
+  3/188 - 1/417 = +1.3559 pp
+both distinct tables 442 undefined 0
+  20/201 - 17/404 = +5.7423 pp
+  23/195 - 9/410 = +9.5997 pp
+later raw (trials, both, changes) close then farther ((77, 5, 1), (91, 4, 0))
+reserve 4 usable 168 components 41 largest 13 keep 96
+change distinct tables 30 undefined 0
+  0/35 - 0/61 = +0.0000 pp
+  1/34 - 0/62 = +2.9412 pp
+both distinct tables 56 undefined 0
+  2/47 - 3/49 = -1.8671 pp
+  3/35 - 1/61 = +6.9321 pp
+reserve 2 usable 168 components 168 largest 1 keep 168
+change distinct tables 1 undefined 0
+  1/77 - 0/91 = +1.2987 pp
+  1/77 - 0/91 = +1.2987 pp
+both distinct tables 1 undefined 0
+  5/77 - 4/91 = +2.0979 pp
+  5/77 - 4/91 = +2.0979 pp
+without 2 March raw (trials, both, changes) close then farther ((102, 7, 2), (203, 3, 0))
+reserve 4 usable 305 components 73 largest 21 keep 169
+change distinct tables 32 undefined 0
+  1/61 - 0/108 = +1.6393 pp
+  2/46 - 0/123 = +4.3478 pp
+both distinct tables 73 undefined 0
+  3/59 - 3/110 = +2.3575 pp
+  4/48 - 1/121 = +7.5069 pp
+reserve 2 usable 305 components 289 largest 5 keep 294
+change distinct tables 2 undefined 0
+  2/101 - 0/193 = +1.9802 pp
+  2/100 - 0/194 = +2.0000 pp
+both distinct tables 2 undefined 0
+  7/100 - 3/194 = +5.4536 pp
+  7/101 - 2/193 = +5.8944 pp
