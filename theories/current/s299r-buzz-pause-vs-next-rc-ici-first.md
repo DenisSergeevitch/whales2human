@@ -22,6 +22,8 @@ Within baseline (`ExposureType == 'BP'`) consecutive `BUZZ -> RC` transitions wi
 
 ## Strongest competing explanation & next decisive test
 
+The [dive-context follow-up](../../experiments/recheck-s299r-post-buzz-gap-onset-pace-over-dive-phase/README.md) in [#5173](https://github.com/DenisSergeevitch/whales2human/pull/5173) required six deployment dates with at least ten eligible openings each. Only three qualified. The test did not fit either model, and the alternative explanation remains unresolved.
+
 - **Strongest competing explanation:** Prey-handling time vs. depth change during post-buzz recovery.
 - **Next decisive test:** Test post-buzz recovery pause vs. resumption pace on independent DTAG deployments with prey-capture acceleration markers.
 

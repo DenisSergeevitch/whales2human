@@ -74572,6 +74572,8 @@ Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `-0.1664`, `p = 0.0257
 
 ### T-4141 · Within-whale post-buzz pause duration vs. next RC opening interval in S299R (Exploratory)
 
+[Dive-context follow-up](recheck-s299r-post-buzz-gap-onset-pace-over-dive-phase/README.md) · [#5173](https://github.com/DenisSergeevitch/whales2human/pull/5173). Recount found 124 eligible openings across seven dates, with only three dates reaching the frozen per-date minimum. The matched forecast was left unscored.
+
 [Result](../theories/current/s299r-buzz-pause-vs-next-rc-ici-first.md) · [plan](s299r-buzz-pause-vs-next-rc-ici-first/plan.md) · [scorer](s299r-buzz-pause-vs-next-rc-ici-first/score.py) · [stdlib verifier](s299r-buzz-pause-vs-next-rc-ici-first/check.py). Reuses pinned `S299R` (`s299r_supplement.csv`, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`) outside the repository.
 
 ```bash
