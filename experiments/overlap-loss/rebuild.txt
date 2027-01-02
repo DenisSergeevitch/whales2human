@@ -1,0 +1,6 @@
+run 1: 36.77 to 44.77 min, 3410 clicks, 165 kept codas of all directions
+run 2: 45.77 to 51.77 min, 2471 clicks, 103 kept codas of all directions
+run 3: 58.77 to 68.77 min, 1000 clicks, 86 kept codas of all directions
+run 4: 95.77 to 106.77 min, 1470 clicks, 58 kept codas of all directions
+codas of groups A, C, D in this sound: 356; found again 356, with the same clicks, time and delay 356
+pulse spacing: relied on or not as published in 348 of 356; where both rely on it 0.977 of 176 within .02 ms
