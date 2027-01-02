@@ -1,0 +1,199 @@
+$ python3 table.py RDATA NEW.csv.gz
+37301 minutes of 42 tags, 2424295 bytes unpacked, SHA-256 of the unpacked text 759b90a05fb4c393dcf5ebcf8b8eb325101daeb7a522a095c399a3ea87901ba1
+usable yes: 25 tags, 23279 minutes
+usable care: 9 tags, 7563 minutes
+usable no: 8 tags, 6459 minutes
+minutes missing between rows: {'sw09_142a': [89], 'sw09_160a': [108], 'sw10_149a': [16, 162], 'sw10_150a': [16, 98], 'sw17_188a': [1]}
+first row after the tag went on (tagstart_str plus tagon): 2 to 171 minutes, median 32, 42 tags
+in the same source table: buzzes counted in 7265 minutes, CODA above zero in 82 minutes of 19 tags, largest value 32.50200343132019
+Baseline: 18951 minutes, 715 with a mark of a sonar: {'sw05_199a': 256, 'sw05_199b': 213, 'sw05_199c': 228, 'sw17_182a': 9, 'sw19_244a': 1, 'sw19_250b': 3, 'sw19_255b': 3, 'sw19_255c': 2} | TSF and TSS: 24 minutes
+
+$ python3 table.py RDATA fine
+sw17_191a 933 minutes. The heading of the fine record runs from -172.66 187.34 degrees
+head_mean against the circular mean of the minute that begins at datetime: largest difference 0.0 degrees, 0.0 in the 282 minutes that cross 180 degrees
+head_mean against the ordinary mean of the minute that begins at datetime: largest difference 178.8 degrees, 178.8 in the 282 minutes that cross 180 degrees
+pitch_mean against half the circular mean of the doubled pitch: largest difference 0.0 degrees, against the ordinary mean 75.9
+our vector of a minute against that of the 5 Hz record, 614 minutes below 100 m: +0.999
+
+$ python3 table.py RDATA minutes.npz
+37301 minutes of 42 tags
+
+$ python3 drawn.py PDF minutes.npz TABLE.npz
+page 184 sw19_241a: printed hours -8.7 s beside the grid. 287 minutes. Heading off by 0.9 degrees (median), 4.0 (90%), pitch by 0.3, least depth by 0.0 m
+page 220 sw19_244a: printed hours -8.8 s beside the grid. 481 minutes. Heading off by 1.0 degrees (median), 4.4 (90%), pitch by 0.3, least depth by 0.0 m
+page 242 sw19_248b: printed hours -8.8 s beside the grid. 179 minutes. Heading off by 1.1 degrees (median), 5.9 (90%), pitch by 0.5, least depth by 0.0 m
+page 300 sw19_255b: printed hours -8.8 s beside the grid. 449 minutes. Heading off by 1.4 degrees (median), 7.6 (90%), pitch by 0.5, least depth by 0.0 m
+page 313 sw19_255c: printed hours -8.8 s beside the grid. 415 minutes. Heading off by 2.6 degrees (median), 16.1 (90%), pitch by 0.5, least depth by 0.0 m
+page 320 sw19_255d: printed hours -8.8 s beside the grid. 233 minutes. Heading off by 1.4 degrees (median), 7.8 (90%), pitch by 0.5, least depth by 0.0 m
+page 333 sw19_259b: printed hours -8.8 s beside the grid. 479 minutes. Heading off by 1.9 degrees (median), 8.3 (90%), pitch by 0.5, least depth by 0.0 m
+page 197 sw19_241b: printed hours -8.7 s beside the grid. 287 minutes added, 11% of them touch the cut at 180 degrees. Least depth against sw19_241a in the table: 11.2 m apart (median)
+page 258 sw19_250a: printed hours -8.8 s beside the grid. 480 minutes added, 46% of them touch the cut at 180 degrees. Least depth against sw19_250b in the table: 2.2 m apart (median)
+page 260 sw19_250a: printed hours -8.8 s beside the grid. 215 minutes added, 19% of them touch the cut at 180 degrees. Least depth against sw19_250b in the table: 4.3 m apart (median)
+page 263 sw19_250a: printed hours -2.9 s beside the grid. 150 minutes added, 32% of them touch the cut at 180 degrees. Least depth against sw19_250b in the table: 4.9 m apart (median)
+page 266 sw19_250a: printed hours -3.0 s beside the grid. 130 minutes added, 35% of them touch the cut at 180 degrees. Least depth against sw19_250b in the table: 4.5 m apart (median)
+
+$ python3 north.py PDF TABLE.npz
+page 92: drawn heading less that of the table for sw17_182a, 669 minutes away from the cut: -0.1 degrees (median)
+page 108: drawn heading less that of the table for sw17_182b, 472 minutes away from the cut: -0.1 degrees (median)
+the report draws pitch but no heading for: sw16_126a (page 2), sw16_130a (page 12), sw16_131a (page 22), sw16_134a (page 28), sw16_134b (page 34), sw16_135a (page 46), sw16_136a (page 58), sw17_184a (page 120)
+tag, pages, lowest and highest heading drawn, added, IGRF-14 at the place and day, difference
+sw17_179a 1 -172.6 180.0 +7.4 +7.5 -0.1
+sw17_180a 1 -172.7 180.0 +7.3 +7.6 -0.3
+sw17_182a 1 -167.4 180.0 +12.6 +7.2 +5.4
+sw17_182b 1 -167.5 180.0 +12.5 +6.8 +5.7
+sw17_186a 1 -174.1 180.0 +5.9 +6.6 -0.7
+sw17_186b 1 -174.3 180.0 +5.7 +5.8 -0.1
+sw17_188a 1 -172.7 180.0 +7.3 +7.5 -0.2
+sw17_191a 1 -172.7 180.0 +7.3 +7.4 -0.1
+sw19_241a 5 -173.6 180.0 +6.4 +6.5 -0.1
+sw19_241b 1 -173.5 180.0 +6.5 +6.5 +0.0
+sw19_243a 4 -171.8 180.0 +8.2 +8.5 -0.3
+sw19_244a 5 -171.8 180.1 +8.2 +7.9 +0.4
+sw19_245a 4 -171.8 180.0 +8.2 +7.9 +0.3
+sw19_248b 6 -172.4 180.0 +7.6 +8.0 -0.4
+sw19_250a 5 -172.4 180.0 +7.6 +8.0 -0.4
+sw19_253b 4 -172.5 180.0 +7.5 +7.9 -0.4
+sw19_253c 3 -172.4 180.0 +7.6 +7.9 -0.3
+sw19_254a 5 -172.9 180.0 +7.1 +7.0 +0.1
+sw19_255b 5 -172.5 180.0 +7.5 +7.8 -0.3
+sw19_255c 3 -172.5 180.0 +7.5 +7.8 -0.3
+sw19_255d 2 -172.5 180.0 +7.5 +7.8 -0.3
+sw19_259b 6 -172.5 180.0 +7.5 +7.8 -0.4
+22 tags, 20 within 1 degree, largest of these 0.7. The others: sw17_182a +5.4, sw17_182b +5.7
+
+$ python3 norway.py compass TABLE.npz
+sw05_196a no places
+sw05_199a no places
+sw05_199b no places
+sw05_199c no places
+sw08_152a seen +0.25 (mirrored -0.15) on 4 legs
+sw09_141a seen +0.97 (mirrored -0.53) on 9 legs
+sw09_142a seen +0.92 (mirrored -0.43) on 13 legs
+sw09_153a no places
+sw09_160a seen +0.95 (mirrored -0.11) on 12 legs
+sw10_147a seen +0.45 (mirrored +0.08) on 13 legs
+sw10_149a seen +0.89 (mirrored -0.61) on 12 legs
+sw10_150a seen +0.72 (mirrored +0.48) on 12 legs
+sw16_126a seen -0.34 (mirrored +0.59) on 15 legs; track -0.34 (mirrored +0.59) on 15 legs; track goes straight on in 95% of its minutes
+sw16_130a seen +0.65 (mirrored +0.58) on 12 legs; track +0.65 (mirrored +0.58) on 12 legs; track goes straight on in 95% of its minutes
+sw16_131a no places
+sw16_134a seen +0.79 (mirrored -0.20) on 4 legs; track +0.72 (mirrored -0.27) on 5 legs; track goes straight on in 86% of its minutes
+sw16_134b seen +0.45 (mirrored +0.18) on 15 legs; track +0.45 (mirrored +0.18) on 15 legs; track goes straight on in 91% of its minutes
+sw16_135a seen +0.41 (mirrored +0.58) on 13 legs; track +0.41 (mirrored +0.58) on 13 legs; track goes straight on in 93% of its minutes
+sw16_136a seen +0.51 (mirrored +0.51) on 15 legs; track +0.51 (mirrored +0.51) on 15 legs; track goes straight on in 93% of its minutes
+sw17_179a seen +0.84 (mirrored +0.58) on 12 legs; track +0.85 (mirrored +0.50) on 17 legs; track goes straight on in 15% of its minutes
+sw17_180a seen +0.92 (mirrored +0.53) on 12 legs; track +0.94 (mirrored +0.25) on 15 legs; track goes straight on in 6% of its minutes
+sw17_182a track +0.79 (mirrored -0.29) on 20 legs; track goes straight on in 18% of its minutes
+sw17_182b seen +0.92 (mirrored -0.05) on 12 legs; track +0.99 (mirrored -0.04) on 12 legs; track goes straight on in 14% of its minutes
+sw17_184a seen +0.82 (mirrored +0.77) on 13 legs; track +0.66 (mirrored +0.68) on 15 legs; track goes straight on in 81% of its minutes
+sw17_186a track +1.00 (mirrored -0.28) on 16 legs; track goes straight on in 13% of its minutes
+sw17_186b seen +0.87 (mirrored +0.24) on 13 legs; track +0.94 (mirrored +0.16) on 13 legs; track goes straight on in 15% of its minutes
+sw17_188a seen +0.89 (mirrored -0.07) on 16 legs; track +0.95 (mirrored -0.07) on 16 legs; track goes straight on in 12% of its minutes
+sw17_191a seen +0.91 (mirrored -0.02) on 15 legs; track +0.89 (mirrored -0.07) on 15 legs; track goes straight on in 15% of its minutes
+sw19_241a track +0.97 (mirrored +0.15) on 20 legs; track goes straight on in 23% of its minutes
+sw19_241b no places
+sw19_243a seen +0.99 (mirrored +0.94) on 9 legs; track +0.99 (mirrored +0.69) on 20 legs; track goes straight on in 12% of its minutes
+sw19_244a seen +0.80 (mirrored +0.68) on 15 legs; track +0.95 (mirrored +0.16) on 31 legs; track goes straight on in 20% of its minutes
+sw19_245a seen +0.74 (mirrored +0.04) on 11 legs; track +0.99 (mirrored +0.28) on 12 legs; track goes straight on in 7% of its minutes
+sw19_248b track +0.97 (mirrored +0.49) on 14 legs; track goes straight on in 12% of its minutes
+sw19_250a no places
+sw19_250b track +0.94 (mirrored -0.45) on 18 legs; track goes straight on in 8% of its minutes
+sw19_253b track +0.91 (mirrored +0.28) on 8 legs; track goes straight on in 8% of its minutes
+sw19_253c track +0.85 (mirrored -0.16) on 16 legs; track goes straight on in 28% of its minutes
+sw19_254a track +0.98 (mirrored -0.05) on 20 legs; track goes straight on in 10% of its minutes
+sw19_255b track +0.92 (mirrored +0.22) on 17 legs; track goes straight on in 9% of its minutes
+sw19_255c track +0.90 (mirrored +0.48) on 8 legs; track goes straight on in 10% of its minutes
+sw19_255d track +0.94 (mirrored -0.95) on 3 legs; track goes straight on in 6% of its minutes
+sw19_259a track +0.77 (mirrored -0.12) on 5 legs; track goes straight on in 7% of its minutes
+sw19_259b seen +0.72 (mirrored +0.14) on 21 legs; track +0.88 (mirrored +0.15) on 20 legs; track goes straight on in 16% of its minutes
+way between sightings less heading, degrees: 179a +7, 180a +3, 182b -8, 186b +4, 188a -8, 191a +4, 243a -2, 244a -4, 245a +7, 259b +11 mean +1.3, standard error 2.1
+
+$ python3 norway.py twins TABLE.npz
+sw19_250a sw19_250b least depth apart by 2.9 m (median)
+   all: 975 minutes, a less b -1.3 degrees on average, apart by 6.1 (median), 17.4 (90%)
+   before any sonar of the ship: 704 minutes, a less b -0.0 degrees on average, apart by 5.5 (median), 15.8 (90%)
+   deeper than 100 m: 704 minutes, a less b -0.3 degrees on average, apart by 6.3 (median), 20.5 (90%)
+   pointing up or down by 0 to 30 degrees: 528 minutes, a less b -1.1 degrees on average, apart by 5.3 (median), 14.1 (90%)
+   pointing up or down by 30 to 60 degrees: 208 minutes, a less b -1.2 degrees on average, apart by 5.5 (median), 15.1 (90%)
+   pointing up or down by 60 to 90 degrees: 239 minutes, a less b -1.8 degrees on average, apart by 9.5 (median), 35.7 (90%)
+   hours 0 to 2: 120 minutes, a less b +0.9 degrees on average, apart by 6.0 (median), 20.1 (90%)
+   hours 2 to 4: 120 minutes, a less b +0.7 degrees on average, apart by 5.3 (median), 13.3 (90%)
+   hours 4 to 6: 120 minutes, a less b -0.1 degrees on average, apart by 3.9 (median), 13.8 (90%)
+   hours 6 to 8: 120 minutes, a less b +0.5 degrees on average, apart by 3.3 (median), 12.6 (90%)
+   hours 8 to 10: 120 minutes, a less b +0.2 degrees on average, apart by 7.0 (median), 15.8 (90%)
+   hours 10 to 12: 120 minutes, a less b -2.4 degrees on average, apart by 8.0 (median), 23.0 (90%)
+   hours 12 to 14: 120 minutes, a less b -5.6 degrees on average, apart by 10.6 (median), 20.5 (90%)
+   hours 14 to 16: 120 minutes, a less b -4.9 degrees on average, apart by 7.4 (median), 22.6 (90%)
+   hours 16 to 18: 15 minutes, a less b +2.3 degrees on average, apart by 8.1 (median), 16.1 (90%)
+   hour 10 to the first test signal of the ship: 104 minutes, a less b -3.0 degrees on average, apart by 8.0 (median), 22.2 (90%)
+   our score, deeper than 100 m: +0.977 on 704 minutes, before any sonar of the ship +0.977 on 499
+   the same with the clock of a moved by 30 to 180 minutes: +0.187
+
+$ python3 norway.py known S06
+sw15_061a sw15_061b: published +0.442, again +0.442 on 84 minutes, from means of whole minutes +0.438 on 84
+sw15_061a sw15_061c: published +0.654, again +0.654 on 53 minutes, from means of whole minutes +0.649 on 53
+sw15_090c sw15_090a: published +0.595, again +0.595 on 178 minutes, from means of whole minutes +0.590 on 178
+sw15_090c sw15_090b: published +0.586, again +0.586 on 162 minutes, from means of whole minutes +0.569 on 162
+sw15_078a sw15_078b: published -0.134, again -0.134 on 96 minutes, from means of whole minutes -0.120 on 96
+sw15_078a sw15_078c: published +0.368, again +0.368 on 295 minutes, from means of whole minutes +0.349 on 295
+sw15_078b sw15_078c: published +0.401, again +0.401 on 90 minutes, from means of whole minutes +0.389 on 90
+sw15_090a sw15_090b: published +0.611, again +0.611 on 269 minutes, from means of whole minutes +0.602 on 269
+sw15_091a sw15_091b: published +0.495, again +0.495 on 247 minutes, from means of whole minutes +0.483 on 247
+sw15_100a sw15_100b: published +0.600, again +0.600 on 64 minutes, from means of whole minutes +0.580 on 64
+mean of the ten from whole minutes +0.453, with the minutes of the second whale 36 s off +0.448
+
+$ python3 norway.py size TABLE.npz
+18 July 2005: 199a-199b 76 minutes, no positions, 199a-199c 45 minutes, no positions, 199b-199c 78 minutes, no positions 
+12 September 2019: 255b-255c 130 minutes, km 5.0 (3.9 to 6.6) 
+16 September 2019: 259a-259b 169 minutes, km 4.4 (3.5 to 5.9) 
+29 August 2019: 241a-241b 78 minutes, no positions (together)
+1 July 2017: 182a-182b 56 minutes, km 15.7 (5.9 to 23.1) (far apart, no vote)
+5 July 2017: 186a-186b 149 minutes, km 45.8 (40.2 to 53.8) (far apart, no vote)
+2 September 2019: 244a-245a 87 minutes, km 18.1 (15.3 to 21.0) (far apart, no vote)
+199a-199b: rows of the same minute begin 28 s apart. Dolphins, pilot or killer whales marked on a in 0, on b in 0 of 76 minutes
+199a-199c: rows of the same minute begin 25 s apart. Dolphins, pilot or killer whales marked on a in 0, on b in 0 of 45 minutes
+199b-199c: rows of the same minute begin 3 s apart. Dolphins, pilot or killer whales marked on a in 0, on b in 0 of 78 minutes
+255b-255c: rows of the same minute begin 34 s apart. Dolphins, pilot or killer whales marked on a in 74, on b in 44 of 130 minutes
+259a-259b: rows of the same minute begin 36 s apart. Dolphins, pilot or killer whales marked on a in 60, on b in 16 of 169 minutes
+182a-182b: rows of the same minute begin 41 s apart. Dolphins, pilot or killer whales marked on a in 7, on b in 9 of 56 minutes
+186a-186b: rows of the same minute begin 7 s apart. Dolphins, pilot or killer whales marked on a in 23, on b in 133 of 149 minutes
+244a-245a: rows of the same minute begin 6 s apart. Dolphins, pilot or killer whales marked on a in 48, on b in 0 of 87 minutes
+18 July 2005, minutes with a sonar mark before the first trial: 199a 256 from 11:36 to 15:51, 199b 213 from 13:13 to 16:45, 199c 228 from 15:27 to 19:14. Minutes that count with and without the hour after them: 199a-199b 76 and 116, 199a-199c 45 and 98, 199b-199c 78 and 137
+12 September 2019, minutes with a sonar mark before the first trial: 255b 2 from 07:31 to 13:14, 255c 1 from 15:06 to 15:06. Minutes that count with and without the hour after them: 255b-255c 130 and 175
+16 September 2019, minutes with a sonar mark before the first trial: none. Minutes that count with and without the hour after them: 259a-259b 169 and 169
+12 September, 255c-255d, no vote: km 1.8 (0.8 to 3.5) ; 254a to b, c and d of that day, all common minutes: km 56 51 49
+km apart in the middle of the common time: 19_255b-255c 6.1, 19_255b-255d 5.8, 19_255c-255d 1.5, 19_254a-255b 54.7, 19_254a-255c 50.6, 19_254a-255d 49.3, 19_259a-259b 3.7, 17_182a-182b 32.9, 17_186a-186b 56.3, 19_244a-245a 24.1
+33 tags for chance: sw05_196a sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw09_142a sw09_153a sw09_160a sw10_147a sw10_149a sw10_150a sw17_179a sw17_180a sw17_182a sw17_182b sw17_186a sw17_186b sw17_188a sw17_191a sw19_241a sw19_243a sw19_244a sw19_245a sw19_248b sw19_250b sw19_253b sw19_254a sw19_255b sw19_255c sw19_255d sw19_259a sw19_259b
+moved clocks that can be used, of 62: 199a-199b 58, 199a-199c 26, 199b-199c 58, 255b-255c 62, 259a-259b 62, 241a-241b 25
+each day by chance: mean [0.032 0.026 0.023 0.03 ] standard deviation [0.158 0.241 0.242 0.25 ]
+three days by chance +0.027, 95% below +0.227, 5% below -0.185. Needed for yes +0.227
+without 12 September 2019 by chance +0.027, 95% below +0.258, 5% below -0.216. Needed for yes +0.258
+without 18 July 2005 needed for yes +0.293
+without 16 September 2019 needed for yes +0.263
+less the moved clock by chance -0.001, 95% below +0.147. Needed for the moment +0.149
+three far days by chance +0.028, limit +0.262
+a common course planted in whales of different days: mean score, yes (without the differences between days), the moment found
+   +0.11    6%   23%
+   +0.16   15%   34%
+   +0.23   30%   53%
+   +0.30   58%   70%
+day means off Dominica [0.548 0.597 0.212 0.495 0.6  ], mean +0.490, standard deviation 0.162, one-sided 95% bound 0.383
+how often each answer comes. The pair that dived together has a true score of 0.49
+true score  spread of days    yes  unclear     no    unclear without the condition on the pair. First rows: chance only
+   +0.03       0.00            2%     60%    38%       53%
+   +0.03       0.16            5%     59%    36%       50%
+   +0.03       0.38           14%     55%    31%       42%
+   +0.15       0.00           16%     73%    12%       70%
+   +0.15       0.16           21%     64%    15%       61%
+   +0.15       0.38           28%     54%    19%       47%
+   +0.30       0.00           57%     42%     1%       42%
+   +0.30       0.16           54%     44%     3%       43%
+   +0.30       0.38           49%     43%     9%       40%
+   +0.42       0.00           85%     15%     0%       15%
+   +0.42       0.16           78%     21%     0%       21%
+   +0.42       0.38           66%     30%     4%       29%
+   +0.48       0.00           92%      7%     0%        7%
+   +0.48       0.16           87%     13%     0%       13%
+   +0.48       0.38           72%     26%     2%       25%
+the pair passes +0.227 by chance in 22%
+Same year and the same hour of the day, on other days (a course that the place gives): +0.021 on 64 pairs, standard deviation 0.21

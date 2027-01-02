@@ -1,0 +1,107 @@
+DO THE WAYS MEET? Clicks sorted at two microphones, one whale: m between the two ways of after.py in the middle of the time that both cover (45 s more on either side)
+   P A 0 and B 0 at 118 s: 34, P A 0 and F 1 at 489 s: 710, Q A 1 and E 0 at 157 s: 111, R A 2 and F 0 at 186 s: 181, Q A 3 and E 0 at 274 s: 47, P A 4 and E 2 at 850 s: 173, P A 4 and F 1 at 628 s: 11, P A 4 and F 3 at 1029 s: 59, R A 5 and F 0 at 379 s: 99, R A 6 and F 2 at 1022 s: 7, R A 7 and F 2 at 994 s: 11, S B 1 and C 0 at 246 s: 62, S B 1 and E 1 at 246 s: 45, S B 2 and C 0 at 756 s: 91, S B 2 and E 1 at 832 s: 189, S C 0 and E 1 at 439 s: 32, P E 2 and F 1 at 780 s: 83, P E 2 and F 3 at 975 s: 278
+   18 pairs, in the middle 72 m
+
+ONE DEPTH AT TWO MICROPHONES
+m between the depths of one whale at two microphones within 20 s, in the middle of 42 pairs of lines of the test and 59 of the practice, by the speed of sound on the way over the surface
+   1496 m/s: 44 and 39, 1500 m/s: 34 and 32, 1504 m/s: 22 and 29, 1508 m/s: 18 and 21, 1512 m/s: 12 and 11, 1516 m/s: 17 and 7, 1520 m/s: 30 and 14, 1524 m/s: 39 and 25, 1528 m/s: 49 and 33, 1532 m/s: 57 and 40, 1536 m/s: 66 and 47, 1540 m/s: 78 and 55
+   best for the test 1513, for the practice 1516, for both together 1514 m/s: 12 and 8 m
+   two different whales at two microphones within 20 s, with 1514 m/s: 123 m, 156 pairs of lines; within 30 m: 17 in 100, one whale: 79 in 100
+
+   the test: whale, microphone and whale of the ear, s, depth m | the other microphone
+   P: A 0 64 s 696 m | B 0 74 s 726 m
+   P: A 0 94 s 677 m | B 0 74 s 726 m
+   P: A 0 94 s 677 m | B 0 104 s 698 m
+   P: A 0 428 s 799 m | F 1 435 s 787 m
+   P: A 0 458 s 772 m | F 1 465 s 761 m
+   P: A 0 544 s 726 m | F 1 550 s 711 m
+   P: A 4 588 s 701 m | F 1 595 s 698 m
+   P: A 4 678 s 759 m | F 1 680 s 758 m
+   P: E 2 740 s 811 m | F 1 760 s 787 m
+   P: A 4 744 s 793 m | E 2 740 s 811 m
+   P: A 4 744 s 793 m | F 1 760 s 787 m
+   P: E 2 770 s 796 m | F 1 760 s 787 m
+   P: E 2 770 s 796 m | F 1 790 s 762 m
+   P: A 4 898 s 652 m | E 2 890 s 670 m
+   P: A 4 944 s 632 m | E 2 960 s 655 m
+   P: A 4 1068 s 656 m | F 3 1065 s 677 m
+   Q: A 1 128 s 662 m | E 0 125 s 682 m
+   Q: A 1 158 s 653 m | E 0 155 s 685 m
+   Q: A 1 188 s 655 m | E 0 185 s 699 m
+   Q: A 3 258 s 664 m | E 0 260 s 700 m
+   Q: A 3 288 s 644 m | E 0 290 s 678 m
+   R: A 2 164 s 807 m | F 0 170 s 808 m
+   R: A 2 294 s 839 m | F 0 300 s 819 m
+   R: A 5 378 s 803 m | F 0 380 s 822 m
+   R: A 6 874 s 1135 m | F 2 885 s 1130 m
+   R: A 6 918 s 1109 m | F 2 915 s 1113 m
+   R: A 7 978 s 1068 m | F 2 975 s 1072 m
+   R: A 6 1098 s 1022 m | F 2 1095 s 1029 m
+   R: A 6 1158 s 1003 m | F 2 1165 s 1000 m
+   S: B 1 158 s 632 m | E 1 155 s 625 m
+   S: B 1 188 s 636 m | C 0 194 s 628 m
+   S: B 1 188 s 636 m | E 1 190 s 624 m
+   S: C 0 194 s 628 m | E 1 190 s 624 m
+   S: C 0 228 s 630 m | E 1 240 s 619 m
+   S: B 1 258 s 631 m | E 1 240 s 619 m
+   S: B 1 334 s 641 m | C 0 334 s 639 m
+   S: B 1 334 s 641 m | E 1 325 s 629 m
+   S: C 0 334 s 639 m | E 1 325 s 629 m
+   S: C 0 544 s 658 m | E 1 550 s 657 m
+   S: C 0 724 s 649 m | E 1 740 s 609 m
+   S: B 2 788 s 613 m | E 1 785 s 579 m
+   S: B 2 818 s 626 m | E 1 815 s 573 m
+
+EVERY WHALE OF THE EAR, medians over its lines: whale | distance, depth | by the ear of the plan | wrong by | height of the microphone that would fit
+   A 0 P | 3320 m, 726 m | 1694 m, 370 m | -50 in 100, -361 m | 12.3 m
+   A 1 Q | 2385 m, 662 m | 1359 m, 394 m | -43 in 100, -269 m | 10.0 m
+   A 2 R | 2285 m, 814 m | 2051 m, 712 m | -10 in 100, -103 m | 5.6 m
+   A 3 Q | 2243 m, 664 m | 3685 m, 993 m | +64 in 100, +316 m | 1.9 m
+   A 4 P | 3182 m, 746 m | 2927 m, 637 m | -8 in 100, -102 m | 5.4 m
+   A 5 R | 1918 m, 775 m | 1821 m, 716 m | -5 in 100, -57 m | 5.0 m
+   A 6 R | 1933 m, 1027 m | 1732 m, 913 m | -10 in 100, -112 m | 5.8 m
+   A 7 R | 1927 m, 1061 m | 1824 m, 985 m | -5 in 100, -77 m | 5.3 m
+   B 0 P | 7386 m, 694 m | 7634 m, 489 m | +3 in 100, -203 m | 5.2 m
+   B 1 S | 3909 m, 632 m | 3946 m, 567 m | +1 in 100, -66 m | 4.7 m
+   B 2 S | 3522 m, 615 m | 3053 m, 485 m | -13 in 100, -129 m | 5.8 m
+   C 0 S | 3550 m, 645 m | 2484 m, 424 m | -30 in 100, -225 m | 7.9 m
+   E 0 Q | 5011 m, 685 m | 4494 m, 515 m | -10 in 100, -167 m | 5.9 m
+   E 1 S | 1529 m, 624 m | 1402 m, 563 m | -7 in 100, -55 m | 5.1 m
+   E 2 P | 4436 m, 670 m | 3788 m, 500 m | -15 in 100, -177 m | 6.2 m
+   F 0 R | 5502 m, 819 m | 4414 m, 546 m | -20 in 100, -262 m | 7.4 m
+   F 1 P | 4947 m, 760 m | 3939 m, 516 m | -21 in 100, -239 m | 7.2 m
+   F 2 R | 5910 m, 1072 m | 5775 m, 893 m | -2 in 100, -177 m | 6.0 m
+   F 3 P | 5327 m, 671 m | 4101 m, 424 m | -23 in 100, -246 m | 7.3 m
+   G 0 O | 1103 m, 700 m | 1046 m, 650 m | -6 in 100, -45 m | 5.0 m
+   G 1 O | 1122 m, 674 m | 952 m, 587 m | -16 in 100, -87 m | 6.0 m
+   H 0 O | 4537 m, 674 m | 4095 m, 518 m | -10 in 100, -154 m | 5.9 m
+   I 0 O | 4471 m, 670 m | 4269 m, 560 m | -4 in 100, -120 m | 5.3 m
+   J 0 O | 3083 m, 668 m | 3346 m, 662 m | +9 in 100, -8 m | 4.2 m
+
+THE TEST, the ear with other numbers
+   as planned: distance wrong by 10 in 100 in the middle of 19 whales, within 20: 13, within 10: 7; depth wrong by 177 m; 11 pairs: 13 in 100
+      A 0 -50 (-361 m), A 1 -43 (-268 m), A 2 -10 (-103 m), A 3 +64 (+316 m), A 4 -8 (-102 m), A 5 -5 (-57 m), A 6 -10 (-112 m), A 7 -5 (-77 m), B 0 +3 (-203 m), B 1 +1 (-66 m), B 2 -13 (-129 m), C 0 -30 (-225 m), E 0 -10 (-167 m), E 1 -7 (-55 m), E 2 -15 (-177 m), F 0 -20 (-262 m), F 1 -21 (-239 m), F 2 -2 (-177 m), F 3 -23 (-246 m)
+   a pulse of the head has to be seen after the surface echo, too (1.5): distance wrong by 10 in 100 in the middle of 19 whales, within 20: 15, within 10: 8; depth wrong by 137 m; 11 pairs: 11 in 100
+      A 0 -13 (-137 m), A 1 -11 (-92 m), A 2 -10 (-103 m), A 3 +64 (+316 m), A 4 -8 (-102 m), A 5 -5 (-57 m), A 6 -3 (-60 m), A 7 -5 (-77 m), B 0 +3 (-203 m), B 1 +1 (-66 m), B 2 -13 (-129 m), C 0 -30 (-225 m), E 0 -10 (-167 m), E 1 -7 (-55 m), E 2 -15 (-177 m), F 0 -20 (-262 m), F 1 -21 (-239 m), F 2 -2 (-177 m), F 3 -23 (-246 m)
+   and 1514 m/s on the way over the surface: distance wrong by 12 in 100 in the middle of 19 whales, within 20: 14, within 10: 6; depth wrong by 95 m; 11 pairs: 15 in 100
+      A 0 -15 (-105 m), A 1 -12 (-71 m), A 2 -12 (-82 m), A 3 +57 (+346 m), A 4 -10 (-72 m), A 5 -6 (-39 m), A 6 -5 (-42 m), A 7 -7 (-59 m), B 0 -8 (-69 m), B 1 -3 (-21 m), B 2 -15 (-95 m), C 0 -31 (-199 m), E 0 -14 (-110 m), E 1 -8 (-39 m), E 2 -18 (-132 m), F 0 -24 (-209 m), F 1 -24 (-192 m), F 2 -10 (-113 m), F 3 -26 (-193 m)
+   and 5.0 m over the ground: distance wrong by 6 in 100 in the middle of 19 whales, within 20: 16, within 10: 13; depth wrong by 56 m; 11 pairs: 9 in 100
+      A 0 -9 (-64 m), A 1 -6 (-33 m), A 2 -6 (-42 m), A 3 +65 (+388 m), A 4 -5 (-33 m), A 5 -0 (-0 m), A 6 -1 (-4 m), A 7 -3 (-22 m), B 0 -2 (-21 m), B 1 +3 (+22 m), B 2 -9 (-56 m), C 0 -26 (-165 m), E 0 -9 (-67 m), E 1 -1 (-5 m), E 2 -12 (-89 m), F 0 -19 (-166 m), F 1 -19 (-151 m), F 2 -6 (-69 m), F 3 -21 (-155 m)
+   and 5.5 m over the ground: distance wrong by 4 in 100 in the middle of 19 whales, within 20: 17, within 10: 14; depth wrong by 30 m; 11 pairs: 5 in 100
+      A 0 -4 (-26 m), A 1 +0 (+2 m), A 2 -1 (-6 m), A 3 +71 (+424 m), A 4 +1 (+4 m), A 5 +6 (+35 m), A 6 +4 (+30 m), A 7 +1 (+12 m), B 0 +3 (+24 m), B 1 +9 (+62 m), B 2 -3 (-20 m), C 0 -21 (-133 m), E 0 -3 (-27 m), E 1 +5 (+28 m), E 2 -6 (-49 m), F 0 -14 (-127 m), F 1 -14 (-113 m), F 2 -3 (-33 m), F 3 -16 (-118 m)
+   and 6.0 m over the ground: distance wrong by 7 in 100 in the middle of 19 whales, within 20: 18, within 10: 13; depth wrong by 58 m; 11 pairs: 7 in 100
+      A 0 +1 (+9 m), A 1 +6 (+35 m), A 2 +4 (+28 m), A 3 +77 (+456 m), A 4 +6 (+39 m), A 5 +11 (+68 m), A 6 +8 (+61 m), A 7 +5 (+42 m), B 0 +7 (+65 m), B 1 +15 (+99 m), B 2 +2 (+14 m), C 0 -16 (-102 m), E 0 +1 (+10 m), E 1 +12 (+58 m), E 2 -1 (-12 m), F 0 -10 (-90 m), F 1 -9 (-77 m), F 2 -0 (-1 m), F 3 -11 (-83 m)
+
+THE PRACTICE DAY, the ear with other numbers
+   as planned: distance wrong by 9 in 100 in the middle of 5 whales, within 20: 5, within 10: 3; depth wrong by 87 m; 4 pairs: 10 in 100
+      G 0 -6 (-45 m), G 1 -16 (-87 m), H 0 -10 (-154 m), I 0 -4 (-120 m), J 0 +9 (-8 m)
+   a pulse of the head has to be seen after the surface echo, too (1.5): distance wrong by 9 in 100 in the middle of 5 whales, within 20: 5, within 10: 3; depth wrong by 87 m; 4 pairs: 10 in 100
+      G 0 -6 (-45 m), G 1 -16 (-87 m), H 0 -10 (-154 m), I 0 -4 (-120 m), J 0 +9 (-8 m)
+   and 1514 m/s on the way over the surface: distance wrong by 9 in 100 in the middle of 5 whales, within 20: 5, within 10: 3; depth wrong by 66 m; 4 pairs: 11 in 100
+      G 0 -7 (-32 m), G 1 -17 (-75 m), H 0 -14 (-106 m), I 0 -9 (-66 m), J 0 +4 (+26 m)
+   and 5.0 m over the ground: distance wrong by 9 in 100 in the middle of 5 whales, within 20: 5, within 10: 4; depth wrong by 52 m; 4 pairs: 7 in 100
+      G 0 -0 (-1 m), G 1 -11 (-52 m), H 0 -9 (-66 m), I 0 -3 (-25 m), J 0 +9 (+62 m)
+   and 5.5 m over the ground: distance wrong by 5 in 100 in the middle of 5 whales, within 20: 5, within 10: 4; depth wrong by 28 m; 4 pairs: 5 in 100
+      G 0 +6 (+29 m), G 1 -5 (-25 m), H 0 -4 (-28 m), I 0 +2 (+13 m), J 0 +14 (+94 m)
+   and 6.0 m over the ground: distance wrong by 7 in 100 in the middle of 5 whales, within 20: 5, within 10: 3; depth wrong by 48 m; 4 pairs: 7 in 100
+      G 0 +12 (+56 m), G 1 +0 (+1 m), H 0 +1 (+6 m), I 0 +7 (+48 m), J 0 +18 (+123 m)

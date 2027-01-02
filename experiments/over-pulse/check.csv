@@ -1,0 +1,6 @@
+role,date,confirmed,other_rows,long,simultaneous,invalid,eligible,pulse_right,pulse_wrong,pulse_hold,time_right,time_wrong,time_hold,tracker_right,tracker_wrong
+DEV,all,56,0,0,0,11,45,34,10,1,6,39,0,4,41
+DEV,sw090,56,0,0,0,11,45,34,10,1,6,39,0,4,41
+HELD,all,13,0,0,0,4,9,8,1,0,9,0,0,2,7
+HELD,sw091,7,0,0,0,2,5,4,1,0,5,0,0,0,5
+HELD,sw119,6,0,0,0,2,4,4,0,0,4,0,0,2,2

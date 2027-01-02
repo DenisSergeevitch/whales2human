@@ -1,0 +1,92 @@
+page,study,read,kind,state_on_the_page,ours,cited_on_the_guide
+theories/current/caller-audio.md,T-748,full,label checked,inconclusive by its plan; labels behave as loudness labels,yes,yes
+theories/current/audio-ipi.md,T-748,full,label checked,published spacing of other whales not trustworthy by its rule,yes,yes
+theories/current/two-tag-labels.md,T-749,full,label checked,evidence gap,yes,yes
+theories/current/array-identity.md,T-750,full,label checked,evidence gap,yes,yes
+theories/current/stereo-caller-label.md,T-914,full,label checked,survives by its rule for one result; exploratory; evidence gap for two others,yes,yes
+theories/current/pair-voice.md,#747,full,label checked,two voices on two dates by its rule; bout level only on 31 March 2015; third date inconclusive,yes,yes
+experiments/s07-join-audit/README.md,#1011,full,source checked,48 kHz and 44.1 kHz stereo clips contradicted,yes,yes
+theories/current/cross-view-callers.md,T-1940,full,label checked,"frozen gates met, but they could not settle the question",no,yes
+theories/current/role-arrival.md,T-395,full,label checked,roles track arrival difference by its rule; rests on one recording,no,yes
+theories/current/depth-credit.md,T-877,full,label checked,insufficient,no,yes
+theories/current/voice-marker.md,T-71,full,label checked,inconclusive,no,yes
+theories/failed/credit-check.md,T-650,full,label checked,advantages miss the planned margin,no,
+theories/failed/role-permutation.md,T-714,full,label checked,30 of 279 links stay in conflict,no,yes
+theories/current/role-renaming.md,T-711,full,label checked,inconclusive; two files agree on every number,no,
+theories/current/one-name.md,T-2595,full,label checked,numbers start again on sw061b; own question undecided,no,yes
+theories/current/number-two.md,T-2618,full,consequence,nine of eleven results stand; two cannot be told,no,yes
+theories/current/second-voice.md,T-2524,full,label checked,undecided; later check speaks for two whales in two recordings,no,yes
+theories/current/opening-pulse-pair.md,T-2633,full,label checked,planned margin held; agreement with labels only,no,yes
+theories/failed/wearer-rotation-match.md,T-2946,full,label checked,failed; level alone better,no,yes
+theories/failed/wearer-physics.md,T-1418,full,label checked,failed on 595 codas; inconclusive on 710,no,yes
+theories/failed/caller-transfer.md,#1050,full,label checked,rule retired,no,yes
+theories/failed/click-motion.md,T-2470,full,label checked,both rules retired,no,yes
+theories/failed/coda-814.md,T-814,full,label checked,H1 to H3 failed; H4 withdrawn as a rule,no,
+theories/failed/focal-band.md,T-787,full,label checked,rule retired,no,
+theories/failed/sensor-shape.md,T-202,full,label checked,general rule retired,no,yes
+theories/failed/ambient-context.md,T-2051,full,label checked,failed,no,
+theories/failed/two-view-pulses.md,T-479,full,label checked,rule retired,no,
+theories/current/pulse-portability.md,T-768,full,label checked,H1 and H4 passed; H2 and H3 failed; little evidence for the exact call,no,
+discoveries/pulse-views.md,T-85,full,label checked,cause open,no,
+theories/current/tag-position-voice.md,T-3277,full,label checked,undecided,no,yes
+theories/current/join-witness.md,T-762,full,label checked,H1 and H3 failed; H2 passed only pooled,no,
+theories/current/alternating-voices.md,T-176,full,label checked,favors the recorded grouping; identities open,no,
+theories/current/two-animals-tempo.md,T-2307,full,consequence,undecided,no,yes
+theories/failed/click-order.md,#383,full,label checked,prediction retired,no,
+theories/current/attached-source.md,T-3495,full,label checked,one moving point can supply all credited clicks,no,
+theories/current/interference.md,T-319,full,label checked,inconclusive,no,
+theories/current/caller-checks.md,T-3465,full,consequence,122 exact judgments settle its scores,no,
+theories/current/turn-consensus.md,T-3445,full,consequence,rule loses under every cheapest reconciliation,no,
+theories/failed/photo-names.md,T-2547,full,label checked,not shown; test too weak,no,yes
+discoveries/who-clicks.md,T-2686,full,label checked,questions 1 to 3 pass off Norway; codas off Hawaii tie with the last caller,no,yes
+theories/current/caller-by-type.md,#1275,full,label used,prediction failed; 5R1 a lead,no,
+theories/failed/caller-variability.md,#1501,full,label used,short of the planned gain,no,
+theories/failed/pulse-passport.md,T-609,full,label checked,failed improvement,no,
+experiments/caller-truth-screen.md,T-1950,full,search,no usable open collection found,no,yes
+experiments/caller-located-papers.md,T-3257,full,search,no usable open collection found,no,yes
+theories/current/wrong-labels.md,T-1232,full,consequence,"only wrong labels fit in 2014 to 2016, only holding back fits in 2018, by its rule",no,yes
+theories/current/hidden-beat.md,T-1315,full,consequence,only holding back fits in 2014 to 2016; not separable in 2018,no,yes
+theories/failed/audio-caller-check.md,T-1059,full,consequence,inconclusive after review,no,yes
+theories/current/listener-rule.md,T-1081,full,consequence,undetermined,no,
+theories/current/wearer-join.md,T-737,full,consequence,supported as frozen; exploratory,no,
+theories/current/may-wearer-join.md,T-737,full,consequence,"supported (transferred, exploratory)",no,yes
+theories/current/join-cycle.md,T-548,full,consequence,supported as frozen; weakened by later checks,no,yes
+theories/current/double-marks.md,T-2538,full,consequence,stands by its published rule; size undecided,no,
+theories/current/known-callers.md,T-2627,full,consequence,"planned yes, narrow; wrong labels the strongest rival",no,yes
+theories/failed/answering-alone.md,T-2357,full,consequence,answers alone rejected for 2014 to 2016; not repeated elsewhere,no,yes
+theories/failed/humpback-reply.md,T-2408,full,consequence,not shown; another species,no,
+theories/failed/hidden-turns.md,T-248,full,consequence,choice of target can reverse a comparison,no,yes
+experiments/credit-consistent-alternation/results.md,#2517,full,consequence,robustness criterion failed,no,
+theories/failed/size-reply.md,T-403,full,consequence,fails,no,
+discoveries/dive.md,W02,full,consequence,exploratory; weakened on later dates,no,
+theories/current/pair-range.md,T-297,full,consequence,not supported; formal verdict inconclusive,no,yes
+theories/current/paired-descent.md,T01 / #14,full,consequence,inconclusive,no,
+theories/current/own-tag-reply.md,T-208,full,consequence,failed instrument,no,yes
+theories/failed/reply-gap-marks.md,T-404,full,source checked,missing wearer marks do not explain the shortage; exploratory check,no,yes
+theories/current/missing-codas.md,T-1647,full,source checked,about 10% of codas missing by AI judges,no,
+theories/current/may-arrival-order.md,#988,full,source checked,evidence gap,no,
+theories/current/covered-calls.md,T-1512,full,source checked,overlapping calls listed inside annotated exchanges,no,
+discoveries/turned-whale.md,T-2788,full,label checked,turning excluded as the main source; males off Maine,no,
+experiments/tag-off/README.md,T-298 / #1953,full,label checked,25 of 50 wearer codas of sw106a after the tag came off; no main verdict changes,no,yes
+theories/current/cold-head.md,T-1671,full,label checked,undecided on depth; sw106a seems to hold two whales under the wearer label,no,yes
+theories/failed/click-source-clocks.md,T-3643,full,label checked,movement prediction failed; arrival order open,no,yes
+theories/current/stereo-bands.md,T02 audit of #914,full,label checked,whole calls clear the planned comparison; opening question open,no,yes
+theories/failed/tag-order.md,T-751,full,label checked,rule retired,no,yes
+experiments/click-imprint/illustration.md,T-2648,full,label checked,none passed; printed names for 15 of 51 double credits,no,yes
+theories/current/human-control.md,T-1419,full,consequence,"one listener test sees people, the other misses them; wrong labels fool the first",no,yes
+theories/failed/role-one.md,T-21,full,label checked,do not use the number alone to identify a listener,no,yes
+experiments/pulse-path-bounds/README.md,#3648,full,label checked,two profiles do not require different delays,no,yes
+experiments/recheck-reciprocal-range/README.md,#3004,full,label checked,direction of change in separation unresolved,no,
+theories/current/axis-tolerance.md,T-3808,full,label checked,one moving source stays compatible within centimetre bounds,no,
+theories/current/joining-summary.md,T-1408,full,guide,summary of 21 pages,no,yes
+tools/coda-pairs.md,T-3074,full,tool,list of codas that stand twice,no,yes
+theories/current/pause-summary.md,T-1402,full,guide,summary of 23 pages,no,yes
+theories/current/two-tag-order.md,T-81,in part,not used,,no,
+theories/current/louder.md,T-1616,in part,not used,,no,
+theories/current/closing-voice.md,#348,in part,not used,,no,
+theories/current/paired-snr.md,#1087,in part,not used,,no,
+theories/current/focal-radius.md,T-3489,in part,not used,,no,
+theories/failed/spectral-change.md,T-215,in part,not used,,no,
+theories/current/dayvoice.md,T-769,in part,not used,,no,
+theories/current/overlap-two-tags.md,T-3479,in part,not used,,no,
+theories/current/ntp-rangefinder-controls.md,T-295,in part,not used,,no,

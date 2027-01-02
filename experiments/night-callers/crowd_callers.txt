@@ -1,0 +1,16 @@
+whales that click every 1.4 s or slower: {'hatAMAR381': 1, 'hatAMAR509': 1, 'wilAMAR379': 1, 'bleAMAR384': 1, 'bleAMAR705': 1, 'hatAMAR378': 1, 'vacAMAR510': 36}
+of these with no other in the recording: 35 of 42
+  at Virginia canyons: 31 of 36
+  elsewhere: 4 of 6
+Virginia canyons, slow ones that are not alone, tracks in their recording: [('AMAR510.20200404T072211Z', 2), ('AMAR510.20200404T072211Z', 2), ('AMAR510.20200408T040213Z', 3), ('AMAR510.20200408T040213Z', 3), ('AMAR510.20200408T040213Z', 3)]
+all, as published                                    -2.3% (-3.6 to -1.2), 8459 whales, 714 days
+      only even tracks, as whale and as company      -2.6% (-4.0 to -1.3), 7193 whales, 694 days
+without slow ones                                    -2.1% (-3.4 to -1.0), 8417 whales, 699 days
+      only even tracks, as whale and as company      -2.3% (-3.6 to -1.0), 7151 whales, 678 days
+without Virginia canyons                             -2.0% (-3.4 to -0.9), 7952 whales, 615 days
+      only even tracks, as whale and as company      -2.2% (-3.5 to -1.0), 6695 whales, 595 days
+Virginia canyons alone
+  all, as published                                  -10.1% (-16.8 to -1.6), 507 whales, 99 days
+      only even tracks, as whale and as company      -10.0% (-16.8 to -1.6), 498 whales, 99 days
+  without slow ones                                  -4.4% (-7.6 to -1.3), 471 whales, 87 days
+      only even tracks, as whale and as company      -4.2% (-7.3 to -1.1), 462 whales, 86 days

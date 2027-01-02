@@ -58,6 +58,8 @@ other role speeds up. Greedily keeping distinct target rows gives
 10/26 vs 8/41. Without March 2 those eight training cases have zero
 joint positives, so neither model can complete that check.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the loss against the shifted cue is .00432 in place of .00762, and with one date left out it is a gain of .00067. On 2 March itself the current cue now does better than the shifted one. Cuts at other codas of that day do the same on 14 of 20 copies. The answer stays inconclusive.
+
 ## Coverage and replay
 
 [Sharma et al., S01](../../SOURCES.md#s01-dominica-dialogues).

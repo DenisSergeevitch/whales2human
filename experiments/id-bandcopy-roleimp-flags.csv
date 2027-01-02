@@ -1,0 +1,8 @@
+panel,background,template,same,other,match,quartets,blocks,same_bout_available,same_bout_agrees,other_bout_available,other_bout_agrees
+all,1,0,0,1,same_only,48,4,48,48,48,48
+all,0,1,1,0,same_only,16,4,16,16,16,16
+all,1,0,0,0,both,4,1,4,4,4,4
+all,0,0,0,0,both,4,1,4,4,4,4
+greedy,1,0,0,1,same_only,12,4,12,12,12,12
+greedy,1,0,0,0,both,1,1,1,1,1,1
+greedy,0,1,1,0,same_only,1,1,1,1,1,1

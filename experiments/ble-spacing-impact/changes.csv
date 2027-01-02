@@ -1,0 +1,8 @@
+scenario,gate,UTC_or_eligible_bin_in_time_order,passes
+edge+75,numeric,2019-11-05T18:47:27Z,1
+edge+75,old_ms,2019-11-05T18:47:27Z,1
+edge+75,new_ms,2019-11-05T18:47:27Z,1
+edge+75,bins,2019-11-05T18:47:27Z/eligible2,1
+edge+75,bins,2019-11-05T18:47:27Z/eligible3,1
+edge+75,bins,2019-11-05T18:47:27Z/eligible4,1
+edge+75,bins,2019-11-05T18:47:27Z/eligible5,1

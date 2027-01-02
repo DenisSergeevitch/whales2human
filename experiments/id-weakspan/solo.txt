@@ -1,0 +1,15 @@
+pair method n solo_A B both neither tracked_A B both neither solo_without_anchor
+1 recent_past 17 3 10 0 4 3 10 0 4 0
+1 loud_past 17 4 10 0 3 2 9 0 6 3
+2 recent_past 26 18 3 0 5 0 3 0 23 18
+2 loud_past 26 21 5 0 0 0 4 0 22 22
+3 recent_past 8 1 6 0 1 1 6 0 1 0
+3 loud_past 8 1 7 0 0 1 5 0 2 2
+4 recent_past 25 0 24 0 1 0 23 0 2 1
+4 loud_past 25 7 16 0 2 7 15 0 3 1
+5 recent_past 3 0 1 0 2 0 1 0 2 0
+5 loud_past 3 0 1 0 2 0 1 0 2 0
+6 recent_past 13 6 5 0 2 0 0 0 13 11
+6 loud_past 13 7 4 0 2 0 0 0 13 11
+all recent_past 92 28 49 0 15 4 43 0 45 30
+all loud_past 92 40 43 0 9 10 34 0 48 39

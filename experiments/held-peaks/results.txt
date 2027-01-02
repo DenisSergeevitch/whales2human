@@ -1,0 +1,109 @@
+49 E B 0 error -1199 pass True recovered False centered True
+49 E B 1 error 623 pass True recovered False centered True
+49 E B 2 error -1298 pass False recovered False centered False
+Verified channel 3: 488 triplets, 43 complete comparisons in 61
+
+unique 1298 nonpositive scales 0
+(recovered, trigger, centered, within 2 ms, 4 ms, 5 ms, n) on passes then failures
+all                (1138, 1199, 1266, 1109, 1195, 1218, 1276) (2, 7, 5, 11, 17, 18, 22) D +0.800940
+lander one         (570, 598, 632, 552, 595, 607, 637) (0, 1, 1, 8, 11, 11, 12) D +0.894819
+lander two         (568, 601, 634, 557, 600, 611, 639) (2, 6, 4, 3, 6, 7, 10) D +0.688889
+E                  (488, 547, 612, 459, 543, 564, 622) (2, 7, 5, 11, 17, 18, 22) D +0.693657
+D                  (650, 652, 654, 650, 652, 654, 654) (0, 0, 0, 0, 0, 0, 0) D undefined
+first path         (636, 638, 640, 634, 638, 640, 640) (0, 0, 0, 0, 0, 0, 0) D undefined
+second path        (502, 561, 626, 475, 557, 578, 636) (2, 7, 5, 11, 17, 18, 22) D +0.698399
+E second           (170, 229, 294, 143, 225, 246, 304) (2, 7, 5, 11, 17, 18, 22) D +0.468301
+middle             (389, 404, 410, 381, 401, 403, 413) (1, 2, 2, 5, 7, 7, 7) D +0.799031
+end                (749, 795, 856, 728, 794, 815, 863) (1, 5, 3, 6, 10, 11, 15) D +0.801236
+all paired dates 4 equal-date mean D 2140397899/2559466272 +0.836267
+E second paired dates 4 equal-date mean D 1266869/2882880 +0.439446
+20191028           (24, 24, 24, 24, 24, 24, 24) (0, 0, 0, 0, 0, 0, 0) D undefined
+omit 20191028 paired dates 4 mean D +0.836267
+20191101           (614, 643, 673, 605, 643, 653, 678) (2, 3, 3, 11, 15, 15, 16) D +0.780605
+omit 20191101 paired dates 3 mean D +0.854821
+20191102           (216, 228, 241, 208, 230, 232, 241) (0, 1, 0, 0, 0, 0, 1) D +0.896266
+omit 20191102 paired dates 3 mean D +0.816268
+20191105           (231, 247, 262, 222, 245, 249, 267) (0, 2, 0, 0, 1, 1, 3) D +0.865169
+omit 20191105 paired dates 3 mean D +0.826634
+20191111           (53, 57, 66, 50, 53, 60, 66) (0, 1, 2, 0, 1, 2, 2) D +0.803030
+omit 20191111 paired dates 3 mean D +0.847346
+shifted eligible, triggered, on a retained flank, surviving mask: (1298, 123, 0, 123)
+alias eligible, triggered, on a retained flank, surviving mask: (1298, 338, 232, 103)
+primary with flank mask, triggers, hits: (1206, 1140)
+all in reach       (1138, 1170, 1187, 1109, 1195, 1195, 1195) (2, 3, 4, 11, 17, 17, 17) D +0.834654
+all outside        (0, 29, 79, 0, 0, 23, 81) (0, 4, 1, 0, 0, 1, 5) D +0.000000
+all dates with both in reach 20191101 20191105 20191111
+E second in reach  (170, 201, 217, 143, 225, 225, 225) (2, 3, 4, 11, 17, 17, 17) D +0.637908
+E second outside   (0, 28, 77, 0, 0, 21, 79) (0, 4, 1, 0, 0, 1, 5) D +0.000000
+E second dates with both in reach 20191101 20191105 20191111
+
+all occurrences 1464 nonpositive scales 0
+(recovered, trigger, centered, within 2 ms, 4 ms, 5 ms, n) on passes then failures
+all                (1297, 1361, 1429, 1264, 1358, 1382, 1440) (2, 7, 6, 12, 18, 20, 24) D +0.817361
+lander one         (650, 679, 714, 629, 676, 689, 719) (0, 1, 1, 9, 12, 12, 13) D +0.904033
+lander two         (647, 682, 715, 635, 682, 693, 721) (2, 6, 5, 3, 6, 8, 11) D +0.715547
+E                  (569, 631, 697, 536, 628, 650, 708) (2, 7, 6, 12, 18, 20, 24) D +0.720339
+D                  (728, 730, 732, 728, 730, 732, 732) (0, 0, 0, 0, 0, 0, 0) D undefined
+first path         (728, 730, 732, 724, 730, 732, 732) (0, 0, 0, 0, 0, 0, 0) D undefined
+second path        (569, 631, 697, 540, 628, 650, 708) (2, 7, 6, 12, 18, 20, 24) D +0.720339
+E second           (203, 265, 331, 174, 262, 284, 342) (2, 7, 6, 12, 18, 20, 24) D +0.510234
+middle             (454, 471, 477, 449, 469, 471, 481) (1, 2, 2, 5, 7, 7, 7) D +0.801010
+end                (843, 890, 952, 815, 889, 911, 959) (1, 5, 4, 7, 11, 13, 17) D +0.820217
+all paired dates 4 equal-date mean D 2986261/3517185 +0.849049
+E second paired dates 4 equal-date mean D 728857/1567680 +0.464927
+20191028           (24, 24, 24, 24, 24, 24, 24) (0, 0, 0, 0, 0, 0, 0) D undefined
+omit 20191028 paired dates 4 mean D +0.849049
+20191101           (707, 738, 769, 698, 738, 749, 774) (2, 3, 4, 12, 16, 17, 18) D +0.802326
+omit 20191101 paired dates 3 mean D +0.864623
+20191102           (261, 273, 287, 252, 276, 278, 287) (0, 1, 0, 0, 0, 0, 1) D +0.909408
+omit 20191102 paired dates 3 mean D +0.828929
+20191105           (248, 265, 279, 236, 263, 267, 285) (0, 2, 0, 0, 1, 1, 3) D +0.870175
+omit 20191105 paired dates 3 mean D +0.842006
+20191111           (57, 61, 70, 54, 57, 64, 70) (0, 1, 2, 0, 1, 2, 2) D +0.814286
+omit 20191111 paired dates 3 mean D +0.860636
+shifted eligible, triggered, on a retained flank, surviving mask: (1464, 143, 0, 143)
+alias eligible, triggered, on a retained flank, surviving mask: (1464, 377, 262, 112)
+primary with flank mask, triggers, hits: (1368, 1299)
+all in reach       (1297, 1331, 1349, 1264, 1358, 1358, 1358) (2, 3, 4, 12, 18, 18, 18) D +0.843970
+all outside        (0, 30, 80, 0, 0, 24, 82) (0, 4, 2, 0, 0, 2, 6) D +0.000000
+all dates with both in reach 20191101 20191105 20191111
+E second in reach  (203, 236, 253, 174, 262, 262, 262) (2, 3, 4, 12, 18, 18, 18) D +0.663698
+E second outside   (0, 29, 78, 0, 0, 22, 80) (0, 4, 2, 0, 0, 2, 6) D +0.000000
+E second dates with both in reach 20191101 20191105 20191111
+
+Affine-map tests including exact aliases: 5292
+Reconstructed pass hits / misses, fail hits / misses: 1138 138 2 20
+Centered hits, shifted, alias, retained flank, masked alias, masked correct: 1266 5 123 338 232 103 1140
+n / in reach / recovered / centered / centered outside reach, pass then fail
+20191028 (24, 24, 24, 24, 0) (0, 0, 0, 0, 0)
+20191101 (678, 643, 614, 673, 34) (16, 15, 2, 3, 0)
+20191102 (241, 230, 216, 241, 11) (1, 0, 0, 0, 0)
+20191105 (267, 245, 231, 262, 21) (3, 1, 0, 0, 0)
+20191111 (66, 53, 53, 66, 13) (2, 1, 0, 2, 1)
+Dates 4 mean gap 0.836267
+
+Both / pass side only / fail side only / neither
+Paired and greedy disjoint sets agree
+pairs 20 dates 4
+8 project 7 3 1 9 mean difference 1/10
+8 center 16 4 0 0 mean difference 1/5
+16 project 1 8 0 11 mean difference 2/5
+16 center 4 16 0 0 mean difference 4/5
+32 project 0 4 0 16 mean difference 1/5
+32 center 0 9 0 11 mean difference 9/20
+drop 20191101 n 6 project and center net 1 4
+drop 20191102 n 19 project and center net 8 15
+drop 20191105 n 17 project and center net 8 13
+drop 20191111 n 18 project and center net 7 16
+Both within two ms
+pairs 9 dates 1
+8 project 7 1 0 1 mean difference 1/9
+8 center 7 2 0 0 mean difference 2/9
+16 project 1 6 0 2 mean difference 2/3
+16 center 1 8 0 0 mean difference 8/9
+32 project 0 3 0 6 mean difference 1/3
+32 center 0 2 0 7 mean difference 2/9
+drop 20191101 n 0 project and center net 0 0
+Distinct mixed triples 19 dates 4
+project equal-triplet D 15/38 positive, zero, negative 10 8 1
+center equal-triplet D 13/19 positive, zero, negative 14 4 1

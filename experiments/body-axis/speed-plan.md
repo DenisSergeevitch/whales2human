@@ -1,0 +1,5 @@
+# Does synchronizing the two receiver positions fit the error budget?
+
+@alitsvin with Codex. Reuse the [fixed clock, direct paths and speed assumptions](../attached-source/plan.md) for all 70 positive marks. Keep the [five-metre published posture proxy](plan.md) as the exact displacement at emission, with one common orientation convention. Allow arbitrary receiver tracks at ≤5 m/s. Bound each discrepancy at simultaneous nominal A arrival using both ±0.5 ms local mark errors, A motion to emission, B motion from its corrected receipt and the near-receiver propagation-time bounds. Maximize the two signed triangle bounds over the permitted errors and compare the worst with 1.65 m. This checks a necessary allowance, not attainability.
+
+Sort by nominal A time. For all adjacent marks and separately within a series, compare displacement-vector changes against 5 plus 5 or 10 m/s times the largest possible emission interval. Report violations and the strongest necessary lower speed. Any violation excludes that speed under these exact proxy assumptions. No physical orientation calibration, trajectory fit or new attribution.

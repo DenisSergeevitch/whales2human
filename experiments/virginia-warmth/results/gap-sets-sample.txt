@@ -1,0 +1,1 @@
+64 recordings, 81 pairs of rows, the same when read again: 162 of 162 rows

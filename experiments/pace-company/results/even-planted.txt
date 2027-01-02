@@ -1,0 +1,12 @@
+pace alone, lean 0.5, all main pairs: link +0.10, p < .05 in 0.35 of 40 worlds
+pace alone, lean 0.5, without pieces of two even types: link +0.10, p < .05 in 0.25 of 40 worlds
+pace alone, lean 0.5, without the other pieces: link +0.09, p < .05 in 0.30 of 40 worlds
+pace alone, lean 0.5, without any pieces: link +0.09, p < .05 in 0.23 of 40 worlds
+pace alone, lean 0.5, two uneven types: link +0.11, p < .05 in 0.20 of 40 worlds
+pace alone, lean 0.5, two uneven types, without pieces: link +0.09, p < .05 in 0.15 of 40 worlds
+pace alone, lean 0.8, all main pairs: link +0.32, p < .05 in 1.00 of 40 worlds
+pace alone, lean 0.8, without pieces of two even types: link +0.32, p < .05 in 1.00 of 40 worlds
+pace alone, lean 0.8, without the other pieces: link +0.34, p < .05 in 0.97 of 40 worlds
+pace alone, lean 0.8, without any pieces: link +0.33, p < .05 in 0.95 of 40 worlds
+pace alone, lean 0.8, two uneven types: link +0.36, p < .05 in 0.88 of 40 worlds
+pace alone, lean 0.8, two uneven types, without pieces: link +0.39, p < .05 in 0.85 of 40 worlds

@@ -1,0 +1,59 @@
+solo matched / total 8214 8214
+
+relative amplitude 0.5 windows 264 screen [('admit', 58), ('catalogue', 54), ('train', 152)]
+four or more post peaks in host alone 0
+with displaced gates 0 with aligned gates 53
+up availability neither / list only / sound only / both 5 0 3 50
+joint windows 50 pairs 24 sites 4 mean absolute list / sound / D 9.364437 8.920495 0.443942
+sound minus unchanged post median 50 9.556058 opposite sign 0
+on four or more shared peaks 47 9.841391 all peaks of these windows 9.570332
+later detections unchanged / changed / shared / newly visible / matching source 560 704 549 155 150
+contributing pairs with positive D 21
+pair interval 0.195744 0.738001
+without one site HAT 0.212526 JAX 0.539506 VAC 0.455093 WIL 0.523524
+primary decision material overstatement not supported
+smallest window 15 VAC2018-510 20190401T230139Z 75.0 pre / unchanged / list / sound / D 16.179 14.454 24.454 24.990 -0.536
+largest window 26 HAT2019-378 20201012T220101Z 15.0 pre / unchanged / list / sound / D 15.035 15.234 25.234 20.997 4.237
+pair site windows D
+3 VAC 2 0.111447
+4 JAX 3 0.055119
+5 WIL 6 0.871140
+6 VAC 1 0.032125
+7 JAX 1 0.012537
+8 WIL 1 -0.211805
+10 JAX 3 0.045213
+11 WIL 1 0.087492
+13 JAX 2 -0.041225
+14 WIL 1 -0.172904
+15 VAC 3 1.371627
+16 JAX 1 0.332349
+17 WIL 1 0.174309
+18 VAC 3 0.037531
+19 HAT 1 0.220951
+21 HAT 1 1.221245
+22 HAT 1 2.499689
+24 HAT 1 0.472969
+25 HAT 3 0.215388
+26 HAT 2 2.161819
+27 HAT 1 0.178489
+29 WIL 4 0.482939
+32 HAT 1 0.436016
+33 HAT 6 0.060142
+down availability neither / list only / sound only / both 43 4 0 11
+joint windows 11 pairs 7 sites 4 mean absolute list / sound / D 7.808490 7.718822 0.089668
+sound minus unchanged post median 11 -9.118137 opposite sign 0
+on four or more shared peaks 11 -9.806522 all peaks of these windows -9.118137
+later detections unchanged / changed / shared / newly visible / matching source 560 114 112 2 1
+
+relative amplitude 1.0 windows 264 screen [('admit', 104), ('catalogue', 54), ('train', 106)]
+four or more post peaks in host alone 0
+up availability neither / list only / sound only / both 7 0 2 95
+joint windows 95 pairs 32 sites 5 mean absolute list / sound / D 9.265039 9.091596 0.173443
+sound minus unchanged post median 95 9.826557 opposite sign 0
+on four or more shared peaks 95 9.914629 all peaks of these windows 9.826557
+later detections unchanged / changed / shared / newly visible / matching source 1134 1234 1120 114 112
+down availability neither / list only / sound only / both 51 7 0 46
+joint windows 46 pairs 21 sites 4 mean absolute list / sound / D 9.065339 8.761117 0.304222
+sound minus unchanged post median 46 -9.149153 opposite sign 0
+on four or more shared peaks 46 -9.796201 all peaks of these windows -9.149153
+later detections unchanged / changed / shared / newly visible / matching source 1134 489 478 11 6

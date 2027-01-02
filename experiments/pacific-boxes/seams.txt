@@ -1,0 +1,4 @@
+end of a file: 685 steps, middle size 0.187 degrees, 9 of 10 below 0.614, middle error 0.196, more than 3 errors 8.0%
+   276 pairs of whales at one moment: the steps are alike by +0.04
+middle of a file: 1437 steps, middle size 0.203 degrees, 9 of 10 below 0.679, middle error 0.199, more than 3 errors 9.7%
+   560 pairs of whales at one moment: the steps are alike by -0.07

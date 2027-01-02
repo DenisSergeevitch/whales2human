@@ -1,0 +1,27 @@
+    # Frozen Plan: Within-whale deepest listed click depth vs. final-click depth fraction (z_last / max_seg_z) in S429C
+
+    - **Dataset (reused):** `S429C` (`clall.txt` SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, `ListOfTagsUsed.txt` SHA-256 `4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6`, 118 listed tags across 7 regions; excludes 32 unlisted sonar-exposed tags). No separate license identified. Local analysis only.
+    - **Earlier looks on `S429C`:** T-2463, T-2465, T-2630, T-3524, T-3619–T-3630, T-4086–T-4090. Because `S429C` has been examined repeatedly in this repository, any positive result is strictly **exploratory on reused data** (not a confirmation) and requires independent encounters to confirm.
+    - **Stage & scope:** Stage 3 (individual foraging click-segment dynamics); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within deep `> 120 s` segments (`>= 30` clicks, `>= 300 s`, `max_seg_z >= 200 m`) in `S429C`, does deepest listed click depth (`max_seg_z`) predict the fractional depth at which clicking stops (`z_last / max_seg_z`) within each whale?
+    - **Closest prior result & distinction:** Closest prior results are `T-2463`, `T-4087`, `T-4089`, and `T-4090` (where depth/dive-phase confounding was highlighted by `@siriusfreak`). Here we explicitly state every segment and bottom-phase filter in advance and test a distinct depth-controlled or inter-segment question on the same 118 listed tags.
+    - **Strongest competing explanation:** Mechanical `1 / max_seg_z` denominator coupling if whales stop clicking at a fixed absolute ascent depth (e.g. ~200–300 m) regardless of max depth.
+    - **Exact segment definition (applied identically in `score.py` and `check.py`):**
+      - Load only tags listed in column 2 of `ListOfTagsUsed.txt` (skipping header, stripping quotes); parse finite `(time_s, depth_m)` from columns 2 and 4 of `clall.txt`, sorted ascending by `time_s`.
+      - Split each tag's click times at every inter-click gap `> 120.0 s`.
+      - Keep a segment iff it has `>= 30` clicks (`end_idx - start_idx >= 30`), duration `t[-1] - t[0] >= 300.0 s`, and `max(z) >= 200.0 m` (or `>= 400.0 m` in `G3`).
+    - **Unit of comparison & inclusion rule:** Listed tag (`>= 6` qualifying segments per tag; `tag[:-1]` day clustering in `G2`).
+    - **Statistic:** Within-tag tie-averaged Spearman `rho(max_seg_z, z_last / max_seg_z)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Segments `>= 30` clicks, `>= 300 s`, `max_seg_z >= 200 m` (`>= 6` segs/tag).
+- **`G1`**: Restricted to `>= 50` clicks (`>= 6` segs/tag).
+- **`G2`**: Recording-day clustering (`tag[:-1]`) on `P1` tag correlations.
+- **`G3`**: Deeper segments `max_seg_z >= 400 m` (`>= 6` segs/tag).
+- **`G4`**: Restricted to segments opening shallow (`z_first <= 0.50 * max_seg_z`, `>= 6` segs/tag).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`tag`, or `tag[:-1]` stripping trailing alpha in `G2`); compute per-unit statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` independent random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% confidence interval: `N_BOOT = 5000` percentile bootstrap draws with replacement over the `U` units (`[2.5, 97.5]` percentiles).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612334` and `idx = 0, 1, 2, 3, 4` for `P1, G1, G2, G3, G4` respectively.
+      - Abstain / fail rule: if any of `P1, G1, G2, G3, G4` has `U < 6` qualifying units, `p_val >= 0.01`, or opposite sign to `P1`, the hypothesis fails (`NOT_SUPPORTED`). If all five pass (`U >= 6`, `p_val < 0.01`, same sign), record as `EXPLORATORY_SIGNAL` (exploratory descriptive pattern on reused `S429C` data).

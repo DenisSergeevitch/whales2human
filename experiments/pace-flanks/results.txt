@@ -1,0 +1,93 @@
+Published estimates, intervals and ranks verified
+
+Original sample
+X bouts 69, encounters 14, observed -0.025271, shifted -0.016148, excess -0.009123 [-0.036459, +0.018213], rank 0.462
+  zero shifted cells 12022 of 26973 encounters with no shifted cases 6
+  SD shifts 0.012653, jackknife 0.008918, missing controls 0, empty placements 0
+  dropped range -0.013447 -0.004387 without 20181129 -0.013291
+Y bouts 69, encounters 15, observed +0.021859, shifted -0.009153, excess +0.031011 [+0.001839, +0.060184], rank 0.016
+  zero shifted cells 11796 of 26973 encounters with no shifted cases 6
+  SD shifts 0.012228, jackknife 0.013602, missing controls 0, empty placements 0
+  dropped range +0.023988 +0.036797 without 20181129 +0.023988
+paired X bouts 53, encounters 13, observed -0.029798, shifted -0.018211, excess -0.011586 [-0.043313, +0.020140], rank 0.417
+  zero shifted cells 13991 of 26973 encounters with no shifted cases 6
+  SD shifts 0.014561, jackknife 0.008345, missing controls 0, empty placements 0
+  dropped range -0.017289 -0.008613 without 20181129 -0.011854
+paired Y bouts 53, encounters 13, observed +0.031863, shifted -0.008310, excess +0.040174 [+0.006748, +0.073599], rank 0.007
+  zero shifted cells 13991 of 26973 encounters with no shifted cases 6
+  SD shifts 0.015341, jackknife 0.012130, missing controls 0, empty placements 0
+  dropped range +0.034162 +0.045694 without 20181129 +0.038377
+outer bouts 53, encounters 13, observed +0.002066, shifted -0.026521, excess +0.028587 [-0.012590, +0.069765], rank 0.123
+  zero shifted cells 13991 of 26973 encounters with no shifted cases 6
+  SD shifts 0.018899, jackknife 0.010224, missing controls 0, empty placements 0
+  dropped range +0.024062 +0.035235 without 20181129 +0.026523
+curvature bouts 53, encounters 13, observed +0.061661, shifted +0.009901, excess +0.051760 [+0.001242, +0.102278], rank 0.030
+  zero shifted cells 13991 of 26973 encounters with no shifted cases 6
+  SD shifts 0.023186, jackknife 0.018139, missing controls 0, empty placements 0
+  dropped range +0.043694 +0.060261 without 20181129 +0.050231
+Outer vs +0.0155 unresolved
+encounter | X bouts | Y bouts | paired | outer raw | outer shifted | omitted estimate
+20180625 0 1 0 - - -
+20180701 0 0 0 - - -
+20180710 1 0 0 - - -
+20180910 16 16 12 +0.025092 -0.018955 +0.024062
+20181006 0 0 0 - - -
+20181107 0 0 0 - - -
+20181125 2 1 1 -0.073976 -0.031341 +0.029957
+20181129 11 10 9 +0.009884 -0.028795 +0.026523
+20181218 3 3 3 +0.042851 -0.019654 +0.026552
+20190416 6 7 5 -0.090992 -0.055757 +0.035235
+20190517 0 0 0 - - -
+20190609 0 0 0 - - -
+20190616 0 0 0 - - -
+20190703 0 0 0 - - -
+20190826 7 8 6 +0.030232 -0.014962 +0.026467
+20191003 3 3 2 -0.074143 -0.026782 +0.031566
+20191015 1 1 1 +0.139139 -0.040508 +0.025682
+20191023 0 0 0 - - -
+20191028 11 8 7 -0.013749 -0.019869 +0.032006
+20200126 1 1 1 -0.000352 -0.057953 +0.028029
+20200314 0 0 0 - - -
+20200414 0 2 0 - - -
+20200528 0 0 0 - - -
+20200601 0 0 0 - - -
+20200609 3 5 3 +0.020463 -0.035377 +0.026952
+20200626 3 2 2 +0.026673 -0.014661 +0.028087
+20200706 1 1 1 -0.070574 -0.033590 +0.029848
+Direction counts at bout starts (X only, Y only, both, neither) 29 28 68 25
+Bouts with a direction (X only, Y only, both disjoint, both paired, neither) 13 13 3 53 9
+directions X / Y edge ok 5
+directions X / Y edge sparse 1
+directions X / Y jump jump 1
+directions X / Y jump ok 4
+directions X / Y jump sparse 1
+directions X / Y ok jump 2
+directions X / Y ok ok 68
+directions X / Y ok sparse 27
+directions X / Y sparse jump 4
+directions X / Y sparse ok 19
+directions X / Y sparse sparse 18
+X contributions matched / unmatched -0.00926990 +0.00014695
+Y contributions matched / unmatched +0.02862091 +0.00239027
+
+Pulse deployments
+X bouts 52, encounters 12, observed -0.020809, shifted -0.016523, excess -0.004285 [-0.037102, +0.028532], rank 0.770
+Y bouts 52, encounters 13, observed +0.019375, shifted -0.010485, excess +0.029860 [-0.010761, +0.070482], rank 0.035
+paired X bouts 41, encounters 12, observed -0.028819, shifted -0.018719, excess -0.010100 [-0.046568, +0.026368], rank 0.541
+paired Y bouts 41, encounters 12, observed +0.024146, shifted -0.010017, excess +0.034162 [-0.004766, +0.073090], rank 0.048
+outer bouts 41, encounters 12, observed -0.004674, shifted -0.028736, excess +0.024062 [-0.024736, +0.072861], rank 0.285
+  zero shifted cells 15773 of 26973 encounters with no shifted cases 10
+  SD shifts 0.022171, jackknife 0.012191, missing controls 0, empty placements 0
+  dropped range +0.019951 +0.032298 without 20181129 +0.019951
+curvature bouts 41, encounters 12, observed +0.052965, shifted +0.008703, excess +0.044262 [-0.013264, +0.101788], rank 0.086
+
+Excluding T-1545 held recordings
+X bouts 56, encounters 10, observed -0.020616, shifted -0.014588, excess -0.006028 [-0.038357, +0.026302], rank 0.678
+Y bouts 54, encounters 10, observed +0.030338, shifted -0.006168, excess +0.036506 [+0.004913, +0.068098], rank 0.007
+paired X bouts 42, encounters 9, observed -0.018878, shifted -0.017091, excess -0.001786 [-0.040021, +0.036448], rank 0.899
+paired Y bouts 42, encounters 9, observed +0.031901, shifted -0.006344, excess +0.038245 [-0.001891, +0.078381], rank 0.026
+outer bouts 42, encounters 9, observed +0.013023, shifted -0.023435, excess +0.036458 [-0.011886, +0.084802], rank 0.071
+  zero shifted cells 17646 of 26973 encounters with no shifted cases 9
+  SD shifts 0.020964, jackknife 0.008920, missing controls 0, empty placements 0
+  dropped range +0.032966 +0.042526 without 20181129 +0.035852
+curvature bouts 42, encounters 9, observed +0.050779, shifted +0.010748, excess +0.040031 [-0.021681, +0.101743], rank 0.143

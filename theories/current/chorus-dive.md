@@ -19,6 +19,11 @@ long type only, cut post hoc on coda duration, the count is 6 of 13 against
 decide: resampling whole dates puts the difference between −0.10 and +0.57,
 and other choices of one tag per date move it from +0.07 to +0.47.
 
+**Follow-up correction, 2026-12-25.** Using the [T-2403 release limits](../../experiments/off-whale-audit/inside.py),
+the count is **6/14 against 19/69**, difference +0.153, p = .176. The 14 qualifying bouts
+still fall short of 20. The original scores below show how the comparison was made.
+[Replay and earlier scores](../../experiments/companion-wait/review.md#replay-and-result).
+
 [Plan, committed before any depth file was read](../../experiments/chorus-dive-plan.md) ·
 [script](../../experiments/chorus_dive.py) ·
 [replay](../../experiments/README.md#chorus-before-a-dive) ·
@@ -142,7 +147,10 @@ All of this was added after review and none of it enters the reading.
   whales. The last bout on each was scored as no dive. Dropping both gives
   6/14 against 19/69 (+0.153). With sw133b left out as well: 6/10 against
   19/65 (+0.308). The recount found both tags motionless in the
-  accelerometer from shortly before those times.
+  accelerometer from shortly before those times. The later release limits
+  explain the two exclusions separately. On 2016-04-12 sw103a's bout ended
+  at 21,828.1 s with only 289.9 s left before the 22,118 s limit. On 2016-05-12
+  sw133b's bout ended at 16,283.4 s, already past the 16,260 s limit.
 - **The choice of tags matters most.** Across all 384 ways to take one tag
   per date, the difference runs from +0.066 to +0.470 with a median of
   +0.251. The planned choice sits at the 28th percentile. With every tag

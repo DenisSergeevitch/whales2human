@@ -1,0 +1,106 @@
+A  TAKE OUT: lines gone, by the number of loud clicks behind which the remover cut in the minute of the line
+
+   loud clicks    new sound: lines, gone (13 ms three times, once)      rehearsal: lines, gone
+   no cut         332  149 =  45 ( 139 =  42,   54 =  16)        138   93 =  67
+   up to 11        69   36 =  52 (  30 =  43,   23 =  33)         66   47 =  71
+   12 to 19       137   84 =  61 (  75 =  55,   56 =  41)        111   82 =  74
+   20 to 34       237  183 =  77 ( 154 =  65,  123 =  52)        205  180 =  88
+   35 to 59       302  269 =  89 ( 240 =  79,  173 =  57)        266  241 =  91
+   60 or more     193  185 =  96 ( 176 =  91,  132 =  68)        334  318 =  95
+   all           1270  906 = 71.3                                     1120  961 = 85.8
+   the shares of the new sound, but as many loud clicks as in the rehearsal: 79 of 100 gone
+
+B  FIND: every recording with too many false lines
+
+   recording                       lines, turned round (of these with a line in the right sense at the same minute and delay) | clicks a minute | delays in the right sense, turned round: a tenth, half, nine tenths | step of the delays, if they are multiples
+   hawaii_k_14_20130205_104115        19   16 (0) |    35 | 47/372/378, 303/313/316 | 15.7 ms hits 54 of 100, by chance 19
+   hawaii_k_16_20131115_090115         0    1 (0) |    63 | -, 526/526/526 | -
+   hawaii_k_17_20140523_013500         6    2 (0) |    36 | 450/512/551, 63/70/76 | 19.3 ms hits 75 of 100, by chance 16
+   hawaii_k_23_20160730_025230        14   18 (0) |   106 | 494/495/496, 439/441/469 | 27.5 ms hits 91 of 100, by chance 11
+   howland_a_01_20170710_234000      279  266 (141) |   587 | 96/320/541, 85/316/550 | 19.3 ms hits 53 of 100, by chance 16
+   howland_a_01_20170712_124115       87   87 (87) |   227 | 91/319/547, 91/319/547 | 20.0 ms hits 100 of 100, by chance 15
+   kauai_a_05_20160721_232300          4   27 (0) |    13 | 126/161/272, 132/165/310 | 44.4 ms hits 39 of 100, by chance 7
+   kauai_a_05_20170323_045930         54   15 (1) |   126 | 57/102/174, 44/60/152 | 37.8 ms hits 17 of 100, by chance 8
+   kauai_a_05_20170415_084030         24    8 (1) |   101 | 73/223/312, 44/64/83 | 21.5 ms hits 41 of 100, by chance 14
+   phr_b_09_20160209_130345           56   18 (1) |    84 | 76/120/224, 67/91/192 | 53.5 ms hits 15 of 100, by chance 6
+   phr_b_10_20160928_013000            7    2 (0) |    13 | 73/76/281, 48/50/53 | 38.2 ms hits 44 of 100, by chance 8
+   phr_b_10_20170124_063230           12    4 (1) |    20 | 68/79/83, 63/77/78 | 41.1 ms hits 31 of 100, by chance 7
+   phr_b_11_20180204_012959           40   29 (29) |    51 | 77/254/522, 96/321/544 | 20.0 ms hits 87 of 100, by chance 15
+   phr_b_12_20181024_120114           18   18 (12) |    26 | 68/219/532, 68/261/571 | 40.0 ms hits 92 of 100, by chance 7
+   phr_b_12_20190226_120000          135  108 (108) |   127 | 85/261/522, 84/313/544 | 20.9 ms hits 75 of 100, by chance 14
+   phr_b_16_20240226_191230            2   22 (0) |    50 | 104/320/536, 38/42/51 | 39.9 ms hits 46 of 100, by chance 8
+   saipan_a_07_20160612_162145         4    3 (0) |    30 | 386/418/423, 82/84/101 | -
+   saipan_a_07_20160721_112615         6    2 (0) |    46 | 261/282/300, 103/103/104 | 34.9 ms hits 50 of 100, by chance 9
+   saipan_a_07_20161017_215715         2    5 (0) |    38 | 39/39/39, 47/78/113 | -
+   saipan_a_07_20170309_215500        83   20 (1) |   139 | 164/308/512, 109/210/528 | 44.1 ms hits 16 of 100, by chance 7
+   saipan_a_07_20170427_173945         0    2 (0) |     9 | -, 72/73/75 | -
+   wake_s_03_20110426_215345           0    1 (0) |   899 | -, 44/44/44 | -
+
+   where the false lines of step 1 come from, by place: the two recordings with the most, and the place without them
+   Kauai         23 of  176 = 13.1 | kauai_a_05_20170323_045930 11 of 24, kauai_a_05_20170415_084030 8 of 21 | without them 4 of 131 = 3.1
+   PHR A          0 of  128 =  0.0 | phr_a_01_20100507_124115 0 of 60, phr_a_01_20100102_064115 0 of 22 | without them 0 of 46 = 0.0
+   PHR B north   27 of  335 =  8.1 | phr_b_09_20160209_130345 17 of 49, phr_b_10_20170301_090000 5 of 40 | without them 5 of 246 = 2.0
+   PHR B south   90 of  805 = 11.2 | phr_b_11_20180204_012959 29 of 31, phr_b_13_20200119_180730 20 of 121 | without them 41 of 653 = 6.3
+   Kona           1 of   72 =  1.4 | hawaii_k_27_20180208_160349 1 of 15, hawaii_k_30_20190608_160500 0 of 26 | without them 0 of 31 = 0.0
+   Saipan        29 of  468 =  6.2 | saipan_a_07_20170309_215500 14 of 45, saipan_a_03_20121127_015030 4 of 29 | without them 11 of 394 = 2.8
+   Wake east     18 of  599 =  3.0 | wake_s_04_20120507_020000 8 of 87, wake_s_03_20110328_102345 6 of 73 | without them 4 of 439 = 0.9
+   Wake west      0 of  115 =  0.0 | wake_s_01_20100422_234229 0 of 49, wake_s_01_20100405_043345 0 of 42 | without them 0 of 24 = 0.0
+   Ladd          13 of  877 =  1.5 | ladd_d_03_20090801_115230 5 of 18, ladd_d_03_20090530_060000 3 of 98 | without them 5 of 761 = 0.7
+
+C  DISTANCE: every whale that its echo puts more than 5 km away, the brightest first
+
+   place         recording                       km   tones, dB   loudness, dB over the noise (middle of the whales up to 2 km at this place)
+   Wake east     wake_s_04_20121125_220115      14.1     -7.3      42.1 (31.5)
+   Ladd          ladd_d_03_20090530_060000      12.0     -7.3      35.6 (30.4)
+   Ladd          ladd_d_03_20090530_060000      10.5     -8.6      40.2 (30.4)
+   Wake east     wake_s_04_20121125_220115       9.8     -9.9      39.6 (31.5)
+   Ladd          ladd_d_03_20090530_060000      10.5    -10.3      38.6 (30.4)
+   Ladd          ladd_d_03_20090521_191115      12.1    -12.5      36.5 (30.4)
+   Wake east     wake_s_04_20120607_170115      14.1    -12.8      29.4 (31.5)
+   Ladd          ladd_d_03_20090612_093230       5.0    -13.3      29.9 (30.4)
+   PHR B south   phr_b_13_20200110_071500       12.8    -13.3      33.0 (33.5)
+   Wake east     wake_s_04_20120721_163000       9.5    -17.0      32.6 (31.5)
+   PHR B south   phr_b_12_20190501_103115       10.8    -17.1      33.7 (33.5)
+   Wake east     wake_s_04_20121118_100115       6.3    -18.0      30.2 (31.5)
+   Wake east     wake_s_04_20120721_163000       5.3    -18.5      32.9 (31.5)
+   Wake east     wake_s_04_20121118_100115       5.2    -19.0      34.4 (31.5)
+   Wake east     wake_s_04_20120721_163000       9.3    -19.0      31.8 (31.5)
+   PHR B south   phr_b_13_20200511_201500        6.3    -19.3      29.4 (33.5)
+   Ladd          ladd_d_03_20090529_050000       8.4    -19.8      31.6 (30.4)
+   PHR B south   phr_b_13_20200311_105730       11.5    -20.1      31.2 (33.5)
+   Wake east     wake_s_04_20120607_170115       7.8    -20.3      35.4 (31.5)
+   Saipan        saipan_a_05_20140721_151530     8.6    -20.3      32.0 (31.9)
+   Kauai         kauai_a_05_20160910_075945      5.7    -20.4      35.8 (-)
+   PHR B south   phr_b_12_20190304_083345       10.9    -20.4      34.2 (33.5)
+   Wake east     wake_s_04_20120725_213230       5.1    -20.4      30.3 (31.5)
+   Saipan        saipan_a_05_20140721_151530     5.2    -20.7      32.4 (31.9)
+   Ladd          ladd_d_03_20090525_060000       7.6    -20.8      30.5 (30.4)
+   Wake east     wake_s_04_20121118_100115       9.8    -21.0      33.0 (31.5)
+   Wake east     wake_s_04_20120629_120000      10.0    -21.0      31.1 (31.5)
+   Ladd          ladd_d_03_20090629_184115      15.2    -21.2      31.5 (30.4)
+   Ladd          ladd_d_03_20090529_050000      16.5    -21.2      31.9 (30.4)
+   Ladd          ladd_d_03_20090529_050000       9.2    -21.2      33.6 (30.4)
+   PHR B south   phr_b_13_20200311_105730       14.1    -21.5      31.9 (33.5)
+   PHR B north   phr_b_09_20151210_093115        7.3    -22.6      33.0 (32.8)
+   Ladd          ladd_d_03_20090529_050000      13.8    -23.2      34.4 (30.4)
+   PHR B north   phr_b_08_20150514_074230        8.5    -23.6      31.7 (32.8)
+   PHR B south   phr_b_13_20200217_225730        7.9    -24.9      32.5 (33.5)
+   PHR A         phr_a_01_20100322_150000        7.6    -25.1      35.5 (34.5)
+
+   more than 8 km away: 8 whales brighter than -15 dB, their clicks +7.1 dB beside those of the whales up to 2 km, 15 duller ones +0.8 dB
+
+D  WAVES: the tail of the echo against wind and height of the sea, within a recorder, 86 recordings
+
+   wind                 +0.33 (chance 0.0020), noise taken out +0.21 (chance 0.0372), the noise itself +0.64
+   height of the waves  +0.45 (chance 0.0002), noise taken out +0.39 (chance 0.0002), the noise itself +0.34
+
+   A tie of +.33 seen in 16 recordings only stays below the mark of +.25 in 38 of 100 draws
+
+   place         recordings   wind, height | wind in m/s, height in m
+   Kauai             5       +0.60 +0.60 | 2.6 to 8.1, 1.2 to 2.6
+   PHR A             5       -0.10 +0.10 | 4.6 to 12.9, 1.8 to 3.2
+   PHR B north      10       +0.46 +0.14 | 3.8 to 10.2, 1.2 to 3.5
+   PHR B south      16       +0.19 +0.53 | 2.3 to 11.5, 1.3 to 3.8
+   Saipan           15       +0.59 +0.28 | 4.0 to 9.6, 1.0 to 2.1
+   Wake east        16       +0.58 +0.38 | 3.0 to 8.7, 1.3 to 2.6
+   Ladd             16       +0.17 +0.35 | 1.7 to 10.8, 1.1 to 2.7

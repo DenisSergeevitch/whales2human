@@ -1,0 +1,36 @@
+folder, recordings, under 1 MB, one value throughout, some flat tenths
+adeon/audio/ble/adeon_ble_amar384.1.512/, 54028, 0, 0, 0
+adeon/audio/ble/adeon_ble_amar705.1.512/, 57698, 0, 0, 0
+adeon/audio/chb/adeon_chb_amar507.1.512/, 51863, 0, 0, 0
+adeon/audio/chb/adeon_chb_amar706.1.512/, 57682, 0, 0, 0
+adeon/audio/hat/adeon_hat_amar378.1.512/, 57691, 0, 0, 0
+adeon/audio/hat/adeon_hat_amar501.1.512/, 49814, 0, 0, 0
+adeon/audio/jax/adeon_jax_amar495.1.512/, 48367, 0, 0, 0
+adeon/audio/jax/adeon_jax_amar511.1.512/, 54023, 0, 0, 0
+adeon/audio/sav/adeon_sav_amar509.1.512/, 50527, 2, 0, 0
+adeon/audio/sav/adeon_sav_amar679.1.512/, 57704, 0, 0, 0
+adeon/audio/vac/adeon_vac_amar510.1.512/, 39564, 11, 0, 11
+adeon/audio/vac/amar510.1.512/, 35567, 0, 0, 0
+adeon/audio/wil/adeon_wil_amar504.1.512/, 50117, 430, 430, 0
+adeon/audio/wil/adeon_wil_amar532.1.512/, 57686, 0, 0, 0
+aeon/audio/aeon1-nec/aeon_aeon1-nec_amar370.1.512000/, 53761, 0, 0, 0
+aeon/audio/aeon1-nec/aeon_aeon1-nec_amar700.1.512000/, 53773, 0, 0, 0
+aeon/audio/aeon1/aeon_aeon1_amar511.1.512000/, only WAV, see wav.py: 57479
+aeon/audio/aeon2-ecs/aeon_aeon2-ecs_amar507.1.512000/, 52642, 1, 0, 0
+aeon/audio/aeon2-ecs/aeon_aeon2-ecs_amar705.1.512000/, 53765, 0, 0, 0
+aeon/audio/aeon2/aeon_aeon2_amar507.1.512000/, 57566, 0, 0, 0
+aeon/audio/aeon3-geb/aeon_aeon3-geb_amar501.1.512000/, 53773, 1, 0, 0
+aeon/audio/aeon3-geb/aeon_aeon3-geb_amar679.1.512000/, 53810, 0, 0, 0
+aeon/audio/aeon3/aeon_aeon3_amar495.1.512000/, 25014, 0, 0, 0
+aeon/audio/aeon3/aeon_aeon3_amar509.1.512000/, 57454, 0, 0, 0
+aeon/audio/aeon4-job/aeon_aeon4-job_amar929.1.512000/, 53853, 0, 0, 0
+aeon/audio/aeon4/aeon_aeon4_amar504.1.512000/, only WAV, see wav.py: 48239
+aeon/audio/aeon4/aeon_aeon4_amar509.1.512000/, 27450, 15, 11, 4
+aeon/audio/aeon4/aeon_aeon4_amar679.1.512000/, 13526, 0, 0, 0
+aeon/audio/aeon5-wib/aeon_aeon5-wib_amar504.1.512000/, 53770, 0, 0, 0
+aeon/audio/aeon5-wib/aeon_aeon5-wib_amar696.1.512000/, only WAV, see wav.py: 53800
+aeon/audio/aeon5/aeon_aeon5_amar378.1.512000/, 24778, 0, 0, 0
+aeon/audio/aeon5/aeon_aeon5_amar501.1.512000/, 22370, 8, 2, 6
+aeon/audio/aeon5/aeon_aeon5_amar510.1.512000/, only WAV, see wav.py: 1015
+aeon/audio/wil/aeon_wil_amar371.1.512000/, 57625, 5, 4, 1
+1437261 recordings, 473 under 1 MB, 447 hold one value throughout: {0: 440, 192: 7}, 24200.5 seconds

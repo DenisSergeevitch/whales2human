@@ -1,0 +1,9 @@
+POST HOC AFTER THE THIRD REVIEW: recount of the random-phase control (own moves and shuffles)
+A2 fails in 37 of 40 tables with random phase (400 shuffles each; the covariate later cannot fail)
+quantity | real table | 200 random tables, mean (95%) | two-sided p about that mean
+type_gap | -0.1265 | -0.1137 (-0.1754 to -0.0477) | 0.697
+click_gap | +1.0226 | +0.5405 (+0.2544 to +0.9242) | 0.010
+placebo | -0.1455 | -0.1574 (-0.2470 to -0.0658) | 0.836
+effect | +0.0485 | -0.0027 (-0.0719 to +0.0688) | 0.174
+A1 | +0.9853 | +1.0123 (+0.9317 to +1.0920) | 0.488
+lowest_band | +48.6776 | +47.5459 (+37.1974 to +60.0658) | 0.851

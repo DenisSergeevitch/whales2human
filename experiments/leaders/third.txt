@@ -1,0 +1,41 @@
+== 2018-2019 alone
+  rear copies front                      -0.066 (-0.59 to +0.61), p 0.750  41 pair-minutes, 7 station-days
+    2018-2019                            -0.066 (-0.59 to +0.61), p 0.750  41 pair-minutes, 7 station-days
+    without ble20191004                  -0.111 (-1.33 to +0.74), p 0.750  35 pair-minutes, 6 station-days
+    ble20181218 +0.108  weight 10%
+    ble20190826 -1.337  weight 3%
+    ble20191003 +0.248  weight 5%
+    ble20191004 +0.010  weight 37%
+    ble20191031 -0.504  weight 30%
+    ble20191101 +0.307  weight 1%
+    ble20191102 +0.745  weight 14%
+  index of a rear whale that copies half: +0.517
+verdict: undetermined
+== three seasons
+  rear copies front                      +0.061 (-0.12 to +0.37), p 0.443  296 pair-minutes, 20 station-days
+    2019-2020                            +0.268 (-0.11 to +0.57), p 0.211  116 pair-minutes, 9 station-days
+    2017-2018                            -0.024  139 pair-minutes, 4 station-days, too few for an interval
+    2018-2019                            -0.066 (-0.59 to +0.61), p 0.750  41 pair-minutes, 7 station-days
+    without ble20180910                  +0.069 (-0.14 to +0.44), p 0.602  207 pair-minutes, 19 station-days
+    ble20180714 +0.161  weight 0%
+    ble20180910 +0.047  weight 38%
+    ble20180911 -0.182  weight 20%
+    ble20181006 +0.746  weight 0%
+    ble20181218 +0.108  weight 1%
+    ble20190826 -1.337  weight 0%
+    ble20191003 +0.248  weight 1%
+    ble20191004 +0.010  weight 4%
+    ble20191031 -0.504  weight 3%
+    ble20191101 +0.307  weight 0%
+    ble20191102 +0.745  weight 1%
+    ble20200607 +0.531  weight 5%
+    ble20200608 +0.391  weight 1%
+    ble20200609 +0.214  weight 4%
+    ble20200615 +0.430  weight 1%
+    ble20200621 -0.728  weight 0%
+    ble20200626 -0.148  weight 9%
+    ble20200703 +0.499  weight 0%
+    ble20200704 -0.098  weight 1%
+    ble20200706 +0.623  weight 8%
+  index of a rear whale that copies half: +0.454
+verdict: not shown, copying of half is excluded

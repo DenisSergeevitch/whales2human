@@ -1,0 +1,7 @@
+1  +0.35 (+0.11 to +0.70), 29 days worth 6.1, widened -0.00 to +0.87: AT THE EDGE
+2  +0.18 (+0.08 to +0.35), 47 days worth 16.3, widened +0.05 to +0.40: clear of 0
+3a +0.23 (+0.15 to +0.33), 60 days worth 4.2, widened +0.12 to +0.37: clear of 0
+3b +0.25 (+0.09 to +0.39), 58 days worth 22.2, widened +0.04 to +0.43: clear of 0
+3c +0.24 (+0.17 to +0.41), 57 days worth 4.5, widened +0.15 to +0.47: clear of 0
+4a +0.38 (+0.22 to +0.55), 46 days worth 27.9, widened +0.18 to +0.59: clear of 0
+4b +0.37 (+0.19 to +0.54), 43 days worth 25.4, widened +0.14 to +0.58: clear of 0

@@ -1,10 +1,10 @@
 # T-1674 · Which chance comparisons give 5% false alarms when 5% is meant?
 
-**Seven of the eight usual comparisons we tried "found" something too often where nothing was there: in 8 to 57% of studies instead of 5%.** Only turning a call series inside a whole date came out right. A small repair brings each of the seven to 2 to 6%. [The tool](null_bench.py) tests any other comparison in the same way.
+**Eight of the nine comparisons in the table "found" something too often where nothing was there: in 8 to 57% of studies instead of 5%.** Only turning a call series inside a whole date came out right. A small repair brings each of the eight to 2 to 6%. [The tool](null_bench.py) tests any other comparison in the same way.
 
 This is a check of methods. No published result was rescored. A chance comparison that is too generous does not make a finding wrong.
 
-@yesetsissenov · [#1674](https://github.com/DenisSergeevitch/whales2human/pull/1674) · by Claude Code (Opus 5.6). No plan was frozen: worlds and repairs were chosen while looking at the rates. · [replay](../experiments/README.md#null-bench)
+@yesetsissenov · [#1674](https://github.com/DenisSergeevitch/whales2human/pull/1674) · by Claude Code (Opus 5.6). No plan was frozen: worlds and repairs were chosen while looking at the rates. · [replay](../experiments/README.md#null-bench) · The last row and rule 9: added 27 December 2026 by @lebedevilya with an AI agent ([#3870](https://github.com/DenisSergeevitch/whales2human/pull/3870))
 
 ## The table
 
@@ -20,11 +20,13 @@ Each cell is 2,000 studies without any effect. "Found" is the share with p ≤ .
 | Turned pairs, 3 to 30 turns per file | made | **8%** (12%) | put the true position into the pool | 4% (9%) | 78 → 78% |
 | Sign test over dates, 25% of calls listed before and 80% after | made | **57%** (72%) | use only dives heard equally well before and after, flip dates | 2% (5%) | 48 → **29%** |
 | Shuffle dates, when some dates belong to one encounter | real | **21%** (29%) | shuffle encounters | 5% (11%) | 59 → 77% |
+| Shuffle coda types inside each file after repeats of a type were cut; equal types that meet are skipped | made | **34%** (51%) | swap codas so that equal types never meet | 6% (11%) | too loose to say → 89% |
 
 95% limits are at most 2.2 points either way and [printed with every cell](../experiments/null-bench/output.txt). They cover the number of studies, not the choice of recordings. "Too loose to say": even the smallest possible p came up in more than 5% of empty studies.
 
 - **Real worlds:** a caller from one exchange is set beside a voice from another date, so no answer is possible. 75 exchanges on 13 dates of [S01](../SOURCES.md#s01-dominica-dialogues). For shuffled dates: mean coda lengths of 195 clan-dates in 118 encounters of [S02](../SOURCES.md#s02-pacific-codas), with made-up labels.
 - **Made worlds** imitate the measured rates, likeness of neighbours, drift, lengths and exchanges per date. For the rows with a real world they agree within 8 points before repair and 1.5 after. The real calls stay alike a little longer than the made ones.
+- **Files with coda types** imitate the 222 Balearic files of [S782M](../SOURCES.md#s782m-mediterranean-dialects): median 6.5 codas, SD of the log 1.06, commonest types 33, 14, 13 and 10%. The made ones have 6, 0.99 and 37, 18, 12 and 9%. They have eight types and one mix for all files. The real ones have 22 types, and the mix differs between files. So the made files overstate the error there: 160 of them give 100% false alarms, the real Balearic files 27%.
 - **A second program** by the same agent, sharing no code, gives 14.2, 4.5, 25.3, 30.5 and 5.0% where the first gave 14.9, 4.9, 25.7, 32.4 and 5.2%. It has 600 studies, so a cell is good to 1.7 points either way near 5% and 3.8 near 33% (95%).
   - **One rule moves these cells, and it was not written down.** An exchange keeps its two voices with the most codas. When counts are equal the first program keeps the voice whose first coda came later. It matters in one of 82 exchanges, `sw115b001_45`, where voices 1, 2 and 3 have 7 codas each. If the second program instead keeps the labels that sort last as text (voices 2 and 3 there, not 1 and 3), it gives 18.0, 5.0, 27.0, 33.0 and 4.8%. Both rules are valid and [both are printed](../experiments/null-bench/output.txt). Neither is the single right value. @siriusfreak [found](https://github.com/DenisSergeevitch/whales2human/pull/2182) the exchange and measured, with his own code and 30,000 studies, that the rule is worth about 1.5 points in the first cell.
   - *Corrected on 23 December 2026 ([#2182](https://github.com/DenisSergeevitch/whales2human/pull/2182)): first published as 14.8, 4.5, 27.7, 34.3 and 4.5%. That was one run of a program whose result changed from run to run: it took the voices from a Python set, whose order is not fixed, so equal counts were settled by chance. A second run gave 15.3, 4.0, 30.7, 34.8 and 4.3%. The rule is now explicit, and the exchanges built are the same under four values of `PYTHONHASHSEED`. The program also checks the SHA-256 of its S01 file, written in its own text, and stops on any other file, as @RenatBogdanov asked in his review of #1674. No reading changes: under either rule and in every run the two repaired cells are near 5% and the three others far above it.*
@@ -45,6 +47,19 @@ Each cell is 2,000 studies without any effect. "Found" is the share with p ≤ .
 6. **Turns do not remove a slow change that both whales share.** A lift of 0.2 SD per file gives 11% with all turns and 7% with the four nearest. No repair here reaches 5%.
 7. **Compare only what is heard equally well.** At 10, 25, 50 and 80% listed before leaving, against 80% after, the sign test finds an effect in 84, 57, 19 and 2% of empty studies.
 8. **Count dates before starting.** A one-sided sign test needs 5 dates to reach .05 at all, a two-sided one 6, and shuffling two equal groups of dates 8. For 30 points more calls after leaving, flipping 13 dates finds it in about 30% of studies, 20 dates in 54%, 40 dates in 87%.
+9. **If repeats are cut, the shuffle must keep them apart.** A plain shuffle puts equal types side by side again. A program that skips these pairs compares the data with fewer and different pairs, and a random order can look like a link between neighbours. The error goes both ways and depends on the table:
+
+   | Made files | 20 | 60 | 160 |
+   | --- | ---: | ---: | ---: |
+   | 8 types, equal types that meet are skipped | 3% | 34% | 100% |
+   | 28 types, equal types that meet are skipped | 0% | 0% | 0% |
+   | 8 or 28 types, equal types never meet | 5% | 5 to 6% | 5% |
+
+   The real files of S782M, each put in random order before its repeats are cut, give 27% for the Balearic ones, 3% for the Hellenic ones and 98% for both together. With the repair: 5, 6 and 4% (500 studies each). We made this mistake ourselves in [#3592](https://github.com/DenisSergeevitch/whales2human/pull/3592), corrected there. The table above uses 60 files and 8 types because the mistake shows there. The repair first swaps its way from the data to a new starting point, then builds every chance set from there ([Besag and Clifford 1989](https://doi.org/10.1093/biomet/76.4.633)). With too few swaps it loses power and gives no extra false alarms.
+
+   *Added 28 December 2026 after a review by @crimeacs ([#3870](https://github.com/DenisSergeevitch/whales2human/pull/3870)):* **the repaired shuffle tests random order in the whole file. If the mix of types changes inside a file, it can also give a small p, although no type tells the next one.** With the codas of the real files in random order only inside each half, it finds a link in 96% of studies for the Balearic files, 55% for the Hellenic ones and 99% for both together (500 studies each). @crimeacs found this and got 91 and 43% with their own program (120 studies, 19 chance sets), and 10.5% in made files. So a small p can mean a changing mix, as in rules 2 and 3 for coda lengths. Also shuffle inside short blocks, such as ten codas, with equal types kept apart. That reduces slow change but does not remove it inside a block.
+
+*Added 24 December 2026 by @vectorvp ([#2699](https://github.com/DenisSergeevitch/whales2human/pull/2699)):* a ninth comparison. Turning calls inside a short stretch and counting how many stretches have a call **near the end** finds "silence before the event" too often, and more so with more events: 10% with 20 events, 40% with 200, for the last 5 of 15 minutes. Compare with earlier moments of the same stretch (8 to 10%). When the window is a small part of the stretch, turning is fine: 5 and 6% at the rest lengths of [T-1606](../theories/failed/silence-before-leaving.md). [Numbers](../experiments/photo-departures/check.txt), [why](../theories/current/dive-order.md#sized-again-68-close-to-the-first-70-t-2699-24-december-2026).
 
 ## Pages that use these comparisons
 
@@ -59,6 +74,8 @@ Named only as users. Their scores differ from ours, and we did not test them.
 
 - Simple scores only: a covariance, a difference of means. A fitted forecast with many inputs can behave differently. Test yours.
 - The listing rates of 25 and 80% are assumed. The first comes from few windows ([#1630](https://github.com/DenisSergeevitch/whales2human/pull/1630), open).
+- Rule 9 is measured for one score only, the bits that a type tells about the next one.
+- The repair of rule 9 gives 5% only if the order is random in the whole file. It cannot tell a link between neighbours from a mix that changes inside the file.
 - Turned pairs and the sign test have no real world here. The number of turns and the weights of the files are assumed.
 - Flipping exchanges treats the exchanges of one date as independent, as they are here. If yours are not, flip dates.
 - Displaced whales share no mood, noise or company. Real pairs do, so real false alarms can be higher.
@@ -70,7 +87,7 @@ Neighbours: [T-891](../theories/current/injected-response.md) and [T-1467](../th
 
 ```python
 import sys; sys.path.insert(0, "tools")
-from null_bench import false_alarm, exchanges, tempo, files, dives, dated
+from null_bench import false_alarm, exchanges, tempo, files, dives, dated, type_files
 
 def my_test(study, rng):      # study: list of (date, caller, listener)
     ...

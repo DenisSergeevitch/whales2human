@@ -1,0 +1,28 @@
+== 2017-2018 and 2019-2020
+an echo within 4.0 degrees could be borrowed in 79 of 3268 pair-minutes, at most 7.6 degrees apart, 0 of them at 20 and more; all others: E +0.170, all +0.161
+an echo within 4.3 degrees could be borrowed in 93 of 3268 pair-minutes, at most 7.6 degrees apart, 0 of them at 20 and more; all others: E +0.171, all +0.161
+an echo within 5.0 degrees could be borrowed in 128 of 3268 pair-minutes, at most 7.6 degrees apart, 0 of them at 20 and more; all others: E +0.173, all +0.161
+ble20200615: 103 of 2361 pair-minutes at 20 degrees and more, E +1.71, 40% of the sum
+ble20180910: 620 of 2361 pair-minutes at 20 degrees and more, E +0.27, 38% of the sum
+20 degrees and more: 2361 pair-minutes, 35 days; real +0.30, strangers +0.12, E +0.19 (+0.03 to +0.42)
+  without both: 1638 pair-minutes, 33 days; real +0.20, strangers +0.14, E +0.06 (-0.04 to +0.16)
+strangers of the same day, other recordings, at least 20 whale-minutes each:
+  the same pairs against other days: 1610 pair-minutes, 12 days; real +0.23, strangers +0.09, E +0.15 (-0.00 to +0.29)
+  against the same day: 1610 pair-minutes, 12 days; real +0.23, strangers +0.12, E +0.12 (-0.02 to +0.24)
+strangers of the same day, other recordings, at least 5 whale-minutes each:
+  the same pairs against other days: 1972 pair-minutes, 15 days; real +0.27, strangers +0.10, E +0.17 (+0.02 to +0.39)
+  against the same day: 1972 pair-minutes, 15 days; real +0.27, strangers +0.17, E +0.10 (-0.01 to +0.21)
+== all three seasons
+an echo within 4.0 degrees could be borrowed in 169 of 5201 pair-minutes, at most 7.6 degrees apart, 0 of them at 20 and more; all others: E +0.251, all +0.242
+an echo within 4.3 degrees could be borrowed in 200 of 5201 pair-minutes, at most 7.6 degrees apart, 0 of them at 20 and more; all others: E +0.253, all +0.242
+an echo within 5.0 degrees could be borrowed in 256 of 5201 pair-minutes, at most 19.1 degrees apart, 0 of them at 20 and more; all others: E +0.255, all +0.242
+ble20200615: 103 of 3496 pair-minutes at 20 degrees and more, E +1.71, 22% of the sum
+ble20180910: 620 of 3496 pair-minutes at 20 degrees and more, E +0.27, 20% of the sum
+20 degrees and more: 3496 pair-minutes, 61 days; real +0.32, strangers +0.08, E +0.23 (+0.10 to +0.41)
+  without both: 2773 pair-minutes, 59 days; real +0.26, strangers +0.09, E +0.17 (+0.05 to +0.34)
+strangers of the same day, other recordings, at least 20 whale-minutes each:
+  the same pairs against other days: 2073 pair-minutes, 23 days; real +0.26, strangers +0.07, E +0.20 (+0.05 to +0.37)
+  against the same day: 2073 pair-minutes, 23 days; real +0.26, strangers +0.14, E +0.12 (-0.04 to +0.26)
+strangers of the same day, other recordings, at least 5 whale-minutes each:
+  the same pairs against other days: 2864 pair-minutes, 32 days; real +0.30, strangers +0.07, E +0.23 (+0.09 to +0.43)
+  against the same day: 2864 pair-minutes, 32 days; real +0.30, strangers +0.19, E +0.11 (-0.01 to +0.23)

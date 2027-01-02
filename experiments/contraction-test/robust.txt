@@ -1,0 +1,44 @@
+two screens agree for all windows, margins within 1e-8
+coefficient bound across frequencies 0.13472854 0.14647058
+frequency 191
+improvement 185
+amplitude 183
+date, group, windows, cells, singletons, pairs 1 1 3 2 1 1
+date, group, windows, cells, singletons, pairs 2 2 2 2 2 0
+date, group, windows, cells, singletons, pairs 10 2 13 8 5 7
+date, group, windows, cells, singletons, pairs 12 2 3 2 1 1
+date, group, windows, cells, singletons, pairs 3 3 3 1 0 3
+date, group, windows, cells, singletons, pairs 8 3 10 6 4 7
+date, group, windows, cells, singletons, pairs 9 3 1 1 1 0
+date, group, windows, cells, singletons, pairs 4 4 69 18 6 365
+date, group, windows, cells, singletons, pairs 5 5 13 6 3 17
+date, group, windows, cells, singletons, pairs 6 5 21 8 5 52
+date, group, windows, cells, singletons, pairs 7 5 38 14 6 98
+date, group, windows, cells, singletons, pairs 11 6 7 3 1 7
+total 183 71 35 558
+group windows cells singletons pairs
+1 3 2 1 1
+2 18 12 8 8
+3 14 8 5 10
+4 69 18 6 365
+5 72 28 14 167
+6 7 3 1 7
+groups supported 6 max amplitude 10.78101909
+grid 4096 fourth group, grid index starting at zero, lower, upper
+original 4060 0.445244791 0.448001124 certified
+alternative 4061 0.321450132 0.324206464 certified
+both 4061 0.177554432 0.180310764 no guarantee
+both omit 1 4061 0.177554432 0.180310764 no guarantee
+both omit 2 2085 0.046790182 0.049546514 no guarantee
+both omit 3 4037 0.168166827 0.170923160 no guarantee
+both omit 4 2085 0.046790182 0.049546514 no guarantee
+both omit 5 2085 0.046790182 0.049546514 no guarantee
+both omit 6 2085 0.046790182 0.049546514 no guarantee
+two-sided group minima and group scores at grid witness
+1 0.0000000 0.1500653
+2 0.4350358 1.1077137
+3 0.0306756 0.1803108
+4 0.4688565 0.5773557
+5 0.7998140 1.2793912
+6 0.1709232 0.1800092
+two-sided curves matched sorted-input calculation to 1e-9

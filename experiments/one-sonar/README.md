@@ -22,4 +22,12 @@ cp experiments/companion-stop/companion_stop.py experiments/hunt-together/hunt_t
 python3 "$D/recount/recount.py" cache && python3 "$D/recount/recount.py" score
 ```
 
+**Rules the plan left open**, [added on 25 December 2026](plan.md#added-on-25-december-2026-rules-this-text-left-open):
+
+```sh
+python3 -I experiments/one-sonar/rules.py experiments "$D/clall.txt"    # rules.txt, about a minute with eight processes
+python3 -I experiments/one-sonar/fine.py experiments "$D/clall.txt"     # fine.txt, 200,000 draws, about a minute with six
+python3 -I experiments/one-sonar/tail.py experiments "$D/clall.txt"     # tail.txt, the doubtful end of 2021, 20 seconds
+```
+
 No manual step.

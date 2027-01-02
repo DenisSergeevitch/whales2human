@@ -1,0 +1,21 @@
+dialogues.csv 3083 prefixes, 322 distinct scored opening rows
+1000 omit None -0.007909974
+1000 omit 061b -0.008076936
+1637 omit None -0.000504274
+1637 omit 061b -0.000133402
+new sign at 1638 on rows [3015]
+1638 omit None 0.006310620
+1638 omit 061b 0.007655048
+retag.csv 3051 prefixes, 310 distinct scored opening rows
+1000 omit None -0.030225140
+1000 omit 061b -0.034975724
+3824 omit None 0.001880923
+3824 omit 061b -0.001903523
+new sign at 3825 on rows [1781]
+3825 omit None 0.007228949
+3825 omit 061b 0.004335841
+3900 omit None 0.007329170
+3900 omit 061b 0.004335841
+new sign at 3901 on rows [3321]
+3901 omit None 0.013626546
+3901 omit 061b 0.011682779

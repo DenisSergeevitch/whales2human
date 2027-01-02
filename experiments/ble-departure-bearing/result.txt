@@ -1,0 +1,42 @@
+primary blocks nav eligible accepted 107 107 107 100
+  median abs deg 20.407 within 15 36/100 median elevation 46.872 span 55.739
+  rotated +90 -90 180 110.407 69.593 159.593 reverse 27.939 constant 20.698
+  fixed False variation False
+context blocks nav eligible accepted 59 59 0 0
+  no test
+release blocks nav eligible accepted 107 107 107 100
+  median abs deg 15.708 within 15 47/100 median elevation 46.872 span 51.300
+  rotated +90 -90 180 105.708 74.292 164.292 reverse 25.394 constant 16.389
+  fixed False variation False
+clock+0 blocks nav eligible accepted 107 107 107 100
+  median abs deg 19.820 within 15 40/100 median elevation 46.872 span 56.000
+  rotated +90 -90 180 109.820 70.180 160.180 reverse 27.763 constant 19.575
+  fixed False variation False
+clock-3 blocks nav eligible accepted 107 107 107 100
+  median abs deg 19.506 within 15 40/100 median elevation 46.872 span 56.134
+  rotated +90 -90 180 109.506 70.494 160.494 reverse 27.717 constant 19.108
+  fixed False variation False
+clock+17 blocks nav eligible accepted 107 107 107 100
+  median abs deg 21.383 within 15 33/100 median elevation 46.872 span 55.336
+  rotated +90 -90 180 111.383 68.617 158.617 reverse 28.897 constant 22.327
+  fixed False variation False
+no tilt blocks nav eligible accepted 107 107 107 100
+  median abs deg 19.337 within 15 37/100 median elevation 48.500 span 55.739
+  rotated +90 -90 180 109.337 70.663 160.663 reverse 28.891 constant 20.148
+  fixed False variation False
+400-1500 blocks nav eligible accepted 107 107 107 107
+  median abs deg 22.356 within 15 38/107 median elevation 49.875 span 55.886
+  rotated +90 -90 180 112.356 67.644 157.644 reverse 23.023 constant 22.356
+  fixed False variation False
+1500-3500 blocks nav eligible accepted 107 107 107 102
+  median abs deg 20.715 within 15 36/102 median elevation 44.086 span 55.886
+  rotated +90 -90 180 110.715 69.285 159.285 reverse 30.045 constant 23.346
+  fixed False variation False
+first half blocks nav eligible accepted 54 54 54 47
+  median abs deg 30.078 within 15 0/47 median elevation 58.913 span 27.310
+  rotated +90 -90 180 120.078 59.922 149.922 reverse 35.039 constant 33.189
+  fixed False variation False
+second half blocks nav eligible accepted 53 53 53 53
+  median abs deg 11.256 within 15 36/53 median elevation 32.821 span 27.707
+  rotated +90 -90 180 101.256 78.744 168.744 reverse 11.256 constant 11.256
+  fixed True variation False

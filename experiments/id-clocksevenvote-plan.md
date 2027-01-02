@@ -1,0 +1,7 @@
+# Does the ambiguous-clock veto match direct subset enumeration?
+
+Audit [the seven-click voting rule](id-clockseven-plan.md) in isolation. I have read the proposed vote and seen a separate short-pair result. This check is synthetic and uses no recording data. The concern is that adjacent minutes, duplicate hits or a weaker remote peak could alter which clock is accepted.
+
+Use sorted distinct nonnegative elapsed times on both axes with arbitrary origin pairs. At each distinct observed X minus Y edge, include lags at distance 0 through 2 seconds above it, inclusive in binary64. Enumerate all subsets of eligible X minute numbers and maximize cardinality subject to pairwise separations of at least two minute numbers. Among maximal scores choose the smallest edge. Veto if any pair of edges with score ≥3 differs by strictly more than 2 s, even when the scores differ. Empty input yields zero, no edge and no veto. Compare the entire returned tuple exactly. Any mismatch fails.
+
+Include empty and singleton inputs, tied and unequal qualifying peaks, a distant weak peak, minute zero, adjacent and repeated minutes, minute boundaries, shared and duplicated origins, negative offsets and qualifying edges exactly two seconds apart and just either side. Generate 2,048 compact synthetic cases using random.Random(3641) with up to 12 input hits, mixing repeated offsets and clustered minute starts. Check permutation and duplication invariance. No inference about matching accuracy or real clock ambiguity.

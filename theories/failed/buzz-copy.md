@@ -37,7 +37,17 @@ At least nineteen earlier forecasts used one to four of these pairs, each
 with its own score. This one pools every pair once and says how large an
 effect the recordings could have shown.
 
+[Elapsed onset audit](../../experiments/buzz-lag-coverage/README.md) ([#2352](https://github.com/DenisSergeevitch/whales2human/pull/2352)): the previous finished minute and elapsed 60-second lag disagree on the two available 2017 deployments.
+
 ## What was asked
+
+**28 December 2026 · [Checking the end of the series](../../experiments/buzz-finish/README.md).**
+Using the [repaired marks](../../experiments/buzz-marks/README.md),
+the forecast has an adjusted excess of 2.32 points. In 44 of 973
+pairs with two positive minutes a buzz on A was still underway at
+forecast time. In eight it was still underway at B's first start.
+Giving those eight no credit leaves +2.07 points. The mark used
+here concerns a start. The end cannot always be known by then.
 
 A buzz is the rapid run of clicks a sperm whale makes as it closes on
 prey. The [2005 and 2017 team](../../SOURCES.md#s148m-norwegian-minute-records)

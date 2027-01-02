@@ -1,0 +1,37 @@
+31 readable ends on 14 days, finished 94%, finished ends on 14 days
+mean    real 18% (5% to 33%) | calls 69%, less -0.51 (-0.66 to -0.36) | buzzes 31%, less -0.12 (-0.30 to +0.06) | uneven
+beside  real 18% (5% to 33%) | calls 67%, less -0.49 (-0.64 to -0.32) | buzzes 32%, less -0.14 (-0.31 to +0.04) | uneven
+own     real 18% (5% to 33%) | calls 72%, less -0.53 (-0.70 to -0.35) | buzzes 24%, less -0.06 (-0.24 to +0.12) | uneven  (no vote)
+READING: uneven
+steady? one answer per end
+A012 yes
+A013 no (not finished, not counted)
+A015 no
+A018 yes
+A032 no
+A033 yes
+A040 no
+A048 no
+A051 no
+A053 no
+A065 no
+A084 no
+A085 no
+A087 no (not finished, not counted)
+A088 no
+A098 no
+A100 no
+A102 no
+A103 yes
+A125 no
+A130 no
+A131 no
+A133 yes
+A135 no
+A138 no
+N014 no
+N029 no
+N030 yes
+N034 yes
+N058 no
+N086 no

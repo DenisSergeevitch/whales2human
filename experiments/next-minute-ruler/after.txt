@@ -1,0 +1,70 @@
+pace #5687
+   Blake Escarpment only                        slope +0.006 (-0.012 to +0.023)  part +0.759 (+0.644 to +0.914)  part, same error +0.823 (+0.759 to +0.929)  copied +0.008 (-0.016 to +0.031)  copied, same error +0.008 (-0.015 to +0.029)  stands
+   all other places                             slope -0.003 (-0.044 to +0.038)  part +0.759 (+0.645 to +0.914)  part, same error +0.893 (+0.845 to +0.956)  copied -0.004 (-0.058 to +0.050)  copied, same error -0.003 (-0.049 to +0.042)  stands
+   without the largest day, BLE2018-508|20180910, 2659 cases slope +0.001 (-0.015 to +0.018)  part +0.759 (+0.645 to +0.907)  part, same error +0.841 (+0.782 to +0.932)  copied +0.001 (-0.020 to +0.024)  copied, same error +0.001 (-0.018 to +0.021)  stands
+   without one place, upper ends of both ways   AE +0.030 +0.027, AEON +0.034 +0.031, BLE +0.052 +0.044, HAT +0.031 +0.027, JAX +0.029 +0.026, SAV +0.028 +0.025, VAC +0.028 +0.026, WIL +0.028 +0.026
+   ruler by the rule of four minutes, 236       slope +0.006 (-0.012 to +0.023)  part +0.779 (+0.703 to +0.874)  part, same error +0.854 (+0.798 to +0.922)  copied +0.007 (-0.015 to +0.029)  copied, same error +0.007 (-0.014 to +0.027)  stands
+   ruler with BLE2018-384 as the table          slope +0.006 (-0.012 to +0.023)  part +0.759 (+0.661 to +0.870)  part, same error +0.831 (+0.770 to +0.908)  copied +0.007 (-0.016 to +0.030)  copied, same error +0.007 (-0.014 to +0.027)  stands
+   ruler with BLE2019-705 as the table          slope +0.006 (-0.012 to +0.023)  part +0.760 (+0.564 to +1.032)  part, same error +0.842 (+0.703 to +1.023)  copied +0.007 (-0.016 to +0.032)  copied, same error +0.007 (-0.014 to +0.028)  stands
+   without changes of more than 0.515           slope +0.001 (-0.019 to +0.020)  part +0.772 (+0.659 to +0.910)  part, same error +0.823 (+0.758 to +0.917)  copied +0.002 (-0.025 to +0.026)  copied, same error +0.001 (-0.023 to +0.024)  stands
+   the neighbour's present change               slope +0.004 (-0.020 to +0.029)  part +0.759 (+0.645 to +0.906)  part, same error +0.832 (+0.765 to +0.926)  copied +0.005 (-0.027 to +0.039)  copied, same error +0.004 (-0.024 to +0.034)  stands
+   its next change, which nobody can answer     slope +0.001 (-0.023 to +0.022)  part +0.759 (+0.645 to +0.906)  part, same error +0.834 (+0.769 to +0.927)  copied +0.001 (-0.030 to +0.029)  copied, same error +0.001 (-0.027 to +0.026)  stands
+   mean square change of a minute: cases 0.02672, ruler 0.01822
+   both halves of the clicks see 0.881 of a change at all places (16308 cases), 0.866 at the two recorders in those weeks (4694)
+   an answer 60 s later: the test sees 0.88 of it (10668 cases)
+   an answer 30 s later: the test sees 0.44 of it (10668 cases)
+   an answer 10 s later: the test sees 0.15 of it (10668 cases)
+bearing #5691
+   Blake Escarpment only                        slope +0.018 (-0.004 to +0.040)  part +0.576 (+0.423 to +0.696)  part, same error +0.710 (+0.555 to +0.821)  copied +0.031 (-0.008 to +0.075)  copied, same error +0.025 (-0.006 to +0.063)  stands
+   all other places                             slope +0.069 (+0.045 to +0.206)  part +0.576 (+0.421 to +0.694)  part, same error +0.815 (+0.201 to +0.934)  copied +0.120 (+0.075 to +0.394)  copied, same error +0.085 (+0.049 to +0.821)  falls
+   without the largest day, BLE2018-508|20180910, 2982 cases slope +0.023 (+0.006 to +0.049)  part +0.576 (+0.416 to +0.695)  part, same error +0.746 (+0.551 to +0.846)  copied +0.040 (+0.010 to +0.091)  copied, same error +0.031 (+0.008 to +0.078)  stands
+   without one place, upper ends of both ways   AE +0.085 +0.072, AEON +0.085 +0.069, BLE +0.389 +0.804, HAT +0.085 +0.074, JAX +0.085 +0.072, SAV +0.088 +0.078, VAC +0.081 +0.067, WIL +0.084 +0.072
+   ruler by the rule of four minutes, 247       slope +0.026 (+0.009 to +0.047)  part +0.575 (+0.361 to +0.695)  part, same error +0.699 (+0.450 to +0.827)  copied +0.045 (+0.015 to +0.093)  copied, same error +0.037 (+0.013 to +0.086)  stands
+   ruler with BLE2018-384 as the table          slope +0.026 (+0.009 to +0.047)  part +0.549 (+0.346 to +0.665)  part, same error +0.687 (+0.440 to +0.814)  copied +0.047 (+0.016 to +0.097)  copied, same error +0.038 (+0.013 to +0.088)  stands
+   ruler with BLE2019-705 as the table          slope +0.026 (+0.009 to +0.047)  part +0.619 (+0.453 to +0.836)  part, same error +0.788 (+0.610 to +0.930)  copied +0.042 (+0.013 to +0.080)  copied, same error +0.033 (+0.011 to +0.065)  stands
+   without changes of more than 3.6             slope +0.041 (+0.016 to +0.065)  part +0.570 (+0.437 to +0.663)  part, same error +0.571 (+0.441 to +0.660)  copied +0.072 (+0.028 to +0.123)  copied, same error +0.072 (+0.028 to +0.126)  falls
+   the neighbour's present change               slope +0.040 (+0.008 to +0.068)  part +0.576 (+0.415 to +0.695)  part, same error +0.658 (+0.558 to +0.737)  copied +0.069 (+0.015 to +0.129)  copied, same error +0.061 (+0.013 to +0.109)  falls
+   its next change, which nobody can answer     slope +0.032 (+0.003 to +0.061)  part +0.576 (+0.415 to +0.695)  part, same error +0.646 (+0.547 to +0.724)  copied +0.055 (+0.004 to +0.116)  copied, same error +0.049 (+0.004 to +0.101)  falls
+   mean square change of a minute: cases 2.307, ruler 1.449
+   both halves of the clicks see 0.943 of a change at all places (18932 cases), 0.925 at the two recorders in those weeks (5317)
+height #5699
+   Blake Escarpment only                        slope +0.018 (-0.005 to +0.043)  part +0.399 (+0.263 to +0.525)  part, same error +0.374 (+0.274 to +0.453)  copied +0.044 (-0.013 to +0.117)  copied, same error +0.047 (-0.014 to +0.119)  falls
+   all other places                             slope +0.032 (-0.007 to +0.076)  part +0.399 (+0.261 to +0.517)  part, same error -0.115 (-0.361 to +0.068)  copied +0.080 (-0.018 to +0.212)  copied, same error no limit (no limit to no limit)  falls
+   without the largest day, BLE2018-508|20180910, 2972 cases slope +0.025 (+0.001 to +0.048)  part +0.399 (+0.268 to +0.523)  part, same error +0.325 (+0.213 to +0.408)  copied +0.063 (+0.003 to +0.140)  copied, same error +0.078 (+0.004 to +0.167)  falls
+   without one place, upper ends of both ways   AE +0.117 +0.137, AEON +0.119 +0.121, BLE +0.210 no limit, HAT +0.122 +0.147, JAX +0.116 +0.139, SAV +0.114 +0.135, VAC +0.122 +0.139, WIL +0.118 +0.145
+   ruler by the rule of four minutes, 247       slope +0.019 (-0.002 to +0.043)  part +0.404 (+0.267 to +0.510)  part, same error +0.347 (+0.140 to +0.475)  copied +0.047 (-0.005 to +0.119)  copied, same error +0.055 (-0.009 to +0.187)  falls
+   ruler with BLE2018-384 as the table          slope +0.019 (-0.002 to +0.043)  part +0.396 (+0.279 to +0.497)  part, same error +0.309 (+0.136 to +0.457)  copied +0.048 (-0.005 to +0.118)  copied, same error +0.062 (-0.009 to +0.195)  falls
+   ruler with BLE2019-705 as the table          slope +0.019 (-0.002 to +0.043)  part +0.413 (+0.228 to +0.617)  part, same error +0.379 (+0.205 to +0.554)  copied +0.046 (-0.006 to +0.127)  copied, same error +0.050 (-0.006 to +0.136)  falls
+   without changes of more than 3               slope +0.021 (-0.001 to +0.044)  part +0.416 (+0.278 to +0.545)  part, same error +0.348 (+0.223 to +0.429)  copied +0.050 (-0.003 to +0.121)  copied, same error +0.060 (-0.004 to +0.147)  falls
+   the neighbour's present change               slope +0.026 (+0.000 to +0.048)  part +0.399 (+0.270 to +0.524)  part, same error +0.343 (+0.232 to +0.421)  copied +0.066 (+0.000 to +0.141)  copied, same error +0.077 (+0.001 to +0.150)  falls
+   its next change, which nobody can answer     slope +0.008 (-0.015 to +0.033)  part +0.399 (+0.270 to +0.524)  part, same error +0.343 (+0.227 to +0.421)  copied +0.020 (-0.040 to +0.089)  copied, same error +0.023 (-0.048 to +0.107)  cannot tell
+   mean square change of a minute: cases 1.317, ruler 1.457
+   both halves of the clicks see 0.823 of a change at all places (18702 cases), 0.829 at the two recorders in those weeks (5275)
+loud #5697
+   Blake Escarpment only                        slope +0.005 (-0.009 to +0.024)  part +0.454 (+0.382 to +0.517)  part, same error +0.585 (+0.504 to +0.658)  copied +0.012 (-0.021 to +0.054)  copied, same error +0.009 (-0.016 to +0.042)  stands
+   all other places                             slope +0.055 (+0.018 to +0.089)  part +0.454 (+0.384 to +0.520)  part, same error +0.699 (+0.632 to +0.756)  copied +0.121 (+0.040 to +0.202)  copied, same error +0.078 (+0.026 to +0.126)  falls
+   without the largest day, BLE2018-508|20180910, 2972 cases slope +0.021 (+0.004 to +0.039)  part +0.454 (+0.382 to +0.518)  part, same error +0.601 (+0.526 to +0.671)  copied +0.045 (+0.009 to +0.089)  copied, same error +0.034 (+0.006 to +0.065)  stands
+   without one place, upper ends of both ways   AE +0.075 +0.055, AEON +0.081 +0.060, BLE +0.198 +0.125, HAT +0.078 +0.058, JAX +0.078 +0.058, SAV +0.077 +0.057, VAC +0.074 +0.055, WIL +0.073 +0.055
+   ruler by the rule of four minutes, 247       slope +0.015 (+0.001 to +0.036)  part +0.500 (+0.376 to +0.699)  part, same error +0.716 (+0.644 to +0.839)  copied +0.031 (+0.001 to +0.074)  copied, same error +0.022 (+0.001 to +0.050)  stands
+   ruler with BLE2018-384 as the table          slope +0.015 (+0.001 to +0.036)  part +0.523 (+0.414 to +0.695)  part, same error +0.730 (+0.661 to +0.838)  copied +0.029 (+0.001 to +0.070)  copied, same error +0.021 (+0.001 to +0.049)  stands
+   ruler with BLE2019-705 as the table          slope +0.015 (+0.001 to +0.036)  part +0.401 (+0.277 to +0.494)  part, same error +0.454 (+0.225 to +0.602)  copied +0.038 (+0.002 to +0.096)  copied, same error +0.034 (+0.002 to +0.100)  cannot tell
+   without changes of more than 9.5             slope +0.018 (+0.004 to +0.035)  part +0.431 (+0.382 to +0.503)  part, same error +0.545 (+0.466 to +0.623)  copied +0.041 (+0.010 to +0.082)  copied, same error +0.032 (+0.008 to +0.066)  stands
+   the neighbour's present change               slope +0.024 (-0.012 to +0.053)  part +0.454 (+0.383 to +0.518)  part, same error +0.587 (+0.510 to +0.657)  copied +0.053 (-0.026 to +0.119)  copied, same error +0.041 (-0.020 to +0.089)  cannot tell
+   its next change, which nobody can answer     slope +0.012 (-0.001 to +0.029)  part +0.454 (+0.383 to +0.518)  part, same error +0.607 (+0.530 to +0.677)  copied +0.026 (-0.003 to +0.065)  copied, same error +0.019 (-0.002 to +0.049)  stands
+   mean square change of a minute: cases 9.889, ruler 7.13
+   both halves of the clicks see 0.952 of a change at all places (18702 cases), 0.958 at the two recorders in those weeks (5275)
+   an answer 60 s later: the test sees 0.88 of it (12290 cases)
+   an answer 30 s later: the test sees 0.43 of it (12290 cases)
+   an answer 10 s later: the test sees 0.13 of it (12290 cases)
+count #5695
+   Blake Escarpment only                        slope +0.007 (-0.002 to +0.015)  part +0.308 (+0.183 to +0.496)  part, same error +0.672 (+0.544 to +0.822)  copied +0.022 (-0.005 to +0.057)  copied, same error +0.010 (-0.002 to +0.022)  stands
+   all other places                             slope +0.010 (-0.018 to +0.040)  part +0.308 (+0.182 to +0.493)  part, same error +0.876 (+0.826 to +0.932)  copied +0.031 (-0.059 to +0.146)  copied, same error +0.011 (-0.020 to +0.046)  cannot tell
+   without the largest day, BLE2018-508|20180910, 2982 cases slope +0.008 (-0.004 to +0.020)  part +0.308 (+0.182 to +0.497)  part, same error +0.755 (+0.663 to +0.865)  copied +0.025 (-0.011 to +0.074)  copied, same error +0.010 (-0.005 to +0.027)  stands
+   without one place, upper ends of both ways   AE +0.076 +0.027, AEON +0.061 +0.024, BLE +0.150 +0.046, HAT +0.073 +0.028, JAX +0.074 +0.027, SAV +0.078 +0.027, VAC +0.073 +0.025, WIL +0.080 +0.030
+   ruler by the rule of four minutes, 248       slope +0.009 (-0.003 to +0.020)  part +0.177 (+0.008 to +0.443)  part, same error +0.553 (+0.336 to +0.809)  copied +0.049 (no limit to no limit)  copied, same error +0.016 (-0.005 to +0.042)  cannot tell
+   ruler with BLE2018-384 as the table          slope +0.009 (-0.003 to +0.020)  part +0.181 (+0.014 to +0.426)  part, same error +0.577 (+0.380 to +0.803)  copied +0.048 (no limit to no limit)  copied, same error +0.015 (-0.005 to +0.039)  cannot tell
+   ruler with BLE2019-705 as the table          slope +0.009 (-0.003 to +0.020)  part +0.723 (+0.526 to +0.889)  part, same error +0.943 (+0.899 to +0.977)  copied +0.012 (-0.004 to +0.030)  copied, same error +0.009 (-0.003 to +0.021)  stands
+   without changes of more than 3.61            slope +0.012 (-0.001 to +0.025)  part +0.308 (+0.183 to +0.498)  part, same error +0.630 (+0.490 to +0.801)  copied +0.040 (-0.003 to +0.099)  copied, same error +0.019 (-0.001 to +0.042)  stands
+   the neighbour's present change               slope -0.035 (-0.059 to -0.011)  part +0.308 (+0.182 to +0.495)  part, same error +0.326 (+0.022 to +0.635)  copied -0.113 (-0.240 to -0.032)  copied, same error -0.107 (-1.548 to +0.007)  stands
+   its next change, which nobody can answer     slope +0.019 (-0.002 to +0.040)  part +0.308 (+0.182 to +0.495)  part, same error +0.340 (+0.047 to +0.644)  copied +0.061 (-0.005 to +0.152)  copied, same error +0.055 (-0.021 to +0.425)  falls
+   mean square change of a minute: cases 0.523, ruler 0.1992

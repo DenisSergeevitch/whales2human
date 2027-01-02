@@ -1,0 +1,64 @@
+clock shift (s) 0
+241 slots, eligible, marked 83 77 27 excluded {'early': 6}
+241 half extra, initial slope +3.768870 -5.517498
+MAE at 0.1 (m) buzz=22.830136 repeat=22.629722 brake=22.949263 always=23.260565 always-brake=22.482678 early=22.772636 late=23.108534
+pass 1 eligible, marked, extra vs repeat at 0.1 (m) 25 5 +0.139178
+pass 2 eligible, marked, extra vs repeat at 0.1 (m) 26 12 -0.796854
+pass 3 eligible, marked, extra vs repeat at 0.1 (m) 26 10 +1.258918
+beats repeat (0.000000000,0.030019951)
+beats brake (0.000000000,0.924905325)
+beats always (0.000041115,1.000000000]
+beats always-brake (0.225191106,1.000000000]
+beats early (0.000000000,0.002613433)
+beats late (0.000000000,1.000000000]
+beats all empty
+marked issues at 0.1 vs repeat (pass/recipient/nominal slot)
+win 11 1/241a/3 1/241a/5 2/241b/4 2/241b/6 2/241a/4 2/241a/5 2/241a/6 2/241a/7 2/241a/8 3/241b/2 3/241a/3
+tie 0
+miss 16 1/241a/2 1/241a/7 1/241a/8 2/241b/5 2/241b/7 2/241b/8 2/241a/2 2/241a/9 3/241b/12 3/241b/13 3/241a/2 3/241a/4 3/241a/5 3/241a/7 3/241a/8 3/241a/9
+pre-cue n, marked, missing 77 27 0
+pre-cue extra vs repeat at 0.1 (m) -0.095384
+244-245 slots, eligible, marked 53 49 6 excluded {'early': 4}
+244-245 half extra, initial slope +1.345046 -2.212234
+MAE at 0.1 (m) buzz=18.328386 repeat=18.175715 brake=18.071893 always=18.005269 always-brake=17.333840 early=18.294930 late=17.726481
+pass 1 eligible, marked, extra vs repeat at 0.1 (m) 26 4 +0.461199
+pass 2 eligible, marked, extra vs repeat at 0.1 (m) 23 2 -0.155856
+beats repeat (0.000000000,0.002695660)
+beats brake (0.000000000,0.001622224)
+beats always (0.136513714,1.000000000]
+beats always-brake (0.360565282,1.000000000]
+beats early (0.138440933,1.000000000]
+beats late empty
+beats all empty
+marked issues at 0.1 vs repeat (pass/recipient/nominal slot)
+win 4 1/245a/2 1/245a/3 2/245a/2 2/245a/5
+tie 0
+miss 2 1/245a/8 1/244a/4
+pre-cue n, marked, missing 49 6 0
+pre-cue extra vs repeat at 0.1 (m) +0.222724
+both encounters empty
+both vs repeat (0.000000000,0.002695660)
+both vs brake (0.000000000,0.001622224)
+both vs always (0.136513714,1.000000000]
+both vs always-brake (0.360565282,1.000000000]
+both vs early empty
+both vs late empty
+omit 241 empty
+omit 241 1 empty
+omit 241 2 empty
+omit 241 3 empty
+omit 244-245 empty
+omit 244-245 1 empty
+omit 244-245 2 empty
+clock shift (s) -20
+241 slots, eligible, marked 83 77 27 excluded {'early': 6}
+lost [] added [] flipped []
+244-245 slots, eligible, marked 53 47 7 excluded {'early': 2, 'outside': 4}
+lost [(1, 'sw19_245a', 14), (2, 'sw19_245a', 13)] added [] flipped [(1, 'sw19_244a', 2), (1, 'sw19_244a', 4), (1, 'sw19_244a', 5), (1, 'sw19_245a', 4), (1, 'sw19_245a', 8), (2, 'sw19_244a', 3), (2, 'sw19_245a', 2), (2, 'sw19_245a', 4), (2, 'sw19_245a', 5)]
+both encounters empty
+clock shift (s) 20
+241 slots, eligible, marked 83 77 27 excluded {'early': 6}
+lost [] added [] flipped []
+244-245 slots, eligible, marked 53 49 6 excluded {'early': 4}
+lost [] added [] flipped []
+both encounters empty

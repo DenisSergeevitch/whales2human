@@ -1,0 +1,26 @@
+gap endpoints in seconds 28608.0 29779.0
+shift_s sign mode best_max_m max_inside
+0 -1 before 3.339630 40
+0 -1 after 4.951530 30
+0 -1 strict_change 3.354063 40
+0 -1 optional_change 3.339630 40
+0 1 before 2.897845 40
+0 1 after 4.478782 40
+0 1 strict_change 3.034869 42
+0 1 optional_change 2.897845 42
+-1 -1 before 3.245126 37
+-1 -1 after 5.015559 29
+-1 -1 strict_change 3.368887 37
+-1 -1 optional_change 3.245126 37
+-1 1 before 2.821360 40
+-1 1 after 4.481691 39
+-1 1 strict_change 3.203068 42
+-1 1 optional_change 2.821360 42
+1 -1 before 3.117288 40
+1 -1 after 4.787465 31
+1 -1 strict_change 3.215297 40
+1 -1 optional_change 3.117288 40
+1 1 before 2.635319 40
+1 1 after 4.248336 40
+1 1 strict_change 3.000774 42
+1 1 optional_change 2.635319 42

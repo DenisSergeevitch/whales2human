@@ -1,0 +1,55 @@
+1. IS ANY PERIOD AS GOOD? The same score with 1 to 4 periods of another length in the place of the tide
+ 9.50 h -0.14   9.75 h -0.14  10.00 h +0.04  10.25 h -0.12  10.50 h +0.04  10.75 h -0.08  11.00 h -0.14  11.25 h -0.06  11.50 h -0.18
+11.75 h -0.10  12.00 h -0.07  12.25 h -0.15  12.50 h -0.18  12.75 h -0.22  13.00 h -0.10  13.25 h -0.05  13.50 h -0.05  13.75 h +0.02
+14.00 h +0.10  14.25 h +0.12  14.50 h +0.09  14.75 h +0.11  15.00 h +0.18  15.25 h +0.06  15.50 h +0.02  15.75 h -0.00  16.00 h -0.11
+share at 12.42 h -0.13. Of the 27 other periods 20 give at least as much, the largest +0.18 at 15.00 h
+
+2. OTHER WAYS TO COUNT
+hunts overlap by 1 min                             36 pairs  849 matches  -0.08 (chance +0.00) p 0.9795 | at the same time +0.55, share -0.15
+hunts overlap by 20 min                             9 pairs   62 matches  +0.12 (chance -0.00) p 0.1885 | at the same time +0.65, share +0.18
+log depth                                          36 pairs  699 matches  -0.07 (chance -0.00) p 0.9440 | at the same time +0.55, share -0.12
+a straight trend out of each whale and date        36 pairs  699 matches  -0.06 (chance -0.00) p 0.9020 | at the same time +0.55, share -0.11
+no rule of distance at the same time               36 pairs  699 matches  -0.07 (chance -0.00) p 0.9565 | at the same time +0.56, share -0.13
+all hunts of the four whales to 30 March, 1 to 6 tides 43 pairs  947 matches  -0.07 (chance +0.00) p 0.9765 | at the same time +0.57, share -0.12
+1 to 4 tides later, all lags -2 h                  36 pairs  724 matches  -0.06 (chance +0.00) p 0.9285 | at the same time +0.57, share -0.11
+1 to 4 tides later, all lags -1 h                  36 pairs  714 matches  -0.09 (chance +0.00) p 0.9810 | at the same time +0.57, share -0.16
+1 to 4 tides later, all lags +1 h                  36 pairs  663 matches  +0.00 (chance +0.00) p 0.4950 | at the same time +0.57, share +0.00
+1 to 4 tides later, all lags +2 h                  36 pairs  634 matches  +0.05 (chance -0.00) p 0.1360 | at the same time +0.57, share +0.09
+
+3. MADE-UP SEAS WITH ANOTHER SIZE OF THE COMMON PART, 1,000 of each kind. The plan has .6
+common part 0.4, tide   0% of it, memory 1 h: share 5% -0.31, middle -0.05, 95% +0.33 | under +.08 in 74.6%, as low as ours in 30.1%
+common part 0.4, tide   0% of it, memory 3 h: share 5% -0.38, middle -0.09, 95% +0.49 | under +.08 in 75.3%, as low as ours in 40.8%
+common part 0.4, tide  50% of it, memory 1 h: share 5% +0.12, middle +0.53, 95% +0.93 | under +.08 in  4.1%, as low as ours in  0.8%
+common part 0.4, tide  50% of it, memory 3 h: share 5% +0.07, middle +0.56, 95% +1.17 | under +.08 in  5.4%, as low as ours in  1.2%
+common part 0.8, tide   0% of it, memory 1 h: share 5% -0.20, middle -0.04, 95% +0.21 | under +.08 in 76.6%, as low as ours in 20.7%
+common part 0.8, tide   0% of it, memory 3 h: share 5% -0.25, middle -0.10, 95% +0.23 | under +.08 in 83.4%, as low as ours in 39.9%
+common part 0.8, tide  50% of it, memory 1 h: share 5% +0.24, middle +0.53, 95% +0.73 | under +.08 in  0.4%, as low as ours in  0.0%
+common part 0.8, tide  50% of it, memory 3 h: share 5% +0.22, middle +0.55, 95% +0.79 | under +.08 in  1.2%, as low as ours in  0.0%
+
+4. A TIDE WITH TWO HUMPS, half of the common part, 1,000 seas of each kind
+memory 1 h: share 5% +0.21, middle +0.53, 95% +0.79 | half a tide off, middle +0.01 | as low as ours in  0.1% | rule: IT COMES BACK, BUT NOT BY THE CLOCK OF THE TIDE 6%, LESS THAN HALF IS THE TIDE 1%, THE TIDE BRINGS IT BACK 52%, UNDECIDED 42%
+memory 3 h: share 5% +0.21, middle +0.56, 95% +0.86 | half a tide off, middle +0.01 | as low as ours in  0.1% | rule: IT COMES BACK, BUT NOT BY THE CLOCK OF THE TIDE 5%, LESS THAN HALF IS THE TIDE 2%, THE TIDE BRINGS IT BACK 56%, UNDECIDED 37%
+
+5. COULD THIS SCORE SEE THE SWING THAT T-2620 FOUND IN 4405963? The whale and itself 1 to 19 tides later, 1,000 made-up records of each kind
+ours -0.010
+swing   0 m, memory 1 h: 5% -0.054, middle -0.011, 95% +0.052 | at least ours in 49.9%
+swing   0 m, memory 3 h: 5% -0.068, middle -0.027, 95% +0.042 | at least ours in 30.4%
+swing  51 m, memory 1 h: 5% -0.036, middle +0.024, 95% +0.116 | at least ours in 79.7%
+swing  51 m, memory 3 h: 5% -0.053, middle +0.012, 95% +0.139 | at least ours in 67.3%
+swing 100 m, memory 1 h: 5% +0.015, middle +0.118, 95% +0.243 | at least ours in 97.8%
+swing 100 m, memory 3 h: 5% -0.001, middle +0.123, 95% +0.273 | at least ours in 96.5%
+swing 150 m, memory 1 h: 5% +0.120, middle +0.240, 95% +0.366 | at least ours in 100.0%
+swing 150 m, memory 3 h: 5% +0.122, middle +0.264, 95% +0.424 | at least ours in 100.0%
+
+ADDED AFTER THE SCORE
+6. ONE PAIR OF DATES STANDS OUT. 1 to 4 tides later by the dates of the earlier and the later hunt, beside 1,000 seas without a tide
+ours:        27 and 28 -0.02, 27 and 29 +0.29, 28 and 28 -0.42, 28 and 29 -0.06, 29 and 29 -0.28
+memory 1 h: 27 and 28 +0.01, 27 and 29 +0.00, 28 and 28 -0.05, 28 and 29 +0.00, 29 and 29 -0.08 in the middle | as high as ours: 57.0%, 5.7%, 94.3%, 72.5%, 75.3% | the highest of the five as high as our highest in 23.0%, the lowest as low as our lowest in 17.0%
+memory 3 h: 27 and 28 -0.00, 27 and 29 -0.00, 28 and 28 -0.14, 28 and 29 -0.00, 29 and 29 -0.15 in the middle | as high as ours: 53.6%, 8.4%, 79.0%, 68.7%, 62.6% | the highest of the five as high as our highest in 32.0%, the lowest as low as our lowest in 43.8%
+memory 6 h: 27 and 28 -0.00, 27 and 29 -0.01, 28 and 28 -0.20, 28 and 29 -0.01, 29 and 29 -0.23 in the middle | as high as ours: 53.1%, 6.1%, 71.4%, 68.5%, 55.5% | the highest of the five as high as our highest in 28.3%, the lowest as low as our lowest in 54.6%
+
+7. HOW LONG DOES IT LAST? Agreement of two whales with the second one taken so many hours later, beside the same seas
+ours:        1 h +0.28, 2 h +0.21, 3 h -0.01, 4 h +0.04, 6 h -0.00
+memory 1 h: 1 h +0.18 (+0.01 to +0.36), 2 h +0.01 (-0.16 to +0.20), 3 h -0.04 (-0.22 to +0.15), 4 h -0.06 (-0.25 to +0.14), 6 h -0.06 (-0.25 to +0.15)
+memory 3 h: 1 h +0.37 (+0.11 to +0.61), 2 h +0.18 (-0.08 to +0.47), 3 h +0.05 (-0.18 to +0.35), 4 h -0.02 (-0.25 to +0.29), 6 h -0.07 (-0.33 to +0.19)
+memory 6 h: 1 h +0.44 (+0.11 to +0.70), 2 h +0.27 (-0.08 to +0.61), 3 h +0.13 (-0.18 to +0.51), 4 h +0.04 (-0.26 to +0.43), 6 h -0.05 (-0.32 to +0.28)

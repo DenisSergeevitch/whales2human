@@ -1,0 +1,67 @@
+Exhaustive cases 2250
+S19A 3933 rows 23 views 14 dates
+First views {'rows': 2896, 'tied': 8, 'nonbinary': 0, 'dropped': 8}
+Baseline 221 2888 1278 1015.853200
+Flags before union {'invalid': 48, 'shared': 298, 'copy': 4, 'both': 51, 'part': 4, 'late': 119, 'link': 449}
+Largest date rank 4
+screen lost 495 remaining 2393 singleton pieces 66
+Roles (1,) rejected 0 0 changes lost 0 conflicting pairs {}
+screen days 13 active 12 pieces 335 variable 149 rows 2393 S U F 954 759.677975 851.239087 S-F 102.760913 fraction 0.471182 half-margin -11.199800 tail 2.1567802e-11 range 336 1215
+reduced days 12 active 11 pieces 191 variable 90 rows 1290 S U F 503 409.063467 457.691254 S-F 45.308746 fraction 0.517666 half-margin 3.319040 tail 4.359823e-05 range 184 656
+full exchanges to F (cost, before, after, pieces changed) (26, 854, 850, 21)
+full exchanges to U (49, 762, 758, 32)
+reduced exchanges to F (cost, before, after, pieces changed) (12, 459, 455, 8)
+reduced exchanges to U (24, 411, 407, 17)
+Rechecked primary distributions from independent sets 335
+Date rank / pieces / rows / active pieces / S / U / F / S-F
+1 11 103 5 33 30.042986 33.508087 -0.508087
+2 1 1 0 0 0.000000 0.000000 0.000000
+3 3 58 2 18 15.619048 15.941410 2.058590
+4 144 1103 63 451 350.614508 393.547834 57.452166
+5 24 144 10 62 47.283369 51.890347 10.109653
+6 46 381 27 186 139.440699 160.548395 25.451605
+7 47 280 20 91 79.113348 86.308473 4.691527
+8 0 0 0 0 0.000000 0.000000 0.000000
+9 6 36 5 15 12.561905 12.910390 2.089610
+10 9 35 6 18 13.523810 15.039016 2.960984
+11 23 128 9 40 38.606127 44.231734 -4.231734
+12 4 42 2 12 8.833333 8.995370 3.004630
+13 10 46 3 15 12.661064 15.633333 -0.633333
+14 7 36 4 13 11.377778 12.684699 0.315301
+Drop date 14
+  S-F 14 45.308746 106.992647
+  fraction 14 0.445428 0.517666
+  half-margin 14 -21.057141 3.319040
+Drop run 12
+  S-F 12 45.308746 106.992647
+  fraction 12 0.445428 0.517666
+  half-margin 12 -21.057141 3.319040
+overlap True pairs 514 S U F 401 223.597252 333.364967 forced changes repeats 96 71 residual 67.635033
+overlap False pairs 1544 S U F 553 536.080723 517.874120 forced changes repeats 2 439 residual 35.125880
+Omit one row, cases 2393 S-F 100.717520 104.488185 half-margin -14.183757 -8.807859
+Roles (0, 1) rejected 52 673 changes lost 203 conflicting pairs {0: 117}
+screen days 13 active 12 pieces 283 variable 125 rows 1720 S U F 751 589.028703 704.992454 S-F 46.007546 fraction 0.715952 half-margin 69.956205 tail 0.00013542324 range 397 953
+one on two-stream support days 13 active 12 pieces 283 variable 128 rows 1720 S U F 751 589.028703 665.374573 S-F 85.625427 fraction 0.471354 half-margin -9.279557 tail 1.6031537e-10 range 287 953
+reduced days 12 active 11 pieces 167 variable 82 rows 1042 S U F 454 363.416451 431.214924 S-F 22.785076 fraction 0.748463 half-margin 45.013396 tail 0.011266498 range 242 580
+full exchanges to F (cost, before, after, pieces changed) (12, 707, 703, 11)
+full exchanges to U (41, 591, 587, 28)
+reduced exchanges to F (cost, before, after, pieces changed) (6, 434, 430, 5)
+reduced exchanges to U (23, 366, 362, 17)
+valid lost 48 remaining 2840 singleton pieces 34
+Roles (1,) rejected 0 0 changes lost 0 conflicting pairs {}
+valid days 14 active 13 pieces 257 variable 128 rows 2840 S U F 1242 975.970363 1101.851841 S-F 140.148159 fraction 0.473186 half-margin -14.266682 tail 1.3158817e-14 range 386 1602
+Roles (0, 1) rejected 40 1045 changes lost 372 conflicting pairs {0: 174}
+valid days 14 active 13 pieces 217 variable 108 rows 1795 S U F 870 672.006964 822.177362 S-F 47.822638 fraction 0.758463 half-margin 102.347761 tail 0.00034879229 range 438 1134
+one on two-stream support days 14 active 13 pieces 217 variable 108 rows 1795 S U F 870 672.006964 764.178991 S-F 105.821009 fraction 0.465532 half-margin -13.648982 tail 3.4907879e-12 range 294 1134
+unlinked lost 778 remaining 2110 singleton pieces 58
+Roles (1,) rejected 0 0 changes lost 0 conflicting pairs {}
+unlinked days 13 active 11 pieces 288 variable 133 rows 2110 S U F 880 694.584052 781.484978 S-F 98.515022 fraction 0.468681 half-margin -11.614097 tail 1.9298925e-11 range 315 1116
+Roles (0, 1) rejected 45 630 changes lost 198 conflicting pairs {0: 105}
+unlinked days 13 active 11 pieces 243 variable 110 rows 1480 S U F 682 529.389326 637.379004 S-F 44.620996 fraction 0.707615 half-margin 63.368682 tail 0.00010817624 range 360 864
+one on two-stream support days 13 active 11 pieces 243 variable 113 rows 1480 S U F 682 529.389326 601.585831 S-F 80.414169 fraction 0.473076 half-margin -8.217663 tail 2.527863e-10 range 268 864
+Sensitivity dt 0.020000 quota 0 rejected 0 0 {}
+sensitivity days 13 active 12 pieces 335 variable 149 rows 2393 S U F 954 759.677975 850.824665 S-F 103.175335 fraction 0.469050 half-margin -12.028645 tail 1.8436484e-11 range 333 1215
+reduced days 12 active 11 pieces 191 variable 90 rows 1290 S U F 503 409.063467 457.691254 S-F 45.308746 fraction 0.517666 half-margin 3.319040 tail 4.359823e-05 range 184 656
+Sensitivity dt 0.000000 quota 12 rejected 0 0 {}
+sensitivity days 13 active 12 pieces 335 variable 149 rows 2393 S U F 954 753.280075 846.732179 S-F 107.267821 fraction 0.465585 half-margin -13.815717 tail 5.6158816e-13 range 391 1195
+reduced days 12 active 11 pieces 191 variable 90 rows 1290 S U F 503 405.402946 456.366361 S-F 46.633639 fraction 0.522182 half-margin 4.329776 tail 1.4848784e-05 range 215 645

@@ -1,0 +1,69 @@
+brute internal 4092
+listed 3933 groups [('061', '061'), ('078', '078'), ('085', '078'), ('090', '078'), ('091', '091'), ('097', '091'), ('100', '100'), ('103', '103'), ('106', '106'), ('114', '100'), ('115', '115'), ('119', '091'), ('133', '100'), ('134', '100')]
+view 3
+equal/edges 106 9/29 52/67 0/1
+equal/edges 114 0/0 0/0 0/0
+equal/edges 119 0/11 69/76 0/0
+equal/edges 061 182/514 452/681 33/37
+equal/edges 078 15/64 62/104 3/6
+equal/edges 085 27/150 144/247 2/3
+equal/edges 090 20/85 150/215 3/4
+equal/edges 091 0/39 38/67 0/0
+equal/edges 097 0/12 18/29 0/0
+equal/edges 100 2/15 11/26 0/1
+equal/edges 103 5/32 62/81 4/7
+equal/edges 115 6/10 23/33 0/0
+equal/edges 133 0/13 25/30 1/1
+equal/edges 134 1/13 16/24 0/0
+test h,N,edges,cap,cost,edge_score 2 2888 987 0 801 186
+test h,N,edges,cap,cost,edge_score 2 2888 987 144 243 744
+test h,N,edges,cap,cost,edge_score 10 2888 2667 0 4167 -1500
+test h,N,edges,cap,cost,edge_score 10 2888 2667 144 3303 -636
+test h,N,edges,cap,cost,edge_score 30 2888 2727 0 4305 -1578
+test h,N,edges,cap,cost,edge_score 30 2888 2727 144 3441 -714
+bound zero 2888 0 4.4592 2886 4.4652 2889
+bound five 2888 144 5.6051 2886 5.6122 2889
+bound omit_061 1622 81 6.9620 1620 6.9708 1623
+bound omit_078 2706 135 5.5578 2706 5.5584 2709
+bound omit_085 2461 123 5.2776 2460 5.2849 2463
+bound omit_090 2559 127 5.5959 2559 5.6051 2562
+bound omit_091 2769 138 5.4445 2769 5.4458 2772
+bound omit_097 2844 142 5.5959 2844 5.6051 2847
+bound omit_100 2841 142 5.5578 2841 5.5584 2844
+bound omit_103 2754 137 5.5855 2754 5.5863 2757
+bound omit_106 2783 139 5.6896 2781 5.7073 2784
+bound omit_114 2887 144 5.6051 2886 5.6122 2889
+bound omit_115 2843 142 5.6601 2841 5.6749 2844
+bound omit_119 2793 139 5.8904 2793 5.9328 2796
+bound omit_133 2836 141 5.5959 2835 5.6051 2838
+bound omit_134 2846 142 5.5905 2844 5.5959 2847
+bound without_group_061 1622 81 6.9620 1620 6.9708 1623
+bound without_group_078 1950 97 5.0574 1950 5.0622 1953
+bound without_group_091 2630 131 5.6576 2628 5.6601 2631
+bound without_group_100 2746 137 5.4923 2745 5.4985 2748
+bound without_group_103 2754 137 5.5855 2754 5.5863 2757
+bound without_group_106 2783 139 5.6896 2781 5.7073 2784
+bound without_group_115 2843 142 5.6601 2841 5.6749 2844
+view -1
+equal/edges 106 0/24 28/39 0/0
+equal/edges 114 0/13 17/31 0/0
+equal/edges 119 4/10 72/76 0/0
+equal/edges 061 182/514 452/681 33/37
+equal/edges 078 7/14 22/29 3/3
+equal/edges 085 27/150 144/247 2/3
+equal/edges 090 62/79 174/192 3/3
+equal/edges 091 2/36 54/81 0/0
+equal/edges 097 0/12 18/29 0/0
+equal/edges 100 18/53 71/104 0/0
+equal/edges 103 5/32 62/81 4/7
+equal/edges 115 6/10 23/33 0/0
+equal/edges 133 0/13 25/30 1/1
+equal/edges 134 1/13 16/24 0/0
+test h,N,edges,cap,cost,edge_score 2 2870 973 0 942 31
+test h,N,edges,cap,cost,edge_score 2 2870 973 143 399 574
+test h,N,edges,cap,cost,edge_score 10 2870 2650 0 4476 -1826
+test h,N,edges,cap,cost,edge_score 10 2870 2650 143 3618 -968
+test h,N,edges,cap,cost,edge_score 30 2870 2704 0 4614 -1910
+test h,N,edges,cap,cost,edge_score 30 2870 2704 143 3756 -1052
+bound zero 2870 0 4.2784 2868 4.2798 2871
+bound five 2870 143 4.9589 2868 4.9663 2871

@@ -1,0 +1,11 @@
+counts in directions, starts, files and groups
+all 68 53 40 13
+matched with earlier information 51 39 29 11
+later measurable actual / moved 0.76068376 0.64387464
+nearest first, every direction 28 22 18 9
+Y, matched / clean / matched omitting 20190826 +0.01873241 +0.02912366 -0.00733574
+bounds on the same starts -0.05853217 +0.13881158
+bounds without 20190826 -0.08612267 +0.11943000
+earliest finish, every direction 28 22 18 9
+new lines []
+capacity up to three [(0, 10), (1, 12), (2, 13), (3, 33)]

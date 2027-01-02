@@ -1,0 +1,253 @@
+{
+  "attrition": {
+    "Azores": {
+      "depth_gate": 1927,
+      "depth_history": 60,
+      "eligible": 4195,
+      "gap_coverage": 49,
+      "issue_click": 6239,
+      "no_issue_click": 592,
+      "short_prefix": 8,
+      "tags_without_brackets": 5,
+      "unbracketed_retained_hunts": 50,
+      "without_parent_moment": 1
+    },
+    "Delaware": {
+      "depth_gate": 41,
+      "depth_history": 10,
+      "eligible": 104,
+      "gap_coverage": 1,
+      "issue_click": 156,
+      "no_issue_click": 23,
+      "tags_without_brackets": 4,
+      "unbracketed_retained_hunts": 6
+    },
+    "Dominica": {
+      "cross_sea_date": 37,
+      "depth_gate": 1440,
+      "eligible": 2664,
+      "gap_coverage": 4,
+      "issue_click": 4108,
+      "no_issue_click": 241,
+      "tags_without_brackets": 2,
+      "unbracketed_retained_hunts": 60
+    },
+    "Gulf of Mexico": {
+      "depth_gate": 363,
+      "depth_history": 18,
+      "eligible": 1963,
+      "gap_coverage": 4,
+      "issue_click": 2348,
+      "no_issue_click": 213,
+      "tags_without_brackets": 10,
+      "unbracketed_retained_hunts": 32
+    },
+    "Kaikoura": {
+      "depth_gate": 79,
+      "depth_history": 4,
+      "eligible": 266,
+      "gap_coverage": 6,
+      "issue_click": 355,
+      "no_issue_click": 66,
+      "tags_without_brackets": 2,
+      "unbracketed_retained_hunts": 8
+    },
+    "Mediterranean": {
+      "depth_gate": 204,
+      "depth_history": 3,
+      "eligible": 635,
+      "issue_click": 842,
+      "no_issue_click": 90,
+      "tags_without_brackets": 1,
+      "unbracketed_retained_hunts": 14
+    },
+    "Norway": {
+      "cross_sea_date": 27,
+      "depth_gate": 1001,
+      "depth_history": 185,
+      "eligible": 779,
+      "issue_click": 1965,
+      "no_issue_click": 409,
+      "unbracketed_retained_hunts": 18
+    }
+  },
+  "by_sea": {
+    "Azores": {
+      "cue_issues": 1356,
+      "cue_slope": -0.0006773136939962036,
+      "dates": 22,
+      "ends": 1119,
+      "gain_percent": 0.0036063664137109264,
+      "hunts": 259,
+      "issues": 4195,
+      "losses": [
+        0.12269146868367799,
+        0.1226870439797589,
+        0.12269538336506444
+      ],
+      "tags": 25
+    },
+    "Delaware": {
+      "cue_issues": 79,
+      "cue_slope": -0.02051059210126155,
+      "dates": 2,
+      "ends": 36,
+      "gain_percent": 0.8197935834895809,
+      "hunts": 7,
+      "issues": 104,
+      "losses": [
+        0.13181188188819085,
+        0.1307312965381946,
+        0.13283496177800427
+      ],
+      "tags": 3
+    },
+    "Dominica": {
+      "cue_issues": 460,
+      "cue_slope": -0.03381845371458187,
+      "dates": 16,
+      "ends": 691,
+      "gain_percent": 0.08435083535127674,
+      "hunts": 158,
+      "issues": 2627,
+      "losses": [
+        0.12321551152440105,
+        0.12311157821114786,
+        0.12336883582878214
+      ],
+      "tags": 29
+    },
+    "Gulf of Mexico": {
+      "cue_issues": 1066,
+      "cue_slope": -5.968599473210648e-05,
+      "dates": 12,
+      "ends": 614,
+      "gain_percent": 0.0006511317420132556,
+      "hunts": 94,
+      "issues": 1963,
+      "losses": [
+        0.12805809062776946,
+        0.12805725680089317,
+        0.12805907724636917
+      ],
+      "tags": 16
+    },
+    "Kaikoura": {
+      "cue_issues": 221,
+      "cue_slope": -0.052655899331321546,
+      "dates": 3,
+      "ends": 41,
+      "gain_percent": -0.5664357613355486,
+      "hunts": 13,
+      "issues": 266,
+      "losses": [
+        0.05910501042259745,
+        0.05943980233837215,
+        0.059289147525897756
+      ],
+      "tags": 4
+    },
+    "Mediterranean": {
+      "cue_issues": 182,
+      "cue_slope": -0.044726736113763155,
+      "dates": 4,
+      "ends": 165,
+      "gain_percent": 0.13476674566820224,
+      "hunts": 35,
+      "issues": 635,
+      "losses": [
+        0.11162495831026727,
+        0.11147452498659903,
+        0.1113370398473455
+      ],
+      "tags": 7
+    },
+    "Norway": {
+      "cue_issues": 413,
+      "cue_slope": -0.1613658335653127,
+      "dates": 8,
+      "ends": 231,
+      "gain_percent": -1.276547360990965,
+      "hunts": 96,
+      "issues": 752,
+      "losses": [
+        0.2377569949002274,
+        0.24079207554419765,
+        0.23309424369067025
+      ],
+      "tags": 8
+    }
+  },
+  "cohort": {
+    "Azores": [
+      261,
+      22
+    ],
+    "Delaware": [
+      7,
+      2
+    ],
+    "Dominica": [
+      160,
+      17
+    ],
+    "Gulf of Mexico": [
+      95,
+      12
+    ],
+    "Kaikoura": [
+      13,
+      3
+    ],
+    "Mediterranean": [
+      35,
+      4
+    ],
+    "Norway": [
+      112,
+      9
+    ]
+  },
+  "gain_percent": -0.2306566128960963,
+  "interval": [
+    -0.523811562646892,
+    0.002349169266415178
+  ],
+  "largest_date_issue_count": 615,
+  "losses_rival_timing_swapped": [
+    0.13428137567838253,
+    0.13459110455127257,
+    0.13378430163129568
+  ],
+  "nonzero_dates": 66,
+  "nonzero_seas": 7,
+  "scored": {
+    "cue_issues": 3777,
+    "dates": 67,
+    "ends": 2897,
+    "hunts": 662,
+    "issues": 10542,
+    "tags": 92
+  },
+  "sensitivity": {
+    "one_tag_per_date": {
+      "cue_issues": 2692,
+      "dates": 67,
+      "ends": 2173,
+      "gain_percent": -0.1582571792016374,
+      "hunts": 499,
+      "issues": 7697,
+      "tags": 67
+    },
+    "without_largest_date": {
+      "cue_issues": 3416,
+      "dates": 66,
+      "ends": 2705,
+      "gain_percent": -0.23637406640892866,
+      "hunts": 638,
+      "issues": 9927,
+      "tags": 90
+    }
+  },
+  "verdict": "MATERIAL_GAIN_EXCLUDED"
+}

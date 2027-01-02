@@ -1,0 +1,92 @@
+band: the place of the score among 201 values without ties, 1 the lowest
+  as the plan counts, 2 x nearer side / 200: found at places [1, 2, 3, 4, 5, 6, 196, 197, 198, 199, 200, 201], 12 of 201 = 5.97%
+  the score as one more set, 2 x (nearer side + 1) / 201: found at places [1, 2, 3, 4, 5, 197, 198, 199, 200, 201], 10 of 201 = 4.98%
+  400000 trials with Random(1): 5.99% as the plan counts, 4.97% with the score as one more set
+
+rounded: of 512 beginnings of the test set, the step with the first slow click is the rounded step at 239 and the step before it at 273
+  silence at 10%, from the floor step, test set, weeks redrawn, seeds 10000 to 14999: found at p <= .05, per cent (95% limits)
+    A  after minus before, against zero              |  91.1 (90.2-91.8)
+    B  against random moments                        |  87.7 (86.7-88.6)
+    B  with the score as one more set                |  85.9 (84.9-86.8)
+    C  clicks after over before, other start times   |  45.8 (44.4-47.2)
+    D  gate on the steps before, random moments      |  73.3 (72.0-74.5)
+    D  with the score as one more set                |  70.5 (69.2-71.7)
+    E  the same listener a minute earlier            |   9.0 ( 8.2- 9.8)
+    E2 the same, 30 clicks before the onset          |  13.8 (12.9-14.8)
+  silence at 10%, from the rounded step, test set, weeks redrawn, seeds 10000 to 14999: found at p <= .05, per cent (95% limits)
+    A  after minus before, against zero              |  92.7 (91.9-93.4)
+    B  against random moments                        |  89.9 (89.0-90.7)
+    B  with the score as one more set                |  88.5 (87.6-89.4)
+    C  clicks after over before, other start times   |  45.7 (44.3-47.0)
+    D  gate on the steps before, random moments      |  83.6 (82.5-84.6)
+    D  with the score as one more set                |  81.4 (80.3-82.5)
+    E  the same listener a minute earlier            |   9.0 ( 8.2- 9.8)
+    E2 the same, 30 clicks before the onset          |  13.8 (12.9-14.8)
+  exchange at 30%, from the floor step, test set, weeks redrawn, seeds 10000 to 14999: found at p <= .05, per cent (95% limits)
+    A  after minus before, against zero              |   7.3 ( 6.6- 8.0)
+    B  against random moments                        |   6.0 ( 5.4- 6.7)
+    B  with the score as one more set                |   5.0 ( 4.4- 5.6)
+    C  clicks after over before, other start times   |   5.8 ( 5.2- 6.5)
+    D  gate on the steps before, random moments      |  48.7 (47.3-50.1)
+    D  with the score as one more set                |  45.0 (43.6-46.4)
+    E  the same listener a minute earlier            |  31.5 (30.2-32.8)
+    E2 the same, 30 clicks before the onset          |   6.6 ( 5.9- 7.3)
+  exchange at 30%, from the rounded step, test set, weeks redrawn, seeds 10000 to 14999: found at p <= .05, per cent (95% limits)
+    A  after minus before, against zero              |   7.3 ( 6.6- 8.0)
+    B  against random moments                        |   6.0 ( 5.4- 6.7)
+    B  with the score as one more set                |   5.0 ( 4.4- 5.6)
+    C  clicks after over before, other start times   |   5.8 ( 5.2- 6.5)
+    D  gate on the steps before, random moments      |  60.3 (58.9-61.6)
+    D  with the score as one more set                |  57.0 (55.6-58.3)
+    E  the same listener a minute earlier            |  31.5 (30.2-32.8)
+    E2 the same, 30 clicks before the onset          |   6.6 ( 5.9- 7.3)
+
+gate: |after - before| - |before - a minute earlier|, in shares of a minute, at every step from 37 with a whole minute after it. Tables as they are, every listener at every such step
+  test set
+    every listener               -0.0004  (61524 listener-steps)
+    passed the gate              -0.0190  (51144 listener-steps)
+    not passed the gate          +0.0910  (10380 listener-steps)
+    passed, active steps of 12   a minute earlier 3.79, before 3.73, after 3.38
+    not passed, active steps of 12 a minute earlier 0.52, before 0.70, after 2.20
+    passed the gate 0 to 25 s ago        -0.0607  (2282; active steps a minute earlier 0.82, before 4.28, after 2.84)
+    passed the gate 30 to 55 s ago       -0.0591  (2490; active steps a minute earlier 1.27, before 5.12, after 2.65)
+    passed the gate 60 to 85 s ago       -0.0227  (2855; active steps a minute earlier 4.03, before 3.37, after 2.70)
+    passed the gate 90 to 115 s ago      -0.0781  (3302; active steps a minute earlier 5.39, before 2.89, after 2.90)
+    passed the gate 120 to 145 s ago     -0.0299  (3908; active steps a minute earlier 3.95, before 3.15, after 3.04)
+    passed the gate 150 s or more ago    -0.0068  (36307; active steps a minute earlier 3.97, before 3.77, after 3.60)
+  development set
+    every listener               -0.0016  (30429 listener-steps)
+    passed the gate              -0.0154  (25462 listener-steps)
+    not passed the gate          +0.0695  (4967 listener-steps)
+    passed, active steps of 12   a minute earlier 3.92, before 3.79, after 3.49
+    not passed, active steps of 12 a minute earlier 0.60, before 0.83, after 2.10
+    passed the gate 0 to 25 s ago        -0.0284  (1084; active steps a minute earlier 1.09, before 3.92, after 2.89)
+    passed the gate 30 to 55 s ago       -0.0504  (1225; active steps a minute earlier 1.53, before 4.78, after 2.82)
+    passed the gate 60 to 85 s ago       -0.0205  (1381; active steps a minute earlier 3.93, before 3.15, after 2.84)
+    passed the gate 90 to 115 s ago      -0.0405  (1616; active steps a minute earlier 5.09, before 3.28, after 3.02)
+    passed the gate 120 to 145 s ago     -0.0047  (1968; active steps a minute earlier 4.13, before 3.52, after 3.31)
+    passed the gate 150 s or more ago    -0.0109  (18188; active steps a minute earlier 4.13, before 3.84, after 3.69)
+
+shared: test set, weeks redrawn, seeds 0 to 299: 160794 recordings in the studies; 0 kept their own bouts; 0 recordings had two copies with the same bouts; 67123 (41.7%) had bouts that another recording of the same study had too
+
+pairs: nothing there, test set, weeks redrawn, seeds 0 to 59: 0 of 600 values differ between the two programs
+pairs: silence, test set, weeks redrawn, seeds 10000 to 10029: 0 of 300 values differ between the two programs
+pairs: exchange, test set, weeks redrawn, seeds 10000 to 10029: 0 of 300 values differ between the two programs
+
+seeds: nothing there, test set, fixed, 2,000 studies: A 132, B 105, C 118, D 121, E 111, E2 877, FA 113, FE 114, rule of T-2038 70, rule of T-3274 73 - the same as output.txt
+seeds: nothing there, test set, redrawn, 2,000 studies: A 140, B 123, C 124, D 124, E 125, E2 877, FA 117, FE 111, rule of T-2038 73, rule of T-3274 73 - the same as output.txt
+seeds: nothing there, development set, fixed, 2,000 studies: A 153, B 122, C 152, D 139, E 160, E2 394, FA 118, FE 114, rule of T-2038 82, rule of T-3274 85 - the same as output.txt
+seeds: nothing there, development set, redrawn, 2,000 studies: A 167, B 127, C 158, D 123, E 170, E2 387, FA 120, FE 113, rule of T-2038 78, rule of T-3274 75 - the same as output.txt
+seeds: silence, test set, weeks redrawn, 500 studies, per cent found: A 91.8, B 88.0, C 43.4, D 68.6, E 6.4, E2 13.8, FA 88.4, FE 9.2 - the same as output.txt
+seeds: exchange, test set, weeks redrawn, 500 studies, per cent found: A 6.2, B 5.6, C 5.0, D 48.0, E 30.6, E2 5.6, FA 5.0, FE 41.0 - the same as output.txt
+
+apart: nothing there, development set, weeks redrawn, 20,000 studies in each program, found at p <= .10
+  first program, seeds 20000 to 39999; second program, seeds 7100000 to 7119999
+  B: first 2110/20000 = 10.6 (10.1-11.0), second 2072/20000 = 10.4 ( 9.9-10.8), 0.6 standard errors apart
+  F for the score of A: first 2164/20000 = 10.8 (10.4-11.3), second 2174/20000 = 10.9 (10.4-11.3), 0.2 standard errors apart
+
+larger: nothing there, test set, weeks redrawn, 40,000 studies of the second program, seeds 7000000 to 7039999, bands as the plan counts
+  found at p <= .05: A 2802/40000 = 7.0 ( 6.8- 7.3); B 2305/40000 = 5.8 ( 5.5- 6.0); C 2580/40000 = 6.5 ( 6.2- 6.7); D 2348/40000 = 5.9 ( 5.6- 6.1); E 2551/40000 = 6.4 ( 6.1- 6.6); E2 17423/40000 = 43.6 (43.1-44.0); FA 2421/40000 = 6.1 ( 5.8- 6.3); FE 2446/40000 = 6.1 ( 5.9- 6.4)
+  rule of T-2038, 'a reaction': 1540/40000 = 3.9 ( 3.7- 4.0); rule of T-3274, 'a drop is seen': 1405/40000 = 3.5 ( 3.3- 3.7)
+  mean score of E2: -0.0195
+

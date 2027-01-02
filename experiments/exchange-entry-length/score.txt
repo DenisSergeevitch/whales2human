@@ -1,0 +1,87 @@
+rows kept 3840, dropped 0, RECs 219
+== PRIMARY G=10.0 K=10
+exchanges with entry: 172; dev 129 (censored 44, used 85); test 43 (censored 16, scored 27) on 6 dates
+share Y=1: dev 0.800 test 0.852
+logloss R 0.46317  F 0.47517  mean gain -0.01199 nats
+cue coef (std) -0.3795; date bootstrap 95% -0.03546 .. +0.01168; within-date shuffle tail 0.3908
+  2015-04-01: n=8 gain sum -0.1301 mean -0.0163
+  2015-04-07: n=2 gain sum +0.0107 mean +0.0054
+  2015-04-10: n=6 gain sum -0.3182 mean -0.0530
+  2016-04-24: n=2 gain sum -0.0186 mean -0.0093
+  2016-05-12: n=7 gain sum +0.1222 mean +0.0175
+  2016-05-13: n=2 gain sum +0.0103 mean +0.0051
+overlap entries Y=1 10/11; non-overlap Y=1 13/16
+coefs F: {'icpt': 1.6712, 'log_nA': -0.6967, 'log_paceA': 0.4644, 'single': -0.1226, 'log_durA': -0.6275, 'log_T': 0.5048, 'A_wearer': 0.0406, 'B_wearer': 0.298, 'log_prior': -0.3962, 'first': -0.0271, 'E': -0.3795}
+worst (rec, entry csv line, E, further, gain): [('sw100b003', 3115, 0.01, 4, -0.2641), ('sw091a002_6771', 2619, 3.71, 10, -0.1177), ('sw133b001_5000', 3662, 3.003, 18, -0.0828), ('sw100b002', 3010, 6.719, 46, -0.0695), ('sw133b001_5231', 3697, -1.267, 2, -0.0615)]
+best: [('sw133a004_20304', 3632, 4.477, 0, 0.2257), ('sw133b002_8905', 3746, -1.05, 20, 0.0408), ('sw100a002_9639', 2930, 3.352, 3, 0.0328), ('sw100a002_9490', 2911, -0.311, 17, 0.0235), ('sw134a001_10', 3802, -0.14, 14, 0.0174)]
+VERDICT (primary rule): FAIL
+
+--- sensitivities (do not change the verdict) ---
+== G=6.0 G=6.0 K=6
+exchanges with entry: 237; dev 181 (censored 29, used 152); test 56 (censored 9, scored 47) on 6 dates
+share Y=1: dev 0.605 test 0.766
+logloss R 0.59037  F 0.60438  mean gain -0.01401 nats
+cue coef (std) -0.3361; date bootstrap 95% -0.03120 .. +0.00923; within-date shuffle tail 0.6792
+  2015-04-01: n=12 gain sum -0.2567 mean -0.0214
+  2015-04-07: n=2 gain sum +0.0413 mean +0.0207
+  2015-04-10: n=14 gain sum -0.5190 mean -0.0371
+  2016-04-24: n=4 gain sum -0.0844 mean -0.0211
+  2016-05-12: n=13 gain sum +0.1978 mean +0.0152
+  2016-05-13: n=2 gain sum -0.0376 mean -0.0188
+overlap entries Y=1 13/18; non-overlap Y=1 23/29
+coefs F: {'icpt': 0.4491, 'log_nA': 0.2843, 'log_paceA': 0.0015, 'single': 0.7764, 'log_durA': -0.2423, 'log_T': 0.4989, 'A_wearer': -0.0279, 'B_wearer': 0.0483, 'log_prior': -0.3362, 'first': -0.2244, 'E': -0.3361}
+worst (rec, entry csv line, E, further, gain): [('sw100b002', 3012, 4.208, 44, -0.2104), ('sw091a002_6771', 2619, 3.71, 10, -0.1839), ('sw100b003', 3115, 0.01, 4, -0.1692), ('sw133b001_5000', 3662, 3.003, 18, -0.1335), ('sw100b003', 3059, 2.605, 11, -0.1251)]
+best: [('sw133a004_20304', 3632, 4.477, 0, 0.207), ('sw133b002_8905', 3746, -1.05, 11, 0.105), ('sw133b001_5186', 3689, -1.377, 6, 0.0839), ('sw100a002_9639', 2935, -0.915, 0, 0.0615), ('sw091b001_5849', 2740, 0.498, 8, 0.0538)]
+VERDICT (primary rule): FAIL
+== G=15.0 G=15.0 K=13
+exchanges with entry: 151; dev 111 (censored 49, used 62); test 40 (censored 21, scored 19) on 6 dates
+share Y=1: dev 0.919 test 0.947
+logloss R 0.08567  F 0.08570  mean gain -0.00003 nats
+cue coef (std) -0.0037; date bootstrap 95% -0.00009 .. +0.00001; within-date shuffle tail 0.4541
+  2015-04-01: n=5 gain sum +0.0000 mean +0.0000
+  2015-04-07: n=1 gain sum +0.0000 mean +0.0000
+  2015-04-10: n=5 gain sum -0.0007 mean -0.0001
+  2016-04-24: n=2 gain sum -0.0000 mean -0.0000
+  2016-05-12: n=5 gain sum +0.0000 mean +0.0000
+  2016-05-13: n=1 gain sum +0.0000 mean +0.0000
+overlap entries Y=1 10/10; non-overlap Y=1 8/9
+coefs F: {'icpt': 3.9848, 'log_nA': -0.9721, 'log_paceA': 0.7296, 'single': -0.4691, 'log_durA': 0.0204, 'log_T': 0.2391, 'A_wearer': -0.5626, 'B_wearer': 0.1836, 'log_prior': -0.4101, 'first': 1.3377, 'E': -0.0037}
+worst (rec, entry csv line, E, further, gain): [('sw100b003', 3115, 0.01, 4, -0.0007), ('sw133b001_5000', 3662, 3.003, 18, -0.0), ('sw100b002', 3010, 6.719, 46, -0.0), ('sw115b001_140', 3382, 5.085, 18, -0.0), ('sw100b003', 3059, 2.605, 52, -0.0)]
+best: [('sw091b002_13142', 2784, -0.3, 21, 0.0), ('sw100b001_131', 2969, -0.193, 31, 0.0), ('sw133b001_5956', 3708, -0.289, 25, 0.0), ('sw133b002_9467', 3774, -0.059, 17, 0.0), ('sw100a002_9490', 2911, -0.311, 17, 0.0)]
+VERDICT (primary rule): FAIL
+== one tag per date G=10.0 K=10
+exchanges with entry: 172; dev 129 (censored 44, used 70); test 43 (censored 16, scored 19) on 6 dates
+share Y=1: dev 0.800 test 0.895
+logloss R 0.41008  F 0.43672  mean gain -0.02664 nats
+cue coef (std) -0.3529; date bootstrap 95% -0.05596 .. +0.00038; within-date shuffle tail 0.9703
+  2015-04-01: n=4 gain sum -0.0086 mean -0.0021
+  2015-04-07: n=2 gain sum +0.0091 mean +0.0045
+  2015-04-10: n=4 gain sum -0.3412 mean -0.0853
+  2016-04-24: n=2 gain sum -0.0075 mean -0.0037
+  2016-05-12: n=5 gain sum -0.1615 mean -0.0323
+  2016-05-13: n=2 gain sum +0.0035 mean +0.0017
+overlap entries Y=1 6/7; non-overlap Y=1 11/12
+coefs F: {'icpt': 1.7592, 'log_nA': -0.5928, 'log_paceA': 0.701, 'single': -0.0493, 'log_durA': -0.6184, 'log_T': 0.3586, 'A_wearer': -0.0724, 'B_wearer': 0.3767, 'log_prior': -0.7482, 'first': -0.334, 'E': -0.3529}
+worst (rec, entry csv line, E, further, gain): [('sw100b003', 3115, 0.01, 4, -0.2429), ('sw133b001_5000', 3662, 3.003, 18, -0.1319), ('sw100b002', 3010, 6.719, 46, -0.0589), ('sw133b001_5231', 3697, -1.267, 2, -0.057), ('sw100b003', 3059, 2.605, 52, -0.0413)]
+best: [('sw133b002_8905', 3746, -1.05, 20, 0.0269), ('sw134a001_10', 3802, -0.14, 14, 0.0122), ('sw097a001_480', 2867, 0.666, 12, 0.0074), ('sw100b001_131', 2969, -0.193, 31, 0.0019), ('sw097a001_524', 2881, 0.527, 21, 0.0017)]
+VERDICT (primary rule): FAIL
+== exclude first-row exchanges G=10.0 K=10
+exchanges with entry: 172; dev 129 (censored 44, used 32); test 43 (censored 16, scored 1) on 1 dates
+share Y=1: dev 0.719 test 0.000
+logloss R 2.03287  F 2.12156  mean gain -0.08869 nats
+cue coef (std) -0.2250; date bootstrap 95% -0.08869 .. -0.08869; within-date shuffle tail 1.0000
+  2015-04-10: n=1 gain sum -0.0887 mean -0.0887
+overlap entries Y=1 0/0; non-overlap Y=1 0/1
+coefs F: {'icpt': 1.1062, 'log_nA': -0.7572, 'log_paceA': 0.7437, 'single': -0.1882, 'log_durA': -0.0649, 'log_T': 0.1815, 'A_wearer': -0.4404, 'B_wearer': 0.0252, 'log_prior': -0.4519, 'first': 0.0, 'E': -0.225}
+worst (rec, entry csv line, E, further, gain): [('sw100b003', 3115, 0.01, 4, -0.0887)]
+best: [('sw100b003', 3115, 0.01, 4, -0.0887)]
+VERDICT (primary rule): FAIL
+== LODO on dev dates G=10.0 K=10
+  2014-04-16: n=6 gain mean -0.0114
+  2014-04-24: n=1 gain mean +0.0048
+  2014-04-29: n=4 gain mean +0.0093
+  2015-03-02: n=37 gain mean +0.0061
+  2015-03-19: n=9 gain mean +0.0259
+  2015-03-26: n=9 gain mean -0.0230
+  2015-03-31: n=19 gain mean +0.0006
+  pooled LODO gain +0.00279 over 85

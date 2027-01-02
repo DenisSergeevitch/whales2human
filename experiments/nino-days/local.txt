@@ -1,0 +1,16 @@
+Hawaii Sb: 555 of 1868 days, bin 14, deviance 22.4%: enso <0.001 (2.71), sal 0.0033 (2.70), temp 0.1781 (2.29) | at ENSO -2 over +2: 1.30 (0.57 to 2.95)
+Hawaii St: 1840 of 1868 days, bin 94, deviance 17.9%: temp 0.034 (1.00)
+Hawaii Tt_Pe: 413 of 1868 days, bin 7, deviance 3.4%: sal 0.072 (1.00), ssh 0.037 (1.37)
+Hawaii Gm: 1282 of 1868 days, bin 14, deviance 22.9%: enso <0.001 (2.67), temp 0.0026 (1.15) | at ENSO -2 over +2: 2.15 (1.24 to 3.71)
+Hawaii Md: 792 of 1868 days, bin 48, deviance 6.1%: pdo 0.098 (1.07)
+Hawaii Zc: 192 of 1868 days, bin 3, deviance 11.6%: enso <0.001 (2.77), pdo 0.061 (1.22), temp 0.014 (1.21) | at ENSO -2 over +2: 1.91 (0.71 to 5.12)
+Hawaii Ko: 723 of 1868 days, bin 15, deviance 28.7%: enso 0.0035 (2.56), pdo <0.001 (2.76), sal 0.0303 (1.00) | at ENSO -2 over +2: 0.77 (0.29 to 2.08)
+Hawaii Pc: fewer than 100 days
+Manawai Sb: 580 of 1370 days, bin 17, deviance 42.7%: enso 0.005 (2.40), pdo <0.001 (2.31), ssh 0.024 (1.68) | at ENSO -2 over +2: 2.60 (1.19 to 5.69)
+Manawai St: 613 of 1370 days, bin 11, deviance 34.6%: enso 0.0058 (2.76), pdo <0.001 (2.04), ssh 0.0179 (1.00), temp 0.0507 (1.00) | at ENSO -2 over +2: 1.57 (0.83 to 2.99)
+Manawai Tt_Pe: 402 of 1370 days, bin 28, deviance 23.9%: pdo 0.0027 (1.92), sal 0.0199 (1.00)
+Manawai Gm: 225 of 1370 days, bin 5, deviance 29.2%: pdo <0.001 (1.78), temp 0.0053 (2.33)
+Manawai Md: 1268 of 1370 days, bin 15, deviance 22.7%: enso 0.0513 (2.13), pdo 0.0158 (2.17), sal 0.0025 (1.00) | at ENSO -2 over +2: 1.63 (1.01 to 2.64)
+Manawai Zc: 642 of 1370 days, bin 7, deviance 10.0%: pdo 0.0010 (1.00), ssh <0.001 (1.00), temp 0.0063 (1.00)
+Manawai Ko: 142 of 1370 days, bin 2, deviance 7.1%: pdo <0.001 (2.53), ssh 0.2 (2.55)
+Manawai Pc: fewer than 100 days

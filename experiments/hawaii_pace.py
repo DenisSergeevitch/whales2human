@@ -8,7 +8,7 @@ import numpy as np
 import soundfile as sf
 
 
-def arrivals(path):
+def reference_peaks(path):
     # Average 5 samples, then difference at 100 kHz. Delay units are 10 us.
     with sf.SoundFile(path) as f:
         assert (f.channels, f.samplerate, len(f)) == (6, 500000, 30000000)
@@ -24,11 +24,20 @@ def arrivals(path):
         for i in range(sec*1000, min(59970, (sec+1)*1000)):
             if power[i] >= threshold and power[i] == max(power[i-5:i+6]):
                 selected.append(i)
-    for i in sorted(selected):
+    return x, sorted(selected)
+
+
+def arrivals(path):
+    x, selected = reference_peaks(path)
+    yield from match_peaks(x, selected)
+
+
+def match_peaks(x, selected, limit=2500):
+    for i in selected:
         t = i*100 + np.argmax(abs(x[0, i*100:i*100+100]))
         ref = x[0, t-25:t+25]
         delays = []
-        for k, span in [(1, 85), (2, 165), (3, 2500), (4, 2500), (5, 2500)]:
+        for k, span in [(1, 85), (2, 165), (3, limit), (4, limit), (5, limit)]:
             y = x[k, t-25-span:t+25+span]
             norm = np.sqrt(np.convolve(y*y, np.ones(50, 'f'), 'valid') * (ref@ref))
             corr = np.correlate(y, ref) / np.maximum(norm, 1e-20)

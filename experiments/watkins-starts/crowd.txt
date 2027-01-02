@@ -1,0 +1,7 @@
+83031_34: alone 14 of 17 kept, beside others 0 of 0 kept
+84015_34: alone 2 of 3 kept, beside others 26 of 57 kept
+90036_12: alone 1 of 1 kept, beside others 6 of 10 kept
+90040_34: alone 6 of 11 kept, beside others 12 of 21 kept
+94002_34: alone 10 of 14 kept, beside others 1 of 5 kept
+81019_23: alone 0 of 0 kept, beside others 23 of 73 kept
+all: alone 33 of 46 kept, beside others 68 of 166 kept

@@ -1,0 +1,30 @@
+raw omit index None 25272 completions
+history min p, max size/x2/x4 10/63 1/20 8/51 256/735
+depth min p, max size/x2/x4 262496/2695275 37/42 116/121 448/453
+group min p, max size/x2/x4 6156727241896069/6945927269299200 0 0 0
+best randomized x4 432/1225
+raw omit index 5 1944 completions
+history min p, max size/x2/x4 10/21 1/21 16/121 128/453
+depth min p, max size/x2/x4 3089/19602 37/42 116/121 448/453
+group min p, max size/x2/x4 727253307433/909802333440 0 0 0
+best randomized x4 176/595
+raw omit index 3 312 completions
+history min p, max size/x2/x4 1/3 0 0 0
+depth min p, max size/x2/x4 784/81675 1 1 1
+group min p, max size/x2/x4 2049853127/3207095424 0 0 0
+best randomized x4 1/10
+deleted omit index None 22308 completions
+history min p, max size/x2/x4 1/21 1/20 8/51 256/735
+depth min p, max size/x2/x4 39536/2695275 1 1 1
+group min p, max size/x2/x4 292184506721/807324598080 15/28 16/21 3200/3543
+best randomized x4 432/1225
+deleted omit index 5 1716 completions
+history min p, max size/x2/x4 1/7 1/21 16/121 128/453
+depth min p, max size/x2/x4 1316/49005 1 1 1
+group min p, max size/x2/x4 57412499/113611680 5/28 80/231 640/1181
+best randomized x4 176/595
+deleted omit index 3 156 completions
+history min p, max size/x2/x4 1/3 0 0 0
+depth min p, max size/x2/x4 784/81675 1 1 1
+group min p, max size/x2/x4 5305093/36899520 0 0 0
+best randomized x4 1/10

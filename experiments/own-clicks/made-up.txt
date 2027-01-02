@@ -1,0 +1,64 @@
+
+gulf: 1200 made-up calls (as 400, lot 400, on 400), 1142 found and of 22 dB and more as read; in 32 the clicks that are no arrivals would change the word
+   place
+      right in truth         286   read as right 210, no forecast 27, not eligible 18, open 14, not found 9, wrong 8
+      wrong in truth         659   read as wrong 320, open 213, right 51, no forecast 29, not eligible 27, not found 19
+      no forecast in truth   232   read as no forecast 159, not eligible 46, not found 22, open 3, wrong 2
+   voice
+      right in truth         286   read as right 185, no forecast 35, not eligible 27, open 18, wrong 12, not found 9
+      wrong in truth         659   read as wrong 292, open 200, not eligible 64, right 46, no forecast 38, not found 19
+      no forecast in truth   232   read as no forecast 128, not eligible 68, not found 22, open 6, right 5, wrong 3
+   second
+      right in truth         286   read as right 166, no forecast 57, wrong 21, not eligible 19, open 14, not found 9
+      wrong in truth         659   read as wrong 301, open 212, right 62, no forecast 38, not eligible 27, not found 19
+      no forecast in truth   232   read as no forecast 145, not eligible 46, not found 22, right 14, wrong 5
+   copies_out
+      right in truth         286   read as not eligible 200, wrong 71, not found 9, right 5, no forecast 1
+      wrong in truth         659   read as not eligible 454, wrong 171, not found 19, no forecast 11, right 4
+      no forecast in truth   232   read as not eligible 147, wrong 51, not found 22, no forecast 11, right 1
+   as_heard
+      right in truth         286   read as not eligible 272, not found 9, wrong 5
+      wrong in truth         659   read as not eligible 623, not found 19, wrong 15, no forecast 1, right 1
+      no forecast in truth   232   read as not eligible 208, not found 22, wrong 2
+
+pacific: 1200 made-up calls (as 400, lot 400, on 400), 970 found and of 22 dB and more as read; in 39 the clicks that are no arrivals would change the word
+   place
+      right in truth         255   read as right 141, no forecast 40, not found 35, open 27, not eligible 10, wrong 2
+      wrong in truth         635   read as wrong 248, open 174, right 80, not found 70, no forecast 44, not eligible 19
+      no forecast in truth   282   read as not found 107, no forecast 104, not eligible 58, open 6, wrong 4, right 3
+   voice
+      right in truth         255   read as right 128, no forecast 43, not found 35, open 28, not eligible 15, wrong 6
+      wrong in truth         635   read as wrong 234, open 182, right 78, not found 70, no forecast 36, not eligible 35
+      no forecast in truth   282   read as not found 107, no forecast 93, not eligible 70, wrong 6, open 5, right 1
+   second
+      right in truth         255   read as right 142, not found 35, no forecast 33, open 17, wrong 17, not eligible 11
+      wrong in truth         635   read as wrong 278, open 170, not found 70, right 62, no forecast 29, not eligible 26
+      no forecast in truth   282   read as not found 107, no forecast 95, not eligible 58, open 8, right 7, wrong 7
+   copies_out
+      right in truth         255   read as not eligible 184, not found 35, wrong 28, right 8
+      wrong in truth         635   read as not eligible 474, wrong 79, not found 70, right 7, no forecast 5
+      no forecast in truth   282   read as not eligible 141, not found 107, wrong 26, right 5, no forecast 3
+   as_heard
+      right in truth         255   read as not eligible 219, not found 35, wrong 1
+      wrong in truth         635   read as not eligible 559, not found 70, wrong 6
+      no forecast in truth   282   read as not eligible 175, not found 107
+
+Is the last click that is an arrival also the last one read?
+   gulf    1142 calls: with the copies 75.5, by the voice alone 65.7, second reader 54.6 of 100. The copies bring +9.8 (+7.6 to +12.1)
+      place   cut short 202, too long 78; whole call without a fault 527
+      voice   cut short 273, too long 119; whole call without a fault 404
+      second  cut short 382, too long 136; whole call without a fault 302
+   pacific 970 calls: with the copies 57.2, by the voice alone 51.5, second reader 54.9 of 100. The copies bring +5.7 (+3.7 to +7.7)
+      place   cut short 289, too long 126; whole call without a fault 222
+      voice   cut short 317, too long 153; whole call without a fault 184
+      second  cut short 293, too long 144; whole call without a fault 196
+   both    2112 calls: with the copies 67.1, by the voice alone 59.2, second reader 54.8 of 100. The copies bring +7.9 (+6.4 to +9.5)
+      place   cut short 491, too long 204; whole call without a fault 749
+      voice   cut short 590, too long 272; whole call without a fault 588
+      second  cut short 675, too long 280; whole call without a fault 498
+
+Click by click: how many of the clicks that a reader gives to the caller are the caller's, and how many of the caller's arrivals does it find?
+   gulf    place   20035 of 21543 clicks given to the caller are the caller's = 0.930; it finds 19980 of 21294 = 0.938; no strange click in 790 of 1142 calls
+   gulf    second  18745 of 21090 clicks given to the caller are the caller's = 0.889; it finds 18680 of 21294 = 0.877; no strange click in 777 of 1142 calls
+   pacific place   13964 of 16454 clicks given to the caller are the caller's = 0.849; it finds 13950 of 18657 = 0.748; no strange click in 638 of 970 calls
+   pacific second  14262 of 19861 clicks given to the caller are the caller's = 0.718; it finds 14227 of 18657 = 0.763; no strange click in 623 of 970 calls

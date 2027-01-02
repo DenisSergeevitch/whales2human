@@ -1,0 +1,934 @@
+{
+  "-137": {
+    "all": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        47,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": 18,
+      "marks_by_date": [
+        0,
+        13,
+        3,
+        2,
+        0,
+        0
+      ],
+      "pairs_per_buoy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        4,
+        5,
+        4,
+        5
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    },
+    "sides": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        46,
+        1,
+        0,
+        0,
+        0
+      ],
+      "marks": 28,
+      "marks_by_date": [
+        0,
+        16,
+        7,
+        2,
+        0,
+        3
+      ],
+      "pairs_per_buoy": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        8,
+        8,
+        6,
+        6
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    },
+    "strict": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        47,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": 20,
+      "marks_by_date": [
+        0,
+        12,
+        3,
+        2,
+        0,
+        3
+      ],
+      "pairs_per_buoy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        5,
+        4,
+        5,
+        6
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    },
+    "top": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        46,
+        1,
+        0,
+        0,
+        0
+      ],
+      "marks": 31,
+      "marks_by_date": [
+        0,
+        20,
+        7,
+        2,
+        0,
+        2
+      ],
+      "pairs_per_buoy": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        9,
+        9,
+        7,
+        6
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    }
+  },
+  "0": {
+    "all": {
+      "at_least_two": 22,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "days": 1,
+        "groups": 3,
+        "largest": 1,
+        "n": 3,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "days": 1,
+        "groups": 3,
+        "largest": 1,
+        "n": 3,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        13,
+        12,
+        14,
+        5,
+        3
+      ],
+      "marks": 239,
+      "marks_by_date": [
+        0,
+        109,
+        88,
+        37,
+        0,
+        5
+      ],
+      "pairs_per_buoy": [
+        25,
+        14,
+        16,
+        12
+      ],
+      "per_buoy": [
+        69,
+        57,
+        59,
+        54
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          3,
+          5,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 7,
+        "largest": 2,
+        "n": 8,
+        "without_largest_date": 3
+      }
+    },
+    "sides": {
+      "at_least_two": 31,
+      "complete": {
+        "by_date": [
+          0,
+          3,
+          5,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 8,
+        "largest": 1,
+        "n": 8,
+        "without_largest_date": 3
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          2,
+          5,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 7,
+        "largest": 1,
+        "n": 7,
+        "without_largest_date": 2
+      },
+      "histogram": [
+        9,
+        7,
+        9,
+        14,
+        8
+      ],
+      "marks": 277,
+      "marks_by_date": [
+        0,
+        126,
+        99,
+        46,
+        0,
+        6
+      ],
+      "pairs_per_buoy": [
+        34,
+        19,
+        22,
+        24
+      ],
+      "per_buoy": [
+        80,
+        64,
+        65,
+        68
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          5,
+          9,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 12,
+        "largest": 2,
+        "n": 14,
+        "without_largest_date": 5
+      }
+    },
+    "strict": {
+      "at_least_two": 17,
+      "complete": {
+        "by_date": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 3,
+        "largest": 1,
+        "n": 3,
+        "without_largest_date": 1
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 3,
+        "largest": 1,
+        "n": 3,
+        "without_largest_date": 1
+      },
+      "histogram": [
+        19,
+        11,
+        11,
+        3,
+        3
+      ],
+      "marks": 222,
+      "marks_by_date": [
+        0,
+        95,
+        84,
+        38,
+        0,
+        5
+      ],
+      "pairs_per_buoy": [
+        18,
+        11,
+        11,
+        14
+      ],
+      "per_buoy": [
+        60,
+        53,
+        54,
+        55
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 3,
+        "largest": 1,
+        "n": 3,
+        "without_largest_date": 1
+      }
+    },
+    "top": {
+      "at_least_two": 34,
+      "complete": {
+        "by_date": [
+          0,
+          1,
+          5,
+          2,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 8,
+        "largest": 1,
+        "n": 8,
+        "without_largest_date": 3
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          1,
+          5,
+          1,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 7,
+        "largest": 1,
+        "n": 7,
+        "without_largest_date": 2
+      },
+      "histogram": [
+        8,
+        5,
+        11,
+        15,
+        8
+      ],
+      "marks": 281,
+      "marks_by_date": [
+        0,
+        126,
+        99,
+        49,
+        0,
+        7
+      ],
+      "pairs_per_buoy": [
+        32,
+        23,
+        24,
+        25
+      ],
+      "per_buoy": [
+        77,
+        68,
+        66,
+        70
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          4,
+          8,
+          1,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 11,
+        "largest": 2,
+        "n": 13,
+        "without_largest_date": 5
+      }
+    }
+  },
+  "137": {
+    "all": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        47,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": 12,
+      "marks_by_date": [
+        0,
+        8,
+        2,
+        1,
+        0,
+        1
+      ],
+      "pairs_per_buoy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    },
+    "sides": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        47,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": 18,
+      "marks_by_date": [
+        0,
+        9,
+        6,
+        2,
+        0,
+        1
+      ],
+      "pairs_per_buoy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        7,
+        3,
+        3,
+        5
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    },
+    "strict": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        47,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": 8,
+      "marks_by_date": [
+        0,
+        3,
+        3,
+        1,
+        0,
+        1
+      ],
+      "pairs_per_buoy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    },
+    "top": {
+      "at_least_two": 0,
+      "complete": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "complete_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      },
+      "histogram": [
+        47,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": 17,
+      "marks_by_date": [
+        0,
+        9,
+        5,
+        2,
+        0,
+        1
+      ],
+      "pairs_per_buoy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_buoy": [
+        5,
+        3,
+        4,
+        5
+      ],
+      "subset_veto": {
+        "by_date": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "days": 0,
+        "groups": 0,
+        "largest": 0,
+        "n": 0,
+        "without_largest_date": 0
+      }
+    }
+  },
+  "by_sensor_order": "ABCD",
+  "chunks": 1224,
+  "dates": [
+    "2023-12-07",
+    "2023-12-24",
+    "2023-12-29",
+    "2024-01-02",
+    "2024-01-04",
+    "2024-01-11"
+  ],
+  "met": true,
+  "n": 47,
+  "screen": 44,
+  "sha256": "3da3b72c3540686d69b9f74eb9077e0296ee5e1aa0e11492c43bf01cfbfb462c"
+}

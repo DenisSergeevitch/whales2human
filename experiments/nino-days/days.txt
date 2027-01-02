@@ -1,0 +1,8 @@
+Hawaii: 2017 days. Zero for all eight classes 155, of these without any label 148
+   Hawaii 18: 2014-09-09 to 2014-10-12, 34 days, ENSO index -0.15 to 0.07
+   Hawaii 20: 2015-07-06 to 2015-08-17, 43 days, ENSO index 1.73 to 2.21
+   Hawaii 22: 2016-02-24 to 2016-03-18, 24 days, ENSO index 1.31 to 1.33
+   Hawaii 28: 2018-10-04 to 2018-11-19, 47 days, ENSO index 0.13 to 0.41
+   days with an ENSO index above 0: 966, of these without any label 141. At or below 0: 1051 and 7
+   days with an ENSO index above 1: 251 and 67
+Manawai: 1370 days. Zero for all eight classes 27, of these without any label 0

@@ -1,0 +1,54 @@
+depth
+  ends: +0.32 (+0.23 to +0.42), 3739 pairs, 1385 later whales, 92 days
+  bearing: +0.41 (+0.33 to +0.51), 1399 pairs, 608 later whales, 62 days
+  ends only: +0.29 (+0.20 to +0.39), 2580 pairs, 1143 later whales, 81 days
+  both: +0.41 (+0.33 to +0.51), 1159 pairs, 539 later whales, 59 days
+  ends, 0 to 30 degrees apart: +0.49 (+0.35 to +0.65), 243 pairs, 191 later whales, 47 days
+  ends, 30 to 60 degrees apart: +0.43 (+0.33 to +0.57), 672 pairs, 494 later whales, 60 days
+  ends, 60 to 120 degrees apart: +0.31 (+0.23 to +0.42), 1654 pairs, 762 later whales, 57 days
+  ends, 120 to 180 degrees apart: +0.19 (+0.03 to +0.31), 1170 pairs, 457 later whales, 43 days
+  bearing, 0 to 60 degrees apart: +0.43 (+0.34 to +0.59), 636 pairs, 373 later whales, 46 days
+  bearing, 60 to 120 degrees apart: +0.39 (+0.20 to +0.47), 546 pairs, 293 later whales, 38 days
+  bearing, 120 to 180 degrees apart: +0.48 (+0.14 to +0.56), 217 pairs, 122 later whales, 22 days
+  both: middle wait 2 min, nearer whale 2504 m, angle 75 degrees
+  ends only: middle wait 14 min, nearer whale 2010 m, angle 101 degrees
+  matched, 647 and 953 pairs: both +0.46 (+0.40 to +0.58), ends only +0.42 (+0.23 to +0.63), ends only less both -0.04 (-0.21 to +0.12)
+  bearing, 1 to 5 min apart: +0.41 (+0.34 to +0.52), 1095 pairs, 535 later whales, 59 days
+  bearing, 5 to 12 min apart: +0.46 (+0.25 to +0.54), 284 pairs, 178 later whales, 25 days
+  bearing, 12 to 45 min apart: 20 pairs
+pace
+  ends: +0.21 (+0.11 to +0.34), 1624 pairs, 746 later whales, 54 days
+  bearing: +0.14 (-0.00 to +0.28), 585 pairs, 270 later whales, 32 days
+  ends only: +0.23 (+0.13 to +0.36), 1158 pairs, 642 later whales, 52 days
+  both: +0.14 (-0.02 to +0.31), 466 pairs, 232 later whales, 30 days
+  ends, 0 to 30 degrees apart: +0.17 (-0.06 to +0.43), 93 pairs, 77 later whales, 25 days
+  ends, 30 to 60 degrees apart: +0.16 (+0.02 to +0.30), 289 pairs, 226 later whales, 36 days
+  ends, 60 to 120 degrees apart: +0.14 (-0.02 to +0.37), 755 pairs, 426 later whales, 36 days
+  ends, 120 to 180 degrees apart: +0.26 (+0.15 to +0.39), 487 pairs, 252 later whales, 29 days
+  bearing, 0 to 60 degrees apart: +0.14 (-0.04 to +0.28), 277 pairs, 172 later whales, 22 days
+  bearing, 60 to 120 degrees apart: +0.12 (-0.08 to +0.42), 227 pairs, 145 later whales, 23 days
+  bearing, 120 to 180 degrees apart: -0.05 (-0.33 to +0.37), 81 pairs, 57 later whales, 12 days
+  both: middle wait 2 min, nearer whale 2464 m, angle 74 degrees
+  ends only: middle wait 13 min, nearer whale 1988 m, angle 97 degrees
+  matched, 245 and 330 pairs: both +0.05 (-0.10 to +0.25), ends only +0.30 (+0.08 to +0.60), ends only less both +0.25 (+0.07 to +0.54)
+  bearing, 1 to 5 min apart: +0.12 (-0.05 to +0.27), 447 pairs, 219 later whales, 27 days
+  bearing, 5 to 12 min apart: +0.24 (+0.03 to +0.48), 127 pairs, 90 later whales, 12 days
+  bearing, 12 to 45 min apart: 11 pairs
+sideways
+  ends: +0.49 (+0.39 to +0.59), 1391 pairs, 616 later whales, 46 days
+  bearing: +0.22 (-0.01 to +0.35), 482 pairs, 218 later whales, 31 days
+  ends only: +0.54 (+0.43 to +0.66), 973 pairs, 523 later whales, 43 days
+  both: +0.23 (-0.05 to +0.38), 418 pairs, 194 later whales, 29 days
+  ends, 0 to 30 degrees apart: +0.50 (+0.30 to +0.69), 73 pairs, 61 later whales, 19 days
+  ends, 30 to 60 degrees apart: +0.24 (+0.08 to +0.48), 251 pairs, 189 later whales, 33 days
+  ends, 60 to 120 degrees apart: +0.63 (+0.36 to +0.86), 653 pairs, 366 later whales, 38 days
+  ends, 120 to 180 degrees apart: +0.54 (+0.39 to +0.69), 414 pairs, 206 later whales, 26 days
+  bearing, 0 to 60 degrees apart: +0.13 (-0.05 to +0.28), 209 pairs, 128 later whales, 23 days
+  bearing, 60 to 120 degrees apart: +0.56 (-0.20 to +0.77), 202 pairs, 123 later whales, 22 days
+  bearing, 120 to 180 degrees apart: +0.47 (-0.04 to +0.69), 71 pairs, 45 later whales, 8 days
+  both: middle wait 2 min, nearer whale 2365 m, angle 73 degrees
+  ends only: middle wait 12 min, nearer whale 1879 m, angle 97 degrees
+  matched, 225 and 293 pairs: both +0.33 (-0.08 to +0.48), ends only +0.46 (+0.19 to +0.66), ends only less both +0.13 (-0.08 to +0.53)
+  bearing, 1 to 5 min apart: +0.23 (-0.01 to +0.31), 377 pairs, 181 later whales, 28 days
+  bearing, 5 to 12 min apart: +0.22 (-0.24 to +0.69), 102 pairs, 77 later whales, 10 days
+  bearing, 12 to 45 min apart: 3 pairs

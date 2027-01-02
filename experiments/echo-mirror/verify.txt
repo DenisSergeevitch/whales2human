@@ -1,0 +1,20 @@
+training and test 87 52
+replay True fit weight 0.5
+half-weighted losses 0.053223907 0.050453761
+45 keep-date-weight False 10000 0.0208009351 0.0247675199 below
+44 keep-date-weight False 10000 0.0309996868 0.0364486090 above
+44 keep-date-weight True 10000 0.0237148548 0.0279464621 unknown
+44 keep-date-weight True 100000 0.0256936372 0.0261183993 above
+replay False fit weight 0.5
+reflecting each input swaps both orientations and all predictions
+half-weighted losses 0.059398531 0.056661088 0.054760957 0.052785714
+crossing 0.459164626
+paired difference 0.003425809
+45 keep-date-weight False 10000 0.2803088976 0.3052531610 above
+44 keep-date-weight False 10000 0.3048809428 0.3302414863 above
+44 keep-date-weight True 10000 0.2807547034 0.3050921230 above
+replay False fit weight 0.2
+reflecting each input swaps both orientations and all predictions
+half-weighted losses 0.068232863 0.061735522 0.051521211 0.051429594
+crossing 0.197369873
+paired difference 0.002442808

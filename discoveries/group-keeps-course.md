@@ -1,10 +1,17 @@
 # T-1522 · At one site, neighbours added nothing we could detect beyond a course pooled from them and the whales heard before
 
 A sperm whale's clicks give away where it is and how it moves. We asked whether that tells where **another** whale goes in the next two minutes. **It does, in three seasons. The neighbours still help when we know the course of the whales heard there in the last hour and a half (+0.10), and our planned test of this passed. But they add nothing we can detect beyond one average course made from those older whales and the neighbours together (+0.01).**
-So a neighbour helps as one more sample of a course that the whales share, and we see no sign that its present movement counts for more than that. The older whales can include the whale itself, so we do not show that the group keeps its course.
+If the shared course is that pool, a neighbour helps as one more sample of it, with no detectable extra weight for its present movement. If the shared course comes from earlier movement alone, the same observations fit a model in which present neighbours account directly for about half the link. The older whales can include the whale itself, so we do not show that the group keeps its course.
 
 Owner @abarsegov, with a Claude Code agent. [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522). Builds on the [shared course](shared-course.md) and the [shared depth](shared-depth.md).
+
+> **One lander tilted, noted on 2026-12-25.** The column 2018-2019 rests nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right vertical all three seasons give +0.11 (0.05 to 0.16) for the neighbours given the older course and not +0.10, and +0.01 (-0.05 to 0.06) given the pooled course, still nothing. The planned season 2017-2018 does not change.
+
+[Input audit by @weals-theater](../theories/current/turn-forecast.md) · The 90-minute lookup uses recording start times. Reconstructing A also needs earlier files outside the short checksum list. Joining dates across midnight leaves the three-season pooled interval across zero.
+
 The [plan](../experiments/adeon/season-plan.md) was frozen before any sound of the new season was read, and changed in the open before scoring. The comparison with the pooled course was made **after scoring**, so read it as exploratory.
+
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the first planned test gives +0.116 (0.057 to 0.255) and not +0.114 (0.045 to 0.285), the second still fails, +0.044 (-0.039 to 0.242). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
 
 ![Whales near one lander shared a course in all three seasons. The neighbours' movement goes with a whale's next two minutes, also given the course heard before, but adds nothing we can detect beyond one course pooled from both.](../experiments/adeon/season.png)
 
@@ -37,7 +44,11 @@ We hoped a pass would show that the present of the neighbours adds something to 
 
 So a pass rules out a course that is fixed for the day. **It does not show that whales attend to each other.** When the common course changes over hours, any fresh look at the group helps.
 
-**A fairer question.** We put the older whales and the present neighbours into one estimate of the group's course, each track counted once. The older whales are all those heard there more than four minutes and up to 1.5 hours earlier. They can include the whale itself. If a neighbour is only one more sample of that course, it should say nothing beyond the estimate. If a whale attends to what its neighbours do now, it should.
+**A fairer question.** We put the older whales and the present neighbours into one estimate of the group's course. A neighbour can contribute once for its earlier movement and once for its movement in the last four minutes. The older whales are all those heard there more than four minutes and up to 1.5 hours earlier. They can include the whale itself. If a neighbour is only one more sample of that course, it should say nothing beyond the estimate. If a whale attends to what its neighbours do now, it should.
+
+> **Correction to the exploratory comparison.** In [at least 32 of 432 first-season forecasts](../experiments/course-pool/README.md), the same neighbour track contributed in both periods. [Each part was divided by its own count of usable minutes](../experiments/adeon/earlier.py#L20-L25). The planned tests used no such pool.
+>
+> A [separate reconstruction](https://github.com/rocketmandrey/whales2human/blob/564726b0647895894ec764e169495b7506db047c/experiments/course-pool/rebuild-plan.md) from [T-2986](../tools/whale-minutes.md) gave **+0.131** ([95% interval +0.069 to +0.230 over runs of dates](https://github.com/rocketmandrey/whales2human/blob/f64a91721018e0d525eb7307ed98a8b4d503b438/experiments/course-pool/history.txt#L48-L56)) on 439 forecasts in 2017–2018. On these tracks the neighbours did add information beyond the pool. The original table below gives +0.02 for that season and the [range correction](../experiments/adeon/range-fix.md) gives +0.039 (−0.015 to +0.126). We do not know which tracks better represent the whales. Counting each track once shifted the reconstruction by +0.015 (95% interval +0.004 to +0.043), below the planned 0.03 threshold for the point estimate. This does not revise the published number.
 
 | Partial r with the next two minutes | 2017-2018 | 2018-2019 | 2019-2020 | All three |
 | --- | --- | --- | --- | --- |
@@ -46,6 +57,38 @@ So a pass rules out a course that is fixed for the day. **It does not show that 
 | Same, given instead the pooled course, which contains the neighbours | +0.02 (-0.04 to 0.09) | +0.01 (-0.09 to 0.10) | -0.03 (-0.10 to 0.07) | **+0.01 (-0.03 to 0.06)** |
 
 All three seasons together are 1,297 forecasts on 54 station-days, [432](../experiments/adeon/season-forecasts.csv) of 2017-2018 and [865](../experiments/adeon/later-forecasts.csv) of 2018-2020. `season_tables.py replay` scores them without the audio. The middle row was missing here until @DenisSergeevitch asked for it in review. In the simulation the last row of 2017-2018 averages +0.02 for a course fixed for the day, +0.04 for one that drifts within 3 hours and +0.12 within 20 minutes. That points to a course kept for hours, not minutes.
+
+**Could this comparison have seen attention at all?** The pool contains the neighbours, so @Anarh2404 planted attention of known size in these 1,297 forecasts ([T-2289](../experiments/pooled-course-power.md), [#2289](https://github.com/DenisSergeevitch/whales2human/pull/2289)). With half the link assigned to direct attention, the test detected it in 94% of draws when the shared course was the pool itself, including current neighbours. The limit near 0.3 assumes that background and accurate measurement. With [earlier movement alone as the background](../experiments/course-pool/README.md#which-course-is-shared), the last row averages −0.146 without attention and +0.016 at half strength. That explains why only about 7% of intervals clear zero at half strength. The observed +0.0129 then fits a direct share of about half the link (0.36 to 0.63). These rows cannot tell attention from a fresher estimate of a shared course.
+
+## Every day alike
+
+@cheack with Claude Code · 2026-12-24 · [#2714](https://github.com/DenisSergeevitch/whales2human/pull/2714) · [Plan](../experiments/forecast-equal-days/plan.md), public before the score · Exploratory: the same 1,297 forecasts, scored before with every forecast alike
+
+One station-day gives 213 of the 1,297 forecasts. **With one vote a day the neighbours still go with a whale's next two minutes, in all three seasons.** The table gives m/s of the whale for each m/s of its neighbours, on the 37 station-days with five forecasts or more.
+
+| | Beside its own movement | Beside this and the older course |
+| --- | ---: | ---: |
+| **Every day alike, planned** | **+0.56 (0.34 to 0.78)** | **+0.31 (0.06 to 0.56)** |
+| Without the two days with most forecasts, planned | +0.58 (0.34 to 0.81) | +0.32 (0.06 to 0.59) |
+| 2017-2018, 8 days | +0.69 (0.27 to 1.12) | +0.33 (−0.10 to 0.79) |
+| 2018-2019, 14 days | +0.63 (0.22 to 0.92) | +0.56 (0.10 to 0.96) |
+| 2019-2020, 15 days | +0.37 (0.10 to 0.73) | +0.03 (−0.28 to 0.37) |
+| Every forecast alike | +0.53 (0.39 to 0.67) | +0.24 (0.14 to 0.38) |
+
+**As a forecast it is small.** On days left out of the fit the neighbours take away 5.8% (1.5 to 9.9) of the squared error beside the whale's own movement, and 1.5% (−0.8 to 3.7) beside the older course too.
+
+Checks chosen after the score:
+
+- **Nothing detectable is left beside the pooled course**, +0.04 (−0.24 to 0.31). This agrees with the page: a neighbour is one more sample of a shared course. The interval is wide, so it excludes little.
+- **Whales of the same day do part of it.** Beside the whale's own movement, neighbours borrowed from another recording of the day give +0.38 on average where the real ones give +0.54, about two thirds, and 11 of 500 draws reach the real value. Beside the older course too they give only +0.10 against +0.29, about a third, and 1 of 500 draws is as high. A course that drifts within the day could also produce this. Neighbours of other days give −0.01 and 0.00.
+- The second column leans on few days. Without the three that help most it is +0.15 (−0.07 to 0.38). The first stays at +0.44 (0.24 to 0.66).
+- The [corrected tables](https://github.com/DenisSergeevitch/whales2human/pull/2272) give +0.60 (0.37 to 0.83) and +0.36 (0.10 to 0.62).
+
+This shows no attention of one whale to another, and it is no replication. [Commands and outputs](../experiments/forecast-equal-days/README.md).
+
+## The other half of the movement
+
+This page uses the speed across the line of sight only. Whether the neighbours foretell [the speed away from the recorder](../theories/current/whole-velocity.md) too, from the echoes, is not shown: a planned test on 26 December 2026 gives a slope of +0.73 (0.24 to 0.93) on 33 days, and widened for few days the interval reaches 0.
 
 ## Could the water carry them?
 
@@ -64,10 +107,12 @@ We put drifting whales in the place of the real ones, at the same bearings and d
 
 The model cannot see eddies smaller than about 9 km. We also withdraw one [earlier argument](shared-course.md#what-could-explain-it-without-whales-attending-to-each-other) against a current, that the effect is weak above 300 m. In 2017-2018 it was not (+0.548).
 
+**The whales themselves say no as well.** Carried whales would be fast when they go the common way and slow against it. [A planned test](swim-or-drift.md) on 26 December 2026 rules out that the water alone does it, over both seasons and two smaller places taken together, without any model of the ocean. A weak current stays possible. A second test finds no [line of the sea floor](swim-or-drift.md#nor-a-line-of-the-sea-floor) that they follow.
+
 ## What it means for the search for a listener
 
 - **A listener's next move can partly be predicted from another whale's clicks**, at one site in three seasons. No listening is needed for that.
-- A test of a response in movement must beat the group's own past, not only the listener's. In our data that leaves room for an extra correlation of at most about 0.06 on average.
+- A test of a response in movement must account for both the listener's past and the group's. If the shared course is the pool, the 95% interval for the extra correlation in the original three seasons reaches +0.06. If earlier movement alone sets that course, even a direct share of about half the link fits. A separate first-season reconstruction gave +0.131 (+0.069 to +0.230) beyond its pool.
 - We cannot say whose past it is. A whale heard an hour ago may be the same one again, so part of "the group's course" can be the whale's own.
 - A single reaction, a rare one, or one to a certain sound is not excluded. We used where the clicks came from, not what they were.
 - Added in [#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229): [a follow-up](../theories/current/unseen-turns.md), exploratory, sets a scale for these gains. By a simple fit less than half of the variance of a two-minute mean belongs to the course that lasts, so no forecast of that course could reach a correlation above about 0.67. A minute of a neighbour tells about three quarters as much about that course as a minute of the whale itself: 0.74 (0.51 to 1.00) in 2017–2018 and 2019–2020, and 0.74 (0.62 to 1.04) in 2018–2019. The turns themselves were not seen to be shared: copying of half or more is excluded.
@@ -82,7 +127,7 @@ The model cannot see eddies smaller than about 9 km. We also withdraw one [earli
 
 ## Weak points
 
-- **One site.** WIL gave ten pair-minutes on three days and no forecast. SAV failed the entry rule (echo-delay error 43 and 58 ms, 40 allowed).
+- **One site.** WIL gave ten pair-minutes on three days and no forecast. SAV failed the entry rule (echo-delay error 43 and 58 ms, 40 allowed). Added in [#3642](https://github.com/DenisSergeevitch/whales2human/pull/3642): a [planned test at seven other places](../theories/current/next-way-elsewhere.md), from directions only, is too uncertain to tell, +0.23 (−0.00 to +0.46) where the same rule gives +0.38 at Blake Escarpment.
 - Few days carry most of the weight, and whales may return from year to year. We cannot tell individuals apart.
 - The pooled comparison and the simulation came after the score. The simulated whales are only roughly like real ones. They move at a similar speed and with a similar memory, but share less of their movement (about +0.15 instead of +0.28 in the first row).
 - At this sampling rate positions are poor. The script also prints a side-by-side score of -0.39 (-0.63 to -0.25). We had said beforehand that we would not count it, and we do not.

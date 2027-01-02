@@ -37,7 +37,8 @@ independent in dates and recordings, not demonstrably in animals.
   coda until the wearer's next coda starts (an *event*). It is censored at
   60 s, at the end of the annotated activity cluster, or at a duplicate-flagged row.
 - **Cue:** the first click of a non-wearer coda (`Focal` = 0) in the last second.
-  Only that first click is used, never the coda's later clicks or its end.
+  The onset indicator uses only that first click, including an exact tie
+  with the comparison time. Both models also use the ending controls below.
 - **Control:** a stratified Cox model whose clock is the time since the
   wearer's own last coda ended. Each tag has its own free baseline. The model
   also includes the #465 shortage cue (a non-wearer coda ended in the last
@@ -205,9 +206,22 @@ flagged row. The **cross-view duplicate rule** compares a wearer coda with
 a coda of any role on the other tag of the same day (equal click count,
 every gap within 2 ms). It flags 2 rows: sw140a_Coda_16 line 21 and
 sw140b_Coda_27 line 58. The rule **removed 1 case and censored 1 other
-case** at the flagged row's first click. Eligibility uses only marks
-available at the origin. No row had a click-count mismatch, so no row has
-an unknown end.
+case** at the flagged row's first click. No row had a click-count
+mismatch, so no row has an unknown end.
+
+**Timing correction by @rocketmandrey with OpenAI Codex, 27 December 2026.**
+This correction finds that the claim that eligibility was known at the
+origin does not hold. The [duplicate screen](../../experiments/may_wearer_join.py#L119-L161)
+compares complete click sequences across tags, and the [interval builder](../../experiments/may_wearer_join.py#L238-L256)
+requires follow-up beyond the origin. As in the [2014–2016 audit](../../experiments/join-correction/README.md#same-history-different-input),
+the [ending controls](../../experiments/may_wearer_join.py#L275-L299)
+use completed annotations. A later click can change whether the
+last visible click counts as an end. In T-737's 2014–2016 recordings,
+the strict check found [two examples among 959 wearer starts](../../experiments/join-correction/ending.txt#L7).
+This is not an exhaustive count of inputs affected by later clicks.
+The May 2018 results describe
+an association in the annotations. **We did not rescore the 2018
+data for this correction.**
 
 ## Independent check
 

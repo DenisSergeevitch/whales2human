@@ -1,0 +1,22 @@
+Reached review checks | 3 short cases
+Single panel | N 2863 | K 78 | original clean look 148
+given_history | risk at original 0.035770147 | first h 134 | worst 0.049318512 | preceding 0.050460513
+by_position | risk at original 0.036927164 | first h 135 | worst 0.049364167 | preceding 0.050479592
+pooled | risk at original 0.112925910 | first h 275 | worst 0.049829106 | preceding 0.050067453
+  First hit split at 107 | probability of hiding at split 0.460773686
+Single panel | N 1597 | K 45 | original clean look 141
+given_history | risk at original 0.035656239 | first h 128 | worst 0.048997988 | preceding 0.050206147
+by_position | risk at original 0.037692294 | first h 129 | worst 0.049855968 | preceding 0.051033208
+pooled | risk at original 0.112872632 | first h 260 | worst 0.049819500 | preceding 0.050074856
+  First hit split at 102 | probability of hiding at split 0.448270570
+Paired checks | two looks, all 1024 response-set pairs in each
+Paired panels | N 2863 | K 78 | H 954 | common miss cap 0.04
+  Original t 129 | risk 0.050414713 | first t 131 | risk 0.049875107 | preceding 0.050140782
+  Attained by (0,0)@0.640000000 (75,3)@0.318947368 (77,77)@0.041052632
+  At t=H maximal common miss cap 0.048717949 | risk 0.050000000
+  Attained by (0,0)@0.648717949 (39,39)@0.301282051 (77,77)@0.050000000
+Paired panels | N 1597 | K 45 | H 532 | common miss cap 0.04
+  Original t 126 | risk 0.050741933 | first t 129 | risk 0.049951630 | preceding 0.050206769
+  Attained by (0,0)@0.640000000 (42,3)@0.318139535 (44,44)@0.041860465
+  At t=H maximal common miss cap 0.047777313 | risk 0.050000000
+  Attained by (0,0)@0.647777313 (23,22)@0.302223174 (44,44)@0.049999513

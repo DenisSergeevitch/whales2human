@@ -1,0 +1,49 @@
+page,type,sub,real,control,better,quote,note,why
+theories/current/paired-turn-cue.md,displaced,time,.181331,.185813,lower,| Broad | 20 | 2 | .181519 | .181331 | .249586 | .185813 |,the strict sample held no case with the cue,missed
+theories/current/signed-bearing-overlap.md,displaced,time,0.8262,.5,lower,indistinguishable from within-chunk side permutations (**`p_mse = 0.8262`**,"derived: tail of the stand-in set, even is half",missed
+theories/current/turn-path.md,displaced,moment,−0.000636,−0.017316,higher,| Equal dates | 95 | −0.000636 | −0.017316 | −0.013426 |,,missed
+theories/failed/bend-minute.md,displaced,time,3.0418,2.9373,lower,| 182 | 13/70 | 3.0400 | 3.0418 | 2.6675 | 2.7375 | 2.9373 |,,missed
+theories/failed/buzz-agreement.md,displaced,time,0.0255,.5,lower,"gave 51 of 1,999 savings at least as large (add-one tail .026)","derived: 51 of 1,999 stand-ins did at least as well, even is half",missed
+theories/failed/buzz-second.md,displaced,time,17.42,17.14,lower,| July 1 (182) | 78 | 21.93 | **16.06** | 16.34 | 17.19 | 17.42 | 17.14 |,,missed
+theories/failed/click-brake.md,displaced,time,.027098,.026962,lower,| Dominica | 70 | 58 / 59 | .027060 | .027098 | .026962 |,,missed
+theories/failed/coda-1110.md,displaced,time,0.179932,0.179332,lower,| Equal weight | 0.179932 | 0.179426 | 0.175711 | 0.179332 |,,missed
+theories/failed/coda-1146.md,displaced,time,0.516460,0.515779,lower,| 0.516460 | 0.515417 | 0.493685 | 0.524374 | 0.515779 |,the page calls the one-second shift its timing control,missed
+theories/failed/forage-start.md,displaced,time,.12554484,.12570165,lower,| .12272775 | .12554484 | .12570165 |,,missed
+theories/failed/paired-descent-pace.md,displaced,time,74.67,76.30,lower,"Errors were 74.67 m for the current change, 76.30 m for the older change",,missed
+theories/failed/sweep-lag.md,displaced,time,.048661,.049152,lower,| One-way | 595 | 503 | .048909 | .048661 | .049152 |,,missed
+theories/failed/tilt-side.md,displaced,time,.183247,.186818,lower,| Original | 137 | .185298 | .183247 | .203608 | .186818 |,,missed
+theories/failed/triad-rank.md,displaced,time,.105629,.107528,lower,| .111203 | .105629 | .106364 | **.100790** | .107528 |,,missed
+theories/failed/within-pursuit.md,displaced,time,2.537,2.615,lower,| 18 Jul 2005 | 41 | 2.659 | 2.537 | 2.976 | 2.415 | 2.615 |,,missed
+theories/current/buzz-placement.md,unheard,before,12.14,13.40,higher,"B started in 468/956 minutes after an A start and 706/1,918 after a zero. In B's last complete minute *before* A's cue minute the counts were 471/956 and 688/1,918","derived: 468/956 less 706/1,918 after, 471/956 less 688/1,918 before, in points",missed
+theories/current/recipient-sex.md,unheard,before,3.35,3.01,higher,"| **Equal dates** | **62** | **.3511** | **.3176** | ... Scoring ten seconds earlier, before this opening, still saved 3.01 cm","derived: .3511 less .3176 m, in cm",missed
+theories/current/stretch.md,unheard,before,0.03976,0.069,higher,against 0.03976° observed ... Applying the cue to a window ten seconds earlier saved **0.069°** before the clicks arrived,,missed
+theories/current/stroke-pause.md,unheard,before,8,3,higher,"Delays occurred at 8 cues only, before the coda only at 3",,missed
+theories/failed/before-buzz.md,unheard,before,0.22,0.97,higher,the adjustment saved 0.97 m in the minute ending one second **before** the buzz versus 0.22 m afterward,,missed
+theories/failed/buzz-effort-rank.md,unheard,before,+0.0015,−0.166,higher,"Across groups those differences were −0.166, −0.101 and +0.0015. Only the first window is entirely before the cue",,missed
+theories/failed/buzz-maneuver.md,unheard,before,-5.25,-7.78,higher,**12/88** windows (13.6%) ... **17/90** (18.9%) ... the same movement occurred in 7/88 vs 14/89 windows,"derived: 12/88 less 17/90 after, 7/88 less 14/89 before, in points",missed
+theories/failed/buzz-retrace.md,unheard,before,3.30,3.61,higher,| 7 to 4 minutes before | 95/318 (29.9%) | 83/316 (26.3%) | ... | Next three minutes | 91/318 (28.6%) | 80/316 (25.3%) |,"derived: 91/318 less 80/316 after, 95/318 less 83/316 before, in points",missed
+theories/failed/buzz-seconds.md,unheard,before,-1.57,2.93,higher,"B averaged 4.64 seconds in the last completed minute when A would exceed expectations, versus 1.71 when A would fall short. Afterwards the means were 0.40 versus 1.97","derived: 0.40 less 1.97 after, 4.64 less 1.71 before",missed
+theories/failed/calling-listener.md,unheard,before,-.000058,-.000168,higher,"adding entry worsened the future score, .002187 → .002245 ... Error also rose there, .013784 → .013952",derived: gains on the same 108 openings,missed
+theories/failed/clan-depth.md,unheard,before,-.0036,−.00061,higher,mean absolute error rose from **0.6371 to 0.6407 m** ... Predicting the ten seconds **before** onset as a timing check saved −.00061,derived: .6371 less .6407 after,missed
+theories/failed/cumulative-turn.md,unheard,before,0.00350,0.01035,lower,error rose by **0.00350°** ... Using the sound to predict the three seconds ending *before* the call cost 0.01035°,,missed
+theories/failed/depth-order.md,unheard,before,0.31,0.40,lower,Mean squared error rose 0.31% on seven Dominica dates ... failed to help predict the five seconds ending before onset (losses 0.40% and 0.10%),,missed
+theories/failed/early-travel.md,unheard,before,-.014,-.003,higher,mean shares for faster vs slower were .493 vs .496 earlier ... After decision the pooled means were .475 vs .489,"derived: .475 less .489 after, .493 less .496 before",missed
+theories/failed/hydrocue.md,unheard,before,+0.612,+3.074,higher,| +0.612% | ... | Development | Motion 24 s earlier | 491 | +3.074% |,,missed
+theories/failed/intervening.md,unheard,before,−3.31,−10.02,higher,| Frozen forecast | 205 | −3.31% | ... | Earlier movement | 205 | −10.02% |,,missed
+theories/failed/lull-timing.md,unheard,before,56.6,44.9,higher,"The timing vote picked the quieter second 56.6% of the time in development ... On the two windows six seconds *earlier*, it scored 44.9%",,missed
+theories/failed/matched-turn.md,unheard,before,.03270,.00807,higher,| .71085 | .46923 | **.43087** | **.39817** | ... | Predict the five seconds **before** A starts | 245 · .46410 → .45603 |,"derived: .43087 less .39817 after, .46410 less .45603 before",missed
+theories/failed/offbeat.md,unheard,before,0.40,0.31,higher,saved **0.40 ms** on seven dates ... | Predict six seconds earlier | 433 | +0.31 |,,missed
+theories/failed/pace-adjustment.md,unheard,before,.01355,-.01114,higher,"This cut mean absolute error from 0.08632 to 0.07277 m/s ... Moving all measurement windows 15 s earlier with labels unchanged gave .08823 for B alone, .08904 always and .09937 conditional","derived: .08632 less .07277 after, .08823 less .09937 before",missed
+theories/failed/pitch-delay.md,unheard,before,−.000297,+.0572,higher,| **−.000297** | ... Moving the forecast five seconds earlier gave +.0572,,missed
+theories/failed/pitch-labels.md,unheard,before,−3.95,−2.39,higher,"the earlier savings were −2.39 and −1.14, against −3.95 and −11.74 at the call",,missed
+theories/failed/pulse-turn-5s.md,unheard,before,0.043,0.71,lower,error **rose 0.043%** ... Predicting the five seconds **before** onset with earlier motion raised error 0.71%,,missed
+theories/failed/received-run.md,unheard,before,-.00671,-.05946,higher,Mean absolute error rose from 0.35726 to 0.36397 log units ... Ending the target one second before click one instead raised error from .32391 to .38337,"derived: 0.35726 less 0.36397 after, .32391 less .38337 before",missed
+theories/failed/reciprocal-clocks.md,unheard,before,14.00,6.94,higher,B repeated after 37/66 marked minutes versus 45/107 zeros ... In the minute from t−300 to t−240 s B had a start on 20/66 versus 25/107,"derived: 37/66 less 45/107 after, 20/66 less 25/107 before, in points",missed
+theories/failed/righting.md,unheard,later,8.77,-17.67,higher,66.19 to 57.42 ... using then-available motion but the later sound context. Error rises from 126.23 to 143.90,"derived: 66.19 less 57.42 real, 126.23 less 143.90 with the later sound",missed
+theories/failed/spectral-glide.md,unheard,before,-.00042,-.01445,higher,| .54618 | .56013 | .56055 | ... Adding the later cue increased error from .47520 to .48965,"derived: .56013 less .56055 after, .47520 less .48965 before",missed
+theories/failed/spectral-order-turn.md,unheard,before,-.01066,-.02791,higher,| .54618 | .55199 | .56265 | ... | Predict earlier motion | 150 | .48345 | .51136 |,"derived: .55199 less .56265 after, .48345 less .51136 before",missed
+theories/failed/stage-lull.md,unheard,before,−.04978,−.03038,higher,| All | −.04978 | −.10220 | ... | Motion 10 s earlier | −.03038 | −.12283 |,,missed
+theories/failed/tilt-mismatch.md,unheard,before,-.008728,−.021994,higher,| **.150897** | **.159625** | ... gave −.021994 development saving,derived: .150897 less .159625 after,missed
+theories/failed/buzz-locality.md,displaced,time,.396534,.395001,lower,| Equal experiments | **.395001** | **.396534** |,stand-in: marks averaged over the shifts inside each block,wrong sample coded first
+theories/failed/regular-time.md,displaced,time,119.432,121.038,lower,| 182 | 188.339 | 117.274 | 119.979 | 119.432 | 121.595 | 120.529 | 121.038 | .065 |,,a later check coded first
+theories/failed/pace-transfer.md,unclear,,,,,,older change printed only with the superseded sample,missed

@@ -1,0 +1,6 @@
+early to late with pose held, jolts turned within their class: 1.59 times, chance 0.62 to 1.85 (median 1.09), two-sided p 0.182
+early to late with steadiness held, jolts turned within their class: 2.38 times, chance 0.67 to 1.65 (median 1.03), two-sided p 0.005
+head up: first half 20 jolts in 2.27 h, second half 22 in 3.76 h, exact p 0.20
+head-up time alone as the rest: 42 jolts in 19 rests, place 0.465, two-sided p 0.427
+without sw15_090b: 47 jolts in 20 rests, place 0.415, two-sided p 0.034
+rests with jolts whose mean place is in the first half 18 of 25, sign test p 0.043; whales 5 of 5, p 0.0625

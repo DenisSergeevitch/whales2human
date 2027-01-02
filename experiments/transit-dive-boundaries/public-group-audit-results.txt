@@ -1,0 +1,19 @@
+Input Git blob 1ebe912a0219538752612a45de8be3960ac3ec37
+Groups, tags 23 32
+Group-equal original, adjusted, change (pp) 17.1896869 13.2188239 -3.9708630
+Tag-equal original, adjusted, change (pp) 20.6438488 16.9993465 -3.6445022
+Adjusted group-equal minus tag-equal (pp) -3.7805226
+Delete one group min/max (pp) 11.6505053 14.2165326
+Median, positive, zero, negative 8.2537754 19 0 4
+Multi-tag 2016-05-13 2016-05-16 4 8.2537754
+Multi-tag 2017-07-05 2017-07-06 2 22.7807435
+Multi-tag 2019-09-10 2019-09-13 5 36.1705589
+Multi-tag 2019-09-16 2019-09-17 2 47.7218342
+Exact one-sided sign-flip 619 8388608 0.000073790550
+Group-equal rule passes
+
+Independent Decimal/integer recount:
+Group-equal 17.189686882609 13.218823908696 -3.970862986957
+Tag-equal 20.643848775000 16.999346543750 -3.644502243750
+Delete one 11.650505259091 14.216532613636
+Maximum mean disagreement with float implementation: 7.106e-15 percentage points.

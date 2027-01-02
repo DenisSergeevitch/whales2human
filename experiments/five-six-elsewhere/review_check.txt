@@ -1,0 +1,35 @@
+second copies left out (whole of both tables): 555
+groups 30 {'EC1': 11, 'EC2': 12, 'GRE': 7} · fives 8643 · sixes 1127
+  EC1 14           fives    85 -0.435  sixes  111 -0.188  from 2019 100%  dates of sixes 1
+  EC1 7-18         fives   273 -0.311  sixes   16 +0.055  from 2019 100%  dates of sixes 2
+  EC1 8            fives    79 -0.308  sixes   53 -0.065  from 2019 100%  dates of sixes 1
+  EC1 A            fives  1413 -0.489  sixes  109 -0.183  from 2019 12%  dates of sixes 12
+  EC1 D            fives   174 -0.272  sixes   16 +0.270  from 2019 0%  dates of sixes 4
+  EC1 DD           fives    72 -0.547  sixes   67 -0.397  from 2019 0%  dates of sixes 1
+  EC1 F-U          fives  1587 -0.395  sixes  140 -0.140  from 2019 8%  dates of sixes 17
+  EC1 J            fives   809 -0.480  sixes   21 +0.156  from 2019 5%  dates of sixes 7
+  EC1 N            fives   268 -0.303  sixes   29 -0.099  from 2019 45%  dates of sixes 3
+  EC1 R            fives   307 -0.476  sixes   14 -0.033  from 2019 0%  dates of sixes 3
+  EC1 T-V          fives   580 -0.308  sixes   34 -0.006  from 2019 0%  dates of sixes 7
+  EC2 15           fives    73 +0.116  sixes   55 +0.161  from 2019 100%  dates of sixes 2
+  EC2 16           fives   279 +0.321  sixes   45 +0.239  from 2019 100%  dates of sixes 2
+  EC2 20-Y         fives   238 +0.045  sixes   25 +0.141  from 2019 100%  dates of sixes 1
+  EC2 21           fives    60 -0.010  sixes   20 +0.130  from 2019 100%  dates of sixes 1
+  EC2 22           fives    51 +0.008  sixes   10 +0.008  from 2019 100%  dates of sixes 1
+  EC2 4            fives   293 +0.121  sixes   26 +0.146  from 2019 100%  dates of sixes 3
+  EC2 5            fives    74 +0.188  sixes   17 +0.221  from 2019 100%  dates of sixes 2
+  EC2 EE           fives   173 +0.038  sixes   11 +0.009  from 2019 0%  dates of sixes 1
+  EC2 H            fives   276 +0.031  sixes   14 +0.021  from 2019 0%  dates of sixes 1
+  EC2 K            fives   517 +0.038  sixes   44 +0.104  from 2019 36%  dates of sixes 6
+  EC2 P            fives   275 +0.027  sixes   41 +0.072  from 2019 0%  dates of sixes 3
+  EC2 X            fives   332 +0.033  sixes   14 -0.183  from 2019 57%  dates of sixes 2
+  GRE Bestend      fives    26 +0.373  sixes   12 +0.563  from 2019 0%  dates of sixes 3
+  GRE Casper       fives    36 +0.550  sixes   26 +0.653  from 2019 0%  dates of sixes 3
+  GRE Chromo       fives    88 +0.496  sixes   33 +0.604  from 2019 0%  dates of sixes 6
+  GRE Keri         fives    69 +0.705  sixes   47 +0.764  from 2019 0%  dates of sixes 5
+  GRE Kythira      fives    44 +0.522  sixes   33 +0.509  from 2019 0%  dates of sixes 3
+  GRE Palaio       fives    34 +0.695  sixes   13 +0.539  from 2019 0%  dates of sixes 2
+  GRE Pylos        fives    58 +0.506  sixes   31 +0.605  from 2019 0%  dates of sixes 4
+link +0.530  Fisher 95% +0.20 to +0.75  p 0.0028
+dealt inside clan and period (period = where most of its calls are) p 0.0045
+lowest links without one group: DD +0.457, D +0.486, Keri +0.493, 16 +0.497

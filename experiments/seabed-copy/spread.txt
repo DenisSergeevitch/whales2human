@@ -1,0 +1,7 @@
+rank correlation of the height at 22 degrees or more with the known ground, twelve places
+
+table                      the test   drawn again: middle   90% of the draws   below .3, a no by the plan   recordings behind each place
+steps.csv                     +0.51            +0.41            +0.05 to +0.67              23 of 100 draws      S3 2, Kona 3, PHR A 4, S1 4, S9 moved 5, S9 6, S1 moved 7, PHR B 8, S6 8, Wake 8, S3 moved 15, Saipan 15
+steps_clean.csv               +0.41            +0.31            +0.00 to +0.51              41 of 100 draws      Kona 2, S3 2, S1 3, PHR A 4, S9 moved 5, S9 6, Wake 6, S1 moved 7, S6 7, PHR B 8, Saipan 13, S3 moved 14
+steps_mended.csv              +0.15            +0.20            -0.10 to +0.56              66 of 100 draws      Kona 3, S1 3, S3 3, S9 moved 4, PHR A 5, S6 6, S9 6, S1 moved 7, PHR B 8, Wake 9, S3 moved 13, Saipan 16
+steps_mended_clean.csv        +0.26            +0.26            -0.10 to +0.56              54 of 100 draws      Kona 3, PHR A 3, S1 3, S3 3, S9 moved 4, S6 5, S9 5, S1 moved 7, PHR B 8, Wake 8, S3 moved 12, Saipan 15

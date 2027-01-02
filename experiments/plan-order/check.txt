@@ -1,0 +1,16 @@
+plan before page: theories/current/listener-map.md | listed as same commit
+plan before page: theories/current/meerkat-control.md | listed as same commit
+plan before page: theories/current/silence-course.md | listed as same commit
+plan before page: theories/failed/calling-together.md | listed as same commit
+plan before page: theories/failed/coda-hush.md | listed as same commit
+plan before page: theories/failed/company-below.md | listed as same commit
+other birth of the plan: theories/failed/cumulative-turn.md bdcac9805 instead of 34d578c1b
+plan before page: theories/failed/cumulative-turn.md | listed as outcome file first
+plan before page: theories/failed/head-start.md | listed as same commit
+other birth of the plan: theories/failed/pulse-turn-5s.md 4cf789f58 instead of 34d578c1b
+plan before page: theories/failed/silence-before-leaving.md | listed as same commit
+plan before page: theories/failed/start-stop.md | listed as same commit
+other birth of the plan: theories/failed/stroke-matching.md 45cc81caa instead of 297056722
+plan before page: theories/failed/stroke-matching.md | listed as outcome file first
+plan before page: theories/failed/three-click-pitch.md | listed as same commit
+298 pages with a plan file; plan is a strict ancestor of the page itself on 293; 3 plans with another birth

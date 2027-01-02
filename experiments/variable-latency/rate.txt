@@ -1,0 +1,22 @@
+rows=3933 keyed=3933 adjacent=3664 unique=3643 assigned=771 two=771 attached=761 overlapping=138 linked=23 train_flags=28 restricted=97
+dates 13 views 17
+restricted 1 e 1 pairs 97 dates 12
+view groups 15 active 7 fixed 1579/8300 true 4737/28900 4737/28900 constant_ok 0 fail_0.1 1 size 3 true_fail 1
+omit view dates 12 fixed 0 1579/8300 true_lo 0 4737/28900 true_hi 0 4737/28900 still_fail 11 11
+day groups 12 active 7 fixed 1579/8300 true 4737/28900 4737/28900 constant_ok 0 fail_0.1 1 size 3 true_fail 1
+omit day dates 12 fixed 0 1579/8300 true_lo 0 4737/28900 true_hi 0 4737/28900 still_fail 11 11
+all groups 1 active 7 fixed 73109/243500 true 73109/243500 73109/243500 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+omit all dates 12 fixed 0 73109/243500 true_lo 0 73109/243500 true_hi 0 73109/243500 still_fail 11 11
+single exchanges 97 reversals constant fixed true 2 3 3 fixed changed 3
+restricted 0 e 1 pairs 136 dates 13
+view groups 17 active 16 fixed 29381/8600 true 3709/1400 29381/8600 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+day groups 13 active 16 fixed 29381/8600 true 3709/1400 29381/8600 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+all groups 1 active 16 fixed 29381/8600 true 3709/1400 29381/8600 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+restricted 1 e 0 pairs 97 dates 12
+view groups 15 active 10 fixed 104341/87750 true 104341/87750 104341/87750 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+day groups 12 active 10 fixed 104341/87750 true 104341/87750 104341/87750 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+all groups 1 active 10 fixed 104341/87750 true 104341/87750 104341/87750 constant_ok 0 fail_0.1 1 size 2 true_fail 1
+restricted 1 e 2 pairs 97 dates 12
+view groups 15 active 4 fixed 0 true 0 0 constant_ok 1 fail_0.1 0 size 0 true_fail 0
+day groups 12 active 4 fixed 0 true 0 0 constant_ok 1 fail_0.1 0 size 0 true_fail 0
+all groups 1 active 4 fixed 53109/243500 true 53109/243500 53109/243500 constant_ok 0 fail_0.1 1 size 2 true_fail 1

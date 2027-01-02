@@ -1,0 +1,5 @@
+# Does one feasible peer imply one feasible split?
+
+@alitsvin with Codex. Post hoc diagnostic after seeing 15 time-supported gap decisions and 14 after agreement in the [peer comparison](peer-plan.md). A common lag would support every partition. Test whether any proposed split is uniquely supported at the fixed peer.
+
+Use each directed held gap issue with exactly one feasible equal-length peer under the original unshifted test. Freeze this peer. Enumerate [all legal partitions](split.py) of the same ordered marks, first index in group one, both groups at least three, strictly overlapping spans. Count those passing the same per-group lag test (±300 ms, residual ≤3 ms at each rank). Repeat restricting to the original proposal's unordered group sizes. Include the proposal in both denominators. Summarize the distribution of passing and legal counts, views allowing alternatives, full acceptance and pooled lag feasibility, separating agreement and source correctness. Do not select a new peer, refit scores or infer source identity.

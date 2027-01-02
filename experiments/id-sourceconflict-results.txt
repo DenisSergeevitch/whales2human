@@ -1,0 +1,22 @@
+tables and keys 3933 8719 1375 1375 6 0
+spectral tables disagreement 0 {'whale': 0, 'focal': 0, 'codatype': 0, 'handv': 0}
+dialogue 3840 without REC day 967
+control 1263 any date Counter({1: 1025, 2: 232, 0: 6}) same day Counter({1: 791, 0: 244, 2: 228}) agreement Counter({(1, '1'): 768, (0, '1'): 22, (0, '2'): 1})
+blank 106 any date Counter({0: 47, 2: 44, 1: 15}) same day Counter({0: 47, 2: 44, 1: 15}) agreement Counter({(1, '1'): 15})
+Counter({('9999', 0, ''): 47, ('6052', 2, ''): 44, ('6052', 1, 1): 15})
+unlinked 6 any date Counter({1: 4, 2: 2}) same day Counter({1: 5, 2: 1}) agreement Counter({('', '1'): 5})
+expanded False 13 [('5151', 3), ('5759', 3), ('5979', 2), ('5981', 2), ('5987', 2)]
+expanded True 14 [('5151', 3), ('5759', 3), ('5979', 2), ('5981', 2), ('5987', 2)]
+post control prefix Counter({1: 1029, 2: 228, 0: 6}) with ID Counter({1: 1247, 2: 8, 0: 8}) unique Counter({('exact', '1'): 978, ('prefix', '1'): 238, ('other', '1'): 31})
+post blank prefix Counter({0: 47, 2: 44, 1: 15}) with ID Counter({1: 59, 0: 47}) unique Counter({('exact', '1'): 59})
+post unlinked prefix Counter({1: 5, 2: 1}) with ID Counter({1: 6}) unique Counter({('', '1'): 6})
+including current key {'unique': 1248, 'exact': 979}
+partner A-B seconds 2000.2433 residual vs 2000.202 0.0413 click counts keyed/catalogue 6 5 shortest gap ms 0.46
+prefix only {'sw061b': 204, 'sw100b': 34}
+timing sw133a N/min/median/max 22 7446.3355 7446.3355 7446.3355 within 1 ms raw/corrected 0 22
+timing other same-REC N/max absolute lag 768 0.0
+conditional sw133a N/min/median/max 31 7446.3355 7446.3355 7446.3355 within 1 ms raw/corrected 0 31
+conditional other same-REC N/max absolute lag 978 0.0
+091 held-pair-out A-B N/min/median/max 40 2000.1962 2000.20155 2000.2447
+sw133a all roles REC/order N/min/median/max 52 7446.3355 7446.3355 7446.3355
+ordered equality (features,count) {(False, True): 15, (True, True): 37} max timing difference s 0.0

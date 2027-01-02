@@ -1,0 +1,19 @@
+Pieces with a row in the gate
+  VAC2018-506              0 of 240 (list: 240), upper end 1.53%
+  VAC2019-510              0 of 177 (list: 177), upper end 2.06%
+  BLE2018-508              0 of 100 (list: 100), upper end 3.62%
+  HAT2018-381              0 of 100 (list: 100), upper end 3.62%
+  SAV2018-505              0 of 100 (list: 100), upper end 3.62%
+  WIL2018-379              0 of 100 (list: 100), upper end 3.62%
+  the four other places    0 of 400 (list: 400), upper end 0.92%
+False share, and pieces with a row that make a night sounding
+  VAC2018-506  1.53%  3 of 15, 4 of 20, 4 of 24, 5 of 25, 5 of 28
+  VAC2019-510  2.06%  3 of 15, 4 of 20, 4 of 24, 5 of 25, 5 of 28
+Planted callers found, VAC2018-506
+  24 clicks: 12 dB 0/240 (0%), 15 dB 19/240 (8%), 18 dB 191/240 (80%), 21 dB 237/240 (99%), 24 dB 240/240 (100%)
+  60 clicks: 12 dB 0/240 (0%), 15 dB 49/240 (20%), 18 dB 235/240 (98%), 21 dB 240/240 (100%), 24 dB 240/240 (100%)
+In how many of the nights of the list a night counts, if a row stands in a share of the pieces
+  VAC2018-506  nights of 25 to 30 pieces, 10%: 13%, 20%: 65%, 30%: 94%, 40%: 99%
+Verdict of the gate
+  VAC2018-506  passes; middle background -75.9 dB, usable up to -65.9 dB
+  VAC2019-510  passes; middle background -71.6 dB, usable up to -61.6 dB; no summer nights on the sea floor (amendment 2)

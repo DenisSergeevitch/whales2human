@@ -1,0 +1,2094 @@
+{
+  "experiment": "partner-bout-termination",
+  "sha256": {
+    "S19A": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "S01_dialogues": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+    "S01_dominica": "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45"
+  },
+  "config": {
+    "primary_t_stop_s": 30.0,
+    "partner_window_max_s": 10.0,
+    "sw106a_detach_cutoff_s": 30625.0,
+    "date_normalization": "canonical_iso_calendar_dates",
+    "n_boot": 1000,
+    "n_perm": 1000,
+    "bonferroni_alpha": 0.025,
+    "max_null_false_alarms": 2,
+    "seeds": {
+      "ln_dur_partner": {
+        "boot": 202612281,
+        "perm": 202612282
+      },
+      "type_match": {
+        "boot": 202612283,
+        "perm": 202612284
+      }
+    }
+  },
+  "coda_pairs_second_count": 454,
+  "cross_tag_focal_keys_count": 124,
+  "real_load_stats": {
+    "total_csv_rows": 3933,
+    "valid_rows": 3776,
+    "single_tag_dups_removed": 3,
+    "cross_tag_pre_timeline_removed": 0
+  },
+  "real_event_counts": {
+    "n_focal_total": 1423,
+    "n_focal_with_partner": 764,
+    "n_focal_excluded_cross_tag": 35,
+    "n_events_final": 729,
+    "n_stops_total": 51,
+    "n_stops_final_annotation_inf_gap": 7,
+    "n_next_focal_precedes_partner_end": 170,
+    "n_sw106a_post_detachment": 10
+  },
+  "null_calibration": {
+    "turned": {
+      "worlds": [
+        {
+          "world": "turned01",
+          "n_events": 760,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 760,
+              "n_dates": 14,
+              "stop_rate": 0.075,
+              "beta": 0.007576152930832483,
+              "ci_95": [
+                -0.02885575428838693,
+                0.07444450322992201
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7232767232767233,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 760,
+              "n_dates": 14,
+              "stop_rate": 0.075,
+              "beta": -0.015241201535756426,
+              "ci_95": [
+                -0.05978688133381427,
+                0.032099819098373
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4245754245754246,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned02",
+          "n_events": 754,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 754,
+              "n_dates": 14,
+              "stop_rate": 0.07161803713527852,
+              "beta": 0.011615084563328203,
+              "ci_95": [
+                -0.0227672995734747,
+                0.06939791223377828
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.5984015984015985,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 754,
+              "n_dates": 14,
+              "stop_rate": 0.07161803713527852,
+              "beta": 0.04944403160379223,
+              "ci_95": [
+                0.005370450790503047,
+                0.09361799008378208
+              ],
+              "ci_excludes_zero": true,
+              "p_perm": 0.01898101898101898,
+              "lodo_same_sign": true,
+              "passed_real_gate": true
+            }
+          }
+        },
+        {
+          "world": "turned03",
+          "n_events": 763,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 763,
+              "n_dates": 14,
+              "stop_rate": 0.0655307994757536,
+              "beta": 0.013058061199346346,
+              "ci_95": [
+                -0.031441253384827304,
+                0.04874187023217522
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.5194805194805194,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 763,
+              "n_dates": 14,
+              "stop_rate": 0.0655307994757536,
+              "beta": -0.023632239065873754,
+              "ci_95": [
+                -0.05466175838621323,
+                0.04880630636890817
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.22277722277722278,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned04",
+          "n_events": 737,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 737,
+              "n_dates": 14,
+              "stop_rate": 0.06919945725915876,
+              "beta": -0.009257234915650808,
+              "ci_95": [
+                -0.050092815106588896,
+                0.06543746557606217
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6743256743256744,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 737,
+              "n_dates": 14,
+              "stop_rate": 0.06919945725915876,
+              "beta": 0.026094013491237352,
+              "ci_95": [
+                -0.009776352355542915,
+                0.06962238111759027
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.1888111888111888,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned05",
+          "n_events": 772,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 772,
+              "n_dates": 14,
+              "stop_rate": 0.07772020725388601,
+              "beta": 0.009400153012146062,
+              "ci_95": [
+                -0.03250559064967168,
+                0.06454870548694432
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6743256743256744,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 772,
+              "n_dates": 14,
+              "stop_rate": 0.07772020725388601,
+              "beta": 0.014361767437958995,
+              "ci_95": [
+                -0.020581370002100197,
+                0.051151993752325375
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4645354645354645,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned06",
+          "n_events": 766,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 766,
+              "n_dates": 14,
+              "stop_rate": 0.06135770234986945,
+              "beta": 0.003987523573526186,
+              "ci_95": [
+                -0.02908991006378541,
+                0.04089377080259104
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8471528471528471,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 766,
+              "n_dates": 14,
+              "stop_rate": 0.06135770234986945,
+              "beta": 0.012596811660227025,
+              "ci_95": [
+                -0.04243363384201506,
+                0.04625767608024731
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4875124875124875,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned07",
+          "n_events": 779,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 779,
+              "n_dates": 14,
+              "stop_rate": 0.06546854942233633,
+              "beta": 0.01227223523080253,
+              "ci_95": [
+                -0.022676287873361112,
+                0.06398436337019227
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.5214785214785215,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 779,
+              "n_dates": 14,
+              "stop_rate": 0.06546854942233633,
+              "beta": -0.002617955457199424,
+              "ci_95": [
+                -0.033118988480406925,
+                0.03475113691699634
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.9000999000999002,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned08",
+          "n_events": 758,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 758,
+              "n_dates": 14,
+              "stop_rate": 0.06992084432717678,
+              "beta": -0.0043722438732443705,
+              "ci_95": [
+                -0.04168259232714847,
+                0.05760696612114702
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8301698301698301,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 758,
+              "n_dates": 14,
+              "stop_rate": 0.06992084432717678,
+              "beta": 0.00773977721197613,
+              "ci_95": [
+                -0.03912699525721815,
+                0.049707015047938743
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6883116883116883,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned09",
+          "n_events": 743,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 743,
+              "n_dates": 14,
+              "stop_rate": 0.07806191117092867,
+              "beta": -0.02124104396328299,
+              "ci_95": [
+                -0.059398905919827015,
+                0.051175091446951836
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.3306693306693307,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 743,
+              "n_dates": 14,
+              "stop_rate": 0.07806191117092867,
+              "beta": -0.004123966931875056,
+              "ci_95": [
+                -0.04729411190261917,
+                0.0379257128435
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8241758241758241,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned10",
+          "n_events": 772,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 772,
+              "n_dates": 14,
+              "stop_rate": 0.07642487046632124,
+              "beta": 0.020504936421827297,
+              "ci_95": [
+                -0.018982889854556914,
+                0.09816213140976442
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.34265734265734266,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 772,
+              "n_dates": 14,
+              "stop_rate": 0.07642487046632124,
+              "beta": 0.04129532074591316,
+              "ci_95": [
+                0.014447389042909627,
+                0.10423670193306889
+              ],
+              "ci_excludes_zero": true,
+              "p_perm": 0.04495504495504495,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned11",
+          "n_events": 765,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 765,
+              "n_dates": 14,
+              "stop_rate": 0.07058823529411765,
+              "beta": 0.027326242977400397,
+              "ci_95": [
+                -0.009788859084122647,
+                0.057275120878788915
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.1838161838161838,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 765,
+              "n_dates": 14,
+              "stop_rate": 0.07058823529411765,
+              "beta": 0.018571162446774772,
+              "ci_95": [
+                -0.017690599526602794,
+                0.04791598543908977
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.32667332667332666,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned12",
+          "n_events": 754,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 754,
+              "n_dates": 14,
+              "stop_rate": 0.07824933687002653,
+              "beta": -0.008612465510174626,
+              "ci_95": [
+                -0.04254297156114661,
+                0.05834011365369126
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7022977022977023,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 754,
+              "n_dates": 14,
+              "stop_rate": 0.07824933687002653,
+              "beta": -0.005961364800812396,
+              "ci_95": [
+                -0.057047577184365796,
+                0.050896376038923746
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7822177822177823,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned13",
+          "n_events": 756,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 756,
+              "n_dates": 14,
+              "stop_rate": 0.07407407407407407,
+              "beta": 0.002546856434987358,
+              "ci_95": [
+                -0.036020810273747025,
+                0.035936000051345694
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.9020979020979021,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 756,
+              "n_dates": 14,
+              "stop_rate": 0.07407407407407407,
+              "beta": -0.007207711445245112,
+              "ci_95": [
+                -0.035987113053803206,
+                0.035864234660110156
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6913086913086913,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned14",
+          "n_events": 765,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 765,
+              "n_dates": 14,
+              "stop_rate": 0.07058823529411765,
+              "beta": 0.0020984144082824424,
+              "ci_95": [
+                -0.053325012010346506,
+                0.07103293948260556
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.9110889110889111,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 765,
+              "n_dates": 14,
+              "stop_rate": 0.07058823529411765,
+              "beta": 0.007370993891877133,
+              "ci_95": [
+                -0.03618601154521398,
+                0.0557022086515784
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7122877122877123,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned15",
+          "n_events": 768,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 768,
+              "n_dates": 14,
+              "stop_rate": 0.07421875,
+              "beta": 0.013006062100481497,
+              "ci_95": [
+                -0.011564047492647318,
+                0.05863452448982897
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.5794205794205795,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 768,
+              "n_dates": 14,
+              "stop_rate": 0.07421875,
+              "beta": -0.0035598016132221302,
+              "ci_95": [
+                -0.04635848248559289,
+                0.047771220350504885
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8551448551448552,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned16",
+          "n_events": 747,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 747,
+              "n_dates": 14,
+              "stop_rate": 0.07630522088353414,
+              "beta": -0.02615678438509884,
+              "ci_95": [
+                -0.06937049379703937,
+                0.03777814498199834
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.21478521478521478,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 747,
+              "n_dates": 14,
+              "stop_rate": 0.07630522088353414,
+              "beta": 0.031833295556936585,
+              "ci_95": [
+                -0.0002086740419134767,
+                0.08819050470935022
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.12487512487512488,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned17",
+          "n_events": 762,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 762,
+              "n_dates": 14,
+              "stop_rate": 0.07217847769028872,
+              "beta": 0.00039675006735171787,
+              "ci_95": [
+                -0.030672687737389355,
+                0.04873126345451239
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.984015984015984,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 762,
+              "n_dates": 14,
+              "stop_rate": 0.07217847769028872,
+              "beta": 0.007710853536422626,
+              "ci_95": [
+                -0.01427089909400553,
+                0.03726896795304574
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6653346653346653,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned18",
+          "n_events": 763,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 763,
+              "n_dates": 14,
+              "stop_rate": 0.07601572739187418,
+              "beta": 0.0075796937775079835,
+              "ci_95": [
+                -0.031553711434411956,
+                0.07490835103721255
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6923076923076923,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 763,
+              "n_dates": 14,
+              "stop_rate": 0.07601572739187418,
+              "beta": 0.0011919810570810432,
+              "ci_95": [
+                -0.022668555073284292,
+                0.042025810109949345
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.951048951048951,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned19",
+          "n_events": 772,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 772,
+              "n_dates": 14,
+              "stop_rate": 0.07901554404145078,
+              "beta": -0.008835289850602258,
+              "ci_95": [
+                -0.057508258631139356,
+                0.06184028298936135
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6813186813186813,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 772,
+              "n_dates": 14,
+              "stop_rate": 0.07901554404145078,
+              "beta": 0.015062287441022306,
+              "ci_95": [
+                -0.018522959115834528,
+                0.0540898039665638
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.45754245754245754,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "turned20",
+          "n_events": 759,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 759,
+              "n_dates": 14,
+              "stop_rate": 0.07114624505928854,
+              "beta": 0.001765579159298987,
+              "ci_95": [
+                -0.031635727196778825,
+                0.07091551732443083
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.9270729270729271,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 759,
+              "n_dates": 14,
+              "stop_rate": 0.07114624505928854,
+              "beta": 0.012857637865914892,
+              "ci_95": [
+                -0.012289593009058682,
+                0.06621554721348734
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.5224775224775224,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        }
+      ],
+      "false_alarms": {
+        "ln_dur_partner": 0,
+        "type_match": 1
+      },
+      "median_beta": {
+        "ln_dur_partner": 0.003267190004256772,
+        "type_match": 0.007725315374199378
+      }
+    },
+    "family": {
+      "worlds": [
+        {
+          "world": "family01",
+          "n_events": 668,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 668,
+              "n_dates": 14,
+              "stop_rate": 0.0718562874251497,
+              "beta": -0.037965353790368576,
+              "ci_95": [
+                -0.09589345691680252,
+                -0.00018892612499545457
+              ],
+              "ci_excludes_zero": true,
+              "p_perm": 0.08691308691308691,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 668,
+              "n_dates": 14,
+              "stop_rate": 0.0718562874251497,
+              "beta": -0.0038021453409596414,
+              "ci_95": [
+                -0.06465782278243785,
+                0.03240691445194404
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8421578421578422,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family02",
+          "n_events": 681,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 681,
+              "n_dates": 14,
+              "stop_rate": 0.07782672540381791,
+              "beta": -0.001832107614613221,
+              "ci_95": [
+                -0.03829619781728886,
+                0.08418896059176137
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.945054945054945,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 681,
+              "n_dates": 14,
+              "stop_rate": 0.07782672540381791,
+              "beta": -0.017974814606495478,
+              "ci_95": [
+                -0.12295211680384464,
+                0.02273212537109851
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.34965034965034963,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family03",
+          "n_events": 674,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 674,
+              "n_dates": 14,
+              "stop_rate": 0.07418397626112759,
+              "beta": 0.002673714340079109,
+              "ci_95": [
+                -0.03147347576130196,
+                0.03793269964265505
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.9090909090909091,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 674,
+              "n_dates": 14,
+              "stop_rate": 0.07418397626112759,
+              "beta": -0.014466162597204011,
+              "ci_95": [
+                -0.09999835078038984,
+                0.02306700956670686
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4915084915084915,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family04",
+          "n_events": 707,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 707,
+              "n_dates": 14,
+              "stop_rate": 0.07355021216407355,
+              "beta": -0.04215089395951886,
+              "ci_95": [
+                -0.1101630882436076,
+                0.0118810545425744
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.06393606393606394,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 707,
+              "n_dates": 14,
+              "stop_rate": 0.07355021216407355,
+              "beta": -0.040497154540752735,
+              "ci_95": [
+                -0.10257185294014626,
+                0.019059518302138607
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.04695304695304695,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family05",
+          "n_events": 696,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 696,
+              "n_dates": 14,
+              "stop_rate": 0.08620689655172414,
+              "beta": 0.03049561837623505,
+              "ci_95": [
+                -0.008101917648459286,
+                0.11782616726748579
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.21178821178821178,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 696,
+              "n_dates": 14,
+              "stop_rate": 0.08620689655172414,
+              "beta": 0.029568839956693956,
+              "ci_95": [
+                -0.013844216530274532,
+                0.10729331591281632
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.17082917082917082,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family06",
+          "n_events": 681,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 681,
+              "n_dates": 14,
+              "stop_rate": 0.07195301027900147,
+              "beta": -0.024460869534861766,
+              "ci_95": [
+                -0.06178001785763222,
+                0.046066513419861656
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.24775224775224775,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 681,
+              "n_dates": 14,
+              "stop_rate": 0.07195301027900147,
+              "beta": -0.01590863687799742,
+              "ci_95": [
+                -0.09251051018874071,
+                0.016314467729377065
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4405594405594406,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family07",
+          "n_events": 690,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 690,
+              "n_dates": 14,
+              "stop_rate": 0.07101449275362319,
+              "beta": -0.0062220729200605515,
+              "ci_95": [
+                -0.06952915378673244,
+                0.029568048388635967
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7792207792207793,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 690,
+              "n_dates": 14,
+              "stop_rate": 0.07101449275362319,
+              "beta": 0.014084743448076888,
+              "ci_95": [
+                -0.04016246531705573,
+                0.04423220485538102
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4875124875124875,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family08",
+          "n_events": 698,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 698,
+              "n_dates": 14,
+              "stop_rate": 0.07306590257879657,
+              "beta": -0.02224054379275094,
+              "ci_95": [
+                -0.07798777344632227,
+                0.009911085161657939
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.31868131868131866,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 698,
+              "n_dates": 14,
+              "stop_rate": 0.07306590257879657,
+              "beta": 0.0018351026082055618,
+              "ci_95": [
+                -0.045986429016134346,
+                0.05718049477681699
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.9270729270729271,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family09",
+          "n_events": 713,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 713,
+              "n_dates": 14,
+              "stop_rate": 0.06732117812061711,
+              "beta": -0.02143650052837625,
+              "ci_95": [
+                -0.06900402203978213,
+                0.024839986712061467
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.2887112887112887,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 713,
+              "n_dates": 14,
+              "stop_rate": 0.06732117812061711,
+              "beta": -0.023837055481409696,
+              "ci_95": [
+                -0.07439419839287745,
+                0.030816234812265766
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.23976023976023977,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family10",
+          "n_events": 664,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 664,
+              "n_dates": 14,
+              "stop_rate": 0.06626506024096386,
+              "beta": 0.018182153320343664,
+              "ci_95": [
+                -0.053790955989143005,
+                0.06679708083237221
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.35064935064935066,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 664,
+              "n_dates": 14,
+              "stop_rate": 0.06626506024096386,
+              "beta": -0.0030185325520553402,
+              "ci_95": [
+                -0.0537841773191,
+                0.019685139493124556
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8611388611388612,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family11",
+          "n_events": 691,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 691,
+              "n_dates": 14,
+              "stop_rate": 0.06801736613603473,
+              "beta": 0.02344599615683532,
+              "ci_95": [
+                -0.01370571699567917,
+                0.1014545750994636
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.2917082917082917,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 691,
+              "n_dates": 14,
+              "stop_rate": 0.06801736613603473,
+              "beta": 0.019334772471918532,
+              "ci_95": [
+                -0.04700965571902417,
+                0.08021419649771493
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.34065934065934067,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family12",
+          "n_events": 711,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 711,
+              "n_dates": 14,
+              "stop_rate": 0.07172995780590717,
+              "beta": -0.01665014784006233,
+              "ci_95": [
+                -0.08707220787330042,
+                0.018184207444083035
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.4385614385614386,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 711,
+              "n_dates": 14,
+              "stop_rate": 0.07172995780590717,
+              "beta": 0.0007793732520177901,
+              "ci_95": [
+                -0.045930570161501705,
+                0.07082163385108717
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.972027972027972,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family13",
+          "n_events": 740,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 740,
+              "n_dates": 14,
+              "stop_rate": 0.06486486486486487,
+              "beta": -0.026045331518509084,
+              "ci_95": [
+                -0.05323077072031947,
+                0.018802435708722327
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.20279720279720279,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 740,
+              "n_dates": 14,
+              "stop_rate": 0.06486486486486487,
+              "beta": -0.00415986719605598,
+              "ci_95": [
+                -0.057880995417123056,
+                0.037560745923611825
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8351648351648352,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family14",
+          "n_events": 702,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 702,
+              "n_dates": 14,
+              "stop_rate": 0.0698005698005698,
+              "beta": -0.007285905786369505,
+              "ci_95": [
+                -0.07855546064047088,
+                0.03097006469397467
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7372627372627373,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 702,
+              "n_dates": 14,
+              "stop_rate": 0.0698005698005698,
+              "beta": -0.007891844971169423,
+              "ci_95": [
+                -0.07724729422742582,
+                0.021367790845219354
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6913086913086913,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family15",
+          "n_events": 675,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 675,
+              "n_dates": 14,
+              "stop_rate": 0.0725925925925926,
+              "beta": 0.02375359993960158,
+              "ci_95": [
+                -0.03673143163247347,
+                0.07165181389674191
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.3016983016983017,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 675,
+              "n_dates": 14,
+              "stop_rate": 0.0725925925925926,
+              "beta": -0.0077842389593361675,
+              "ci_95": [
+                -0.03704633764282355,
+                0.044376804746602126
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6953046953046953,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family16",
+          "n_events": 690,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 690,
+              "n_dates": 14,
+              "stop_rate": 0.07246376811594203,
+              "beta": -0.0370110433391467,
+              "ci_95": [
+                -0.09286094330043848,
+                0.014026190950156281
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.09090909090909091,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 690,
+              "n_dates": 14,
+              "stop_rate": 0.07246376811594203,
+              "beta": -0.026794627565214578,
+              "ci_95": [
+                -0.05861178867711407,
+                0.020247021060015965
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.18581418581418582,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family17",
+          "n_events": 706,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 706,
+              "n_dates": 14,
+              "stop_rate": 0.06515580736543909,
+              "beta": 0.005126209165316012,
+              "ci_95": [
+                -0.06168235676364812,
+                0.03845693702799458
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.7742257742257742,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 706,
+              "n_dates": 14,
+              "stop_rate": 0.06515580736543909,
+              "beta": 0.004833526487993921,
+              "ci_95": [
+                -0.03783828665487619,
+                0.05817822218168851
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8041958041958042,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family18",
+          "n_events": 703,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 703,
+              "n_dates": 14,
+              "stop_rate": 0.07396870554765292,
+              "beta": -0.009525598107006957,
+              "ci_95": [
+                -0.06562900075346352,
+                0.0203131242903656
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6563436563436563,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 703,
+              "n_dates": 14,
+              "stop_rate": 0.07396870554765292,
+              "beta": -0.005452367873457869,
+              "ci_95": [
+                -0.07912060326565525,
+                0.02576490721736264
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8061938061938062,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family19",
+          "n_events": 681,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 681,
+              "n_dates": 14,
+              "stop_rate": 0.07195301027900147,
+              "beta": 0.02690760594164664,
+              "ci_95": [
+                -0.00999786950753799,
+                0.11192436014616149
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.1958041958041958,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 681,
+              "n_dates": 14,
+              "stop_rate": 0.07195301027900147,
+              "beta": -0.029321547696166912,
+              "ci_95": [
+                -0.10073573995816798,
+                -0.004590936041613203
+              ],
+              "ci_excludes_zero": true,
+              "p_perm": 0.16483516483516483,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            }
+          }
+        },
+        {
+          "world": "family20",
+          "n_events": 688,
+          "predictors": {
+            "ln_dur_partner": {
+              "n_events": 688,
+              "n_dates": 14,
+              "stop_rate": 0.06686046511627906,
+              "beta": -0.009340111543532025,
+              "ci_95": [
+                -0.1016032861505398,
+                0.022098593583966847
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.6333666333666333,
+              "lodo_same_sign": true,
+              "passed_real_gate": false
+            },
+            "type_match": {
+              "n_events": 688,
+              "n_dates": 14,
+              "stop_rate": 0.06686046511627906,
+              "beta": 0.004982919768145754,
+              "ci_95": [
+                -0.045384137445768705,
+                0.039757563808910656
+              ],
+              "ci_excludes_zero": false,
+              "p_perm": 0.8071928071928072,
+              "lodo_same_sign": false,
+              "passed_real_gate": false
+            }
+          }
+        }
+      ],
+      "false_alarms": {
+        "ln_dur_partner": 0,
+        "type_match": 0
+      },
+      "median_beta": {
+        "ln_dur_partner": -0.008313008664950765,
+        "type_match": -0.004806117534756925
+      }
+    }
+  },
+  "real_primary": {
+    "ln_dur_partner": {
+      "n_events": 729,
+      "n_dates": 14,
+      "n_strata": 19,
+      "stop_rate": 0.06995884773662552,
+      "beta": -0.00036214995580048133,
+      "ci_95": [
+        -0.04205768172419371,
+        0.08824859813311342
+      ],
+      "ci_excludes_zero": false,
+      "n_boot_valid": 1000,
+      "p_perm": 0.986013986013986,
+      "perm_exceed": 986,
+      "n_perm_valid": 1000,
+      "lodo_same_sign": false,
+      "lodo_min": -0.016414917282318645,
+      "lodo_max": 0.03766104043992027,
+      "lodo_by_date": {
+        "2014-04-16": -0.0019947964254376617,
+        "2014-04-24": 0.0001920711479500041,
+        "2014-04-29": -0.0042602555762888865,
+        "2015-03-02": 0.03766104043992027,
+        "2015-03-19": -0.00835218512907941,
+        "2015-03-26": -0.0037212584684049037,
+        "2015-03-31": 0.0008016710730620651,
+        "2015-04-01": -0.016414917282318645,
+        "2015-04-07": -0.0010695300941175952,
+        "2015-04-10": 0.008480025972492124,
+        "2016-04-12": -0.003499533030586147,
+        "2016-04-24": 0.00012743507677903562,
+        "2016-05-12": -0.0007209763806675703,
+        "2016-05-13": 0.0011468392140464292
+      },
+      "passed_real_gate": false
+    },
+    "type_match": {
+      "n_events": 729,
+      "n_dates": 14,
+      "n_strata": 19,
+      "stop_rate": 0.06995884773662552,
+      "beta": -0.00389926739344078,
+      "ci_95": [
+        -0.037146447159593296,
+        0.061423303936158254
+      ],
+      "ci_excludes_zero": false,
+      "n_boot_valid": 1000,
+      "p_perm": 0.8241758241758241,
+      "perm_exceed": 824,
+      "n_perm_valid": 1000,
+      "lodo_same_sign": false,
+      "lodo_min": -0.013388406234859445,
+      "lodo_max": 0.010791446767152373,
+      "lodo_by_date": {
+        "2014-04-16": -0.00885641270835988,
+        "2014-04-24": -0.004652628882648585,
+        "2014-04-29": -0.006216013506337074,
+        "2015-03-02": 0.010791446767152373,
+        "2015-03-19": -0.008709292359811046,
+        "2015-03-26": -0.0025334577717128076,
+        "2015-03-31": 0.0010995435969773904,
+        "2015-04-01": -0.0032844975230091225,
+        "2015-04-07": 0.005134255227919501,
+        "2015-04-10": -0.013388406234859445,
+        "2016-04-12": -0.008245099307077923,
+        "2016-04-24": -0.003869788934350287,
+        "2016-05-12": -0.004028452048510539,
+        "2016-05-13": -0.0015495262578459636
+      },
+      "passed_real_gate": false
+    }
+  },
+  "sensitivities": {
+    "t_stop_15s": {
+      "event_counts": {
+        "n_focal_total": 1423,
+        "n_focal_with_partner": 764,
+        "n_focal_excluded_cross_tag": 35,
+        "n_events_final": 729,
+        "n_stops_total": 76,
+        "n_stops_final_annotation_inf_gap": 7,
+        "n_next_focal_precedes_partner_end": 170,
+        "n_sw106a_post_detachment": 10
+      },
+      "predictors": {
+        "ln_dur_partner": {
+          "n_events": 729,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.10425240054869685,
+          "beta": 0.021949374605299082,
+          "ci_95": [
+            -0.04450959521717145,
+            0.13988285739981351
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.43156843156843155,
+          "perm_exceed": 431,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": true,
+          "lodo_min": 0.00778696084686183,
+          "lodo_max": 0.07448657260346275,
+          "lodo_by_date": {
+            "2014-04-16": 0.015189956397887025,
+            "2014-04-24": 0.022601912291792606,
+            "2014-04-29": 0.018142348919417704,
+            "2015-03-02": 0.07448657260346275,
+            "2015-03-19": 0.01397383353681144,
+            "2015-03-26": 0.00778696084686183,
+            "2015-03-31": 0.018490792238824428,
+            "2015-04-01": 0.008455446764996622,
+            "2015-04-07": 0.02117314754109282,
+            "2015-04-10": 0.04044883475421093,
+            "2016-04-12": 0.014814077884359338,
+            "2016-04-24": 0.022459355842320502,
+            "2016-05-12": 0.02169030751983401,
+            "2016-05-13": 0.02414125631556861
+          },
+          "passed_real_gate": false
+        },
+        "type_match": {
+          "n_events": 729,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.10425240054869685,
+          "beta": 0.01948430157288222,
+          "ci_95": [
+            -0.02685575073965003,
+            0.10543948341671043
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.42957042957042957,
+          "perm_exceed": 429,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": true,
+          "lodo_min": 0.006073806865448738,
+          "lodo_max": 0.06513863284379175,
+          "lodo_by_date": {
+            "2014-04-16": 0.014695231134808725,
+            "2014-04-24": 0.01887241311375274,
+            "2014-04-29": 0.017513509768677136,
+            "2015-03-02": 0.06513863284379175,
+            "2015-03-19": 0.014670049853610869,
+            "2015-03-26": 0.007353136100388773,
+            "2015-03-31": 0.017726552898853054,
+            "2015-04-01": 0.021037367048566426,
+            "2015-04-07": 0.028900509211837126,
+            "2015-04-10": 0.006073806865448738,
+            "2016-04-12": 0.01728922448694798,
+            "2016-04-24": 0.01946290241718969,
+            "2016-05-12": 0.01942493677788934,
+            "2016-05-13": 0.02211340479322884
+          },
+          "passed_real_gate": false
+        }
+      }
+    },
+    "t_stop_60s": {
+      "event_counts": {
+        "n_focal_total": 1423,
+        "n_focal_with_partner": 764,
+        "n_focal_excluded_cross_tag": 35,
+        "n_events_final": 729,
+        "n_stops_total": 38,
+        "n_stops_final_annotation_inf_gap": 7,
+        "n_next_focal_precedes_partner_end": 170,
+        "n_sw106a_post_detachment": 10
+      },
+      "predictors": {
+        "ln_dur_partner": {
+          "n_events": 729,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.05212620027434842,
+          "beta": -0.015392825396672031,
+          "ci_95": [
+            -0.05399156659689624,
+            0.05791162866526551
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.44655344655344653,
+          "perm_exceed": 446,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": false,
+          "lodo_min": -0.03459805467016156,
+          "lodo_max": 0.01611892429212547,
+          "lodo_by_date": {
+            "2014-04-16": -0.01792807682519916,
+            "2014-04-24": -0.014637024297513762,
+            "2014-04-29": -0.01750339270103776,
+            "2015-03-02": 0.01611892429212547,
+            "2015-03-19": -0.019612153307927153,
+            "2015-03-26": -0.016631125955310633,
+            "2015-03-31": -0.015133479482804642,
+            "2015-04-01": -0.03459805467016156,
+            "2015-04-07": -0.016065810974756657,
+            "2015-04-10": -0.00841403718299845,
+            "2016-04-12": -0.017485323493856092,
+            "2016-04-24": -0.014738396084602253,
+            "2016-05-12": -0.014925842242156876,
+            "2016-05-13": -0.013979581664217882
+          },
+          "passed_real_gate": false
+        },
+        "type_match": {
+          "n_events": 729,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.05212620027434842,
+          "beta": -0.02287743418684043,
+          "ci_95": [
+            -0.060265660534222464,
+            0.023813307268879414
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.2127872127872128,
+          "perm_exceed": 212,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": true,
+          "lodo_min": -0.03374531260582546,
+          "lodo_max": -0.014185359384550672,
+          "lodo_by_date": {
+            "2014-04-16": -0.028403428881685008,
+            "2014-04-24": -0.023697694472849185,
+            "2014-04-29": -0.02083019322661703,
+            "2015-03-02": -0.01734948142878954,
+            "2015-03-19": -0.02321149648815646,
+            "2015-03-26": -0.023661537118403027,
+            "2015-03-31": -0.020899465658912833,
+            "2015-04-01": -0.02307305040534614,
+            "2015-04-07": -0.014185359384550672,
+            "2015-04-10": -0.03374531260582546,
+            "2016-04-12": -0.022340536075070663,
+            "2016-04-24": -0.02280969270116759,
+            "2016-05-12": -0.02302306904020101,
+            "2016-05-13": -0.02068897189622807
+          },
+          "passed_real_gate": false
+        }
+      }
+    },
+    "decision_tree_coda_type": {
+      "n_events": 729,
+      "n_dates": 14,
+      "n_strata": 19,
+      "stop_rate": 0.06995884773662552,
+      "beta": -0.0037224420787400872,
+      "ci_95": [
+        -0.036684701258337796,
+        0.06527863786686075
+      ],
+      "ci_excludes_zero": false,
+      "n_boot_valid": 1000,
+      "p_perm": 0.8371628371628371,
+      "perm_exceed": 837,
+      "n_perm_valid": 1000,
+      "lodo_same_sign": false,
+      "lodo_min": -0.013192349639270816,
+      "lodo_max": 0.01268519781659308,
+      "lodo_by_date": {
+        "2014-04-16": -0.009595330833440037,
+        "2014-04-24": -0.004446901426412487,
+        "2014-04-29": -0.006070224947997068,
+        "2015-03-02": 0.01268519781659308,
+        "2015-03-19": -0.008968295288922647,
+        "2015-03-26": -0.0018415515105482446,
+        "2015-03-31": 0.0013441067421725097,
+        "2015-04-01": -0.0031378967922555514,
+        "2015-04-07": 0.005359988953774318,
+        "2015-04-10": -0.013192349639270816,
+        "2016-04-12": -0.008094716650408257,
+        "2016-04-24": -0.0036904792835037474,
+        "2016-05-12": -0.0038243514302783253,
+        "2016-05-13": -0.0013321503885370793
+      },
+      "passed_real_gate": false
+    },
+    "extra_controls_focal_dur_and_lag": {
+      "ln_dur_partner": {
+        "n_events": 729,
+        "n_dates": 14,
+        "n_strata": 19,
+        "stop_rate": 0.06995884773662552,
+        "beta": -0.05295789941491618,
+        "ci_95": [
+          -0.0870722234208272,
+          0.017594286517292997
+        ],
+        "ci_excludes_zero": false,
+        "n_boot_valid": 1000,
+        "p_perm": 0.016983016983016984,
+        "perm_exceed": 16,
+        "n_perm_valid": 1000,
+        "lodo_same_sign": true,
+        "lodo_min": -0.06015714210770301,
+        "lodo_max": -0.010695031148046975,
+        "lodo_by_date": {
+          "2014-04-16": -0.05655496012793069,
+          "2014-04-24": -0.05317800339618757,
+          "2014-04-29": -0.05377733289087318,
+          "2015-03-02": -0.010695031148046975,
+          "2015-03-19": -0.05485573237559595,
+          "2015-03-26": -0.05609147271494734,
+          "2015-03-31": -0.053966718370414106,
+          "2015-04-01": -0.05733987204359546,
+          "2015-04-07": -0.05008370649587472,
+          "2015-04-10": -0.059312238177327836,
+          "2016-04-12": -0.06015714210770301,
+          "2016-04-24": -0.051465389018146214,
+          "2016-05-12": -0.053579350051872074,
+          "2016-05-13": -0.05276551605904929
+        },
+        "passed_real_gate": false
+      },
+      "type_match": {
+        "n_events": 729,
+        "n_dates": 14,
+        "n_strata": 19,
+        "stop_rate": 0.06995884773662552,
+        "beta": -0.013821631330136579,
+        "ci_95": [
+          -0.05857810620594437,
+          0.05380221452795437
+        ],
+        "ci_excludes_zero": false,
+        "n_boot_valid": 1000,
+        "p_perm": 0.48151848151848153,
+        "perm_exceed": 481,
+        "n_perm_valid": 1000,
+        "lodo_same_sign": true,
+        "lodo_min": -0.027974195239808926,
+        "lodo_max": -0.0043909682001720554,
+        "lodo_by_date": {
+          "2014-04-16": -0.01786946091466547,
+          "2014-04-24": -0.014860193795889164,
+          "2014-04-29": -0.014946141254631867,
+          "2015-03-02": -0.0045098117517939715,
+          "2015-03-19": -0.014255052820073723,
+          "2015-03-26": -0.014217335191642401,
+          "2015-03-31": -0.004946937217091076,
+          "2015-04-01": -0.013391564150187503,
+          "2015-04-07": -0.0043909682001720554,
+          "2015-04-10": -0.027974195239808926,
+          "2016-04-12": -0.01853057068558811,
+          "2016-04-24": -0.013658624788818175,
+          "2016-05-12": -0.013861286946093836,
+          "2016-05-13": -0.011657745375107286
+        },
+        "passed_real_gate": false
+      }
+    },
+    "ridge_logistic_irls": {
+      "ln_dur_partner": {
+        "converged": true,
+        "beta_logit": 0.03687862096863082,
+        "se_logit": 0.37726705850625014,
+        "z_stat": 0.09775203039101242
+      },
+      "type_match": {
+        "converged": true,
+        "beta_logit": -0.06973050322492995,
+        "se_logit": 0.33968536656304593,
+        "z_stat": -0.20527967963550145
+      }
+    },
+    "pre_timeline_cross_tag_dedup": {
+      "load_stats": {
+        "total_csv_rows": 3933,
+        "valid_rows": 3332,
+        "single_tag_dups_removed": 3,
+        "cross_tag_pre_timeline_removed": 444
+      },
+      "event_counts": {
+        "n_focal_total": 1299,
+        "n_focal_with_partner": 729,
+        "n_focal_excluded_cross_tag": 0,
+        "n_events_final": 729,
+        "n_stops_total": 51,
+        "n_stops_final_annotation_inf_gap": 8,
+        "n_next_focal_precedes_partner_end": 170,
+        "n_sw106a_post_detachment": 10
+      },
+      "predictors": {
+        "ln_dur_partner": {
+          "n_events": 729,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.06995884773662552,
+          "beta": -0.00031940053673680047,
+          "ci_95": [
+            -0.04201722389174359,
+            0.08825024875825689
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.987012987012987,
+          "perm_exceed": 987,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": false,
+          "lodo_min": -0.01636553674417241,
+          "lodo_max": 0.03773371241917166,
+          "lodo_by_date": {
+            "2014-04-16": -0.001952326827173172,
+            "2014-04-24": 0.00023450085671507625,
+            "2014-04-29": -0.004215465018634116,
+            "2015-03-02": 0.03773371241917166,
+            "2015-03-19": -0.008302815150957859,
+            "2015-03-26": -0.0036740868749117273,
+            "2015-03-31": 0.0008016710730620708,
+            "2015-04-01": -0.01636553674417241,
+            "2015-04-07": -0.0010266054588399852,
+            "2015-04-10": 0.00852980106445781,
+            "2016-04-12": -0.0034572795068050473,
+            "2016-04-24": 0.00017042480431337878,
+            "2016-05-12": -0.0006785951441376344,
+            "2016-05-13": 0.0011903097559193216
+          },
+          "passed_real_gate": false
+        },
+        "type_match": {
+          "n_events": 729,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.06995884773662552,
+          "beta": -0.003897011684811497,
+          "ci_95": [
+            -0.037146447159593296,
+            0.061423303936158254
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.8241758241758241,
+          "perm_exceed": 824,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": false,
+          "lodo_min": -0.01338885439596802,
+          "lodo_max": 0.01076826656722732,
+          "lodo_by_date": {
+            "2014-04-16": -0.008856299598193958,
+            "2014-04-24": -0.004652523937867695,
+            "2014-04-29": -0.006210917353846759,
+            "2015-03-02": 0.01076826656722732,
+            "2015-03-19": -0.008697774672728555,
+            "2015-03-26": -0.0025156842645062613,
+            "2015-03-31": 0.0010995435969773718,
+            "2015-04-01": -0.0032812834646502283,
+            "2015-04-07": 0.005138740469722245,
+            "2015-04-10": -0.01338885439596802,
+            "2016-04-12": -0.008242589853469809,
+            "2016-04-24": -0.0038676849622889587,
+            "2016-05-12": -0.0040278933116250585,
+            "2016-05-13": -0.0015481616300038086
+          },
+          "passed_real_gate": false
+        }
+      }
+    },
+    "sw106a_attachment_cutoff_30625s": {
+      "cutoff_s": 30625.0,
+      "rows_excluded": 59,
+      "event_counts": {
+        "n_focal_total": 1398,
+        "n_focal_with_partner": 754,
+        "n_focal_excluded_cross_tag": 35,
+        "n_events_final": 719,
+        "n_stops_total": 50,
+        "n_stops_final_annotation_inf_gap": 7,
+        "n_next_focal_precedes_partner_end": 169,
+        "n_sw106a_post_detachment": 0
+      },
+      "predictors": {
+        "ln_dur_partner": {
+          "n_events": 719,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.06954102920723226,
+          "beta": -0.003839424522375835,
+          "ci_95": [
+            -0.04626103900848759,
+            0.08878963595345772
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.8671328671328671,
+          "perm_exceed": 867,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": false,
+          "lodo_min": -0.02122443450789985,
+          "lodo_max": 0.034751456717826985,
+          "lodo_by_date": {
+            "2014-04-16": -0.001994796425437649,
+            "2014-04-24": -0.0033082802918062123,
+            "2014-04-29": -0.007935427761117698,
+            "2015-03-02": 0.034751456717826985,
+            "2015-03-19": -0.012424620674936111,
+            "2015-03-26": -0.007335924512799938,
+            "2015-03-31": -0.002934630220591949,
+            "2015-04-01": -0.02122443450789985,
+            "2015-04-07": -0.004590983726236167,
+            "2015-04-10": 0.004714041598473746,
+            "2016-04-12": -0.007168046233269179,
+            "2016-04-24": -0.003350151118911876,
+            "2016-05-12": -0.004234903051613958,
+            "2016-05-13": -0.002392934032438213
+          },
+          "passed_real_gate": false
+        },
+        "type_match": {
+          "n_events": 719,
+          "n_dates": 14,
+          "n_strata": 19,
+          "stop_rate": 0.06954102920723226,
+          "beta": -0.009944930062986164,
+          "ci_95": [
+            -0.046679345804673714,
+            0.04768125043289617
+          ],
+          "ci_excludes_zero": false,
+          "n_boot_valid": 1000,
+          "p_perm": 0.6433566433566433,
+          "perm_exceed": 643,
+          "n_perm_valid": 1000,
+          "lodo_same_sign": true,
+          "lodo_min": -0.019999831008672503,
+          "lodo_max": -0.00019329775193328326,
+          "lodo_by_date": {
+            "2014-04-16": -0.008856412708359877,
+            "2014-04-24": -0.01074161620923597,
+            "2014-04-29": -0.012344444601003604,
+            "2015-03-02": -0.00019329775193328326,
+            "2015-03-19": -0.015440892478226775,
+            "2015-03-26": -0.009700937189599856,
+            "2015-03-31": -0.005450320105169168,
+            "2015-04-01": -0.009675241264960555,
+            "2015-04-07": -0.0009623758130193335,
+            "2015-04-10": -0.019999831008672503,
+            "2016-04-12": -0.014451939026579807,
+            "2016-04-24": -0.009910775537272978,
+            "2016-05-12": -0.010073036009964228,
+            "2016-05-13": -0.007637841401430416
+          },
+          "passed_real_gate": false
+        }
+      }
+    }
+  },
+  "provenance_raw_date_strings": {
+    "note": "Original pre-review unnormalized Date strings (17 raw labels across 14 calendar dates; retained for provenance only).",
+    "event_counts": {
+      "n_focal_total": 1423,
+      "n_focal_with_partner": 764,
+      "n_focal_excluded_cross_tag": 35,
+      "n_events_final": 729,
+      "n_stops_total": 51,
+      "n_stops_final_annotation_inf_gap": 7,
+      "n_next_focal_precedes_partner_end": 170,
+      "n_sw106a_post_detachment": 10
+    },
+    "predictors": {
+      "ln_dur_partner": {
+        "n_events": 729,
+        "n_dates": 17,
+        "n_strata": 20,
+        "stop_rate": 0.06995884773662552,
+        "beta": -0.0010284324739838556,
+        "ci_95": [
+          -0.07524782611913242,
+          0.06685059687336983
+        ],
+        "ci_excludes_zero": false,
+        "n_boot_valid": 1000,
+        "p_perm": 0.97002997002997,
+        "perm_exceed": 970,
+        "n_perm_valid": 1000,
+        "lodo_same_sign": false,
+        "lodo_min": -0.017203709448129025,
+        "lodo_max": 0.03640134442606391,
+        "lodo_by_date": {
+          "01-04-2015": -0.017203709448129025,
+          "02-03-2015": -0.009535979058661602,
+          "02-\u05de\u05e8\u05e5-2015": 0.03640134442606391,
+          "07-04-2015": -0.001743061319443723,
+          "10-04-2015": 0.007700669367448345,
+          "12-04-2016": -0.004176322001019831,
+          "12-05-2016": -0.0014143420262264545,
+          "13-05-2016": 0.0004450018568797116,
+          "16-04-2014": -0.0027882125618999567,
+          "19-03-2015": -0.005029288556322266,
+          "19-\u05de\u05e8\u05e5-2015": -0.004760313250929805,
+          "24-04-2014": -0.0004984847794982032,
+          "24-04-2016": -0.0005363121286535072,
+          "26-\u05de\u05e8\u05e5-2015": -0.0042839265682922106,
+          "29-04-2014": -0.004914934370078799,
+          "31-03-2015": -0.0003648899987043258,
+          "31-\u05de\u05e8\u05e5-2015": -0.0006511030690752957
+        },
+        "passed_real_gate": false
+      },
+      "type_match": {
+        "n_events": 729,
+        "n_dates": 17,
+        "n_strata": 20,
+        "stop_rate": 0.06995884773662552,
+        "beta": -0.006727216634676117,
+        "ci_95": [
+          -0.044122312162373944,
+          0.06595352581246777
+        ],
+        "ci_excludes_zero": false,
+        "n_boot_valid": 1000,
+        "p_perm": 0.7332667332667333,
+        "perm_exceed": 733,
+        "n_perm_valid": 1000,
+        "lodo_same_sign": false,
+        "lodo_min": -0.017301347144929372,
+        "lodo_max": 0.012791584554227855,
+        "lodo_by_date": {
+          "01-04-2015": -0.006092599056535394,
+          "02-03-2015": -0.010337062694978296,
+          "02-\u05de\u05e8\u05e5-2015": 0.012791584554227855,
+          "07-04-2015": 0.002859062130654556,
+          "10-04-2015": -0.017301347144929372,
+          "12-04-2016": -0.011385080049710209,
+          "12-05-2016": -0.006964362247970163,
+          "13-05-2016": -0.0043328266389831985,
+          "16-04-2014": -0.012159855274782791,
+          "19-03-2015": -0.010724629572682415,
+          "19-\u05de\u05e8\u05e5-2015": -0.007732166295172879,
+          "24-04-2014": -0.007654241129530264,
+          "24-04-2016": -0.006693772331919204,
+          "26-\u05de\u05e8\u05e5-2015": -0.0049466904027015935,
+          "29-04-2014": -0.00912841692285296,
+          "31-03-2015": -0.0097757701484763,
+          "31-\u05de\u05e8\u05e5-2015": 0.0015063529927271551
+        },
+        "passed_real_gate": false
+      }
+    }
+  },
+  "gates": {
+    "ln_dur_partner": {
+      "real_gate_pass": false,
+      "null_turned_false_alarms": 0,
+      "null_family_false_alarms": 0,
+      "null_gate_pass": true,
+      "predictor_supported": false
+    },
+    "type_match": {
+      "real_gate_pass": false,
+      "null_turned_false_alarms": 1,
+      "null_family_false_alarms": 0,
+      "null_gate_pass": true,
+      "predictor_supported": false
+    }
+  },
+  "verdict": "NULL_OR_NO_ANSWER_ARTIFACT"
+}

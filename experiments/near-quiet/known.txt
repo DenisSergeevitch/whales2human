@@ -1,0 +1,15 @@
+2022 2023 2024                                       x0.54 (0.36 to 0.76), 159 calls, 71 weeks with a caller, worth 33, p 0.000
+Without a vote
+  others 30 degrees or more away                     x0.92 (0.75 to 1.09), 159 calls, 73 weeks with a caller, worth 27, p 0.399
+  whales of one recording                            x0.65 (0.36 to 1.10), 159 calls, 40 weeks with a caller, worth 21, p 0.098
+  near: 13 to 19 degrees                             x0.55 (0.31 to 0.88), 159 calls, 68 weeks with a caller, worth 31, p 0.014
+  near: 20 to 29 degrees                             x0.54 (0.25 to 0.83), 159 calls, 70 weeks with a caller, worth 36, p 0.005
+  with whales in this direction 1 to 2 h away known  x0.51 (0.33 to 0.76), 159 calls, 71 weeks with a caller, worth 33, p 0.003
+     those whales themselves                         x1.14 (0.76 to 1.73), 159 calls, 75 weeks with a caller, worth 29, p 0.612
+  very steady rows, scatter below 0.04               x0.45 (0.27 to 0.62), 105 calls, 68 weeks with a caller, worth 32, p 0.000
+  all rows, chance ones among them                   x0.57 (0.44 to 0.72), 295 calls, 83 weeks with a caller, worth 33, p 0.000
+   0 near: 11256 whales, 0.93 calls for 100 of them
+   1 near: 8989 whales, 0.52 calls for 100 of them
+   2 or more near: 2586 whales, 0.31 calls for 100 of them
+2022 2024                                            x0.70 (0.44 to 1.03), 104 calls, 49 weeks with a caller, worth 23, p 0.081
+2023                                                 x0.34 (0.08 to 0.57), 55 calls, 22 weeks with a caller, worth 11, p 0.001

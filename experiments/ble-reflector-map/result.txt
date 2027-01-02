@@ -1,0 +1,49 @@
+release m, estimated bottom m, nominal slant m, A/B shift m
+91.390 24.935 40.568 35.854 59.823
+wall horizontal distance and height above A (m) 629.76..635.99 139.97..147.97
+m4 drop dx dy nearest bed 53.54 53.51 875.07
+annulus 100 1000 valid/all 1084 1084 depth min max, max slope, top ray 872.88 876.12 0.60 0.08
+annulus 1000 5000 valid/all 26332 26332 depth min max, max slope, top ray 867.88 881.14 0.63 0.07
+annulus 100 5000 valid/all 27416 27416 depth min max, max slope, top ray 867.88 881.14 0.63 0.08
+above by >2,5,10 degrees 16 11 6
+wall epochs with grid, least vertical miss m, within 10/50 57 139.81 0 0
+m4 bottom dx dy nearest bed 53.54 53.51 875.07
+annulus 100 1000 valid/all 1091 1091 depth min max, max slope, top ray 872.88 876.12 0.60 0.08
+annulus 1000 5000 valid/all 26304 26304 depth min max, max slope, top ray 867.88 881.14 0.63 0.07
+annulus 100 5000 valid/all 27395 27395 depth min max, max slope, top ray 867.88 881.14 0.63 0.08
+above by >2,5,10 degrees 16 11 6
+wall epochs with grid, least vertical miss m, within 10/50 57 139.81 0 0
+m2 drop dx dy nearest bed 80.85 92.66 880.49
+annulus 100 1000 valid/all 415 415 depth min max, max slope, top ray 879.27 881.66 0.50 0.02
+annulus 1000 5000 valid/all 10068 10068 depth min max, max slope, top ray 874.83 886.40 0.91 0.06
+annulus 100 5000 valid/all 10483 10483 depth min max, max slope, top ray 874.83 886.40 0.91 0.06
+above by >2,5,10 degrees 16 11 6
+wall epochs with grid, least vertical miss m, within 10/50 57 139.74 0 0
+m2 bottom dx dy nearest bed 80.85 92.66 880.33
+annulus 100 1000 valid/all 416 416 depth min max, max slope, top ray 879.27 881.55 0.50 0.01
+annulus 1000 5000 valid/all 10063 10063 depth min max, max slope, top ray 874.83 886.40 0.91 0.06
+annulus 100 5000 valid/all 10479 10479 depth min max, max slope, top ray 874.83 886.40 0.91 0.06
+above by >2,5,10 degrees 16 11 6
+wall epochs with grid, least vertical miss m, within 10/50 57 139.90 0 0
+utc lower median A elevation deg
+2019-10-30T05:45:27Z 6.700
+2019-10-30T10:05:27Z 5.900
+2019-10-30T11:46:27Z 12.100
+2019-10-30T11:47:27Z 12.050
+2019-10-31T12:05:27Z 8.800
+2019-10-31T12:45:27Z 4.000
+2019-11-01T21:06:27Z 4.800
+2019-11-02T07:46:27Z 4.100
+2019-11-02T10:06:27Z 3.100
+2019-11-02T12:05:27Z 8.300
+2019-11-02T12:47:27Z 8.500
+2019-11-02T13:47:27Z 2.000
+2019-11-02T17:46:27Z 4.350
+2019-11-05T23:05:27Z 13.300
+2019-11-05T23:06:27Z 13.400
+2019-11-05T23:47:27Z 14.200
+2019-11-06T02:05:27Z 14.600
+post hoc extra checks
+catalogue, miss A, miss B to printed drops m 89.037 0.032 3.234
+m4 wall vertical shortfall lower bound, shifts <=300m 136.70
+m2 wall vertical shortfall lower bound, shifts <=300m 137.34

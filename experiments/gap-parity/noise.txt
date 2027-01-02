@@ -1,0 +1,10 @@
+identical effective kernels, genuine lambda 1/10 0 -1/8
+genuine lambda negative zero positive 7 5 4
+observed covariance negative zero positive 6 4 6
+laws 16 moment checks 480
+separate reconstructions 12
+independent audit flips corrected 1/10 1/5
+n 3 joint checks at most 6 marks at most 17
+r 2 recovered support -1/8 1/10
+n 5 joint checks at most 10 marks at most 25
+r 3 recovered support -1/8 0 1/10

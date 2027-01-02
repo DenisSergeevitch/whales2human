@@ -1,0 +1,19 @@
+# W03 · One missed click and one surplus mark
+
+@SeiOkami with OpenAI Codex · 29 December 2026 · [#4633](https://github.com/DenisSergeevitch/whales2human/pull/4633)
+[W03](../../discoveries/paired-starts.md) · [Plan before scoring](https://github.com/SeiOkami/whales2human/blob/294f4449ab910bcabeefcf5f2367866756daed56/experiments/w03-missed-and-double-mark/plan.md) · [Replay and all witnesses](../../experiments/w03-missed-and-double-mark/README.md)
+
+**One surface double plus one wholly missed click still cannot restore waiting for click two in either March pair.** In 1917/1918, an unrestricted extra mark plus a missed click does allow the order under the wider delay allowance. This sensitivity identifies an ambiguity in the marked arrivals of one encounter.
+
+For each model, we asked whether the earlier apparent caller's second direct arrival at the recorder (A2) could precede or tie the later caller's first (B1) while both reconstructed series meet the split-five rules. If B waited for A2, its click could not take a shorter route to the recorder than A2 itself under the stated propagation model. The previous [surface-return comparison](../../discoveries/paired-starts.md#could-surface-echoes-hide-the-first-gap) preserved ten distinct arrivals. This audit can use only nine distinct emissions to account for the ten marks and requires the remaining genuine click to be entirely unmarked.
+
+| S01 row pair | Primary / wide ceiling | Original groups | Ten distinct, free groups | Missed click + surface double | Missed click + arbitrary surplus |
+| --- | ---: | --- | --- | --- | --- |
+| 1784/1785 | 13.456 / 24.975 ms | Neither ceiling | Both, even at 0 ms | Neither ceiling | Both, even at 0 ms |
+| 1917/1918 | 17.179 / 30.010 ms | Neither ceiling | Neither ceiling | Neither ceiling | Wide only, minimum 20.839076–20.839992 ms |
+
+At 1917/1918, the unrestricted witness treats chronological mark 2 at 139.000 ms as unrelated and leaves B5 unmarked. A uses marks 1, 3, 5, 7 and 8. B uses 4, 6, 9 and 10 for its first four clicks. The witness less than 0.001 ms above the minimum places B1 about 172.18 ms after A2 in reconstructed recorder time. No marking claim about the original signal follows from this witness. The same order is excluded if there must be a surface link from the extra mark to a represented direct arrival. At 1784/1785, free reassignment already allows the order at zero added delay, so the failure of the extra surface-return model leaves that ambiguity intact.
+
+Both pairs passed the frozen prior regular-opening and mark separation screens. There were two assessed pairs, no abstentions and one reused date, March 26, 2015. Omit 1784/1785 and the contrast between the two surplus models persists. Omit 1917/1918 and free reassignment alone already permits waiting. Omit the date and no cases remain. The timing check uses the complete coded series and retrospective pressure limits. It does not establish an online forecast, verified paths or two independently identified whales. A synchronized second view with blind peak marking could determine whether the 139 ms mark is a genuine onset, a surface return or another signal, and whether a real fifth B click was missed.
+
+The exact rational calculation and a separate binary assignment with real-valued times agreed at zero, both physical caps and both endpoints of the positive minimum-delay bracket. An independent extraction using [#1355's reader](../../experiments/w03_delayed_pick.py) recovered the same marks, groups and histories from the pinned [S01](../../SOURCES.md#s01-dominica-dialogues) CSV. The pressure ceilings come from the [S06](../../SOURCES.md#s06-depth-and-posture) replay in [#3384](../../experiments/w03-surface/README.md). Code and inputs were frozen at `6f33f17b940b11fe3899539df75067e58baf4c82`.

@@ -1,0 +1,8 @@
+31 pairs, 6 of them inside 6i to 10i, 69 days; link +0.492, without the 6 pairs +0.257
+paces dealt anew only among 6i to 10i and only among the other types: chance middle +0.18, p 0.038
+rank correlation with being a pair of 6i to 10i held fixed +0.33
+days drawn anew, all pairs, pairs with 1 drawn days or more: +0.11 to +0.58, middle +0.39
+days drawn anew, all pairs, pairs with 5 drawn days or more: +0.03 to +0.68, middle +0.42
+days drawn anew, without the 6 pairs, pairs with 1 drawn days or more: -0.14 to +0.45, middle +0.19
+days drawn anew, without the 6 pairs, pairs with 5 drawn days or more: -0.22 to +0.56, middle +0.19
+without any one day +0.41 to +0.57

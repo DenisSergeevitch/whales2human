@@ -1,0 +1,4 @@
+BLE2017-501 recordings, whales, whale-minutes, ordered pair-minutes: [132, 188, 731, 415] days with pairs 9 {'20180331': 253, '20180206': 52, '20180401': 38, '20180217': 26, '20180430': 26}
+BLE2018-508 recordings, whales, whale-minutes, ordered pair-minutes: [271, 985, 5386, 6995] days with pairs 11 {'20180910': 4445, '20180911': 1749, '20180909': 393, '20181004': 171, '20180710': 101}
+BLE2018-384 recordings, whales, whale-minutes, ordered pair-minutes: [360, 823, 3978, 4227] days with pairs 21 {'20181129': 765, '20190826': 539, '20191004': 528, '20181125': 479, '20191003': 435}
+BLE2019-705 recordings, whales, whale-minutes, ordered pair-minutes: [385, 975, 4962, 7251] days with pairs 21 {'20200609': 1419, '20191102': 1407, '20191030': 988, '20191031': 952, '20191105': 776}

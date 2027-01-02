@@ -1,0 +1,99 @@
+sw14_119a finite input rows, unique 34648 34648
+sw14_119b finite input rows, unique 23139 23139
+sw15_061b finite input rows, unique 22812 22812
+sw15_061c finite input rows, unique 24058 24058
+sw15_078a finite input rows, unique 33511 33511
+sw15_078b finite input rows, unique 12204 12204
+sw15_090a finite input rows, unique 28071 28071
+sw15_090b finite input rows, unique 25531 25531
+sw15_091a finite input rows, unique 25788 25788
+sw15_091b finite input rows, unique 24453 24453
+methods real local half impulse counts: trials correct ties accepted wrong-among-accepted
+sw14_119a sw14_119b skip/buffer 0 5 early, late: short irregular copy retained [407, 17, 13, 83] [348, 41, 0, 131]
+2014-04-29 early late 83 131
+sw14_119a fitted lag in samples real impulse -3 -5
+real 131 56 0 44 23.0
+local 1048 539 0 277 127.0
+half 2096 1067 0 569 275.0
+impulse 131 92 0 37 6.0
+sw14_119a accuracy, coverage, conditional error by method 0.427481 0.335878 0.522727 | 0.514313 0.264313 0.458484 | 0.509065 0.271469 0.483304 | 0.702290 0.282443 0.162162
+sw14_119a real minus local / real minus impulse / local minus half -0.086832 -0.274809 0.005248
+sw14_119b fitted lag in samples real impulse 1 -5
+real 131 70 0 33 13.0
+local 1048 541 0 294 138.0
+half 2096 1056 0 572 280.0
+impulse 131 92 0 45 6.0
+sw14_119b accuracy, coverage, conditional error by method 0.534351 0.251908 0.393939 | 0.516221 0.280534 0.469388 | 0.503817 0.272901 0.489510 | 0.702290 0.343511 0.133333
+sw14_119b real minus local / real minus impulse / local minus half 0.018130 -0.167939 0.012405
+2014-04-29 accuracy, coverage, conditional error by method 0.480916 0.293893 0.458333 | 0.515267 0.272424 0.463936 | 0.506441 0.272185 0.486407 | 0.702290 0.312977 0.147748
+2014-04-29 real minus local / real minus impulse / local minus half -0.034351 -0.221374 0.008826
+sw15_061b sw15_061c skip/buffer 0 5 early, late: short irregular copy retained [160, 36, 5, 157] [214, 28, 4, 111]
+2015-03-02 early late 157 111
+sw15_061b fitted lag in samples real impulse 2 -5
+real 111 71 0 41 12.0
+local 888 455 0 288 148.0
+half 1776 879 0 553 292.0
+impulse 111 48 0 44 20.0
+sw15_061b accuracy, coverage, conditional error by method 0.639640 0.369369 0.292683 | 0.512387 0.324324 0.513889 | 0.494932 0.311374 0.528029 | 0.432432 0.396396 0.454545
+sw15_061b real minus local / real minus impulse / local minus half 0.127252 0.207207 0.017455
+sw15_061c fitted lag in samples real impulse 0 -5
+real 111 65 0 45 13.0
+local 888 436 0 317 156.0
+half 1776 884 0 611 312.0
+impulse 111 46 0 51 28.0
+sw15_061c accuracy, coverage, conditional error by method 0.585586 0.405405 0.288889 | 0.490991 0.356982 0.492114 | 0.497748 0.344032 0.510638 | 0.414414 0.459459 0.549020
+sw15_061c real minus local / real minus impulse / local minus half 0.094595 0.171171 -0.006757
+2015-03-02 accuracy, coverage, conditional error by method 0.612613 0.387387 0.290786 | 0.501689 0.340653 0.503001 | 0.496340 0.327703 0.519334 | 0.423423 0.427928 0.501783
+2015-03-02 real minus local / real minus impulse / local minus half 0.110923 0.189189 0.005349
+sw15_078a sw15_078b skip/buffer 0 5 early, late: short irregular copy retained [301, 0, 0, 0] [174, 25, 0, 101]
+2015-03-19 early late 0 101
+abstain
+sw15_090a sw15_090b skip/buffer 0 5 early, late: short irregular copy retained [334, 53, 6, 143] [299, 62, 5, 170]
+2015-03-31 early late 143 170
+sw15_090a fitted lag in samples real impulse 1 4
+real 170 99 0 51 25.0
+local 1360 649 0 440 240.0
+half 2720 1350 0 890 465.0
+impulse 170 93 0 35 18.0
+sw15_090a accuracy, coverage, conditional error by method 0.582353 0.300000 0.490196 | 0.477206 0.323529 0.545455 | 0.496324 0.327206 0.522472 | 0.547059 0.205882 0.514286
+sw15_090a real minus local / real minus impulse / local minus half 0.105147 0.035294 -0.019118
+sw15_090b fitted lag in samples real impulse 0 4
+real 170 84 0 42 22.0
+local 1360 670 0 413 204.0
+half 2720 1377 0 763 378.0
+impulse 170 87 1 34 17.0
+sw15_090b accuracy, coverage, conditional error by method 0.494118 0.247059 0.523810 | 0.492647 0.303676 0.493947 | 0.506250 0.280515 0.495413 | 0.514706 0.200000 0.500000
+sw15_090b real minus local / real minus impulse / local minus half 0.001471 -0.020588 -0.013603
+2015-03-31 accuracy, coverage, conditional error by method 0.538235 0.273529 0.507003 | 0.484926 0.313603 0.519701 | 0.501287 0.303860 0.508942 | 0.530882 0.202941 0.507143
+2015-03-31 real minus local / real minus impulse / local minus half 0.053309 0.007353 -0.016360
+sw15_091a sw15_091b skip/buffer 0 5 early, late: short irregular copy retained [206, 66, 10, 116] [223, 45, 0, 129]
+2015-04-01 early late 116 129
+sw15_091a fitted lag in samples real impulse -4 5
+real 129 82 0 43 16.0
+local 1032 515 0 319 164.0
+half 2064 1024 0 646 304.0
+impulse 129 68 0 37 12.0
+sw15_091a accuracy, coverage, conditional error by method 0.635659 0.333333 0.372093 | 0.499031 0.309109 0.514107 | 0.496124 0.312984 0.470588 | 0.527132 0.286822 0.324324
+sw15_091a real minus local / real minus impulse / local minus half 0.136628 0.108527 0.002907
+sw15_091b fitted lag in samples real impulse -2 5
+real 129 78 0 44 11.0
+local 1032 527 0 359 173.0
+half 2064 1049 0 742 373.0
+impulse 129 70 0 55 24.0
+sw15_091b accuracy, coverage, conditional error by method 0.604651 0.341085 0.250000 | 0.510659 0.347868 0.481894 | 0.508236 0.359496 0.502695 | 0.542636 0.426357 0.436364
+sw15_091b real minus local / real minus impulse / local minus half 0.093992 0.062016 0.002422
+2015-04-01 accuracy, coverage, conditional error by method 0.620155 0.337209 0.311047 | 0.504845 0.328488 0.498000 | 0.502180 0.336240 0.486642 | 0.534884 0.356589 0.380344
+2015-04-01 real minus local / real minus impulse / local minus half 0.115310 0.085271 0.002665
+verified 541 windows 605 correct, scalar recount and phase checks passed
+equal dates accuracy, coverage, conditional error by method 0.562980 0.323005 0.391792 | 0.501682 0.313792 0.496159 | 0.501562 0.309997 0.500331 | 0.547870 0.325109 0.384254
+equal dates real minus local / real minus impulse / local minus half 0.061298 0.015110 0.000120
+omit 2014-04-29 accuracy, coverage, conditional error by method 0.590334 0.332709 0.369612 | 0.497154 0.327581 0.506901 | 0.499936 0.322601 0.504973 | 0.496396 0.329153 0.463090
+omit 2014-04-29 real minus local / real minus impulse / local minus half 0.093181 0.093938 -0.002782
+omit 2015-03-02 accuracy, coverage, conditional error by method 0.546435 0.301544 0.425461 | 0.501680 0.304838 0.493879 | 0.503303 0.304095 0.493997 | 0.589352 0.290836 0.345078
+omit 2015-03-02 real minus local / real minus impulse / local minus half 0.044756 -0.042917 -0.001623
+omit 2015-03-31 accuracy, coverage, conditional error by method 0.571228 0.339497 0.353389 | 0.507267 0.313855 0.488312 | 0.501654 0.312043 0.497461 | 0.553532 0.365831 0.343291
+omit 2015-03-31 real minus local / real minus impulse / local minus half 0.063961 0.017695 0.005613
+omit 2015-04-01 accuracy, coverage, conditional error by method 0.543921 0.318270 0.418707 | 0.500628 0.308893 0.495546 | 0.501356 0.301249 0.504894 | 0.552199 0.314615 0.385558
+omit 2015-04-01 real minus local / real minus impulse / local minus half 0.043294 -0.008277 -0.000728
+adjacent dates grouped accuracy, coverage, conditional error by method 0.557575 0.328883 0.386048 | 0.503947 0.311374 0.491929 | 0.501505 0.306646 0.501178 | 0.552866 0.340223 0.364425
+adjacent dates grouped real minus local / real minus impulse / local minus half 0.053627 0.004709 0.002443

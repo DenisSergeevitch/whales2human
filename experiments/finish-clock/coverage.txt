@@ -1,0 +1,3 @@
+together {'calls': 8669, 'grid': 1432392, 'recency': 102927, 'after_A_guard': 57431, 'after_both': 53892, 'hits': 598}
+1-out {'calls': 4804, 'grid': 627982, 'recency': 62502, 'after_A_guard': 37642, 'after_both': 35561, 'hits': 407}
+2-out {'calls': 4115, 'grid': 550802, 'recency': 54250, 'after_A_guard': 31758, 'after_both': 29132, 'hits': 486}

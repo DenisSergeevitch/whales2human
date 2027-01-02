@@ -1,0 +1,16 @@
+bouts, matches, earlier active, earlier stops, active, stops 66 45 32 8 31 10
+three group completion -41/108 -23/108
+omit 1 -1/4
+omit 2 -1/2
+omit 3 1/4
+Short 1/4
+Regular -1
+quiet ({1: Fraction(0, 1), 2: Fraction(1, 2), 3: Fraction(-1, 1)}, Fraction(-1, 6))
+before ({1: Fraction(0, 1), 2: Fraction(-2, 3), 3: Fraction(-6, 7)}, Fraction(-32, 63))
+active ({2: Fraction(-1, 30), 3: Fraction(1, 10)}, Fraction(1, 30))
+interaction on shared dates ({2: Fraction(11, 30), 3: Fraction(-11, 10)}, Fraction(-11, 30))
+longer quiet ({1: Fraction(0, 1)}, Fraction(0, 1))
+no recent listed ({1: Fraction(0, 1), 2: Fraction(3, 5), 3: Fraction(-1, 1)}, Fraction(-2, 15))
+three codas ({1: Fraction(0, 1), 3: Fraction(-1, 1)}, Fraction(-1, 2))
+all quiet ({1: Fraction(0, 1), 2: Fraction(1, 2), 3: Fraction(-1, 3), 4: Fraction(0, 1)}, Fraction(1, 24))
+one flag -1/2 1/6 modified 20

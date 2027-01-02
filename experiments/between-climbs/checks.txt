@@ -1,0 +1,18 @@
+ final None 314.79 NA
+ final None None NA
+ raw after C 0
+ drops c 0 -2.07 2.29 5.18 7.59 8.2
+ drops b -3 None 3.43 5.18 6.11 7.34
+ drops b 0 None 2.97 5.03 5.73 7.06
+ drops b 3 None 2.38 4.15 5.73 6.34
+ final 3.41 -85.43 before
+ raw after C 0
+ drops c 0 -1.81 -0.52 0.29 1.83 3.73
+ drops b -3 10.35 9.62 9.46 8.97 10.21
+ drops b 0 10.43 9.65 9.3 9.13 9.41
+ drops b 3 10.27 10.06 9.67 9.11 8.86
+ final -72.14 159.7 after
+ final -156.32 370.52 after
+ final -129.56 1498.68 after
+ final None None NA
+final {'NA': 3, 'before': 1, 'after': 3} clean starts {'NA': 3, 'before': 1, 'after': 3} delete one {'NA': [2, 2, 3, 2], 'before': [1, 0, 1, 1], 'after': [3, 3, 1, 2]}

@@ -1,0 +1,6 @@
+A new recordings: 82 pairs, 202 gaps, 11 units; slope -0.007, excess -0.080 (-0.232 to +0.074) share of .3 excluded
+  S04 alone: 26 pairs, 72 gaps, 2 units; slope -0.123, excess -0.271 (-0.307 to -0.074) share of .3 excluded
+  S62R alone: 56 pairs, 130 gaps, 9 units; slope +0.034, excess -0.030 (-0.271 to +0.141) share of .3 excluded
+  S19A, seen before: 277 pairs, 709 gaps, 17 units; slope +0.172, excess -0.005 (-0.060 to +0.041) share of .3 excluded
+B whole tempo: 251 pairs; k +0.454 (+0.300 to +0.774), with motion +0.407; k1 - k0/2 (+0.084 to +0.399) mostly not the dive
+  first gap: 251 pairs; k +0.567 (+0.384 to +1.007), with motion +0.497; k1 - k0/2 (+0.108 to +0.511) mostly not the dive

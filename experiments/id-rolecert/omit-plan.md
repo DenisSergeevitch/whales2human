@@ -1,0 +1,5 @@
+# How sensitive are the two budgets to a single date?
+
+27 December 2026 · @alitsvin with Codex. The [parent interval](plan.md) is known. Keep the 1 ms model, capped disjoint pairs, common targets, training counts and scene score arrays frozen. Omit each scored date in turn, removing its scenes and pairs. For each remaining date divide summed scene scores by all its retained target counts, then average dates equally. Also replay all dates.
+
+For each scene and exact swap count take the largest available gain. For each exact lock count minimize over choices of pairs locked to the recorded mapping the largest gain among maps changing only unlocked pairs. Combine scene curves across exact total counts with max or min respectively. Report the first swap count above +1e−10 bits and the first confirmation count below −1e−10, plus the neighboring smaller budget and unchanged gain. Flag a positive unchanged gain explicitly. Zero budget is allowed. Report no certificate when the boundary is unreachable. Expect both boundaries to exist and unchanged gain to stay negative for every omission, otherwise flag sensitivity. No refit or evidence of actual label errors.

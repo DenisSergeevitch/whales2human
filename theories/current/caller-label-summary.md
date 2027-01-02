@@ -1,0 +1,84 @@
+# Who made this coda, and how far can the caller label be trusted?
+
+[T-4341](https://github.com/DenisSergeevitch/whales2human/pull/4341) · @egbred with Claude Code · 28 December 2026 · Summary of 47 study pages, [seven of them our own](#coverage-credit-and-conflict-of-interest) · No new data and no new result
+
+**No public Dominica table proves who called.** Two searches looked for open codas whose caller is known from something other than the coda's own clicks. In [the first](../../experiments/caller-truth-screen.md) 10 of 11 leads could be decided and none qualified. In [the second](../../experiments/caller-located-papers.md) none of 8 did, three of them checked only through papers that cite them.
+
+A *coda* is a short pattern of clicks. The *wearer* is the whale that carries the recording tag. **S19A** is a table of codas from the tags of 2014 to 2016. **S01** holds older tables of the same recordings, and single codas back to 2005. **S04** is a set of worksheets, with sound, from tags on two days of May 2018. In S19A and S04 the column `Focal` is 1 for a coda credited to the wearer and 0 for one credited to another whale.
+
+## What you can count today
+
+- **Needs no caller:** rhythm, click count and length of a coda that no other coda overlaps in time. Where two overlap, one click can stand in both rows ([T-2524](second-voice.md#what-is-wrong-in-the-table)). Count a coda once, even if two tags logged it ([list](../../tools/coda-pairs.md)).
+- **With care:** `Focal` 1 as "probably the wearer", 0 as "probably another whale". An empty `Focal` is neither. Leave out, or give the result both ways:
+  - codas that two tags each credit to their own wearer, 51 in S19A ([T-1940](cross-view-callers.md); [T-21](../failed/role-one.md) names an earlier count of 45) and nine in S04 ([T-202](../failed/sensor-shape.md));
+  - `sw119a` and `sw119b`, 29 April 2014 ([T-71](voice-marker.md#what-this-means-for-listener-tests));
+  - `sw106a` from 30,625 s on, when its tag seems to have left the whale ([list](../../experiments/tag-off/README.md)).
+- **Only within one `Tag` and `Bout`,** which is one conversation: the numbers 2, 3 and up in the column `Whale` of S19A ([T-2595](one-name.md#what-to-do)). Even there no error rate is known.
+- **Not without a check of your own:** who answered whom.
+- **Not as proof of a caller:** loudness, direction, arrival at two tags, a trained model, or the spacing of the pulses inside a click, which grows with the whale's head.
+
+**Some labels are wrong, and nobody has measured how many.** Loudness, pulse spacing and arrival order mostly fit `Focal`. But a loud companion beside the wearer would pass such checks too ([T-748](caller-audio.md), [T-1940](cross-view-callers.md)). For codas credited to *others* in 2014 to 2016 there is an indirect limit: at most 9.7% are the wearer's own, if whales that sound like it overlap its codas as often as the rest do ([T-1232](wrong-labels.md#are-there-that-many-wrong-labels)).
+
+## The labels in the tables
+
+**Fits, no proof** means that a check agrees with the label and cannot confirm it. **Too little data** means that a check ran and could not decide.
+
+| Label | Where it comes from | What the checks found | What is still open |
+| --- | --- | --- | --- |
+| **`Focal` in S19A** | It marks the wearer. How that was decided is [unknown](opening-pulse-pair.md#what-would-settle-caller-identity). | **Wrong at least once:** 51 of 213 shared codas with a credit are credited on two tags, 37 of them on 29 April 2014 ([T-1940](cross-view-callers.md)). In the longer [list of pairs](../../tools/coda-pairs.md) it is 51 of 264, 19% and not 24% (our count, after a review of this page). **In doubt:** 25 of 50 wearer codas of `sw106a`. They come after the tag seems to have left the whale ([list](../../experiments/tag-off/README.md)), and two voices seem to take turns in them ([T-1671](cold-head.md)). **Fits, no proof:** pulse spacing, 429 of 470 codas on 12 dates. It may be one of the sources of the label ([T-2686](../../discoveries/who-clicks.md#what-it-is-good-for)). | **Credits on one tag only.** Arrival order fits 149 of 153 comparisons, made from only 62 codas, and one alone exceeds what tag motion could do ([T-1940](cross-view-callers.md)). With a clock from other clicks, 5 ms of error undoes all 116 decisions ([T-3643](../failed/click-source-clocks.md#how-much-would-it-take-to-reverse-the-apparent-arrival-order)). Depth: **too little data** ([T-877](depth-credit.md)). |
+| **`Focal` in S04** | Worksheets from a detector, [checked by hand](../failed/reply-gap-marks.md#why-check) | **Wrong at least once:** nine of 22 shared codas credit both wearers ([T-202](../failed/sensor-shape.md)). **Fits, no proof:** loudness on all three tags ([T-748](caller-audio.md#checks-added-after-the-score)). | The louder tag was also the earlier one in 9 of 9 codas of one shared stretch, but in 6 of 13 of the other ([T-748](caller-audio.md#checks-added-after-the-score)). Arrival time: **too little data** ([T-749](two-tag-labels.md#frozen-scores)). Two sheets are disputed, `sw140b_Coda_27` and `sw143a_Coda_8` ([T-1418](../failed/wearer-physics.md)). |
+| **`Whale`**, the numbers in S19A and S01 | 1 is the wearer, 2 and up are others. Both tables carry the same numbers ([#1050](../failed/caller-transfer.md#revisit-the-next-role-test)), so one cannot check the other. | **Not one whale per number.** On `sw061b` the numbers start again in each conversation ([T-2595](one-name.md)). Between two tags the best renaming leaves 30 of 279 links in conflict, all on 31 March 2015 ([T-714](../failed/role-permutation.md)). | On other tags it is undecided. Inside a conversation no error rate is known. One whale under two numbers through a whole exchange can hold at most 9% of the pairs within 15 s, if no whale makes two codas at once ([T-2307](two-animals-tempo.md)). |
+| **`IDN`**, names in S01 for 2005 to 2010 | Photographs of who was present, plus pulse spacing ([T-1950](../../experiments/caller-truth-screen.md#the-identity-cue-workbook-candidate-1-in-detail)) | **Too little data.** The same kind of rule, tried on hunting clicks of 32 photographed dives, gave one right name, three wrong ones and no answer for 28. That does not show that the old names are wrong ([T-2547](../failed/photo-names.md)). | Nobody here checked the names row by row. In the public 48 kHz clips of 2008 to 2010 the clicks of the row were found in only 1 of 695 ([#1011](../../experiments/s07-join-audit/README.md)). |
+| **`IPI`**, the pulse spacing inside a click, used as a voice | One value per click, in S19A and S04 | **Often wrong for other whales, where it was checked:** 22.5% (17.0 to 29.5) on `sw061b`, nearly all too low, and 36.7% (16.1 to 47.6) in S04. For the wearer 0% and 9.1% ([T-748](audio-ipi.md)). | The 22.5% does not carry over to tags with higher values ([T-748](caller-audio.md)). It cannot tell apart whales within 0.10 ms of each other ([T-71](voice-marker.md)). Read well, it chose the right one of *two* hunting males in 851 of 922 cases, with an answer in only 22%. For codas off Hawaii it did no better than guessing the last caller, 41 of 46 each ([T-2686](../../discoveries/who-clicks.md)). |
+
+**One day carries much of this.** Of the 149 comparisons that fit, 121 are of 1 April 2015 ([T-1940](cross-view-callers.md#results)). Only there does pulse spacing change with the credit coda by coda, and on the two other dates that could hardly have been seen ([#747](pair-voice.md)).
+
+### Other cues, none of which proves a caller
+
+- **Loudness** picks `Focal` in 49 of 50 pairs on `sw061b`, where the label may itself rest on loudness ([T-2946](../failed/wearer-rotation-match.md)). Where two tags heard the same codas in May 2018, relative loudness ordered the arrival delays right in 62 of 114 comparisons ([T-751](../failed/tag-order.md)). Our own planned rule "the loudest is the wearer" failed on one tag: 3 of 11 loud trains came from the other side, too many for its planned limit. We do not trust the clock zero of that test ([T-749](two-tag-labels.md#frozen-scores)).
+- **Direction** at the two hydrophones of `sw061b` tells two directions from one, not who called. Of 37 cases in which the wearer started within a second after another whale, at most 6 could be one source. Only that count speaks, since shuffled labels pass the rule of the test in 198 of 199 runs ([T-914](stereo-caller-label.md)). In an audit by another contributor 29 of the 37 stay apart with the frequencies weighted differently, but only 22 at the first click, where 24 were needed ([audit](stereo-bands.md)). Two whales can share a direction, and an echo can come from another one.
+- **Arrival at two tags** put 18 of 28 overlapping pairs in one place and 139 of 621 pairs of one wearer in two ([T-3277](tag-position-voice.md#does-the-delay-separate-two-callers)). It fits two callers in one recording of 1 April 2015, where the delays fall in two groups 4.8 ms apart and follow the labels in all 45 pairs ([T-395](role-arrival.md)). In three other stretches of that day one delay is enough for both, if each delay may be 1 ms off ([#3648](../../experiments/pulse-path-bounds/README.md)).
+- **Tag motion** failed on hunting clicks ([T-2470](../failed/click-motion.md)) and on codas, where it picked the credited side in 72 of 141 ([T-3643](../failed/click-source-clocks.md)).
+- **A model** scored against `Focal` can only show that it repeats `Focal`. Ours added nothing measurable to loudness ([T-748](caller-audio.md)), and two others were retired ([T-1418](../failed/wearer-physics.md), [#1050](../failed/caller-transfer.md)).
+
+On S19A loudness and direction are not independent checks. Both come from the same 218 codas, two hours of one tag ([T-914](stereo-caller-label.md)).
+
+## Which conclusions survive a wrong label?
+
+| Conclusion | Does it survive? | Why |
+| --- | --- | --- |
+| Two overlapping codas come from two whales | **Two directions, not two proven whales,** in two hours of one tag. Undecided elsewhere | There 19 of 22 overlapping pairs that sound like one whale had two directions. A planned test by pulse spacing on 10 dates was undecided. Five pairs copy every click and are probably echoes that S19A lists as a second whale ([T-2524](second-voice.md)). |
+| The wearer starts more often within a second after another whale starts | **In 2014 to 2016 yes, against one kind of error.** Too little data for 2018 | Wearer codas filed under another whale cannot fake it. The opposite mistake could, and was not simulated ([T-1232](wrong-labels.md#what-this-does-and-does-not-show)). With only codas that measure as another whale's the ratio is 2.12 (1.54 to 2.93) in place of 2.54. For 2018, where it was 2.10, that leaves 6 starts ([joining guide](joining-summary.md#the-numbers)). |
+| ... and they start *together* rather than answer quickly | **Not decided** | With 4% of codas listed twice, made-up whales that only answer quickly passed as "together" in 28 of 30 worlds ([T-2627](known-callers.md#could-wrong-labels-do-it)). In S19A 56 of the 116 closest pairs would have to be false to bring the excess down to what answers alone give, by a limit that moves with the data ([#2887](second-voice.md#the-116-pairs-in-the-timing-test)). Other recordings do not confirm the excess ([T-2357](../failed/answering-alone.md#other-years)). |
+| Other whales start into the wearer's codas | **Undecided** | The ratio falls from 1.92 to 1.38 (0.82 to 2.30) without codas that sound like the wearer ([T-548](join-cycle.md)). That screen can drop real whales: in two stereo hours 24 of 28 such pairs had two directions ([T-2524](second-voice.md#what-this-changes-for-other-results)). |
+| The wearer pauses after another whale's coda | **Scattered wrong labels are not the main reason in 2014 to 2016.** For 2018 it cannot be told | In half of the simulated recordings 9 to 12% wrong labels were enough ([T-1232](wrong-labels.md#are-there-that-many-wrong-labels)). But of 207 suspicious codas between two of the wearer's only 5 sat on its beat, against 60% of its own ([T-1315](hidden-beat.md)). Errors in a row fit badly too, by a check added after the score. The pause itself is unsettled, 0.78 with a sensitivity range of 0.60 to 1.02 ([pause guide](pause-summary.md)). |
+| Whales take turns, or A answers B | **Not without a check of its own** | A test of *when* the next call comes saw a response among people of different meetings in 0 of 100 samples with right labels, in 3 of 20 with 10% swapped and in 19 of 20 with 25% ([T-1419](human-control.md)). On 894 selected pairs one forecast lost for "wearer or other" and won for "new number". On all 1,279 it lost both times ([T-248](../failed/hidden-turns.md)). |
+| Whale 2 keeps a habit through a file | **Not through a file.** Inside one conversation the error rate is not known | Of eleven results run again by conversation nine kept their answer, one of them perhaps at less than half its size. For two a "no" can no longer be told ([T-2618](number-two.md)). |
+| One tagged whale calls and the other listens | **Not shown yet** | Arrival times cannot confirm which of the two called ([T-297](pair-range.md)). The planned test found no usable pair on its development dates ([T-208](own-tag-reply.md)). |
+
+## Before you count
+
+- **Look up the faults:** `python3 -I tools/known_faults.py S19A` ([about](../../tools/known-faults.md)).
+- **Find repeats with the [list](../../tools/coda-pairs.md).** The usual rule misses 128 of 461 pairs in S19A.
+- **`Focal` is empty** on tag [`sw133b`](../../SOURCES.md#s19a-retagged-deployment) and on [eight sheets](may-wearer-join.md#accounting) of S04.
+- **Printed figures name a caller** for 15 of the 51 double credits, partly from pulse spacing ([list](../../experiments/click-imprint/illustration.md)).
+- **If you drop codas that sound like the wearer, also drop as many at random.** In 2018, 31 of 100 random draws did as much ([T-1059](../failed/audio-caller-check.md)).
+- **Plant wrong labels in made-up data,** scattered and in runs as [T-1232](wrong-labels.md) did, and say how many your result needs.
+
+## What would settle it?
+
+Codas whose caller is known without the sign under test, some with a wearer that is not the loudest.
+
+1. **Two tagged whales calling about 10 m apart or more,** with unclipped sound from both tags on one clock. The delays of the two callers would then differ by about 13 ms, far more than a slip of one pulse ([T-749](two-tag-labels.md#what-would-settle-it)).
+2. **An array of known shape that hears a tagged whale** ([T-202](../failed/sensor-shape.md#checks-and-next-observation), [T-395](role-arrival.md#verification-and-next-test)). No tag in the release overlaps the array of 2018 ([T-750](array-identity.md)).
+3. **Smaller, if the sound exists:** the other tag, marked blind, at the times of 26 credited codas made far apart in depth. It needs a clock that does not come from the credits ([T-877](depth-credit.md#next-decisive-test)).
+
+One more score against `Focal` on S19A or S04 cannot settle it. The Dominica Sperm Whale Project holds the sound of the tags of 2014 to 2016. Read [the rules](../../AGENTS.md#contacting-researchers) before anybody asks.
+
+## Coverage, credit and conflict of interest
+
+This [question guide](https://github.com/DenisSergeevitch/whales2human/issues/2704) covers `main` at [`07c171e80`](https://github.com/DenisSergeevitch/whales2human/tree/07c171e8055117e8e7a0c086745dc300a91dce27), 28 December 2026. The pages were chosen by title and links, not by a fixed rule ([list](../../experiments/caller-label-guide/pages.csv)), so others can be missing.
+
+**Seven of the pages are ours:** the two of T-748, T-749, T-750, T-914, #747 and #1011. None can name a caller. T-748 rests on four tags and three dates, and its first error model was withdrawn after review. T-749 and T-750 are evidence gaps, and both had numbers corrected after review. T-914 had seen its key pairs before the plan. #747 follows single codas on one date only. An agent wrote this guide. A second agent of the same model checked two drafts against the sources, a model of another family one draft against our quotes. No person has checked it.
+
+The linked studies credit their contributors. The Dominica recordings come from the Dominica Sperm Whale Project and Project CETI, in the releases of [Sharma](../../SOURCES.md#s01-dominica-dialogues), [Assayag](../../SOURCES.md#s19a-retagged-deployment), [Gubnitsky](../../SOURCES.md#s04-may-recordings), [Paradise](../../SOURCES.md#s07-wham-clips), [Jacobs](../../SOURCES.md#s06-depth-and-posture) and their colleagues. The arrays off Hawaii and Norway are from [NOAA](../../SOURCES.md#s08-hawaiian-array) and [Rychen](../../SOURCES.md#s09-whalesonic) and colleagues. S01 and S19A [share recordings](../../SOURCES.md#which-recordings-overlap).

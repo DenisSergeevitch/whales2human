@@ -12,6 +12,8 @@ hunting at a different depth, heads for that depth in the minute after the buzz.
 Plans, each pushed before its score: [first](../../experiments/towards-buzz/plan.md) (`e4edf59d7`), [second](../../experiments/towards-buzz/other-dates-plan.md) (`c890675e3`), [third](../../experiments/towards-buzz/heard-plan.md) (`616383d40`) · output: [first](../../experiments/towards-buzz/output.txt), [second](../../experiments/towards-buzz/other-dates-output.txt), [third](../../experiments/towards-buzz/heard-output.txt) · [replay](../../experiments/README.md#towards-a-buzz).
 Exploratory: every date was used in this project before. Parent: [T01](../current/dive-intention.md).
 
+[Follow-up on five pairs outside the trio](buzz-frontier.md) · The next pursuit was closer to the first buzz beyond B’s range than to its visited edge twice in 26 forecasts.
+
 ## Why ask again
 
 [T-1088](buzz-depth-pull.md), [#347](buzz-turnback.md) and [#1038](buzz-time-direction.md) found no such pull off Norway. Their records come by the minute, so the
@@ -47,6 +49,16 @@ The test would have found a pull of 4 m in 78% of made-up worlds and one of 6 m 
 - **The far pair scores +1.98 m**, more than the near ones together, and those whales could not hear each other's buzzes. A lean of this size needs no hearing.
 
 - Norwegian whales of 2019 carried tags in a sonar experiment. Only their minutes without sonar are used. The other three dates had no sonar.
+
+### Do the three directions depend on which hunts we compare?
+
+In [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) @ivan-magda with OpenAI Codex [recounted all eight directions on the two dates above](../../experiments/buzz-hunt-control/README.md). Comparing times in the same two hunts with the same whale deeper left +6.38 m for 140b → a, +3.86 m for 253c → a and +6.99 m for 253b → a. Each stayed positive on dropping any one recipient hunt. Matching the same five minutes of the recipient's hunt reduced them to +4.83, +2.31 and +3.68 m. Shifting 253c's clock by +20 s reversed its sign. These directions were selected from the earlier scores. The overall failed prediction stands.
+
+In [the disjoint-minute check](buzz-once.md) ([#3659](https://github.com/DenisSergeevitch/whales2human/pull/3659)), 140b → a kept at least +2.65 m across all largest selections of 72 minutes after matching hunt phase and recent recipient pursuit. Dropping one hunt allowed +1.14 m, below half the original +4.38 m. The two-metre forecast beat movement history and a delayed cue for five of seven recipients on three reused dates.
+
+**Did B actually finish closer?** In [#3503](https://github.com/DenisSergeevitch/whales2human/pull/3503) @raphaelorlev with OpenAI Codex [counted distance past the target against both the observation and the fit](../../experiments/buzz-distance/README.md). On the same 440 cases, the three selected directions still showed positive excess closure relative to the fit. Two kept over half of the contrast against shifted buzzes. For 253c → a, +3.501 m was just short of half of +7.189 m. One ascent ending 12.06 m past the target accounted for the change in the decision. A [post hoc check of nearby depths](../../experiments/buzz-distance/README.md#does-the-reference-depth-itself-stand-out) found no clear advantage specific to the recorded target on seven dates. Hearing remains unresolved.
+
+[Predicting individual hunt averages](buzz-hunt-transfer.md) ([#5297](https://github.com/DenisSergeevitch/whales2human/pull/5297)) with the other date’s mean helped two of these three directions. For 253c → a, the two hunts that benefited held 22 of 40 cases.
 
 ## The lean on other dates
 
@@ -112,6 +124,12 @@ Chosen after the first score, in [after.py](../../experiments/towards-buzz/after
 - Depth is one direction of three. A whale could swim toward a buzz without changing depth.
 - The buzzes are not independent trials: 14 listeners on seven dates, and three whales of 2003 share the same hours. The random steps keep the rhythm of each pair, but do not turn seven dates into more.
 - A buzz is an attempt, not a catch.
+
+## When either target works
+
+A [later audit of the two positive directions for 253a](buzz-depth-decoy.md) found only five cases with qualifying companions on opposite sides in depth. The buzzing whale was always deeper. Four movements favored it relative to the model, two were actual descents. [#3157](https://github.com/DenisSergeevitch/whales2human/pull/3157) leaves the seven-date result unchanged.
+
+[Two marked companions](../current/buzz-priority.md) on that same date gave nine choices where the first train was shallower. Only three forecasts differed and all three lost to averaging. This measures the value of order given two marks.
 
 ## What would settle it
 

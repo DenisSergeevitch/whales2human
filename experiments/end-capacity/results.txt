@@ -1,0 +1,85 @@
+Two readers agree fresh 302 comparisons 1653
+Two readers agree rest 297 comparisons 1357
+Roster e959f52b593563e549fa7ab1237ea26aa5fe482d067be80f3a985e7a8231366c
+Excluded 3 invalid gaps, no other screen losses, 45 without partner
+551 events on 19 tags, 14593 pairs including 933 same REC and Bout
+Synthetic classes 100, subsets 8308 feasible 4716 disagreements 0
+Full retention
+Calls covering all admissible sets 644 817 1074 1434
+Dual sw061b/5 96 calls
+Dual sw078a/5 21 calls
+Dual sw085a/5 39 calls
+Endpoint exchange sw090a 5 22 calls
+Endpoint exchange sw090b 5 45 calls
+Calls individually excluded 257
+Class exclusions after removal [('common', 11), ('dual', 3), ('exchange', 2), ('nested', 5), ('size', 5)]
+Disjoint 162 998 1074 minimum 0.00595553589
+Disjoint 817 1030 1059 minimum 0.000154993521
+Disjoint 644 838 845 minimum 0.0183359129
+Disjoint 1320 1334 1430 1434 minimum 0.000110545395
+Date, lower, upper
+14_106 0 0
+14_114 0 0
+14_119 0 0
+15_061 3 3
+15_078 1 1
+15_085 0 0
+15_090 0 0
+15_091 0 0
+15_097 0 0
+15_100 0 0
+16_103 0 0
+16_115 0 0
+16_133 0 0
+16_134 0 0
+All 4 4
+Without 2 March 2015 1 1
+Packing dates and groups 2 2
+Cover dates and groups 2 2
+Half retention
+Calls covering all admissible sets 644
+Dual sw061b/5 98 calls
+Dual sw078a/5 22 calls
+Dual sw085a/5 39 calls
+Endpoint exchange sw090a 5 22 calls
+Endpoint exchange sw090b 5 45 calls
+Calls individually excluded 257
+Class exclusions after removal [('common', 11), ('dual', 3), ('exchange', 2), ('nested', 5), ('size', 5)]
+Disjoint 444 644 minimum 0.000911100298
+Date, lower, upper
+14_106 0 0
+14_114 0 0
+14_119 0 0
+15_061 1 1
+15_078 0 0
+15_085 0 0
+15_090 0 0
+15_091 0 0
+15_097 0 0
+15_100 0 0
+16_103 0 0
+16_115 0 0
+16_133 0 0
+16_134 0 0
+All 1 1
+Without 2 March 2015 0 0
+Packing dates and groups 1 1
+Cover dates and groups 1 1
+Half-retention triple 644 838 845 minimum 0.003058032
+Shared pulse at .70 s excludes the pair 162 1059
+sw078a/5 needs 1334 1430 1434 and at least one more call
+Alternative packing
+Disjoint 762 840 1074 minimum 0.00571724643
+Disjoint 817 1059 736 minimum 0.00014315494
+Disjoint 444 644 minimum 0.00182230605
+Disjoint 1320 1334 1430 1434 minimum 0.000110545395
+Alternative packing
+Disjoint 762 840 1074 minimum 0.00571724643
+Disjoint 162 197 710 817 1030 1122 minimum 0.000108149121
+Disjoint 444 644 minimum 0.00182230605
+Disjoint 1320 1334 1430 1434 minimum 0.000110545395
+Conditional exclusion 1334 1430 1434 among 15 calls
+Maximum 4 after each of 544 deletions
+Maximum 3 after deleting any one of 644 817 1074 1320 1334 1430 1434
+Maximum 1 after each of 550 deletions
+Maximum 0 after deleting any one of 644

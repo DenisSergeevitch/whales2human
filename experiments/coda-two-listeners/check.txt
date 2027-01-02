@@ -1,0 +1,32 @@
+
+Part 1, equal balance: 64 pairs {'TWEAK': 1, 'FORK': 36, 'TBB': 4, 'LAIUS': 6, 'PINCHY': 8, 'SAM': 2, 'ATWOOD': 7}
+  1 dB: broad 66.7% detail 94.0% difference 27.3 (without one whale 26.3 to 30.4)
+  2 dB: broad 62.3% detail 89.8% difference 27.6 (without one whale 26.2 to 31.6)
+  4 dB: broad 57.6% detail 82.2% difference 24.5 (without one whale 22.7 to 28.5)
+
+Part 2.1, equal balance within 5 m: 31 pairs {'TWEAK': 1, 'FORK': 17, 'TBB': 2, 'LAIUS': 1, 'PINCHY': 7, 'ATWOOD': 3}
+  1 dB: broad 69.7% detail 94.0% difference 24.3 (without one whale 22.0 to 27.4)
+  2 dB: broad 63.7% detail 88.0% difference 24.4 (without one whale 21.5 to 28.6)
+  4 dB: broad 57.9% detail 79.4% difference 21.5 (without one whale 18.9 to 25.6)
+
+Part 2.2, within 5 m
+  ATWOOD: a-i 5.24 dB (44), same 1.02 dB (1322), excess 4.23
+  FORK: a-i 5.49 dB (429), same 1.26 dB (1088), excess 4.23
+  PINCHY: a-i 5.02 dB (406), same 1.06 dB (445), excess 3.96
+  TBB: a-i 8.10 dB (45), same 1.32 dB (99), excess 6.78
+  mean excess 4.80 dB, without one whale 4.14 to 5.08
+
+Part 2.2, beyond 20 m
+  ATWOOD: a-i 10.66 dB (813), same 2.41 dB (1640), excess 8.25
+  TBB: a-i 5.91 dB (67), same 1.93 dB (64), excess 3.98
+  SAM: a-i 5.07 dB (6), same 1.94 dB (177), excess 3.13
+  LAIUS: a-i 1.66 dB (65), same 1.60 dB (31), excess 0.06
+  mean excess 3.86 dB, without one whale 2.39 to 5.12
+
+a: clicks A35 O19 U15 E156 I41 of 266; codas A6 O4 U3 E30 I5 of 48
+i: clicks A0 O0 U2 E16 I209 of 227; codas A0 O0 U1 E2 I40 of 43
+letters that mean i on odd clips: ['I']; even clips: i 95.0%, a 84.6%, balanced 89.8%
+i codas, overloaded A0 O0 U2 E5 I55 of 62
+i codas, clean A0 O0 U0 E11 I154 of 165
+a codas, overloaded 0 of 266
+letters kept from published spectra, even clips: 176 of 248 = 71.0%

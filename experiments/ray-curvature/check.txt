@@ -1,0 +1,9 @@
+400 small hypergraphs, equality and order tests, 200 noisy curves passed
+verified both units and both models: 156 5 2 0.5 3 466
+verified both units and both models: 156 5 2 1.0 0 0
+verified both units and both models: 156 10 10 0.5 3 189
+verified both units and both models: 156 10 10 1.0 0 0
+verified both units and both models: 226 5 2 0.5 19 2868
+verified both units and both models: 226 5 2 1.0 5 530
+verified both units and both models: 226 10 10 0.5 10 1494
+verified both units and both models: 226 10 10 1.0 2 36

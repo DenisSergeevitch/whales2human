@@ -1,0 +1,26 @@
+bout at 2092
+ordered total selections 0
+   series, choices, min D, best G-D, feasible choices
+free total selections 0
+   series, choices, min D, best G-D, feasible choices
+   feasible middle/high pairs, positions (1-based in retained lists), gaps on a, G and count []
+bout at 2173
+ordered total selections 192
+   series, choices, min D, best G-D, feasible choices
+   (2175, 2184, 2185) 40 378 -364 0
+   (2175, 2184, 2199) 16 19 -6 0
+   (2175, 2184, 2201) 132 19 -6 0
+   (2175, 2184, 2205) 4 19 -6 0
+free total selections 6729
+   series, choices, min D, best G-D, feasible choices
+   (2171, 2170, 2199) 4 13 0 0
+   (2175, 2170, 2199) 147 17 -4 0
+   (2175, 2184, 2185) 1440 378 -363 0
+   (2175, 2184, 2199) 576 19 -5 0
+   (2175, 2184, 2201) 4416 19 -5 0
+   (2175, 2184, 2205) 96 19 -6 0
+   (2196, 2170, 2199) 2 4 9 2
+   (2200, 2170, 2199) 6 4 9 6
+   (2202, 2170, 2199) 18 2 11 18
+   (2206, 2170, 2199) 24 2 11 24
+   feasible middle/high pairs, positions (1-based in retained lists), gaps on a, G and count [((2170, 2199, ((9, 5), (10, 3), (11, 4)), (13, 13, 13), 13), 50)]

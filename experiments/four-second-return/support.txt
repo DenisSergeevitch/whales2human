@@ -1,0 +1,37 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+day kept n X Z completeZ prior prior_X prior_Z prior_overlap
+01-04-2015 False 2 1 0 2 2 1 0 2
+01-04-2015 True 8 3 1 8 8 3 1 4
+02-03-2015 False 12 2 1 12 11 2 1 2
+02-03-2015 True 123 29 6 115 110 28 5 30
+07-04-2015 True 9 2 0 8 7 2 0 3
+10-04-2015 False 3 0 0 3 3 0 0 0
+10-04-2015 True 26 3 2 24 21 3 2 3
+12-04-2016 False 5 0 1 4 3 0 1 0
+12-04-2016 True 19 4 0 18 16 4 0 4
+12-05-2016 False 2 0 0 1 1 0 0 0
+12-05-2016 True 15 4 0 13 11 3 0 3
+13-05-2016 False 1 False False True 1 0 0 1
+13-05-2016 True 2 0 0 1 1 0 0 0
+16-04-2014 False 6 0 0 5 5 0 0 0
+16-04-2014 True 43 3 0 37 30 3 0 5
+19-03-2015 False 7 0 0 7 6 0 0 0
+19-03-2015 True 28 6 3 25 23 6 3 5
+24-04-2014 False 5 0 0 3 2 0 0 0
+24-04-2014 True 7 0 1 7 5 0 1 0
+24-04-2016 True 6 1 0 6 5 1 0 0
+26-03-2015 False 9 1 0 9 9 1 0 0
+26-03-2015 True 60 10 0 58 53 10 0 11
+31-03-2015 False 3 0 0 2 2 0 0 0
+31-03-2015 True 21 3 0 21 21 3 0 4
+all False 55 4 2 49 45 4 2 5
+all True 367 68 13 341 311 66 12 72
+[load] 27 worksheets, 758 rows
+day kept n X Z completeZ prior prior_X prior_Z prior_overlap through_t through_next through_next_X
+20-05-2018 False 4 0 0 4 4 0 0 1 4 2 0
+20-05-2018 True 58 6 3 53 49 6 3 9 58 58 6
+23-05-2018 False 12 2 0 12 10 2 0 1 10 8 2
+23-05-2018 True 52 8 1 49 42 7 1 6 52 52 8
+all False 16 2 0 16 14 2 0 2 14 10 2
+all True 110 14 4 102 91 13 4 15 110 110 14

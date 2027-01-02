@@ -1,0 +1,50 @@
+Synthetic multisets verified 11469
+Artificial bridge cases checked on a finer grid 209
+Slots, witnesses, minimum new, minimum extra, maximum extra
+main 349 6 1 0 0 largest bracket losses 12 1 1 0 0
+  delete one of 14 encounters 119-349 2-6 0-1 0-0 0-0
+  delete one of 12 runs 119-349 2-6 0-1 0-0 0-0
+  drop one witness, minimum L1 0
+  new starts to permit 3 extras, tested and unrestricted 3 3
+  counts A_after=94 A_before=136 A_no_anchor=272 A_no_partner=1962 B_after=35 B_before=43 B_no_anchor=419 B_rows=1023 L0=1 N=6 across=32 across_A=31 across_B=152 across_kept=29 anchors=362 blocks=221 boundary=1 brackets=358 changes=1278 days=14 empty_B=312 inside=324 inside_A=25 inside_B=12 inside_kept=25 internal=2667 invalid=5 invalid_anchor=12 inversions=2 kept=2888 late_anchor=69 linked_day=5 links=451 other_view=8 outside_panel=2 part_or_degree=4 positive=6 raw=2896 recording=2 recording_A=14 recording_kept=14 single_view=6 slots=3109 tested=349 tested_blocks=36 tested_dates=4 witness_dates=2
+wide 349 6 1 0 0 largest bracket losses 12 1 1 0 0
+  delete one of 14 encounters 119-349 2-6 0-1 0-0 0-0
+  delete one of 12 runs 119-349 2-6 0-1 0-0 0-0
+  counts boundary=1 invalid=5 positive=6 witness_dates=2
+order 349 7 1 0 0 largest bracket losses 12 1 1 0 0
+  delete one of 14 encounters 119-349 2-7 0-1 0-0 0-0
+  delete one of 12 runs 119-349 2-7 0-1 0-0 0-0
+  counts invalid=5 positive=7 witness_dates=2
+isolated 349 5 1 0 0 largest bracket losses 12 1 1 0 0
+  delete one of 14 encounters 119-349 2-5 0-1 0-0 0-0
+  delete one of 12 runs 119-349 2-5 0-1 0-0 0-0
+  counts boundary=1 overlap=1 invalid=5 positive=5 witness_dates=2
+S01 349 3 1 0 0 largest bracket losses 12 1 1 0 0
+  delete one of 14 encounters 119-349 1-3 0-1 0-0 0-0
+  delete one of 12 runs 119-349 1-3 0-1 0-0 0-0
+  counts boundary=1 overlap=1 no_support=2 invalid=5 positive=3 witness_dates=2
+plus30 349 0 0 0 0 largest bracket losses 12 0 0 0 0
+  delete one of 14 encounters 119-349 0-0 0-0 0-0 0-0
+  delete one of 12 runs 119-349 0-0 0-0 0-0 0-0
+  counts boundary=1 overlap=1 no_support=5 invalid=5
+minus30 349 0 0 0 0 largest bracket losses 12 0 0 0 0
+  delete one of 14 encounters 119-349 0-0 0-0 0-0 0-0
+  delete one of 12 runs 119-349 0-0 0-0 0-0 0-0
+  counts boundary=1 overlap=1 no_support=5 invalid=5
+reverse 330 6 2 0 2 largest bracket losses 3 2 1 0 1
+  delete one of 8 encounters 98-330 3-6 1-2 0-0 1-2
+  delete one of 7 runs 98-330 3-6 1-2 0-0 1-2
+  drop one witness, minimum L1 0
+  new starts to permit 3 extras, tested and unrestricted 1 1
+  counts A_after=35 A_before=29 A_no_anchor=576 B_after=56 B_before=132 B_no_anchor=324 B_rows=934 L0=2 N=6 U1=2 across=33 across_A=17 across_B=54 across_kept=17 anchors=352 blocks=79 boundary=5 brackets=349 changes=250 days=8 empty_B=303 inside=316 inside_A=14 inside_B=16 inside_kept=14 internal=781 invalid=5 invalid_anchor=14 inversions=2 kept=860 late_anchor=69 linked_day=5 links=451 other_view=8 outside_panel=10 part_or_degree=4 positive=4 raw=1023 slots=939 tested=330 tested_blocks=34 tested_dates=3 witness_dates=3
+main N=150 all_B=152 all_across=32 all_cuts=207 all_movable=71 brackets=32 covered_dates=4 cuts=32 dates_movable=2 dates_with_marks=3 direct=1 forced=1 impossible=3 inside=1 invalid=2 max=1 min=1 movable=4 near=1 no_contact=3 optional=0 records=152
+ delete one group N 17 150
+ delete one group movable 1 4
+ delete one group inside 0 1
+ delete one group near 0 1
+ delete one group min 0 1
+ delete one group max 0 1
+ delete one group forced 0 1
+ delete one group optional 0 0
+one_file N=2 all_B=152 all_across=32 all_cuts=207 all_movable=71 brackets=3 covered_dates=1 cuts=3 dates_movable=1 dates_with_marks=1 deleted=29 deleted_B=150 forced=0 impossible=2 inside=0 max=0 min=0 movable=2 near=0 no_contact=2 optional=0 records=2
+S01 N=80 all_B=152 all_across=32 all_cuts=207 all_movable=71 brackets=32 covered_dates=4 cuts=32 dates_movable=2 dates_with_marks=3 direct=1 forced=1 impossible=3 inside=1 invalid=2 max=1 min=1 movable=4 near=1 no_contact=3 optional=0 overlap=70 records=152

@@ -1,0 +1,14 @@
+gap=50 ms, half sample
+speed 5.18187030882519214 5.18187030882519215
+max plane sphere (samples), max 384 mark residual in ms, 705 exact 0.2546349290 0.2555650351 1.8990850561 2
+range envelope m 537.0754397549 1436.2004397550 height m 116.4432538999 214.5110687028
+quarter sample, impossible through 5.1818705 m/s allowance <= 0.0064472810 required >= 0.0108049514 m^2
+quarter sample, speeds at most 5.181870319969 5.181875894698
+max plane sphere (samples), max mark residual in ms 0.24973573985258 0.24973558504796 1.99999990000183
+gap=15 ms, half sample
+speed 3.88177235131458175 3.88177235131458176
+max plane sphere (samples), max 384 mark residual in ms, 705 exact 0.2545507914 0.2556749904 1.8485149971 2
+range envelope m 412.3404298308 1258.9654298309 height m 98.7353985780 181.5841211825
+quarter sample, impossible through 3.8817726 m/s allowance <= 0.0062825308 required >= 0.0130222880 m^2
+quarter sample, speeds at most 3.881772362459 3.881777432373
+max plane sphere (samples), max mark residual in ms 0.24984144360028 0.24981450653642 1.99999990000390

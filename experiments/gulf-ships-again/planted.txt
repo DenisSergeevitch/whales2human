@@ -1,0 +1,3 @@
+0.5 degrees a minute put in, 3 times: 0.94 of it comes back, 99% of the stretches kept
+1.0 degrees a minute put in, 3 times: 0.98 of it comes back, 97% of the stretches kept
+1.5 degrees a minute put in, 3 times: 0.98 of it comes back, 95% of the stretches kept

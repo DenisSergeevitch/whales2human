@@ -1,0 +1,14 @@
+synthetic fixed, shifted, shift allowed 0.0000000 0.0668846 0.0666836 0.0078333 0.0000000 0.0078333
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+pairs clip=2 eligible=25 overlap=1 retained=22 blocks 5
+outside role started first 19
+isolated clip=3 eligible=101 retained=98 blocks 5
+eligible references 59 89 reference blocks 4 4
+grid points 561 between-grid bound 0.005235012
+calibrated 22
+best grid decisions listed reversed both neither edge 13 2 1 6 0
+assignments admitted excluded unresolved 17 25 2
+unique listed/reversed lower 12 1 upper 13 2
+both admitted 1 both excluded 6
+unique even under every correction, lower 9 0 upper 10 0
+unique for some separately chosen corrections, lower 14 2 upper 15 3

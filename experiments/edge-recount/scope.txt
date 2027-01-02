@@ -1,0 +1,32 @@
+S02 {'raw': 24237, 'tiny': 80, 'coarse': 2276, 'date': 37, 'gaps': 136, 'screened': 21708, 'replay': 24101}
+S782M {'raw': 5291, 'invalid-replay-label': 3148, 'other-than-clean': 412, 'copy': 30, 'gaps': 1, 'screened': 4848, 'replay': 4878}
+S01 {'raw': 8719, 'tiny': 29, 'missing-marks-day': 1196, 'gaps': 20, 'copy': 440, 'screened': 7034, 'replay': 8699}
+Mediterranean clean dates, invalid labels, distinct replay keys 110 62 110
+S19A {'raw': 3933, 'eligible': 1421, 'fallback': 53, 'copies': 109, 'replay': 1312}
+archive S02
+gaps 4 days 141 rows 4741 first-last, excess over uniform, time, rank -0.24051522 +0.15194257 +0.00471464 +0.06052433
+gaps 5 days 114 rows 1068 first-last, excess over uniform, time, rank -0.22176391 +0.28752265 +0.01627050 +0.17210187
+gaps 6 days 95 rows 973 first-last, excess over uniform, time, rank -0.28240182 +0.28140366 +0.04216998 +0.16348427
+gaps 7 days 83 rows 1245 first-last, excess over uniform, time, rank -0.28158543 +0.34414467 +0.08730301 +0.22123659
+gaps 8 days 65 rows 372 first-last, excess over uniform, time, rank -0.39448040 +0.40811890 +0.14136529 +0.28604999
+gaps 9 days 55 rows 183 first-last, excess over uniform, time, rank -0.33556605 +0.34102060 +0.05151028 +0.21898841
+cutoffs 934 rows 7434 8582 days 144 163 first-last and edge excess -0.26509761 -0.19617369 +0.23779916 +0.27583603
+cutoffs 410 rows 4255 4741 days 125 141 first-last and edge excess -0.26081980 -0.16699365 +0.11888204 +0.17164417
+archive S782M
+gaps 4 days 42 rows 142 first-last, excess over uniform, time, rank -0.54413008 +0.38517316 -0.00297619 +0.29566842
+gaps 5 days 23 rows 55 first-last, excess over uniform, time, rank -0.56890646 +0.56086957 +0.00000000 +0.48987044
+gaps 6 days 13 rows 21 first-last, excess over uniform, time, rank -0.30769231 +0.62820513 +0.00000000 +0.61262387
+gaps 7 days 6 rows 7 first-last, excess over uniform, time, rank -0.83333333 +0.71428571 +0.00000000 +0.71366473
+gaps 8 days 3 rows 3 first-last, excess over uniform, time, rank -0.33333333 +0.75000000 +0.00000000 +0.77367851
+gaps 9 days 2 rows 2 first-last, excess over uniform, time, rank -0.50000000 +0.27777778 -0.31770833 +0.17926944
+cutoffs 115 rows 116 230 days 34 46 first-last and edge excess -0.49546060 -0.26550926 +0.37150560 +0.43527512
+cutoffs 65 rows 78 142 days 30 42 first-last and edge excess -0.54413008 -0.30492063 +0.34380952 +0.39759760
+archive S01
+gaps 4 days 79 rows 1685 first-last, excess over uniform, time, rank +0.19699435 +0.11155232 -0.00099065 -0.07631101
+gaps 5 days 34 rows 112 first-last, excess over uniform, time, rank -0.09145895 +0.38620373 +0.04684813 +0.32552295
+gaps 6 days 19 rows 56 first-last, excess over uniform, time, rank +0.19674185 +0.26879699 +0.05437600 +0.26006349
+gaps 7 days 9 rows 28 first-last, excess over uniform, time, rank -0.14947090 +0.42989418 +0.21882716 +0.41030800
+gaps 8 days 10 rows 29 first-last, excess over uniform, time, rank -0.03333333 +0.70000000 +0.36155244 +0.70482548
+gaps 9 days 6 rows 19 first-last, excess over uniform, time, rank +0.24722222 +0.70277778 +0.50222085 +0.70670195
+cutoffs 536 rows 1248 1929 days 59 80 first-last and edge excess -0.00297008 +0.17098623 +0.10133049 +0.17558060
+cutoffs 482 rows 1068 1685 days 59 79 first-last and edge excess +0.00215767 +0.20259100 +0.08498095 +0.15486870

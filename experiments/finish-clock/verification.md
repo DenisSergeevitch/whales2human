@@ -1,0 +1,16 @@
+### What the second implementation checked
+
+The independent replay converts published decimals exactly to integer units of $10^{-16}$ s. Its first implementation and the primary scorer independently used the first observable grid tick of each event. After comparing the two approaches, we replaced that part of the checker with a forward scan of original timestamps. At each query the scan incorporates every start through the cutoff and removes starts at or before the history windows’ left boundaries from the counts. A stream clears the guard only when every call begun so far has ended at least 0.1 s earlier. This catches an older overlap ending after the latest call. The next onset enters only the target label. Moving the target’s query shifts its guard, ages, counts, kind and outcome, with the partner’s time and external coverage limits held fixed. Both reconstructions agreed.
+
+* [Feature and score check](check.py). The 118,585 real keys, labels and input rows agree. Direct lookups in the exported coefficients reproduce 474,340 held-out logits to maximum absolute difference $2.67\times10^{-15}$ or less. A binary log score in nats changes at most one-for-one with its logit. Hence the error of any difference in bits per 1,000 is below $7.7\times10^{-12}$. The counts, hits and gains agree in all 820 comparisons including zero, with maximum gain discrepancy below $7\times10^{-15}$.
+* [Displaced keys](digest.py). SHA-256 summaries of all ordered rows agree across the two implementations for 2,460 stream and shift combinations, covering 4,980,069 rows including the real alignment. These are repeated views of one collection.
+* [Timing and split checks](test-check.py). The direct history scan gave the same eligibility at 1,061 sampled cutoffs spanning all 60 target streams. The 540 eligible checks retained every feature after removing future calls, with the external coverage window fixed. Every target query and return had at most one credit in its stream for a given shift. Tests include coincident starts, an older call ending later, multiple hits and exact age, coverage and history endpoints. A displaced replay has a separate local time for the target. A positive shift is **not** available as a real-time cue.
+
+The 20 folds have disjoint pair numbers and disjoint setting classes between training and testing. All 80 model column sets match their specified training splits, including the complete sets of categorical levels. The exported coefficients were reused for independent scoring. A [post hoc objective check](numeric-plan.md) gave a largest numerical upper bound on training suboptimality of $4.35\times10^{-6}$ nats across fits, with maximum intercept-constraint residual $1.18\times10^{-13}$ or less. This checks consistency with the intended training data, without certifying the history of the optimizer. Post hoc comparisons found no exact repeated start and end record between train and test in a fold, and no exact within-animal three-call timing copy after translation. The table cannot verify unique animal identity beyond the labels, independent recording sessions or the boundaries of the concatenated files.
+
+~~~sh
+E=experiments/finish-clock
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I "$E/check.py" "$P/private"
+python3 -I "$E/digest.py" "$P/private"
+python3 -I "$E/test-check.py"
+~~~

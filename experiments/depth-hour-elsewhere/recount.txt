@@ -1,0 +1,2 @@
+plain  +0.205, 84 whales, 160 pairs, 16 station-days
+place  +0.144, 65 whales, 130 pairs, 14 station-days

@@ -1,0 +1,5 @@
+VAC2019-510: 36 whales in common, 34 with a range here. Ours over theirs 0.89 in the middle, 0.68 to 1.21 for four fifths, rank correlation +0.53
+WIL2019-532: 10 whales in common, 5 with a range here. Ours over theirs 1.17 in the middle, 0.81 to 1.42 for four fifths, rank correlation -0.40
+CHB2019-706: 10 whales in common, 2 with a range here. Ours over theirs 1.41 in the middle, 1.38 to 1.44 for four fifths, rank correlation +nan
+BLE2019-705: 1372 whales in common, 448 with a range here. Ours over theirs 1.63 in the middle, 0.88 to 2.51 for four fifths, rank correlation +0.10
+2022: 1 whales in common, 0 with a range here

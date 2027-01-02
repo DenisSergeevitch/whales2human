@@ -1,0 +1,289 @@
+page,cue,recordings,owner,unheard_word
+theories/current/adeon-company-speed.md,hunting clicks,other,kviz781,no
+theories/current/adult-coda-approach.md,coda,other,grisha-pochuev,yes
+theories/current/before-answer.md,coda,Dominica 2014-2016,ormeilu,yes
+theories/current/buzz-ends.md,buzz,Norway,teaowl,yes
+theories/current/buzz-five.md,buzz,Norway,teaowl,no
+theories/current/buzz-gap.md,buzz,Norway,9yocat-rgb,no
+theories/current/buzz-placement.md,buzz,Norway,seiokami,yes
+theories/current/buzz-start-or-carry.md,buzz,Norway,seiokami,yes
+theories/current/buzz-within.md,buzz,Norway,waland2,yes
+theories/current/companion-stop.md,"start, stop or silence",Dominica 2014-2016,gulldan,yes
+theories/current/deep-rise.md,coda,Dominica 2014-2016,takexito,yes
+theories/current/dive-depth.md,coda,Dominica 2014-2016,takexito,yes
+theories/current/dive-phase.md,"start, stop or silence",Norway,ildarshidullin-png,yes
+theories/current/first-click-cue.md,"start, stop or silence",both,danikanik,yes
+theories/current/halving.md,buzz,Norway,teaowl,yes
+theories/current/heard-call.md,coda,Dominica 2014-2016,lazarevtill,yes
+theories/current/layer-stay.md,buzz,Norway,storozhukkk,yes
+theories/current/left-before-click.md,coda,Dominica 2014-2016,tutaf,yes
+theories/current/level-switch.md,hunting clicks,other,loglapa,yes
+theories/current/listener-map.md,coda,Dominica 2014-2016,yesetsissenov,yes
+theories/current/newcomer.md,"start, stop or silence",other,andreybobrov,yes
+theories/current/next-move.md,coda,Dominica 2014-2016,yesetsissenov,yes
+theories/current/paired-descent.md,coda,Dominica 2014-2016,seiokami,yes
+theories/current/paired-turn-cue.md,coda,Dominica 2014-2016,ildarshidullin-png,no
+theories/current/partner-fluke.md,coda,Dominica 2014-2016,teaowl,yes
+theories/current/pause-or-rise.md,"start, stop or silence",both,shalimov04,yes
+theories/current/recipient-sex.md,coda,Dominica 2014-2016,waland2,yes
+theories/current/restart-dose.md,"start, stop or silence",Dominica 2014-2016,ormeilu,yes
+theories/current/s09-buzz-approach.md,buzz,other,meowfield,yes
+theories/current/scan-neighbour.md,hunting clicks,Dominica 2014-2016,shalimov04,yes
+theories/current/shared-search.md,hunting clicks,Dominica 2014-2016,waland2,yes
+theories/current/signed-bearing-overlap.md,coda,Dominica 2014-2016,svetamorag,yes
+theories/current/signed-buzz-pace.md,buzz,Norway,seiokami,yes
+theories/current/silence-course.md,"start, stop or silence",Dominica 2014-2016,siriusfreak,yes
+theories/current/silence-or-schedule.md,"start, stop or silence",both,danikanik,yes
+theories/current/stillness.md,coda,Dominica 2014-2016,lazarevtill,yes
+theories/current/stretch.md,coda,Dominica 2014-2016,waland2,yes
+theories/current/stroke-pause.md,coda,Dominica 2014-2016,takexito,yes
+theories/current/surface-chorus.md,coda,Dominica 2014-2016,ashtukaturov,yes
+theories/current/turn-path.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/current/unseen-turns.md,hunting clicks,other,sergekzhr,yes
+theories/current/woken.md,coda,Dominica 2014-2016,boris-timofeenko,yes
+theories/failed/acceleration.md,coda,Dominica 2014-2016,denissamilton,yes
+theories/failed/activity-switch.md,buzz,Norway,artkruglov,yes
+theories/failed/adeon-3d-listener.md,hunting clicks,other,rskvazh,yes
+theories/failed/adeon-company-straightness.md,hunting clicks,other,kviz781,no
+theories/failed/age-distance.md,coda,other,waland2,yes
+theories/failed/alignment.md,coda,Dominica 2014-2016,karimovdev,yes
+theories/failed/april-training.md,coda,Dominica 2014-2016,teaowl,yes
+theories/failed/ascent-start.md,"start, stop or silence",Norway,oyshoboy,yes
+theories/failed/axis-order.md,coda,Dominica 2014-2016,weals-theater,no
+theories/failed/azores-angles.md,coda,other,vezmenov,yes
+theories/failed/azores-strokes.md,buzz,other,gusevv1987,yes
+theories/failed/backtrack.md,buzz,Norway,sergeyrolich,no
+theories/failed/before-buzz.md,buzz,both,waland2,yes
+theories/failed/bend-minute.md,buzz,Norway,weals-theater,yes
+theories/failed/buzz-after-gap.md,buzz,Norway,karasunokami,yes
+theories/failed/buzz-agreement.md,buzz,Norway,maximlafe,yes
+theories/failed/buzz-arrival.md,buzz,Norway,9yocat-rgb,yes
+theories/failed/buzz-band-exit.md,buzz,Norway,alexandryz,yes
+theories/failed/buzz-bend.md,buzz,Norway,teaowl,no
+theories/failed/buzz-blocks.md,buzz,Dominica 2014-2016,lazarevtill,yes
+theories/failed/buzz-braking.md,buzz,Dominica 2014-2016,lazarevtill,yes
+theories/failed/buzz-choice.md,buzz,Dominica 2014-2016,lazarevtill,yes
+theories/failed/buzz-clustering.md,buzz,Norway,apodgaiko,yes
+theories/failed/buzz-combinations.md,buzz,Norway,waland2,yes
+theories/failed/buzz-concentration.md,buzz,Norway,ormeilu,yes
+theories/failed/buzz-copy.md,buzz,Norway,ildarshidullin-png,yes
+theories/failed/buzz-depth-pull.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-depth-target.md,buzz,Norway,waland2,yes
+theories/failed/buzz-depth.md,buzz,Norway,teaowl,yes
+theories/failed/buzz-direction.md,buzz,Norway,9yocat-rgb,yes
+theories/failed/buzz-effort-rank.md,buzz,Norway,ivanmihienko,yes
+theories/failed/buzz-feedback.md,buzz,Norway,zelibobi4,yes
+theories/failed/buzz-ffi.md,buzz,Norway,lazarevtill,yes
+theories/failed/buzz-grid.md,buzz,Dominica 2014-2016,lazarevtill,yes
+theories/failed/buzz-history.md,buzz,Norway,embriodead,yes
+theories/failed/buzz-interval.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-layer-depth.md,buzz,Norway,ildarshidullin-png,yes
+theories/failed/buzz-layer.md,buzz,Norway,gulldan,yes
+theories/failed/buzz-level.md,buzz,both,lazarevtill,yes
+theories/failed/buzz-locality.md,buzz,Norway,waland2,yes
+theories/failed/buzz-maneuver.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-mean.md,buzz,Norway,lazarevtill,yes
+theories/failed/buzz-opening.md,buzz,Norway,9yocat-rgb,yes
+theories/failed/buzz-order.md,buzz,Norway,ormeilu,yes
+theories/failed/buzz-origins.md,buzz,Dominica 2014-2016,lazarevtill,yes
+theories/failed/buzz-peaks.md,buzz,Norway,ildarshidullin-png,yes
+theories/failed/buzz-pulse.md,buzz,Norway,the-big-clack,yes
+theories/failed/buzz-rebound.md,buzz,Norway,alex-karo,yes
+theories/failed/buzz-recency.md,buzz,Norway,sergey-nechaev,yes
+theories/failed/buzz-recipient-gate.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-retrace.md,buzz,Norway,kesha1225,yes
+theories/failed/buzz-second.md,buzz,Norway,weals-theater,yes
+theories/failed/buzz-seconds.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-side.md,buzz,Norway,storozhukkk,yes
+theories/failed/buzz-slowdown.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-speed-change.md,buzz,Norway,denissamilton,no
+theories/failed/buzz-step.md,buzz,Norway,oyshoboy,no
+theories/failed/buzz-stroke-coincidence.md,buzz,Norway,levdikpavel,yes
+theories/failed/buzz-strokes.md,buzz,Norway,waland2,yes
+theories/failed/buzz-surprise.md,buzz,Norway,oyshoboy,no
+theories/failed/buzz-switch.md,buzz,Norway,weals-theater,yes
+theories/failed/buzz-time-direction.md,buzz,Norway,hey-dmitri,yes
+theories/failed/buzz-timing.md,buzz,Norway,artkruglov,yes
+theories/failed/buzz-travel-order.md,buzz,Norway,seiokami,yes
+theories/failed/buzz-turnback.md,buzz,Norway,tsodus,yes
+theories/failed/buzz-velocity.md,buzz,Norway,sergeyrolich,yes
+theories/failed/buzz-weights.md,buzz,Norway,seiokami,yes
+theories/failed/calf-sonar.md,hunting clicks,Dominica 2014-2016,waland2,no
+theories/failed/calling-listener.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/calling-together.md,coda,Dominica 2014-2016,whiterabbit74,yes
+theories/failed/clan-depth.md,coda,Dominica 2014-2016,waland2,no
+theories/failed/clan-pause.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/click-brake.md,hunting clicks,Dominica 2014-2016,sergeyrolich,yes
+theories/failed/closing-range.md,other,other,vezmenov,yes
+theories/failed/coda-1110.md,buzz,Norway,weals-theater,yes
+theories/failed/coda-1134.md,"start, stop or silence",Dominica 2014-2016,weals-theater,yes
+theories/failed/coda-1146.md,"start, stop or silence",Dominica 2014-2016,weals-theater,yes
+theories/failed/coda-1147.md,"start, stop or silence",both,weals-theater,yes
+theories/failed/coda-1189.md,hunting clicks,Dominica 2014-2016,weals-theater,yes
+theories/failed/coda-1191.md,hunting clicks,Dominica 2014-2016,weals-theater,yes
+theories/failed/coda-1202.md,"start, stop or silence",both,weals-theater,yes
+theories/failed/coda-1219.md,hunting clicks,Dominica 2014-2016,weals-theater,yes
+theories/failed/coda-1235.md,"start, stop or silence",Dominica 2014-2016,weals-theater,yes
+theories/failed/coda-hush.md,coda,other,kateryna-che,yes
+theories/failed/companion-depth.md,hunting clicks,Dominica 2014-2016,katymyk,yes
+theories/failed/company-below.md,"start, stop or silence",Dominica 2014-2016,kateryna-che,yes
+theories/failed/cumulative-turn.md,coda,Dominica 2014-2016,denissergeevitch,yes
+theories/failed/deep-cadence.md,coda,Dominica 2014-2016,takexito,yes
+theories/failed/delayed-buzz.md,buzz,Norway,vezmenov,no
+theories/failed/delayed-motion.md,coda,Dominica 2014-2016,9yocat-rgb,yes
+theories/failed/depth-direction.md,hunting clicks,both,alex-karo,yes
+theories/failed/depth-order.md,coda,Dominica 2014-2016,venglov,yes
+theories/failed/depth-retrace.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/depth-side.md,buzz,other,weals-theater,no
+theories/failed/depth-spread.md,buzz,Norway,teaowl,yes
+theories/failed/depth-surprise.md,hunting clicks,Dominica 2014-2016,teaowl,yes
+theories/failed/depth-trail.md,coda,Dominica 2014-2016,sergeyrolich,yes
+theories/failed/depthband.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/depthcurve.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/depthflow.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/depthreach.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/depthsign.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/descent-command.md,coda,Dominica 2014-2016,karimovdev,yes
+theories/failed/dialect-turn.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/dive-layer.md,buzz,Norway,9yocat-rgb,yes
+theories/failed/donor-switch.md,buzz,Norway,teaowl,no
+theories/failed/double-buzz.md,buzz,Norway,alitsvin,no
+theories/failed/duration.md,buzz,Norway,teaowl,yes
+theories/failed/early-count.md,hunting clicks,Norway,weals-theater,yes
+theories/failed/early-travel.md,coda,Dominica 2014-2016,sergeyrolich,no
+theories/failed/effort-shift.md,buzz,Norway,sergeyrolich,no
+theories/failed/effort-transfer.md,buzz,Norway,ivanmihienko,yes
+theories/failed/end-decoys.md,buzz,Norway,teaowl,yes
+theories/failed/far-edge.md,buzz,Norway,sergeyrolich,yes
+theories/failed/fast-listener.md,coda,Dominica 2014-2016,seiokami,yes
+theories/failed/fifth-rank.md,coda,Dominica 2014-2016,waland2,no
+theories/failed/final-buzz.md,buzz,Norway,oyshoboy,yes
+theories/failed/first-down.md,buzz,both,weals-theater,yes
+theories/failed/first-gap.md,hunting clicks,Norway,teaowl,yes
+theories/failed/forage-start.md,buzz,Norway,oyshoboy,no
+theories/failed/gap-activity.md,"start, stop or silence",Dominica 2014-2016,teaowl,yes
+theories/failed/gap-shrink.md,buzz,Norway,teaowl,no
+theories/failed/gulf-ascent.md,buzz,Norway,vezmenov,yes
+theories/failed/gulf-bend.md,hunting clicks,other,loglapa,yes
+theories/failed/gulf-click-clock.md,"start, stop or silence",other,vezmenov,no
+theories/failed/gulf-turn.md,"start, stop or silence",other,vezmenov,no
+theories/failed/head-start.md,"start, stop or silence",Dominica 2014-2016,siriusfreak,yes
+theories/failed/heard-coda-surfacing.md,coda,Dominica 2014-2016,aklto,yes
+theories/failed/hydroaxis.md,coda,Dominica 2014-2016,weals-theater,no
+theories/failed/hydrocue.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/incoming-rotation.md,coda,Dominica 2014-2016,ormeilu,yes
+theories/failed/intervening.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/late-dive-marks.md,buzz,Norway,weals-theater,yes
+theories/failed/later-motion.md,coda,Dominica 2014-2016,teaowl,no
+theories/failed/layer-landing.md,buzz,Norway,eruban,yes
+theories/failed/layer-pass.md,buzz,Norway,weals-theater,yes
+theories/failed/level-pitch.md,coda,Dominica 2014-2016,sergeyrolich,no
+theories/failed/local-motion.md,coda,Dominica 2014-2016,teaowl,yes
+theories/failed/long-return.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/lull-timing.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/matched-turn.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/measured-companion.md,buzz,other,teaowl,no
+theories/failed/mid-buzz.md,buzz,Norway,teaowl,yes
+theories/failed/motion-links.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/next-click.md,hunting clicks,both,lazarevtill,yes
+theories/failed/next-dives.md,buzz,Norway,loglapa,yes
+theories/failed/offbeat.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/one-sonar.md,"start, stop or silence",both,andreybobrov,yes
+theories/failed/overlap-turn.md,coda,Dominica 2014-2016,svetamorag,yes
+theories/failed/pace-adjustment.md,coda,Dominica 2014-2016,teaowl,yes
+theories/failed/pace-transfer.md,hunting clicks,both,teaowl,yes
+theories/failed/pair241-timing.md,buzz,Norway,eruban,yes
+theories/failed/paired-descent-pace.md,hunting clicks,Dominica 2014-2016,waland2,yes
+theories/failed/paired-posture.md,coda,Dominica 2014-2016,loglapa,no
+theories/failed/paired-stay.md,coda,Dominica 2014-2016,takexito,yes
+theories/failed/paired-swing.md,coda,Dominica 2014-2016,vezmenov,yes
+theories/failed/partner-strokes.md,coda,Dominica 2014-2016,siriusfreak,no
+theories/failed/path-buzz.md,buzz,Norway,9yocat-rgb,yes
+theories/failed/path-rivals.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/peak-arrow.md,buzz,Norway,teaowl,yes
+theories/failed/peak-order.md,buzz,Norway,oyshoboy,yes
+theories/failed/peak-placement.md,buzz,Norway,axlsane,yes
+theories/failed/pitch-continuity.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/pitch-cycles.md,coda,Dominica 2014-2016,seiokami,no
+theories/failed/pitch-delay.md,coda,Dominica 2014-2016,ildarshidullin-png,yes
+theories/failed/pitch-labels.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/pitch-phase.md,coda,Dominica 2014-2016,9yocat-rgb,yes
+theories/failed/pulse-turn-5s.md,coda,Dominica 2014-2016,khakhulin,yes
+theories/failed/pursuit-rate.md,buzz,Norway,waland2,yes
+theories/failed/rank-spacing.md,hunting clicks,other,andreybobrov,yes
+theories/failed/rare-turn.md,coda,Dominica 2014-2016,takexito,yes
+theories/failed/rate-direction.md,buzz,Norway,teaowl,yes
+theories/failed/received-run.md,hunting clicks,Dominica 2014-2016,sergeyrolich,yes
+theories/failed/recipient-pitch.md,coda,Dominica 2014-2016,seiokami,no
+theories/failed/recipient-roll.md,coda,Dominica 2014-2016,levdikpavel,yes
+theories/failed/recipient-side.md,coda,Dominica 2014-2016,teaowl,yes
+theories/failed/recipient-turn.md,coda,Dominica 2014-2016,karimovdev,yes
+theories/failed/reciprocal-clocks.md,buzz,Norway,zelibobi4,yes
+theories/failed/regular-time.md,hunting clicks,Norway,vezmenov,yes
+theories/failed/repeated-buzz.md,buzz,Norway,waland2,yes
+theories/failed/restart-repeat.md,buzz,Norway,zelibobi4,yes
+theories/failed/resurfacing.md,coda,Dominica 2014-2016,weals-theater,no
+theories/failed/rhythm-disruption.md,coda,Dominica 2014-2016,felixjkee,yes
+theories/failed/righting.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/roll-return.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/same-buzz.md,buzz,Norway,the-big-clack,yes
+theories/failed/same-call.md,coda,Dominica 2014-2016,solucas1,yes
+theories/failed/search-effort.md,hunting clicks,Dominica 2014-2016,ormeilu,yes
+theories/failed/search-gap.md,hunting clicks,Norway,waland2,yes
+theories/failed/search-level.md,hunting clicks,Norway,vezmenov,yes
+theories/failed/search-return.md,"start, stop or silence",Dominica 2014-2016,waland2,yes
+theories/failed/search-reversal.md,hunting clicks,Dominica 2014-2016,oyshoboy,yes
+theories/failed/search-stroke-change.md,hunting clicks,Norway,seiokami,yes
+theories/failed/search-time.md,buzz,Norway,ormeilu,yes
+theories/failed/second-sensor.md,coda,Dominica 2014-2016,vezmenov,yes
+theories/failed/shared-foraging.md,buzz,Norway,vezmenov,yes
+theories/failed/silence-before-leaving.md,coda,Dominica 2014-2016,kateryna-che,yes
+theories/failed/slow-ascent.md,slow clicks,Norway,vezmenov,yes
+theories/failed/sound-travel.md,"start, stop or silence",Norway,eugeneasib,yes
+theories/failed/sparring-pull.md,hunting clicks,other,ormeilu,no
+theories/failed/spectral-glide.md,coda,Dominica 2014-2016,ormeilu,yes
+theories/failed/spectral-order-turn.md,coda,Dominica 2014-2016,ormeilu,yes
+theories/failed/speed-swing.md,buzz,Norway,storozhukkk,yes
+theories/failed/stage-lull.md,coda,Dominica 2014-2016,waland2,yes
+theories/failed/start-stop.md,"start, stop or silence",other,abarsegov,yes
+theories/failed/steady-strokes.md,buzz,Norway,storozhukkk,yes
+theories/failed/steady-target.md,buzz,Norway,oyshoboy,yes
+theories/failed/steering.md,coda,Dominica 2014-2016,oyshoboy,yes
+theories/failed/stop-or-turn-back.md,coda,Dominica 2014-2016,lemonleks,no
+theories/failed/stroke-break.md,buzz,Norway,sergeyrolich,yes
+theories/failed/stroke-depth-order.md,buzz,Norway,storozhukkk,yes
+theories/failed/stroke-dip.md,buzz,Norway,ildarshidullin-png,yes
+theories/failed/stroke-effort.md,buzz,Norway,oyshoboy,no
+theories/failed/stroke-matching.md,buzz,Norway,robikgrin,no
+theories/failed/stroke-range.md,buzz,Norway,oyshoboy,yes
+theories/failed/stroke-reversal.md,buzz,Norway,noesskeetit,yes
+theories/failed/stroke-share.md,buzz,Norway,weals-theater,yes
+theories/failed/stroke-spread.md,buzz,Norway,storozhukkk,yes
+theories/failed/stroke-stop.md,"start, stop or silence",Norway,oyshoboy,yes
+theories/failed/stroke-transfer.md,buzz,Norway,zelibobi4,yes
+theories/failed/sudden-move.md,coda,Dominica 2014-2016,takexito,yes
+theories/failed/surface-budget.md,buzz,Norway,weals-theater,no
+theories/failed/surface-buzz.md,buzz,Norway,waland2,yes
+theories/failed/sustained-strokes.md,buzz,Norway,seiokami,yes
+theories/failed/sweep-lag.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/tempo-return.md,buzz,Norway,shalimov04,yes
+theories/failed/third-depth.md,buzz,Norway,weals-theater,yes
+theories/failed/thirty-checks.md,buzz,Dominica 2014-2016,lazarevtill,yes
+theories/failed/three-click-pitch.md,coda,Dominica 2014-2016,puretuber,yes
+theories/failed/tilt-mismatch.md,coda,Dominica 2014-2016,seiokami,yes
+theories/failed/tilt-side.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/towards-buzz.md,buzz,both,kateryna-che,yes
+theories/failed/triad-buzz-choice.md,buzz,Norway,seiokami,yes
+theories/failed/triad-rank.md,buzz,Norway,weals-theater,no
+theories/failed/trio-choice.md,buzz,Norway,teaowl,no
+theories/failed/trio-effort.md,buzz,Norway,teaowl,yes
+theories/failed/turn-reversal.md,coda,Dominica 2014-2016,seiokami,no
+theories/failed/turn-sign.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/turn-timing.md,coda,Dominica 2014-2016,karimovdev,yes
+theories/failed/turn-window.md,coda,Dominica 2014-2016,vezmenov,yes
+theories/failed/upper-smooth.md,buzz,other,weals-theater,yes
+theories/failed/vertical-pace.md,coda,Dominica 2014-2016,weals-theater,yes
+theories/failed/voice-quorum.md,coda,Dominica 2014-2016,siriusfreak,yes
+theories/failed/vowel-move.md,coda,Dominica 2014-2016,takexito,yes
+theories/failed/within-pursuit.md,buzz,Norway,weals-theater,yes
+theories/failed/young-depth.md,coda,Dominica 2014-2016,waland2,yes

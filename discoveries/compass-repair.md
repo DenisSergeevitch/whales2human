@@ -32,6 +32,8 @@ We leave steep swimming out, because heading means little there. With it the hea
 
 So the side of a published turn is close to a coin toss. Depth, pitch and the size of a roll are not affected.
 
+A [combined compass and posture audit](../experiments/compass-stay-turns/README.md) found that adding the fixed frame after compass repair switched the 10° classification in 388 of 1,307 ten-second windows on 106b and 262 of 1,540 on 114b. It used identical deep windows within readable stays.
+
 ## What we cannot tell
 
 **The magnetometer or the accelerometer?** Both errors look the same in this check. If the accelerometer is at fault, the repaired whale has to be mirrored: left becomes right. The heading would then be wrong by 99 to 152 degrees in the middle. The *size* of every turn is the same in both cases.

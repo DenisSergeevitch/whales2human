@@ -1,0 +1,5 @@
+# Can one missing photographed dive suffice?
+
+Post-score diagnostic, 27 December 2026. The [full deletion](hide.txt) produced a substitute on 119b, originally tied. Keep the two-camera rule and the 20 eligible tags in the [plan](plan.md). Separately drop each single dive bout in the entire daily roster, including competitors and photographs outside the inferred wear interval. A bout contains consecutive dive photographs of one whale no more than 20 seconds apart, before camera correction. Remove all its dive rows only. Preserve surface rows. Generate the clock grid again. Keep the original S19A proxy for scoring even if its final tail bout disappears.
+
+Count agreements, abstentions and other names by tag, separating deletions from the proxy and from rivals. Report number of initially correct tags that always agree and number of tags ever issued a substitute. Flag any substitute. Each day's modifications recur across tags. No estimate of natural error frequency or attempt to improve the rule.

@@ -1,0 +1,73 @@
+0 recordings are in none of the tables and are left out
+
+1. Does a hunt begin where a call ends?
+all                                      11 of  64 = 17.2%, usual  8.29 = 13.0%, more by  +4.2 ( -2.1 to +15.7), p 0.0982 | without one encounter  +3.0 at least, with pulses  +2.3 |  1 of  50 ended before, usual  2.56 = 5.1%, turned round p 0.0432 | 10 of 18 encounters | 0 have no other place
+READING: cannot tell 
+No vote:
+not in recordings T-1545 closed           7 of  46 = 15.2%, usual  5.26 = 11.4%, more by  +3.8 ( -4.1 to +17.4), p 0.1996 | without one encounter  +2.0 at least, with pulses  +0.5 |  1 of  37 ended before, usual  2.01 = 5.4%, turned round p 0.0886 | 7 of 16 encounters | 0 have no other place
+no row slower than 250 ms                11 of  58 = 19.0%, usual  8.14 = 14.0%, more by  +4.9 ( -1.8 to +17.4), p 0.0837 | without one encounter  +3.6 at least, with pulses  +2.9 |  1 of  44 ended before, usual  2.53 = 5.7%, turned round p 0.0358 | 10 of 17 encounters | 0 have no other place
+of one row                                9 of  29 = 31.0%, usual  4.93 = 17.0%, more by +14.0 ( +3.2 to +33.8), p 0.0061 | without one encounter +11.2 at least, with pulses +16.5 |  1 of  24 ended before, usual  1.27 = 5.3%, turned round p 0.0178 | 8 of 16 encounters | 0 have no other place
+of several rows                           2 of  35 =  5.7%, usual  3.61 = 10.3%, more by  -4.6 (-15.7 to  +8.9), p 0.9934 | without one encounter  -8.4 at least, with pulses  -8.7 |  0 of  26 ended before, usual  1.42 = 5.5%, turned round p 0.5223 | 2 of 12 encounters | 0 have no other place
+BLE2018-384                               5 of  30 = 16.7%, usual  4.20 = 14.0%, more by  +2.7 (-13.1 to +20.7), p 0.3854 | without one encounter  -0.8 at least, with pulses  +2.7 |  0 of  26 ended before, usual  1.08 = 4.1%, turned round p 0.1986 | 4 of 8 encounters | 0 have no other place
+BLE2018-508                               2 of  14 = 14.3%, usual  0.43 = 3.1%, more by +11.2 (-13.4 to +39.7), p 0.0605 | without one encounter  +6.5 at least, with pulses  +0.0 |  0 of   8 ended before, usual  0.35 = 4.4%, turned round p 0.0585 | 2 of 3 encounters | 0 have no other place
+BLE2019-705                               4 of  20 = 20.0%, usual  3.66 = 18.3%, more by  +1.7 ( -1.8 to +25.4), p 0.5331 | without one encounter  -0.1 at least, with pulses  +1.7 |  1 of  16 ended before, usual  1.13 = 7.1%, turned round p 0.2817 | 4 of 7 encounters | 0 have no other place
+within 15 s, out of 30 s                  8 of  69 = 11.6%, usual  5.18 = 7.5%, more by  +4.1 ( -0.6 to +14.1), p 0.0913 | without one encounter  +2.9 at least, with pulses  +3.8 |  4 of  61 ended before, usual  3.58 = 5.9%, turned round p 0.1396 | 8 of 19 encounters | 0 have no other place
+within 60 s, out of 75 s                  7 of  47 = 14.9%, usual  4.74 = 10.1%, more by  +4.8 ( -3.3 to +18.2), p 0.1331 | without one encounter  +2.8 at least, with pulses  +2.4 |  4 of  40 ended before, usual  2.99 = 7.5%, turned round p 0.3092 | 6 of 15 encounters | 0 have no other place
+within 120 s, out of 135 s                5 of  28 = 17.9%, usual  5.74 = 20.5%, more by  -2.6 (-12.9 to +16.4), p 0.8450 | without one encounter  -4.7 at least, with pulses  -4.3 |  5 of  25 ended before, usual  5.50 = 22.0%, turned round p 0.5434 | 3 of 10 encounters | 0 have no other place
+within 6 degrees                         10 of  85 = 11.8%, usual  6.28 = 7.4%, more by  +4.4 ( +0.0 to +13.2), p 0.0520 | without one encounter  +3.3 at least, with pulses  +5.3 |  3 of  74 ended before, usual  4.56 = 6.2%, turned round p 0.0242 | 8 of 21 encounters | 0 have no other place
+within 15 degrees                         7 of  46 = 15.2%, usual  7.10 = 15.4%, more by  -0.2 ( -7.7 to +13.4), p 0.6578 | without one encounter  -2.0 at least, with pulses  +0.2 |  0 of  39 ended before, usual  1.91 = 4.9%, turned round p 0.1503 | 6 of 17 encounters | 0 have no other place
+8 regular intervals                       9 of  66 = 13.6%, usual  6.59 = 10.0%, more by  +3.7 ( -1.7 to +14.3), p 0.0905 | without one encounter  +2.4 at least, with pulses  +3.3 |  1 of  57 ended before, usual  1.71 = 3.0%, turned round p 0.0494 | 8 of 18 encounters | 0 have no other place
+10 regular intervals                     10 of  69 = 14.5%, usual  6.33 = 9.2%, more by  +5.3 ( -0.3 to +15.9), p 0.0276 | without one encounter  +4.2 at least, with pulses  +5.3 |  1 of  59 ended before, usual  1.33 = 2.2%, turned round p 0.0331 | 9 of 19 encounters | 0 have no other place
+intervals of 0.3 s and more              10 of  56 = 17.9%, usual  7.04 = 12.6%, more by  +5.3 ( -2.3 to +17.8), p 0.0701 | without one encounter  +3.8 at least, with pulses  +3.0 |  2 of  47 ended before, usual  2.49 = 5.3%, turned round p 0.0919 | 9 of 17 encounters | 0 have no other place
+silence as on 28 December, 02:53 UTC     11 of  67 = 16.4%, usual  8.31 = 12.4%, more by  +4.0 ( -1.7 to +15.1), p 0.1027 | without one encounter  +2.8 at least, with pulses  +2.2 |  1 of  54 ended before, usual  2.97 = 5.5%, turned round p 0.0180 | 10 of 20 encounters | 0 have no other place
+silence as on 28 December, 00:12 UTC     11 of  67 = 16.4%, usual  8.17 = 12.2%, more by  +4.2 ( -1.4 to +15.3), p 0.0912 | without one encounter  +3.0 at least, with pulses  +2.6 |  2 of  57 ended before, usual  3.66 = 6.4%, turned round p 0.0303 | 10 of 20 encounters | 0 have no other place
+Every one after which a hunt begins: seconds from its end to the first steady 15 s, and seconds of silence before it
+  BLE2018-508 20180910T192934Z  29.8    280 or more  encounter 3
+  BLE2018-508 20181006T160934Z  14.0     91  encounter 4
+  BLE2018-384 20190416T184618Z   7.7    213 or more  encounter 9  pulses
+  BLE2018-384 20190416T204618Z  20.9    304 or more  encounter 9  pulses
+  BLE2018-384 20190617T010618Z  25.9    188 or more  encounter 12  pulses
+  BLE2018-384 20190826T052618Z   3.1     37  encounter 14  pulses
+  BLE2018-384 20191003T084618Z  13.3     69  encounter 15  pulses
+  BLE2019-705 20191105T155956Z  25.3     66  encounter 18  pulses
+  BLE2019-705 20200414T071956Z   8.2     59 or more  encounter 21  pulses
+  BLE2019-705 20200609T015956Z   8.7    408 or more  encounter 24  pulses
+  BLE2019-705 20200706T045956Z   3.2     50  encounter 26  pulses
+
+2. Can it be foretold after any row?
+all                                      15 of 100 = 15.0%, usual 10.97 = 11.0%, more by  +4.0 ( -0.6 to +12.6), p 0.0548 | without one encounter  +3.0 at least, with pulses  +2.8 |  3 of  91 ended before, usual  6.36 = 7.0%, turned round p 0.0028 | 9 of 19 encounters | 0 have no other place
+READING: none, because question 1 does not hold (it would be: cannot tell) 
+No vote:
+not in recordings T-1545 closed          11 of  73 = 15.1%, usual  7.73 = 10.6%, more by  +4.5 ( -0.1 to +14.8), p 0.0657 | without one encounter  +3.2 at least, with pulses  +2.3 |  2 of  67 ended before, usual  4.75 = 7.1%, turned round p 0.0005 | 7 of 17 encounters | 0 have no other place
+no row slower than 250 ms                15 of  96 = 15.6%, usual 10.97 = 11.4%, more by  +4.2 ( -0.8 to +13.0), p 0.0489 | without one encounter  +3.1 at least, with pulses  +3.0 |  3 of  87 ended before, usual  6.33 = 7.3%, turned round p 0.0019 | 9 of 18 encounters | 0 have no other place
+BLE2018-384                               6 of  50 = 12.0%, usual  3.94 = 7.9%, more by  +4.1 ( -1.1 to +16.4), p 0.1225 | without one encounter  +1.5 at least, with pulses  +4.9 |  1 of  50 ended before, usual  2.44 = 4.9%, turned round p 0.0225 | 4 of 8 encounters | 0 have no other place
+BLE2018-508                               3 of  20 = 15.0%, usual  0.88 = 4.4%, more by +10.6 ( -9.6 to +34.9), p 0.0438 | without one encounter  +7.0 at least, with pulses  +0.0 |  0 of  15 ended before, usual  0.52 = 3.5%, turned round p 0.0666 | 2 of 4 encounters | 0 have no other place
+BLE2019-705                               6 of  30 = 20.0%, usual  6.14 = 20.5%, more by  -0.5 ( -8.6 to +18.1), p 0.6704 | without one encounter  -3.6 at least, with pulses  -0.5 |  2 of  26 ended before, usual  3.39 = 13.0%, turned round p 0.1563 | 3 of 7 encounters | 0 have no other place
+also rows with no whale within 2 h       17 of 112 = 15.2%, usual 12.22 = 10.9%, more by  +4.3 ( -0.1 to +12.3), p 0.0292 | without one encounter  +3.1 at least, with pulses  +3.3 |  5 of 102 ended before, usual  7.62 = 7.5%, turned round p 0.0288 | 10 of 24 encounters | 0 have no other place
+rows with own pulses, whale near or not  13 of  91 = 14.3%, usual 10.76 = 11.8%, more by  +2.5 ( -1.8 to +11.4), p 0.1973 | without one encounter  +1.4 at least, with pulses  +2.5 |  6 of  84 ended before, usual  6.07 = 7.2%, turned round p 0.1349 | 8 of 20 encounters | 0 have no other place
+within 15 s, out of 30 s                 11 of 131 =  8.4%, usual  8.04 = 6.1%, more by  +2.3 ( -1.9 to  +8.4), p 0.1338 | without one encounter  +0.8 at least, with pulses  +1.6 | 10 of 131 ended before, usual  7.90 = 6.0%, turned round p 0.3904 | 8 of 20 encounters | 0 have no other place
+within 60 s, out of 75 s                 14 of  68 = 20.6%, usual 10.44 = 15.4%, more by  +5.2 ( -1.0 to +16.8), p 0.0548 | without one encounter  +3.7 at least, with pulses  +4.5 |  6 of  62 ended before, usual  6.17 = 10.0%, turned round p 0.1202 | 8 of 16 encounters | 0 have no other place
+within 120 s, out of 135 s                7 of  29 = 24.1%, usual  5.62 = 19.4%, more by  +4.7 ( -6.5 to +24.2), p 0.2452 | without one encounter  +1.2 at least, with pulses  +2.0 |  4 of  31 ended before, usual  5.88 = 19.0%, turned round p 0.1393 | 4 of 11 encounters | 0 have no other place
+within 6 degrees                         13 of 129 = 10.1%, usual  8.85 = 6.9%, more by  +3.2 ( +0.6 to  +9.8), p 0.0520 | without one encounter  +2.5 at least, with pulses  +4.7 |  4 of 120 ended before, usual  6.50 = 5.4%, turned round p 0.0021 | 9 of 22 encounters | 0 have no other place
+within 15 degrees                        12 of  77 = 15.6%, usual  8.09 = 10.5%, more by  +5.1 ( -0.5 to +15.1), p 0.0371 | without one encounter  +3.5 at least, with pulses  +3.5 |  2 of  71 ended before, usual  3.72 = 5.2%, turned round p 0.0017 | 7 of 18 encounters | 0 have no other place
+8 regular intervals                      10 of 104 =  9.6%, usual  7.15 = 6.9%, more by  +2.7 ( -0.7 to +10.1), p 0.0809 | without one encounter  +1.9 at least, with pulses  +1.6 |  1 of  96 ended before, usual  2.71 = 2.8%, turned round p 0.0165 | 8 of 19 encounters | 0 have no other place
+10 regular intervals                      9 of 107 =  8.4%, usual  6.23 = 5.8%, more by  +2.6 ( +0.0 to  +9.5), p 0.0670 | without one encounter  +1.8 at least, with pulses  +2.5 |  2 of  99 ended before, usual  3.19 = 3.2%, turned round p 0.0049 | 8 of 20 encounters | 0 have no other place
+intervals of 0.3 s and more              16 of  89 = 18.0%, usual  9.69 = 10.9%, more by  +7.1 ( +0.4 to +16.7), p 0.0035 | without one encounter  +5.3 at least, with pulses  +4.7 |  8 of  85 ended before, usual  5.30 = 6.2%, turned round p 0.1143 | 10 of 18 encounters | 0 have no other place
+silence as on 28 December, 02:53 UTC     15 of 106 = 14.2%, usual 11.18 = 10.6%, more by  +3.6 ( -0.5 to +11.7), p 0.0565 | without one encounter  +2.7 at least, with pulses  +2.5 |  4 of  97 ended before, usual  6.41 = 6.6%, turned round p 0.0171 | 9 of 21 encounters | 0 have no other place
+silence as on 28 December, 00:12 UTC     16 of 109 = 14.7%, usual 12.33 = 11.3%, more by  +3.4 ( -1.3 to +11.4), p 0.0723 | without one encounter  +2.4 at least, with pulses  +2.6 |  5 of  98 ended before, usual  6.30 = 6.4%, turned round p 0.0520 | 10 of 21 encounters | 0 have no other place
+Every one after which a hunt begins: seconds from its end to the first steady 15 s, and seconds of silence before it
+  BLE2018-508 20180910T174934Z  29.0    106 or more  encounter 3
+  BLE2018-508 20180911T220934Z  16.3    979 or more  encounter 3
+  BLE2018-508 20181006T160934Z  14.0     91  encounter 4
+  BLE2018-384 20190416T180618Z  25.4    389 or more  encounter 9  pulses
+  BLE2018-384 20190416T184618Z   7.7    213 or more  encounter 9  pulses
+  BLE2018-384 20190416T204618Z  20.9    304 or more  encounter 9  pulses
+  BLE2018-384 20190617T010618Z  25.9    188 or more  encounter 12  pulses
+  BLE2018-384 20190826T052618Z   3.1     37  encounter 14  pulses
+  BLE2018-384 20191003T084618Z  13.3     69  encounter 15  pulses
+  BLE2019-705 20191102T153956Z  24.5     64  encounter 18  pulses
+  BLE2019-705 20191105T155956Z  25.3     66  encounter 18  pulses
+  BLE2019-705 20200414T071956Z   8.2     59 or more  encounter 21  pulses
+  BLE2019-705 20200609T015956Z   8.7    408 or more  encounter 24  pulses
+  BLE2019-705 20200609T031958Z   4.6     55 or more  encounter 24  pulses
+  BLE2019-705 20200609T055956Z  14.5     97  encounter 24  pulses

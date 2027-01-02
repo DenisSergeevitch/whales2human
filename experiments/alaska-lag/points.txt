@@ -1,0 +1,7 @@
+climate later : 53 of 53 points have a pair at their place
+   each pair has a point of its own: TRUE , differences at most 0.005 of the index and 0.0019 of the presence
+   months from the whales to the climate: 8 x 16, 10 x 4, 11 x 6, 12 x 10, 13 x 2, 14 x 1, 17 x 6, 26 x 8 
+   the first pairs: 2011-07 with 2012-06, 2011-08 with 2012-07, 2011-09 with 2012-08 
+climate earlier : 5 of 53 points have a pair at their place
+   months from the whales to the climate: -26 x 8, -17 x 6, -14 x 1, -13 x 2, -12 x 10, -11 x 6, -10 x 4, -8 x 16 
+   the first pairs: 2012-06 with 2011-07, 2012-07 with 2011-08, 2012-08 with 2011-09 

@@ -1,0 +1,16 @@
+up to two checks, length <= 6, equal 4710
+consecutive 1 equal 8
+consecutive 2 equal 32
+consecutive 3 equal 128
+consecutive 4 equal 512
+gaps (1, 3, 5) different 512 TV 6561/8192000000 max abs 6561/2097152000000
+gaps (1, 2, 3, 5) different 1024 TV 6561/8192000000 max abs 19683/8388608000000
+gaps (1, 3, 4, 5) different 1024 TV 6561/8192000000 max abs 19683/8388608000000
+gaps (1, 2, 3, 4, 5) different 2048 TV 6561/8192000000 max abs 59049/33554432000000
+parity r 2 first difference 3 minimum marks for this pair 6
+parity r 3 first difference 5 minimum marks for this pair 10
+parity r 4 first difference 7 minimum marks for this pair 14
+parity r 5 first difference 9 minimum marks for this pair 18
+parity r 6 first difference 11 minimum marks for this pair 22
+parity r 7 first difference 13 minimum marks for this pair 26
+parity r 8 first difference 15 minimum marks for this pair 30

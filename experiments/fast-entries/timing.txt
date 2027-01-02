@@ -1,0 +1,14 @@
+Timing: A B B-status onset-lag n before before+100ms margin sum-minus-duration (seconds); S01 A B check
+695 no listed wearer start in window
+1044 no listed wearer start in window
+1056 no listed wearer start in window
+1061 no listed wearer start in window
+1065 no listed wearer start in window
+1067 no listed wearer start in window
+1210 no listed wearer start in window
+52 53 ok 0.3215000 21 6 8 -1.023689700 0e-7 [52] [53] S01 6 8 margin-difference -0.000000000 same
+129 130 ok 0.4367000 20 8 10 -0.680850000 0e-7 [129] [130] S01 8 10 margin-difference -0.000000000 same
+356 357 ok 1.9439000 14 14 14 1.486626300 0e-7 [360] [361] S01 14 14 margin-difference +0.000000000 same
+2298 2299 ok 0.3040000 18 6 8 -0.957666700 0e-7 [2332] [2333] S01 6 8 margin-difference +0.000000000 same
+2547 no listed wearer start in window
+3906 3907 ok 0.6461000 22 16 18 -0.585844000 -2e-16 [3813] [3814] S01 16 18 margin-difference -0.000000000 same

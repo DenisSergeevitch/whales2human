@@ -1,0 +1,7 @@
+# Does an independent decision rule on the same pulse windows help?
+
+T-2540 and #2993, @alitsvin with Codex. [Peakcut](id-audiopeakcut.md) compares cosine to integer lag. [Fine](id-audioguardfine.md) compares fractional corrections and [consent](id-fineconsent.md) compares alignments. Test a new veto using the fixed cosine decision on original marked windows, with its own historical calibration. Both signals share pulses.
+
+Require the same nonempty name from original fractional lag and cosine. Repeat with the five-policy consensus replacing original lag. Use all jointly calibrated slots without labels or roles in selection. Count correct, wrong, member refusals and outsider errors by panel, date and query. Separate profile refusals from conflicting names. Record individual surviving or removed errors. No tuning. A useful safeguard must remove errors without losing hits and improve correct selection at matched volume where selection is possible.
+
+Within panel, query date and exact reference pair, match each joint issue count offline by keeping the nearest original fractional distances among corresponding lag offers, the largest cosine among cosine offers and uniform random thinning of lag offers. Use fractional ties. Count nontrivial thinning groups and distinguish groups with both correct and incorrect lag offers. Test transfer next on new pairs and dates if supported. Shared queries preclude independent trial claims.

@@ -1,0 +1,123 @@
+study,check,table,days,whales,cases,unit,effect,p
+T-2963,P1,published,11,12,2214,trains,3.5568,0.0059
+T-2963,P1,trains,11,12,1802,trains,4.0647,0.0010
+T-2963,P1,controls of trains,11,12,1676 to 1738,trains,3.2049 to 4.3696,0.0029 to 0.0225
+T-2963,P1,controls of trains without its trains,11,12,1649 to 1705,trains,3.2263 to 3.6835,0.0068 to 0.0234
+T-2963,P1,gone,11,12,1802,trains,4.0647,0.0010
+T-2963,P1,controls of gone,11,12,1677 to 1738,trains,3.2051 to 4.3696,0.0029 to 0.0225
+T-2963,P1,controls of gone without its trains,11,12,1650 to 1705,trains,3.2264 to 3.6835,0.0068 to 0.0234
+T-2963,P1,all,12,15,2406,trains,5.2746,0.0005
+T-2963,P1,controls of all,10 to 11,13,1189 to 1534,trains,2.6639 to 6.5004,0.0020 to 0.0869
+T-2963,P1,controls of all without its trains,10 to 11,13,1202 to 1459,trains,2.6266 to 5.6072,0.0020 to 0.0488
+T-2963,G1,published,10,11,1320,trains,3.1401,0.0801
+T-2963,G1,trains,9,10,1021,trains,4.0024,0.0117
+T-2963,G1,controls of trains,9,10,998 to 1039,trains,3.0115 to 4.5534,0.0117 to 0.1523
+T-2963,G1,controls of trains without its trains,9,10,990 to 1036,trains,3.0705 to 3.5315,0.0977 to 0.1211
+T-2963,G1,gone,9,10,1021,trains,4.0024,0.0117
+T-2963,G1,controls of gone,9,10,998 to 1039,trains,3.0115 to 4.5534,0.0117 to 0.1523
+T-2963,G1,controls of gone without its trains,9,10,990 to 1036,trains,3.0705 to 3.5315,0.0977 to 0.1211
+T-2963,G1,all,10,12,1536,trains,5.3159,0.0059
+T-2963,G1,controls of all,8 to 10,9 to 12,824 to 1076,trains,2.1938 to 6.5785,0.0078 to 0.1152
+T-2963,G1,controls of all without its trains,8 to 10,9 to 12,815 to 1028,trains,2.2322 to 5.707,0.0137 to 0.1445
+T-2980,P1,published,11,12,2214,trains,-4.4231,0.0215
+T-2980,P1,whales,12,15,2873,trains,-3.6816,0.0469
+T-2980,P1,controls of whales,10 to 11,13,2275 to 2766,trains,-4.7851 to -2.4842,0.0117 to 0.1680
+T-2980,P1,trains,11,12,1802,trains,-1.3754,0.3037
+T-2980,P1,controls of trains,11,12,1676 to 1738,trains,-4.9566 to -4.0035,0.0127 to 0.0430
+T-2980,P1,controls of trains without its trains,11,12,1649 to 1705,trains,-5.0193 to -4.4256,0.0156 to 0.0244
+T-2980,P1,gone,11,12,1802,trains,-1.3754,0.3037
+T-2980,P1,controls of gone,11,12,1677 to 1738,trains,-4.9566 to -4.0035,0.0127 to 0.0430
+T-2980,P1,controls of gone without its trains,11,12,1650 to 1705,trains,-5.0193 to -4.4259,0.0156 to 0.0244
+T-2980,P1,all,12,15,2406,trains,-0.68979,0.6055
+T-2980,P1,controls of all,10 to 11,13,1189 to 1534,trains,-4.839 to -1.4528,0.0391 to 0.5273
+T-2980,P1,controls of all without its trains,10 to 11,13,1202 to 1459,trains,-4.8505 to -1.9549,0.0195 to 0.3379
+T-2980,G1,published,10,11,1320,trains,-4.171,0.0332
+T-2980,G1,whales,11,13,1873,trains,-3.4402,0.0723
+T-2980,G1,controls of whales,9 to 11,11 to 13,1471 to 1873,trains,-4.3681 to -1.2573,0.0176 to 0.2891
+T-2980,G1,trains,9,10,1021,trains,-0.77257,0.4336
+T-2980,G1,controls of trains,9 to 10,10 to 11,1005 to 1047,trains,-5.1327 to -2.141,0.0195 to 0.1406
+T-2980,G1,controls of trains without its trains,9 to 10,10 to 11,990 to 1055,trains,-5.4103 to -2.604,0.0215 to 0.0977
+T-2980,G1,gone,9,10,1021,trains,-0.77257,0.4336
+T-2980,G1,controls of gone,9 to 10,10 to 11,1006 to 1047,trains,-5.1327 to -2.1377,0.0195 to 0.1406
+T-2980,G1,controls of gone without its trains,9 to 10,10 to 11,990 to 1055,trains,-5.4103 to -2.604,0.0215 to 0.0977
+T-2980,G1,all,10,12,1536,trains,-0.12957,0.8945
+T-2980,G1,controls of all,8 to 10,9 to 12,824 to 1076,trains,-4.3456 to 0.59357,0.0293 to 0.9922
+T-2980,G1,controls of all without its trains,8 to 11,9 to 13,815 to 1044,trains,-4.3757 to -0.34093,0.0371 to 0.7734
+T-2982,P1,published,12,13,1957,trains,0.079908,0.0005
+T-2982,P1,whales,12,15,2481,trains,0.08032,0.0005
+T-2982,P1,controls of whales,10 to 11,13,1982 to 2340,trains,0.069023 to 0.088688,0.0010 to 0.0020
+T-2982,G1,published,9,10,1127,trains,0.077731,0.0039
+T-2982,G1,whales,10,12,1557,trains,0.09775,0.0020
+T-2982,G1,controls of whales,8 to 10,9 to 12,1213 to 1557,trains,0.088672 to 0.11254,0.0020 to 0.0078
+T-2981,P1,published,7,7,365,buzzes,-0.020108,0.9219
+T-2981,P1,whales,7,9,425,buzzes,-0.33864,0.0156
+T-2981,P1,controls of whales,5 to 7,7 to 9,264 to 425,buzzes,-0.40985 to -0.17068,0.0156 to 0.0625
+T-2981,P1,all,7,9,425,buzzes,-0.33864,0.0156
+T-2981,P1,controls of all,4 to 7,6 to 9,162 to 297,buzzes,-0.72133 to 0.038167,0.0156 to 0.9844
+T-2981,P1,controls of all without its trains,5 to 7,6 to 9,166 to 290,buzzes,-0.83952 to -0.072875,0.0156 to 0.7969
+T-2981,G1,published,4,4,277,buzzes,0.10932,0.7500
+T-2981,G1,whales,5,6,332,buzzes,-0.1626,0.3125
+T-2981,G1,controls of whales,3 to 5,4 to 6,173 to 332,buzzes,-0.25138 to -0.06568,0.1250 to 0.6250
+T-2981,G1,all,5,6,332,buzzes,-0.1626,0.3125
+T-2981,G1,controls of all,2 to 4,3 to 5,126 to 235,buzzes,-0.5648 to 0.013235,0.2500 to 1.0000
+T-2981,G1,controls of all without its trains,2 to 4,3 to 5,124 to 235,buzzes,-0.39681 to -0.076085,0.2500 to 1.0000
+T-4786,P1,published,12,13,3023,trains,0.2779,0.0005
+T-4786,P1,whales,12,15,3757,trains,0.24983,0.0005
+T-4786,P1,controls of whales,10 to 11,13,3106 to 3514,trains,0.22124 to 0.26417,0.0010 to 0.0020
+T-4786,P1,trains,12,13,2482,trains,0.33607,0.0005
+T-4786,P1,controls of trains,12,13,2334 to 2399,trains,0.2566 to 0.29812,0.0005 to 0.0010
+T-4786,P1,controls of trains without its trains,12,13,2320 to 2381,trains,0.24598 to 0.27983,0.0005 to 0.0010
+T-4786,P1,gone,12,13,2482,trains,0.33607,0.0005
+T-4786,P1,controls of gone,12,13,2335 to 2401,trains,0.25574 to 0.29755,0.0005 to 0.0010
+T-4786,P1,controls of gone without its trains,12,13,2322 to 2381,trains,0.24598 to 0.27983,0.0005 to 0.0010
+T-4786,P1,all,12,15,3152,trains,0.31291,0.0005
+T-4786,P1,controls of all,10 to 11,13,1642 to 1931,trains,0.16166 to 0.29699,0.0010 to 0.0234
+T-4786,P1,controls of all without its trains,10 to 11,13,1635 to 1914,trains,0.1764 to 0.30149,0.0010 to 0.0059
+T-4786,G3,published,12,13,1584,trains,0.22157,0.0137
+T-4786,G3,whales,12,15,1756,trains,0.25798,0.0039
+T-4786,G3,controls of whales,10 to 11,13,1393 to 1717,trains,0.20917 to 0.31743,0.0010 to 0.0156
+T-4786,G3,trains,12,13,1282,trains,0.29828,0.0049
+T-4786,G3,controls of trains,12,13,1195 to 1254,trains,0.16818 to 0.27004,0.0029 to 0.1147
+T-4786,G3,controls of trains without its trains,12,13,1175 to 1236,trains,0.15426 to 0.2273,0.0083 to 0.1367
+T-4786,G3,gone,12,13,1282,trains,0.29828,0.0049
+T-4786,G3,controls of gone,12,13,1196 to 1254,trains,0.16818 to 0.27004,0.0029 to 0.1147
+T-4786,G3,controls of gone without its trains,12,13,1176 to 1236,trains,0.15427 to 0.2273,0.0083 to 0.1367
+T-4786,G3,all,12,15,1440,trains,0.33131,0.0020
+T-4786,G3,controls of all,10 to 11,13,619 to 854,trains,0.15224 to 0.33788,0.0010 to 0.1445
+T-4786,G3,controls of all without its trains,10 to 11,12 to 13,634 to 854,trains,0.18785 to 0.33396,0.0010 to 0.0938
+T-4069,P1,published,10,12,495,buzzes,0.17488,0.3242
+T-4069,P1,gone,12,15,831,buzzes,0.42118,0.0010
+T-4069,P1,controls of gone,10 to 11,12 to 14,385 to 422,buzzes,0.14838 to 0.54862,0.0010 to 0.4297
+T-4069,P1,controls of gone without its trains,7 to 10,9 to 12,308 to 358,buzzes,0.042171 to 0.47105,0.0039 to 0.9727
+T-4076,P1,published,12,15,3172,trains,-0.3151,0.0005
+T-4076,P1,trains,12,15,3152,trains,-0.3148,0.0005
+T-4076,P1,controls of trains,12,15,2534 to 2574,trains,-0.32628 to -0.29518,0.0005
+T-4076,P1,controls of trains without its trains,12,15,2344 to 2408,trains,-0.34407 to -0.29735,0.0005
+T-4076,P1,gone,12,15,3152,trains,-0.3148,0.0005
+T-4076,P1,controls of gone,12,15,2535 to 2576,trains,-0.32628 to -0.29518,0.0005
+T-4076,P1,controls of gone without its trains,12,15,2346 to 2409,trains,-0.34402 to -0.29725,0.0005
+T-4076,P1,all,12,15,3152,trains,-0.3148,0.0005
+T-4076,P1,controls of all,12,15,1713 to 1803,trains,-0.34459 to -0.27242,0.0005 to 0.0024
+T-4076,P1,controls of all without its trains,12,15,1583 to 1663,trains,-0.35671 to -0.28066,0.0005 to 0.0020
+T-4076,G1,published,12,14,2017,trains,-0.2157,0.0127
+T-4076,G1,trains,12,14,2005,trains,-0.22092,0.0083
+T-4076,G1,controls of trains,11 to 12,13 to 14,1615 to 1657,trains,-0.29725 to -0.19944,0.0020 to 0.0298
+T-4076,G1,controls of trains without its trains,11 to 12,13 to 14,1518 to 1565,trains,-0.28926 to -0.17857,0.0020 to 0.0845
+T-4076,G1,gone,12,14,2005,trains,-0.22092,0.0083
+T-4076,G1,controls of gone,11 to 12,13 to 14,1616 to 1657,trains,-0.29726 to -0.19944,0.0020 to 0.0298
+T-4076,G1,controls of gone without its trains,11 to 12,13 to 14,1519 to 1566,trains,-0.28926 to -0.17857,0.0020 to 0.0845
+T-4076,G1,all,12,14,2005,trains,-0.22092,0.0083
+T-4076,G1,controls of all,9 to 11,11 to 13,1135 to 1203,trains,-0.30231 to -0.16973,0.0039 to 0.0635
+T-4076,G1,controls of all without its trains,9 to 11,10 to 13,1048 to 1117,trains,-0.31815 to -0.14729,0.0039 to 0.1582
+T-3121,primary,published,12,13,304,pairs,-0.004771,
+T-3121,primary,gone,12,14,260,pairs,0.013488,
+T-3121,primary,controls of gone,12,14 to 15,232 to 270,pairs,-0.032214 to 0.035409,
+T-3121,primary,controls of gone without its trains,12,14 to 15,231 to 255,pairs,-0.021453 to 0.019488,
+T-360,1 July,published,1,2,77,switches,-0.26009,
+T-360,1 July,gone,1,2,74,switches,0.35134,
+T-360,1 July,controls of gone,1,2,45 to 63,switches,-5.0689 to 3.1376,
+T-360,1 July,controls of gone without its trains,1,2,36 to 59,switches,-4.0693 to 3.8721,
+T-360,5 July,published,1,2,97,switches,2.6426,
+T-360,5 July,gone,1,2,92,switches,2.1765,
+T-360,5 July,controls of gone,1,2,49 to 62,switches,-3.4378 to 9.0314,
+T-360,5 July,controls of gone without its trains,1,2,38 to 54,switches,-3.0829 to 11.067,

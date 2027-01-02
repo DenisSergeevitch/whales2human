@@ -1,0 +1,14 @@
+recording and piece                | clicks listed, the strongest in each .35 s, gaps between these in s (quarter, half, three quarters) | lines, false: the whole list | the strongest only
+   kauai_a_05_20170323_045930 4 |  1076   391   0.48 0.78 0.90 |  11   4 |   3   0
+   kauai_a_05_20170323_045930 5 |   756   324   0.73 0.87 1.00 |  10   4 |   7   0
+   kauai_a_05_20170323_045930 6 |   736   319   0.68 0.88 1.01 |  12   7 |  11   0
+   kauai_a_05_20170415_084030 7 |   675   180   1.02 1.09 1.14 |  21   8 |  16   0
+
+The last piece, 240 to 270 s, 28 of the strongest clicks: loudest places in ms after the click (dB over the noise): -9.0 (10), 0.0 (30), 5.5 (21), 9.5 (21), 14.5 (16), 22.5 (11), 53.5 (8), 79.5 (25), 94.5 (17), 300.0 (10)
+False lines there (s, ms): 260 64.3, 260 86.4. From the pulse at 14.5 to the echo at 79.5 it is 65 ms
+
+How far away? 11 times 30 s of the last piece, first and last: echo off the surface 53.0 and 81.0 ms, third repeat 281.0 and 307.0 ms
+   if the third went to the ground first and then to the surface: 3.9 and 3.3 km away, 222 and 291 m deep, so 2.3 m/s nearer and 0.3 m/s deeper
+   by the echo off the surface alone, 430 m deep: 7.6 and 4.9 km away, so 10 m/s nearer
+   against it: the same way would give one more repeat, off the surface, the ground and the surface again, 424 to 518 ms after the click. There the highest place stands 0.9 dB over its surroundings (median), the third repeat 5.7 dB
+   its tones of 25 to 40 kHz stand -20.0 dB beside those of 10 to 16 (5 minutes). Of the 59 whales of step 3 within 2 km 1 is as dull or duller, of the 98 beyond 36, the nearest other one 2.2 km away

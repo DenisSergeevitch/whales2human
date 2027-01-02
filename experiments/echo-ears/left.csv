@@ -1,0 +1,42 @@
+sound,microphone,middle,echo,clicks,nearest_whale,its_echo,our_depth,depth_by_this_echo,clicks_are,at_the_delay,reason
+25 March,A,78,582,78,2,596,799,780,nothing known 63; whale 3 straight 4; whale 4 straight 3,whale 2 echo 46; nothing known 8; a click of another whale 7,an echo read beside its top
+25 March,A,94,384,54,3,397,699,676,whale 3 straight 53; whale 4 straight 1,nothing known 30; a click of another whale 16; whale 3 echo 5,an echo read beside its top
+25 March,A,264,421,35,3,458,809,746,whale 3 straight 15; nothing known 13; whale 4 straight 3,nothing known 24; a click of another whale 7; the same click's echo 1,an echo read beside its top
+25 March,A,294,438,41,3,501,885,777,nothing known 31; whale 2 straight 3; whale 1 straight 2,nothing known 29; a click of another whale 4; whale 1 echo 4,unknown
+25 March,A,734,902,31,2,927,1035,1005,nothing known 22; whale 3 straight 7; whale 1 echo 1,nothing known 22; a click of another whale 4; whale 1 straight 3,an echo read beside its top
+25 March,A,894,246,41,1,163,,,whale 2 straight 18; whale 1 straight 8; nothing known 4,a click of another whale 17; the whale's next click 15; nothing known 5,a click of another whale
+25 March,A,948,906,155,2,925,1099,1075,whale 2 straight 137; whale 3 straight 11; whale 1 straight 3,nothing known 65; the same click's echo 58; a click of another whale 22,an echo read beside its top
+25 March,A,1008,764,26,2,886,,,whale 2 straight 12; whale 2 echo 8; nothing known 3,the whale's next click 12; a click of another whale 10; nothing known 2,the whale's next click
+25 March,A,1034,896,34,2,879,1038,1060,whale 2 straight 26; nothing known 2; whale 1 straight 2,the same click's echo 23; a click of another whale 4; the whale's next click 3,an echo read beside its top
+25 March,A,1038,1420,25,2,877,,,whale 2 straight 14; whale 2 echo 5; whale 3 straight 3,the whale's next click 16; a click of another whale 8; whale 3 straight 1,the whale's next click
+25 March,A,1084,618,20,3,407,,,whale 2 straight 12; whale 2 echo 7; whale 3 straight 1,the whale's next click 17; a click of another whale 3,the whale's next click
+25 March,A,1128,1505,19,2,856,,,whale 2 straight 9; nothing known 5; whale 2 echo 5,the whale's next click 14; whale 2 straight 3; whale 2 echo 2,the whale's next click
+25 March,B,68,168,15,3,145,709,790,whale 3 straight 9; whale 1 straight 2; whale 3 echo 2,the same click's echo 8; a click of another whale 6; nothing known 1,an echo read beside its top
+25 March,B,968,336,20,1,317,585,619,whale 1 straight 20,the same click's echo 16; a click of another whale 3; the whale's next click 1,an echo read beside its top
+25 March,C,34,1056,21,1,361,,,whale 1 straight 9; whale 1 echo 7; whale 3 straight 4,the whale's next click 11; a click of another whale 6; nothing known 4,the whale's next click
+25 March,C,98,1539,22,1,357,,,whale 3 straight 5; whale 1 echo 4; whale 1 straight 4,a click of another whale 12; the whale's next click 8; nothing known 1,a click of another whale
+25 March,C,278,1045,13,3,330,,,whale 1 straight 4; nothing known 2; whale 1 echo 2,nothing known 5; a click of another whale 4; the whale's next click 4,unknown
+25 March,E,155,569,52,1,581,640,627,whale 1 straight 49; whale 2 straight 2; whale 4 echo 1,nothing known 25; a click of another whale 14; the same click's echo 13,an echo read beside its top
+25 March,E,240,582,36,1,601,647,627,whale 1 straight 34; whale 2 straight 1; whale 4 straight 1,the same click's echo 16; a click of another whale 10; nothing known 9,an echo read beside its top
+25 March,E,310,1556,22,1,609,,,whale 1 straight 16; nothing known 5; whale 2 straight 1,a click of another whale 7; nothing known 5; the whale's next click 5,a click of another whale
+25 March,E,410,929,39,1,658,,,whale 1 straight 28; whale 2 straight 5; whale 4 straight 3,the whale's next click 26; a click of another whale 9; nothing known 2,the whale's next click
+25 March,E,420,651,65,1,663,668,656,whale 1 straight 51; whale 2 straight 9; whale 4 echo 2,nothing known 24; a click of another whale 23; the same click's echo 17,an echo read beside its top
+25 March,E,550,107,16,2,233,,,whale 1 straight 5; nothing known 4; whale 3 straight 4,a click of another whale 9; nothing known 3; the whale's next click 1,a click of another whale
+25 March,E,580,1086,20,1,693,,,whale 1 straight 12; whale 2 straight 3; whale 3 straight 3,a click of another whale 7; the whale's next click 7; nothing known 4,a click of another whale
+25 March,E,740,683,30,1,717,648,617,whale 1 straight 28; whale 3 straight 2,the same click's echo 14; nothing known 6; a click of another whale 5,an echo read beside its top
+25 March,E,785,659,57,1,676,610,595,whale 1 straight 56; whale 3 echo 1,nothing known 29; the same click's echo 25; a click of another whale 3,an echo read beside its top
+25 March,E,845,311,15,3,296,714,746,whale 3 straight 8; whale 1 straight 4; whale 2 straight 2,a click of another whale 6; the same click's echo 6; nothing known 1,an echo read beside its top
+25 March,E,845,666,48,1,680,616,602,whale 1 straight 47; whale 3 echo 1,the same click's echo 28; nothing known 10; a click of another whale 7,an echo read beside its top
+25 March,E,855,406,20,2,393,1112,1147,nothing known 12; whale 1 straight 3; whale 3 echo 2,nothing known 11; whale 1 straight 3; a click of another whale 2,an echo read beside its top
+25 March,E,875,680,29,1,700,639,621,whale 1 straight 25; whale 3 straight 3; whale 3 echo 1,a click of another whale 12; nothing known 11; the same click's echo 3,an echo read beside its top
+25 March,E,905,659,41,1,685,624,600,whale 1 straight 34; whale 3 straight 4; whale 2 straight 3,a click of another whale 21; the same click's echo 10; nothing known 6,an echo read beside its top
+25 March,E,960,276,18,3,290,680,650,whale 3 straight 17; whale 1 straight 1,the same click's echo 8; nothing known 4; a click of another whale 3,an echo read beside its top
+25 March,E,1015,660,73,1,678,616,600,whale 1 straight 69; whale 2 echo 2; whale 2 straight 1,nothing known 29; the same click's echo 22; a click of another whale 19,an echo read beside its top
+25 March,F,105,387,16,3,270,,,whale 2 straight 5; whale 4 straight 4; whale 1 straight 3,a click of another whale 14; nothing known 2,a click of another whale
+25 March,F,115,1148,16,3,266,,,whale 2 straight 7; whale 4 straight 5; whale 1 straight 2,a click of another whale 7; the whale's next click 7; nothing known 1,a click of another whale
+"the test, second put back",G,803,100,20,1,824,,,nothing known 14; whale 1 echo 4; whale 1 straight 2,nothing known 8; whale 1 echo 8; the whale's next click 3,unknown
+"the test, second put back",G,1148,1569,14,1,672,,,whale 1 straight 11; whale 1 echo 2; nothing known 1,nothing known 7; the whale's next click 6; whale 1 echo 1,unknown
+"the test, second put back",G,1283,858,32,1,635,,,whale 1 echo 20; whale 1 straight 9; nothing known 3,the whale's next click 18; nothing known 13; whale 1 echo 1,the whale's next click
+"the test, second put back",G,1458,869,33,1,557,,,whale 1 echo 18; whale 1 straight 10; nothing known 5,the whale's next click 25; nothing known 8,the whale's next click
+"the test, second put back",I,630,969,11,1,287,,,whale 1 straight 11,nothing known 10; the whale's next click 1,unknown
+"the test, second put back",I,1440,1193,16,1,320,,,whale 1 straight 16,the whale's next click 16,the whale's next click

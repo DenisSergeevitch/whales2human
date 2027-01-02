@@ -1,0 +1,39 @@
+synthetic window, wrap, inclusivity, interpolation, censoring and tie checks passed
+file start dates UTC | instrument | files | total seconds before clipping
+20191111 384 72 33047.612
+20191111 705 72 32985.612
+20191112 384 72 33046.64
+20191112 705 72 32985.606
+A shift s | UTC | joint pairs | joint seconds | pairs >=60s | starts | disjoint
+-51 20191111 47 9774.75 47 6955 141
+-51 20191112 48 9979.752 48 7100 144
+-51 both 95 19754.502 95 14055 285
+A shift s | UTC | joint pairs | joint seconds | pairs >=60s | starts | disjoint
+-58 20191111 47 10103.75 47 7284 141
+-58 20191112 48 10315.752 48 7436 144
+-58 both 95 20419.502 95 14720 285
+A shift s | UTC | joint pairs | joint seconds | pairs >=60s | starts | disjoint
+-44 20191111 47 9445.75 47 6626 141
+-44 20191112 48 9643.752 48 6764 144
+-44 both 95 19089.502 95 13390 285
+distinct BLE exclusion lengths 18
+date | AIS rows | in 10km | invalid id/time | duplicates | kept | vessels
+20191111 7489088 0 0 0 0 0
+20191112 7587393 0 0 0 0 0
+both days kept 0 vessels 0
+test | bracketed | radius | reject-other | size/speed | length-match | name | kept | vessel-pairs | vessels | dates | pairs | sector | separated | both
+primary 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+A-58 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+A-44 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+90s 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+180s 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+3km 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+7km 0 0 0 0 0 0 0 0 0 0 0 0 0 0
++1h 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+A shift s | joint seconds | starts | disjoint via UTC-second array
+-51 19754.502 14055 285
+-58 20419.502 14720 285
+-44 19089.502 13390 285
+date | CSV rows | planar 10km | great-circle 10km
+20191111 7489088 0 0
+20191112 7587393 0 0

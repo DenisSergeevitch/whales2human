@@ -1,0 +1,14 @@
+1 to 3 min
+  front and rear                               +0.017 (-0.043 to +0.073), p 0.594, every day alike +0.004. 1138 pairs, 105 days
+      adeon-2018-2020                          +0.004 (-0.064 to +0.066), p 0.905, every day alike +0.001. 1024 pairs, 59 days
+      northeast-2022                           +0.058 (-0.048 to +0.169), p 0.300, every day alike +0.008. 114 pairs, 46 days
+      without ble20200609, 8% of the weight    +0.004 (-0.050 to +0.060), p 0.900, every day alike +0.003. 1069 pairs, 104 days
+    far ahead, difference above 1              -0.007 (-0.077 to +0.067), p 0.855, every day alike +0.021. 405 pairs, 58 days
+    beside, difference below 0.3, says little  +0.020 (-0.024 to +0.066), p 0.390, every day alike -0.037. 1423 pairs, 134 days
+4 to 6 min
+  front and rear                               -0.002 (-0.114 to +0.086), p 0.972, every day alike -0.050. 513 pairs, 55 days
+      adeon-2018-2020                          +0.048 (-0.026 to +0.117), p 0.223, every day alike +0.029. 489 pairs, 41 days
+      northeast-2022                           -0.277 (-0.656 to +0.101), p 0.335, every day alike -0.282. 24 pairs, 14 days
+      without ble20200609, 10% of the weight   -0.021 (-0.137 to +0.075), p 0.752, every day alike -0.054. 481 pairs, 54 days
+    far ahead, difference above 1              -0.193 (-0.451 to +0.023), p 0.141, every day alike -0.298. 151 pairs, 25 days
+    beside, difference below 0.3, says little  -0.095 (-0.197 to +0.002), p 0.077, every day alike -0.098. 689 pairs, 74 days

@@ -1,0 +1,173 @@
+daily labels 29 date sheet name prior_count gap_days group nearest latest gated
+2015-03-19 F&U 5722 0 None empty - - abstain
+2015-03-21 J 5987 0 None empty - - abstain
+2015-03-21 R 5732 0 None empty - - abstain
+2015-03-23 R 5732 1 2 single 5732 5732 abstain
+2015-03-23 R 5759 1 None single 5732 5732 abstain
+2015-03-25 J 5979 1 None single 5987 5987 abstain
+2015-03-25 J 5981 1 None single 5987 5987 abstain
+2015-03-26 F&U 5151 1 None single 5722 5722 abstain
+2015-03-26 F&U 5560 1 None single 5722 5722 abstain
+2015-03-31 F&U 5722 3 12 short 5151 5151,5560 abstain
+2015-04-06 R 5731 2 None new 5759 5732,5759 abstain
+2015-04-07 R 5759 3 15 short 5759 5731 abstain
+2015-04-08 F&U 5560 3 13 short 5151 5722 abstain
+2015-04-10 J 5979 3 16 short 5981 5979,5981 abstain
+2015-04-10 J 5987 3 20 short 5987 5979,5981 abstain
+2016-04-08 F&U 5560 3 366 long 5560 5560 abstain
+2016-04-22 A 5586 0 None empty - - abstain
+2016-04-22 A 5712 0 None empty - - abstain
+2016-04-22 A 5714 0 None empty - - abstain
+2016-04-22 A 6088 0 None empty - - abstain
+2016-04-26 A 5586 4 4 short 5714 5586,6088,5712,5714 abstain
+2016-04-26 A 5712 4 4 short 5714 5586,6088,5712,5714 abstain
+2016-04-30 A 5586 4 4 short 5714 5586,5712 abstain
+2016-05-12 J 5979 3 398 long 5979 5987,5979 abstain
+2016-05-13 J 5981 3 415 long 5979 5979 abstain
+2016-05-13 J 5987 3 399 long 5987 5979 abstain
+2016-05-16 F&U 5562 3 None new 5560 5560 abstain
+2016-05-16 F&U 5722 3 412 long 5560 5560 abstain
+2016-05-16 F&U 6058 3 None new 5151 5560 abstain
+empty queries 7 dates 3 pooled pulse/last 0 0 date pulse/last 0 0 gated {'abstain': 7}
+single queries 6 dates 3 pooled pulse/last 1/6 1/6 date pulse/last 1/6 1/6 gated {'abstain': 6}
+new queries 3 dates 2 pooled pulse/last 0 0 date pulse/last 0 0 gated {'abstain': 3}
+short queries 8 dates 6 pooled pulse/last 1/4 3/16 date pulse/last 1/4 1/6 gated {'abstain': 8}
+long queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+90+ queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+all new with history queries 8 dates 5 pooled pulse/last 0 0 date pulse/last 0 0 gated {'abstain': 8}
+omit 2015-03-19 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-03-21 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-03-23 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-03-25 queries 4 dates 4 pooled pulse/last 1/2 3/8 date pulse/last 1/2 3/8 gated {'abstain': 4}
+omit 2015-03-26 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-03-31 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-04-06 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-04-07 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2015-04-08 queries 5 dates 4 pooled pulse/last 3/5 1/10 date pulse/last 5/8 1/8 gated {'right': 1, 'abstain': 4}
+omit 2015-04-10 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 1/2 3/8 gated {'abstain': 5}
+omit 2016-04-08 queries 4 dates 3 pooled pulse/last 1/2 1/8 date pulse/last 1/2 1/6 gated {'abstain': 4}
+omit 2016-04-22 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2016-04-26 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2016-04-30 queries 5 dates 4 pooled pulse/last 3/5 3/10 date pulse/last 5/8 3/8 gated {'abstain': 5}
+omit 2016-05-12 queries 4 dates 3 pooled pulse/last 1/2 3/8 date pulse/last 1/2 5/12 gated {'abstain': 4}
+omit 2016-05-13 queries 3 dates 3 pooled pulse/last 2/3 1/2 date pulse/last 2/3 1/2 gated {'abstain': 3}
+omit 2016-05-16 queries 4 dates 3 pooled pulse/last 3/4 3/8 date pulse/last 5/6 1/2 gated {'abstain': 4}
+screen {'pulse': 133, 'low score': 439, 'flags': 1} retained 371
+row 69 nearest 44 0 latest 48 0 possible 0
+row 187 nearest 179 0 latest 179 0 possible 0
+row 190 nearest 187 0 latest 188 0 possible 0
+row 191 nearest 187 0 latest 188 0 possible 0
+row 197 nearest 191 0 latest 192 0 possible 0
+row 201 nearest 191 0 latest 192 0 possible 0
+row 289 nearest 263 0 latest 277 0 possible 0
+row 290 nearest 277 0 latest 277 0 possible 0
+row 350 nearest 326 0 latest 326 0 possible 1
+row 353 nearest 322 0 latest 333 0 possible 0
+row 354 nearest 322 0 latest 333 0 possible 0
+row 360 nearest 322 0 latest 339 0 possible 0
+row 383 nearest 322 0 latest 351 0 possible 0
+row 408 nearest 385 0 latest 392 1 possible 1
+row 412 nearest 354 0 latest 399 0 possible 0
+row 417 nearest 322 0 latest 399 0 possible 1
+row 420 nearest 394 0 latest 399 0 possible 0
+row 421 nearest 394 0 latest 399 0 possible 1
+row 429 nearest 339 0 latest 399 0 possible 1
+row 452 nearest 356 0 latest 415 0 possible 1
+row 472 nearest 444 0 latest 462 0 possible 0
+row 474 nearest 428 0 latest 472 0 possible 0
+row 478 nearest 430 0 latest 472 0 possible 0
+row 501 nearest 462 0 latest 474 0 possible 0
+row 508 nearest 472 0 latest 492 0 possible 0
+row 514 nearest 472 0 latest 501 0 possible 1
+row 523 nearest 472 0 latest 501 1 possible 1
+row 529 nearest 488 0 latest 511 0 possible 0
+row 541 nearest 508 1 latest 521 0 possible 1
+row 544 nearest 514 0 latest 524 0 possible 0
+row 558 nearest 480 0 latest 544 0 possible 1
+row 560 nearest 501 0 latest 544 0 possible 0
+row 562 nearest 508 0 latest 544 0 possible 1
+row 563 nearest 511 0 latest 544 0 possible 0
+row 564 nearest 521 0 latest 562 0 possible 0
+row 568 nearest 560 0 latest 564 0 possible 0
+row 571 nearest 565 0 latest 565 0 possible 0
+row 572 nearest 564 0 latest 565 0 possible 0
+row 573 nearest 564 0 latest 565 1 possible 1
+row 584 nearest 572 0 latest 574 0 possible 0
+row 586 nearest 572 0 latest 574 0 possible 0
+row 593 nearest 568 0 latest 586 0 possible 0
+row 596 nearest 568 0 latest 586 0 possible 0
+row 598 nearest 568 0 latest 586 0 possible 0
+row 608 nearest 584 0 latest 597 0 possible 0
+row 610 nearest 584 0 latest 598 0 possible 0
+row 617 nearest 586 0 latest 598 0 possible 0
+row 647 nearest 617 0 latest 634 0 possible 0
+row 693 nearest 679 0 latest 687 0 possible 0
+row 702 nearest 679 0 latest 687 0 possible 0
+row 705 nearest 695 0 latest 698 0 possible 0
+row 713 nearest 705 0 latest 706 0 possible 0
+row 714 nearest 705 0 latest 706 0 possible 0
+row 715 nearest 705 0 latest 706 0 possible 0
+row 718 nearest 714 0 latest 715 0 possible 0
+row 719 nearest 714 0 latest 715 0 possible 0
+row 720 nearest 714 0 latest 719 0 possible 1
+row 721 nearest 714 0 latest 719 0 possible 0
+row 722 nearest 714 0 latest 719 0 possible 0
+row 726 nearest 714 0 latest 719 0 possible 0
+row 740 nearest 728 0 latest 733 0 possible 0
+row 745 nearest 728 1 latest 733 1 possible 1
+row 748 nearest 740 0 latest 740 0 possible 0
+row 779 nearest 758 0 latest 766 0 possible 0
+row 793 nearest 740 0 latest 777 0 possible 0
+row 811 nearest 803 1 latest 807 1 possible 1
+row 818 nearest 793 0 latest 807 0 possible 0
+row 824 nearest 804 0 latest 821 1 possible 1
+row 827 nearest 818 0 latest 821 0 possible 0
+row 832 nearest 802 0 latest 821 0 possible 0
+row 835 nearest 818 0 latest 826 0 possible 0
+row 890 nearest 883 0 latest 885 0 possible 0
+row 2409 nearest 2397 0 latest 2402 0 possible 1
+row 2571 nearest 2563 0 latest 2563 0 possible 0
+row 2574 nearest 2560 0 latest 2571 0 possible 0
+row 2584 nearest 2580 0 latest 2580 0 possible 0
+row 2585 nearest 2571 0 latest 2580 0 possible 0
+row 2587 nearest 2585 0 latest 2585 0 possible 0
+row 2617 nearest 2610 0 latest 2611 0 possible 0
+row 1276 nearest 1264 0 latest 1268 0 possible 0
+row 1277 nearest 1264 0 latest 1276 0 possible 0
+row 1282 nearest 1276 0 latest 1276 0 possible 0
+row 1284 nearest 1282 0 latest 1282 0 possible 0
+row 1308 nearest 1305 0 latest 1306 0 possible 0
+row 1360 nearest 1354 0 latest 1355 0 possible 0
+row 1366 nearest 1355 0 latest 1361 0 possible 0
+row 1367 nearest 1355 0 latest 1361 0 possible 0
+row 1372 nearest 1361 0 latest 1361 0 possible 0
+row 1376 nearest 1372 0 latest 1372 0 possible 1
+row 1390 nearest 1376 1 latest 1380 0 possible 1
+row 1392 nearest 1376 0 latest 1380 0 possible 1
+60 1705-264 {'recent': 17, 'under two': 6}
+60 1705-97 {'under two': 5, 'recent': 9, 'tested': 6, 'pulse': 0, 'last': 0, 'possible': 0}
+60 1706-121 {'recent': 13, 'under two': 3}
+60 1706-168 {'under two': 1}
+60 1706-285 {'under two': 11, 'recent': 32, 'tested': 12, 'pulse': 1, 'last': 0, 'possible': 3, 'coverage gap': 1}
+60 1706-41 {'under two': 7, 'recent': 10, 'tested': 6, 'pulse': 0, 'last': 0, 'possible': 0}
+60 1706-58 {'under two': 13, 'recent': 138, 'tested': 66, 'pulse': 3, 'last': 6, 'possible': 16}
+60 1706-77 {'coverage gap': 14, 'tested': 1, 'pulse': 0, 'last': 0, 'possible': 1}
+60 total {'under two': 46, 'recent': 219, 'tested': 91, 'pulse': 4, 'last': 6, 'possible': 20, 'coverage gap': 15}
+30 1705-264 {'recent': 17, 'under two': 6}
+30 1705-97 {'under two': 5, 'recent': 8, 'tested': 7, 'pulse': 0, 'last': 1, 'possible': 1}
+30 1706-121 {'recent': 13, 'under two': 3}
+30 1706-168 {'under two': 1}
+30 1706-285 {'under two': 11, 'recent': 31, 'tested': 13, 'pulse': 1, 'last': 1, 'possible': 4, 'coverage gap': 1}
+30 1706-41 {'under two': 7, 'recent': 10, 'tested': 6, 'pulse': 0, 'last': 0, 'possible': 0}
+30 1706-58 {'under two': 11, 'recent': 130, 'tested': 76, 'pulse': 5, 'last': 7, 'possible': 24}
+30 1706-77 {'coverage gap': 14, 'tested': 1, 'pulse': 0, 'last': 0, 'possible': 1}
+30 total {'under two': 44, 'recent': 209, 'tested': 103, 'pulse': 6, 'last': 9, 'possible': 30, 'coverage gap': 15}
+120 1705-264 {'recent': 17, 'under two': 6}
+120 1705-97 {'recent': 10, 'under two': 5, 'tested': 5, 'pulse': 0, 'last': 0, 'possible': 0}
+120 1706-121 {'recent': 14, 'under two': 2}
+120 1706-168 {'under two': 1}
+120 1706-285 {'under two': 14, 'recent': 33, 'tested': 8, 'pulse': 1, 'last': 0, 'possible': 2, 'coverage gap': 1}
+120 1706-41 {'under two': 9, 'recent': 10, 'tested': 4, 'pulse': 0, 'last': 0, 'possible': 0}
+120 1706-58 {'under two': 22, 'recent': 151, 'tested': 44, 'pulse': 1, 'last': 1, 'possible': 4}
+120 1706-77 {'coverage gap': 14, 'tested': 1, 'pulse': 1, 'last': 1, 'possible': 1}
+120 total {'under two': 59, 'recent': 235, 'tested': 62, 'pulse': 3, 'last': 2, 'possible': 7, 'coverage gap': 15}

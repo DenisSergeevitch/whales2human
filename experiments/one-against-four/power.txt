@@ -1,0 +1,13 @@
+400 draws from the known season, days of the new one: BLE 49, CHB 6, HAT 29, JAX 24, SAV 23, VAC 36, WIL 43
+1 false lines: holds in 100 of 100
+1 true lines: holds in 100 of 100
+2 all: holds in 98 of 100
+2 echoes: holds in 100 of 100
+2 faint: holds in 98 of 100
+2 lines: holds in 100 of 100
+2 lost: holds in 100 of 100
+2 loud: holds in 100 of 100
+3 distance: holds in 100 of 100
+4 waves: holds in 100 of 100
+4 waves, half the effect: holds in 72 of 100
+all four: holds in 100 of 100

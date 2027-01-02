@@ -1,0 +1,5 @@
+# Does one high-volume date control the sign?
+
+Exploratory sensitivity to the [certificate plan](plan.md) on the same #3606 scene maps. The published equal-date interval and imbalance (974 of 1,209 starts on one date) are known. Compare equal-date to equal-start gains. For each date and pooled weighting sum scene scores for unchanged, all pairs exchanged simultaneously, and separate scene minima and maxima. Divide each date by its own starts before averaging for equal dates, or divide pooled raw sums by all starts for equal starts. Show each date's pairs and contribution to interval width. Repeat both pooled schemes after omitting the largest date, without retraining.
+
+Compute the minimum exchanges needed to reverse the recorded sign and the minimum locks to preserve it by the parent dynamic programs, reversing gain orientation for a positive baseline. Report unattainable flips and treat ±1e-10 bits per start as unresolved. A one-sided interval under equal starts would qualify the date-weighted ambiguity. The two averages answer different questions. No identification or assumed swap probabilities.

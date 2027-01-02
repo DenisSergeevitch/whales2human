@@ -1,0 +1,45 @@
+groups 139 dates 12 answered 76 came 23 heads 55
+   all                                                      answered 19 of 76 came (25%) | silent 4 of 63 (6%) | Fisher p 0.005
+
+1. the planned test and its neighbours
+PLANNED: answer at least 1 s before                        17 of 23, waiting  8.9 | excess +6.66 | link +1.55 (4.7 times) | p 0.0010 | dates up 11 of 11
+   link 1.5 put in: excess +0.18, p 0.8975 (refused from above only if below 0 and p < .05)
+answer at least 0 s before                                 18 of 23, waiting  9.8 | excess +6.67 | link +1.54 (4.7 times) | p 0.0010 | dates up 11 of 11
+answer at least 2 s before                                 14 of 23, waiting  8.1 | excess +4.52 | link +1.05 (2.9 times) | p 0.0068 | dates up 9 of 11
+answer at least 3 s before                                 12 of 23, waiting  7.1 | excess +3.73 | link +0.95 (2.6 times) | p 0.1445 | dates up 8 of 11
+head in place of the answer                                15 of 23, waiting  7.5 | excess +5.81 | link +1.27 (3.6 times) | p 0.0312 | dates up 9 of 11
+head (at any time) held equal                              17 of 23, waiting  8.9 | excess +5.38 | link +1.31 (3.7 times) | p 0.0010 | dates up 11 of 11
+
+2. the forecast at 5 s, each date from the others
+   groups 131, came later 15, answered by then 48 | error taken off -2.0%
+
+3. only groups that had shown they noticed the sound (chosen by the reviewer, after the score)
+   lifted a head at some time                               answered 14 of 42 came (33%) | silent 3 of 13 (23%) | Fisher p 0.733
+   never lifted a head                                      answered 5 of 34 came (15%) | silent 1 of 50 (2%) | Fisher p 0.038
+only groups that lifted a head at some time                13 of 17, waiting  9.5 | excess +3.76 | link +1.27 (3.6 times) | p 0.0137 | dates up 8 of 10
+only groups that never lifted a head                        4 of 6, waiting  1.9 | excess +0.92 | link +0.92 (2.5 times) | p 0.5000 | dates up 3 of 5
+like with like: head up by then or not                     17 of 23, waiting 11.6 | excess +5.10 | link +1.23 (3.4 times) | p 0.0039 | dates up 9 of 11
+   comers whose group had a head up by then: 13 of 17 had answered, waiting groups with a head up 9.7
+
+4. the sound itself lasted 7 to 10 s (three calls): what began while it still played
+   by 7 s: approaches 11 of 23, answers 63 of 76
+   by 10 s: approaches 15 of 23, answers 73 of 76
+approaches after 10 s only                                  7 of 8, waiting  4.0 | excess +2.41 | link +2.04 (7.7 times) | p 0.0312 | dates up 6 of 6
+approaches within 10 s only                                10 of 15, waiting  4.9 | excess +4.25 | link +1.42 (4.1 times) | p 0.0156 | dates up 7 of 7
+
+5. played tracks
+   tracks 28 | with an approach 19 | most approaches on one track 3
+
+6. rows of the table that contradict themselves (call played)
+   "did not come" but with an approach time (duration 0): group 25 at 8 s, silent, group 53 at 5 s, silent, group 80 at 13 s, answered, group 129 at 3 s, silent, group 130 at 11 s, answered
+   "no answer" but with an answer time: group 136 at 5.4 s, 1 calls, 4 in the minute before, stayed, group 160 at 0.8 s, 2 calls, 3 in the minute before, came
+   those approach times count as coming                     answered 21 of 76 came (28%) | silent 7 of 63 (11%) | Fisher p 0.019
+those approach times count as coming                       19 of 28, waiting 10.9 | excess +6.85 | link +1.25 (3.5 times) | p 0.0044 | dates up 11 of 12
+   those answer times count as answers                      answered 20 of 78 came (26%) | silent 3 of 61 (5%) | Fisher p 0.001
+those answer times count as answers                        18 of 23, waiting  9.0 | excess +7.27 | link +1.80 (6.0 times) | p 0.0010 | dates up 11 of 11
+   both                                                     answered 22 of 78 came (28%) | silent 6 of 61 (10%) | Fisher p 0.010
+both                                                       20 of 28, waiting 11.1 | excess +7.22 | link +1.39 (4.0 times) | p 0.0044 | dates up 11 of 12
+both, answer at least 3 s before                           15 of 28, waiting  8.8 | excess +4.82 | link +1.03 (2.8 times) | p 0.1211 | dates up 9 of 12
+
+7. where the 15 that came after 5 s stood at 5 s
+   answered by 5 s: 7 | answered later, then came: 4 | came first, answered later: 1 | never answered: 3

@@ -1,0 +1,15 @@
+cut 11.800000190734863 rounds back 104859 above 52429
+cut 0.4000000059604645 rounds back 335546 above 167772
+example 20220506T132110Z 0 (1, 0)
+example 20220506T132110Z 64 (1, -1)
+example 20220506T132110Z 128 (1, 1)
+example 20220506T132110Z 192 (1, 0)
+example 20220506T132110Z 511 (1, 0)
+example 20240711T204124Z 0 (0, 0)
+example 20240711T204124Z 1 (0, 0)
+example 20240711T204124Z 2 (0, 0)
+example 20240711T204124Z 3 (1, 2)
+files, boxes, sum of file assignments 470 1264 1002270570806275
+brute force files, masks 217 11267
+Coverage, global suppression, gap paths, active bins and masks agree.
+Every necessary bit has a replayed pair differing only there.

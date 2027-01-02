@@ -1,0 +1,8 @@
+perfect bits, n, randomized tie, power in millionths (floor) 50 42 949823
+perfect bits, n, randomized tie, power in millionths (floor) 51 43 950558
+n, threshold, max mean votes, errors in millionths (ceiling) 97 81 679 45625 46818
+n, threshold, max mean votes, errors in millionths (ceiling) 94 80 564 44945 42798
+n, threshold, max mean votes, errors in millionths (ceiling) 64 55 525/2 46616 48085
+race, upper low, lower high, mean work bounds 209/273 748/819 525/128 1375/384
+sequential upper bounds in thousandths (ceiling), windows and votes 40667 166799
+sequential upper bounds in thousandths (ceiling), windows and votes 42343 151617

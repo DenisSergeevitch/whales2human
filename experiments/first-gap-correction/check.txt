@@ -1,0 +1,59 @@
+T-936 scorer MAE column pairs [(2, 3), (4, 3), (5, 3), (6, 3), (0, 1)] last pair replays T-921
+Derived from rounded tables. Gains are control MAE minus cue MAE.
+T-921 alternate history gains by date Radius Return Cross Revisit
+2014-04-16 106b 5 +0.0119470 -0.0150370 -0.0078090 -0.0158540
+2014-04-24 114b 6 -0.0008230 -0.0020600 -0.0027500 -0.0200240
+2015-03-19 078c 2 -0.0163270 +0.0215800 +0.0025600 -0.0158230
+2015-03-31 090b 12 +0.0080000 -0.0021660 +0.0004730 -0.0019330
+2015-04-01 091b 12 -0.0016820 +0.0030450 -0.0012140 -0.0052610
+2015-04-10 100b 9 +0.0004840 -0.0062920 -0.0008230 +0.0002040
+T-921 panel gains by measure vs history, substitution, training median
+Original Radius +0.0004120 +0.0097640 +0.0234970
+Alternate Radius +0.0002660 +0.0073830 +0.0438100
+  daily mean +0.0002665 dates won 3/6
+Original Return +0.0000950 -0.0008490 +0.0208820
+Alternate Return -0.0001550 +0.0091670 +0.0353990
+  daily mean -0.0001550 dates won 2/6
+Original Cross +0.0003850 +0.0013850 +0.0045480
+Alternate Cross -0.0015930 -0.0007750 +0.0363610
+  daily mean -0.0015938 dates won 2/6
+Original Revisit +0.0017080 -0.0036470 +0.0101260
+Alternate Revisit -0.0097810 +0.0038170 +0.0771010
+  daily mean -0.0097818 dates won 1/6
+T-936 gains vs unordered, second, third, ensemble
+Original n 137 dates 9 supported True
+2014-04-16 106a 4 -0.0081220 -0.0057920 -0.0010860 -0.0022930
+2014-04-29 119a 7 -0.0003450 +0.0000660 +0.0006550 +0.0002400
+2015-03-02 061b 39 +0.0027690 +0.0027030 +0.0019840 +0.0015620
+2015-03-19 078a 11 +0.0012410 +0.0009030 +0.0011020 +0.0006680
+2015-03-26 085a 28 +0.0059440 +0.0049920 +0.0035740 +0.0028550
+2015-03-31 090a 22 -0.0013840 +0.0006260 -0.0040900 -0.0013140
+2015-04-01 091a 11 +0.0036760 +0.0036150 +0.0024150 +0.0020100
+2015-04-07 097a 11 +0.0023390 +0.0020440 +0.0053710 +0.0020030
+2015-04-10 100a 4 +0.0018490 +0.0015490 +0.0008870 +0.0008120
+  mean of date gains +0.0008852 +0.0011896 +0.0012013 +0.0007270 dates won 6 8 7 7
+  from panel MAEs +0.0008850 +0.0011900 +0.0012020 +0.0007270 minimum 0.000727 T-921 replay 0.000412 five-output minimum 0.000412
+Alternate n 46 dates 6 supported True
+2014-04-16 106b 5 +0.0122820 +0.0121500 +0.0053170 +0.0058220
+2014-04-24 114b 6 -0.0007730 -0.0002950 +0.0013110 -0.0001830
+2015-03-19 078c 2 -0.0065500 -0.0038990 +0.0017390 -0.0007200
+2015-03-31 090b 12 +0.0046740 +0.0025870 +0.0098340 +0.0041410
+2015-04-01 091b 12 -0.0011000 -0.0011670 -0.0010170 -0.0007280
+2015-04-10 100b 9 +0.0002660 -0.0000150 +0.0002730 +0.0000860
+  mean of date gains +0.0014665 +0.0015602 +0.0029095 +0.0014030 dates won 3 2 5 3
+  from panel MAEs +0.0014670 +0.0015610 +0.0029100 +0.0014030 minimum 0.001403 T-921 replay 0.000266 five-output minimum 0.000266
+May n 12 dates 2 supported False
+2016-05-12 133a 5 +0.0043320 +0.0074880 +0.0037020 +0.0037300
+2016-05-13 134a 7 -0.0012210 -0.0023340 +0.0003630 -0.0006570
+  mean of date gains +0.0015555 +0.0025770 +0.0020325 +0.0015365 dates won 1 1 2 1
+  from panel MAEs +0.0015560 +0.0025770 +0.0020320 +0.0015360 minimum 0.001536 T-921 replay 0.003675 five-output minimum 0.001536
+Reported in T-2669. This table check can be run without sensor files.
+0321 Original published, whole, mixed 0.00041 0.00045 0.001313
+0321 Alternate published, whole, mixed 0.00027 -0.0024 -0.003684
+0327 Original published, whole, mixed 0.00041 0.00045 0.001313
+0327 Alternate published, whole, mixed 0.00027 -0.0024 -0.003684
+T-936 alternate vs unordered, posture-audit README 0.00147 to -0.00039
+T-921 alternate vs history 0.00027 to -0.00240
+Each supported comparison needs a positive gain. Loss or tie retires it.
+Reported whole-posture gains fail separately True True
+Use recount.py with S06 to recover all four repaired T-936 gains.

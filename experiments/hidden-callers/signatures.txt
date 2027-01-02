@@ -1,0 +1,4 @@
+140 pairs checked | all groupings of 2 to 5 states | two frequency laws
+Exact word sums at lengths 3 to 5 | lags 1 to 8 | all visible groupings
+Three states | beta 0 | true switch 53/80 | iid 5/8 | E[D3] 11/400 | first reporter switch 11/20 | second reporter switch 31/80 | joint switch 53/80
+Three states | beta 3/10 | true switch 47/80 | iid 5/8 | E[D3] -3/400 | first reporter switch 11/20 | second reporter switch 5/16 | joint switch 47/80

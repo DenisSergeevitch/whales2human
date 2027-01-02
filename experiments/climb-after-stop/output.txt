@@ -1,0 +1,42 @@
+Climb after a stop: frozen score
+
+  cases 2011: 223 after the stop of a neighbour that was not sinking (A), 214 after the stop of a sinking one (B), 1574 without a stop
+  encounters 38, with A 24; station-days 54, with A 34
+  recordings 254, with A 99; listeners (recording and whale) 648
+  recordings that hold A and other cases: 88, with 211 A cases, in 21 encounters
+  2017-2018: cases 619, A 80, B 82, encounters 8, with A 6
+  2018-2019: cases 632, A 77, B 73, encounters 17, with A 9
+  2019-2020: cases 760, A 66, B 59, encounters 13, with A 9
+  A by site: ble 218, sav 4, wil 1
+  heaviest encounters by A: ble20180910 70, ble20191003 27, ble20200703 26, ble20191028 22, ble20200626 19 (31% in the first)
+
+Extra climb over two minutes after the stop of a neighbour that was not sinking: +3.500 m (95% -1.030 to +7.336), K* = 18.0 m, 4000 resamples of 38 encounters
+  after the stop of a sinking neighbour: +3.384 m (-2.742 to +10.835)
+  other coefficients: last_climb +0.6321, depth_100m +15.0769, company -4.1627, company_last_climb -0.1599
+Decoy stops from other station-days, 200 rotations (0 skipped), 69.0 decoy A cases on average: mean -0.337, sd 5.389, range -14.627 to +12.954; 53 at or above the real one, p = 0.2687
+Stops dealt again inside each recording, 1999 deals: mean +0.139, sd 3.578, range -11.046 to +10.993; 360 at or above the real one, p = 0.1805
+Each encounter left out: +2.727 to +4.274, 38 of 38 above 0
+Forecast of each encounter from the others: squared error 2961755.7 without A, 2961305.4 with it, gain +0.0152%
+Without the encounter ble20180910: +3.845 (-2.472 to +8.811), 153 A in 1546 cases, 37 encounters
+2017-2018: +0.724 (-42.975 to +3.396), 80 A in 619 cases, 8 encounters
+2018-2019: +9.770 (+4.076 to +13.020), 77 A in 632 cases, 17 encounters
+2019-2020: +1.843 (-8.120 to +11.405), 66 A in 760 cases, 13 encounters
+
+Verdict by the frozen rule: REFUTED
+
+Checks without a vote
+  every stop as one cue, sinking or not: +3.443 (-0.377 to +7.581), 437 A in 2011 cases, 38 groups
+  the neighbour rose by 18 m or more in its last minute: +2.582 (-7.259 to +7.670), 133 A in 2011 cases, 38 groups
+  between and within recordings together (one mean for all): -1.579 (-6.565 to +6.296), 223 A in 2011 cases, 38 groups
+  station-days drawn in place of encounters: +3.500 (-1.530 to +8.563), 223 A in 2011 cases, 54 groups
+  no own history and no company (stops alone): -8.423 (-14.997 to +0.189), 223 A in 2011 cases, 38 groups
+  one minute, from the stop minute to the next: +1.497 (-2.079 to +5.147), 216 A in 1945 cases, 38 groups
+  the minute before the stop (had the climb begun?): -3.527 (-8.231 to +2.913), 223 A in 2011 cases, 38 groups
+  stops for the rest of the recording only: +4.671 (-1.896 to +8.190), 178 A in 1966 cases, 38 groups
+  without A beside a new track (a track that may only have broken): -1.010 (-6.858 to +3.833), 119 A in 1907 cases, 38 groups
+  with the minutes the listener has been heard in place of the company: +0.878 (-2.676 to +6.169), 223 A in 2011 cases, 38 groups
+  recordings of 4 or 5 minutes: -25.004 (-58.511 to +3.667), 26 A in 259 cases, 27 groups
+  recordings of 9 or 18 minutes: +4.866 (+1.162 to +9.554), 197 A in 1752 cases, 28 groups
+  stopped whale at most 494 m nearer or farther from the recorder than the listener: +2.964 (-1.457 to +8.051), 112 A in 1900 cases, 38 groups
+  stopped whale more than 494 m nearer or farther: +3.755 (-5.474 to +10.746), 111 A in 1899 cases, 38 groups
+  listener has no depth in minute s+1: 98 of 321 after A (30.5%), 99 of 315 after B (31.4%), 424 of 1999 otherwise (21.2%)

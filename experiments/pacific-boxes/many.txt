@@ -1,0 +1,15 @@
+clock errors up to 300 us, noise 1
+641 m: 36 of 36 whales found, 1 trains of nobody | course error 0, largest 15 deg | range error 0, largest 0.01 | speed error 0, largest 0.2 m/s | clocks 0.4, largest 9.2 us
+1314 m: 30 of 36 whales found, 5 trains of nobody | course error 0.5, largest 8 deg | range error 0, largest 0.01 | speed error 0, largest 0.5 m/s | clocks 0.45, largest 10 us
+2195 m: 1 of 36 whales found, 0 trains of nobody | course error 3, largest 3 deg | range error 0.01, largest 0.01 | speed error 0.4, largest 0.4 m/s | clocks 3.95, largest 20.6 us
+2657 m: 0 of 36 whales found, 0 trains of nobody | course error none deg | range error none | speed error none m/s | clocks 7.9, largest 38.3 us
+clock errors up to 300 us, noise 0.3
+641 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0.01 | speed error 0, largest 0.1 m/s | clocks 0.2, largest 3.1 us
+1314 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0 | speed error 0, largest 0.1 m/s | clocks 0.4, largest 2.1 us
+2195 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0 | speed error 0, largest 0.1 m/s | clocks 0.35, largest 2.1 us
+2657 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0 | speed error 0, largest 0.1 m/s | clocks 0.3, largest 4.9 us
+clock errors up to 300 us, noise 0.1
+641 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0.01 | speed error 0, largest 0.1 m/s | clocks 0.2, largest 3 us
+1314 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0 | speed error 0, largest 0.1 m/s | clocks 0.3, largest 1.9 us
+2195 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0 | speed error 0, largest 0.1 m/s | clocks 0.25, largest 5.9 us
+2657 m: 36 of 36 whales found, 0 trains of nobody | course error 0, largest 1 deg | range error 0, largest 0 | speed error 0, largest 0.1 m/s | clocks 0.35, largest 2.7 us

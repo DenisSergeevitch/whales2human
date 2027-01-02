@@ -1,0 +1,15 @@
+pair site eligible base recent level
+1 JAX 22 9 10 10
+2 WIL 35 33 33 33
+3 HAT 15 7 7 7
+4 CHB 23 4 7 5
+5 HAT 19 11 11 11
+6 HAT 45 41 41 41
+total 159 105 109 107
+omit recent-base_pp recent-level_pp
+none +2.93149 +1.44928
+CHB +0.90909 +0.00000
+HAT +5.86298 +2.89855
+JAX +2.60870 +1.73913
+WIL +3.51779 +1.73913
+pass False

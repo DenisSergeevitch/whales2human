@@ -1,0 +1,39 @@
+gulf: 11244 rows put into the sound of 801 recordings
+   as loud as the real rows, 0 near: 3928 rows, 88% of the clicks heard, 58% found as a steady row
+   as loud as the real rows, 1 near: 2288 rows, 84% of the clicks heard, 56% found as a steady row
+   as loud as the real rows, 2 near: 992 rows, 81% of the clicks heard, 52% found as a steady row
+   as loud as the real rows, 3 or more near: 288 rows, 69% of the clicks heard, 42% found as a steady row
+   5 dB fainter, 0 near: 1964 rows, 65% of the clicks heard, 37% found as a steady row
+   5 dB fainter, 1 near: 1144 rows, 62% of the clicks heard, 37% found as a steady row
+   5 dB fainter, 2 near: 496 rows, 56% of the clicks heard, 31% found as a steady row
+   5 dB fainter, 3 or more near: 144 rows, 53% of the clicks heard, 25% found as a steady row
+       to 14  dB above the usual noise of the day: none near 21% of 1663, one near 17% of 932, two or more near 10% of 516
+    14 to 17  dB above the usual noise of the day: none near 53% of 1115, one near 49% of 678, two or more near 41% of 380
+    17 to 20  dB above the usual noise of the day: none near 63% of 886, one near 58% of 512, two or more near 51% of 322
+    20 to 25  dB above the usual noise of the day: none near 66% of 1218, one near 67% of 708, two or more near 59% of 365
+    25 to     dB above the usual noise of the day: none near 73% of 1010, one near 73% of 602, two or more near 70% of 337
+   calls of the days that carry the result: 87, of 1874 whales
+   with the loss that the real rows have: the loss alone would give x0.89 (0.82 to 0.95) for each whale near; measured x0.61; without the loss x0.69 (0.47 to 1.01)
+      -> THE LOSS MAY EXPLAIN IT
+   with the loss of rows 5 dB fainter: the loss alone would give x0.88 (0.78 to 0.97) for each whale near; measured x0.61; without the loss x0.69 (0.47 to 1.01)
+      -> THE LOSS MAY EXPLAIN IT
+entrance: 45468 rows put into the sound of 2284 recordings
+   as loud as the real rows, 0 near: 13748 rows, 82% of the clicks heard, 65% found as a steady row
+   as loud as the real rows, 1 near: 12716 rows, 81% of the clicks heard, 63% found as a steady row
+   as loud as the real rows, 2 near: 3520 rows, 81% of the clicks heard, 60% found as a steady row
+   as loud as the real rows, 3 or more near: 328 rows, 78% of the clicks heard, 52% found as a steady row
+   5 dB fainter, 0 near: 6874 rows, 46% of the clicks heard, 29% found as a steady row
+   5 dB fainter, 1 near: 6358 rows, 45% of the clicks heard, 28% found as a steady row
+   5 dB fainter, 2 near: 1760 rows, 44% of the clicks heard, 25% found as a steady row
+   5 dB fainter, 3 or more near: 164 rows, 39% of the clicks heard, 21% found as a steady row
+       to 14  dB above the usual noise of the day: none near 22% of 8824, one near 21% of 8196, two or more near 18% of 2448
+    14 to 17  dB above the usual noise of the day: none near 67% of 5440, one near 65% of 5138, two or more near 60% of 1586
+    17 to 20  dB above the usual noise of the day: none near 80% of 3693, one near 79% of 3325, two or more near 77% of 966
+    20 to 25  dB above the usual noise of the day: none near 87% of 1963, one near 86% of 1775, two or more near 80% of 546
+    25 to     dB above the usual noise of the day: none near 91% of 702, one near 90% of 640, two or more near 88% of 226
+   calls of the days that carry the result: 175, of 7578 whales
+   with the loss that the real rows have: the loss alone would give x0.96 (0.93 to 0.98) for each whale near; measured x0.56; without the loss x0.59 (0.43 to 0.75)
+      -> THE LOSS DOES NOT EXPLAIN IT
+   with the loss of rows 5 dB fainter: the loss alone would give x0.94 (0.89 to 0.99) for each whale near; measured x0.56; without the loss x0.60 (0.44 to 0.77)
+      -> THE LOSS DOES NOT EXPLAIN IT
+entrance, 2284 recordings: if every whale called at its own pace, the loss would give g = 1.04 (0.97 to 1.12) instead of 1

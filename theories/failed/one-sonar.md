@@ -8,6 +8,10 @@
 
 This is exploratory. All nine dates had been used for other questions.
 
+*Added on 25 December 2026:* the plan left four rules open, found by @Danikanik in [#2598](https://github.com/DenisSergeevitch/whales2human/pull/2598), and in one of them its word "unchanged" was wrong. [All 48 readings](../../experiments/one-sonar/plan.md#added-on-25-december-2026-rules-this-text-left-open) give 1.09 to 1.11 for the planned ratio and 1.07 to 1.10 from the end of the dive. In one of them the test from the end passes its limit too (p = .023), found by @DenisSergeevitch in [review](https://github.com/DenisSergeevitch/whales2human/pull/2921).
+
+**The excess rests on one joint hunt of 2021 whose end is doubtful.** After two minutes of silence both tags list the same clicks, 36 of 37 within 20 ms, so probably one whale's. [T-1229](../current/companion-stop.md) drops dives that end within 60 s of a shared click, and we did not. With its rule the planned ratio is 1.01 (0.93–1.09) and the one from the end 0.98 (0.90–1.07), three stretches fewer ([check](../../experiments/one-sonar/tail.txt), found after the fact, no sound heard). So "silent together" stays withdrawn. Taking turns is still not seen, but a weak form of it is ruled out less well than this page says below.
+
 ## The idea
 
 A hunting sperm whale clicks once or twice a second and listens for echoes. A companion close by hears them too. We asked, second by second, whether one whale's silences fall where the other clicks.
@@ -38,8 +42,8 @@ The nearest work is [T-1255](neighbour-clicks.md): on untagged whales, pauses di
 | Same time since the dive began | 1.11 (1.00–1.22) | .023 | 1.02 to 1.14 |
 | **Same time before the dive ended** | **1.07 (0.97–1.18)** | **.062** | 1.00 to 1.09 |
 
-- **"Silent together" does not hold.** Matched to the end of the dive, where the long silences are, it misses the limit, and without 2021 it is 1.00.
-- **Taking turns is still not seen.** If a fifth of the silences that meet were dropped, this test would give about 0.91. Both lower limits are above that.
+- **"Silent together" does not hold.** Matched to the end of the dive, where the long silences are, it misses the limit, and without 2021 it is 1.00. In one other reading of the rules it passes, but not without the doubtful end of 2021 (see the top).
+- **Taking turns is still not seen.** If a fifth of the silences that meet were dropped, this test would give about 0.91. Both lower limits are above that. *Without the doubtful ends they are .93 and .90 (25 December).*
 
 ## Where the excess sits
 
@@ -52,7 +56,7 @@ All of this was found after the score ([checks](../../experiments/one-sonar/chec
 | Only silences up to 30 s | 1.01 (0.94–1.10) |
 | Without one stretch of 2021 (recount) | 1.02, p .25 |
 
-- **The eight longest silences of both whales all fall in the last five minutes of a joint hunt.** The longest, 124 s in 2021, ends about 22 s before the hunt does.
+- **The eight longest silences of both whales all fall in the last five minutes of a joint hunt.** The longest, 124 s in 2021, ends about 22 s before the hunt does. *It is probably no joint silence, see the top (25 December).*
 - **Companions dive in step** ([T-1351](../current/hunt-together.md)). The ends of their dives meet, and so do the silences there.
 - One of the three dates with buzzes, 2019, was a naval sonar experiment. Sonar can silence both.
 

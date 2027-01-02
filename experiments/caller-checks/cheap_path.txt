@@ -1,0 +1,20 @@
+Blocks 43 components 42 base 63
+Distinct local answer keys 594
+Rivals 1 max hit 1 clusters 86 required 86
+Rivals 2 max hit 2 clusters 16 required 16
+Rivals 3 max hit 2 clusters 4 required 8
+Rivals 4 max hit 2 clusters 3 required 6
+Rivals 5 max hit 2 clusters 2 required 6
+Required sw078 2
+Required sw090 69
+Required sw091 25
+Required sw119 25
+Required sw133 1
+One cheapest vector forces 122
+Global answer vectors by minimum extra price 45219840 319324160 12919808000 total 13284352000
+Global score vectors by minimum extra price 2332800 11041920 484611984 total 497986704
+Local tree-key visits 854
+Questions on the fixed vector 122
+Start 0 global keys 45219840 maximum questions by minimum extra price 26
+Start 1 global keys 364544000 maximum questions by minimum extra price 33 33
+Start 2 global keys 13284352000 maximum questions by minimum extra price 122 122 122

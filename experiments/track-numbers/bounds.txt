@@ -1,0 +1,12 @@
+All permutations
+tracks 1603 AMAR384 files 298 with distinct options 180 nonzero width (>1e-12) 180
+literal +0.02019424 bounds -0.04764742 +0.10665090 largest file contribution AMAR384.20191031T110618Z 0.01030020
+All injections
+tracks 1603 AMAR384 files 298 with distinct options 249 nonzero width (>1e-12) 246
+literal +0.02019424 bounds -0.09607777 +0.15073169 largest file contribution AMAR384.20191031T110618Z 0.01051778
+AMAR384 permutations
+tracks 713 AMAR384 files 298 with distinct options 180 nonzero width (>1e-12) 180
+literal -0.01388092 bounds -0.14987783 +0.15558898 largest file contribution AMAR384.20191031T110618Z 0.01948113
+AMAR384 injections
+tracks 713 AMAR384 files 298 with distinct options 249 nonzero width (>1e-12) 246
+literal -0.01388092 bounds -0.24803481 +0.24312338 largest file contribution AMAR384.20191031T110618Z 0.02001129

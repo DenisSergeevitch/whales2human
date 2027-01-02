@@ -1,0 +1,116 @@
+Synthetic end bit at 10.5, without/with 10.7: [1, 0] prefix 250 ms: 0, 0
+rows, recovered clicks, flags, censored by flag: 3933 22275 457 5
+candidates 1580 {'focal unknown': 157, 'unknown end': 2, 'duplicate flag': 363, 'own overlap': 0, 'origin blocked': 6, 'no follow-up': 50, 'retained': 1002}
+view 2015-03-02 sw061b rows 1270 listed seconds 126 25088 flagged 0 waits/events 393 378
+view 2015-03-19 sw078a rows 182 listed seconds 408 9476 flagged 8 waits/events 42 41
+view 2015-03-19 sw078b rows 14 listed seconds 1939 13223 flagged 0 waits/events 7 7
+view 2015-03-19 sw078c rows 58 listed seconds 697 21327 flagged 8 waits/events 12 12
+view 2015-03-26 sw085a rows 427 listed seconds 53 22551 flagged 0 waits/events 189 184
+view 2015-03-31 sw090a rows 333 listed seconds 607 33734 flagged 88 waits/events 47 47
+view 2015-03-31 sw090b rows 295 listed seconds 3273 32285 flagged 86 waits/events 13 12
+view 2015-04-01 sw091a rows 119 listed seconds 6774 15198 flagged 59 waits/events 18 17
+view 2015-04-01 sw091b rows 128 listed seconds 5865 28270 flagged 66 waits/events 5 4
+view 2015-04-07 sw097a rows 44 listed seconds 485 689 flagged 0 waits/events 15 13
+view 2015-04-10 sw100a rows 47 listed seconds 9493 10283 flagged 1 waits/events 22 20
+view 2015-04-10 sw100b rows 173 listed seconds 96 19114 flagged 1 waits/events 49 47
+view 2016-04-12 sw103a rows 134 listed seconds 3266 21828 flagged 0 waits/events 42 40
+view 2014-04-16 sw106a rows 105 listed seconds 10000 31397 flagged 0 waits/events 46 44
+view 2014-04-16 sw106b rows 68 listed seconds 26934 27710 flagged 0 waits/events 31 29
+view 2014-04-24 sw114a rows 1 listed seconds 24044 24044 flagged 0 waits/events 0 0
+view 2014-04-24 sw114b rows 50 listed seconds 3535 21880 flagged 0 waits/events 24 23
+view 2016-04-24 sw115b rows 45 listed seconds 49 236 flagged 0 waits/events 7 6
+view 2014-04-29 sw119a rows 95 listed seconds 1975 4506 flagged 61 waits/events 4 2
+view 2014-04-29 sw119b rows 94 listed seconds 105 2636 flagged 61 waits/events 0 0
+view 2016-05-12 sw133a rows 52 listed seconds 287 20375 flagged 9 waits/events 19 18
+view 2016-05-12 sw133b rows 157 listed seconds 2449 16283 flagged 9 waits/events 0 0
+view 2016-05-13 sw134a rows 42 listed seconds 14 472 flagged 0 waits/events 17 15
+events, risk entries: 959 100565
+any at cutoff changed events and entries: 4 4
+onset at cutoff changed events and entries: 4 4
+recent end changed events and entries: 67 5020
+older ends changed events and entries: 62 6533
+strict cue 0 events 701 recent end 0->1 1 1->0 13
+strict cue 1 events 258 recent end 0->1 37 1->0 16
+original       base -3.87283109 full -3.80739953 gain +0.06543156 equal-day +0.07102843 win/tie/loss 341/10/608 worst sw078a 1424->1425 -0.63343576
+cue events 262, equal-risk expectation 135.903082
+strict         base -3.87283109 full -3.81094967 gain +0.06188141 equal-day +0.06757812 win/tie/loss 337/10/612 worst sw078a 1424->1425 -0.61473237
+test-only .25  base -3.87257849 full -3.80740047 gain +0.06517802 equal-day +0.06995364 win/tie/loss 332/10/617 worst sw078a 1424->1425 -0.60793179
+no A ends      base -3.87320176 full -3.81104584 gain +0.06215592 equal-day +0.06790406 win/tie/loss 333/10/616 worst sw078a 1424->1425 -0.59867086
+common thresholds evaluated 21914 mobile entries 22230
+common gain [+0.05817760, +0.09100378] first at 0.6345667000000000, 0.0000000000000000 s
+entry-wise gain [+0.05462644, +0.09461646], exhaustive sets 439
+refit .25      base -3.86870900 full -3.80582746 gain +0.06288154 equal-day +0.06580391 win/tie/loss 330/10/619 worst sw061b 907->921 -0.58511246
+shift          base -3.86870900 full -3.86959943 gain -0.00089043 equal-day -0.00290202 win/tie/loss 219/10/730 worst sw097a 2841->2843 -0.04369029
+date n original common_min common_max refit shift
+2014-04-16 73 +0.0711673 +0.0683312 +0.0862196 +0.0778624 -0.0026587
+2014-04-24 23 -0.0715242 -0.0712711 -0.0611726 -0.0820493 +0.0015264
+2014-04-29 2 +0.0023042 +0.0023042 +0.0023042 +0.0023895 -0.0002695
+2015-03-02 378 +0.0869194 +0.0790331 +0.1291447 +0.0844106 +0.0000274
+2015-03-19 60 +0.0105700 +0.0121871 +0.0353203 +0.0164812 -0.0013277
+2015-03-26 184 +0.0273091 +0.0216161 +0.0406348 +0.0303389 +0.0005958
+2015-03-31 59 +0.0074441 -0.0046074 +0.0150453 +0.0074855 -0.0011518
+2015-04-01 21 +0.1865256 +0.1894732 +0.2273330 +0.1936627 -0.0102655
+2015-04-07 13 +0.2090464 +0.1856576 +0.2350093 +0.1980512 -0.0105123
+2015-04-10 67 +0.0869413 +0.0583918 +0.0781493 +0.0574415 -0.0027438
+2016-04-12 40 +0.0897786 +0.0894591 +0.1148443 +0.0843704 -0.0005829
+2016-04-24 6 +0.0468255 +0.0468255 +0.0632049 +0.0373849 -0.0106329
+2016-05-12 18 +0.0973701 +0.0973701 +0.1258966 +0.0970152 -0.0013735
+2016-05-13 15 +0.1437207 +0.1339399 +0.1857510 +0.1164101 -0.0012593
+
+Without March 2
+events, risk entries: 581 24813
+any at cutoff changed events and entries: 3 3
+onset at cutoff changed events and entries: 3 3
+recent end changed events and entries: 34 805
+older ends changed events and entries: 25 1690
+strict cue 0 events 457 recent end 0->1 0 1->0 5
+strict cue 1 events 124 recent end 0->1 20 1->0 9
+original       base -3.10551654 full -3.05798424 gain +0.04753231 equal-day +0.06676418 win/tie/loss 190/10/381 worst sw078a 1424->1425 -0.65487270
+strict         base -3.10551654 full -3.06155716 gain +0.04395938 equal-day +0.06314060 win/tie/loss 187/10/384 worst sw078a 1424->1425 -0.62600494
+test-only .25  base -3.10412635 full -3.05779910 gain +0.04632725 equal-day +0.06597246 win/tie/loss 185/10/386 worst sw078a 1424->1425 -0.61751944
+no A ends      base -3.10386961 full -3.05899276 gain +0.04487685 equal-day +0.06344678 win/tie/loss 176/10/395 worst sw078a 1424->1425 -0.60051851
+common thresholds evaluated 3317 mobile entries 3329
+common gain [+0.04069116, +0.06797576] first at 0.5774714000000000, 0.0000000000000000 s
+entry-wise gain [+0.03853951, +0.07063824], exhaustive sets 421
+refit .25      base -3.10182165 full -3.05509592 gain +0.04672573 equal-day +0.06122843 win/tie/loss 185/10/386 worst sw100b 3007->3009 -0.56166686
+shift          base -3.10182165 full -3.10562412 gain -0.00380247 equal-day -0.00586554 win/tie/loss 151/10/420 worst sw100b 2979->2981 -0.08525278
+date n original common_min common_max refit shift
+2014-04-16 73 +0.0691950 +0.0654783 +0.0882305 +0.0767590 -0.0052625
+2014-04-24 23 -0.0658609 -0.0659147 -0.0497956 -0.0875993 +0.0025509
+2014-04-29 2 +0.0029454 +0.0029454 +0.0029454 +0.0029144 -0.0001071
+2015-03-19 60 +0.0044721 +0.0065684 +0.0403201 +0.0129795 -0.0028560
+2015-03-26 184 +0.0209588 +0.0168348 +0.0352678 +0.0282122 +0.0001849
+2015-03-31 59 -0.0008086 -0.0129343 +0.0105362 +0.0057160 -0.0022559
+2015-04-01 21 +0.1763080 +0.1800118 +0.2302458 +0.1882059 -0.0175948
+2015-04-07 13 +0.2018420 +0.1700888 +0.2386264 +0.1929261 -0.0167817
+2015-04-10 67 +0.0909111 +0.0622745 +0.0912349 +0.0594876 -0.0119488
+2016-04-12 40 +0.0871674 +0.0868675 +0.1194158 +0.0820887 -0.0012004
+2016-04-24 6 +0.0431682 +0.0431682 +0.0662136 +0.0296961 -0.0162334
+2016-05-12 18 +0.0897331 +0.0897331 +0.1281547 +0.0898752 -0.0027462
+2016-05-13 15 +0.1479028 +0.1331668 +0.2093612 +0.1147083 -0.0020009
+
+Additional duplicate and shared-click screens
+rows, recovered clicks, flags, censored by flag: 3933 22275 915 3
+candidates 1580 {'focal unknown': 157, 'unknown end': 2, 'duplicate flag': 367, 'own overlap': 0, 'origin blocked': 6, 'no follow-up': 50, 'retained': 998}
+A lines removed from all features for shared clicks: 154
+events, risk entries: 957 100556
+any at cutoff changed events and entries: 0 0
+onset at cutoff changed events and entries: 0 0
+recent end changed events and entries: 58 4767
+older ends changed events and entries: 50 4376
+strict cue 0 events 746 recent end 0->1 0 1->0 14
+strict cue 1 events 211 recent end 0->1 29 1->0 15
+refit .25      base -3.87876417 full -3.84403340 gain +0.03473076 equal-day +0.03906838 win/tie/loss 284/9/664 worst sw061b 907->921 -0.44121599
+shift          base -3.87876417 full -3.87917921 gain -0.00041504 equal-day -0.00189726 win/tie/loss 213/9/735 worst sw097a 2841->2843 -0.03456811
+
+Post hoc: supply provisional ends only from rows classified complete
+Incomplete A rows: 12
+events, risk entries: 959 100565
+any at cutoff changed events and entries: 4 4
+onset at cutoff changed events and entries: 4 4
+recent end changed events and entries: 67 5014
+older ends changed events and entries: 0 0
+strict cue 0 events 701 recent end 0->1 1 1->0 13
+strict cue 1 events 258 recent end 0->1 37 1->0 16
+complete only  base -3.87277477 full -3.80716259 gain +0.06561218 equal-day +0.06777367 win/tie/loss 333/10/616 worst sw061b 907->921 -0.59263401
+Decision: pass

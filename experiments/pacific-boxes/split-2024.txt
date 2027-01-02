@@ -1,0 +1,35 @@
+up to 45 degrees apart: +0.30, turned whales reach it in 0.03%. 254 pairs, 38 runs of dates
+farther: -0.01, turned whales reach it in 52.33%. 176 pairs, 31 runs of dates
+  the first minus the second: +0.31 (+0.06 to +0.56), above 0 in 99.2% of the draws
+January to June: +0.27, turned whales reach it in 0.07%. 315 pairs, 31 runs of dates
+July to December: +0.04, turned whales reach it in 38.69%. 115 pairs, 16 runs of dates
+  the first minus the second: +0.23 (-0.06 to +0.51), above 0 in 95.3% of the draws
+
+BACNH alone
+up to 45 degrees apart: +0.17, turned whales reach it in 8.29%. 158 pairs, 21 runs of dates
+farther: -0.04, turned whales reach it in 60.45%. 117 pairs, 12 runs of dates
+  the first minus the second: +0.21 (-0.15 to +0.57), above 0 in 88.0% of the draws
+January to June: +0.19, turned whales reach it in 5.01%. 174 pairs, 11 runs of dates
+July to December: -0.02, turned whales reach it in 53.86%. 101 pairs, 11 runs of dates
+  the first minus the second: +0.21 (-0.08 to +0.60), above 0 in 93.2% of the draws
+
+CBCH alone
+up to 45 degrees apart: +0.95, turned whales reach it in 12.86%. 4 pairs, 3 runs of dates
+farther: +0.86, turned whales reach it in 0.83%. 10 pairs, 4 runs of dates
+  the first minus the second: +0.09 (+0.00 to +0.26), above 0 in 66.9% of the draws
+January to June: +0.91, turned whales reach it in 0.83%. 13 pairs, 4 runs of dates
+July to December: 1 runs of dates, too few
+
+CQSH alone
+up to 45 degrees apart: +0.37, turned whales reach it in 0.40%. 87 pairs, 12 runs of dates
+farther: -0.18, turned whales reach it in 83.10%. 44 pairs, 11 runs of dates
+  the first minus the second: +0.55 (+0.29 to +1.06), above 0 in 100.0% of the draws
+January to June: +0.23, turned whales reach it in 3.94%. 118 pairs, 12 runs of dates
+July to December: +0.59, turned whales reach it in 8.16%. 13 pairs, 4 runs of dates
+  the first minus the second: -0.36 (-0.84 to +1.07), above 0 in 18.5% of the draws
+
+KEMFH alone
+up to 45 degrees apart: 2 runs of dates, too few
+farther: +0.69, turned whales reach it in 25.53%. 5 pairs, 4 runs of dates
+January to June: +0.90, turned whales reach it in 6.61%. 10 pairs, 4 runs of dates
+July to December: 0 runs of dates, too few

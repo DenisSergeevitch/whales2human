@@ -1,0 +1,7 @@
+1. tracks that broke
+  test: 147 breaks, 27 with a pace on both sides. Called two by the rule of the second step 2.7%, by that of the first 14.3%
+  development: 226 breaks, 46 with a pace on both sides. Called two by the rule of the second step 3.1%, by that of the first 7.1%
+2. surely two by the bearing
+  depth: +0.41 (+0.33 to +0.51), 1399 pairs, 608 later whales, 62 days, days turned as high 0.0000
+  pace: +0.14 (-0.01 to +0.28), 585 pairs, 270 later whales, 32 days, days turned as high 0.0409
+  sideways: +0.22 (-0.00 to +0.34), 482 pairs, 218 later whales, 31 days, days turned as high 0.0509

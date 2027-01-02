@@ -1,0 +1,22 @@
+    # Frozen Plan: Partner vs. recipient median IPI (body-size proxy) coupling in S19A exchanges
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Safeguards (`SOURCES.md`):** Keep strictly **one tag view per `Date`** (tag with most rows, tie-broken lexicographically) to avoid `T-3074` dual-tag duplicates. Exclude `65535` IPI filler codes by retaining only finite `IPI1..IPI40` values in `[2.0, 9.0] ms`.
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3635, T-4077, T-4078, T-4114. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 4 (reused `S19A` IPI analysis); does not establish causation or translation.
+    - **Question:** In one-view-per-date `S19A` non-overlapping turns (`0 < gap <= 5.0 s`, same `REC` & `Bout`, `Whale_A != Whale_B`), does partner `A`'s median valid IPI (`[2.0, 9.0] ms`, excluding `65535` filler) correlate with recipient `B`'s median valid IPI within each recording date?
+    - **Closest prior result & distinction:** Closest prior results are `T-4077` (IPI CV vs. duration), `T-4078` (IPI lag-1 persistence), and `T-4114` (partner IPI vs. response latency). Here we test a distinct IPI coupling on the same 18 `S19A` dates.
+    - **Strongest competing explanation:** Size-assortative social units (similar-sized whales traveling together) or within-bout propagation/multipath bias affecting both whales' IPI estimates.
+    - **Statistic:** Within-date tie-averaged Spearman `rho(med_IPI_A, med_IPI_B)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Non-overlapping turns (`0 < gap <= 5.0 s`, `>= 1` valid IPI in `[2.0, 9.0] ms` for both `A` and `B`, `>= 6` turns/date).
+- **`G1`**: Tighter response window `0 < gap <= 2.0 s`.
+- **`G2`**: Exclude recording `sw061b00` (`T-2524`).
+- **`G3`**: Restricted to focal tag wearer as recipient (`Focal_B == 1`).
+- **`G4`**: Require `>= 4` valid IPIs in `[2.0, 9.0] ms` for both `A` and `B`.
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612471` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

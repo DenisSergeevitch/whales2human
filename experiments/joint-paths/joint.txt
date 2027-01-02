@@ -1,0 +1,4 @@
+2092_full n m M1 173 174 161 M2 gain 170 9 minlen cells rows 10 16340 92655 branch bounds [170] M3 range 171 173
+2092_isolated n m M1 167 170 157 M2 gain 163 6 minlen cells rows 7 21749 108488 branch bounds [163] M3 range 165 167
+2173_full n m M1 311 311 267 M2 gain 305 38 minlen cells rows 39 3591 45599 branch bounds [305, 305, 305, 305] M3 range 308 311
+2173_isolated n m M1 295 291 252 M2 gain 284 32 minlen cells rows 33 5213 53170 branch bounds [284] M3 range 286 291

@@ -1,0 +1,21 @@
+1. No link: how often do the tests say "found"? Real numbers of cases, 1000 made-up studies each
+  cases independent                    signs: cases alike  1.8%, dates alike  1.8%; scatter:  3.4%,  1.9%; the best of the four  3.6% (highest 11.9%); every case by itself  5.0% (highest  7.7%)
+  cases in runs of four                signs: cases alike  1.2%, dates alike  1.2%; scatter:  3.3%,  1.7%; the best of the four  3.4% (highest 10.1%); every case by itself 20.4% (highest 32.9%)
+  ARTEFACT lively minutes, no answer   signs: cases alike 12.6%, dates alike  9.5%; scatter: 18.5%, 10.0%; the best of the four 18.5% (highest 78.2%); every case by itself 28.9% (highest 91.9%)
+2. The two votes on made-up lists of 45 tests
+  4 dates, 40 cases      half the geese: enough in   0%, prediction 1 HELD | olive baboons: enough in   0%, prediction 2 HELD
+  7 dates, 60 cases      half the geese: enough in   0%, prediction 1 HELD | olive baboons: enough in   0%, prediction 2 HELD
+  7 dates, 400 cases     half the geese: enough in  80%, prediction 1 FAILED | olive baboons: enough in   0%, prediction 2 HELD
+  20 dates, 800 cases    half the geese: enough in 100%, prediction 1 FAILED | olive baboons: enough in  40%, prediction 2 FAILED
+  60 dates, 6000 cases   half the geese: enough in 100%, prediction 1 FAILED | olive baboons: enough in 100%, prediction 2 FAILED
+3. Does the scale give back a planted link? 20 dates with 3 cases of each kind; then with lively minutes and no link
+  planted x15.30: middle of 300 studies x15.57
+  planted x3.91: middle of 300 studies x4.16
+  planted x1.59: middle of 300 studies x1.53
+  planted x1.00: middle of 300 studies x1.00
+  planted x1.00 and lively minutes: middle of 300 studies x1.56
+4. Dates needed, from one made-up table of 60 dates with 3 cases of each kind
+  planted x15.30: 5 5 6 6 5 5 6 5 5 6
+  planted x3.91: 10 10 15 20 12 25 15 12 12 20
+  planted x1.59: 40 200 150 100 100 40 70 40 150 100
+  planted x1.00: 1000 none none none none 500 none none none 200

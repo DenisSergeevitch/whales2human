@@ -1,0 +1,98 @@
+83031_34: marked 36, located 17 (15 anchors), by chance 0.1
+  held by one source  17 of 17 = 100% (82% to 100%)
+  start kept          14 of 17 = 82% (59% to 94%)
+  whole               11 of 17 = 65% (41% to 83%)
+  one delay           17 of 17 = 100% (82% to 100%)
+  READING: USABLE
+  marked codas with one delay 17; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+84015_34: marked 110, located 60 (56 anchors), by chance 0.7
+  held by one source  46 of 60 = 77% (65% to 86%)
+  start kept          28 of 60 = 47% (35% to 59%)
+  whole                8 of 60 = 13% (7% to 24%)
+  one delay           48 of 60 = 80% (68% to 88%)
+  READING: UNDECIDED
+  marked codas with one delay 48; pairs of starts at 0.15 to 3 s: 5, from two directions 1 (a test needs 80)
+84017_12: marked 5, located 0 (0 anchors), by chance 0.0
+  held by one source   0 of 0
+  start kept           0 of 0
+  whole                0 of 0
+  one delay            0 of 0
+  READING: NO READING
+  marked codas with one delay 0; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+87018_34: marked 11, located 0 (0 anchors), by chance 0.0
+  held by one source   0 of 0
+  start kept           0 of 0
+  whole                0 of 0
+  one delay            0 of 0
+  READING: NO READING
+  marked codas with one delay 0; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+87019_12: marked 33, located 0 (0 anchors), by chance 0.0
+  held by one source   0 of 0
+  start kept           0 of 0
+  whole                0 of 0
+  one delay            0 of 0
+  READING: NO READING
+  marked codas with one delay 0; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+90036_12: marked 24, located 11 (11 anchors), by chance 0.3
+  held by one source  10 of 11 = 91% (62% to 98%)
+  start kept           7 of 11 = 64% (35% to 85%)
+  whole                3 of 11 = 27% (10% to 57%)
+  one delay           10 of 11 = 91% (62% to 98%)
+  READING: UNDECIDED
+  marked codas with one delay 10; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+90040_34: marked 116, located 32 (27 anchors), by chance 0.0
+  held by one source  24 of 32 = 75% (58% to 87%)
+  start kept          18 of 32 = 56% (39% to 72%)
+  whole                5 of 32 = 16% (7% to 32%)
+  one delay           26 of 32 = 81% (65% to 91%)
+  READING: UNDECIDED
+  marked codas with one delay 26; pairs of starts at 0.15 to 3 s: 4, from two directions 0 (a test needs 80)
+94002_34: marked 33, located 19 (17 anchors), by chance 0.0
+  held by one source  19 of 19 = 100% (83% to 100%)
+  start kept          11 of 19 = 58% (36% to 77%)
+  whole                5 of 19 = 26% (12% to 49%)
+  one delay           19 of 19 = 100% (83% to 100%)
+  READING: UNDECIDED
+  marked codas with one delay 19; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+94003_34: marked 4, located 0 (0 anchors), by chance 0.0
+  held by one source   0 of 0
+  start kept           0 of 0
+  whole                0 of 0
+  one delay            0 of 0
+  READING: NO READING
+  marked codas with one delay 0; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+84015_12: marked 110, located 47 (39 anchors), by chance 3.1
+  held by one source  41 of 47 = 87% (75% to 94%)
+  start kept          19 of 47 = 40% (28% to 55%)
+  whole                3 of 47 = 6% (2% to 17%)
+  one delay           42 of 47 = 89% (77% to 95%)
+  READING: UNDECIDED
+  marked codas with one delay 42; pairs of starts at 0.15 to 3 s: 3, from two directions 1 (a test needs 80)
+90040_12: marked 116, located 58 (25 anchors), by chance 0.4
+  held by one source  56 of 58 = 97% (88% to 99%)
+  start kept          40 of 58 = 69% (56% to 79%)
+  whole               17 of 58 = 29% (19% to 42%)
+  one delay           57 of 58 = 98% (91% to 100%)
+  READING: USABLE
+  marked codas with one delay 57; pairs of starts at 0.15 to 3 s: 14, from two directions 0 (a test needs 80)
+94002_12: marked 33, located 2 (1 anchors), by chance 0.1
+  held by one source   0 of 2 = 0% (0% to 66%)
+  start kept           0 of 2 = 0% (0% to 66%)
+  whole                0 of 2 = 0% (0% to 66%)
+  one delay            0 of 2 = 0% (0% to 66%)
+  READING: NO READING
+  marked codas with one delay 0; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+94003_12: marked 4, located 0 (0 anchors), by chance 0.0
+  held by one source   0 of 0
+  start kept           0 of 0
+  whole                0 of 0
+  one delay            0 of 0
+  READING: NO READING
+  marked codas with one delay 0; pairs of starts at 0.15 to 3 s: 0, from two directions 0 (a test needs 80)
+81019_23: marked 208, located 73 (49 anchors), by chance 4.2
+  held by one source  39 of 73 = 53% (42% to 64%)
+  start kept          23 of 73 = 32% (22% to 43%)
+  whole                3 of 73 = 4% (1% to 11%)
+  one delay           50 of 73 = 68% (57% to 78%)
+  READING: NOT USABLE
+  marked codas with one delay 50; pairs of starts at 0.15 to 3 s: 17, from two directions 8 (a test needs 80)

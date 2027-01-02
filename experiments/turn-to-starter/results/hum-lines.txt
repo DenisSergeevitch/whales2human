@@ -1,0 +1,28 @@
+a line between 1.0 and 1.2 kHz: 20 of 24 recordings
+a line between 3.2 and 3.3 kHz: 22 of 24 recordings
+a line between 3.75 and 3.9 kHz: 22 of 24 recordings
+a line between 4.95 and 5.1 kHz: 19 of 24 recordings
+20181107T064618Z 0.22 kHz 6 dB, 0.94 kHz 8 dB, 1.12 kHz 8 dB, 1.29 kHz 7 dB, 1.49 kHz 7 dB, 2.37 kHz 7 dB, 3.21 kHz 9 dB, 4.97 kHz 12 dB, 7.20 kHz 6 dB
+20181208T054618Z 3.23 kHz 9 dB, 3.79 kHz 9 dB, 5.02 kHz 11 dB
+20181218T194618Z 5.05 kHz 11 dB
+20181224T024618Z 1.00 kHz 10 dB, 1.12 kHz 12 dB, 1.27 kHz 15 dB, 1.46 kHz 11 dB, 2.27 kHz 8 dB, 3.25 kHz 10 dB, 3.84 kHz 13 dB, 4.33 kHz 14 dB, 5.06 kHz 15 dB, 7.14 kHz 8 dB
+20190108T224618Z 3.27 kHz 9 dB, 3.79 kHz 10 dB, 5.04 kHz 11 dB
+20190119T124618Z 0.88 kHz 11 dB, 1.06 kHz 15 dB, 1.18 kHz 13 dB, 1.34 kHz 16 dB, 1.46 kHz 13 dB, 1.56 kHz 10 dB, 1.81 kHz 8 dB, 2.12 kHz 7 dB, 2.26 kHz 13 dB, 2.36 kHz 13 dB, 2.53 kHz 10 dB, 2.91 kHz 9 dB, 3.25 kHz 20 dB, 3.79 kHz 20 dB, 4.33 kHz 19 dB, 5.06 kHz 20 dB, 7.27 kHz 8 dB
+20190209T154618Z 0.94 kHz 7 dB, 1.06 kHz 10 dB, 1.17 kHz 9 dB, 1.34 kHz 12 dB, 1.48 kHz 8 dB, 2.36 kHz 9 dB, 3.22 kHz 17 dB, 3.77 kHz 17 dB, 4.99 kHz 16 dB, 7.13 kHz 8 dB
+20190302T184618Z 0.88 kHz 8 dB, 1.00 kHz 11 dB, 1.12 kHz 14 dB, 1.29 kHz 12 dB, 1.46 kHz 10 dB, 2.27 kHz 12 dB, 2.54 kHz 6 dB, 3.23 kHz 17 dB, 3.77 kHz 17 dB, 5.08 kHz 16 dB, 7.03 kHz 9 dB
+20190308T014618Z 3.28 kHz 7 dB, 3.76 kHz 10 dB, 5.04 kHz 10 dB
+20190323T214618Z 0.82 kHz 8 dB, 1.00 kHz 12 dB, 1.17 kHz 15 dB, 1.34 kHz 13 dB, 1.46 kHz 11 dB, 1.80 kHz 6 dB, 2.18 kHz 8 dB, 2.36 kHz 15 dB, 2.51 kHz 7 dB, 2.62 kHz 7 dB, 3.27 kHz 22 dB, 3.80 kHz 22 dB, 4.50 kHz 19 dB, 7.05 kHz 9 dB
+20190424T144618Z 0.88 kHz 10 dB, 1.00 kHz 14 dB, 1.12 kHz 19 dB, 1.30 kHz 17 dB, 1.46 kHz 15 dB, 1.64 kHz 10 dB, 1.81 kHz 9 dB, 1.95 kHz 7 dB, 2.11 kHz 11 dB, 2.36 kHz 18 dB, 2.50 kHz 10 dB, 3.24 kHz 21 dB, 3.85 kHz 22 dB, 4.47 kHz 20 dB, 7.14 kHz 9 dB
+20190505T044618Z 1.00 kHz 8 dB, 1.12 kHz 13 dB, 1.30 kHz 11 dB, 1.46 kHz 7 dB, 2.38 kHz 12 dB, 2.59 kHz 7 dB, 3.22 kHz 18 dB, 3.77 kHz 19 dB, 4.48 kHz 17 dB, 7.17 kHz 9 dB
+20190515T174618Z 1.00 kHz 6 dB, 1.12 kHz 14 dB, 1.30 kHz 9 dB, 1.46 kHz 6 dB, 2.36 kHz 8 dB, 3.22 kHz 16 dB, 3.86 kHz 17 dB, 4.96 kHz 14 dB, 7.14 kHz 8 dB
+20190521T004618Z 0.88 kHz 8 dB, 1.00 kHz 11 dB, 1.12 kHz 18 dB, 1.34 kHz 12 dB, 1.46 kHz 11 dB, 2.14 kHz 8 dB, 2.36 kHz 12 dB, 2.50 kHz 8 dB, 3.27 kHz 19 dB, 3.85 kHz 20 dB, 7.11 kHz 7 dB
+20190526T074618Z 0.22 kHz 7 dB, 0.88 kHz 10 dB, 1.00 kHz 12 dB, 1.12 kHz 22 dB, 1.30 kHz 16 dB, 1.46 kHz 13 dB, 1.57 kHz 8 dB, 1.77 kHz 7 dB, 2.14 kHz 8 dB, 2.30 kHz 13 dB, 2.48 kHz 8 dB, 2.60 kHz 9 dB, 3.22 kHz 20 dB, 3.85 kHz 22 dB, 7.14 kHz 10 dB
+20190605T214618Z 1.12 kHz 8 dB, 3.22 kHz 9 dB, 3.87 kHz 11 dB, 4.95 kHz 10 dB
+20190627T004618Z 0.88 kHz 8 dB, 1.00 kHz 10 dB, 1.12 kHz 23 dB, 1.34 kHz 16 dB, 1.46 kHz 11 dB, 1.78 kHz 8 dB, 2.12 kHz 8 dB, 2.33 kHz 14 dB, 2.47 kHz 10 dB, 3.22 kHz 18 dB, 3.59 kHz 17 dB, 3.86 kHz 20 dB, 5.03 kHz 19 dB, 7.16 kHz 9 dB
+20190702T074618Z 1.12 kHz 14 dB, 1.30 kHz 6 dB, 3.20 kHz 12 dB, 3.84 kHz 14 dB, 4.97 kHz 12 dB
+20190714T104618Z 0.22 kHz 6 dB, 1.12 kHz 18 dB, 1.34 kHz 9 dB, 1.50 kHz 6 dB, 2.30 kHz 7 dB, 3.28 kHz 13 dB, 3.80 kHz 14 dB, 4.99 kHz 13 dB, 7.03 kHz 7 dB
+20190728T174618Z 0.22 kHz 6 dB, 1.12 kHz 21 dB, 1.27 kHz 11 dB, 1.46 kHz 8 dB, 2.36 kHz 8 dB, 2.50 kHz 7 dB, 3.26 kHz 14 dB, 3.59 kHz 12 dB, 3.82 kHz 14 dB, 5.06 kHz 15 dB, 7.02 kHz 9 dB
+20190813T134618Z 0.22 kHz 6 dB, 1.12 kHz 10 dB, 2.37 kHz 8 dB, 3.21 kHz 13 dB, 3.80 kHz 12 dB, 5.03 kHz 13 dB, 7.22 kHz 6 dB
+20190818T204618Z 0.22 kHz 10 dB, 0.82 kHz 7 dB, 1.00 kHz 11 dB, 1.14 kHz 22 dB, 1.32 kHz 18 dB, 1.46 kHz 11 dB, 1.65 kHz 9 dB, 1.80 kHz 9 dB, 2.18 kHz 11 dB, 2.36 kHz 16 dB, 2.53 kHz 11 dB, 3.27 kHz 20 dB, 3.80 kHz 19 dB, 4.46 kHz 19 dB, 5.07 kHz 20 dB, 6.12 kHz 6 dB, 7.11 kHz 10 dB
+20190908T234618Z 1.17 kHz 10 dB, 3.28 kHz 6 dB, 3.88 kHz 7 dB, 5.04 kHz 9 dB
+20190924T194618Z 0.22 kHz 7 dB, 1.17 kHz 11 dB, 1.32 kHz 6 dB, 3.27 kHz 7 dB, 3.88 kHz 9 dB, 5.07 kHz 10 dB

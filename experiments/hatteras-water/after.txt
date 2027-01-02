@@ -1,0 +1,9 @@
+The usual water at A6, 40 to 230 m: mean +0.36 m/s east and +0.44 north, towards the north-eastern half of the compass in 87% of all hours and at 80% of the whales
+How often do whales score this low with the water of another time?
+    -0.272: 0.4% of 2000 shifts are as low or lower, 99.7% as high or higher
+How much of the likeness of two whales in one recording goes away when the water is taken out, at its best strength in the same draw?
+    12 degrees apart or more: 26 pairs, 13 encounters worth 6.8: +4% (-13% to +34%)
+    6 degrees apart or more: 44 pairs, 19 encounters worth 4.2: +3% (-12% to +21%)
+Do the whales have a usual way? Mean drift by side, and the constant velocity that fits all drifts best (in units of drift, east and north)
+    east -0.50 (sd 0.21), north -0.05 (sd 0.17)
+    score with the usual way taken out of the drifts: -0.125

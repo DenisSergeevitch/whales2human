@@ -1,0 +1,171 @@
+{
+  "min_groups_joint_lower_80pct": {
+    "0.6": null,
+    "0.7": 53,
+    "0.8": 23,
+    "0.9": 11
+  },
+  "prior_descriptive": {
+    "group_count": 4,
+    "hypothetical_min_one_sided_p": 0.0625,
+    "hypothetical_min_two_sided_p": 0.125,
+    "post": 0.3225806451612903,
+    "pre": 0.25,
+    "risk_difference": 0.07258064516129031
+  },
+  "sensitivity": {
+    "0.6": {
+      "12": {
+        "joint_lower": 0,
+        "joint_upper": 0.08344332287999998,
+        "marginal_power": 0.08344332287999998,
+        "required_positive": 10
+      },
+      "16": {
+        "joint_lower": 0,
+        "joint_upper": 0.16656738435071997,
+        "marginal_power": 0.16656738435071997,
+        "required_positive": 12
+      },
+      "24": {
+        "joint_lower": 0,
+        "joint_upper": 0.19194524368029792,
+        "marginal_power": 0.19194524368029792,
+        "required_positive": 17
+      },
+      "32": {
+        "joint_lower": 0,
+        "joint_upper": 0.20458917725039996,
+        "marginal_power": 0.20458917725039996,
+        "required_positive": 22
+      },
+      "4": {
+        "joint_lower": 0,
+        "joint_upper": 0,
+        "marginal_power": 0,
+        "required_positive": 5
+      },
+      "8": {
+        "joint_lower": 0,
+        "joint_upper": 0.10637567999999997,
+        "marginal_power": 0.10637567999999997,
+        "required_positive": 7
+      }
+    },
+    "0.7": {
+      "12": {
+        "joint_lower": 0,
+        "joint_upper": 0.2528153478549999,
+        "marginal_power": 0.2528153478549999,
+        "required_positive": 10
+      },
+      "16": {
+        "joint_lower": 0,
+        "joint_upper": 0.4499041198249044,
+        "marginal_power": 0.4499041198249044,
+        "required_positive": 12
+      },
+      "24": {
+        "joint_lower": 0.12934801986686195,
+        "joint_upper": 0.564674009933431,
+        "marginal_power": 0.564674009933431,
+        "required_positive": 17
+      },
+      "32": {
+        "joint_lower": 0.2880354973098045,
+        "joint_upper": 0.6440177486549022,
+        "marginal_power": 0.6440177486549022,
+        "required_positive": 22
+      },
+      "4": {
+        "joint_lower": 0,
+        "joint_upper": 0,
+        "marginal_power": 0,
+        "required_positive": 5
+      },
+      "8": {
+        "joint_lower": 0,
+        "joint_upper": 0.2552983299999999,
+        "marginal_power": 0.2552983299999999,
+        "required_positive": 7
+      }
+    },
+    "0.8": {
+      "12": {
+        "joint_lower": 0.11669149696000014,
+        "joint_upper": 0.5583457484800001,
+        "marginal_power": 0.5583457484800001,
+        "required_positive": 10
+      },
+      "16": {
+        "joint_lower": 0.5964908835307523,
+        "joint_upper": 0.7982454417653762,
+        "marginal_power": 0.7982454417653762,
+        "required_positive": 12
+      },
+      "24": {
+        "joint_lower": 0.8216574824529843,
+        "joint_upper": 0.9108287412264922,
+        "marginal_power": 0.9108287412264922,
+        "required_positive": 17
+      },
+      "32": {
+        "joint_lower": 0.9178233579529191,
+        "joint_upper": 0.9589116789764596,
+        "marginal_power": 0.9589116789764596,
+        "required_positive": 22
+      },
+      "4": {
+        "joint_lower": 0,
+        "joint_upper": 0,
+        "marginal_power": 0,
+        "required_positive": 5
+      },
+      "8": {
+        "joint_lower": 0.006632960000000354,
+        "joint_upper": 0.5033164800000002,
+        "marginal_power": 0.5033164800000002,
+        "required_positive": 7
+      }
+    },
+    "0.9": {
+      "12": {
+        "joint_lower": 0.7782600445100001,
+        "joint_upper": 0.889130022255,
+        "marginal_power": 0.889130022255,
+        "required_positive": 10
+      },
+      "16": {
+        "joint_lower": 0.9659920034442411,
+        "joint_upper": 0.9829960017221205,
+        "marginal_power": 0.9829960017221205,
+        "required_positive": 12
+      },
+      "24": {
+        "joint_lower": 0.9966317847134367,
+        "joint_upper": 0.9983158923567184,
+        "marginal_power": 0.9983158923567184,
+        "required_positive": 17
+      },
+      "32": {
+        "joint_lower": 0.9996517294229355,
+        "joint_upper": 0.9998258647114677,
+        "marginal_power": 0.9998258647114677,
+        "required_positive": 22
+      },
+      "4": {
+        "joint_lower": 0,
+        "joint_upper": 0,
+        "marginal_power": 0,
+        "required_positive": 5
+      },
+      "8": {
+        "joint_lower": 0.6262094600000001,
+        "joint_upper": 0.81310473,
+        "marginal_power": 0.81310473,
+        "required_positive": 7
+      }
+    }
+  },
+  "verdict": "DESIGN_ONLY_NO_CAUSAL_CONTENT_CLAIM"
+}

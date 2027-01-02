@@ -1,0 +1,15 @@
+untyped middle 0
+middle matches True end repeats / total 220 307
+middle matches False end repeats / total 119 232
+sets adjacent interrupted 539 355 339
+discordant 117 101 nominal exact p 0.309659
+small dates 22 sum of date differences 3.500000
+all dates 39 sum of date differences 3.257603
+test 1985 training share from 2000 0.884030
+test 1987 training share from 2000 0.880682
+test 1991 training share from 2000 0.894231
+test 1995 training share from 2000 0.877358
+test 1999 training share from 2000 0.899420
+test 2000 training share from 2000 0.000000
+pooled Brier 0.27164143 0.27109374 gain percent 0.20162
+equal dates Brier 0.24328776 0.24212760 gain percent 0.47687

@@ -1,0 +1,11 @@
+2017-2018: 9 station-days in September to December, 15 in January to August
+2018-2019: 18 station-days in September to December, 19 in January to August
+2019-2020: 1 station-days in September to December, 25 in January to August
+Made-up seasons, 200 each. Common share late, early, early in 2019-2020: 1. above 0, 1. below 0, 2. above 0
+   0.00 0.00 0.00       5    10     3
+   0.30 0.30 0.30       7     5     5
+   0.45 0.45 0.00       6     6   101
+   0.45 0.00 0.00     145     0     3
+   0.45 0.20 0.20      64     0    10
+   0.60 0.00 0.00     184     0     6
+   0.60 0.20 0.20     118     0     2

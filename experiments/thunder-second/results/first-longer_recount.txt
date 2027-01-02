@@ -1,0 +1,3 @@
+ 20 s: 122 first flashes, 3037 clicks before, 2761 after, -9.1%
+ 60 s: 122 first flashes, 8846 clicks before, 8720 after, -1.4%
+120 s: 116 first flashes, 16296 clicks before, 16544 after, +1.5%

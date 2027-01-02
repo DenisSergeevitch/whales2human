@@ -1,0 +1,30 @@
+1. deployments in table 25 with audio 25 table only [] audio only []
+2. headers checked 49 problems []
+   D = 0 days 00:45:06.333333 ; headers one day after the file-name day: ['oo09_245b', 'oo10_261m', 'oo10_264m', 'oo10_265m', 'oo11_224b']
+3. pairs 300 same tag 66 different tags 234 of which one population 154
+4. overlap, interval = first-file start .. last-file start + D;
+5. one population, different tags: gap and the relative clock shift needed for 10 min
+   [as read] 4: overlapping different-tag pairs 0, one population with >= 10 min 0
+   [as read] 5: 154 pairs, smallest gap 12.7 h (oo14_263m with oo14_264m), shift needed 12.9 h
+     pairs a shift of up to 7 h could bring to >= 10 min: 0
+     pairs a shift of up to 8 h could bring to >= 10 min: 0
+     pairs a shift of up to 24 h could bring to >= 10 min: 5
+       oo14_263m oo14_264m SRKW gap 12.7 h
+       oo10_264m oo10_265m SRKW gap 17.6 h
+       oo09_239a oo09_240a NRKW gap 20.3 h
+       oo09_245b oo09_247a NRKW gap 20.8 h
+       oo09_234a oo09_235a NRKW gap 21.6 h
+   [headers off the file-name day moved back 24 h] 4: overlapping different-tag pairs 1, one population with >= 10 min 0
+     oo10_261a oo10_261m NRKW SRKW 49 min
+   [headers off the file-name day moved back 24 h] 5: 154 pairs, smallest gap 12.7 h (oo14_263m with oo14_264m), shift needed 12.9 h
+     pairs a shift of up to 7 h could bring to >= 10 min: 0
+     pairs a shift of up to 8 h could bring to >= 10 min: 0
+     pairs a shift of up to 24 h could bring to >= 10 min: 5
+       oo14_263m oo14_264m SRKW gap 12.7 h
+       oo09_244a oo09_245b NRKW gap 15.9 h
+       oo10_264m oo10_265m SRKW gap 17.6 h
+       oo09_239a oo09_240a NRKW gap 20.3 h
+       oo09_234a oo09_235a NRKW gap 21.6 h
+   [only tag 244 in 2010 moved back 24 h] 4: overlapping different-tag pairs 2, one population with >= 10 min 1
+     oo10_261a oo10_261m NRKW SRKW 49 min
+     oo10_264m oo10_265m SRKW SRKW 382 min

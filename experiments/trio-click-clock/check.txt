@@ -1,0 +1,6 @@
+winner -7 at -7 191 51 9.3743 21.6018
+winner -6 at -7 31 10 8.9011 22.5663
+last minus cue ms 481.5
+half 0 314 271 3 32
+half 1 53 30 0 2
+verified

@@ -1,0 +1,15 @@
+valid calls of 2018 to 2020: 7395; groups of 20 or more: 66; after the seven set aside: 59 with 6346 calls
+T-1852 gives: 7,395 valid, 66 groups, 59 kept with 6,346 calls
+raw neighbours in the kept groups: 6287; in two recordings: 268 (4.3%)
+
+no_repeat: 51 sequences, 1877 symbols, 1826 neighbours, 1775 triples   (T-1852 gives: 51 sequences, 1,826 neighbours)
+  neighbours in two recordings: 197 (10.8%); of them the second recording starts earlier: 3
+  minutes from one start to the next at these neighbours: median 42.0, quartiles 28.8 to 102.2
+  triples that touch two recordings or more: 334 (18.8%)
+  of them in exactly two recordings: 300; in three: 34; triples inside one recording: 1441
+
+strict_no_pm1: 30 sequences, 704 symbols, 674 neighbours, 644 triples   (T-1852 gives: 30 sequences, 704 symbols, 644 triples)
+  neighbours in two recordings: 128 (19.0%); of them the second recording starts earlier: 3
+  minutes from one start to the next at these neighbours: median 43.2, quartiles 29.0 to 117.0
+  triples that touch two recordings or more: 210 (32.6%)
+  of them in exactly two recordings: 186; in three: 24; triples inside one recording: 434

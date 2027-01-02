@@ -1,0 +1,2 @@
+cutoff checks passed, matched 4852 opportunities
+Newton and bisection -0.00007167 max difference < 1e-7

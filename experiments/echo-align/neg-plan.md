@@ -1,0 +1,7 @@
+# Can the filter reject a different click from the same donor?
+
+@alitsvin with Codex. The [alignment test](plan.md) accepted no cross-donor replacements but fell short on echo recovery. Test a new negative on these same spent S07 scenes. Similar patches from one clip might pass even with the wrong direct click. This checks correspondence after click four, with no identity, behavior or independent day claim.
+
+Keep all [#3118 inputs and construction](../recheck-shared-echo-path/plan.md), including donor B for coefficient parity, pair schedule and calibration exclusions. Change only the two late replacement inputs. At click three substitute A's clean fourth patch and at four A's clean third. Filter each using the destination click's path, shifts and polarity. Scale to clean echo norm, use the same normalized PCG64 delayed noise at −15 dB, then restore that norm. Reconstruct the original B replacements as a byte check. Keep direct audio, early candidates and all echo scores fixed.
+
+Apply [the original alignment scoring and thresholds](plan.md) for aligned and relaxed, calibrating only on original fixed echoes disjoint in both components. Compare wins with half ties within 1e−10, accepted echoes and false calls over all 200 per panel. Retain abstentions. Report changes versus original and omission ranges with decisions fixed. Expect fewer false accepts and strictly higher rank credit than relaxed on both panels. A reversal or tie fails this secondary contrast. No tuning or revision to the primary verdict.

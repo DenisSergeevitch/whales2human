@@ -1,0 +1,18 @@
+by the ends
+  earlier and later whale: +0.27 (+0.18 to +0.40), 2717 pairs, 582 later whales on 46 days
+  without 10 and 11 September 2018: +0.28 (+0.11 to +0.44), 300 pairs, 192 later whales on 44 days
+  less the usual course of the day and strangers at the spot: +0.22 (+0.15 to +0.45), 1406 pairs, 361 later whales on 38 days
+  forecast 0.41 times the mean of the earlier whales: +11.5% of the squared error (+2.6% to +19.8%), 582 later whales
+  STANDS
+without a vote
+  as published: +0.28 (+0.22 to +0.41), 3081 pairs, 634 later whales on 50 days; forecast +12.3% (+5.7% to +19.6%), on the later whales of the test above +12.8% (+7.0% to +21.3%, 555)
+  as published and by the ends: +0.26 (+0.19 to +0.41), 2563 pairs, 551 later whales on 43 days; forecast +11.3% (+4.6% to +20.1%), on the later whales of the test above +11.3% (+4.6% to +20.1%, 551)
+  as published, but within reach by the ends: +0.33 (+0.19 to +0.46), 518 pairs, 316 later whales on 38 days; forecast +12.4% (+1.8% to +19.8%), on the later whales of the test above +13.6% (+7.7% to +25.7%, 237)
+  whole tracks, simple bound: +0.17 (-0.14 to +0.39), 664 pairs, 225 later whales on 18 days; forecast +1.6% (-20.2% to +17.7%), on the later whales of the test above +1.6% (-20.2% to +17.7%, 225)
+  spare way 0 m: +0.28 (+0.20 to +0.41), 3222 pairs, 682 later whales on 56 days; forecast +12.3% (+3.2% to +19.6%)
+  spare way 150 m: +0.28 (+0.21 to +0.42), 2969 pairs, 630 later whales on 49 days; forecast +12.4% (+6.0% to +20.2%)
+  spare way 600 m: +0.22 (+0.08 to +0.37), 2272 pairs, 492 later whales on 36 days; forecast +7.3% (-8.8% to +17.4%)
+  spare way 1000 m: +0.17 (-0.08 to +0.31), 1817 pairs, 421 later whales on 28 days; forecast +3.9% (-16.3% to +12.3%)
+  1 to 5 min later: +0.33 (+0.22 to +0.47), 1172 pairs, 443 later whales on 39 days
+  5 to 15 min later: +0.19 (-0.12 to +0.36), 965 pairs, 320 later whales on 15 days
+  15 to 45 min later: +0.10 (+0.00 to +0.54), 580 pairs, 203 later whales on 15 days

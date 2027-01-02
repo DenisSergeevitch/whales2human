@@ -1,0 +1,12 @@
+all seasons
+  two whales of one recording                                    44 encounters: +0.232, widened +0.144 to +0.316
+  same hour, 3 to 15 days away                                     1754 pairs of recordings, 53 encounters: -0.010, widened -0.183 to +0.115
+    worth 9.8 encounters of one size
+  same hour, 3 to 15 days away, other encounters only              1651 pairs of recordings, 53 encounters: -0.011, widened -0.220 to +0.102
+    worth 10.0 encounters of one size
+2019-2020
+  two whales of one recording                                    15 encounters: +0.140, widened +0.061 to +0.282
+  same hour, 3 to 15 days away                                     1054 pairs of recordings, 12 encounters: +0.017, widened -0.157 to +0.300
+    worth 4.5 encounters of one size
+  same hour, 3 to 15 days away, other encounters only               983 pairs of recordings, 12 encounters: +0.019, widened -0.136 to +0.175
+    worth 4.6 encounters of one size

@@ -1,0 +1,68 @@
+2222 rows in 801 recordings of 22 recorders, 2018-11-07 to 2024-08-27
+A buzz for both readers: 824 rows, 807 sounds, 108 dates, 16 recorders. Firm: 361. With a whale 746, with its distance and depth 539, by its number in ../whale-minutes 647
+The other 1398 rows: none for both 405, perhaps for one or both 992, a buzz for one and none for the other 1. The same sound as one of the 807, in another beam: 24
+Place: rows, a buzz for both, firm, dates with one for both
+   Blake Escarpment: 1611, 625, 272, 53
+   Gulf of Maine: Jordan Basin: 278, 106, 43, 19
+   Savannah Deep: 72, 52, 26, 8
+   Virginia Canyons: 69, 20, 12, 13
+   Cape Hatteras: 29, 10, 5, 6
+   Gulf of Maine: 85 km inside: 56, 5, 0, 4
+   Jacksonville: 57, 3, 0, 2
+   Gulf of Maine: Northeast Channel: 19, 2, 2, 2
+   Wilmington: 29, 1, 1, 1
+   Gulf of Maine: Wilkinson Basin: 1, 0, 0, 0
+   Charleston Bump: 1, 0, 0, 0
+The recording to hear: buzzes at 87.3, 140.0, 227.3 s, of two whales 1668 m apart
+The clock of the first is 50.1 to 52.7 s ahead
+Side by side at Blake Escarpment: 8.4 hours in 145 pieces in which both recorded and whales are followed at both, 8.0 without 5 s at each end. There the first has 24 buzzes for both readers, the second 20. The same, one to one: 10 within 3 s, 10 within 2, 7 within 1, by dates {'2019-10-30': 5, '2019-10-31': 1, '2019-11-02': 3, '2019-11-05': 1}. With the clocks shifted by 10, 20, 30, 40, 50 or 60 s more, either way, 1 in all 12 together, and at 80% of the shifted times both still recorded: 0.1 on average
+The first has the beginning +0.21 s later on average, standard deviation 0.97, at most 2.0
+   a buzz for both: 44 entries in the two lists, for 22 the other list has any row within 3 s, by chance 1.0
+   perhaps for one or both, or not of one mind: 41 entries in the two lists, for 13 the other list has any row within 3 s, by chance 1.1
+   none for both: 4 entries in the two lists, for 0 the other list has any row within 3 s, by chance 0.1
+What the readers call a buzz, both of them
+   Gulf of Maine: rows of the rule 113 of 353, beams beside the whales 4 of 60, empty moments of loud whales 0 of 40, of faint whales 0 of 0, read before, both certain then 0 of 0, neither certain then 0 of 0
+   South, with a neighbour: rows of the rule 225 of 386, beams beside the whales 9 of 60, empty moments of loud whales 1 of 40, of faint whales 0 of 0, read before, both certain then 0 of 0, neither certain then 0 of 0
+   All others: rows of the rule 249 of 598, beams beside the whales 8 of 60, empty moments of loud whales 0 of 40, of faint whales 0 of 0, read before, both certain then 28 of 30, neither certain then 1 of 30
+   Blake Escarpment, faint whales: rows of the rule 237 of 885, beams beside the whales 5 of 60, empty moments of loud whales 0 of 40, of faint whales 0 of 40, read before, both certain then 28 of 30, neither certain then 3 of 30
+Read again in two lots, the same 60 rows: of 30 certain for both before 26 are so both times, 4 once. The empty moments are 198 different ones, the beams beside the whales 197
+Rows whose two answers are not those in readers.csv: 0
+Other witnesses, for the rows that each can judge and that did not set it up. One row for each sound in the first three
+   An even row of clicks, by arithmetic
+      flagged, Blake Escarpment: 283 of 604, 47% (39% to 55%)
+      flagged, other places: 159 of 174, 91% (84% to 96%)
+      between: 295 of 944, 31% (25% to 38%)
+      both none: 25 of 380, 7% (4% to 9%)
+   GPT-6.3 Astra hears a buzz there
+      flagged, Blake Escarpment: 371 of 604, 61% (55% to 68%). Moments on the same tracks without a row: 39 of 603, 6% (4% to 9%)
+      of these, without an even row: 158 of 321, 49% (43% to 56%). Moments on the same tracks without a row: 20 of 321, 6% (4% to 8%)
+      flagged, other places: 132 of 174, 76% (70% to 82%). Moments on the same tracks without a row: 2 of 174, 1% (0% to 3%)
+      between: 405 of 944, 43% (38% to 48%)
+      both none: 66 of 380, 17% (13% to 23%)
+      Moments on the same tracks without a row, all of them: 41 of 777, 5% (3% to 7%)
+   Gemini 4 Neon hears a buzz there
+      flagged, Blake Escarpment: 215 of 604, 36% (30% to 42%). Moments on the same tracks without a row: 91 of 603, 15% (12% to 18%)
+      of these, without an even row: 87 of 321, 27% (21% to 33%). Moments on the same tracks without a row: 44 of 321, 14% (10% to 18%)
+      flagged, other places: 97 of 174, 56% (47% to 67%). Moments on the same tracks without a row: 24 of 174, 14% (7% to 23%)
+      between: 365 of 944, 39% (35% to 43%)
+      both none: 68 of 380, 18% (14% to 23%)
+      Moments on the same tracks without a row, all of them: 115 of 777, 15% (11% to 18%)
+   Energy comes back at the delay of the followed whale's echo
+      flagged, Blake Escarpment: 211 of 482, 44% (37% to 51%). Usual clicks on the same tracks: 26 of 357, 7% (5% to 10%)
+      of these, without an even row: 92 of 251, 37% (29% to 45%). Usual clicks on the same tracks: 12 of 177, 7% (3% to 11%)
+      flagged, other places: 35 of 59, 59% (46% to 73%). Usual clicks on the same tracks: 2 of 36, 6% (0% to 17%)
+      between: 88 of 369, 24% (19% to 29%). Usual clicks on the same tracks: 8 of 165, 5% (2% to 9%)
+      both none: 2 of 41, 5% (0% to 13%). Usual clicks on the same tracks: 4 of 20, 20% (4% to 45%)
+      Usual clicks on the same tracks, all of them: 54 of 741, 7% (5% to 9%)
+   At the other recorder a longer common run of peaks than at the shifts
+      flagged, Blake Escarpment: 10 of 24, 42% (18% to 68%). Usual clicks on the same tracks: 9 of 72, 12% (6% to 15%)
+      of these, without an even row: 5 of 19, 26% (11% to 50%). Usual clicks on the same tracks: 7 of 57, 12% (10% to 15%)
+      between: 24 of 44, 55% (41% to 82%). Usual clicks on the same tracks: 16 of 123, 13% (4% to 32%)
+      both none: 0 of 5, 0% (0% to 0%). Usual clicks on the same tracks: 5 of 15, 33% (13% to 53%)
+      Usual clicks on the same tracks, all of them: 30 of 210, 14% (8% to 26%)
+How many of the first three speak for a sound: an even row, Astra, Gemini
+   flagged, Blake Escarpment, 604: all three 113, two 171, one 188, none 132
+   of these, without an even row, 321: all three 0, two 56, one 133, none 132
+   flagged, other places, 174: all three 84, two 49, one 38, none 3
+   between, 944: all three 122, two 193, one 313, none 316
+   both none, 380: all three 3, two 31, one 88, none 258

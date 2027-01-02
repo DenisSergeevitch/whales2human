@@ -1,0 +1,23 @@
+2017-2018, as published
+  common   all                        1761 rows  26 days  pooled +0.422 (+0.349 to +0.520)  every day alike +0.420 (+0.145 to +0.711)
+  common   without the two heaviest    393 rows  24 days  pooled +0.429 (+0.263 to +0.599)  every day alike +0.419 (+0.119 to +0.733)
+  same     all                        1080 rows  24 days  pooled +0.310 (+0.265 to +0.400)  every day alike +0.401 (+0.218 to +0.607)
+  same     without the two heaviest    293 rows  22 days  pooled +0.342 (+0.216 to +0.519)  every day alike +0.411 (+0.211 to +0.635)
+  opposite all                         231 rows   6 days  pooled -0.592 (-0.951 to -0.435)  every day alike -0.761 (-0.925 to -0.587)
+  opposite without the two heaviest     32 rows   4 days  pooled -0.936 (-0.988 to -0.773)  every day alike -0.880 (-1.009 to -0.752)
+  GATE OF T-1731, all eight intervals on the right side of 0: passed
+2017-2018, range repaired
+  common   all                        1761 rows  26 days  pooled +0.434 (+0.359 to +0.543)  every day alike +0.466 (+0.165 to +0.791)
+  common   without the two heaviest    393 rows  24 days  pooled +0.448 (+0.271 to +0.635)  every day alike +0.468 (+0.141 to +0.820)
+  same     all                        1080 rows  24 days  pooled +0.318 (+0.272 to +0.421)  every day alike +0.443 (+0.240 to +0.675)
+  same     without the two heaviest    293 rows  22 days  pooled +0.359 (+0.223 to +0.555)  every day alike +0.457 (+0.235 to +0.711)
+  opposite all                         231 rows   6 days  pooled -0.613 (-0.979 to -0.461)  every day alike -0.781 (-0.953 to -0.603)
+  opposite without the two heaviest     32 rows   4 days  pooled -0.961 (-1.021 to -0.776)  every day alike -0.900 (-1.044 to -0.755)
+  GATE OF T-1731, all eight intervals on the right side of 0: passed
+  common: 20 of 26 days on the expected side. Others (rows): ble20180217 -0.27 (9), ble20180324 -0.01 (1), ble20180410 -0.51 (10), ble20180909 -1.36 (2), ble20180912 -0.02 (5), ble20181008 -0.37 (6)
+  same: 20 of 24 days on the expected side. Others (rows): ble20180324 -0.01 (1), ble20180410 -0.49 (10), ble20180912 -0.02 (5), ble20181008 -0.37 (6)
+  opposite: 6 of 6 days on the expected side. Others (rows): none
+Both seasons, range repaired, every day one vote
+  common   57 days +0.245 (+0.060 to +0.436)
+  same     52 days +0.250 (+0.094 to +0.405)
+  opposite 14 days -0.469 (-0.651 to -0.295)

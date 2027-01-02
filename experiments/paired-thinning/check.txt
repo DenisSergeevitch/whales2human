@@ -1,0 +1,5 @@
+42 panels, 129929 selected combinations, all primary gains and support counts match
+time B relative gain (%) -0.1797784958
+time both relative gain (%) -0.2152039268
+parity B relative gain (%) -0.05182086677
+parity both relative gain (%) -0.2355229821

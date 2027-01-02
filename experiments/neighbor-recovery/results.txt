@@ -1,0 +1,114 @@
+#4653 10 D2 I 87.04427 89.51823
+#4653 12.5 D2 I 86.71875 89.94141
+runs 352-383 Hz 10 D2
+0 Full Noise Unrelated, % [88.41146 49.51172 50.26042] ties [0 0 0]
+listed credit at 2 and 5, per arm, out of 6144
+[[1763. 3406.]
+ [2041. 3176.]
+ [1763. 3498.]
+ [2041. 3268.]
+ [2989. 3112.]
+ [3004. 3151.]]
+steps -2 2 -5 5 percent, ties and P(5)-P(2) [mean low high] pp
+Full [28.28776 29.10156 53.51562 57.35677] [0 0 0 0] [26.74154 22.48249 31.00058]
+Drop [32.0638  34.375   49.38151 54.00391] [0 0 0 0] [18.47331 13.55597 23.39065]
+Pair [28.28776 29.10156 55.17578 58.69141] [0 0 0 0] [28.23893 24.04634 32.43152]
+Focal [32.09635 34.34245 50.94401 55.4362 ] [0 0 0 0] [19.9707  15.12475 24.81666]
+Noise [47.91667 49.38151 50.65104 50.65104] [0 0 0 0] [ 2.00195 -0.32253  4.32644]
+Unrelated [48.14453 49.64193 51.17188 51.39974] [0 0 0 0] [2.39258 0.07018 4.71498]
+Full minus Drop 2 [-4.52474 -5.26432 -3.78516]
+Pair minus Focal 2 [-4.52474 -5.25035 -3.79913]
+Pair minus Focal 5 [3.74349 2.14696 5.34002]
+Full minus Drop 5 [3.74349 1.91576 5.57122]
+Full minus Noise 5 [4.78516 1.39824 8.17207]
+Full minus Unrelated 5 [4.15039 0.7151  7.58568]
+Full minus Drop -5 +5 [4.13411 3.35286] positive runs 23 omit [3.25941 3.98185]
+zero runs 1 lowest run 371 Full Drop at 5 99.0 106.0
+gain 504 first run step row start 352 -5 57 1
+loss 274 first run step row start 352 -5 43 2
+tie transitions 0 unchanged 5366
+decision unsupported
+runs 352-383 Hz 10 I
+0 Full Noise Unrelated, % [90.33203 49.96745 51.52995] ties [0 0 0]
+listed credit at 2 and 5, per arm, out of 6144
+[[1977. 3788.]
+ [2251. 2895.]
+ [1977. 3918.]
+ [2251. 3067.]
+ [3061. 3119.]
+ [3015. 3138.]]
+steps -2 2 -5 5 percent, ties and P(5)-P(2) [mean low high] pp
+Full [32.84505 31.51042 60.57943 62.72786] [0 0 0 0] [29.47591 25.19044 33.76138]
+Drop [37.5651  35.70964 44.92187 49.31641] [0 0 0 0] [10.48177  5.20088 15.76267]
+Pair [32.84505 31.51042 62.79297 64.74609] [0 0 0 0] [31.5918  27.24499 35.9386 ]
+Focal [37.5651  35.70964 47.65625 52.18099] [0 0 0 0] [13.28125  7.9431  18.6194 ]
+Noise [50.13021 49.51172 50.22786 51.30208] [0 0 0 0] [ 0.94401 -0.93224  2.82026]
+Unrelated [48.92578 49.21875 50.94401 51.20443] [0 0 0 0] [2.00195 0.22492 3.77899]
+Full minus Drop 2 [-4.45964 -5.63275 -3.28652]
+Pair minus Focal 2 [-4.45964 -5.63275 -3.28652]
+Pair minus Focal 5 [13.85091  8.97798 18.72384]
+Full minus Drop 5 [14.53451  9.89805 19.17096]
+Full minus Noise 5 [10.88867  7.85879 13.91855]
+Full minus Unrelated 5 [10.57943  7.26481 13.89404]
+Full minus Drop -5 +5 [15.65755 13.41146] positive runs 28 omit [13.39046 15.42339]
+zero runs 1 lowest run 371 Full Drop at 5 90.0 115.0
+gain 1665 first run step row start 352 -5 32 2
+loss 772 first run step row start 352 -5 40 1
+tie transitions 0 unchanged 3707
+decision supported
+runs 352-383 Hz 12.5 D2
+0 Full Noise Unrelated, % [87.46745 50.26042 50.0651 ] ties [0 0 0]
+listed credit at 2 and 5, per arm, out of 6144
+[[2030. 3715.]
+ [2105. 3183.]
+ [2030. 3689.]
+ [2105. 3167.]
+ [3085. 3082.]
+ [3078. 3113.]]
+steps -2 2 -5 5 percent, ties and P(5)-P(2) [mean low high] pp
+Full [31.9987  34.08203 59.60286 61.32813] [0 0 0 0] [27.42513 22.71246 32.1378 ]
+Drop [33.26823 35.25391 51.66016 51.95312] [0 0 0 0] [17.54557 13.02512 22.06602]
+Pair [31.9987  34.08203 59.17969 60.90495] [0 0 0 0] [27.00195 22.33134 31.67256]
+Focal [33.26823 35.25391 51.20443 51.88802] [0 0 0 0] [17.28516 12.77478 21.79553]
+Noise [50.      50.42318 49.90234 50.42318] [0 0 0 0] [-0.04883 -1.78327  1.68561]
+Unrelated [49.77214 50.42318 50.58594 50.7487 ] [0 0 0 0] [ 0.56966 -1.34317  2.48249]
+Full minus Drop 2 [-1.2207  -1.73354 -0.70786]
+Pair minus Focal 2 [-1.2207  -1.73354 -0.70786]
+Pair minus Focal 5 [8.49609 7.06248 9.92971]
+Full minus Drop 5 [ 8.65885  7.12607 10.19164]
+Full minus Noise 5 [10.30273  6.50294 14.10253]
+Full minus Unrelated 5 [ 9.79818  5.9273  13.66906]
+Full minus Drop -5 +5 [7.94271 9.375  ] positive runs 32 omit [8.24933 8.87097]
+zero runs 0 lowest run 357 Full Drop at 5 62.0 58.0
+gain 617 first run step row start 352 -5 52 1
+loss 85 first run step row start 353 -5 42 1
+tie transitions 0 unchanged 5442
+decision supported
+runs 352-383 Hz 12.5 I
+0 Full Noise Unrelated, % [89.8763  50.78125 50.8138 ] ties [0 0 0]
+listed credit at 2 and 5, per arm, out of 6144
+[[2233. 3997.]
+ [2290. 2677.]
+ [2233. 4000.]
+ [2290. 2683.]
+ [3047. 3033.]
+ [3073. 3074.]]
+steps -2 2 -5 5 percent, ties and P(5)-P(2) [mean low high] pp
+Full [35.1888  37.5     65.07161 65.03906] [0 0 0 0] [28.71094 23.79365 33.62823]
+Drop [36.13281 38.41146 42.57812 44.5638 ] [0 0 0 0] [ 6.29883  0.92281 11.67485]
+Pair [35.1888  37.5     65.16927 65.03906] [0 0 0 0] [28.75977 23.84271 33.67682]
+Focal [36.13281 38.41146 42.70833 44.62891] [0 0 0 0] [ 6.39648  1.04807 11.7449 ]
+Noise [49.08854 50.09766 49.51172 49.21875] [0 0 0 0] [-0.22786 -2.41355  1.95782]
+Unrelated [49.60938 50.42318 49.34896 50.71615] [0 0 0 0] [ 0.01628 -2.01823  2.05078]
+Full minus Drop 2 [-0.92773 -1.66005 -0.19542]
+Pair minus Focal 2 [-0.92773 -1.66005 -0.19542]
+Pair minus Focal 5 [21.43555 18.35254 24.51855]
+Full minus Drop 5 [21.48438 18.42809 24.54066]
+Full minus Noise 5 [15.6901  12.12124 19.25897]
+Full minus Unrelated 5 [15.02279 11.14965 18.89592]
+Full minus Drop -5 +5 [22.49349 20.47526] positive runs 32 omit [20.98454 22.02621]
+zero runs 0 lowest run 355 Full Drop at 5 93.0 84.0
+gain 1815 first run step row start 352 -5 32 2
+loss 495 first run step row start 352 -5 39 1
+tie transitions 0 unchanged 3834
+decision supported

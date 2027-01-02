@@ -1,0 +1,40 @@
+
+own clicks, with the copies
+   Gulf of Mexico: 795 of 846 sure forecasts right
+      last five gaps up to the wide one, middle of each: 51 56 63 79 126 ms
+      each of the last four longer than the one before it: 626 of 846
+      right, by the way before the wide gap: even 130 of 150, in between 206 of 216, slowing already 459 of 480
+      slowing already less even: +0.090 (+0.054 to +0.137), whole encounters drawn again
+      rows of more than 25 clicks: right 171 of 193; of 25 clicks or less: 624 of 653
+      rule 1 as planned: right 537 of 663, calls that had not slowed at that click let expect 388.8, more by +0.223 (+0.134 to +0.295)
+      rule 1 with rows of 25 clicks or less on both sides: right 533 of 602, calls that had not slowed at that click let expect 358.5, more by +0.290 (+0.185 to +0.374)
+      rule 1 with rows of any length on both sides: right 725 of 897, calls that had not slowed at that click let expect 319.5, more by +0.452 (+0.308 to +0.537)
+   Pacific Islands: 754 of 930 sure forecasts right
+      last five gaps up to the wide one, middle of each: 49 55 66 84 127 ms
+      each of the last four longer than the one before it: 779 of 930
+      right, by the way before the wide gap: even 80 of 107, in between 121 of 178, slowing already 553 of 645
+      slowing already less even: +0.110 (+0.021 to +0.176), whole encounters drawn again
+      rows of more than 25 clicks: right 91 of 181; of 25 clicks or less: 663 of 749
+      rule 1 as planned: right 543 of 683, calls that had not slowed at that click let expect 349.5, more by +0.283 (+0.223 to +0.353)
+      rule 1 with rows of 25 clicks or less on both sides: right 541 of 642, calls that had not slowed at that click let expect 327.3, more by +0.333 (+0.304 to +0.377)
+      rule 1 with rows of any length on both sides: right 657 of 873, calls that had not slowed at that click let expect 268.7, more by +0.445 (+0.407 to +0.506)
+
+second reader
+   Gulf of Mexico: 732 of 835 sure forecasts right
+      last five gaps up to the wide one, middle of each: 49 53 58 67 129 ms
+      each of the last four longer than the one before it: 488 of 835
+      right, by the way before the wide gap: even 242 of 293, in between 170 of 189, slowing already 320 of 353
+      slowing already less even: +0.081 (+0.006 to +0.170), whole encounters drawn again
+      rows of more than 25 clicks: right 89 of 154; of 25 clicks or less: 643 of 681
+      rule 1 as planned: right 457 of 691, calls that had not slowed at that click let expect 404.2, more by +0.076 (+0.031 to +0.154)
+      rule 1 with rows of 25 clicks or less on both sides: right 456 of 582, calls that had not slowed at that click let expect 346.0, more by +0.189 (+0.136 to +0.258)
+      rule 1 with rows of any length on both sides: right 551 of 852, calls that had not slowed at that click let expect 326.0, more by +0.264 (+0.176 to +0.318)
+   Pacific Islands: 661 of 871 sure forecasts right
+      last five gaps up to the wide one, middle of each: 47 52 61 78 135 ms
+      each of the last four longer than the one before it: 643 of 871
+      right, by the way before the wide gap: even 118 of 183, in between 112 of 160, slowing already 431 of 528
+      slowing already less even: +0.171 (+0.053 to +0.238), whole encounters drawn again
+      rows of more than 25 clicks: right 38 of 165; of 25 clicks or less: 623 of 706
+      rule 1 as planned: right 452 of 651, calls that had not slowed at that click let expect 356.2, more by +0.147 (+0.074 to +0.243)
+      rule 1 with rows of 25 clicks or less on both sides: right 449 of 540, calls that had not slowed at that click let expect 300.3, more by +0.275 (+0.231 to +0.327)
+      rule 1 with rows of any length on both sides: right 502 of 767, calls that had not slowed at that click let expect 265.3, more by +0.309 (+0.262 to +0.382)

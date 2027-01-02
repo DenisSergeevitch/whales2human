@@ -1,0 +1,18 @@
+start room fore fore_hit reverse reverse_hit
+45 1 1 0 1 0
+46 1 1 1 0 0
+47 1 1 1 0 0
+48 1 1 1 0 0
+49 1 1 1 0 0
+All-hit excess, pulse excess, omitted-encounter minimum, lower bootstrap: 1/5 1/5 1/5 1/5
+All-hit independent-file tail 0.0001329228, turn 0.0009765625
+r | lower bound from 40 hits
+0 0.0001329228
+1/2 0.0065481380
+9/10 0.0651055911
+1 0.1073741824
+All-hit shared-phase tail at r=1: 0.1073741824
+Parent shifted positions checked 475
+Parent question 1 holds more=0.2000 p=0.0002 turned=0.0010 alone=0.2000 pulses=0.2000 low=0.2000
+Parent question 2 holds more=0.2000 p=0.0001 turned=0.0017 alone=0.2000 pulses=0.2000 low=0.2000
+Exploratory 495 s recording | starts, hits, reverse among hits: 25 20 0

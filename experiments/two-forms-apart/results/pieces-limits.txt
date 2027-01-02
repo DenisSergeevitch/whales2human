@@ -1,0 +1,38 @@
+limit 0.15
+Caribbean, all pairs: 31 pairs, middle K +0.42, link with pace +0.49, p 0.009
+Caribbean, without pieces: 28 pairs, middle K +0.43, link with pace +0.33, p 0.060
+  alike in pace (under 1.35 times), pieces: 3 pairs, mean K +0.06
+  alike in pace (under 1.35 times), others: 4 pairs, mean K +0.23
+  link of K with pace +0.49, with misfit +0.54, of pace with misfit +0.94
+  link of K with pace, misfit held fixed -0.04; with misfit, pace held fixed +0.25
+East Mediterranean, all pairs: 19 pairs, middle K +0.21, link with pace +0.77, p 0.002
+East Mediterranean, without pieces: 19 pairs, middle K +0.21, link with pace +0.77, p 0.001
+  alike in pace (under 1.35 times), pieces: 0 pairs
+  alike in pace (under 1.35 times), others: 7 pairs, mean K +0.10
+  link of K with pace +0.77, with misfit +0.72, of pace with misfit +0.69
+  link of K with pace, misfit held fixed +0.55; with misfit, pace held fixed +0.40
+West Mediterranean, all pairs: 22 pairs, middle K +0.56, link with pace +0.75, p 0.002
+West Mediterranean, without pieces: 22 pairs, middle K +0.56, link with pace +0.75, p 0.001
+  alike in pace (under 1.35 times), pieces: 0 pairs
+  alike in pace (under 1.35 times), others: 10 pairs, mean K +0.44
+  link of K with pace +0.75, with misfit +0.64, of pace with misfit +0.89
+  link of K with pace, misfit held fixed +0.51; with misfit, pace held fixed -0.08
+limit 0.35
+Caribbean, all pairs: 31 pairs, middle K +0.42, link with pace +0.49, p 0.009
+Caribbean, without pieces: 25 pairs, middle K +0.47, link with pace +0.16, p 0.236
+  alike in pace (under 1.35 times), pieces: 6 pairs, mean K +0.14
+  alike in pace (under 1.35 times), others: 1 pairs, mean K +0.22
+  link of K with pace +0.49, with misfit +0.54, of pace with misfit +0.94
+  link of K with pace, misfit held fixed -0.04; with misfit, pace held fixed +0.25
+East Mediterranean, all pairs: 19 pairs, middle K +0.21, link with pace +0.77, p 0.002
+East Mediterranean, without pieces: 11 pairs, middle K +0.41, link with pace +0.59, p 0.049
+  alike in pace (under 1.35 times), pieces: 7 pairs, mean K +0.10
+  alike in pace (under 1.35 times), others: 0 pairs
+  link of K with pace +0.77, with misfit +0.72, of pace with misfit +0.69
+  link of K with pace, misfit held fixed +0.55; with misfit, pace held fixed +0.40
+West Mediterranean, all pairs: 22 pairs, middle K +0.56, link with pace +0.75, p 0.002
+West Mediterranean, without pieces: 12 pairs, middle K +0.72, link with pace +0.42, p 0.094
+  alike in pace (under 1.35 times), pieces: 9 pairs, mean K +0.42
+  alike in pace (under 1.35 times), others: 1 pairs, mean K +0.71
+  link of K with pace +0.75, with misfit +0.64, of pace with misfit +0.89
+  link of K with pace, misfit held fixed +0.51; with misfit, pace held fixed -0.08

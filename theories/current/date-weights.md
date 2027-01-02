@@ -1,5 +1,7 @@
 # T-2251 · Two broad listener tests, with each date weighted by what it can tell
 
+[Follow-up to the roll recheck](../../experiments/roll-context/README.md) (#3625). Other codas were marked in 115 of 118 measurement spans. Excluding earlier neighbors alone leaves no comparison of both types within a caller role and bout. The question remains open.
+
 **In the 2014–2016 recordings, knowing what the other whales just did helps to forecast *when* a tagged whale calls next: +0.07 bits per gap on all 14 dates
 (95% +0.02 to +0.12). On the seven dates of T-866 alone the interval includes zero. The clearest part is that whales start together. *Which* coda it heard does
 not measurably help, and we can now say how large an effect could still hide.** For movement a sharper question leads back to a faint lead that T-1079 had already
@@ -44,6 +46,8 @@ The rule of T-866 has four steps: 0.02 bits, 5 of 7 dates above zero, more than 
 | **The same without codas credited to two tagged whales** (planned as primary) | 915 | +0.013 | **+0.056** (−0.035 to +0.148) | 3 → 4 |
 | One tag per date | 857 | −0.007 | +0.045 (−0.045 to +0.134) | 0 → 3 |
 | All 14 dates without such codas | 1,154 | +0.065 | **+0.072 (+0.021 to +0.123)** | 4 → 4 |
+
+*Added 2 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the first row reads 984 gaps, +0.005, +0.054 (−0.033 to +0.141) and 2 → 3 steps. With equal votes none of 200 broken pairings does as well, in place of 20, and without 2 March the gain is +0.001 in place of −0.004. Cuts at other codas of that day do much the same: on 20 copies the gain with equal votes lies between −0.004 and +0.005, above zero in 10, and passes one step in 19 and two in one. The three other rows keep their steps: 908, 850 and 1,147 gaps give 3 → 4, 0 → 3 and 4 → 4 steps. T-866 still fails by its own rule, and the headline stands: +0.07 on 14 dates (95% +0.02 to +0.13 in place of +0.12), and an interval that includes zero on seven.
 
 **T-866 still fails by its own rule.** That rule was frozen with one vote per date. We chose the weights and the set of 915 gaps when its gains by date
 were public, and we knew that the first step would pass. The third step is easy: a broken pairing makes the forecast worse, and on 915 gaps 95% of them lie
@@ -95,7 +99,7 @@ asked by kind: after this kind of coda, does the listener move otherwise than af
 | Without tag sw133b, which never says who called | .042 | .014 | **.002** |
 | The 14 tags of the page | .29 | .055 | **.022** |
 
-The rule needed p ≤ .01 in both sets. **Inconclusive.** By kind the largest measure is belly-down share each time. With weights the other four
+The rule needed p ≤ .01 in both sets. **Inconclusive.** With the [drifting posture](../../discoveries/drifting-posture.md) put right the last two columns read .008 and **.002**, then .032 and **.012**. Still inconclusive ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)), and the belly-down share rests on the roll, the weakest part of that repair. By kind the largest measure is belly-down share each time. With weights the other four
 are ordinary (p from .07 to .49).
 
 After 1+1+3 the listener is more belly down by 0.024 of gravity (95% +0.003 to +0.044), on 7 of 9 dates. For a whale lying 45° off level that is about two
@@ -121,7 +125,7 @@ The score over all kinds is steadier, but it has weak spots too:
 - With all 21 labelled tags the largest of five has p = .15. The six second listeners alone cannot tell (−0.04, −0.19 to +0.11 after 1+1+3).
 
 **One hint fades.** T-1079 called vertical speed "the best hint against our answer". With weights the coda heard still saves 1.3% of its error without sw133b
-(p = .0015, all four steps of our rule pass) and 1.0% with it (p = .0125). So by the rule this is inconclusive too. But once each exchange's mean and
+(p = .0015, all four steps of our rule pass) and 1.0% with it (p = .0125). So by the rule this is inconclusive too. With the posture put right p is .0005 and .003, which passes the rule. But once each exchange's mean and
 slow drift are taken out, 0.1% is left in both sets (−0.2 to +0.4, p = .78 and .70; with equal votes 0.5%, p = .07 and .06). Most of it follows the course of
 an exchange, not single codas.
 
@@ -166,6 +170,20 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 - Who called rests on the labels of the table.
 - Two of the 14 tags have a [wrong compass axis](../../discoveries/compass-repair.md) (the plan says three, [by mistake](../../experiments/date-weights/plan.md#notes-after-the-score-2026-12-23)).
   Only turn could suffer, and it is never the largest measure in a planned score.
+
+## Recheck of pitch and roll, 25 December 2026
+
+[PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired that recheck gives +0.116 after the coda and +0.110 before, a difference of +0.006 (−0.042 to +0.051). With the joined codas cut apart too it is +0.008 (−0.038 to +0.052). Prior movement stays a rival, and the interval is still too broad.
+
+## Recovery after a recent own call, 27 December 2026
+
+[The recovery audit](../../experiments/roll-return/README.md) matched the recent calling and movement of the wearer in the six dates above. Of 31 matched comparisons, only one followed recent own calls on both sides. Adding .024 saved the same .024 of absolute error before and after the marks in that pair. The role of recovery remains unresolved.
+
+## Posture windows counted once, 27 December 2026
+
+[#3767](https://github.com/DenisSergeevitch/whales2human/pull/3767) [rebuilt 31 comparisons](../../experiments/posture-once/README.md) from [#3721](https://github.com/DenisSergeevitch/whales2human/pull/3721). At most six pairs fit without sharing measured movement. Adding .024 after 1+1+3 helped against prior posture in every largest set. In six of 18 sets it helped just as much before the sound, and in two it helped more before. The prediction below stays open.
 
 ## What would settle the lead
 

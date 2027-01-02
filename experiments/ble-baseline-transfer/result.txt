@@ -1,0 +1,34 @@
+pairs, days, rows: timing 60 9 141 parallax 98 12 824
+shared pairs/days 56 9
+timing rows in shared pairs 131 rows outside 10
+parallax rows in shared pairs 591 rows outside 233
+profile 89.037 best 11 first heading 199.0
+profile 250 best 51 first heading 175.0
+profile 273 best 57 first heading 172.4
+profile 280 best 57 first heading 170.8
+profile 281 best 57 first heading 170.5
+profile 296 best 56 first heading 169.4
+pooled length 280.682
+day n L heading_deg | hits and MAE_ms in order: transfer archive 250 280 reversed
+20191028 2 280.747 172.2 2 0 2 2 0 12.114 51.44 18.159 12.268 128.19
+20191030 9 281.860 172.1 9 3 8 9 2 7.614 49.685 9.419 7.598 148.729
+20191031 7 279.678 172.4 7 0 6 7 0 13.602 71.065 8.674 13.688 227.249
+20191101 4 281.034 172.2 4 0 0 4 0 9.042 187.805 34.381 9.04 540.293
+20191102 18 282.569 172.1 17 4 14 17 0 5.963 56.076 13.105 6.22 158.022
+20191104 1 281.080 172.2 1 1 1 1 1 0.097 5.819 2.252 0.272 7.727
+20191105 10 279.162 172.3 8 0 8 8 0 85.729 112.239 89.614 85.667 163.609
+20191106 7 279.976 172.3 7 1 7 7 0 5.831 51.557 13.035 5.826 143.11
+20191111 2 280.387 172.3 2 0 2 2 0 2.736 49.023 10.108 2.788 135.194
+totals 57 9 48 57 3 mean MAE_ms 15.859 70.523 22.083 15.930 183.569
+fraction of pairs passing, equal dates 0.9716 0.1887 0.8138 0.9716 0.1358
+timing-only pairs 4 4 1 4 4 1
+days with less error than archive 9 useful True
+omit 20191028 transfer minus archive 46 pairs -56.582 ms
+omit 20191030 transfer minus archive 42 pairs -56.238 ms
+omit 20191031 transfer minus archive 41 pairs -54.315 ms
+omit 20191101 transfer minus archive 44 pairs -39.152 ms
+omit 20191102 transfer minus archive 35 pairs -55.233 ms
+omit 20191104 transfer minus archive 48 pairs -60.782 ms
+omit 20191105 transfer minus archive 40 pairs -58.184 ms
+omit 20191106 transfer minus archive 42 pairs -55.782 ms
+omit 20191111 transfer minus archive 46 pairs -55.712 ms

@@ -1,0 +1,5 @@
+lambda 0 regimes 5 smallest transition entry 1729/180000 smallest absolute covariance 1/4000000
+lambda -1/4 regimes 5 smallest transition entry 107/22500 smallest absolute covariance 1/4000000
+seven-mark cells 1664 all identical
+eight marks 00000000 yes after position 1
+lambda 0 minus lambda -1/4 11/128000000000000000

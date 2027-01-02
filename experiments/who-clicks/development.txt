@@ -1,0 +1,54 @@
+6944 trains on 13 nights, 16 Dec to 28 Dec; echoes 159; clear voice 2759; two or more whales in 1759 of 4029 minutes
+
+1. FAR EARS. Two whales at one group. Which of them did the far hydrophones hear?
+  voices .1 ms or more apart: right in 160 of 166, 96.4% (91.7% to 98.6%), 11 nights, 95% without the fullest one; 95% if each of 59 pairs of males counts once
+      by chance, with the far voice of a train of another night: 47.2%, 97.5% of draws at most 54.2%
+    both males can be read at the far place: right in 27 of 28, 96.4% (86.4% to 100.0%), 4 nights, 93% without the fullest one; 94% if each of 9 pairs of males counts once
+      by chance, with the far voice of a train of another night: 49.8%, 97.5% of draws at most 64.3%
+    only the one we ask for: right in 133 of 138, 96.4% (92.0% to 100.0%), 11 nights, 96% without the fullest one; 96% if each of 57 pairs of males counts once
+      by chance, with the far voice of a train of another night: 46.7%, 97.5% of draws at most 54.3%
+    the deep hydrophone: right in 89 of 92, 96.7% (90.4% to 100.0%), 10 nights, 95% without the fullest one; 96% if each of 49 pairs of males counts once
+    the other group: right in 71 of 74, 95.9% (88.2% to 100.0%), 7 nights, 97% without the fullest one; 96% if each of 39 pairs of males counts once
+  closer voices: right in 13 of 24, 54.2% (35.7% to 75.0%), 5 nights, 53% without the fullest one; 65% if each of 11 pairs of males counts once
+  by night: 16 Dec 1/1, 17 Dec 6/7, 18 Dec 9/9, 19 Dec 80/82, 20 Dec 1/1, 21 Dec 6/7, 22 Dec 4/4, 23 Dec 21/23, 24 Dec 4/4, 25 Dec 27/27, 26 Dec 1/1
+
+2. FOUND AGAIN. Two whales at one group. Which of them is heard one to three minutes later?
+  voice: right in 465 of 579, 80.3% (75.6% to 90.7%), 12 nights, 88% without the fullest one; 86% if each of 101 pairs of males counts once
+  pace: right in 331 of 579, 57.2% (53.1% to 65.7%), 12 nights, 61% without the fullest one; 58% if each of 101 pairs of males counts once
+  loudness: right in 343 of 579, 59.2% (55.2% to 68.9%), 12 nights, 63% without the fullest one; 64% if each of 101 pairs of males counts once
+  voice above pace by 20.1% to 32.0% points, above loudness by 16.7% to 32.1%
+  nobody else within 2 degrees, voice: right in 242 of 280, 86.4% (81.4% to 94.8%), 12 nights, 92% without the fullest one; 88% if each of 87 pairs of males counts once
+  nobody else within 2 degrees, loudness: right in 164 of 280, 58.6% (53.9% to 70.3%), 12 nights, 63% without the fullest one; 65% if each of 87 pairs of males counts once
+  closer voices, voice: right in 79 of 120, 65.8% (61.0% to 88.6%), 7 nights, 74% without the fullest one; 79% if each of 17 pairs of males counts once
+  by night, voice: 16 Dec 10/12, 17 Dec 4/5, 18 Dec 46/48, 19 Dec 240/323, 20 Dec 7/8, 21 Dec 8/10, 22 Dec 16/17, 23 Dec 67/73, 24 Dec 25/29, 25 Dec 26/30, 26 Dec 7/10, 28 Dec 9/14
+
+3. NOT AN ECHO. The same clicks at a shallow and a deeper hydrophone
+  A1 and A2: 1.54 times as deep, spacing 0.999 times as long in 483 trains; within .15 ms in 93%
+  A3 and A2: 1.45 times as deep, spacing 1.000 times as long in 372 trains; within .15 ms in 94%
+  A1 and C: 6.77 times as deep, spacing 0.999 times as long in 209 trains; within .15 ms in 88%
+  A3 and C: 6.34 times as deep, spacing 0.999 times as long in 166 trains; within .15 ms in 89%
+  A2 and C: 4.38 times as deep, spacing 0.999 times as long in 200 trains; within .15 ms in 84%
+  B2 and C: 3.72 times as deep, spacing 1.000 times as long in 122 trains; within .15 ms in 94%
+  B1 and C: 3.46 times as deep, spacing 1.001 times as long in 153 trains; within .15 ms in 92%
+  B3 and C: 2.85 times as deep, spacing 0.998 times as long in 62 trains; within .15 ms in 95%
+
+135 visits (a voice heard in 4 or more minutes, with no silence over 45) on 13 nights
+
+4. THE SAME MALES STAY. Pairs of visits on different nights with voices at most .03 ms apart, against .1 to .25 ms
+  1 to 7 nights apart 1.40 times the usual, 14 or more nan; difference +nan, p = 1.0000 with the nights in random order
+  the difference if voices count as one at most 0.04 ms apart +nan, 0.05 ms apart +nan, 0.06 ms apart +nan
+  by nights apart: 1-1 1.67 (100 like), 2-3 1.37 (129 like), 4-7 1.28 (158 like), 8-13 0.95 (34 like)
+
+5. FALLING SILENT TOGETHER. Two males heard at once. Do both fall silent for 45 minutes within 10 minutes of each other, in either order?
+  one group, ends: same night 10 of 54, 18.5% (9.6% to 27.3%), usual 9.9%, p = 0.0302; without 19 Dec 15.0%, usual 9.8%, p = 0.2752; pairs of other nights 42 of 517
+    by night: 18 Dec 0/2, 19 Dec 4/14, 20 Dec 2/4, 21 Dec 0/3, 22 Dec 1/7, 23 Dec 1/12, 24 Dec 1/7, 25 Dec 0/1, 28 Dec 1/4
+  in order: one has been silent for 10 minutes, does the other fall silent in the next 10: same night 4 of 44, 9.1% (0.0% to 18.5%), usual 9.6%, p = 0.9079; without 19 Dec 11.8%, usual 10.7%, p = 0.8598; pairs of other nights 46 of 475
+    by night: 18 Dec 0/2, 19 Dec 0/10, 20 Dec 0/2, 21 Dec 0/3, 22 Dec 2/6, 23 Dec 2/11, 24 Dec 0/6, 25 Dec 0/1, 28 Dec 0/3
+  one group, beginnings: same night 3 of 32, 9.4% (2.4% to 21.7%), usual 15.5%, p = 0.3471; without 19 Dec 10.0%, usual 12.8%, p = 0.7216; pairs of other nights 48 of 297
+    by night: 16 Dec 0/2, 18 Dec 0/2, 19 Dec 1/12, 20 Dec 0/4, 21 Dec 1/3, 22 Dec 1/1, 23 Dec 0/4, 24 Dec 0/1, 26 Dec 0/3
+  the two groups, ends: same night 3 of 34, 8.8% (1.4% to 27.3%), usual 11.3%, p = 0.6951; without 19 Dec 15.8%, usual 12.6%, p = 0.7437; pairs of other nights 25 of 214
+    by night: 16 Dec 0/1, 17 Dec 1/1, 18 Dec 0/2, 19 Dec 0/15, 21 Dec 1/3, 22 Dec 0/1, 23 Dec 1/7, 25 Dec 0/4
+  the two groups, beginnings: same night 2 of 28, 7.1% (0.0% to 28.6%), usual 12.4%, p = 0.5030; without 19 Dec 15.4%, usual 14.2%, p = 0.9459; pairs of other nights 20 of 150
+    by night: 16 Dec 1/2, 18 Dec 0/5, 19 Dec 0/15, 21 Dec 0/2, 23 Dec 1/4
+
+VERDICT by plan.md: 1 passes, 2 passes, 3 passes, 4 undecided, 5 undecided, 5 in order undecided

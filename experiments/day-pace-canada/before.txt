@@ -1,0 +1,82 @@
+$ python3 before.py same TABLES
+150 of 150 minutes the same, a whale in 145. 0.3 s against 69 s
+
+$ python3 before.py control CLICKS
+Northeast Channel, February 2023 to April 2025. One chain a recording against the mean of the whales told by direction
+1 whale     1226 recordings -1.1% (-1.8 to -0.3), a second whale noticed in 11% of minutes
+2 whales     471 recordings -1.4% (-2.2 to -0.5), a second whale noticed in 26% of minutes
+3 whales     129 recordings -2.4% (-4.2 to -0.7), a second whale noticed in 36% of minutes
+4 or more     33 recordings -5.1% (-7.8 to -2.0), a second whale noticed in 54% of minutes
+two whales or more: 28% of recordings by day, 39% in the evening
+all
+  one hydrophone                               interval by day against evening -9% (-12% to -7%), log -0.097 (-0.123 to -0.069), 424 whales by day, 698 in the evening, 56 weeks
+  the same recordings by direction             interval by day against evening -10% (-14% to -6%), log -0.109 (-0.153 to -0.061), 424 whales by day, 698 in the evening, 56 weeks
+  one hydrophone less direction                interval by day against evening +1% (-1% to +3%), log +0.012 (-0.011 to +0.034), 424 whales by day, 698 in the evening, 56 weeks
+one whale by direction
+  one hydrophone                               interval by day against evening -10% (-13% to -8%), log -0.109 (-0.135 to -0.083), 301 whales by day, 423 in the evening, 49 weeks
+  the same recordings by direction             interval by day against evening -12% (-15% to -7%), log -0.122 (-0.168 to -0.077), 301 whales by day, 423 in the evening, 49 weeks
+  one hydrophone less direction                interval by day against evening +1% (-1% to +4%), log +0.014 (-0.011 to +0.038), 301 whales by day, 423 in the evening, 49 weeks
+two or more
+  one hydrophone                               interval by day against evening -7% (-10% to -3%), log -0.072 (-0.110 to -0.030), 117 whales by day, 262 in the evening, 35 weeks
+  the same recordings by direction             interval by day against evening -8% (-13% to -1%), log -0.081 (-0.137 to -0.014), 117 whales by day, 262 in the evening, 35 weeks
+  one hydrophone less direction                interval by day against evening +1% (-2% to +3%), log +0.009 (-0.022 to +0.034), 117 whales by day, 262 in the evening, 35 weeks
+
+$ python3 before.py mixtures TABLES
+529 recordings of stations 14 and 16 with one whale. Spread of their pace, log: 0.188
+1 whale(s), 400 recordings: against the mean of their paces -0.3% (-0.4 to -0.1), below the fastest by 5% or more in 2%, a second whale noticed in 2% of minutes. Only recordings with it in under a third of minutes: 400, -0.3%
+2 whale(s), 400 recordings: against the mean of their paces -3.5% (-4.3 to -2.6), below the fastest by 5% or more in 0%, a second whale noticed in 21% of minutes. Only recordings with it in under a third of minutes: 306, -3.1%
+3 whale(s), 400 recordings: against the mean of their paces -5.7% (-6.6 to -4.9), below the fastest by 5% or more in 0%, a second whale noticed in 41% of minutes. Only recordings with it in under a third of minutes: 157, -5.7%
+4 whale(s), 400 recordings: against the mean of their paces -7.5% (-8.4 to -6.6), below the fastest by 5% or more in 1%, a second whale noticed in 57% of minutes. Only recordings with it in under a third of minutes: 73, -8.5%
+
+$ python3 before.py noise TABLES
+first set
+1897 recordings with all peaks kept, 564 days of a station. More noise against none, no hour read
+1 dB: 91% of recordings stay. Mean pace of the sample -1.0% (-1.4 to -0.7), in the recordings that stay -0.0% (-0.2 to +0.1), a second whale noticed +0.2 points (-0.3 to +0.6)
+2 dB: 83% of recordings stay. Mean pace of the sample -1.6% (-2.1 to -1.1), in the recordings that stay +0.4% (+0.2 to +0.6), a second whale noticed -0.3 points (-0.9 to +0.3)
+3 dB: 75% of recordings stay. Mean pace of the sample -2.0% (-2.8 to -1.3), in the recordings that stay +1.0% (+0.8 to +1.3), a second whale noticed -0.9 points (-1.7 to -0.1)
+6 dB: 51% of recordings stay. Mean pace of the sample -2.5% (-3.6 to -1.4), in the recordings that stay +2.1% (+1.7 to +2.5), a second whale noticed -4.8 points (-6.1 to -3.4)
+second set
+3826 recordings with all peaks kept, 656 days of a station. More noise against none, no hour read
+1 dB: 92% of recordings stay. Mean pace of the sample -1.1% (-1.4 to -0.8), in the recordings that stay +0.0% (-0.1 to +0.1), a second whale noticed -0.1 points (-0.4 to +0.2)
+2 dB: 84% of recordings stay. Mean pace of the sample -1.2% (-1.6 to -0.8), in the recordings that stay +0.6% (+0.4 to +0.7), a second whale noticed -0.8 points (-1.3 to -0.4)
+3 dB: 76% of recordings stay. Mean pace of the sample -1.3% (-2.0 to -0.8), in the recordings that stay +1.2% (+1.0 to +1.4), a second whale noticed -1.9 points (-2.5 to -1.3)
+6 dB: 50% of recordings stay. Mean pace of the sample -2.2% (-3.2 to -1.4), in the recordings that stay +2.2% (+1.9 to +2.6), a second whale noticed -5.4 points (-6.5 to -4.4)
+
+$ python3 before.py power TABLES
+Spread at the Northeast Channel with one hydrophone 0.186. Of its variance 46% is a recording's own, the rest fades with 3 h (48%), 48 h (4%), 800 h (2%)
+
+six stations: 6396 recordings by day, 3893 in the evening, 256 weeks of a recorder
+spread x1.0, true +0.0%: error 0.69%. yes 0%, yes, but under 5% 0%, no 97%, not clear 2%, the opposite 0% | without a margin yes 1%, yes, but under 5% 0%, no 97%, not clear 1%, the opposite 1%
+spread x1.0, true -2.0%: error 0.69%. yes 29%, yes, but under 5% 0%, no 17%, not clear 54%, the opposite 0% | without a margin yes 52%, yes, but under 5% 7%, no 18%, not clear 23%, the opposite 0%
+spread x1.0, true -3.5%: error 0.72%. yes 93%, yes, but under 5% 0%, no 1%, not clear 6%, the opposite 0% | without a margin yes 98%, yes, but under 5% 1%, no 1%, not clear 1%, the opposite 0%
+spread x1.0, true -8.0%: error 0.73%. yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0% | without a margin yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0%
+spread x1.0, true +0.0%, a noisy day: error 0.69%. yes 2%, yes, but under 5% 0%, no 72%, not clear 26%, the opposite 0% | without a margin yes 10%, yes, but under 5% 3%, no 74%, not clear 13%, the opposite 0%
+spread x1.0, true -3.5%, a noisy evening: error 0.72%. yes 59%, yes, but under 5% 0%, no 7%, not clear 34%, the opposite 0% | without a margin yes 77%, yes, but under 5% 8%, no 7%, not clear 8%, the opposite 0%
+spread x1.0, true +0.0%, stations differ by 3%: error 1.55%. yes 7%, yes, but under 5% 0%, no 62%, not clear 24%, the opposite 7% | without a margin yes 13%, yes, but under 5% 1%, no 64%, not clear 10%, the opposite 11%
+spread x1.0, true -3.5%, stations differ by 3%: error 1.57%. yes 73%, yes, but under 5% 0%, no 10%, not clear 17%, the opposite 0% | without a margin yes 83%, yes, but under 5% 1%, no 11%, not clear 5%, the opposite 0%
+spread x1.5, true +0.0%: error 1.10%. yes 0%, yes, but under 5% 0%, no 77%, not clear 22%, the opposite 1% | without a margin yes 1%, yes, but under 5% 0%, no 84%, not clear 13%, the opposite 1%
+spread x1.5, true -2.0%: error 1.01%. yes 14%, yes, but under 5% 0%, no 15%, not clear 70%, the opposite 0% | without a margin yes 28%, yes, but under 5% 0%, no 24%, not clear 47%, the opposite 0%
+spread x1.5, true -3.5%: error 1.07%. yes 62%, yes, but under 5% 0%, no 2%, not clear 36%, the opposite 0% | without a margin yes 79%, yes, but under 5% 0%, no 3%, not clear 18%, the opposite 0%
+spread x1.5, true -8.0%: error 1.02%. yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0% | without a margin yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0%
+spread x1.5, true +0.0%, a noisy day: error 1.10%. yes 2%, yes, but under 5% 0%, no 49%, not clear 49%, the opposite 0% | without a margin yes 9%, yes, but under 5% 0%, no 58%, not clear 33%, the opposite 0%
+spread x1.5, true -3.5%, a noisy evening: error 1.07%. yes 29%, yes, but under 5% 0%, no 8%, not clear 63%, the opposite 0% | without a margin yes 48%, yes, but under 5% 0%, no 12%, not clear 40%, the opposite 0%
+spread x1.5, true +0.0%, stations differ by 3%: error 1.84%. yes 6%, yes, but under 5% 0%, no 53%, not clear 34%, the opposite 7% | without a margin yes 10%, yes, but under 5% 0%, no 58%, not clear 23%, the opposite 9%
+spread x1.5, true -3.5%, stations differ by 3%: error 1.67%. yes 57%, yes, but under 5% 0%, no 6%, not clear 37%, the opposite 0% | without a margin yes 72%, yes, but under 5% 0%, no 7%, not clear 21%, the opposite 0%
+
+without 14 and 16: 4808 recordings by day, 3097 in the evening, 183 weeks of a recorder
+spread x1.0, true +0.0%: error 0.78%. yes 0%, yes, but under 5% 0%, no 94%, not clear 6%, the opposite 0% | without a margin yes 2%, yes, but under 5% 0%, no 95%, not clear 2%, the opposite 1%
+spread x1.0, true -2.0%: error 0.79%. yes 24%, yes, but under 5% 0%, no 23%, not clear 53%, the opposite 0% | without a margin yes 46%, yes, but under 5% 1%, no 32%, not clear 22%, the opposite 0%
+spread x1.0, true -3.5%: error 0.81%. yes 85%, yes, but under 5% 0%, no 1%, not clear 14%, the opposite 0% | without a margin yes 96%, yes, but under 5% 0%, no 1%, not clear 2%, the opposite 0%
+spread x1.0, true -8.0%: error 0.80%. yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0% | without a margin yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0%
+spread x1.0, true +0.0%, a noisy day: error 0.78%. yes 2%, yes, but under 5% 0%, no 65%, not clear 33%, the opposite 0% | without a margin yes 11%, yes, but under 5% 0%, no 71%, not clear 18%, the opposite 0%
+spread x1.0, true -3.5%, a noisy evening: error 0.81%. yes 48%, yes, but under 5% 0%, no 10%, not clear 42%, the opposite 0% | without a margin yes 71%, yes, but under 5% 0%, no 14%, not clear 15%, the opposite 0%
+spread x1.0, true +0.0%, stations differ by 3%: error 1.94%. yes 9%, yes, but under 5% 0%, no 56%, not clear 22%, the opposite 13% | without a margin yes 13%, yes, but under 5% 0%, no 59%, not clear 12%, the opposite 15%
+spread x1.0, true -3.5%, stations differ by 3%: error 1.81%. yes 66%, yes, but under 5% 0%, no 12%, not clear 21%, the opposite 0% | without a margin yes 78%, yes, but under 5% 0%, no 15%, not clear 6%, the opposite 0%
+spread x1.5, true +0.0%: error 1.16%. yes 0%, yes, but under 5% 0%, no 71%, not clear 28%, the opposite 1% | without a margin yes 1%, yes, but under 5% 0%, no 78%, not clear 21%, the opposite 1%
+spread x1.5, true -2.0%: error 1.17%. yes 14%, yes, but under 5% 0%, no 12%, not clear 74%, the opposite 0% | without a margin yes 24%, yes, but under 5% 0%, no 19%, not clear 57%, the opposite 0%
+spread x1.5, true -3.5%: error 1.28%. yes 54%, yes, but under 5% 0%, no 2%, not clear 44%, the opposite 0% | without a margin yes 70%, yes, but under 5% 0%, no 3%, not clear 27%, the opposite 0%
+spread x1.5, true -8.0%: error 1.18%. yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0% | without a margin yes 100%, yes, but under 5% 0%, no 0%, not clear 0%, the opposite 0%
+spread x1.5, true +0.0%, a noisy day: error 1.16%. yes 2%, yes, but under 5% 0%, no 41%, not clear 56%, the opposite 0% | without a margin yes 6%, yes, but under 5% 0%, no 52%, not clear 42%, the opposite 0%
+spread x1.5, true -3.5%, a noisy evening: error 1.28%. yes 27%, yes, but under 5% 0%, no 8%, not clear 65%, the opposite 0% | without a margin yes 40%, yes, but under 5% 0%, no 11%, not clear 48%, the opposite 0%
+spread x1.5, true +0.0%, stations differ by 3%: error 2.11%. yes 6%, yes, but under 5% 0%, no 42%, not clear 44%, the opposite 8% | without a margin yes 10%, yes, but under 5% 0%, no 49%, not clear 31%, the opposite 11%
+spread x1.5, true -3.5%, stations differ by 3%: error 2.20%. yes 50%, yes, but under 5% 0%, no 10%, not clear 40%, the opposite 0% | without a margin yes 60%, yes, but under 5% 0%, no 11%, not clear 29%, the opposite 1%

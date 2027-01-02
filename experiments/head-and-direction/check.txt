@@ -1,0 +1,21 @@
+sperm whales, all                  lines  9662 | could pass 4379, pass 1718 | days that could  6, with a passing line 5 (0.359 to 0.996)
+  alone                            lines  8543 | could pass 3952, pass 1588 | days that could  6, with a passing line 5 (0.359 to 0.996)
+  with others                      lines  1119 | could pass  427, pass  130 | days that could  2, with a passing line 2 (0.158 to 1.000)
+other animals                      lines  4505 | could pass  487, pass    0 | days that could 21, with a passing line 0 (0.000 to 0.161)
+  days that did not set the rule   lines  2035 | could pass  301, pass    0 | days that could  9, with a passing line 0 (0.000 to 0.336)
+  Short-finned pilot whale alone   lines   449 | could pass   35, pass    0 | days that could  4, with a passing line 0 (0.000 to 0.602)
+  Risso's dolphin alone            lines   633 | could pass   37, pass    0 | days that could  5, with a passing line 0 (0.000 to 0.522)
+  False killer whale alone         lines  1669 | could pass  158, pass    0 | days that could  9, with a passing line 0 (0.000 to 0.336)
+passing sperm whale lines by day {'1705_20171028': 768, '1706_20170918': 513, '1706_20170716': 303, '1706_20170801': 123, '1706_20170731': 11}
+share of lines that pass, by level (could pass only)
+   0 to 12 dB:  sperm whales 0.041 of 74  other animals 0.000 of 61
+  12 to 16 dB:  sperm whales 0.103 of 687  other animals 0.000 of 145
+  16 to 20 dB:  sperm whales 0.250 of 1196  other animals 0.000 of 115
+  20 to 25 dB:  sperm whales 0.467 of 1408  other animals 0.000 of 94
+  25 to 99 dB:  sperm whales 0.679 of 1014  other animals 0.000 of 72
+clicks in passing whale lines 92149 | without another of the line in the 90 ms before 89811 | lines 1718 | the same lines as above: True
+other animals, slow groups over the size bar 6 of 2972 {"1705_20170902 Risso's dolphin": 4, '1706_20170913 False killer whale + Rough-toothed dolphin': 1, '1706_20170712 Melon-headed whale': 1}
+closed days: whale days with a passing line 2 of 8 | whale lines passing 30 of 246
+  other animals: passing 0 of 46 lines on 7 days | could pass 7 lines on 4 days {'other': 15, 'heard dolphin': 8, 'quiet': 1, 'pilot': 22}
+  groups over the bar: one direction 0.269, mixed 0.049, other window 0.024
+  verdict FAILS {'a': False, 'b': True, 'c': True, 'd': True}

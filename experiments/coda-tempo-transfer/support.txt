@@ -1,0 +1,20 @@
+Blake rows 802 excluded {'out': 357, 'inside_bout': 257} candidate dates 43 calls 188 blocks 27
+Gulf rows 280 excluded {} candidate dates 76 calls 280 blocks 52
+Blake 91 shapes
+Gulf 198 shapes
+sample same_block ms pairs contrast blocks_with_contrast distinct_calls disjoint_upper
+Blake True 0 0 0 0 0 0
+Blake True 5 3 0 0 0 0
+Blake True 20 6 0 0 0 0
+Blake False 0 0 0 - 0 0
+Blake False 5 12 0 - 0 0
+Blake False 20 38 3 - 6 3
+Gulf True 0 0 0 0 0 0
+Gulf True 5 4 3 3 6 3
+Gulf True 20 21 6 4 12 6
+Gulf False 0 0 0 - 0 0
+Gulf False 5 97 51 - 76 38
+Gulf False 20 369 187 - 139 69
+across False 0 0 0 - 0 0
+across False 5 20 13 - 24 12
+across False 20 87 51 - 60 30

@@ -1,0 +1,25 @@
+triple 140a_Coda_16 8 issued True earlier sources 3 fitting 0
+140a_Coda_16 8 A 7 indices [3, 6] lags ms [443.62, 448.62] primary
+140a_Coda_16 8 A 7 indices [5, 8] lags ms [332.3, 332.65] primary
+140a_Coda_16 8 A 7 indices [5, 8, 9] lags ms [332.3, 332.65, 338.72] wide only
+140b_Coda_12 12 A 13 indices [2, 5] lags ms [474.48, 479.72] primary
+140b_Coda_25 8 A 7 indices [6, 7] lags ms [444.25, 444.75] primary
+140b_Coda_25 33 A 31 indices [4, 5] lags ms [222.58, 227.42] primary
+140b_Coda_25 33 A 31 indices [4, 5, 6] lags ms [222.58, 227.42, 228.63] primary
+140b_Coda_25 46 A 45 indices [3, 5] lags ms [780.88, 784.32] primary
+140b_Coda_25 46 A 45 indices [4, 6] lags ms [659.7, 665.08] primary
+triple 140b_Coda_25 75 issued True earlier sources 34 fitting 0
+140b_Coda_25 75 A 74 indices [5, 6] lags ms [481.5, 480.35] primary
+20 rows marks issued changed two three [259, 1449, 66, 0, 20, 1] flags with extensions [('140b_Coda_12', 12, 0), ('140b_Coda_25', 8, 0), ('140b_Coda_25', 46, 0), ('140b_Coda_25', 75, 0)]
+all 62 [38.284, 58.28]
+short 2 [107.975, 36.629]
+unflagged 58 [37.135, 57.952]
+no fit 44 [36.163, 58.237]
+no active 59 [32.918, 56.341]
+triple 143a_Coda_7 16 issued False earlier sources 7 fitting 0
+23 rows marks issued changed two three [140, 794, 25, 0, 6, 0] flags with extensions []
+all 24 [48.294, 51.491]
+short 0 []
+unflagged 24 [48.294, 51.491]
+no fit 18 [49.587, 57.004]
+no active 24 [48.294, 51.491]

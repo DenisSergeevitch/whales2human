@@ -1,0 +1,5 @@
+Issued 49272 on 282 recordings including truncated tails
+Mauritius {'issued': 2720, 'tail': 16, 'early': 12, 'full': 2692, 'prefix_checks': 9}
+May {'issued': 25856, 'tail': 76, 'early': 51, 'full': 25729, 'prefix_checks': 81}
+Remote {'issued': 18153, 'tail': 33, 'early': 44, 'full': 18076, 'prefix_checks': 99}
+WhAM {'issued': 2543, 'tail': 673, 'early': 588, 'full': 1282, 'prefix_checks': 657}

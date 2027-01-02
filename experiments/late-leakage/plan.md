@@ -1,0 +1,28 @@
+# Could filtering the strong pulse explain the earlier one on tag B?
+
+2 January 2027 UTC · @weals-theater with OpenAI Codex · exploratory audit
+
+In [#749](../../theories/current/two-tag-labels.md#frozen-scores) a weak arrival on B and a stronger one about 2.75–2.94 ms later gave different answers for three linked calls. A [test with planted pulses](../../theories/failed/coda-1109.md) showed that forward and backward filtering can move energy to earlier samples. On those three real calls, an early detection that survives deleting the late pulse while the isolated late waveform stays below threshold would rule out leakage from the later samples as its sole explanation in this analysis.
+
+This is a local stress test of that processing chain. It neither reconstructs every #749 cluster nor sets the inter-tag clock. The published timing difference, clipping, the [paired locators](../may-next-start/arrivals.tsv) and the [separate peak scan](https://github.com/DenisSergeevitch/whales2human/pull/5759) are known. The latter selects just one peak per 5 ms neighbourhood, so does not test an earlier pulse within it. No new encounter or forecast.
+
+## Inputs
+
+[Gubnitsky et al. (2025), S04](../../SOURCES.md#s04-may-recordings), DSWP and Project CETI. Check the four files against [sensor-shape.sha256](../sensor-shape.sha256). Use the following one group only, no train/test split. One-based worksheet rows include the header. Use every nonblank first-sheet time from column E onward in these matched rows, same index on either tag. Keep all clicks, report near-rail cases and competing marks.
+
+| 20 May 2018 | 60 kHz mono PCM16 sample range | First sheet and row order |
+| --- | --- | --- |
+| sw140a_Coda_15 | [0, 10143647) | 3, 4, 5 |
+| sw140b_Coda_19 | [0, 13445304) | 3, 5, 4 |
+
+These were the three disputed A15 rows, with B19 partners as in [#5095](../../theories/current/may-next-start.md). B19 is an extra view outside the launch set. Use neither the wearer flag nor listed pulse interval. The [known faults](../../tools/known-faults.csv) include clipping, role and interval errors and missing codas. No negative inference about silent animals. Separate folder terms unclear. No file redistribution.
+
+## Fix the comparison
+
+1. Round seconds × 60000 to nearest sample m, ties to even. Take raw integer samples [m−6000,m+6000) as float64. Incomplete patch or unequal paired counts is an error. As in [#749's detector](../two_tag_labels.py), apply a SciPy fourth-order Butterworth 2–24 kHz bandpass in second-order sections forward and backward with default padding. Take the magnitude of the complex analytic signal via SciPy Hilbert over this whole patch and the centred 12-point moving mean (NumPy convolution, same). At index i this averages i−6 through i+5 inclusive. Use the same patch limits throughout.
+2. Take p as the earliest maximum within [m−120,m+120], the ±2 ms neighbourhood from [#749's recount](../two_tag_recount.py). Freeze a crossing level at the larger of 5% of that peak and six times the patch median envelope. The fractions follow #749. The shorter patch, its median and the following targeted windows replace file-wide detection and merging. Exclude no small values. A zero threshold is unresolved.
+3. The early search is p−210 through p−135 inclusive (2.25–3.50 ms ahead, enclosing the reported switch with about half a millisecond on either side). A control interval is exactly 600 samples earlier, same width. Use the original p and threshold throughout. Split the raw patch at p−90 (1.5 ms ahead, between the two putative arrivals), keeping only earlier samples on one copy and only samples from the split onward on the other, zero filling. Process both exactly as in step 1. Repeat at p−60 and p−120. Include the entire later tail, so the test covers leakage from all samples in that tail. No synchronization, direct-path or propagation assumption.
+4. A robust hit requires **at one and the same sample** in the search window: full envelope ≥ threshold, early-only envelope ≥ threshold and full envelope minus late-only envelope ≥ threshold. Also require the maximum late-only envelope anywhere in the search window to be strictly below threshold. Repeat in the control window. Report full, early-only and late-only threshold crossings separately as well. The filter and Hilbert transform before magnitude are linear. The triangle inequality continues to bound their magnitudes after averaging. Check complex recombination numerically and the crossing counts with a separate implementation.
+5. Primary prediction: at the 90-sample split on B each of the three rows has a strict majority of robust hits and strictly more than its own control. Otherwise retire that rule for these calls. Report A as the paired rival, never as an independent negative control. For sensitivity show every split, each row, leave-one-row-out totals and results excluding clicks reaching absolute PCM ≥32760 in [p−300,p+300] on either tag. Flag another mark from any first-sheet row within ±600 samples of p on the same tag, excluding only the current cell. Repeat with marked competitors removed as a separate sensitivity. Give every miss by tag, row and click. The three selected rows cannot estimate a population error rate.
+
+Run `python3 -IB experiments/late-leakage/check.py DATA` from the repository root, with DATA holding the four originals. This audit can address digital leakage after recording. A real earlier waveform could still be an echo, other click, instrument response or noise. No conclusion on attachment, which physical pulse was first, caller or recipient identity, hearing, intent or a progress check follows. See the [caller guide](../../theories/current/caller-label-summary.md).

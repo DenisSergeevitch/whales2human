@@ -1,0 +1,14 @@
+days in 75 days with 20 pairs or more 58 pairs 7401 largest day 2000-04-09 1505
+days by year {'1985': 13, '1987': 12, '1995': 7, '1989': 1, '1999': 10, '2000': 10, '1991': 5}
+chance level, mean of days 0.180
+question 4: 4868 far pairs, squared loss: one number 0.1771, day share 0.1541, session share 0.1493
+  nothing, dealt inside the session      passes   0.0%, mean excess -0.000
+      second question: passes   0% of 40, 63 days, mean -0.001
+  nothing, dealt inside the day          passes   0.0%, mean excess -0.000
+      second question: passes   0% of 40, 62 days, mean -0.002
+  perfect, every call copies             passes 100.0%, mean excess +0.330
+      second question: passes 100% of 40, 63 days, mean +0.389
+  real, 10 in 100 copy, uneven days      passes  99.5%, mean excess +0.080
+      second question: passes 100% of 40, 62 days, mean +0.042
+  real, 20 in 100 copy, uneven days      passes 100.0%, mean excess +0.141
+      second question: passes 100% of 40, 63 days, mean +0.084

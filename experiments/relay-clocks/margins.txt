@@ -1,0 +1,13 @@
+three required 36 separate failures 6
+positive station bound 36
+station bound attained 36
+range of source thresholds in us 5020325/19588 5020325/19588 98380004/14691 98380004/14691
+still require three at extra 1000 us 33
+still require three at extra 2000 us 32
+joint failure reasons [('omissions', 1), ('shared arrival', 5)]
+relay tolerance range in us 3845 144345/2
+another order can relay 6
+sorted matching, primary all, fixed direct, nominal, sufficient 6360 6360 6360 6207
+three required with arbitrary matching all 36
+three required with arbitrary matching one wrong 0
+three required with arbitrary matching all direct 36

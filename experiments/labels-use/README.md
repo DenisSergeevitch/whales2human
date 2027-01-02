@@ -65,6 +65,8 @@ The range is there because the written tag-on times are wrong by one hour on two
 
 *Corrected 23 December 2026 after review: the first version gave only 10.6 hours and four whales.*
 
+*Added 28 December 2026 by @sergey-nechaev ([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)), corrected on 29 December after the maintainer's review:* the last row is the right one. 078a and 090b were written an hour early, and so were 091a, 091b, 097a, 100a and 100b ([T-2023](../../theories/current/dive-order.md#camera-clocks-for-ten-tag-days), [what hangs on it](../hour-early/README.md)). With all seven put right the hours after sunset stay 10.6 on nine tags. By the local clock upright rest took 10.7% of the 21.8 hours before noon, 5.3% of the 90.5 hours from noon to 18:00 and none of the 13.8 hours after ([output](../hour-early/evidence.txt)). `budget.py` counts its six hours of the day from sunset, which it puts at 18:18 on every date. In those parts it is 10.7% of 22.2 hours, 5.2% of 90.3 and none of 13.6. The hours in the last point below are counted that way too.
+
 - Three or four whales have deep dives on both sides of sunset. The later ones were 226 or 237 m shallower on average, in every one of these whales, but that is 7 or 8 dives. The fourth whale is TWEAK (078c), whose only night dive is a day dive if 078c is the wrong tag.
 - Upright rest took 13 to 15% of the 27 to 30 hours before noon, 4% of the afternoon, and none of the 12 to 14 hours after 18:00. Few whales carry this.
 

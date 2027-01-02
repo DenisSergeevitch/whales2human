@@ -1,0 +1,41 @@
+{'adjacent': 2033, 'quality': 294, 'equal': 1541, 'candidate': 141, 'role/time': 57, 'moving/deep': 116, 'no clean companion': 14, 'past': 11}
+day candidates corroborated-before-pressure scored paired down/exits up/exits dives
+106 7 0 0 0 0/0 0/0 0
+114 0 0 0 0 0/0 0/0 0
+119 0 0 0 0 0/0 0/0 0
+061 69 0 2 0 1/0 1/0 0
+078 6 0 4 0 2/0 2/0 0
+085 6 0 2 0 1/1 1/1 0
+090 18 2 6 0 3/0 3/1 0
+091 5 2 0 0 0/0 0/0 0
+097 2 0 0 0 0/0 0/0 0
+100 7 0 0 0 0/0 0/0 0
+103 15 0 0 0 0/0 0/0 0
+115 6 0 0 0 0/0 0/0 0
+133 0 0 0 0 0/0 0/0 0
+134 0 0 0 0 0/0 0/0 0
+exit 085a 1746 decreasing dive False
+exit 085a 1749 increasing dive False
+exit 090b 2452 increasing dive False
+same composition 8 disjoint on same tag 1
+  lines 1273 1275 seconds apart 4 reversed True same stay True
+  lines 2313 2554 seconds apart 28319 reversed False same stay True
+swap (disjoint reversals, discordant, matched): {(0, 0, 0): 8192, (1, 0, 0): 8192}
+omit None stage / edges / discordant / dates touching discordant edges
+reversal 1 0 []
+same tag 1 0 []
+disjoint 0 0 []
+pressure 0 0 []
+listings 0 0 []
+  no score
+paired 0 0 []
+  no score
+omit 090 stage / edges / discordant / dates touching discordant edges
+reversal 1 0 []
+same tag 1 0 []
+disjoint 0 0 []
+pressure 0 0 []
+listings 0 0 []
+  no score
+paired 0 0 []
+  no score

@@ -1,0 +1,17 @@
+click3 identities 883 primary rows 832 dates both 4
+tag rows queries other own none
+106a 20 43 12 0 31
+114b 19 38 9 0 29
+119a 56 116 6 0 110
+061b 308 675 189 2 484
+078a 54 118 18 4 96
+085a 136 291 30 4 257
+090a 111 227 19 1 207
+091a 0 0 0 0 0
+097a 14 30 8 0 22
+100b 41 89 16 0 73
+103a 35 69 6 0 63
+115b 0 0 0 0 0
+133a 24 51 0 0 51
+134a 14 31 7 0 24
+Coverage failed. No fitting or shifts.

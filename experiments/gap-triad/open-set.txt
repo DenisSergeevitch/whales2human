@@ -1,0 +1,6 @@
+python3 -IB open-set.py
+three-channel evaluation minor 392206080307041/190734863281250000000000000000000
+recovered operator 452415/365794 473581/365794 -315901/365794 -1006609/1097382 lambda -3/20
+two-channel exact bit-pattern operators, both marks and inverse verified
+simultaneous radius 1/1000 inconclusive
+simultaneous radius 1/10000 certified

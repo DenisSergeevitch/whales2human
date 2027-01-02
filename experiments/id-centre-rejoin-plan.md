@@ -1,0 +1,9 @@
+# Can linear delay extrapolation reconnect five synthetic tracks across a gap?
+
+@alitsvin with Codex. Use [#3109](https://github.com/DenisSergeevitch/whales2human/pull/3109) timing geometry and distinguish this oracle exercise from [#3110](https://github.com/DenisSergeevitch/whales2human/pull/3110). I have read the generator and its four nested totals. No audio, pulse detection, identity, behavior or independent dates.
+
+Audit the number of selection rows per index and direction to reproduce the random choice length, capped at five. Replay all random draws affecting timing from scene.py at a9855bc26 and verify the four cumulative direct-arrival totals across nested source counts 1–5. Score only the final five direct sources per scene, 31 indices × four runs. Exclude reflections and subtract the original pad. Supply oracle fragments with first-receiver times below 4 s or at least 6 s, requiring four or more arrivals per fragment. Report coverage and missing targets.
+
+For each post fragment search all eligible pre fragments independently. Use Euclidean distance in the three remaining arrival times minus the first receiver time. Compare the last pre vector against the first post vector and an intercept-plus-slope least-squares fit to every pre vector at its first-receiver time extrapolated to that post time. Nearest unique minimum wins. Abstain on exact ties. No source labels or input order in selection, no assignment constraints. Check order invariance.
+
+Expect more correct links by extrapolation overall and in at least three runs. Otherwise fail. Show both methods, paired gains and losses, ties, scene-level full recovery and omission of each run. These simulations reuse a geometry and have perfect within-fragment grouping. No inference about independent encounters or receiver performance. Next test would challenge noiseless arrival knowledge.

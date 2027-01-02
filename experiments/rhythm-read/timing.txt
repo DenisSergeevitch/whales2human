@@ -1,0 +1,71 @@
+Fixed Local floor 3.04657101 9.53699493 3.92338523
+calibration above 40 40 200
+screen and final controls: bg, sham, either
+Fixed 34 27 58 3 2 5
+Local 29 22 42 3 3 6
+Guard 29 22 42 0 0 0
+case family rule | screen +only -only both neither | correct same | wrong labels | labelled +only -only both neither
+random W2 Fixed 0 0 513 3487 46 59 37 3858 4 47 60 38 3855
+random W2 Local 0 0 2304 1696 9 6 2287 1698 0 9 6 2287 1698
+random W2 Guard 0 0 2304 1696 35 41 2207 1717 0 35 41 2207 1717
+random P5 Fixed 0 0 468 3532 58 68 34 3840 0 58 68 34 3840
+random P5 Local 0 0 2140 1860 3 7 2126 1864 0 3 7 2126 1864
+random P5 Guard 0 0 2140 1860 15 31 2065 1889 0 15 31 2065 1889
+zero W2 Fixed 0 0 3373 627 67 91 3180 662 0 67 91 3180 662
+zero W2 Local 0 0 2347 1653 11 5 2327 1657 0 11 5 2327 1657
+zero W2 Guard 0 0 2347 1653 29 34 2246 1691 0 29 34 2246 1691
+zero P5 Fixed 0 0 3309 691 80 58 3131 731 0 80 58 3131 731
+zero P5 Local 0 0 2111 1889 8 7 2094 1891 0 8 7 2094 1891
+zero P5 Guard 0 0 2111 1889 23 16 2052 1909 0 23 16 2052 1909
+h4 W2 Fixed 0 0 1754 2246 210 199 776 2815 0 210 199 776 2815
+h4 W2 Local 0 0 2340 1660 7 8 2321 1664 0 7 8 2321 1664
+h4 W2 Guard 0 0 2340 1660 36 43 2226 1695 0 36 43 2226 1695
+h4 P5 Fixed 0 0 1794 2206 202 184 791 2823 0 202 184 791 2823
+h4 P5 Local 0 0 2125 1875 3 6 2112 1879 0 3 6 2112 1879
+h4 P5 Guard 0 0 2125 1875 24 24 2057 1895 0 24 24 2057 1895
+h16 W2 Fixed 0 0 526 3474 9 13 0 3978 50 1 5 33 3961
+h16 W2 Local 0 0 2325 1675 9 10 2306 1675 1 8 10 2307 1675
+h16 W2 Guard 0 0 2325 1675 26 19 2244 1711 0 26 19 2244 1711
+h16 P5 Fixed 0 0 30 3970 1 0 0 3999 4 1 0 2 3997
+h16 P5 Local 0 0 2517 1483 22 17 2474 1487 0 22 17 2474 1487
+h16 P5 Guard 0 0 2517 1483 55 56 2330 1559 0 55 56 2330 1559
+either screen FP 0.010500 upper 0.035978 True
+W2 discordances 0 Guard-only Fixed-only both neither 2174 4 33 1789
+subset n correct Fixed Local Guard | false labels per six mixed Local Guard | per six omitted Local Guard
+all 4000 37 2287 2207 6 0 2690 24
+0 1000 10 769 751 0 0 976 8
+omit0 3000 27 1518 1456 6 0 1714 16
+1 1000 8 411 387 0 0 419 4
+omit1 3000 29 1876 1820 6 0 2271 20
+2 1000 3 339 313 6 0 372 3
+omit2 3000 34 1948 1894 0 0 2318 21
+3 1000 16 768 756 0 0 923 9
+omit3 3000 21 1519 1451 6 0 1767 15
+W2 Local mixed by case 1 2 1 1 0 1
+W2 Guard mixed by case 0 0 0 0 0 0
+W2 Local missing by case 495 404 485 470 362 474
+W2 Guard missing by case 1 2 3 7 7 4
+W2 correct 0.551750 lower 0.526272 True
+W2 gain 0.542500 lower 0.491544 True
+W2 mixed 0.000000 upper 0.025478 True
+W2 missing 0.001000 upper 0.026478 True
+P5 discordances 0 Guard-only Fixed-only both neither 2037 6 28 1929
+subset n correct Fixed Local Guard | false labels per six mixed Local Guard | per six omitted Local Guard
+all 4000 34 2126 2065 4 1 2320 18
+0 1000 12 710 704 0 0 838 3
+omit0 3000 22 1416 1361 4 1 1482 15
+1 1000 4 391 364 0 0 368 2
+omit1 3000 30 1735 1701 4 1 1952 16
+2 1000 2 298 278 2 0 248 6
+omit2 3000 32 1828 1787 2 1 2072 12
+3 1000 16 727 719 2 1 866 7
+omit3 3000 18 1399 1346 2 0 1454 11
+P5 Local mixed by case 0 1 1 2 0 0
+P5 Guard mixed by case 0 0 0 1 0 0
+P5 Local missing by case 429 323 403 380 378 407
+P5 Guard missing by case 2 4 4 4 1 3
+P5 correct 0.516250 lower 0.490772 False
+P5 gain 0.507750 lower 0.456794 True
+P5 mixed 0.000042 upper 0.025519 True
+P5 missing 0.000750 upper 0.026228 True
+all follow-up conditions False

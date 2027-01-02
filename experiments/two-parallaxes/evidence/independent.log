@@ -1,0 +1,23 @@
+eight opening angles vs published, max error (deg) 0.000450299
+9 384 A ++++++ 1 cap 0.8099549 spread 1.6199098
+9 384 B ++++-+ 1 cap 15.6930880 spread 31.3861759
+change H48 1 2 5.25 2.375 0.58745311 0.57640455
+change H48 1 3 0.4375 -2.3125 0.80904247 0.70224798
+change H48 1 4 -0.3125 -3.0625 0.69170678 0.62596775
+9 705 A ++++++ 1 cap 0.7843268 spread 1.5686535
+9 705 B ++++++ 1 cap 1.1050742 spread 2.2101483
+18 705 A ++++++ 1 cap 0.9096679 spread 1.8193358
+18 705 B ++++-+ 1 cap 1.0407272 spread 2.0814543
+18 384 A ++++-- 0 cap 1.1155729 spread 2.2311458
+18 384 B ++++-- 0 cap 0.3920376 spread 0.7840752
+alias 156 lag choices 3 changes
+simulated angle error 0.35935285
+early 0 0
+late 1 1
+ideal 8 8
+window 24 4 4
+window 48 6 5
+disputed [('B24', 57.207595, 6.777253), ('B48', 60.771501, 7.825244), ('L24', 56.091025, 6.837831), ('L48', 60.771501, 7.825244), ('H48', 62.44925, -23.518064), ('P', 60.996521, 6.628286)]
+rival radius 2.9996131947887004
+B48/H48 absolute difference in azimuth 1.677749 deg, elevation 31.343308 deg
+all-date fit {384: 2889, 705: 1723} parent readback {'B24': 8, 'B48': 8, 'P': 8} max difference 4.53e-14 deg

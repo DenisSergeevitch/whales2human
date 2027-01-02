@@ -1,0 +1,7 @@
+develop.csv rows 80
+  gulf: plants 40 skipped 12 found 21 tail 0.435/0.435 precision 0.705/0.705 changed 0
+  pacific: plants 40 skipped 40 found 0 tail nan/nan precision nan/nan changed 0
+independent.csv rows 80
+  gulf: plants 40 skipped 35 found 5 tail 0.600/0.600 precision 0.677/0.677 changed 0
+  pacific: plants 40 skipped 6 found 20 tail 0.309/0.309 precision 0.833/0.833 changed 0
+CHECK PASS

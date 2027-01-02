@@ -1,0 +1,6 @@
+2000 complete small label enumerations agree
+1200 moving vertical cases retain the known ray assignment
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+2092 all depth caps checked, oriented sharp boundaries checked 4800
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+2173 all depth caps checked, oriented sharp boundaries checked 4800

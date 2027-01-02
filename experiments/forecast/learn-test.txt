@@ -1,0 +1,39 @@
+DEPTH: 456 forecasts of 91 recordings to learn from
+  own past, straight line                  +95.3% (+93.9 to +96.4, 99%: +93.4 to +96.7), 844 forecasts, 27 days
+  own past, learner                        +95.4% (+93.9 to +96.4, 99%: +93.2 to +96.7), 844 forecasts, 27 days
+  COMPANIONS AGAINST STRANGERS              -0.1% (-0.3 to +0.1, 99%: -0.3 to +0.2), 844 forecasts, 27 days
+  companions against nobody                 -0.1% (-0.2 to +0.1, 99%: -0.3 to +0.2), 844 forecasts, 27 days
+  whales of the hour against strangers      +0.2% (+0.0 to +0.6, 99%: -0.1 to +0.9), 675 forecasts, 23 days
+  companions against whales of the hour     -0.3% (-0.7 to -0.0, 99%: -0.9 to +0.0), 675 forecasts, 23 days
+  companions against strangers, 2017-2018     +0.0% (-0.2 to +0.4, 99%: -0.2 to +0.6), 294 forecasts, 12 days
+  companions against strangers, 2019-2020     -0.2% (-0.7 to -0.0, 99%: -0.9 to +0.0), 550 forecasts, 15 days
+SIDE: 510 forecasts of 110 recordings to learn from
+  own past, straight line                  +11.3% (+3.7 to +17.3, 99%: +0.9 to +18.9), 896 forecasts, 34 days
+  own past, learner                         +7.4% (-1.9 to +15.8, 99%: -5.0 to +17.7), 896 forecasts, 34 days
+  COMPANIONS AGAINST STRANGERS              -0.1% (-7.2 to +5.6, 99%: -10.2 to +7.2), 896 forecasts, 34 days
+  companions against nobody                 +1.3% (-4.9 to +7.8, 99%: -7.6 to +10.0), 896 forecasts, 34 days
+  whales of the hour against strangers      +3.5% (-1.1 to +7.6, 99%: -2.6 to +9.0), 671 forecasts, 27 days
+  companions against whales of the hour     -1.4% (-5.8 to +3.8, 99%: -7.2 to +5.4), 671 forecasts, 27 days
+  companions against strangers, 2017-2018     +2.4% (-5.8 to +7.5, 99%: -12.3 to +9.8), 333 forecasts, 15 days
+  companions against strangers, 2019-2020     -2.4% (-13.2 to +7.0, 99%: -17.3 to +9.0), 563 forecasts, 19 days
+RATE: 502 forecasts of 96 recordings to learn from
+  own past, straight line                  +33.6% (+17.9 to +49.8, 99%: +11.3 to +54.7), 883 forecasts, 29 days
+  own past, learner                        +33.6% (+17.6 to +50.4, 99%: +11.0 to +56.0), 883 forecasts, 29 days
+  COMPANIONS AGAINST STRANGERS              -0.9% (-7.5 to +5.4, 99%: -10.1 to +7.6), 883 forecasts, 29 days
+  companions against nobody                 -1.1% (-5.2 to +3.5, 99%: -6.6 to +5.2), 883 forecasts, 29 days
+  whales of the hour against strangers      +0.5% (-4.9 to +7.3, 99%: -6.0 to +10.3), 708 forecasts, 23 days
+  companions against whales of the hour     -0.4% (-9.8 to +6.5, 99%: -13.5 to +8.1), 708 forecasts, 23 days
+  companions against strangers, 2017-2018     +7.0% (+2.0 to +17.9, 99%: +1.0 to +23.7), 312 forecasts, 13 days
+  companions against strangers, 2019-2020     -7.7% (-16.5 to -0.0, 99%: -19.0 to +1.8), 571 forecasts, 16 days
+PACE: 10886 forecasts of 1146 recordings to learn from
+  own past, straight line                  +38.0% (+31.2 to +44.2, 99%: +28.8 to +46.1), 7852 forecasts, 231 days
+  own past, learner                        +38.1% (+31.3 to +44.4, 99%: +29.0 to +46.5), 7852 forecasts, 231 days
+  COMPANIONS AGAINST STRANGERS              +0.0% (-0.9 to +1.0, 99%: -1.2 to +1.2), 7852 forecasts, 231 days
+  companions against nobody                 -0.2% (-1.1 to +0.6, 99%: -1.4 to +0.9), 7852 forecasts, 231 days
+  whales of the hour against strangers      +2.5% (+1.2 to +3.7, 99%: +0.8 to +4.1), 5978 forecasts, 183 days
+  companions against whales of the hour     -2.2% (-3.5 to -0.9, 99%: -3.8 to -0.5), 5978 forecasts, 183 days
+  companions against strangers, escarpment-2017  +1.6% (+0.2 to +3.4, 99%: -0.2 to +4.2), 4618 forecasts, 28 days
+  companions against strangers, adeon-other   +0.3% (-1.0 to +1.8, 99%: -1.4 to +2.3), 754 forecasts, 43 days
+  companions against strangers, northeast-2023  +0.3% (-0.9 to +1.4, 99%: -1.4 to +1.8), 1073 forecasts, 68 days
+  companions against strangers, northeast-2024  -0.7% (-3.8 to +2.2, 99%: -4.8 to +3.1), 655 forecasts, 51 days
+  companions against strangers, gulf          -0.5% (-2.3 to +1.4, 99%: -3.1 to +1.9), 752 forecasts, 41 days

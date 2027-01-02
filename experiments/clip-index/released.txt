@@ -1,0 +1,9 @@
+release, clean, individual, names 1501 1383 754 11
+clean units [('A', 241), ('D', 321), ('F', 821)]
+subset n flagged-format flagged-mapped stereo order-supported literal-supported literal-duration-within-one-sample rhythm-on-grid same-click-count same-unit same-date same-id
+all 1501 872 799 1133 417 0 0 1501 1501 1501 1501 1501
+5 ms full literal target/control 2 2
+clean 1383 805 738 1048 383 0 0 1383 1383 1383 1383 1383
+5 ms full literal target/control 1 2
+ID 754 495 441 721 159 0 0 754 754 754 754 754
+5 ms full literal target/control 0 1

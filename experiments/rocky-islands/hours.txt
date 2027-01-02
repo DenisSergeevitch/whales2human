@@ -1,0 +1,43 @@
+Howland      hydrophone 675  looked at    114, loud    88, far from known sound    88, a day apart   52
+Kauai        hydrophone 564  looked at   2093, loud    37, far from known sound    37, a day apart   31
+Kauai        hydrophone 593  looked at   3926, loud    55, far from known sound    50, a day apart   25
+Kauai        hydrophone 736  looked at   5472, loud   305, far from known sound   241, a day apart  123
+Kona         hydrophone 453  looked at   3559, loud    49, far from known sound    49, a day apart   34
+Kona         hydrophone 595  looked at  12779, loud   221, far from known sound   221, a day apart   87
+Kona         hydrophone 651  looked at   1858, loud    16, far from known sound    16, a day apart   13
+Kona         hydrophone 668  looked at   1059, loud    22, far from known sound    10, a day apart    7
+Kona         hydrophone 691  looked at  11963, loud   112, far from known sound    78, a day apart   55
+Kona         hydrophone 716  looked at  12838, loud  1982, far from known sound  1943, a day apart  153
+Kona         hydrophone 730  looked at   5114, loud   690, far from known sound   672, a day apart   17
+Kona         hydrophone 863  looked at   3491, loud    23, far from known sound    23, a day apart   13
+PHR A        hydrophone 487  looked at   2070, loud    57, far from known sound    23, a day apart   17
+PHR A        hydrophone 591  looked at   3498, loud    46, far from known sound    46, a day apart   20
+PHR A        hydrophone 593  looked at   6487, loud   161, far from known sound    56, a day apart   17
+PHR A        hydrophone 595  looked at   4176, loud    50, far from known sound    20, a day apart    7
+PHR B north  hydrophone 675  looked at   1947, loud    86, far from known sound    81, a day apart   41
+PHR B north  hydrophone 678  looked at   1324, loud    51, far from known sound    51, a day apart   27
+PHR B north  hydrophone 716  looked at   2955, loud    78, far from known sound    55, a day apart   28
+PHR B south  hydrophone 668  looked at   1421, loud    60, far from known sound    59, a day apart   44
+PHR B south  hydrophone 678  looked at   3796, loud    60, far from known sound    25, a day apart   20
+PHR B south  hydrophone 695  looked at   5837, loud   137, far from known sound    97, a day apart   76
+PHR B south  hydrophone 993  looked at   4815, loud    54, far from known sound    35, a day apart   25
+Saipan       hydrophone 583  looked at    149, loud    76, far from known sound    41, a day apart   21
+Saipan       hydrophone 668  looked at    191, loud    64, far from known sound    44, a day apart   21
+Saipan       hydrophone 691  looked at    171, loud    71, far from known sound    29, a day apart   20
+Saipan       hydrophone 695  looked at     82, loud    55, far from known sound    41, a day apart   24
+Samoa        hydrophone 965  looked at   3841, loud  2137, far from known sound   697, a day apart  105
+Wake east    hydrophone 599  looked at   3224, loud   798, far from known sound   747, a day apart   78
+Wake east    hydrophone 730  looked at   2071, loud    39, far from known sound    38, a day apart   22
+Wake west    hydrophone 593  looked at   1814, loud    63, far from known sound    20, a day apart    9
+Howland: 52 recordings, 675 52
+Kauai: 85 recordings, 564 30, 593 25, 736 30
+Kona: 170 recordings, 453 30, 595 30, 651 13, 668 7, 691 30, 716 30, 730 17, 863 13
+PHR A: 61 recordings, 487 17, 591 20, 593 17, 595 7
+PHR B north: 85 recordings, 675 30, 678 27, 716 28
+PHR B south: 105 recordings, 668 30, 678 20, 695 30, 993 25
+Saipan: 86 recordings, 583 21, 668 21, 691 20, 695 24
+Samoa: 60 recordings, 965 60
+Wake east: 60 recordings, 599 38, 730 22
+Wake west: 9 recordings, 593 9
+267 of them lie less than two days from a recording of T-2639 (10 kHz copies, calls and echoes off the surface only)
+773 recordings, 239 GB, 43 recorders, 31 hydrophones at 10 places

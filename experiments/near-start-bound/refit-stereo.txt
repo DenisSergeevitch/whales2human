@@ -1,0 +1,12 @@
+keep-stereo-plus-0 codas 2495 pairs [55, 179, 191] expected 44.745369 125.395598 128.038741 ratios 1.229177 1.427482 1.491736
+  tuned primary: g 1.280 p_w 0.079 p_o 0.077 | codas 2503 of 2495, before 1.46, after 1.50 (targets 1.43, 1.49)
+primary: R near 1.23; planted median 1.07, 95% 0.81 to 1.35; p 0.1399
+keep-stereo-plus-0 fit True at least observed 139 of 1000
+keep-stereo-plus-5 codas 2500 pairs [60, 179, 191] expected 44.844550 125.672086 128.304366 ratios 1.337955 1.424342 1.488648
+  tuned primary: g 1.274 p_w 0.073 p_o 0.075 | codas 2512 of 2500, before 1.43, after 1.48 (targets 1.42, 1.49)
+primary: R near 1.34; planted median 1.07, 95% 0.79 to 1.35; p 0.0310
+keep-stereo-plus-5 fit True at least observed 30 of 1000
+keep-stereo-plus-7 codas 2502 pairs [62, 179, 191] expected 44.882050 125.778336 128.410616 ratios 1.381399 1.423139 1.487416
+  tuned primary: g 1.269 p_w 0.071 p_o 0.076 | codas 2523 of 2502, before 1.42, after 1.49 (targets 1.42, 1.49)
+primary: R near 1.38; planted median 1.07, 95% 0.79 to 1.36; p 0.0140
+keep-stereo-plus-7 fit True at least observed 13 of 1000

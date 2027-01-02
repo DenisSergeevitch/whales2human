@@ -1,0 +1,12 @@
+4096 paired episodes per condition. Decision order: same, break, abstain.
+noise=0.10 one source slows: [3886, 45, 165] (0.948730, 0.010986, 0.040283)
+  correct=0.948730 lower=0.940469 wrong=0.010986 upper=0.015232 pass=True
+noise=0.10 source switches: [13, 4009, 74] (0.003174, 0.978760, 0.018066)
+  correct=0.978760 lower=0.973135 wrong=0.003174 upper=0.005776 pass=True
+  assumed gap=12: coincident switch [3886, 45, 165] false same=3886/4096, clock jump or motion [13, 4009, 74] false break=4009/4096
+  assumed gap=0: coincident switch [0, 45, 4051] false same=0/4096, clock jump or motion [0, 4009, 87] false break=4009/4096
+noise=0.50 one source slows: [1241, 2521, 334] (0.302979, 0.615479, 0.081543)
+noise=0.50 source switches: [1196, 2614, 286] (0.291992, 0.638184, 0.069824)
+  assumed gap=12: coincident switch [1241, 2521, 334] false same=1241/4096, clock jump or motion [1196, 2614, 286] false break=2614/4096
+  assumed gap=0: coincident switch [0, 2521, 1575] false same=0/4096, clock jump or motion [0, 2614, 1482] false break=2614/4096
+Primary, noise 0.10 only: PASS

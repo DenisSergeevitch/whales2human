@@ -1,0 +1,24 @@
+{
+  "primary": {
+    "all_counts": [
+      207,
+      154,
+      165,
+      102
+    ],
+    "case_sha256": "f877199839b86870a0b3e578eec6831bcff318ca4a2eb8d38bc2f6776702216a",
+    "opening": 40,
+    "opportunities": 361
+  },
+  "without_sw061b00": {
+    "all_counts": [
+      142,
+      121,
+      116,
+      81
+    ],
+    "case_sha256": "33051e7d4725db19c8976b6093edfdc4c5bcdb9dd3d39c9dc4d2713af9eb2545",
+    "opening": 32,
+    "opportunities": 263
+  }
+}

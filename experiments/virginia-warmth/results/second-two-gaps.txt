@@ -1,0 +1,43 @@
+771 recordings with a row; parted at +2% from the foretold line: 412 low, middle -1.53%, 359 high, middle 4.63%
+
+Two lines with free slopes, 15 of 15 starts end here, weeks drawn 300 times
+  low: -4.90% per degree (-5.22 to -3.82), 4.28 ms at 11 C
+  high: -5.65% per degree (-6.58 to -4.82), 4.55 ms at 11 C
+  apart at 11 C: 6.18%
+
+The hollow: deepest valley as a part of the lower top, and single heaps with a valley as deep
+  from a line of -4.7%: 0.44, 0 of 1000
+  from a line of -3.5%: 0.58, 0 of 200
+  from a line of -5.5%: 0.48, 0 of 200
+
+A row of each gap at once (8 pulses or more in each, 6 or more of each while both sound)
+  recording         seconds  clicks low/high  step low/high  pairs under 1.2 s  by chance
+  20180703T042044Z       19        12 / 10      1.59 / 1.61                 16       13.4
+  20180703T050044Z       16        10 / 9       1.62 / 1.74                 10       11.9
+  20180704T054044Z       16         9 / 8       1.76 / 1.99                 10        9.4
+  20180704T064044Z       24        15 / 12      1.58 / 1.69                 17       16.9
+  20180710T032044Z       16         7 / 7       1.83 / 1.85                  9        6.8
+  20180712T014044Z       22        10 / 11      1.66 / 1.82                 11       11.3
+  20180722T012044Z       40        18 / 13      2.09 / 2.46                 12       13.8
+  20180723T050044Z       17         9 / 9       1.55 / 1.61                 14       10.3
+  20180724T030044Z       14         7 / 6       1.95 / 1.69                  7        6.3
+  20180725T034044Z       21         9 / 11      1.86 / 1.62                 10       10.4
+  20180725T040044Z       34        13 / 17      1.74 / 1.79                 13       13.9
+  20180725T052044Z       18         9 / 9       1.82 / 1.86                  8       10.0
+  20180808T082044Z       14         7 / 6       1.91 / 1.76                  7        6.4
+  20180811T024044Z       23         9 / 11      2.27 / 2.03                  9        9.7
+  20180812T052044Z       52        22 / 25      2.08 / 1.98                 22       24.3
+  20180815T020044Z       23         8 / 8       2.59 / 2.57                  6        6.3
+  20180817T010044Z       19         6 / 7       2.36 / 2.44                  4        4.5
+  20180818T084044Z       24         8 / 12      2.36 / 1.98                  9        9.0
+  20180901T092044Z       22         8 / 8       2.25 / 2.42                  5        6.5
+  together: 199 pairs, by chance 201. Within one gap, as a part of chance: low 0.34, high 0.61
+
+Distance of the two groups by the envelope alone
+  band             method                           apart  same side  valley
+  1200 to 3700 Hz  envelope of the autocorrelation  5.56%      94.9%    0.67
+  1200 to 3700 Hz  autocorrelation of the envelope  6.10%      91.6%    0.68
+  1200 to 2400 Hz  envelope of the autocorrelation  4.11%      86.5%    1.00
+  1200 to 2400 Hz  autocorrelation of the envelope  4.75%      89.6%    0.96
+  2400 to 3700 Hz  envelope of the autocorrelation  6.12%      87.3%    0.75
+  2400 to 3700 Hz  autocorrelation of the envelope  5.94%      85.9%    0.88

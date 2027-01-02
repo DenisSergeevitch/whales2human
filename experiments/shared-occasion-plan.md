@@ -38,3 +38,10 @@ A count of named callers for each day, and for 23 days the four commonest types 
 **Also reported, deciding nothing:** the share of `1+1+3` alone, each unit alone, without each whale in turn, and at least 5 calls for a whale-day.
 
 A second program without shared code recomputes the shared part and both p values.
+
+## Added 24 December, after the result
+
+Rules of the program that this plan left open ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). No result changes.
+
+- Both p values compare the **sum** of step 3 with its shuffles, not the shared part of step 4.
+- In the planted worlds the lean of a day is normal on the logarithm of the shares. Their p values use 999 shuffles, and *finds* means p ≤ .05 in both shuffles.

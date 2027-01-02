@@ -1,0 +1,63 @@
+POST HOC, added 26 December 2026 after the score and two reviews. The frozen score is in results.txt.
+
+1. INPUT FAULTS
+target, cue or history outside the time the tag was on the whale: 7
+  2014-04-16 sw106a t=30880.96 informative=False taken up=0 new type=True
+  2014-04-16 sw106a t=30920.94 informative=True taken up=0 new type=False
+  2014-04-16 sw106a t=30965.39 informative=False taken up=0 new type=False
+  2014-04-16 sw106a t=31376.37 informative=False taken up=0 new type=False
+  2014-04-16 sw106a t=31389.13 informative=False taken up=0 new type=False
+  2014-04-16 sw106a t=31393.24 informative=True taken up=0 new type=False
+  2014-04-16 sw106a t=31397.04 informative=True taken up=0 new type=False
+target also credited to the wearer of another tag that day (same count, every gap within 2 ms): 3
+  2015-03-31 sw090a t=29898.49 informative=False taken up=0 new type=False
+  2015-03-31 sw090b t=28448.83 informative=False taken up=0 new type=False
+  2015-04-01 sw091b t=28130.89 informative=False taken up=0 new type=False
+  one event is two targets: sw090a t=29898.49 and sw090b t=28448.83
+as scored: foreign cues 162, taken up 4; wearer moved to a type outside its last five 24 (informative 15), stayed 138; informative N=75 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6; conditions (True, False, False, False); FOUND: NOT PASSED
+without tag-off cases: foreign cues 155, taken up 4; wearer moved to a type outside its last five 23 (informative 15), stayed 132; informative N=72 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6; conditions (True, False, False, False); FOUND: NOT PASSED
+without tag-off cases and targets credited twice: foreign cues 152, taken up 4; wearer moved to a type outside its last five 23 (informative 15), stayed 129; informative N=72 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6; conditions (True, False, False, False); FOUND: NOT PASSED
+also without a history coda credited twice or a cue that copies a wearer row: foreign cues 151, taken up 4; wearer moved to a type outside its last five 23 (informative 15), stayed 128; informative N=72 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6; conditions (True, False, False, False); FOUND: NOT PASSED
+
+2. WHICH TAKE-UP RATES ARE EXCLUDED (exact; one decision per unit; an uncopied case counts as no take-up)
+Copying the latest cue cannot exceed take-up of its type, so a limit on take-up also limits copying.
+as scored, informative cases: 1 of 75
+  one decision per case (75): chance of so few at a rate of 10% 0.0035, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 6.2%
+  one decision per excerpt (REC) (24): chance of so few at a rate of 10% 0.1861, at 20% 0.0189, at 30% 0.0012; one-sided 95% upper limit 16.0%
+  one decision per tag (13): chance of so few at a rate of 10% 0.4236, at 20% 0.1374, at 30% 0.0346; one-sided 95% upper limit 27.5%
+  one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+  one decision per case, any one group left out: limit 4.5% to 12.5%
+as scored, all foreign cues: 4 of 162
+  one decision per case (162): chance of so few at a rate of 10% 0.0002, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 5.6%
+  one decision per excerpt (REC) (51): chance of so few at a rate of 10% 0.0862, at 20% 0.0014, at 30% 0.0000; one-sided 95% upper limit 11.5%
+  one decision per tag (18): chance of so few at a rate of 10% 0.3597, at 20% 0.0907, at 30% 0.0165; one-sided 95% upper limit 23.7%
+  one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+  one decision per case, any one group left out: limit 4.5% to 9.7%
+tag-off cases and double credits removed, informative cases: 1 of 72
+  one decision per case (72): chance of so few at a rate of 10% 0.0046, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 6.4%
+  one decision per excerpt (REC) (22): chance of so few at a rate of 10% 0.2188, at 20% 0.0277, at 30% 0.0022; one-sided 95% upper limit 17.4%
+  one decision per tag (13): chance of so few at a rate of 10% 0.4236, at 20% 0.1374, at 30% 0.0346; one-sided 95% upper limit 27.5%
+  one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+  one decision per case, any one group left out: limit 4.7% to 13.6%
+tag-off cases and double credits removed, all foreign cues: 4 of 151
+  one decision per case (151): chance of so few at a rate of 10% 0.0005, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 6.0%
+  one decision per excerpt (REC) (46): chance of so few at a rate of 10% 0.1177, at 20% 0.0033, at 30% 0.0000; one-sided 95% upper limit 12.7%
+  one decision per tag (18): chance of so few at a rate of 10% 0.3713, at 20% 0.1011, at 30% 0.0205; one-sided 95% upper limit 24.7%
+  one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+  one decision per case, any one group left out: limit 4.9% to 10.9%
+wearer took any foreign type of the last minute, the latest or an earlier one: 9 of 162; limit with one decision per case 9.5%
+
+3. POWER OF THE FROZEN RULE, all four conditions (copies planted among the informative cases)
+  one decision per case (75, 2000 made-up data sets): found at a planted rate of 0%: 0.0%, 5%: 5.0%, 10%: 50.9%, 20%: 98.8%, 30%: 100.0%
+  one decision per excerpt (REC) (24, 2000 made-up data sets): found at a planted rate of 0%: 0.0%, 5%: 13.1%, 10%: 34.6%, 20%: 72.2%, 30%: 93.2%
+  one decision per tag (13, exact): found at a planted rate of 0%: 0.0%, 5%: 7.4%, 10%: 18.5%, 20%: 45.7%, 30%: 70.2%
+  one decision per connected group (7, exact): found at a planted rate of 0%: 0.0%, 5%: 6.7%, 10%: 16.1%, 20%: 38.1%, 30%: 59.4%
+
+4. OTHER CHOICES
+rows where the two label columns differ: 265 of 3933
+labels of decision_tree_coda_type: foreign cues 163, taken up 5; wearer moved to a type outside its last five 25 (informative 17), stayed 138; informative N=82 on 11 dates, M=2, E=3.450, p=0.9235, type in the set 9; conditions (True, False, False, False); FOUND: NOT PASSED
+decoys from the 60 s before the cue, not before the wearer's coda: foreign cues 162, taken up 4; wearer moved to a type outside its last five 24 (informative 18), stayed 138; informative N=78 on 11 dates, M=1, E=2.158, p=0.9417, type in the set 6; conditions (True, False, False, False); FOUND: NOT PASSED
+null in which each foreign coda of the minute, not each type, is equally likely to come last: E=2.351, p=0.9779
+
+5. CASES SHARED WITH T-1443
+T-1443 cases 155, corrected 145; wearer codas scored in both: 63 of 162 foreign-cue cases, 32 of 75 informative; with the corrected T-1443 cases 55

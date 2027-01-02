@@ -1,0 +1,23 @@
+All: 843 passages, 76 weeks, 689 paired, 68 after-only, 86 before-only
+Full loss: after +0.825%, before +2.664%
+Point: D -1.839 pp, C +3.693 pp, P +3.379 pp, membership -5.532 pp, normalization +0.314 pp
+MC-2015: 164 passages, 47 weeks, 98 paired, 25 after-only, 41 before-only
+Without MC-2015: D -3.949 pp, C -0.121 pp, P -0.243 pp, membership -3.827 pp, normalization +0.122 pp
+MC-2016: 47 passages, 20 weeks, 26 paired, 9 after-only, 12 before-only
+Without MC-2016: D -0.184 pp, C +3.600 pp, P +3.499 pp, membership -3.784 pp, normalization +0.101 pp
+N-2015: 119 passages, 17 weeks, 106 paired, 10 after-only, 3 before-only
+Without N-2015: D -3.007 pp, C +2.951 pp, P +2.640 pp, membership -5.958 pp, normalization +0.311 pp
+S-2015: 149 passages, 17 weeks, 126 paired, 9 after-only, 14 before-only
+Without S-2015: D +0.389 pp, C +6.641 pp, P +6.274 pp, membership -6.252 pp, normalization +0.367 pp
+W-2015: 218 passages, 17 weeks, 202 paired, 8 after-only, 8 before-only
+Without W-2015: D -2.793 pp, C +3.740 pp, P +3.209 pp, membership -6.533 pp, normalization +0.531 pp
+S-2016: 146 passages, 17 weeks, 131 paired, 7 after-only, 8 before-only
+Without S-2016: D -2.546 pp, C +4.026 pp, P +3.778 pp, membership -6.572 pp, normalization +0.248 pp
+Without busiest week 2377: D -1.354 pp, C +4.445 pp, P +4.168 pp, membership -5.799 pp, normalization +0.277 pp
+Bootstrap: 4000 valid, 0 invalid
+D interval: -22.929 to +17.333 pp
+C interval: -18.197 to +24.073 pp
+P interval: -18.223 to +23.521 pp
+membership interval: -12.567 to +0.930 pp
+normalization interval: -0.477 to +1.440 pp
+Membership verdict: uncertain

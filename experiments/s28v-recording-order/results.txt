@@ -1,0 +1,133 @@
+sha256 0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8 OK
+rows in FULL: 18063
+
+######## AS PLANNED: two forms of name
+rows of 2018 to 2020: 7398 {'2018': 1217, '2019': 2830, '2020': 3351}
+
+Q1 recording names: 383; read as a time: 295 (5906 rows); other: 88 (1492 rows)
+   other form: DSWP99_99999999_999999_999 rows 779
+   other form: DSWP99_99999999_999999_999.wav rows 203
+   other form: DSWP99_99999999_999999_999_ds99kHz rows 183
+   other form: DSWP99_99999999_999999_codas rows 178
+   other form: 99999999_999999_codas rows 123
+   other form: DSWP99_99999999_999999_999_AMP99dB rows 10
+   other form: DSWP99_99999999_999999_999_Filt9db9kHz rows 6
+   other form: 99999999_9999A_codas rows 5
+   other form: 99999999_9999B_codas rows 5
+Q1 rows whose name gives another date than Year, Month, Day: 207 in 19 recording-dates
+    ('20190307_0212_codas', 'ANT', '2019', '3', '6') rows 8
+    ('20190307_0338_codas', 'ANT', '2019', '3', '6') rows 10
+    ('20190307_0407_codas', 'ANT', '2019', '3', '6') rows 1
+    ('20190307_0436_codas', 'ANT', '2019', '3', '6') rows 15
+    ('20190307_0505_codas', 'ANT', '2019', '3', '6') rows 13
+    ('20190307_0534_codas', 'ANT', '2019', '3', '6') rows 19
+    ('20190307_0731_codas', 'ANT', '2019', '3', '6') rows 10
+    ('20190307_0800_codas', 'ANT', '2019', '3', '6') rows 20
+    ('20190307_0829_codas', 'ANT', '2019', '3', '6') rows 6
+    ('20190307_0858_codas', 'ANT', '2019', '3', '6') rows 6
+    ('20190307_0927_codas', 'ANT', '2019', '3', '6') rows 4
+    ('20190307_1132_codas', 'ANT', '2019', '3', '6') rows 8
+    ('20190307_1201_codas', 'ANT', '2019', '3', '6') rows 3
+    ('20190307_1637_codas', 'ANT', '2019', '3', '6') rows 1
+    ('20190307_2133_codas', 'ANT', '2019', '3', '6') rows 39
+    ('20190307_2300_codas', 'ANT', '2019', '3', '6') rows 20
+    ('20190307_2329_codas', 'ANT', '2019', '3', '6') rows 3
+    ('20190405_0058_codas', 'SLU', '2019', '4', '4') rows 9
+    ('20190405_0323_codas', 'SLU', '2019', '4', '4') rows 12
+
+groups (place and date): 71; blocks of one group in the sheet: 71
+
+== all groups: 71 groups, 7398 rows
+recordings: 385; groups with two or more recordings: 63
+Q2 recordings split into more than one block: 2, in 1 groups
+   split: ('DOM', '2018', '5', '11') rows 238 recordings 5 blocks 7
+Q3 changes of recording between two timed names: 246; later 244, same time 0, earlier 2; changes with an untimed name: 70
+Q3 groups with a step back: 1, rows in them 238
+   back: ('DOM', '2018', '5', '11') rows 238 recordings 5 steps back 2
+Q4 neighbouring rows: 7327; in two recordings: 316 (4.3%)
+Q4 minutes between the two starts (timed names, 246 pairs): median 30.5, quartiles 29.0 to 88.0, min -278.2, max 1062.0
+Q5 neighbouring keys: 7327; falls of coda#: 0, in 0 groups
+
+== groups with 20 rows or more: 66 groups, 7364 rows
+recordings: 379; groups with two or more recordings: 62
+Q2 recordings split into more than one block: 2, in 1 groups
+   split: ('DOM', '2018', '5', '11') rows 238 recordings 5 blocks 7
+Q3 changes of recording between two timed names: 245; later 243, same time 0, earlier 2; changes with an untimed name: 70
+Q3 groups with a step back: 1, rows in them 238
+   back: ('DOM', '2018', '5', '11') rows 238 recordings 5 steps back 2
+Q4 neighbouring rows: 7298; in two recordings: 315 (4.3%)
+Q4 minutes between the two starts (timed names, 245 pairs): median 31.0, quartiles 29.0 to 88.0, min -278.2, max 1062.0
+Q5 neighbouring keys: 7298; falls of coda#: 0, in 0 groups
+
+######## ADDED AFTER THE FIRST RUN: five forms of name
+rows of 2018 to 2020: 7398 {'2018': 1217, '2019': 2830, '2020': 3351}
+
+Q1 recording names: 383; read as a time: 383 (7398 rows); other: 0 (0 rows)
+Q1 rows whose name gives another date than Year, Month, Day: 207 in 19 recording-dates
+    ('20190307_0212_codas', 'ANT', '2019', '3', '6') rows 8
+    ('20190307_0338_codas', 'ANT', '2019', '3', '6') rows 10
+    ('20190307_0407_codas', 'ANT', '2019', '3', '6') rows 1
+    ('20190307_0436_codas', 'ANT', '2019', '3', '6') rows 15
+    ('20190307_0505_codas', 'ANT', '2019', '3', '6') rows 13
+    ('20190307_0534_codas', 'ANT', '2019', '3', '6') rows 19
+    ('20190307_0731_codas', 'ANT', '2019', '3', '6') rows 10
+    ('20190307_0800_codas', 'ANT', '2019', '3', '6') rows 20
+    ('20190307_0829_codas', 'ANT', '2019', '3', '6') rows 6
+    ('20190307_0858_codas', 'ANT', '2019', '3', '6') rows 6
+    ('20190307_0927_codas', 'ANT', '2019', '3', '6') rows 4
+    ('20190307_1132_codas', 'ANT', '2019', '3', '6') rows 8
+    ('20190307_1201_codas', 'ANT', '2019', '3', '6') rows 3
+    ('20190307_1637_codas', 'ANT', '2019', '3', '6') rows 1
+    ('20190307_2133_codas', 'ANT', '2019', '3', '6') rows 39
+    ('20190307_2300_codas', 'ANT', '2019', '3', '6') rows 20
+    ('20190307_2329_codas', 'ANT', '2019', '3', '6') rows 3
+    ('20190405_0058_codas', 'SLU', '2019', '4', '4') rows 9
+    ('20190405_0323_codas', 'SLU', '2019', '4', '4') rows 12
+
+groups (place and date): 71; blocks of one group in the sheet: 71
+
+== all groups: 71 groups, 7398 rows
+recordings: 385; groups with two or more recordings: 63
+Q2 recordings split into more than one block: 2, in 1 groups
+   split: ('DOM', '2018', '5', '11') rows 238 recordings 5 blocks 7
+Q3 changes of recording between two timed names: 316; later 310, same time 1, earlier 5; changes with an untimed name: 0
+Q3 groups with a step back: 4, rows in them 719
+   back: ('DOM', '2018', '3', '19') rows 97 recordings 4 steps back 1
+   back: ('', '2018', '3', '30') rows 161 recordings 10 steps back 1
+   back: ('DOM', '2018', '5', '11') rows 238 recordings 5 steps back 2
+   back: ('DOM', '2019', '4', '30') rows 223 recordings 9 steps back 1
+   blocks of ('DOM', '2018', '3', '19') : 24 x DSWP18_20180319_141202_268.wav; 48 x DSWP18_20180319_145005_361.wav; 6 x DSWP18_20180319_160706_247.wav; 19 x DSWP18_20180319_140603_527.wav
+   blocks of ('', '2018', '3', '30') : 43 x DSWP18_20180330_123311_560_ds48kHz; 3 x DSWP18_20180330_152642_653_ds48kHz; 4 x DSWP18_20180330_181947_293_ds48kHz; 1 x DSWP18_20180330_213917_170_ds48kHz; 13 x DSWP18_20180330_120841_codas; 14 x DSWP18_20180330_121522_codas; 10 x DSWP18_20180330_135208_codas; 34 x DSWP18_20180330_135736_codas; 1 x DSWP18_20180330_141704_codas; 38 x DSWP18_20180330_141959_codas
+   blocks of ('DOM', '2018', '5', '11') : 22 x DSWP18_20180511_103608_190.wav; 2 x DSWP18_20180511_112746_035.wav; 9 x DSWP18_20180511_130821_401.wav; 15 x ST_180511191404; 186 x ST_180511143552; 2 x ST_180511191404; 2 x ST_180511143552
+   blocks of ('DOM', '2019', '4', '30') : 6 x DSWP19_20190430_164530_773; 9 x DSWP19_20190430_170640_704; 11 x DSWP19_20190430_171749_205; 55 x DSWP19_20190430_174537_664; 104 x DSWP19_20190430_174851_285; 10 x DSWP19_20190430_180340_010; 20 x DSWP19_20190430_182455_013; 2 x DSWP19_20190430_154417_941; 6 x DSWP19_20190430_181426_460_Filt6db2kHz
+Q4 neighbouring rows: 7327; in two recordings: 316 (4.3%)
+Q4 minutes between the two starts (timed names, 316 pairs): median 30.0, quartiles 28.4 to 90.7, min -570.6, max 1062.0
+Q5 neighbouring keys: 7327; falls of coda#: 0, in 0 groups
+Added: rows listed after a recording that starts later: 325 of 7398, in 4 groups
+    ('DOM', '2018', '3', '19') rows 97 of them after a later recording 19
+    ('', '2018', '3', '30') rows 161 of them after a later recording 110
+    ('DOM', '2018', '5', '11') rows 238 of them after a later recording 188
+    ('DOM', '2019', '4', '30') rows 223 of them after a later recording 8
+
+== groups with 20 rows or more: 66 groups, 7364 rows
+recordings: 379; groups with two or more recordings: 62
+Q2 recordings split into more than one block: 2, in 1 groups
+   split: ('DOM', '2018', '5', '11') rows 238 recordings 5 blocks 7
+Q3 changes of recording between two timed names: 315; later 309, same time 1, earlier 5; changes with an untimed name: 0
+Q3 groups with a step back: 4, rows in them 719
+   back: ('DOM', '2018', '3', '19') rows 97 recordings 4 steps back 1
+   back: ('', '2018', '3', '30') rows 161 recordings 10 steps back 1
+   back: ('DOM', '2018', '5', '11') rows 238 recordings 5 steps back 2
+   back: ('DOM', '2019', '4', '30') rows 223 recordings 9 steps back 1
+   blocks of ('DOM', '2018', '3', '19') : 24 x DSWP18_20180319_141202_268.wav; 48 x DSWP18_20180319_145005_361.wav; 6 x DSWP18_20180319_160706_247.wav; 19 x DSWP18_20180319_140603_527.wav
+   blocks of ('', '2018', '3', '30') : 43 x DSWP18_20180330_123311_560_ds48kHz; 3 x DSWP18_20180330_152642_653_ds48kHz; 4 x DSWP18_20180330_181947_293_ds48kHz; 1 x DSWP18_20180330_213917_170_ds48kHz; 13 x DSWP18_20180330_120841_codas; 14 x DSWP18_20180330_121522_codas; 10 x DSWP18_20180330_135208_codas; 34 x DSWP18_20180330_135736_codas; 1 x DSWP18_20180330_141704_codas; 38 x DSWP18_20180330_141959_codas
+   blocks of ('DOM', '2018', '5', '11') : 22 x DSWP18_20180511_103608_190.wav; 2 x DSWP18_20180511_112746_035.wav; 9 x DSWP18_20180511_130821_401.wav; 15 x ST_180511191404; 186 x ST_180511143552; 2 x ST_180511191404; 2 x ST_180511143552
+   blocks of ('DOM', '2019', '4', '30') : 6 x DSWP19_20190430_164530_773; 9 x DSWP19_20190430_170640_704; 11 x DSWP19_20190430_171749_205; 55 x DSWP19_20190430_174537_664; 104 x DSWP19_20190430_174851_285; 10 x DSWP19_20190430_180340_010; 20 x DSWP19_20190430_182455_013; 2 x DSWP19_20190430_154417_941; 6 x DSWP19_20190430_181426_460_Filt6db2kHz
+Q4 neighbouring rows: 7298; in two recordings: 315 (4.3%)
+Q4 minutes between the two starts (timed names, 315 pairs): median 30.0, quartiles 28.3 to 91.4, min -570.6, max 1062.0
+Q5 neighbouring keys: 7298; falls of coda#: 0, in 0 groups
+Added: rows listed after a recording that starts later: 325 of 7364, in 4 groups
+    ('DOM', '2018', '3', '19') rows 97 of them after a later recording 19
+    ('', '2018', '3', '30') rows 161 of them after a later recording 110
+    ('DOM', '2018', '5', '11') rows 238 of them after a later recording 188
+    ('DOM', '2019', '4', '30') rows 223 of them after a later recording 8

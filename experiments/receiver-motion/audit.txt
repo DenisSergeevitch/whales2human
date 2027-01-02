@@ -1,0 +1,14 @@
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+2092 stress False s_m 22.840693 clock_ms -1449766.4 emissions 156 min_gap_ms 31.51097179
+A knots 1383 reflected 5 pressure_mm 0.499958 speed_mps 9.9633418 jump_mps 19.595114 shift_ms 0.20075485 range_m 998.406 1017.148
+B knots 1383 reflected 3 pressure_mm 0.499699 speed_mps 9.9897296 jump_mps 19.595133 shift_ms 0.20208032 range_m 998.424 1011.362
+2092 stress True s_m 20.715102 clock_ms -1449766.4 emissions 156 min_gap_ms 31.60931630
+A knots 1383 reflected 5 pressure_mm 0.499958 speed_mps 14.0793095 jump_mps 14.382535 shift_ms 0.21188671 range_m 998.73 1016.328
+B knots 1383 reflected 3 pressure_mm 0.499699 speed_mps 14.1171853 jump_mps 28.028909 shift_ms 0.20712122 range_m 998.757 1011.293
+2173 stress False s_m 464.85853 clock_ms -1449674.0074 emissions 226 min_gap_ms 9.33547217
+A knots 1147 reflected 26 pressure_mm 0.499536 speed_mps 9.8351712 jump_mps 19.595043 shift_ms 0.16628822 range_m 984.291 1006.498
+B knots 1147 reflected 8 pressure_mm 0.499868 speed_mps 9.8473885 jump_mps 19.595020 shift_ms 0.16859732 range_m 990.132 1005.179
+2173 stress True s_m 441.059385 clock_ms -1449674.0074 emissions 226 min_gap_ms 9.38363077
+A knots 1147 reflected 18 pressure_mm 0.499536 speed_mps 19.9108457 jump_mps 39.797844 shift_ms 0.12112954 range_m 985.012 1005.164
+B knots 1147 reflected 5 pressure_mm 0.499868 speed_mps 19.9426470 jump_mps 39.797799 shift_ms 0.11982827 range_m 990.78 1005.922

@@ -1,0 +1,9 @@
+115273 listeners of 39497 calls on 245 days; 15513 calls to place; {"s": 0.5, "gain": 67.7, "whale_minus_recorders": 46.1}
+winter ending 2013 {"s": 0.2, "gain": 12.9, "whale_minus_recorders": -3.7}
+winter ending 2014 {"s": 0.6, "gain": 21.6, "whale_minus_recorders": -7.5}
+winter ending 2015 {"s": 1.2, "gain": 33.6, "whale_minus_recorders": 23.2}
+winter ending 2016 {"s": 1.1, "gain": 20.4, "whale_minus_recorders": 1.5}
+winter ending 2017 {"s": 0.6, "gain": 51.3, "whale_minus_recorders": 27.7}
+200 s [0.3 0.6 1.4]
+200 gain [ 46.94  81.45 136.7 ]
+200 whale_minus_recorders [ 4.49 38.3  89.1 ]

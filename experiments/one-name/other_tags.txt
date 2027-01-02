@@ -1,0 +1,11 @@
+two conversations of one tag over 30 s apart, pulse intervals within 0.10 ms
+sw061b     whole        3 codas or more: same number 279/1092 (26%), different 301/1292 (23%), gain +2.3 points
+sw061b     halves, near 3 codas or more: same number 248/1092 (23%), different 263/1292 (20%), gain +2.4 points
+sw061b     halves, far  3 codas or more: same number 245/1092 (22%), different 234/1292 (18%), gain +4.3 points
+sw061b     halves, near 6 codas or more: same number 162/636 (25%), different 156/629 (25%), gain +0.7 points
+sw061b     halves, far  6 codas or more: same number 148/636 (23%), different 145/629 (23%), gain +0.2 points
+other tags whole        3 codas or more: same number 360/678 (53%), different 246/586 (42%), gain +11.1 points, tags drawn again -1 to +26, 18 tags
+other tags halves, near 3 codas or more: same number 353/678 (52%), different 211/586 (36%), gain +16.1 points, tags drawn again -1 to +32, 18 tags
+other tags halves, far  3 codas or more: same number 347/678 (51%), different 279/586 (48%), gain +3.6 points, tags drawn again -5 to +17, 18 tags
+other tags halves, near 6 codas or more: same number 106/223 (48%), different 75/211 (36%), gain +12.0 points, tags drawn again -1 to +29, 14 tags
+other tags halves, far  6 codas or more: same number 118/223 (53%), different 111/211 (53%), gain +0.3 points, tags drawn again -11 to +14, 14 tags

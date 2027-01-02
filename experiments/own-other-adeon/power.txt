@@ -1,0 +1,5 @@
+own 0, other 0: rule 1: held 30%, not held 70%; rule 2: held 1%, not held 99%; rule 3: little or nothing 1%, no verdict 99%; rule 4: held 3%, not held 97%
+own 0, other 0.25: rule 1: held 100%; rule 2: not held 100%; rule 3: no verdict 100%; rule 4: not held 100%
+own 0.5, other 0: rule 1: held 26%, not held 74%; rule 2: held 99%, not held 1%; rule 3: adds 7%, little or nothing 53%, no verdict 1%, open 39%; rule 4: held 95%, not held 5%
+own 0.5, other 0.1: rule 1: held 93%, not held 7%; rule 2: held 97%, not held 3%; rule 3: adds 44%, little or nothing 12%, no verdict 3%, open 40%; rule 4: held 89%, not held 11%
+own 0.5, other 0.25: rule 1: held 100%; rule 2: held 67%, not held 33%; rule 3: adds 63%, little or nothing 0%, no verdict 33%, open 3%; rule 4: held 72%, not held 28%

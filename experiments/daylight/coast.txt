@@ -1,0 +1,9 @@
+3534 of 5003 whales from Blake Escarpment
+all                                            interval by day against evening -4% (-6% to -2%), log -0.043 (-0.061 to -0.023), 2632 whales by day, 2371 in the evening, 237 weeks
+  every day once                               interval by day against evening -3% (-6% to +0%), log -0.032 (-0.067 to +0.003), 2632 whales by day, 2371 in the evening, 237 weeks
+Blake Escarpment                               interval by day against evening -5% (-8% to -4%), log -0.056 (-0.080 to -0.036), 1981 whales by day, 1553 in the evening, 82 weeks
+  every day once                               interval by day against evening -4% (-8% to +1%), log -0.036 (-0.087 to +0.013), 1981 whales by day, 1553 in the evening, 82 weeks
+without Blake Escarpment                       interval by day against evening -1% (-5% to +2%), log -0.014 (-0.052 to +0.022), 651 whales by day, 818 in the evening, 155 weeks
+  every day once                               interval by day against evening -3% (-8% to +2%), log -0.030 (-0.081 to +0.017), 651 whales by day, 818 in the evening, 155 weeks
+without Blake Escarpment and Wilmington        interval by day against evening +0% (-4% to +4%), log +0.001 (-0.037 to +0.037), 565 whales by day, 694 in the evening, 126 weeks
+  every day once                               interval by day against evening -4% (-9% to +1%), log -0.038 (-0.092 to +0.015), 565 whales by day, 694 in the evening, 126 weeks

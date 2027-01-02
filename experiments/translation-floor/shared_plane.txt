@@ -1,0 +1,11 @@
+without-start distinct emissions 230 attached 72 remaining free 158
+min emission gap ns 11068154 min residual nm 306272
+direct A minus nominal A ns -9462127 -9462126
+surface A minus nominal A ns -320613 -320612
+direct B minus nominal B ns 320697 320698
+surface A after direct A ns 9141514 9141515
+plane distinct emissions 230 attached 75 remaining free 155
+min emission gap ns 11067103 min residual nm 324184
+mirror invariant 8 shared marks checked 2 separation m 128/29
+maxima speed um/s, acceleration um/s2, spacing um 3890877 1999240 19267489
+spacing >= 4 m, depths 2298 maximum depth error um 999878

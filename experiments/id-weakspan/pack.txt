@@ -1,0 +1,32 @@
+pair method A B sum min
+1 capacity 7 15 22 7
+1 base 2 7 9 2
+1 recent 2 8 10 2
+1 level 2 8 10 2
+2 capacity 27 8 35 8
+2 base 27 6 33 6
+2 recent 27 6 33 6
+2 level 27 6 33 6
+3 capacity 8 7 15 7
+3 base 1 6 7 1
+3 recent 1 6 7 1
+3 level 1 6 7 1
+4 capacity 5 18 23 5
+4 base 1 3 4 1
+4 recent 1 6 7 1
+4 level 2 3 5 2
+5 capacity 11 8 19 8
+5 base 7 4 11 4
+5 recent 7 4 11 4
+5 level 7 4 11 4
+6 capacity 24 21 45 21
+6 base 22 19 41 19
+6 recent 22 19 41 19
+6 level 22 19 41 19
+method total both_nonempty sum_min
+capacity 159 6 56
+base 105 6 33
+recent 109 6 33
+level 107 6 34
+recent minus base by pair 1 0 0 3 0 0 mean percentage points +2.931489
+recent minus level by pair 0 0 0 2 0 0 mean percentage points +1.449275

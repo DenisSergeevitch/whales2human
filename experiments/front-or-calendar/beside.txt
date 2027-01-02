@@ -1,0 +1,45 @@
+How strong must a relation be to be seen?
+California: a planted r of -0.3 is found by the rule in 30 of 67 cases (45%)
+California: a planted r of -0.5 is found by the rule in 67 of 67 cases (100%)
+California: a planted r of -0.7 is found by the rule in 67 of 67 cases (100%)
+Gulf of Alaska, slope: a planted r of +0.3 is found by the rule in 19 of 67 cases (28%)
+Gulf of Alaska, slope: a planted r of +0.5 is found by the rule in 67 of 67 cases (100%)
+Gulf of Alaska, slope: a planted r of +0.7 is found by the rule in 67 of 67 cases (100%)
+
+A forecast, percent of days (California) or of hours (Gulf)
+California, forecast: error with the calendar alone 17.6, with the front 17.1 points. By year: 2015 7/6, 2016 29/26, 2017 15/18, 2018 15/14, 2019 16/16, 2020 14/15, 2021 17/15, 2022 17/15
+Gulf of Alaska, slope, forecast: error with the calendar alone 17.8, with the front 17.1 points. By year: 2011 20/16, 2012 13/13, 2013 15/13, 2014 20/19, 2015 11/12, 2017 21/22, 2018 24/23, 2019 16/18
+California, forecast without 2016: error with the calendar alone 15.0, with the front 14.7 points. By year: 2015 6/5, 2017 15/16, 2018 16/15, 2019 17/17, 2020 14/14, 2021 14/14, 2022 16/15
+
+What could make a false yes or no
+California, trend and a step at the new hydrophone taken out: 88 months, r as they are -0.43, without the usual season -0.12. As far below 0: 11 of 67 other years (16%), moved by -66 to 3
+California, trend taken out: 89 months, r as they are -0.42, without the usual season -0.12. As far below 0: 12 of 67 other years (18%), moved by -66 to 3
+California, after June 2017: 66 months, r as they are -0.49, without the usual season -0.20. As far below 0: 15 of 69 other years (22%), moved by -68 to 3
+California, months with 80% of the days: 87 months, r as they are -0.38, without the usual season -0.29. As far below 0: 6 of 67 other years (9%), moved by -66 to 3
+California, without 2016: 77 months, r as they are -0.49, without the usual season -0.19. As far below 0: 11 of 67 other years (16%), moved by -66 to 3
+Gulf of Alaska, slope, trend taken out: 67 months, r as they are +0.32, without the usual season +0.34. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, months with 80% of the hours: 60 months, r as they are +0.33, without the usual season +0.35. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, percent of days: 67 months, r as they are +0.42, without the usual season +0.20. As far above 0: 5 of 67 other years (7%), moved by -62 to 7
+   the slope without 2011: r +0.24   the slope without 2012: r +0.34   the slope without 2013: r +0.29   the slope without 2014: r +0.31   the slope without 2015: r +0.34   the slope without 2017: r +0.38   the slope without 2018: r +0.31   the slope without 2019: r +0.37
+   California without 2015: r -0.32   California without 2016: r -0.19   California without 2017: r -0.40   California without 2018: r -0.33   California without 2019: r -0.36   California without 2020: r -0.35   California without 2021: r -0.30   California without 2022: r -0.30
+
+Other series of the front
+California, HadISST: 89 months, r as they are -0.43, without the usual season -0.37. As far below 0: 0 of 67 other years (0%), moved by -66 to 3
+Gulf of Alaska, slope, HadISST: 67 months, r as they are +0.30, without the usual season +0.30. As far above 0: 4 of 66 other years (6%), moved by -62 to 6
+California, the authors' own front: r -0.33
+
+Other months of the whales
+Gulf of Alaska, the paper: 73 months, r as they are +0.50, without the usual season -0.35. As far above 0: 58 of 62 other years (94%), moved by -50 to 14
+Gulf of Alaska, all sites: 70 months, r as they are +0.34, without the usual season +0.41. As far above 0: 2 of 67 other years (3%), moved by -62 to 7
+
+The front some months before the whales, exploratory
+California, 1 months before: 89 months, r as they are -0.18, without the usual season -0.27. As far below 0: 2 of 68 other years (3%), moved by -66 to 4
+California, 2 months before: 89 months, r as they are +0.12, without the usual season -0.18. As far below 0: 11 of 68 other years (16%), moved by -66 to 4
+California, 3 months before: 89 months, r as they are +0.35, without the usual season -0.23. As far below 0: 8 of 68 other years (12%), moved by -66 to 4
+Gulf of Alaska, slope, 1 months before: 67 months, r as they are +0.29, without the usual season +0.27. As far above 0: 8 of 67 other years (12%), moved by -62 to 7
+Gulf of Alaska, slope, 2 months before: 67 months, r as they are +0.20, without the usual season +0.19. As far above 0: 11 of 67 other years (16%), moved by -62 to 7
+Gulf of Alaska, slope, 3 months before: 67 months, r as they are +0.06, without the usual season +0.30. As far above 0: 2 of 67 other years (3%), moved by -62 to 7
+
+Months and what was recorded
+California: 89 months, recorded in the middle 100%, below 80%: 2016-02 79%, 2020-08 71%
+Gulf of Alaska, slope: 67 months, recorded in the middle 100%, below 80%: 2011-07 61%, 2012-02 62%, 2013-02 72%, 2015-09 17%, 2017-04 2%, 2018-06 52%, 2019-04 19%

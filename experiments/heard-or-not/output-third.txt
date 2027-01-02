@@ -1,0 +1,68 @@
+pages in the frame 288, coded 288, with a scored comparison 271
+types {'displaced': 259, 'nothing': 10, 'unheard': 127, 'unclear': 5} no direction 5
+VOTE 1, real against displaced cue: 142 ahead, 111 behind, 2 equal of 255 on 61 owners: 56.1% (49.5 to 62.9) no lean, target excluded
+VOTE 2, real against unheard cue: 55 ahead, 69 behind, 2 equal of 126 on 41 owners: 44.4% (37.2 to 54.7) no lean, target excluded
+
+No vote
+Vote 1 with the unmatched contrasts added: 143 ahead, 112 behind, 2 equal of 257 on 62 owners: 56.0% (49.3 to 63.0) no lean, target excluded
+Vote 1 on pages with both: 62 ahead, 49 behind, 1 equal of 112 on 40 owners: 55.8% (45.1 to 64.3) undecided
+Vote 2 on pages with both: 49 ahead, 63 behind, 0 equal of 112 on 40 owners: 43.8% (35.4 to 55.7) no lean, target excluded
+pages with both, (displaced, unheard): {(0.0, 0.0): 32, (0.0, 1.0): 17, (0.5, 1.0): 1, (1.0, 0.0): 31, (1.0, 1.0): 31}
+  displaced sub=moment: 48% of 23
+  displaced sub=source: 33% of 6
+  displaced sub=time: 58% of 226
+  displaced recordings=Dominica 2014-2016: 57% of 114
+  displaced recordings=Norway: 55% of 117
+  displaced recordings=both: 60% of 10
+  displaced recordings=other: 50% of 14
+  displaced cue=buzz: 55% of 117
+  displaced cue=coda: 53% of 92
+  displaced cue=hunting clicks: 72% of 25
+  displaced cue=other: 100% of 1
+  displaced cue=slow clicks: 100% of 1
+  displaced cue=start, stop or silence: 53% of 19
+  displaced without the owner with most pages: 121 ahead, 94 behind, 2 equal of 217 on 60 owners: 56.2% (48.6 to 64.1) undecided
+  displaced without equal pairs: 142 ahead, 111 behind, 0 equal of 253 on 61 owners: 56.1% (49.4 to 63.0) no lean, target excluded
+  displaced, control named in the plan: 131 ahead, 96 behind, 2 equal of 229 on 59 owners: 57.6% (50.6 to 65.1) ahead
+  unheard sub=before: 45% of 102
+  unheard sub=later: 42% of 24
+  unheard recordings=Dominica 2014-2016: 49% of 72
+  unheard recordings=Norway: 34% of 43
+  unheard recordings=both: 60% of 5
+  unheard recordings=other: 50% of 6
+  unheard cue=buzz: 40% of 46
+  unheard cue=coda: 48% of 62
+  unheard cue=hunting clicks: 40% of 10
+  unheard cue=start, stop or silence: 50% of 8
+  unheard without the owner with most pages: 51 ahead, 59 behind, 0 equal of 110 on 40 owners: 46.4% (38.8 to 56.7) no lean, target excluded
+  unheard without equal pairs: 55 ahead, 69 behind, 0 equal of 124 on 41 owners: 44.4% (36.9 to 54.4) no lean, target excluded
+  unheard, control named in the plan: 44 ahead, 62 behind, 2 equal of 108 on 39 owners: 41.7% (32.3 to 54.9) no lean, target excluded
+
+After review, no vote
+112 pages with both. Ahead of displaced 62, of these behind unheard 31. Behind displaced 49, of these ahead of unheard 17
+  displaced share less unheard share, equal pages, 40 owners: +12.1 points (-4.3 to +23.1)
+  displaced share less unheard share, equal owners, 40 owners: +2.5 points (-14.1 to +19.0)
+  displaced, folder current: 24 ahead, 5 behind, 0 equal of 29 on 21 owners: 82.8% (65.5 to 97.0) ahead
+  displaced, folder failed: 118 ahead, 106 behind, 2 equal of 226 on 55 owners: 52.7% (45.0 to 59.2) no lean, target excluded
+  displaced without Norway: 78 ahead, 59 behind, 1 equal of 138 on 42 owners: 56.9% (47.8 to 66.5) undecided
+  displaced without Dominica 2014-2016: 77 ahead, 63 behind, 1 equal of 141 on 44 owners: 55.0% (46.4 to 63.7) no lean, target excluded
+  displaced, numbers at least 1% apart: 124 ahead, 89 behind, 0 equal of 213 on 58 owners: 58.2% (50.2 to 66.7) ahead
+  displaced, numbers at least 5% apart: 107 ahead, 79 behind, 0 equal of 186 on 56 owners: 57.5% (49.4 to 67.5) undecided
+  displaced with the 3 doubtful rulings counted: 143 ahead, 112 behind, 3 equal of 258 on 61 owners: 56.0% (49.5 to 62.8) no lean, target excluded
+  displaced, page and type coded in the first pass: 129 ahead, 104 behind, 2 equal
+  displaced, new in the second pass: 9 ahead, 6 behind, 0 equal
+  displaced, new in the third pass: 4 ahead, 1 behind, 0 equal
+  displaced: 4 more pages, all ahead, would lift the range above 50%
+  displaced, four owners with most pages: 103 of 255
+  unheard, folder current: 9 ahead, 6 behind, 2 equal of 17 on 11 owners: 58.8% (38.9 to 82.4) undecided
+  unheard, folder failed: 46 ahead, 63 behind, 0 equal of 109 on 39 owners: 42.2% (34.0 to 53.3) no lean, target excluded
+  unheard without Norway: 41 ahead, 41 behind, 1 equal of 83 on 30 owners: 50.0% (40.5 to 63.2) no lean, target excluded
+  unheard without Dominica 2014-2016: 20 ahead, 33 behind, 1 equal of 54 on 26 owners: 38.0% (25.8 to 55.6) no lean, target excluded
+  unheard, numbers at least 1% apart: 53 ahead, 63 behind, 0 equal of 116 on 40 owners: 45.7% (37.6 to 56.5) no lean, target excluded
+  unheard, numbers at least 5% apart: 49 ahead, 59 behind, 0 equal of 108 on 37 owners: 45.4% (37.2 to 56.0) no lean, target excluded
+  unheard with the 3 doubtful rulings counted: 57 ahead, 69 behind, 3 equal of 129 on 41 owners: 45.3% (38.2 to 55.0) no lean, target excluded
+  unheard, page and type coded in the first pass: 27 ahead, 48 behind, 1 equal
+  unheard, new in the second pass: 18 ahead, 11 behind, 0 equal
+  unheard, new in the third pass: 10 ahead, 10 behind, 1 equal
+  unheard: 45 more pages, all ahead, would lift the range above 50%
+  unheard, four owners with most pages: 55 of 126

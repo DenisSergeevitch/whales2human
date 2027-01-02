@@ -1,0 +1,27 @@
+sure       6614 whales on 426 days, others in the recording: 0 1524, 1 1334, 2 1068, 3 836, 4 680, 5 384, 6 273, 7 515
+open        826 whales on 180 days, others in the recording: 0 471, 1 214, 2 105, 3 20, 4 10, 5 6, 6 0, 7 0
+doubtful    915 whales on  71 days, others in the recording: 0 355, 1 248, 2 159, 3 72, 4 55, 5 12, 6 14, 7 0
+none        104 whales on  77 days, others in the recording: 0 92, 1 12, 2 0, 3 0, 4 0, 5 0, 6 0, 7 0
+doubtful for JASCO's pilot whales 62 days, 861 whales; called other 19 days, 184 whales; both 10 days
+  bleAMAR384    2164 whales, doubtful  557, no kind    4
+  bleAMAR501     366 whales, doubtful  105, no kind    4
+  bleAMAR508    1600 whales, doubtful    0, no kind    5
+  bleAMAR705    1794 whales, doubtful   60, no kind    4
+  chbAMAR493       7 whales, doubtful    0, no kind    3
+  chbAMAR507       6 whales, doubtful    0, no kind    0
+  chbAMAR706      29 whales, doubtful   10, no kind    6
+  hatAMAR378     344 whales, doubtful   16, no kind   12
+  hatAMAR381     287 whales, doubtful    0, no kind    4
+  hatAMAR509      65 whales, doubtful    0, no kind   15
+  jaxAMAR494      26 whales, doubtful    0, no kind    4
+  jaxAMAR495     175 whales, doubtful    5, no kind    0
+  jaxAMAR504      31 whales, doubtful    0, no kind    0
+  savAMAR505      90 whales, doubtful    0, no kind    5
+  savAMAR509     306 whales, doubtful   22, no kind    1
+  savAMAR510      69 whales, doubtful    0, no kind    2
+  savAMAR679     137 whales, doubtful   10, no kind    2
+  vacAMAR510     507 whales, doubtful    0, no kind   21
+  wilAMAR379     165 whales, doubtful   51, no kind    3
+  wilAMAR504     140 whales, doubtful    9, no kind    4
+  wilAMAR511      99 whales, doubtful   70, no kind    2
+  wilAMAR532      52 whales, doubtful    0, no kind    3

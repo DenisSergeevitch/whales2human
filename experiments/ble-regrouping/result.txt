@@ -1,0 +1,44 @@
+scope candidates original raw kept lost gained both_negative table_kept table_gained controls(+20,-20,+7,-13)
+all 228 143 155 95 48 60 25 116 6 0 0 0 0
+2019-10-28 10 6 0 0 6 0 4 1 0 0 0 0 0
+2019-10-30 35 22 29 18 4 11 2 18 3 0 0 0 0
+2019-10-31 30 14 22 9 5 13 3 14 1 0 0 0 0
+2019-11-01 20 11 18 10 1 8 1 10 0 0 0 0 0
+2019-11-02 67 45 49 34 11 15 7 40 1 0 0 0 0
+2019-11-04 4 3 1 0 3 1 0 3 0 0 0 0 0
+2019-11-05 33 24 19 16 8 3 6 17 0 0 0 0 0
+2019-11-06 23 13 17 8 5 9 1 8 1 0 0 0 0
+2019-11-11 6 5 0 0 5 0 1 5 0 0 0 0 0
+retained fraction omitting one date 0.6224 0.6934
+losses possible shared minutes 0 48
+gains possible shared minutes 34 59
+raw positives file pairs 70
+Diagnostic using two excluded dates and five reported examples
+loss external 49 ours 48 forced 11 both forced 11 remaining pool 127 overlap 11 48
+original 1 table regrouping 0 minutes 27 raw yes 14
+original 1 table regrouping 1 minutes 116 raw yes 81
+gain external 59 ours 60 forced 0 both forced 0 remaining pool 80 overlap 39 59
+original 0 table regrouping 0 minutes 79 raw yes 55
+original 0 table regrouping 1 minutes 6 raw yes 5
+UTC original raw table
+2019-10-28T16:05:27Z 0 0 0
+2019-10-28T16:06:27Z 0 0 0
+2019-10-28T16:07:27Z 0 0 0
+2019-10-28T17:05:27Z 1 0 0
+2019-10-28T17:06:27Z 1 0 0
+2019-10-28T17:07:27Z 1 0 0
+2019-10-28T17:45:27Z 1 0 0
+2019-10-28T17:46:27Z 1 0 1
+2019-10-28T17:47:27Z 1 0 0
+2019-10-28T18:07:27Z 0 0 0
+2019-10-30T11:05:27Z 1 1 1
+2019-10-30T11:07:27Z 1 1 1
+2019-10-31T10:07:27Z 1 1 1
+2019-11-05T18:46:27Z 1 1 1
+2019-11-05T18:47:27Z 1 1 1
+2019-11-11T14:45:27Z 0 0 0
+2019-11-11T14:46:27Z 1 0 1
+2019-11-11T14:47:27Z 1 0 1
+2019-11-11T15:05:27Z 1 0 1
+2019-11-11T15:06:27Z 1 0 1
+2019-11-11T15:07:27Z 1 0 1

@@ -1,0 +1,7 @@
+the example: {'recording': '20190812T220618Z', 'weeks': 'even', 'begin': '509.85', 'bearing': '86.8', 'height': '13.6', 'pace': '0.977', 'loud': '16.3', 'listeners': '0', 'clicks_before': '0', 'after_noise': 'no', 'faint_train_before': 'yes', 'score': '53.93', 'degrees_off': '1.0', 'rhythm_goes_on': 'yes'}
+clicks of the train before 49 of them in the tables 0 after 30 in the tables 26
+under 14 dB: 208 beginnings, a faint train before 74% (66% to 81%), beside 16% of 662
+14 to 16 dB: 460 beginnings, a faint train before 66% (59% to 72%), beside 13% of 1461
+16 to 18 dB: 256 beginnings, a faint train before 52% (45% to 57%), beside 15% of 794
+18 to 22 dB: 210 beginnings, a faint train before 40% (32% to 46%), beside 14% of 635
+22 or more dB: 138 beginnings, a faint train before 25% (19% to 30%), beside 15% of 407

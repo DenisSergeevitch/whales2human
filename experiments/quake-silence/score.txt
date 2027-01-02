@@ -1,0 +1,28 @@
+MAIN all heard, 5 minutes                  days  18 against  65  rate x 1.20 (0.90 to 1.61)  p 0.270  halving excluded
+the strong ones, 5 minutes                 days  10 against  65  rate x 1.23 (0.89 to 1.74)  p 0.355  halving excluded
+second measure: all heard, first minute    days  18 against  55  rate x 1.28 (0.83 to 1.85)  p 0.192  halving excluded
+described only:
+strong, first minute                       days  10 against  55  rate x 1.63 (1.22 to 2.22)  p 0.021  halving excluded
+weaker only, 5 minutes                     days   8 against  65  rate x 1.17 (0.73 to 1.79)  p 0.506  halving excluded
+hawaii, all heard, 5 minutes               days  13 against  29  rate x 1.18 (0.77 to 1.79)  p 0.464  halving excluded
+marianas, all heard, 5 minutes             days   5 against  36  rate x 1.24 (1.00 to 1.57)  p 0.238  halving excluded
+
+kind site utc jump level50 clicks/s before, after, first minute, log change
+hawaii 2015-05-28T15:56:16 hv60947536 51 52 0.32 0.44 0.70 +0.28
+hawaii 2015-06-28T08:10:10 hv60968241 58 47 1.57 0.70 1.46 -0.77
+hawaii 2015-08-16T13:48:34 hv61008996 33 26 0.50 0.59 0.44 +0.16
+hawaii 2015-11-30T06:15:01 hv61117491 30 30 1.73 0.38 0.03 -1.42
+hawaii 2016-01-18T11:52:10 hv61154946 46 38 0.45 0.81 0.54 +0.54
+hawaii 2016-09-01T10:11:25 hv61395796 51 38 0.86 0.44 1.46 -0.62
+hawaii 2017-08-03T13:54:20 hv61572897 62 48 0.51 1.05 1.02 +0.68
+hawaii 2017-10-06T08:41:44 hv61935091 27 31 1.89 1.32 1.64 -0.35
+hawaii 2017-12-13T17:09:33 hv62005826 44 41 2.41 2.02 2.28 -0.17
+hawaii 2017-12-26T12:50:18 hv62020231 55 52 1.67 1.41 1.68 -0.16
+hawaii 2019-03-31T09:46:29 hv70884891 30 23 1.00 2.67 2.15 +0.95
+hawaii 2019-08-12T14:41:56 hv71084577 59 43 2.10 1.73 2.40 -0.19
+hawaii 2019-08-22T14:33:30 hv71101342 39 35 0.76 0.90 1.32 +0.16
+saipan 2015-09-06T02:50:16 us20003kmv 21 23 3.58 3.34 3.63 -0.07
+saipan 2016-03-15T05:58:33 us20005a0w 24 37 4.95 4.91 4.85 -0.01
+saipan 2018-08-28T22:35:13 us1000gj78 33 66 1.51 2.46 4.13 +0.48
+saipan 2018-09-03T00:58:42 us2000h706 22 19 0.39 0.59 0.35 +0.37
+tinian 2014-08-15T18:06:55 usc000s7ds 26 33 0.47 0.56 0.77 +0.15

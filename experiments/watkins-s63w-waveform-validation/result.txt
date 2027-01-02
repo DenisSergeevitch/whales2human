@@ -1,0 +1,434 @@
+Role=scoring: processing 23 4-channel S63W groups (92 verified FLACs)
+
+=== PER-PAIR LEDGER ===
+  s84016a_12 (20-Mar-1984, 0.73m, tr=1, g=0.390/sh=0.013): src= 11 ref=1==1 asym= 36.0x g50= 4(opp=0,loud=4) D/F/U= 3/ 1/ 0(pl+=0) cat= 5
+  s84016a_34 (20-Mar-1984, 0.73m, tr=1, g=0.256/sh=0.019): src= 13 ref=0==0 asym=117.0x g50= 3(opp=0,loud=1) D/F/U= 1/ 2/ 0(pl+=0) cat= 6
+  s84016b_12 (20-Mar-1984, 0.73m, tr=1, g=0.539/sh=0.090): src= 15 ref=0==0 asym= 47.5x g50= 5(opp=0,loud=0) D/F/U= 2/ 0/ 3(pl+=0) cat= 4
+  s84016b_34 (20-Mar-1984, 0.73m, tr=1, g=0.237/sh=0.064): src= 13 ref=1==1 asym= 93.0x g50= 2(opp=0,loud=2) D/F/U= 1/ 0/ 1(pl+=0) cat= 4
+  s84018a_12 (21-Mar-1984, 1.59m, tr=0, g=0.034/sh=0.004): src=  8 ref=0==0 asym=  0.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 6
+  s84018a_34 (21-Mar-1984, 1.59m, tr=0, g=0.076/sh=0.021): src= 16 ref=0==0 asym=  2.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 5
+  s84018b_12 (21-Mar-1984, 1.93m, tr=0, g=0.036/sh=0.008): src= 11 ref=0==0 asym= 24.0x g50= 2(opp=0,loud=0) D/F/U= 0/ 2/ 0(pl+=0) cat= 5
+  s84018b_34 (21-Mar-1984, 1.93m, tr=0, g=0.061/sh=0.014): src= 13 ref=0==0 asym= 36.0x g50= 1(opp=0,loud=0) D/F/U= 1/ 0/ 0(pl+=0) cat= 5
+  s90043a_12 (15-Oct-1990, 6.78m, tr=1, g=0.283/sh=0.027): src=107 ref=1==1 asym= 13.4x g50=17(opp=0,loud=6) D/F/U= 3/ 4/10(pl+=0) cat=57
+  s90043a_34 (15-Oct-1990, 6.78m, tr=1, g=0.328/sh=0.059): src=234 ref=0==0 asym= 19.1x g50=58(opp=0,loud=19) D/F/U=14/ 2/42(pl+=0) cat=56
+  s90046a_12 (19-Oct-1990, 0.48m, tr=1, g=0.247/sh=0.081): src= 13 ref=1==1 asym= 26.5x g50= 2(opp=0,loud=0) D/F/U= 0/ 0/ 2(pl+=0) cat= 2
+  s90046a_34 (19-Oct-1990, 0.48m, tr=0, g=0.077/sh=0.000): src=  3 ref=0==0 asym= 10.0x g50= 1(opp=0,loud=0) D/F/U= 1/ 0/ 0(pl+=0) cat= 1
+  s90046b_12 (19-Oct-1990, 1.15m, tr=0, g=0.018/sh=0.000): <20 clicks
+  s90046b_34 (19-Oct-1990, 1.15m, tr=0, g=0.034/sh=0.001): src=  2 ref=1==0 asym=  0.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 0
+  s90046c_12 (19-Oct-1990, 1.02m, tr=0, g=0.604/sh=0.320): src= 83 ref=1==1 asym= 12.5x g50=15(opp=0,loud=2) D/F/U= 2/ 0/13(pl+=0) cat=12
+  s90046c_34 (19-Oct-1990, 1.02m, tr=1, g=0.468/sh=0.099): src= 44 ref=0==0 asym= 25.4x g50= 5(opp=0,loud=0) D/F/U= 3/ 0/ 2(pl+=0) cat= 5
+  s90046d_12 (19-Oct-1990, 2.66m, tr=1, g=0.484/sh=0.153): src=174 ref=0==0 asym= 12.1x g50=13(opp=0,loud=7) D/F/U= 2/ 0/11(pl+=0) cat=21
+  s90046d_34 (19-Oct-1990, 2.66m, tr=1, g=0.590/sh=0.090): src=113 ref=1==1 asym=  9.9x g50=12(opp=0,loud=4) D/F/U= 1/ 0/11(pl+=0) cat=12
+  s90046e_12 (19-Oct-1990, 2.47m, tr=1, g=0.689/sh=0.221): src=149 ref=1==1 asym=  9.3x g50=21(opp=0,loud=10) D/F/U= 3/ 0/18(pl+=0) cat=23
+  s90046e_34 (19-Oct-1990, 2.47m, tr=0, g=0.642/sh=0.374): src=275 ref=0==0 asym=  8.4x g50=57(opp=1,loud=19) D/F/U= 9/ 0/48(pl+=0) cat=27
+  s90046f_12 (19-Oct-1990, 2.90m, tr=0, g=0.776/sh=0.550): src=418 ref=0==0 asym=  8.2x g50=99(opp=0,loud=24) D/F/U= 4/ 0/95(pl+=0) cat=18
+  s90046f_34 (19-Oct-1990, 2.90m, tr=0, g=0.743/sh=0.300): src=161 ref=1==1 asym= 10.9x g50=34(opp=0,loud=14) D/F/U= 5/ 0/29(pl+=0) cat=22
+  s90065a_12 (22-Oct-1990, 2.15m, tr=1, g=0.456/sh=0.064): src= 19 ref=1==1 asym= 10.4x g50= 3(opp=2,loud=3) D/F/U= 2/ 1/ 0(pl+=0) cat=18
+  s90065a_34 (22-Oct-1990, 2.15m, tr=1, g=0.583/sh=0.113): src= 98 ref=1==1 asym= 20.4x g50=57(opp=0,loud=5) D/F/U= 4/ 0/53(pl+=0) cat= 7
+  s90065b_12 (22-Oct-1990, 0.68m, tr=1, g=0.237/sh=0.000): src=  8 ref=0==0 asym=  5.0x g50= 1(opp=0,loud=1) D/F/U= 1/ 0/ 0(pl+=0) cat= 3
+  s90065b_34 (22-Oct-1990, 0.68m, tr=1, g=0.183/sh=0.002): src=  7 ref=1==1 asym=  4.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 6
+  s90065c_12 (22-Oct-1990, 2.05m, tr=1, g=0.179/sh=0.000): src= 13 ref=1==1 asym= 24.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 5
+  s90065c_34 (22-Oct-1990, 2.05m, tr=0, g=0.079/sh=0.000): src=  9 ref=0==0 asym= 32.0x g50= 1(opp=0,loud=1) D/F/U= 0/ 1/ 0(pl+=0) cat=10
+  s90065d_12 (22-Oct-1990, 1.07m, tr=0, g=0.056/sh=0.001): src=  5 ref=0==0 asym=  0.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 1
+  s90065d_34 (22-Oct-1990, 1.07m, tr=0, g=0.064/sh=0.000): src=  1 ref=1==0 asym=  0.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 4
+  s90065e_12 (22-Oct-1990, 1.29m, tr=0, g=0.045/sh=0.031): src=  4 ref=0==0 asym= 14.0x g50= 1(opp=0,loud=0) D/F/U= 0/ 0/ 1(pl+=0) cat= 0
+  s90065e_34 (22-Oct-1990, 1.29m, tr=0, g=0.235/sh=0.330): src=101 ref=1==1 asym=  7.6x g50=50(opp=0,loud=19) D/F/U= 0/ 0/50(pl+=0) cat= 0
+  s90065f_12 (22-Oct-1990, 0.23m, tr=1, g=0.284/sh=0.027): src=  9 ref=0==0 asym=  5.5x g50= 1(opp=0,loud=0) D/F/U= 0/ 0/ 1(pl+=0) cat= 0
+  s90065f_34 (22-Oct-1990, 0.23m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s90065g_12 (22-Oct-1990, 0.77m, tr=1, g=0.324/sh=0.002): src= 10 ref=1==1 asym=  6.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 3
+  s90065g_34 (22-Oct-1990, 0.77m, tr=0, g=0.059/sh=0.000): src=  3 ref=0==0 asym=  0.0x g50= 0(opp=0,loud=0) D/F/U= 0/ 0/ 0(pl+=0) cat= 3
+  s95001a_12 (27-Apr-1995, 6.80m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001a_34 (27-Apr-1995, 6.80m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001b_12 (27-Apr-1995, 2.13m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001b_34 (27-Apr-1995, 2.13m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001c_12 (27-Apr-1995, 3.24m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001c_34 (27-Apr-1995, 3.24m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001d_12 (27-Apr-1995, 3.64m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001d_34 (27-Apr-1995, 3.64m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001e_12 (27-Apr-1995, 2.89m, tr=0, g=0.000/sh=0.000): <20 clicks
+  s95001e_34 (27-Apr-1995, 2.89m, tr=0, g=0.000/sh=0.000): <20 clicks
+
+==================== SCORING TRUSTED=YES (PRIMARY) (18 pairs across 4 dates) ====================
+  [Part 1 Pooled] ref_match=18/18 (N_dom>=10: 17/17) | N_dom=8752 vs N_opp=622 (14.1x) vs rot_ctrl=1107.7 (7.9x)
+    g50=204/1050 (19.4%) vs opp=2, trev=1, louder=62 (30.4%)
+    D/F/U (N=204, sym_eval=152): D=40 (19.6% of N; 26.3% of sym_eval), F=10 (4.9%), U=154 (75.5%)
+    Bounded FDP: 4.9% .. 80.4% | Placebo(+lag)=0 (0.0%), Zero(0)=2 (1.0%) | Top-1: D1=8, pl1=0
+    Non-ref mech (n=204): pre(ScenII)=15, post_p1(IPI)=94, ref_only_multipath=95
+    Real distinct-3D 2-whale control: tot=1731, false_D=29 (1.7%), F=85 (4.9%) [all non-g50 pairs: tot=2397, D=50, F=86]
+  [Part 1 By Date]
+    15-Oct-1990 ( 2p, ref=2/2): src= 341 g50= 75(22.0%) asym= 17.3x ctrl= 9.5x D/F/U= 17/ 6/52 (22.7% D, pl+=0)
+    19-Oct-1990 ( 5p, ref=5/5): src= 493 g50= 53(10.8%) asym= 10.8x ctrl= 7.8x D/F/U=  9/ 0/44 (17.0% D, pl+=0)
+    20-Mar-1984 ( 4p, ref=4/4): src=  52 g50= 14(26.9%) asym=170.5x ctrl=12.8x D/F/U=  7/ 3/ 4 (50.0% D, pl+=0)
+    22-Oct-1990 ( 7p, ref=7/7): src= 164 g50= 62(37.8%) asym= 17.2x ctrl= 6.2x D/F/U=  7/ 1/54 (11.3% D, pl+=0)
+  [Date-equal-weighted Part 1 (4 dates with g50>0)] mean D/N=25.2%, mean (D-pl+)/N=25.2 pp, mean F/N=7.8%
+    LODO (D-pl+)/N range: 17.0 pp (dropping 20-Mar-1984) .. 29.9 pp (dropping 22-Oct-1990)
+  [Part 2: Fixed Independent Cross-Pair Catalog]
+    V0_base         : cov= 75/237 ( 31.6%, deq= 37.2%) | excess/100=309.3 (733, deq=303.3) | dual_2src= 17/151 ( 11.3%) | g50_resid=204/1050
+    V1_u_earlier    : cov= 70/237 ( 29.5%, deq= 36.1%) | excess/100=232.9 (552, deq=217.7) | dual_2src= 17/151 ( 11.3%) | g50_resid=  0/ 844
+    V1_u_louder     : cov= 72/237 ( 30.4%, deq= 35.5%) | excess/100=249.8 (592, deq=237.4) | dual_2src= 17/151 ( 11.3%) | g50_resid= 53/ 888
+    V1_u_waveform   : cov= 70/237 ( 29.5%, deq= 36.1%) | excess/100=237.1 (562, deq=222.1) | dual_2src= 17/151 ( 11.3%) | g50_resid=  5/ 855
+    V2_echo_noamp   : cov= 72/237 ( 30.4%, deq= 36.6%) | excess/100=254.4 (603, deq=239.6) | dual_2src= 17/151 ( 11.3%) | g50_resid= 86/ 906
+    V3_uwave_echo   : cov= 70/237 ( 29.5%, deq= 36.1%) | excess/100=228.7 (542, deq=213.8) | dual_2src= 17/151 ( 11.3%) | g50_resid=  5/ 828
+    V4_refract12    : cov= 48/237 ( 20.3%, deq= 22.8%) | excess/100=134.6 (319, deq=127.1) | dual_2src=  6/151 (  4.0%) | g50_resid= 13/ 494
+  [Part 2 By Date: V0_base vs V3_uwave_echo vs V4_refract12]
+    15-Oct-1990 (n_ev=113): V0 cov= 32.7% ex/100=222.1 | V3 cov= 28.3% ex/100=159.3 | V4 cov= 21.2% ex/100=115.0
+    19-Oct-1990 (n_ev= 63): V0 cov=  6.3% ex/100=520.6 | V3 cov=  6.3% ex/100=458.7 | V4 cov=  3.2% ex/100=200.0
+    20-Mar-1984 (n_ev= 19): V0 cov= 52.6% ex/100=189.5 | V3 cov= 52.6% ex/100=115.8 | V4 cov= 26.3% ex/100= 78.9
+    22-Oct-1990 (n_ev= 42): V0 cov= 57.1% ex/100=281.0 | V3 cov= 57.1% ex/100=121.4 | V4 cov= 40.5% ex/100=114.3
+    LODO V3: max cov_drop=1.5 pp (dropping 22-Oct-1990), min ex_red=21.3% (dropping 22-Oct-1990)
+  [4-ch Adversarial S2b_u_collide_4ch] planted=246, W2_flagged_g50=121, W2_D(false_dup)=8/121 (6.6%), W2_F(true_2nd_whale)=107/121 (88.4%), W2_U=6
+  [Part 3: Controlled 1-to-1 Synthetic Suite]
+    -- S0_bg_only --
+      V0_base         : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_earlier    : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_louder     : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_waveform   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V2_echo_noamp   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V3_uwave_echo   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V4_refract12    : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+    -- S1a_p1_louder --
+      V0_base         : recall=2564/3072 ( 83.5%), intact=211/256 ( 82.4%), excess=144 (1238 clk)
+      V1_u_earlier    : recall=1713/3072 ( 55.8%), intact=139/256 ( 54.3%), excess=139 (1206 clk)
+      V1_u_louder     : recall=2564/3072 ( 83.5%), intact=211/256 ( 82.4%), excess= 60 ( 529 clk)
+      V1_u_waveform   : recall=2469/3072 ( 80.4%), intact=203/256 ( 79.3%), excess= 63 ( 543 clk)
+      V2_echo_noamp   : recall=1908/3072 ( 62.1%), intact=155/256 ( 60.5%), excess=133 (1145 clk)
+      V3_uwave_echo   : recall=2445/3072 ( 79.6%), intact=201/256 ( 78.5%), excess= 58 ( 491 clk)
+      V4_refract12    : recall=2640/3072 ( 85.9%), intact=216/256 ( 84.4%), excess= 11 (  90 clk)
+    -- S1b_p0_louder --
+      V0_base         : recall=2561/3072 ( 83.4%), intact=211/256 ( 82.4%), excess= 62 ( 623 clk)
+      V1_u_earlier    : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 33 ( 323 clk)
+      V1_u_louder     : recall=2539/3072 ( 82.6%), intact=209/256 ( 81.6%), excess= 47 ( 467 clk)
+      V1_u_waveform   : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 33 ( 323 clk)
+      V2_echo_noamp   : recall=2561/3072 ( 83.4%), intact=211/256 ( 82.4%), excess= 47 ( 454 clk)
+      V3_uwave_echo   : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 29 ( 272 clk)
+      V4_refract12    : recall=2588/3072 ( 84.2%), intact=216/256 ( 84.4%), excess=  5 (  56 clk)
+    -- S1c_ref_echo --
+      V0_base         : recall=2224/3072 ( 72.4%), intact=185/256 ( 72.3%), excess=122 (1416 clk)
+      V1_u_earlier    : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V1_u_louder     : recall=1333/3072 ( 43.4%), intact=111/256 ( 43.4%), excess=113 (1310 clk)
+      V1_u_waveform   : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V2_echo_noamp   : recall=2224/3072 ( 72.4%), intact=185/256 ( 72.3%), excess= 35 ( 380 clk)
+      V3_uwave_echo   : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V4_refract12    : recall=1721/3072 ( 56.0%), intact=141/256 ( 55.1%), excess= 93 (1046 clk)
+    -- S1d_2ch_echo --
+      V0_base         : recall=1276/3072 ( 41.5%), intact= 98/256 ( 38.3%), excess=183 (2096 clk)
+      V1_u_earlier    : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess=114 (1268 clk)
+      V1_u_louder     : recall=1191/3072 ( 38.8%), intact= 91/256 ( 35.5%), excess=131 (1479 clk)
+      V1_u_waveform   : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess=114 (1268 clk)
+      V2_echo_noamp   : recall=1264/3072 ( 41.1%), intact= 97/256 ( 37.9%), excess=106 (1183 clk)
+      V3_uwave_echo   : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess= 96 (1061 clk)
+      V4_refract12    : recall= 985/3072 ( 32.1%), intact= 74/256 ( 28.9%), excess=136 (1519 clk)
+    -- S2_close_2w --
+      V0_base         : recall=4166/6144 ( 67.8%), intact=333/512 ( 65.0%), excess= 58 ( 332 clk)
+      V1_u_earlier    : recall=4082/6144 ( 66.4%), intact=326/512 ( 63.7%), excess= 44 ( 256 clk)
+      V1_u_louder     : recall=4166/6144 ( 67.8%), intact=333/512 ( 65.0%), excess= 47 ( 266 clk)
+      V1_u_waveform   : recall=4070/6144 ( 66.2%), intact=325/512 ( 63.5%), excess= 45 ( 265 clk)
+      V2_echo_noamp   : recall=4142/6144 ( 67.4%), intact=331/512 ( 64.6%), excess= 54 ( 307 clk)
+      V3_uwave_echo   : recall=4058/6144 ( 66.0%), intact=324/512 ( 63.3%), excess= 45 ( 265 clk)
+      V4_refract12    : recall=1987/6144 ( 32.3%), intact=144/512 ( 28.1%), excess= 11 (  63 clk)
+    -- S2b_u_collide_2w --
+      V0_base         : recall=4419/6144 ( 71.9%), intact=358/512 ( 69.9%), excess=  8 (  45 clk)
+      V1_u_earlier    : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V1_u_louder     : recall=4415/6144 ( 71.9%), intact=358/512 ( 69.9%), excess=  8 (  45 clk)
+      V1_u_waveform   : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V2_echo_noamp   : recall=4413/6144 ( 71.8%), intact=358/512 ( 69.9%), excess=  7 (  42 clk)
+      V3_uwave_echo   : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V4_refract12    : recall=3672/6144 ( 59.8%), intact=235/512 ( 45.9%), excess=  3 (  13 clk)
+    -- S3_mixed_2w --
+      V0_base         : recall=4676/6144 ( 76.1%), intact=371/512 ( 72.5%), excess=279 (2261 clk)
+      V1_u_earlier    : recall=3598/6144 ( 58.6%), intact=284/512 ( 55.5%), excess=220 (1778 clk)
+      V1_u_louder     : recall=4637/6144 ( 75.5%), intact=369/512 ( 72.1%), excess=144 (1133 clk)
+      V1_u_waveform   : recall=4429/6144 ( 72.1%), intact=350/512 ( 68.4%), excess=144 (1081 clk)
+      V2_echo_noamp   : recall=4005/6144 ( 65.2%), intact=316/512 ( 61.7%), excess=244 (1961 clk)
+      V3_uwave_echo   : recall=4417/6144 ( 71.9%), intact=350/512 ( 68.4%), excess=135 (1000 clk)
+      V4_refract12    : recall=3686/6144 ( 60.0%), intact=280/512 ( 54.7%), excess= 99 ( 725 clk)
+
+  [PRE-REGISTERED VERDICT CHECK]
+    Claim 1 (T-2952 4-ch validation): FAIL (ref=True, asym=True, netD=False, pl<=5%=True, S2b<=5%=False, dates=True)
+    Claim 2 (Confirmatory V3_uwave_echo): FAIL (cat_cov_drop=1.1/2.1pp, cat_ex_red=29.5/26.1%, S0=True, S1a=False, S1c=True, S1d=True, S2=True, S2b=True, S3=False)
+    Negative control V4_refract12: S2_close_2w recall drop = -35.5 pp (expected destructive >= 15 pp)
+
+==================== SCORING ALL PAIRS (INCL. UNTRUSTED) (46 pairs across 6 dates) ====================
+  [Part 1 Pooled] ref_match=32/34 (N_dom>=10: 27/27) | N_dom=19278 vs N_opp=1785 (10.8x) vs rot_ctrl=2574.7 (7.5x)
+    g50=465/2163 (21.5%) vs opp=3, trev=3, louder=141 (30.3%)
+    D/F/U (N=465, sym_eval=297): D=62 (13.3% of N; 20.9% of sym_eval), F=13 (2.8%), U=390 (83.9%)
+    Bounded FDP: 2.8% .. 86.7% | Placebo(+lag)=0 (0.0%), Zero(0)=2 (0.4%) | Top-1: D1=15, pl1=0
+    Non-ref mech (n=465): pre(ScenII)=45, post_p1(IPI)=178, ref_only_multipath=242
+    Real distinct-3D 2-whale control: tot=5104, false_D=69 (1.4%), F=90 (1.8%) [all non-g50 pairs: tot=7629, D=121, F=91]
+  [Part 1 By Date]
+    15-Oct-1990 ( 2p, ref=2/2): src= 341 g50= 75(22.0%) asym= 17.3x ctrl= 9.5x D/F/U= 17/ 6/52 (22.7% D, pl+=0)
+    19-Oct-1990 (11p, ref=10/11): src=1435 g50=259(18.0%) asym=  9.5x ctrl= 7.4x D/F/U= 30/ 0/229 (11.6% D, pl+=0)
+    20-Mar-1984 ( 4p, ref=4/4): src=  52 g50= 14(26.9%) asym=170.5x ctrl=12.8x D/F/U=  7/ 3/ 4 (50.0% D, pl+=0)
+    21-Mar-1984 ( 4p, ref=4/4): src=  48 g50=  3( 6.2%) asym= 62.0x ctrl= 9.3x D/F/U=  1/ 2/ 0 (33.3% D, pl+=0)
+    22-Oct-1990 (13p, ref=12/13): src= 287 g50=114(39.7%) asym= 13.1x ctrl= 6.1x D/F/U=  7/ 2/105 ( 6.1% D, pl+=0)
+  [Date-equal-weighted Part 1 (5 dates with g50>0)] mean D/N=24.7%, mean (D-pl+)/N=24.7 pp, mean F/N=19.6%
+    LODO (D-pl+)/N range: 18.4 pp (dropping 20-Mar-1984) .. 29.4 pp (dropping 22-Oct-1990)
+  [Part 2: Fixed Independent Cross-Pair Catalog]
+    V0_base         : cov=108/356 ( 30.3%, deq= 43.0%) | excess/100=450.8 (1605, deq=304.3) | dual_2src= 20/286 (  7.0%) | g50_resid=465/2164
+    V1_u_earlier    : cov=102/356 ( 28.7%, deq= 42.0%) | excess/100=345.5 (1230, deq=221.4) | dual_2src= 20/286 (  7.0%) | g50_resid=  0/1697
+    V1_u_louder     : cov=105/356 ( 29.5%, deq= 41.6%) | excess/100=362.4 (1290, deq=238.1) | dual_2src= 20/286 (  7.0%) | g50_resid=119/1783
+    V1_u_waveform   : cov=102/356 ( 28.7%, deq= 42.0%) | excess/100=348.3 (1240, deq=224.2) | dual_2src= 20/286 (  7.0%) | g50_resid=  5/1708
+    V2_echo_noamp   : cov=105/356 ( 29.5%, deq= 42.4%) | excess/100=398.9 (1420, deq=255.4) | dual_2src= 20/286 (  7.0%) | g50_resid=274/1937
+    V3_uwave_echo   : cov=102/356 ( 28.7%, deq= 42.0%) | excess/100=338.2 (1204, deq=217.2) | dual_2src= 20/286 (  7.0%) | g50_resid=  5/1666
+    V4_refract12    : cov= 72/356 ( 20.2%, deq= 27.5%) | excess/100=177.0 (630, deq=127.3) | dual_2src=  7/286 (  2.4%) | g50_resid= 27/ 907
+  [Part 2 By Date: V0_base vs V3_uwave_echo vs V4_refract12]
+    15-Oct-1990 (n_ev=113): V0 cov= 32.7% ex/100=222.1 | V3 cov= 28.3% ex/100=159.3 | V4 cov= 21.2% ex/100=115.0
+    19-Oct-1990 (n_ev=143): V0 cov= 11.2% ex/100=823.8 | V3 cov= 10.5% ex/100=652.4 | V4 cov=  7.0% ex/100=293.7
+    20-Mar-1984 (n_ev= 19): V0 cov= 52.6% ex/100=189.5 | V3 cov= 52.6% ex/100=115.8 | V4 cov= 26.3% ex/100= 78.9
+    21-Mar-1984 (n_ev= 21): V0 cov= 66.7% ex/100= 81.0 | V3 cov= 66.7% ex/100= 66.7 | V4 cov= 42.9% ex/100= 61.9
+    22-Oct-1990 (n_ev= 60): V0 cov= 51.7% ex/100=205.0 | V3 cov= 51.7% ex/100= 91.7 | V4 cov= 40.0% ex/100= 86.7
+    LODO V3: max cov_drop=1.3 pp (dropping 21-Mar-1984), min ex_red=24.5% (dropping 22-Oct-1990)
+  [4-ch Adversarial S2b_u_collide_4ch] planted=246, W2_flagged_g50=121, W2_D(false_dup)=8/121 (6.6%), W2_F(true_2nd_whale)=107/121 (88.4%), W2_U=6
+  [Part 3: Controlled 1-to-1 Synthetic Suite]
+    -- S0_bg_only --
+      V0_base         : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_earlier    : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_louder     : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_waveform   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V2_echo_noamp   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V3_uwave_echo   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V4_refract12    : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+    -- S1a_p1_louder --
+      V0_base         : recall=2564/3072 ( 83.5%), intact=211/256 ( 82.4%), excess=144 (1238 clk)
+      V1_u_earlier    : recall=1713/3072 ( 55.8%), intact=139/256 ( 54.3%), excess=139 (1206 clk)
+      V1_u_louder     : recall=2564/3072 ( 83.5%), intact=211/256 ( 82.4%), excess= 60 ( 529 clk)
+      V1_u_waveform   : recall=2469/3072 ( 80.4%), intact=203/256 ( 79.3%), excess= 63 ( 543 clk)
+      V2_echo_noamp   : recall=1908/3072 ( 62.1%), intact=155/256 ( 60.5%), excess=133 (1145 clk)
+      V3_uwave_echo   : recall=2445/3072 ( 79.6%), intact=201/256 ( 78.5%), excess= 58 ( 491 clk)
+      V4_refract12    : recall=2640/3072 ( 85.9%), intact=216/256 ( 84.4%), excess= 11 (  90 clk)
+    -- S1b_p0_louder --
+      V0_base         : recall=2561/3072 ( 83.4%), intact=211/256 ( 82.4%), excess= 62 ( 623 clk)
+      V1_u_earlier    : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 33 ( 323 clk)
+      V1_u_louder     : recall=2539/3072 ( 82.6%), intact=209/256 ( 81.6%), excess= 47 ( 467 clk)
+      V1_u_waveform   : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 33 ( 323 clk)
+      V2_echo_noamp   : recall=2561/3072 ( 83.4%), intact=211/256 ( 82.4%), excess= 47 ( 454 clk)
+      V3_uwave_echo   : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 29 ( 272 clk)
+      V4_refract12    : recall=2588/3072 ( 84.2%), intact=216/256 ( 84.4%), excess=  5 (  56 clk)
+    -- S1c_ref_echo --
+      V0_base         : recall=2224/3072 ( 72.4%), intact=185/256 ( 72.3%), excess=122 (1416 clk)
+      V1_u_earlier    : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V1_u_louder     : recall=1333/3072 ( 43.4%), intact=111/256 ( 43.4%), excess=113 (1310 clk)
+      V1_u_waveform   : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V2_echo_noamp   : recall=2224/3072 ( 72.4%), intact=185/256 ( 72.3%), excess= 35 ( 380 clk)
+      V3_uwave_echo   : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V4_refract12    : recall=1721/3072 ( 56.0%), intact=141/256 ( 55.1%), excess= 93 (1046 clk)
+    -- S1d_2ch_echo --
+      V0_base         : recall=1276/3072 ( 41.5%), intact= 98/256 ( 38.3%), excess=183 (2096 clk)
+      V1_u_earlier    : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess=114 (1268 clk)
+      V1_u_louder     : recall=1191/3072 ( 38.8%), intact= 91/256 ( 35.5%), excess=131 (1479 clk)
+      V1_u_waveform   : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess=114 (1268 clk)
+      V2_echo_noamp   : recall=1264/3072 ( 41.1%), intact= 97/256 ( 37.9%), excess=106 (1183 clk)
+      V3_uwave_echo   : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess= 96 (1061 clk)
+      V4_refract12    : recall= 985/3072 ( 32.1%), intact= 74/256 ( 28.9%), excess=136 (1519 clk)
+    -- S2_close_2w --
+      V0_base         : recall=4166/6144 ( 67.8%), intact=333/512 ( 65.0%), excess= 58 ( 332 clk)
+      V1_u_earlier    : recall=4082/6144 ( 66.4%), intact=326/512 ( 63.7%), excess= 44 ( 256 clk)
+      V1_u_louder     : recall=4166/6144 ( 67.8%), intact=333/512 ( 65.0%), excess= 47 ( 266 clk)
+      V1_u_waveform   : recall=4070/6144 ( 66.2%), intact=325/512 ( 63.5%), excess= 45 ( 265 clk)
+      V2_echo_noamp   : recall=4142/6144 ( 67.4%), intact=331/512 ( 64.6%), excess= 54 ( 307 clk)
+      V3_uwave_echo   : recall=4058/6144 ( 66.0%), intact=324/512 ( 63.3%), excess= 45 ( 265 clk)
+      V4_refract12    : recall=1987/6144 ( 32.3%), intact=144/512 ( 28.1%), excess= 11 (  63 clk)
+    -- S2b_u_collide_2w --
+      V0_base         : recall=4419/6144 ( 71.9%), intact=358/512 ( 69.9%), excess=  8 (  45 clk)
+      V1_u_earlier    : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V1_u_louder     : recall=4415/6144 ( 71.9%), intact=358/512 ( 69.9%), excess=  8 (  45 clk)
+      V1_u_waveform   : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V2_echo_noamp   : recall=4413/6144 ( 71.8%), intact=358/512 ( 69.9%), excess=  7 (  42 clk)
+      V3_uwave_echo   : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V4_refract12    : recall=3672/6144 ( 59.8%), intact=235/512 ( 45.9%), excess=  3 (  13 clk)
+    -- S3_mixed_2w --
+      V0_base         : recall=4676/6144 ( 76.1%), intact=371/512 ( 72.5%), excess=279 (2261 clk)
+      V1_u_earlier    : recall=3598/6144 ( 58.6%), intact=284/512 ( 55.5%), excess=220 (1778 clk)
+      V1_u_louder     : recall=4637/6144 ( 75.5%), intact=369/512 ( 72.1%), excess=144 (1133 clk)
+      V1_u_waveform   : recall=4429/6144 ( 72.1%), intact=350/512 ( 68.4%), excess=144 (1081 clk)
+      V2_echo_noamp   : recall=4005/6144 ( 65.2%), intact=316/512 ( 61.7%), excess=244 (1961 clk)
+      V3_uwave_echo   : recall=4417/6144 ( 71.9%), intact=350/512 ( 68.4%), excess=135 (1000 clk)
+      V4_refract12    : recall=3686/6144 ( 60.0%), intact=280/512 ( 54.7%), excess= 99 ( 725 clk)
+
+==================== SCORING SENSITIVITY: 4 NEW DATES DISJOINT FROM #2762 (14 pairs across 3 dates) ====================
+  [Part 1 Pooled] ref_match=14/14 (N_dom>=10: 13/13) | N_dom=8411 vs N_opp=620 (13.6x) vs rot_ctrl=1081.0 (7.8x)
+    g50=190/998 (19.0%) vs opp=2, trev=1, louder=55 (28.9%)
+    D/F/U (N=190, sym_eval=142): D=33 (17.4% of N; 23.2% of sym_eval), F=7 (3.7%), U=150 (78.9%)
+    Bounded FDP: 3.7% .. 82.6% | Placebo(+lag)=0 (0.0%), Zero(0)=2 (1.1%) | Top-1: D1=3, pl1=0
+    Non-ref mech (n=190): pre(ScenII)=15, post_p1(IPI)=85, ref_only_multipath=90
+    Real distinct-3D 2-whale control: tot=1710, false_D=28 (1.6%), F=71 (4.2%) [all non-g50 pairs: tot=2371, D=47, F=72]
+  [Part 1 By Date]
+    15-Oct-1990 ( 2p, ref=2/2): src= 341 g50= 75(22.0%) asym= 17.3x ctrl= 9.5x D/F/U= 17/ 6/52 (22.7% D, pl+=0)
+    19-Oct-1990 ( 5p, ref=5/5): src= 493 g50= 53(10.8%) asym= 10.8x ctrl= 7.8x D/F/U=  9/ 0/44 (17.0% D, pl+=0)
+    22-Oct-1990 ( 7p, ref=7/7): src= 164 g50= 62(37.8%) asym= 17.2x ctrl= 6.2x D/F/U=  7/ 1/54 (11.3% D, pl+=0)
+  [Date-equal-weighted Part 1 (3 dates with g50>0)] mean D/N=17.0%, mean (D-pl+)/N=17.0 pp, mean F/N=3.2%
+    LODO (D-pl+)/N range: 14.1 pp (dropping 15-Oct-1990) .. 19.8 pp (dropping 22-Oct-1990)
+  [Part 2: Fixed Independent Cross-Pair Catalog]
+    V0_base         : cov= 65/218 ( 29.8%, deq= 32.1%) | excess/100=319.7 (697, deq=341.2) | dual_2src= 14/136 ( 10.3%) | g50_resid=190/ 998
+    V1_u_earlier    : cov= 60/218 ( 27.5%, deq= 30.6%) | excess/100=243.6 (531, deq=253.5) | dual_2src= 14/136 ( 10.3%) | g50_resid=  0/ 807
+    V1_u_louder     : cov= 63/218 ( 28.9%, deq= 31.5%) | excess/100=259.2 (565, deq=269.2) | dual_2src= 14/136 ( 10.3%) | g50_resid= 50/ 846
+    V1_u_waveform   : cov= 60/218 ( 27.5%, deq= 30.6%) | excess/100=247.7 (540, deq=257.6) | dual_2src= 14/136 ( 10.3%) | g50_resid=  5/ 817
+    V2_echo_noamp   : cov= 62/218 ( 28.4%, deq= 31.2%) | excess/100=264.7 (577, deq=273.9) | dual_2src= 14/136 ( 10.3%) | g50_resid= 82/ 864
+    V3_uwave_echo   : cov= 60/218 ( 27.5%, deq= 30.6%) | excess/100=238.5 (520, deq=246.5) | dual_2src= 14/136 ( 10.3%) | g50_resid=  5/ 790
+    V4_refract12    : cov= 43/218 ( 19.7%, deq= 21.6%) | excess/100=139.4 (304, deq=143.1) | dual_2src=  6/136 (  4.4%) | g50_resid= 12/ 471
+  [Part 2 By Date: V0_base vs V3_uwave_echo vs V4_refract12]
+    15-Oct-1990 (n_ev=113): V0 cov= 32.7% ex/100=222.1 | V3 cov= 28.3% ex/100=159.3 | V4 cov= 21.2% ex/100=115.0
+    19-Oct-1990 (n_ev= 63): V0 cov=  6.3% ex/100=520.6 | V3 cov=  6.3% ex/100=458.7 | V4 cov=  3.2% ex/100=200.0
+    22-Oct-1990 (n_ev= 42): V0 cov= 57.1% ex/100=281.0 | V3 cov= 57.1% ex/100=121.4 | V4 cov= 40.5% ex/100=114.3
+    LODO V3: max cov_drop=2.2 pp (dropping 22-Oct-1990), min ex_red=16.8% (dropping 22-Oct-1990)
+  [4-ch Adversarial S2b_u_collide_4ch] planted=228, W2_flagged_g50=113, W2_D(false_dup)=7/113 (6.2%), W2_F(true_2nd_whale)=100/113 (88.5%), W2_U=6
+  [Part 3: Controlled 1-to-1 Synthetic Suite]
+    -- S0_bg_only --
+      V0_base         : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+      V1_u_earlier    : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+      V1_u_louder     : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+      V1_u_waveform   : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+      V2_echo_noamp   : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+      V3_uwave_echo   : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+      V4_refract12    : recall=   0/2856 (  0.0%), intact=  0/238 (  0.0%), excess=  0 (   0 clk)
+    -- S1a_p1_louder --
+      V0_base         : recall=2362/2856 ( 82.7%), intact=194/238 ( 81.5%), excess=137 (1174 clk)
+      V1_u_earlier    : recall=1581/2856 ( 55.4%), intact=128/238 ( 53.8%), excess=132 (1142 clk)
+      V1_u_louder     : recall=2362/2856 ( 82.7%), intact=194/238 ( 81.5%), excess= 60 ( 529 clk)
+      V1_u_waveform   : recall=2267/2856 ( 79.4%), intact=186/238 ( 78.2%), excess= 63 ( 543 clk)
+      V2_echo_noamp   : recall=1766/2856 ( 61.8%), intact=143/238 ( 60.1%), excess=126 (1081 clk)
+      V3_uwave_echo   : recall=2243/2856 ( 78.5%), intact=184/238 ( 77.3%), excess= 58 ( 491 clk)
+      V4_refract12    : recall=2426/2856 ( 84.9%), intact=198/238 ( 83.2%), excess= 11 (  90 clk)
+    -- S1b_p0_louder --
+      V0_base         : recall=2373/2856 ( 83.1%), intact=196/238 ( 82.4%), excess= 59 ( 602 clk)
+      V1_u_earlier    : recall=2328/2856 ( 81.5%), intact=192/238 ( 80.7%), excess= 32 ( 317 clk)
+      V1_u_louder     : recall=2351/2856 ( 82.3%), intact=194/238 ( 81.5%), excess= 46 ( 461 clk)
+      V1_u_waveform   : recall=2328/2856 ( 81.5%), intact=192/238 ( 80.7%), excess= 32 ( 317 clk)
+      V2_echo_noamp   : recall=2373/2856 ( 83.1%), intact=196/238 ( 82.4%), excess= 45 ( 445 clk)
+      V3_uwave_echo   : recall=2328/2856 ( 81.5%), intact=192/238 ( 80.7%), excess= 28 ( 266 clk)
+      V4_refract12    : recall=2399/2856 ( 84.0%), intact=200/238 ( 84.0%), excess=  4 (  44 clk)
+    -- S1c_ref_echo --
+      V0_base         : recall=2058/2856 ( 72.1%), intact=171/238 ( 71.8%), excess=113 (1317 clk)
+      V1_u_earlier    : recall=2010/2856 ( 70.4%), intact=167/238 ( 70.2%), excess= 20 ( 191 clk)
+      V1_u_louder     : recall=1261/2856 ( 44.2%), intact=105/238 ( 44.1%), excess=104 (1211 clk)
+      V1_u_waveform   : recall=2010/2856 ( 70.4%), intact=167/238 ( 70.2%), excess= 20 ( 191 clk)
+      V2_echo_noamp   : recall=2058/2856 ( 72.1%), intact=171/238 ( 71.8%), excess= 34 ( 375 clk)
+      V3_uwave_echo   : recall=2010/2856 ( 70.4%), intact=167/238 ( 70.2%), excess= 20 ( 191 clk)
+      V4_refract12    : recall=1621/2856 ( 56.8%), intact=133/238 ( 55.9%), excess= 84 ( 949 clk)
+    -- S1d_2ch_echo --
+      V0_base         : recall=1192/2856 ( 41.7%), intact= 91/238 ( 38.2%), excess=171 (1967 clk)
+      V1_u_earlier    : recall=1168/2856 ( 40.9%), intact= 89/238 ( 37.4%), excess=107 (1192 clk)
+      V1_u_louder     : recall=1107/2856 ( 38.8%), intact= 84/238 ( 35.3%), excess=124 (1404 clk)
+      V1_u_waveform   : recall=1168/2856 ( 40.9%), intact= 89/238 ( 37.4%), excess=107 (1192 clk)
+      V2_echo_noamp   : recall=1180/2856 ( 41.3%), intact= 90/238 ( 37.8%), excess=101 (1129 clk)
+      V3_uwave_echo   : recall=1168/2856 ( 40.9%), intact= 89/238 ( 37.4%), excess= 91 (1007 clk)
+      V4_refract12    : recall= 934/2856 ( 32.7%), intact= 70/238 ( 29.4%), excess=126 (1410 clk)
+    -- S2_close_2w --
+      V0_base         : recall=3794/5712 ( 66.4%), intact=303/476 ( 63.7%), excess= 58 ( 332 clk)
+      V1_u_earlier    : recall=3710/5712 ( 65.0%), intact=296/476 ( 62.2%), excess= 44 ( 256 clk)
+      V1_u_louder     : recall=3794/5712 ( 66.4%), intact=303/476 ( 63.7%), excess= 47 ( 266 clk)
+      V1_u_waveform   : recall=3698/5712 ( 64.7%), intact=295/476 ( 62.0%), excess= 45 ( 265 clk)
+      V2_echo_noamp   : recall=3770/5712 ( 66.0%), intact=301/476 ( 63.2%), excess= 54 ( 307 clk)
+      V3_uwave_echo   : recall=3686/5712 ( 64.5%), intact=294/476 ( 61.8%), excess= 45 ( 265 clk)
+      V4_refract12    : recall=1776/5712 ( 31.1%), intact=127/476 ( 26.7%), excess= 11 (  63 clk)
+    -- S2b_u_collide_2w --
+      V0_base         : recall=4018/5712 ( 70.3%), intact=324/476 ( 68.1%), excess=  7 (  42 clk)
+      V1_u_earlier    : recall=3973/5712 ( 69.6%), intact=320/476 ( 67.2%), excess=  4 (  22 clk)
+      V1_u_louder     : recall=4014/5712 ( 70.3%), intact=324/476 ( 68.1%), excess=  7 (  42 clk)
+      V1_u_waveform   : recall=3973/5712 ( 69.6%), intact=320/476 ( 67.2%), excess=  4 (  22 clk)
+      V2_echo_noamp   : recall=4018/5712 ( 70.3%), intact=324/476 ( 68.1%), excess=  7 (  42 clk)
+      V3_uwave_echo   : recall=3973/5712 ( 69.6%), intact=320/476 ( 67.2%), excess=  4 (  22 clk)
+      V4_refract12    : recall=3330/5712 ( 58.3%), intact=213/476 ( 44.7%), excess=  3 (  13 clk)
+    -- S3_mixed_2w --
+      V0_base         : recall=4307/5712 ( 75.4%), intact=341/476 ( 71.6%), excess=263 (2125 clk)
+      V1_u_earlier    : recall=3320/5712 ( 58.1%), intact=261/476 ( 54.8%), excess=209 (1687 clk)
+      V1_u_louder     : recall=4268/5712 ( 74.7%), intact=339/476 ( 71.2%), excess=143 (1128 clk)
+      V1_u_waveform   : recall=4072/5712 ( 71.3%), intact=321/476 ( 67.4%), excess=141 (1063 clk)
+      V2_echo_noamp   : recall=3694/5712 ( 64.7%), intact=291/476 ( 61.1%), excess=231 (1840 clk)
+      V3_uwave_echo   : recall=4060/5712 ( 71.1%), intact=321/476 ( 67.4%), excess=132 ( 982 clk)
+      V4_refract12    : recall=3409/5712 ( 59.7%), intact=259/476 ( 54.4%), excess= 89 ( 659 clk)
+
+==================== SCORING SENSITIVITY: EXCLUDING 27-Apr-1995 (95001) (18 pairs across 4 dates) ====================
+  [Part 1 Pooled] ref_match=18/18 (N_dom>=10: 17/17) | N_dom=8752 vs N_opp=622 (14.1x) vs rot_ctrl=1107.7 (7.9x)
+    g50=204/1050 (19.4%) vs opp=2, trev=1, louder=62 (30.4%)
+    D/F/U (N=204, sym_eval=152): D=40 (19.6% of N; 26.3% of sym_eval), F=10 (4.9%), U=154 (75.5%)
+    Bounded FDP: 4.9% .. 80.4% | Placebo(+lag)=0 (0.0%), Zero(0)=2 (1.0%) | Top-1: D1=8, pl1=0
+    Non-ref mech (n=204): pre(ScenII)=15, post_p1(IPI)=94, ref_only_multipath=95
+    Real distinct-3D 2-whale control: tot=1731, false_D=29 (1.7%), F=85 (4.9%) [all non-g50 pairs: tot=2397, D=50, F=86]
+  [Part 1 By Date]
+    15-Oct-1990 ( 2p, ref=2/2): src= 341 g50= 75(22.0%) asym= 17.3x ctrl= 9.5x D/F/U= 17/ 6/52 (22.7% D, pl+=0)
+    19-Oct-1990 ( 5p, ref=5/5): src= 493 g50= 53(10.8%) asym= 10.8x ctrl= 7.8x D/F/U=  9/ 0/44 (17.0% D, pl+=0)
+    20-Mar-1984 ( 4p, ref=4/4): src=  52 g50= 14(26.9%) asym=170.5x ctrl=12.8x D/F/U=  7/ 3/ 4 (50.0% D, pl+=0)
+    22-Oct-1990 ( 7p, ref=7/7): src= 164 g50= 62(37.8%) asym= 17.2x ctrl= 6.2x D/F/U=  7/ 1/54 (11.3% D, pl+=0)
+  [Date-equal-weighted Part 1 (4 dates with g50>0)] mean D/N=25.2%, mean (D-pl+)/N=25.2 pp, mean F/N=7.8%
+    LODO (D-pl+)/N range: 17.0 pp (dropping 20-Mar-1984) .. 29.9 pp (dropping 22-Oct-1990)
+  [Part 2: Fixed Independent Cross-Pair Catalog]
+    V0_base         : cov= 75/237 ( 31.6%, deq= 37.2%) | excess/100=309.3 (733, deq=303.3) | dual_2src= 17/151 ( 11.3%) | g50_resid=204/1050
+    V1_u_earlier    : cov= 70/237 ( 29.5%, deq= 36.1%) | excess/100=232.9 (552, deq=217.7) | dual_2src= 17/151 ( 11.3%) | g50_resid=  0/ 844
+    V1_u_louder     : cov= 72/237 ( 30.4%, deq= 35.5%) | excess/100=249.8 (592, deq=237.4) | dual_2src= 17/151 ( 11.3%) | g50_resid= 53/ 888
+    V1_u_waveform   : cov= 70/237 ( 29.5%, deq= 36.1%) | excess/100=237.1 (562, deq=222.1) | dual_2src= 17/151 ( 11.3%) | g50_resid=  5/ 855
+    V2_echo_noamp   : cov= 72/237 ( 30.4%, deq= 36.6%) | excess/100=254.4 (603, deq=239.6) | dual_2src= 17/151 ( 11.3%) | g50_resid= 86/ 906
+    V3_uwave_echo   : cov= 70/237 ( 29.5%, deq= 36.1%) | excess/100=228.7 (542, deq=213.8) | dual_2src= 17/151 ( 11.3%) | g50_resid=  5/ 828
+    V4_refract12    : cov= 48/237 ( 20.3%, deq= 22.8%) | excess/100=134.6 (319, deq=127.1) | dual_2src=  6/151 (  4.0%) | g50_resid= 13/ 494
+  [Part 2 By Date: V0_base vs V3_uwave_echo vs V4_refract12]
+    15-Oct-1990 (n_ev=113): V0 cov= 32.7% ex/100=222.1 | V3 cov= 28.3% ex/100=159.3 | V4 cov= 21.2% ex/100=115.0
+    19-Oct-1990 (n_ev= 63): V0 cov=  6.3% ex/100=520.6 | V3 cov=  6.3% ex/100=458.7 | V4 cov=  3.2% ex/100=200.0
+    20-Mar-1984 (n_ev= 19): V0 cov= 52.6% ex/100=189.5 | V3 cov= 52.6% ex/100=115.8 | V4 cov= 26.3% ex/100= 78.9
+    22-Oct-1990 (n_ev= 42): V0 cov= 57.1% ex/100=281.0 | V3 cov= 57.1% ex/100=121.4 | V4 cov= 40.5% ex/100=114.3
+    LODO V3: max cov_drop=1.5 pp (dropping 22-Oct-1990), min ex_red=21.3% (dropping 22-Oct-1990)
+  [4-ch Adversarial S2b_u_collide_4ch] planted=246, W2_flagged_g50=121, W2_D(false_dup)=8/121 (6.6%), W2_F(true_2nd_whale)=107/121 (88.4%), W2_U=6
+  [Part 3: Controlled 1-to-1 Synthetic Suite]
+    -- S0_bg_only --
+      V0_base         : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_earlier    : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_louder     : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V1_u_waveform   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V2_echo_noamp   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V3_uwave_echo   : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+      V4_refract12    : recall=   0/3072 (  0.0%), intact=  0/256 (  0.0%), excess=  0 (   0 clk)
+    -- S1a_p1_louder --
+      V0_base         : recall=2564/3072 ( 83.5%), intact=211/256 ( 82.4%), excess=144 (1238 clk)
+      V1_u_earlier    : recall=1713/3072 ( 55.8%), intact=139/256 ( 54.3%), excess=139 (1206 clk)
+      V1_u_louder     : recall=2564/3072 ( 83.5%), intact=211/256 ( 82.4%), excess= 60 ( 529 clk)
+      V1_u_waveform   : recall=2469/3072 ( 80.4%), intact=203/256 ( 79.3%), excess= 63 ( 543 clk)
+      V2_echo_noamp   : recall=1908/3072 ( 62.1%), intact=155/256 ( 60.5%), excess=133 (1145 clk)
+      V3_uwave_echo   : recall=2445/3072 ( 79.6%), intact=201/256 ( 78.5%), excess= 58 ( 491 clk)
+      V4_refract12    : recall=2640/3072 ( 85.9%), intact=216/256 ( 84.4%), excess= 11 (  90 clk)
+    -- S1b_p0_louder --
+      V0_base         : recall=2561/3072 ( 83.4%), intact=211/256 ( 82.4%), excess= 62 ( 623 clk)
+      V1_u_earlier    : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 33 ( 323 clk)
+      V1_u_louder     : recall=2539/3072 ( 82.6%), intact=209/256 ( 81.6%), excess= 47 ( 467 clk)
+      V1_u_waveform   : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 33 ( 323 clk)
+      V2_echo_noamp   : recall=2561/3072 ( 83.4%), intact=211/256 ( 82.4%), excess= 47 ( 454 clk)
+      V3_uwave_echo   : recall=2516/3072 ( 81.9%), intact=207/256 ( 80.9%), excess= 29 ( 272 clk)
+      V4_refract12    : recall=2588/3072 ( 84.2%), intact=216/256 ( 84.4%), excess=  5 (  56 clk)
+    -- S1c_ref_echo --
+      V0_base         : recall=2224/3072 ( 72.4%), intact=185/256 ( 72.3%), excess=122 (1416 clk)
+      V1_u_earlier    : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V1_u_louder     : recall=1333/3072 ( 43.4%), intact=111/256 ( 43.4%), excess=113 (1310 clk)
+      V1_u_waveform   : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V2_echo_noamp   : recall=2224/3072 ( 72.4%), intact=185/256 ( 72.3%), excess= 35 ( 380 clk)
+      V3_uwave_echo   : recall=2176/3072 ( 70.8%), intact=181/256 ( 70.7%), excess= 21 ( 196 clk)
+      V4_refract12    : recall=1721/3072 ( 56.0%), intact=141/256 ( 55.1%), excess= 93 (1046 clk)
+    -- S1d_2ch_echo --
+      V0_base         : recall=1276/3072 ( 41.5%), intact= 98/256 ( 38.3%), excess=183 (2096 clk)
+      V1_u_earlier    : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess=114 (1268 clk)
+      V1_u_louder     : recall=1191/3072 ( 38.8%), intact= 91/256 ( 35.5%), excess=131 (1479 clk)
+      V1_u_waveform   : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess=114 (1268 clk)
+      V2_echo_noamp   : recall=1264/3072 ( 41.1%), intact= 97/256 ( 37.9%), excess=106 (1183 clk)
+      V3_uwave_echo   : recall=1252/3072 ( 40.8%), intact= 96/256 ( 37.5%), excess= 96 (1061 clk)
+      V4_refract12    : recall= 985/3072 ( 32.1%), intact= 74/256 ( 28.9%), excess=136 (1519 clk)
+    -- S2_close_2w --
+      V0_base         : recall=4166/6144 ( 67.8%), intact=333/512 ( 65.0%), excess= 58 ( 332 clk)
+      V1_u_earlier    : recall=4082/6144 ( 66.4%), intact=326/512 ( 63.7%), excess= 44 ( 256 clk)
+      V1_u_louder     : recall=4166/6144 ( 67.8%), intact=333/512 ( 65.0%), excess= 47 ( 266 clk)
+      V1_u_waveform   : recall=4070/6144 ( 66.2%), intact=325/512 ( 63.5%), excess= 45 ( 265 clk)
+      V2_echo_noamp   : recall=4142/6144 ( 67.4%), intact=331/512 ( 64.6%), excess= 54 ( 307 clk)
+      V3_uwave_echo   : recall=4058/6144 ( 66.0%), intact=324/512 ( 63.3%), excess= 45 ( 265 clk)
+      V4_refract12    : recall=1987/6144 ( 32.3%), intact=144/512 ( 28.1%), excess= 11 (  63 clk)
+    -- S2b_u_collide_2w --
+      V0_base         : recall=4419/6144 ( 71.9%), intact=358/512 ( 69.9%), excess=  8 (  45 clk)
+      V1_u_earlier    : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V1_u_louder     : recall=4415/6144 ( 71.9%), intact=358/512 ( 69.9%), excess=  8 (  45 clk)
+      V1_u_waveform   : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V2_echo_noamp   : recall=4413/6144 ( 71.8%), intact=358/512 ( 69.9%), excess=  7 (  42 clk)
+      V3_uwave_echo   : recall=4368/6144 ( 71.1%), intact=354/512 ( 69.1%), excess=  4 (  22 clk)
+      V4_refract12    : recall=3672/6144 ( 59.8%), intact=235/512 ( 45.9%), excess=  3 (  13 clk)
+    -- S3_mixed_2w --
+      V0_base         : recall=4676/6144 ( 76.1%), intact=371/512 ( 72.5%), excess=279 (2261 clk)
+      V1_u_earlier    : recall=3598/6144 ( 58.6%), intact=284/512 ( 55.5%), excess=220 (1778 clk)
+      V1_u_louder     : recall=4637/6144 ( 75.5%), intact=369/512 ( 72.1%), excess=144 (1133 clk)
+      V1_u_waveform   : recall=4429/6144 ( 72.1%), intact=350/512 ( 68.4%), excess=144 (1081 clk)
+      V2_echo_noamp   : recall=4005/6144 ( 65.2%), intact=316/512 ( 61.7%), excess=244 (1961 clk)
+      V3_uwave_echo   : recall=4417/6144 ( 71.9%), intact=350/512 ( 68.4%), excess=135 (1000 clk)
+      V4_refract12    : recall=3686/6144 ( 60.0%), intact=280/512 ( 54.7%), excess= 99 ( 725 clk)

@@ -61,6 +61,8 @@ A second program that shares no code gives the same three slopes, −.373, −.5
 - Codas come in fixed forms, so the slope compares forms. Callers are unknown. Nothing here concerns meaning or listeners.
 - S28V has served many other questions in this project. Of its 1,973 codas of 1981–1995, 1,485 are the ones [Watkins pace](../../discoveries/watkins-pace.md) had scored from S19 ([overlap of tables](../../experiments/table-overlap.md)).
 
+**Note of 24 December 2026.** In the same 2025 study the click series of Risso's dolphins are mostly not listed as calls ([T-2628](dolphin-buzz-law.md)). The sperm whale part, which uses codas, was not tested there and nothing on this page changes.
+
 **What to keep.** Do not use "a coda lasts equally long" as a Caribbean rule. Whether the linguistic law is general stays unresolved, as in T-1298.
 
 **Next decisive test.** Clan labels for the S28V units that do not come from tempo, then the same slope inside EC1 on dates after 2016.

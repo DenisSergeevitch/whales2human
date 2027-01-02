@@ -1,0 +1,178 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+group 199a 199b 199c targets 18
+old A B rank run y control z A-distance B-distance 199b 199a 1 186 1 170 0 1.7091 0.1825
+old A B rank run y control z A-distance B-distance 199c 199a 4 188 0 187 0 3.2686 0.8430
+old A B rank run y control z A-distance B-distance 199b 199a 7 225 0 224 0 0.2411 0.6278
+old A B rank run y control z A-distance B-distance 199c 199a 8 228 0 227 0 4.5380 0.8022
+old A B rank run y control z A-distance B-distance 199b 199a 18 248 0 247 0 0.6376 0.2404
+old A B rank run y control z A-distance B-distance 199c 199a 9 252 1 251 0 3.3158 0.2339
+old A B rank run y control z A-distance B-distance 199c 199a 11 271 0 256 0 8.2317 1.2345
+old A B rank run y control z A-distance B-distance 199c 199a 14 283 0 281 0 1.4064 2.4456
+old A B rank run y control z A-distance B-distance 199c 199a 69 316 0 314 0 2.8912 0.6932
+old A B rank run y control z A-distance B-distance 199b 199a 30 393 0 392 0 1.5758 0.7442
+old A B rank run y control z A-distance B-distance 199c 199a 83 467 0 466 0 2.8852 0.9805
+old A B rank run y control z A-distance B-distance 199a 199b 6 19 1 18 0 1.3755 inf
+old A B rank run y control z A-distance B-distance 199a 199b 22 246 1 192 0 0.1106 3.3715
+old A B rank run y control z A-distance B-distance 199b 199c 6 61 0 60 1 0.6488 5.4206
+old A B rank run y control z A-distance B-distance 199b 199c 7 153 1 152 0 0.4405 1.4965
+old A B rank run y control z A-distance B-distance 199b 199c 13 157 0 156 0 0.7193 1.3851
+old A B rank run y control z A-distance B-distance 199a 199c 18 197 1 196 0 1.3657 1.7984
+old A B rank run y control z A-distance B-distance 199a 199c 26 359 0 358 0 0.2935 0.6851
+old complete B-pass both-pass 17 10 3
+age edges eligible matched low high 1590 18 18 -10 6
+complete edges eligible matched low high 1392 17 17 -9 5
+B edges eligible matched low high 480 14 14 -5 4
+half edges eligible matched low high 5 2 2 0 0
+both edges eligible matched low high 56 9 9 1 3
+sweep scale n low high 0.23873669 1 0 0
+sweep scale n low high 0.43078139 2 0 0
+sweep scale n low high 0.54046356 3 0 0
+sweep scale n low high 0.55065614 4 0 0
+sweep scale n low high 0.62461429 4 -1 0
+sweep scale n low high 0.66513524 4 -1 1
+sweep scale n low high 0.68506584 5 -1 1
+sweep scale n low high 0.72048963 6 -1 1
+sweep scale n low high 0.73808110 7 -1 1
+sweep scale n low high 0.86561270 8 0 2
+sweep scale n low high 0.94363574 9 1 3
+sweep scale n low high 1.00000000 9 1 3
+sweep scale n low high 1.13221461 9 0 3
+sweep scale n low high 1.18376211 10 0 3
+sweep scale n low high 1.22032863 10 -1 3
+sweep scale n low high 1.38511686 11 -1 3
+sweep scale n low high 1.57579135 12 -1 3
+sweep scale n low high 1.70906933 13 0 4
+sweep scale n low high 1.96100290 13 0 5
+gap start, runs touching, n low high 7246 46 8 0 2
+gap start, runs touching, n low high 32614 25 8 1 3
+gap start, runs touching, n low high 39814 0 9 1 3
+shift ms, n low high 0 9 1 3
+within 1s [('199b', '199c', 7, 153, 1)] remaining 8 0 2
+199b 7 on 199c ms from start and to end 32900 500
+shift ms, n low high -5000 9 0 3
+shift ms, n low high -1000 9 1 3
+shift ms, n low high 1000 9 -1 2
+shift ms, n low high 5000 9 -2 1
+gap losses [('199b', '199c', 7, 153, 1)]
+no-cue-controls n low high 9 1 3
+gap n low high 8 0 2
+example low 199b 199a 7 225 0 157 1
+example low 199c 199a 8 228 0 186 0
+example low 199b 199a 18 248 0 159 0
+example low 199c 199a 9 252 1 212 0
+example low 199c 199a 83 467 0 211 0
+example low 199a 199b 22 246 1 158 1
+example low 199b 199c 7 153 1 104 0
+example low 199a 199c 18 197 1 106 1
+example low 199a 199c 26 359 0 236 0
+example high 199b 199a 7 225 0 147 0
+example high 199c 199a 8 228 0 186 0
+example high 199b 199a 18 248 0 159 0
+example high 199c 199a 9 252 1 212 0
+example high 199c 199a 83 467 0 211 0
+example high 199a 199b 22 246 1 158 1
+example high 199b 199c 7 153 1 104 0
+example high 199a 199c 18 197 1 62 0
+example high 199a 199c 26 359 0 236 0
+omit-199a edges eligible matched low high 10 4 4 1 2
+omit-199b edges eligible matched low high 55 8 8 1 3
+omit-199c edges eligible matched low high 47 6 6 0 1
+twice edges eligible matched low high 204 13 13 0 5
+group 182a 182b targets 15
+old A B rank run y control z A-distance B-distance 182b 182a 1 11 0 9 0 1.5640 0.7825
+old A B rank run y control z A-distance B-distance 182b 182a 7 12 0 11 0 0.7640 0.4105
+old A B rank run y control z A-distance B-distance 182b 182a 14 45 0 43 0 2.1353 2.2382
+old A B rank run y control z A-distance B-distance 182b 182a 18 58 0 57 0 2.4103 0.7050
+old A B rank run y control z A-distance B-distance 182b 182a 33 142 0 141 0 1.4692 1.6755
+old A B rank run y control z A-distance B-distance 182b 182a 37 162 0 86 1 0.9976 2.5457
+old A B rank run y control z A-distance B-distance 182b 182a 69 163 1 162 0 0.9410 2.5065
+old A B rank run y control z A-distance B-distance 182b 182a 84 218 0 215 0 0.7889 1.9604
+old A B rank run y control z A-distance B-distance 182a 182b 64 24 0 22 0 1.0193 0.7888
+old A B rank run y control z A-distance B-distance 182a 182b 71 57 0 54 0 0.9977 1.4735
+old A B rank run y control z A-distance B-distance 182a 182b 72 81 0 78 0 0.8925 1.1779
+old A B rank run y control z A-distance B-distance 182a 182b 81 97 0 96 0 0.9146 0.7429
+old A B rank run y control z A-distance B-distance 182a 182b 91 245 0 244 0 4.0802 0.5944
+old A B rank run y control z A-distance B-distance 182a 182b 93 259 0 254 0 0.8808 1.8230
+old A B rank run y control z A-distance B-distance 182a 182b 100 341 1 322 0 5.4135 4.2851
+old complete B-pass both-pass 15 6 2
+age edges eligible matched low high 757 15 15 -11 2
+complete edges eligible matched low high 725 15 15 -10 2
+B edges eligible matched low high 254 14 14 -5 2
+half edges eligible matched low high 0 0 0 0 0
+both edges eligible matched low high 25 12 11 -2 0
+twice edges eligible matched low high 378 15 15 -8 2
+group 186a 186b targets 1
+old A B rank run y control z A-distance B-distance 186b 186a 17 546 0 536 0 2.9831 3.8715
+old complete B-pass both-pass 1 0 0
+age edges eligible matched low high 22 1 1 -1 0
+complete edges eligible matched low high 17 1 1 -1 0
+B edges eligible matched low high 2 1 1 -1 0
+half edges eligible matched low high 0 0 0 0 0
+both edges eligible matched low high 0 0 0 0 0
+twice edges eligible matched low high 0 0 0 0 0
+group 241a 241b targets 15
+old A B rank run y control z A-distance B-distance 241b 241a 69 98 1 97 0 inf 0.6230
+old A B rank run y control z A-distance B-distance 241b 241a 94 129 0 87 0 inf inf
+old A B rank run y control z A-distance B-distance 241b 241a 101 260 1 259 1 inf 0.5770
+old A B rank run y control z A-distance B-distance 241b 241a 124 1003 0 1002 0 inf 1.7692
+old A B rank run y control z A-distance B-distance 241b 241a 132 1198 1 1196 1 inf 0.9532
+old A B rank run y control z A-distance B-distance 241b 241a 134 1279 0 1277 0 inf 0.4876
+old A B rank run y control z A-distance B-distance 241a 241b 80 175 1 172 1 1.7359 inf
+old A B rank run y control z A-distance B-distance 241a 241b 86 245 0 243 0 1.5689 inf
+old A B rank run y control z A-distance B-distance 241a 241b 95 307 0 306 0 2.1088 inf
+old A B rank run y control z A-distance B-distance 241a 241b 125 665 1 662 1 2.0661 inf
+old A B rank run y control z A-distance B-distance 241a 241b 127 730 0 729 0 1.1442 inf
+old A B rank run y control z A-distance B-distance 241a 241b 139 733 0 731 0 1.1196 inf
+old A B rank run y control z A-distance B-distance 241a 241b 167 1019 0 1018 0 3.7114 inf
+old A B rank run y control z A-distance B-distance 241a 241b 181 1130 1 1123 1 1.7712 inf
+old A B rank run y control z A-distance B-distance 241a 241b 206 1143 0 1141 1 0.0000 inf
+old complete B-pass both-pass 0 4 0
+age edges eligible matched low high 3897 15 15 -9 6
+complete edges eligible matched low high 0 0 0 0 0
+B edges eligible matched low high 28 5 5 0 2
+half edges eligible matched low high 0 0 0 0 0
+both edges eligible matched low high 0 0 0 0 0
+twice edges eligible matched low high 0 0 0 0 0
+group 244a 245a targets 1
+old A B rank run y control z A-distance B-distance 245a 244a 6 1076 0 1074 1 2.6692 1.3814
+old complete B-pass both-pass 1 0 0
+age edges eligible matched low high 34 1 1 -1 0
+complete edges eligible matched low high 32 1 1 -1 0
+B edges eligible matched low high 0 0 0 0 0
+half edges eligible matched low high 0 0 0 0 0
+both edges eligible matched low high 0 0 0 0 0
+twice edges eligible matched low high 0 0 0 0 0
+group 255b 255c targets 3
+old A B rank run y control z A-distance B-distance 255c 255b 6 92 1 90 1 0.3661 1.3575
+old A B rank run y control z A-distance B-distance 255c 255b 25 482 1 480 0 0.3637 0.8146
+old A B rank run y control z A-distance B-distance 255b 255c 8 292 1 290 1 1.5601 0.6773
+old complete B-pass both-pass 3 2 1
+age edges eligible matched low high 359 3 3 0 3
+complete edges eligible matched low high 356 3 3 0 3
+B edges eligible matched low high 9 2 2 1 1
+half edges eligible matched low high 0 0 0 0 0
+both edges eligible matched low high 2 2 2 1 1
+twice edges eligible matched low high 25 3 3 0 1
+group 259a 259b targets 1
+old A B rank run y control z A-distance B-distance 259a 259b 12 186 0 182 1 0.0058 1.3715
+old complete B-pass both-pass 1 0 0
+age edges eligible matched low high 22 1 1 -1 0
+complete edges eligible matched low high 22 1 1 -1 0
+B edges eligible matched low high 2 1 1 0 0
+half edges eligible matched low high 0 0 0 0 0
+both edges eligible matched low high 0 0 0 0 0
+twice edges eligible matched low high 2 1 1 -1 0

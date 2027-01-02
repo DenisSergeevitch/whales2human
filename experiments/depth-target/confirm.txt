@@ -1,0 +1,7 @@
+earlier camera eligibility [('eligible', 57), ('focal', 194), ('gap', 2), ('mapped out', 68), ('shallow', 40), ('wear', 27)]
+earlier sound eligibility [('coverage', 14), ('double', 102), ('eligible', 12), ('focal', 497), ('gap', 193), ('shallow', 103), ('wear', 73)]
+change to current, added or removed by rule [('added', 0), ('skipped suffix', 11)]
+nonempty primary direction and variant comparisons 36
+retained-side cues with endpoint and overlap checks 69
+exhaustive assignment and cycle checks 84
+bounded endpoint optima 4096

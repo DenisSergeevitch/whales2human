@@ -1,0 +1,36 @@
+20181125T230618Z 2018-11-25 continuing 3 measured old 1 delay - 2/2/0 2/2/0 2/2/0
+20181126T004618Z 2018-11-25 continuing 3 measured old 1 delay - 2/2/0 2/2/0 2/2/0
+20181126T084618Z 2018-11-25 continuing 3 measured old 1 delay - 2/3/0 2/3/0 2/3/0
+20181126T100618Z 2018-11-25 continuing 5 measured old 1 delay - 2/2/0 2/2/0 2/2/0
+20181129T110618Z 2018-11-29 new 4 target_pace_missing old 0 delay 90 1/4/0 1/4/0 1/4/0
+  single 1/0/- 1/0/- 1/0/-
+20181205T100618Z 2018-11-29 new 4 measured old 0 delay 60 1/0/0 1/0/0 1/0/0
+  single 1/0/- 1/0/- 1/0/5
+20181129T094618Z 2018-11-29 continuing 5 measured old 1 delay - 5/5/0 5/4/0 5/5/0
+20181205T090618Z 2018-11-29 continuing 4 target_pace_missing old 1 delay - 2/1/0 2/1/0 2/1/0
+20190410T184618Z 2019-04-10 continuing 5 measured old 1 delay - 2/2/0 2/2/0 2/2/0
+20191003T094618Z 2019-10-03 new 5 measured old 0 delay 90 1/0/0 1/0/0 1/0/0
+  single 1/0/- 1/0/- 1/0/5
+20191003T110618Z 2019-10-03 new 3 measured old 0 delay 60 1/1/0 1/1/0 1/1/0
+  single 1/0/- 1/0/- 1/1/3
+20191003T144618Z 2019-10-03 new 5 measured old 0 delay 90 1/2/0 1/2/0 1/2/0
+  single 1/0/- 1/0/- 1/0/-
+20191003T200618Z 2019-10-03 new 4 measured old 0 delay 60 same same same
+  ms 574 653 644 591 -> 711.560 688.987 734.872 target 579
+  single 1/0/- 1/0/- 1/0/4
+20191003T184618Z 2019-10-03 continuing 3 target_pace_missing old 1 delay - 2/2/0 2/2/0 2/2/0
+20191031T094618Z 2019-10-26 new 6 measured old 0 delay 60 3/2/0 3/2/0 3/2/0
+  single 1/0/- 1/0/- 1/1/6
+20191104T060618Z 2019-10-26 new 5 measured old 0 delay 90 1/1/0 1/1/0 1/1/0
+  single 1/0/- 1/0/- 1/1/5
+20191105T180618Z 2019-10-26 new 6 measured old 0 delay 60 1/2/0 1/2/0 1/2/0
+  single 1/0/- 1/0/- 1/1/6
+20191031T094618Z 2019-10-26 continuing 4 target_pace_missing old 1 delay - 4/3/0 4/3/0 4/3/0
+new, matched / stable / matched measured / stable measured
+2018-11-29 2 0 0 0 0
+2019-10-03 4 1 1 1 1
+  mean absolute log errors and gain 0.206157 0.173920 0.238394 0.032237
+2019-10-26 3 0 0 0 0
+omit one date 0.000 to 0.125
+omit one encounter 0.000 to 0.167
+{('alone', 'support'): 9, ('alone', 'early'): 0, ('alone', 'offline'): 0, ('fixed', 'support'): 9, ('fixed', 'early'): 0, ('fixed', 'offline'): 0, ('drifting', 'support'): 9, ('drifting', 'early'): 4, ('drifting', 'offline'): 6}

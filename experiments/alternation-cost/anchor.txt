@@ -1,0 +1,37 @@
+id line first matches lag_change_ms
+4 1352/1479 forced 1 +0.259000
+4 1353/1480 forced 1 +0.265250
+4 1354/1481 impossible 1 -10.342600
+block 4 0000 1111 1111
+6 1394/1488 impossible 1 -742.717000
+9 2034/2319 impossible 1 -82.122100
+block 9 0000 1111 1111
+12 2072/2357 optional 2 +3.459250 +3.651250
+15 2133/2418 impossible 1 +9.204400
+15 2135/2420 impossible 2 -10.468850
+20 2186/2473 impossible 1 +9.212900
+20 2190/2477 impossible 1 -12.360700
+21 2214/2501 impossible 1 -24.159300
+28 2267/2562 impossible 1 -116.108450
+block 28 0000 1111 1111
+35 2678/2748 impossible 1 +110.416600
+block 35 0000 0011 0011
+38 3508/3603 impossible 1 +62.948150
+38 3510/3605 forced 1 -0.022900
+block 38 0000 1111 1111
+41 3547/3641 unscored 0
+42 3565/3659 impossible 1 -8.079500
+42 3567/3661 impossible 1 -8.274750
+42 3568/3662 impossible 1 -7.065700
+42 3570/3664 impossible 1 -6.445600
+status [('forced', 438), ('impossible', 15), ('optional', 1), ('unscored', 1)] medians [(0, 1), (1, 446), (2, 8)] verified 111
+one_any one_all alternating_any alternating_all
+raw 34 34 40 40
+rebuilt 40 40 45 45
+cautious 41 41 45 45
+transition 0000 0011 1
+transition 0000 1111 4
+transition 0011 0011 3
+transition 0011 1111 3
+transition 1111 0011 1
+transition 1111 1111 33

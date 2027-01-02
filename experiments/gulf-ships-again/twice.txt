@@ -1,0 +1,38 @@
+new ships of the Gulf: 180 s 264 pairs, 210 s 219 pairs, 240 s 177 pairs, 270 s 136 pairs, 300 s 100 pairs, 330 s 66 pairs, 360 s 33 pairs
+all 154 whales, the turn counted once
+    own time  strangers +0.12, as high as the whales in 2.3%, days drawn again 95% below 8.1%. Own part of hunters and new whales, Gulf 0.49 0.56, south 0.90 0.86
+    180 s     strangers +0.09, as high as the whales in 1.1%, days drawn again 95% below 3.2%
+    210 s     strangers +0.11, as high as the whales in 2.0%, days drawn again 95% below 6.8%
+    240 s     strangers +0.12, as high as the whales in 2.7%, days drawn again 95% below 9.7%
+    270 s     strangers +0.12, as high as the whales in 2.6%, days drawn again 95% below 10.3%
+    300 s     strangers +0.12, as high as the whales in 2.7%, days drawn again 95% below 11.6%
+    330 s     strangers +0.15, as high as the whales in 4.7%, days drawn again 95% below 16.9%
+    360 s     strangers +0.17, as high as the whales in 7.6%, days drawn again 95% below 24.6%
+    turns 25% as fast as ships leave over, in brackets 95% of the draws of days: own time 0.6% (1.0%), 240 s 0.5% (1.0%), 330 s 0.6% (1.1%)
+    turns 50% as fast as ships leave over, in brackets 95% of the draws of days: own time 0.9% (1.5%), 240 s 0.9% (1.8%), 330 s 1.2% (2.4%)
+    turns 75% as fast as ships leave over, in brackets 95% of the draws of days: own time 1.4% (2.8%), 240 s 1.5% (3.7%), 330 s 2.1% (5.8%)
+    turns 100% as fast as ships leave over, in brackets 95% of the draws of days: own time 2.4% (6.1%), 240 s 2.8% (10.1%), 330 s 4.8% (18.3%)
+    one turn for a whole encounter, own time: counted twice 4.1%, once 8.6%
+    without aeon4-job, 129 whales: likeness +0.25, own time counted twice 6.7%, once 10.2%, no turn 2.4%
+    without vac, 105 whales: likeness +0.31, own time counted twice 7.3%, once 14.4%, no turn 3.1%
+Gulf of Maine, 83, the turn counted once
+    own time  strangers +0.20, as high as the whales in 7.1%, days drawn again 95% below 22.1%. Own part of hunters and new whales, Gulf 0.49 0.56, south 0.90 0.86
+    180 s     strangers +0.14, as high as the whales in 3.1%, days drawn again 95% below 7.2%
+    210 s     strangers +0.18, as high as the whales in 5.9%, days drawn again 95% below 16.2%
+    240 s     strangers +0.21, as high as the whales in 9.1%, days drawn again 95% below 28.6%
+    270 s     strangers +0.21, as high as the whales in 8.9%, days drawn again 95% below 31.6%
+    300 s     strangers +0.22, as high as the whales in 9.0%, days drawn again 95% below 37.0%
+    330 s     strangers +0.25, as high as the whales in 13.6%, days drawn again 95% below 48.7%
+    360 s     strangers +0.28, as high as the whales in 20.6%, days drawn again 95% below 55.6%
+    turns 25% as fast as ships leave over, in brackets 95% of the draws of days: own time 1.5% (2.3%), 240 s 1.6% (2.3%), 330 s 1.7% (2.7%)
+    turns 50% as fast as ships leave over, in brackets 95% of the draws of days: own time 2.5% (4.5%), 240 s 2.8% (4.8%), 330 s 3.0% (6.6%)
+    turns 75% as fast as ships leave over, in brackets 95% of the draws of days: own time 3.8% (8.9%), 240 s 4.3% (9.9%), 330 s 5.8% (17.9%)
+    turns 100% as fast as ships leave over, in brackets 95% of the draws of days: own time 7.1% (22.0%), 240 s 8.6% (26.1%), 330 s 13.1% (46.4%)
+    one turn for a whole encounter, own time: counted twice 9.8%, once 19.5%
+    without aeon4-job, 58 whales: likeness +0.26, own time counted twice 28.0%, once 39.1%, no turn 9.9%
+    southern ships for all whales, as the second plan of the page, in brackets 95% of the draws of days: 180 s counted twice 0.5% (1.8%), 180 s counted once 0.7% (2.6%), 180 s counted once, half as fast, 0.5% (1.1%), 360 s counted twice 1.4% (5.2%), 360 s counted once 2.4% (11.6%), 360 s counted once, half as fast, 0.8% (2.3%)
+    new ships of the Gulf only, as the first plan here, in brackets 95% of the draws of days: 180 s counted twice 2.1% (4.6%), 180 s counted once 5.5% (17.3%), 180 s counted once, half as fast, 1.8% (3.4%), 360 s counted twice 1.4% (5.2%), 360 s counted once 3.5% (17.4%), 360 s counted once, half as fast, 1.4% (3.2%), own time counted twice 4.6% (10.9%), own time counted once 13.7% (37.9%), own time counted once, half as fast, 3.3% (5.4%)
+    counted twice, 330 s, other seed 0: days drawn again 95% below 9.2%
+    counted twice, 330 s, other seed 1: days drawn again 95% below 10.6%
+    counted twice, 330 s, other seed 2: days drawn again 95% below 9.4%
+    counted twice, 330 s, other seed 3: days drawn again 95% below 9.2%

@@ -1,0 +1,40 @@
+150618 blocks 107 unused samples 63872
+145956 blocks 107 unused samples 63936
+151956 blocks 59 unused samples 63904
+153956 blocks 107 unused samples 63872
+phase (400, 3500) low (20, 100) matched 41
+later medians V,L 0.01758,-20.6902 0.00607,-19.7920
+series cut_s J V_pre V_post L_pre L_post qualifying first_s last_s
+early 475 0.26729 0.06336 0.03663 -1.29322 -12.95327 0 - -
+later1 65 0.04136 0.03467 0.01654 -20.57776 -20.70184 0 - -
+later2 475 -0.18920 0.00614 0.00509 -19.90542 -19.33782 0 - -
+A-part 110 0.01382 0.00413 0.00275 -24.96738 -25.10721 0 - -
+B-part 475 0.10193 0.04683 0.03663 -1.35600 -12.95327 0 - -
+rotations >= observed 7 of 106 matched post 12 chosen qualifies False rivals 0 pass False
+phase (400, 3500) low (30, 80) matched 41
+later medians V,L 0.01758,-21.0457 0.00607,-20.3964
+series cut_s J V_pre V_post L_pre L_post qualifying first_s last_s
+early 475 0.26729 0.06336 0.03663 -1.34263 -14.31999 0 - -
+later1 140 0.01817 0.01853 0.01593 -21.02246 -21.07697 0 - -
+later2 470 0.00571 0.00610 0.00553 -20.39400 -20.44874 0 - -
+A-part 110 0.01382 0.00413 0.00275 -25.44829 -25.66895 0 - -
+B-part 475 0.10193 0.04683 0.03663 -1.34523 -14.31999 0 - -
+rotations >= observed 7 of 106 matched post 12 chosen qualifies False rivals 0 pass False
+phase (400, 3500) low (20, 150) matched 41
+later medians V,L 0.01758,-20.4376 0.00607,-19.2661
+series cut_s J V_pre V_post L_pre L_post qualifying first_s last_s
+early 475 0.26729 0.06336 0.03663 -1.30167 -13.57522 0 - -
+later1 65 0.06099 0.03467 0.01654 -20.27798 -20.46094 0 - -
+later2 475 -0.15800 0.00614 0.00509 -19.32645 -18.85245 0 - -
+A-part 105 0.01312 0.00414 0.00282 -23.86044 -24.00047 0 - -
+B-part 475 0.10193 0.04683 0.03663 -1.35799 -13.57522 0 - -
+rotations >= observed 7 of 106 matched post 12 chosen qualifies False rivals 0 pass False
+phase (800, 3000) low (20, 100) matched 41
+later medians V,L 0.02248,-20.6902 0.00564,-19.7920
+series cut_s J V_pre V_post L_pre L_post qualifying first_s last_s
+early 475 0.24126 0.05723 0.03310 -1.29322 -12.95327 0 - -
+later1 65 0.04136 0.04172 0.02164 -20.57776 -20.70184 0 - -
+later2 475 -0.18920 0.00602 0.00488 -19.90542 -19.33782 0 - -
+A-part 60 0.01214 0.00464 0.00342 -24.91453 -25.01147 0 - -
+B-part 475 0.10800 0.04390 0.03310 -1.35600 -12.95327 0 - -
+rotations >= observed 7 of 106 matched post 12 chosen qualifies False rivals 0 pass False

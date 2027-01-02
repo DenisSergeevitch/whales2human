@@ -1,0 +1,87 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+parent [(-1, 61), (0, 367), (1, 624)] excluded / ties [('attachment', 27), ('off-tie', 0), ('short history', 106), ('unidentified', 47)]
+retained 872 units 19 dates 13 IDs 14
+[load] 3933 rows, 23 tags, 14 dates
+links total priorX priorX-in-G sole-source-of-G
+actual 799 220 185 144
+actual-hit 531 163 163 127
+actual-hit-low-high 63 28 28 28
+adjacent 805 220 185 144
+low-high 97 39 35 34
+actual-hit forced if X 163
+actual-hit low-to-high old/new 00 01 10 11 428 40 28 35
+original-triples known feasible 2 0
+delete-previous lost-G 144
+delete-previous 12 10 9 768 +0.12529661 +0.11913767 -0.00615894
+chronology 872 [('all', 211), ('both if complete', 4), ('both known', 4), ('opposite', 0), ('predicted', 0), ('spells', 326), ('tied', 4)]
+common units 9 original +0.11616018 +0.11344940 -0.00271078
+common units 9 relabelled +0.10868021 +0.12769000 +0.01900979
+delete-all lost-G 150
+delete-all 12 10 9 768 +0.12231894 +0.12054604 -0.00177290
+chronology 872 [('all', 205), ('both if complete', 5), ('both known', 5), ('opposite', 0), ('predicted', 0), ('spells', 320), ('tied', 5)]
+common units 9 original +0.11616018 +0.11344940 -0.00271078
+common units 9 relabelled +0.10462181 +0.12996125 +0.02533944
+multi-slot total 339 miss/hit/unknown [[84, 108, 25], [16, 28, 1], [7, 37, 3], [6, 23, 1]]
+multi-slot 2 2 2 200 +0.12062007 -0.04814895 -0.16876902
+multi-slot-three 1 1 1 144 +0.12672811 -0.05149051 -0.17821863
+sw078a main 36 breaks 4 +0.66666667 -0.09523810 -0.76190476
+sw078a screen 36 breaks - +0.45454545 +0.07894737 -0.37559809
+sw078a previous 36 breaks 13 +0.15000000 -0.01176471 -0.16176471
+sw078a all 36 breaks - +0.00000000 +0.08823529 +0.08823529
+sw085a main 170 breaks 14 +0.03260870 -0.03384913 -0.06645783
+sw085a screen 170 breaks 42 -0.06862745 +0.00526316 +0.07389061
+sw085a previous 170 breaks 16 -0.06900726 +0.02083333 +0.08984060
+sw085a all 170 breaks 42 -0.05913978 +0.01282051 +0.07196030
+sw090b main 13 breaks - +0.00000000 +0.55555556 +0.55555556
+sw090b screen 13 breaks - unsupported
+sw090b previous 13 breaks - +0.25000000 +0.66666667 +0.41666667
+sw090b all 13 breaks - +0.25000000 +0.66666667 +0.41666667
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+parent [(-1, 16), (0, 110), (1, 146)] excluded / ties [('short history', 42)]
+retained 230 units 19 dates 2 IDs 0
+[load] 27 worksheets, 758 rows
+links total priorX priorX-in-G sole-source-of-G
+actual 207 41 31 21
+actual-hit 123 29 29 20
+actual-hit-low-high 17 7 7 7
+adjacent 208 42 32 22
+low-high 28 9 9 8
+actual-hit forced if X 29
+actual-hit low-to-high old/new 00 01 10 11 104 2 7 10
+original-triples known feasible 3 0
+delete-previous lost-G 22
+delete-previous 6 2 0 109 -0.02041048 -0.15942661 -0.13901614
+chronology 230 [('all', 38), ('spells', 76)]
+common units 3 original +0.06083266 -0.43936944 -0.50020210
+common units 3 relabelled -0.13611272 -0.39217866 -0.25606594
+delete-all lost-G 22
+delete-all 6 2 0 109 -0.02041048 -0.15942661 -0.13901614
+chronology 230 [('all', 38), ('spells', 76)]
+common units 3 original +0.06083266 -0.43936944 -0.50020210
+common units 3 relabelled -0.13611272 -0.39217866 -0.25606594
+omit-sw140a_Coda_15 3 2 0 42 +0.06083266 -0.43936944 -0.50020210
+sw140a_Coda_15 main 4 breaks - +0.00000000 +1.00000000 +1.00000000
+sw140a_Coda_15 screen 4 breaks - +0.00000000 +1.00000000 +1.00000000
+sw140a_Coda_15 previous 4 breaks - unsupported
+sw140a_Coda_15 all 4 breaks - unsupported
+omit-sw140b_Coda_11 3 2 0 31 -0.15121512 -0.35373537 -0.20252025
+sw140b_Coda_11 main 15 breaks 9 +0.50000000 -0.13333333 -0.63333333
+sw140b_Coda_11 screen 15 breaks 9 +0.50000000 -0.13333333 -0.63333333
+sw140b_Coda_11 previous 15 breaks 8 -0.06666667 +0.25000000 +0.31666667
+sw140b_Coda_11 all 15 breaks 8 -0.06666667 +0.25000000 +0.31666667
+omit-sw140b_Coda_13 3 2 0 36 +0.19895784 -0.22785410 -0.42681194
+sw140b_Coda_13 main 10 breaks - -0.50000000 -0.50000000 +0.00000000
+sw140b_Coda_13 screen 10 breaks - -0.50000000 -0.50000000 +0.00000000
+sw140b_Coda_13 previous 10 breaks - -0.40000000 -1.00000000 -0.60000000
+sw140b_Coda_13 all 10 breaks - -0.40000000 -1.00000000 -0.60000000
+omit-sw143a_Coda_8 3 1 0 29 +0.08610045 -0.05990322 -0.14600367
+sw143a_Coda_8 main 17 breaks - +0.00000000 -0.66666667 -0.66666667
+sw143a_Coda_8 screen 17 breaks - +0.00000000 -0.66666667 -0.66666667
+sw143a_Coda_8 previous 17 breaks - -0.04761905 -0.60000000 -0.55238095
+sw143a_Coda_8 all 17 breaks - -0.04761905 -0.60000000 -0.55238095

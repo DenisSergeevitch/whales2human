@@ -1,0 +1,8 @@
+first-control 156 distinct emissions, inward grid ms 25.000
+second-control 226 distinct emissions, inward grid ms 10.000
+full 226 distinct emissions, inward grid ms 14.615
+omit-2168 212 distinct emissions, inward grid ms 27.594
+omit-2169 218 distinct emissions, inward grid ms 27.594
+indices 33 37 tag B caps mm 2672 2672 gap ms 9.9539 error ms 1.00121799 upper ticks 14615973
+indices 117 120 tag A caps mm 6218 6218 gap ms 18.1167 error ms 1.00225504 upper ticks 27594566
+certified grid ceilings 43 reference passes 2168 2169

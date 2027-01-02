@@ -1,0 +1,23 @@
+    # Frozen Plan: Within-whale post-buzz pause duration vs. next RC opening interval in S299R
+
+    - **Dataset (reused):** `S299R` (`s299r_supplement.csv` / `Supplement_data.csv`, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`, 9,391 click-train rows across 15 tagged male sperm whales off Norway; Isojunno et al. 2021, *Marine Mammal Science*).
+    - **Earlier looks on `S299R`:** T-299, T-3519–T-3634, T-4062–T-4076, T-4115–T-4119. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 3 (individual foraging acoustics/recovery); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within baseline (`ExposureType == 'BP'`) consecutive `BUZZ -> RC` transitions with finite `pausedur > 0` in reused `S299R`, does the post-buzz pause duration (`pausedur`) predict the next `RC` train's opening click interval (`ICI_first`) within each whale?
+    - **Closest prior result & distinction:** Closest prior results are `T-4067` (noise vs. pace) and `T-4070` (post-buzz pace vs. pre-buzz) on `S299R`. Here we test a distinct sea-state / level / pause-recovery relationship on the same 15 whales.
+    - **Strongest competing explanation:** Prey-handling time vs. depth change during post-buzz recovery.
+    - **Unit of comparison & inclusion rule:** Tagged whale (`ind`); a whale qualifies if it has `>= 6` qualifying `BUZZ -> RC` transitions.
+    - **Statistic:** Within-whale tie-averaged Spearman `rho(pausedur_buzz, ICI_first_next_rc)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Baseline consecutive `BUZZ -> RC` pairs (`ExposureType == 'BP'` for both, `pausedur > 0`, `ICI_first > 0`; `>= 6` pairs/whale).
+- **`G1`**: Include all exposure types (`>= 6` pairs/whale).
+- **`G2`**: Restricted to baseline pairs with `state == '3'` on the next `RC` (`>= 6` pairs/whale).
+- **`G3`**: Restricted to baseline pairs with `depth_first >= 200` m on the next `RC` (`>= 6` pairs/whale).
+- **`G4`**: Restricted to short post-buzz pauses `0 < pausedur <= 60.0` s (`>= 6` pairs/whale).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying whales lexicographically by `ind`; compute per-whale statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws over the `U` whales (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612365` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

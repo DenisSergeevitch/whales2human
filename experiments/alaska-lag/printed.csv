@@ -1,0 +1,72 @@
+place,class,index,lag,r,p
+CB,Inclusive,PDO,0,-0.33,0.01
+CB,Inclusive,PDO,8,-0.33,0.0016
+CB,Social Groups,PDO,0,-0.26,0.045
+CB,Social Groups,PDO,8,-0.3,0.03
+CB,Social Groups,PDO,9,-0.35,0.012
+CB,Social Groups,PDO,10,-0.28,0.047
+CB,Social Groups,NPGO,0,0.27,0.038
+GOA,Inclusive,PDO,0,-0.34,0.007
+GOA,Inclusive,PDO,8,-0.55,2.1e-05
+GOA,Inclusive,PDO,9,-0.49,0.00023
+GOA,Inclusive,PDO,10,-0.36,0.01
+GOA,Inclusive,NPGO,8,0.28,0.039
+GOA,Social Groups,ONI,9,-0.29,0.04
+GOA,Social Groups,ONI,10,-0.28,0.049
+GOA,Mid-Size,PDO,8,-0.33,0.016
+GOA,Adult Males,PDO,0,-0.29,0.025
+GOA,Adult Males,PDO,8,-0.52,8e-05
+GOA,Adult Males,PDO,9,-0.55,2.3e-05
+GOA,Adult Males,PDO,10,-0.47,0.00051
+GOA,Adult Males,PDO,11,-0.41,0.0034
+GOA,Adult Males,PDO,12,-0.3,0.035
+GOA,Adult Males,ONI,9,-0.2863,0.0396
+GOA,Adult Males,ONI,10,-0.2821,0.0449
+GOA,Adult Males,NPGO,8,0.33,0.017
+GOA,Adult Males,NPGO,9,0.37,0.0077
+GOA,Adult Males,NPGO,10,0.34,0.014
+All-Site,Inclusive,PDO,0,-0.46,3e-05
+All-Site,Inclusive,PDO,8,-0.55,1.1e-06
+All-Site,Inclusive,PDO,9,-0.57,7.6e-07
+All-Site,Inclusive,PDO,10,-0.5,2.4e-05
+All-Site,Inclusive,PDO,11,-0.47,7.9e-05
+All-Site,Inclusive,PDO,12,-0.41,8e-04
+All-Site,Inclusive,NPGO,8,0.5,1.6e-05
+All-Site,Inclusive,NPGO,9,0.48,4e-05
+All-Site,Inclusive,NPGO,10,0.46,0.00012
+All-Site,Inclusive,NPGO,11,0.39,0.0014
+All-Site,Inclusive,NPGO,12,0.36,0.0038
+All-Site,Social Groups,PDO,0,-0.26,0.023
+All-Site,Social Groups,PDO,8,-0.37,0.0022
+All-Site,Social Groups,PDO,9,-0.31,0.012
+All-Site,Social Groups,PDO,10,-0.3,0.015
+All-Site,Social Groups,PDO,11,-0.25,0.047
+All-Site,Social Groups,PDO,12,-0.3,0.015
+All-Site,Social Groups,ONI,9,-0.27,0.027
+All-Site,Social Groups,ONI,10,-0.33,0.007
+All-Site,Social Groups,ONI,11,-0.31,0.012
+All-Site,Social Groups,ONI,12,-0.3,0.016
+All-Site,Social Groups,NPGO,8,0.34,0.0049
+All-Site,Social Groups,NPGO,9,0.26,0.037
+All-Site,Social Groups,NPGO,10,0.32,0.0095
+All-Site,Social Groups,NPGO,11,0.31,0.013
+All-Site,Social Groups,NPGO,12,0.32,0.01
+All-Site,Mid-Size,PDO,0,-0.28,0.014
+All-Site,Mid-Size,PDO,8,-0.34,0.0045
+All-Site,Mid-Size,PDO,9,-0.33,0.007
+All-Site,Mid-Size,PDO,10,-0.26,0.038
+All-Site,Mid-Size,PDO,12,-0.25,0.047
+All-Site,Mid-Size,NPGO,8,0.27,0.03
+All-Site,Adult Males,PDO,0,-0.32,0.0053
+All-Site,Adult Males,PDO,8,-0.51,9.7e-06
+All-Site,Adult Males,PDO,9,-0.56,8.1e-07
+All-Site,Adult Males,PDO,10,-0.52,1e-05
+All-Site,Adult Males,PDO,11,-0.45,0.00021
+All-Site,Adult Males,PDO,12,-0.29,0.02
+All-Site,Adult Males,ONI,8,-0.28,0.021
+All-Site,Adult Males,ONI,9,-0.25,0.047
+All-Site,Adult Males,NPGO,8,0.38,0.0018
+All-Site,Adult Males,NPGO,9,0.43,3e-04
+All-Site,Adult Males,NPGO,10,0.36,0.0028
+All-Site,Adult Males,NPGO,11,0.33,0.0076
+All-Site,Adult Males,NPGO,12,0.27,0.032

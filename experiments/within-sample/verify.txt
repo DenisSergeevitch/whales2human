@@ -1,0 +1,9 @@
+both rates. boundaries, ties, shifts, zeros, duplicate phases, reflections passed
+marks unique tails off-wear-blocks middle-blocks early late 268425 268425 53145 18 17 2005 2445
+views dates 12 9 decimal segmentation changed views 0
+decimal early late 2005 2445
+independently segmented views 12
+A interval matching comparisons 110025 listed shifted 54.97700 50.00695
+A nearest matching comparisons 110025 listed shifted 52.13949 50.36991
+M interval matching comparisons 110025 listed shifted 59.17950 49.82762
+M nearest matching comparisons 110025 listed shifted 53.66491 49.70493

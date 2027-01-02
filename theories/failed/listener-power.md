@@ -4,6 +4,8 @@
 
 **At w = 0.5 all four tests pass. At their authors' own step, two do not.** Each test asks whether B moves toward A. We planted that movement, at a share `w` of the difference the test's own cue carries, into its scored targets and reran its scoring. At the proposed step every primary gain cleared its planned size, but quarter step and third gap each failed one planned condition. On the real data all four gains are negative.
 
+**One mark for two whales** · note of 29 December 2026 by @egbred with Claude Code, [#5019](https://github.com/DenisSergeevitch/whales2human/pull/5019). How many tests are blind at their own step depends on marks that S01 and S19A give to two whales at once, perhaps for two clicks that came too close together ([list and scenarios](../../experiments/shared-click/README.md)). With two clicks a little apart it is one test in 11 of 20 draws, none in 7 and two in 2. Moving about as many clicks of other codas by up to 4 ms changes it in 12 of 20 as well, so the count rests on few cases. All four see the effect at w = 0.5 every time.
+
 | Test | Real data (w = 0) | Gain at the author's step | All planned conditions at that step | Smallest tried w passing all |
 | --- | ---: | ---: | --- | ---: |
 | [Quarter step](quarter-step.md) | −5.895 ms | +4.481 ms (w 0.25, needs 2) | Fail: sign-flip tail .055, limit .05 | 0.5 |

@@ -1,0 +1,28 @@
+planned: each date left out, k0 and k1
+  without sw061 (107 pairs): +0.544 +0.570
+  without sw078 (18 pairs): +0.445 +0.393
+  without sw085 (62 pairs): +0.371 +0.326
+  without sw090 (30 pairs): +0.469 +0.425
+  without sw091 (2 pairs): +0.454 +0.408
+  without sw100 (8 pairs): +0.508 +0.460
+  without sw114 (9 pairs): +0.455 +0.390
+  without sw119 (3 pairs): +0.457 +0.412
+  without sw133 (11 pairs): +0.437 +0.385
+  without sw134 (1 pairs): +0.454 +0.406
+each date counted once: +0.360 +0.306
+ten motion terms: k +0.347
+date averages removed: k +0.545, with motion +0.466
+recording averages removed (44): k +0.375 (+0.218 to +0.391), with motion +0.364
+wearer started second (134): true partner +0.502, a neighbour within 60 s +0.267
+the wearer's tempo on its motion (log units): {'vertical': -0.041, 'log depth': 0.029}
+new days, first gap: 82 pairs, slope +0.659 (+0.212 to +0.811), a neighbour +0.363; B began before A's first gap was over: 30 pairs, +0.525
+  positive control, B's own earlier gaps on its later ones: +0.697 (+0.560 to +0.753)
+S19A, first gap: 277 pairs, slope +0.640 (+0.477 to +0.859), a neighbour +0.385; B began before A's first gap was over: 129 pairs, +0.793
+  positive control, B's own earlier gaps on its later ones: +0.568 (+0.502 to +0.730)
+fairer bands for few units
+  B, k0: +0.454, expanded (+0.216 to +0.867), jackknife (+0.165 to +0.744)
+  B, k1 - k0/2: +0.180, expanded (-0.042 to +0.422), jackknife (-0.095 to +0.454)
+  B, share of k0 left with motion: +0.895, expanded (+0.328 to +1.302), jackknife (+0.558 to +1.233)
+  B, ten motion terms, k - k0/2: +0.120, expanded (-0.433 to +0.284), jackknife (+0.003 to +0.236)
+  A, excess: -0.088, expanded (-0.299 to +0.124), jackknife (-0.327 to +0.151)
+  first gap on the new days (14 units): +0.659, expanded (+0.101 to +0.826), jackknife (+0.196 to +1.122)

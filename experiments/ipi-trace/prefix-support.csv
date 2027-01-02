@@ -1,0 +1,6 @@
+group,queries,empty,single,missed,ambiguous,ambiguous_missed,timing_cut,pulse_cut
+sw078,18,0,18,0,0,0,0.0007334,3
+sw090,370,0,83,0,287,0,0.0006834,2
+sw091,104,0,5,0,99,0,0.0009027,3
+sw119,132,0,79,0,53,0,0.0006834,3
+sw133,18,0,6,0,12,0,0.0007334,3

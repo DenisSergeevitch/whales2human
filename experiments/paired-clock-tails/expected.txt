@@ -1,0 +1,7 @@
+Integer tables with fixed margins and zero covariance: 97
+s=2.5 ms, +1 ms, all 64 decided. Low 4, independent 13, high 16.
+Same absolute differences, matrix vs transpose: 12 8
+s=6.6 ms, +1 ms, all 64 decided. Low 4, independent 13, high 16.
+Same absolute differences, matrix vs transpose: 12 8
+PASS 32 clock combinations, 27 propagation ranges, 5 zero-failure bounds, all 3 CSV replays
+All checks passed.

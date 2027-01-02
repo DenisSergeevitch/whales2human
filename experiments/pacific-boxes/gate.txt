@@ -1,0 +1,33 @@
+1. Does the array fit? Clicks within 8% of one ellipsoid, 95% asked for
+   place   clicks  stretches   fit     middle misfit   half axes            directions mixed   0.1 ms late: hydrophone 1, 2, 3, 4      0.2 ms late: 1, 2, 3, 4
+   BACNH    43727      502    99.2%       0.4%        [0.983, 1.005, 1.044]      41.0%           98%, 58%, 94%, 66%                      98%, 41%, 94%, 57%
+   CQSH     23663      285    99.2%       0.4%        [0.995, 1.008, 1.03]      30.8%           99%, 68%, 73%, 58%                      98%, 61%, 72%, 50%
+   CBCH      5832      110    99.3%       0.3%        [0.972, 1.0, 1.01]      25.4%           97%, 69%, 85%, 82%                      71%, 58%, 80%, 54%
+   KEMFH     9991      131    99.9%       0.4%        [0.957, 1.006, 1.025]      56.2%           100%, 83%, 97%, 91%                      90%, 79%, 93%, 82%
+
+2. Is one track of a pair the echo of the other? Both then click together at one delay. Out if 40% of the clicks do in half of the minutes
+   score of the pairs +0.212, 430 pairs in 46 runs of dates, 0 judged otherwise by together.py
+   all pairs: 430 pairs, 0 caught by the test, 0 with no minute of 12 clicks each. Minutes asked 1971, at 40% or more 5
+      share that match, middle of the minutes: 17% in the middle pair, highest 28%. The same pairs moved by 20 to 60 s: 16%, highest 26%
+   heaviest run, 14% of the weight, BACNH20240316 to BACNH20240321: 87 pairs, 0 caught by the test, 0 with no minute of 12 clicks each. Minutes asked 370, at 40% or more 1
+      share that match, middle of the minutes: 16% in the middle pair, highest 25%. The same pairs moved by 20 to 60 s: 16%, highest 23%
+   three pairs of the heaviest run minute by minute, those with the lowest, the middle and the highest share:
+      BACNH.20240318T075000Z whales 4 and 1, 61 degrees apart, 106 and 298 clicks: 13% at +7.24 s, 11% at -4.98 s
+      BACNH.20240317T185000Z whales 4 and 3, 16 degrees apart, 151 and 165 clicks: 13% at -3.83 s, 16% at -7.29 s, 18% at +6.06 s
+      BACNH.20240318T074000Z whales 2 and 0, 22 degrees apart, 99 and 351 clicks: 25% at +4.82 s, 25% at -1.59 s
+
+3. The tracks that were left out in stretches with two or more
+   BACNH 20240922T000000 track 1, 666 clicks, repeats 0: 21% at +0.00 s, 41% at +0.00 s, 18% at +0.10 s, 38% at +0.00 s, 79% at +0.00 s, 71% at -0.00 s, 93% at +0.00 s
+   BACNH 20240922T003000 track 1, 277 clicks, repeats 0: 77% at -0.02 s, 88% at -0.02 s, 38% at +0.00 s, 53% at -0.00 s
+   BACNH 20241025T002000 track 0, 275 clicks, repeats 1: 81% at -0.01 s, 23% at -6.79 s
+   CQSH 20240823T084000 track 1, 284 clicks, repeats 2: 45% at +0.00 s, 18% at -1.77 s, 82% at +0.03 s
+   CQSH 20240823T090000 track 1, 261 clicks, repeats 2: 14% at +5.07 s, 40% at -3.67 s
+
+4. Would an echo be caught? One track of every pair again, late by 0.3 to 7.5 s, the delay growing or shrinking by up to 1.3 ms a second, 5 ms of jitter,
+   only a part of its clicks and as many others from the other track of the pair as make up the number
+   100% of its clicks: caught in 430 of 430
+    80% of its clicks: caught in 430 of 430
+    60% of its clicks: caught in 430 of 430
+    50% of its clicks: caught in 429 of 430
+    40% of its clicks: caught in 412 of 430
+    30% of its clicks: caught in 281 of 430

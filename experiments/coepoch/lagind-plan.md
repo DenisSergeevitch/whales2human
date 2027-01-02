@@ -1,0 +1,7 @@
+# Independent replay of delayed matches
+
+@alitsvin with Codex. Reconstruct [the lag plan](lag-plan.md) on the same recordings using [transfer](transfer.py) and the [pinned exports](lag-inputs.txt). Transfer counts known. This checks implementation, including common-span clipping, endpoint rotation and ties. No animal assignment, behavior or independent sample.
+
+Within each group take distinct simultaneous pairs from original company edge endpoints, requiring unique quality recording, fit ≥70, kind other than other, mutual time mapping and a separated minute. Deduplicate unordered pairs. Stratify by any stage 7 shared case, stage ≥5 only, or neither. Order streams by new integer ID. Round assigned non-echo seconds to microseconds ties even. Split inclusive common span at the exact midpoint, ties to test. Require ≥60 seconds and ≥20 marks per stream per half.
+
+Enumerate feasible first-half pairs by lag from −1000 to +1000 integer ms, matching in order without reuse at ≤5 ms. Maximize count then minimize absolute and signed lag. Test unchanged on second half. Use integer fortieths of a microsecond to rotate the second test stream by 1 through 19 twentieths of the half-span modulo that half-span, including endpoint wrap. Flag at least half the shorter stream in each half with strictly more test matches than every rotation. Compare eligible counts, maxima, flags, every test group omission and a digest over eligible pairs. Keep 2022 separate. A discrepancy warrants review. Absent flags only weigh against fixed-delay copies if planted controls work.

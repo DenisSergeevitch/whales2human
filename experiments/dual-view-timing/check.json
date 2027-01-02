@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "eligible_pairs": 374,
+  "date_groups": 5,
+  "max_difference": 8.881784197001252e-15,
+  "held_gap_mutation": true,
+  "pure_scale_recovered": true,
+  "swap_sign_invariance": true
+}

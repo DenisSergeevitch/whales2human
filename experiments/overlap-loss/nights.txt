@@ -1,0 +1,11 @@
+2017-07-16: 151 calls, local pairs 9 at 1.5 to 4 degrees, 5 at 4 to 15
+2017-07-31: 244 calls, local pairs 5 at 1.5 to 4 degrees, 9 at 4 to 15
+2017-09-18: 321 calls, local pairs 9 at 1.5 to 4 degrees, 21 at 4 to 15
+2017-10-28: 330 calls, local pairs 11 at 1.5 to 4 degrees, 19 at 4 to 15
+four encounters together: 34 and 54. 19 July (T-1475): 82 and 124
+a gap of 0.68 against 1.64 is found (one-sided 0.025) in
+  11% of made-up studies with 34 and 54 local pairs
+  28% of made-up studies with 68 and 108 local pairs
+  57% of made-up studies with 136 and 216 local pairs
+  79% of made-up studies with 204 and 324 local pairs
+  89% of made-up studies with 272 and 432 local pairs

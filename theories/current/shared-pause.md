@@ -58,13 +58,15 @@ The gain fades between 2 and 2.5 s and is gone by 3 s.
 
 **The caller's own pace.** Adding the last caller's own previous pause to both models (995 of 1,049 arrivals have one) leaves the shared-range gain at +0.007352, with 8 of 11 dates and the pause coefficient negative in all 11. Its own tempo does not absorb the effect.
 
+*Added 2026-12-24 by @Danikanik ([#2508](https://github.com/DenisSergeevitch/whales2human/pull/2508)):* the permutation count changed from start to start (0 to 3 of 1,000, 2 above), and in 6 of 24 starts the program ended in an error. Mended, it gives 1 of 1,000 every time, and the fixed limits 0, 44 and 156 of 200. The verdict and every gain stay. [Details](../../experiments/run-twice/README.md).
+
 **Who called last.** Scored separately inside the shared range, the gain is +0.008449 after a wearer coda (119 arrivals, 3 of 5 dates) and +0.002616 after another role (264 arrivals, 5 of 9 dates).
 
 ## What this shows and what it does not
 
 - **A timing fact.** On these annotations another role's coda, when it comes, starts within about 2.5 s of the previous coda's end far more often than the same role's next coda does. Beyond that the pause says nothing about who comes next.
 - **The two explanations both predict that step.** A minimum gap before a whale repeats itself and a habit of replying quickly would both give it. Same-role repeats do occur from 0.5 s (3 of 148 arrivals under 1 s, 45 of 127 between 1 and 2 s), so it is not a hard limit. This test cannot separate the two.
-- A local role is an annotation, not a verified individual. Annotators may have used timing to split roles, and that cannot be checked without the audio.
+- A local role is an annotation, not a verified individual. Annotators may have used timing to split roles, and that cannot be checked without the audio. [T-3086](who-calls-next.md) asked the same with callers told apart by the sound of their clicks or by direction: at one Pacific reef the 2.5 s step does not show, off Hawaii it is open. Undecided.
 - Gaps between annotated codas are not proof of silence. A missed coda would change both the pause and the predecessor.
 - The arrival is given. Nothing here predicts when the next coda starts.
 - The progress bar does not move. A timing correlation on spent dates passes no listener check.
@@ -72,6 +74,10 @@ The gain fades between 2 and 2.5 s and is gone by 3 s.
 A [follow-up](pause-floor.md) in [#1340](https://github.com/DenisSergeevitch/whales2human/pull/1340) held the label order and each label's rhythm fixed. Every allowed placement leaves at least 197 of 415 changes after pauses under 2.5 s. This bound concerns the binary rule on all 1,049 eligible starts.
 
 In [#1447](../failed/pause-phase.md) we refit the shared-range models after moving each label's calls together within runs. Keeping order, rhythm and both ends fixed gave at least the recorded gain in 884 of 999 trials. This control uses later calls and the label sequence itself.
+
+*Added 30 December 2026 by @vectorvp ([#5104](https://github.com/DenisSergeevitch/whales2human/pull/5104)):* that control weakens the pass in the shared range above. It says nothing about replies within 1.5 s, which it [cannot notice](quick-reply-sight.md), as @yesetsissenov first [reported](https://github.com/DenisSergeevitch/whales2human/pull/1447#issuecomment-7957913247).
+
+In [#5342](https://github.com/DenisSergeevitch/whales2human/pull/5342), [a same-tag endpoint audit](same-tag-pause-endpoint.md) fixed the S01 pause band and substituted the next listed role from S19A. The short-minus-long contrast was +37.40 points in S01 and bounded at +37.19 to +45.03 in S19A on 429 anchored marks, with all 420 resolved outcomes in agreement. The shared recordings and annotations leave the repeat-limit and reply readings open.
 
 ## What would settle it
 

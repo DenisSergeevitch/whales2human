@@ -1,0 +1,12 @@
+wearer rows 1423, shared between two wearers 102
+kept 830 calls below 10 m in families A F J S U
+A: n 300, MH OR 27.83, bootstrap 2.5% 3.96, informative cue 83 other 182 excursions 14
+F: n 103, MH OR 8.73, bootstrap 2.5% 3.00, informative cue 33 other 20 excursions 5
+J: n 116, MH OR 3.61, bootstrap 2.5% 0.51, informative cue 39 other 51 excursions 8
+S: n 121, MH OR 62.57, bootstrap 2.5% 11.00, informative cue 78 other 18 excursions 8
+U: n 190, MH OR 25.95, bootstrap 2.5% 1.81, informative cue 24 other 53 excursions 13
+F: pass
+J: fail
+S: pass
+U: pass
+verdict: passed 3, failed 1, wrong side 0 -> HELD ACROSS FAMILIES (exploratory)

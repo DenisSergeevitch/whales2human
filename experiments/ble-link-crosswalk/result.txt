@@ -1,0 +1,33 @@
+2019-10-30T11:05:27Z raw_old reference [49, 94] our lags [-225.97, 49.16, 94.12] near 2
+2019-10-30T11:05:27Z raw_new reference [49, 94] our lags [-225.94, 49.16, 94.09] near 2
+2019-10-30T11:07:27Z raw_old reference [-221, 30, 52, 78] our lags [-220.81, 51.5, 29.94, 77.25] near 4
+2019-10-30T11:07:27Z raw_new reference [-221, 30, 52, 78] our lags [-220.81, 51.5, 29.94, 77.25] near 4
+2019-10-31T10:07:27Z raw_old reference [-26, 132] our lags [-52.44, -26.16] near 1
+2019-10-31T10:07:27Z raw_new reference [-26, 132] our lags [-52.44, -26.16] near 1
+2019-11-05T18:46:27Z raw_old reference [511, 750] our lags [546.56, 510.81] near 1
+2019-11-05T18:46:27Z raw_new reference [511, 750] our lags [] near 0
+2019-11-05T18:47:27Z raw_old reference [512, 665] our lags [511.94, 665.06] near 2
+2019-11-05T18:47:27Z raw_new reference [512, 665] our lags [512.0, 665.06] near 2
+vertical date links pairs redetected mark_loss group_loss selection_loss retained shared gained delays_both_one_none
+raw_old all 286 15096 14226 1 0 155 130 95 60 58 32 5
+raw_old 2019-10-28 12 793 757 0 0 12 0 0 0 0 0 0
+raw_old 2019-10-30 44 2319 2226 0 0 26 18 18 11 11 4 3
+raw_old 2019-10-31 28 1398 1287 0 0 14 14 9 13 5 4 0
+raw_old 2019-11-01 22 1211 1169 0 0 7 15 10 8 6 4 0
+raw_old 2019-11-02 90 4586 4305 1 0 38 51 34 15 25 9 0
+raw_old 2019-11-04 6 375 364 0 0 6 0 0 1 0 0 0
+raw_old 2019-11-05 48 2502 2378 0 0 27 21 16 3 7 8 1
+raw_old 2019-11-06 26 1261 1102 0 0 15 11 8 9 4 3 1
+raw_old 2019-11-11 10 651 638 0 0 10 0 0 0 0 0 0
+raw_new all 286 15096 14226 1 0 159 126 93 59 56 33 4
+raw_new 2019-10-28 12 793 757 0 0 12 0 0 0 0 0 0
+raw_new 2019-10-30 44 2319 2226 0 0 27 17 19 10 11 5 3
+raw_new 2019-10-31 28 1398 1287 0 0 14 14 10 13 4 6 0
+raw_new 2019-11-01 22 1211 1169 0 0 7 15 10 8 5 5 0
+raw_new 2019-11-02 90 4586 4305 1 0 38 51 33 15 26 7 0
+raw_new 2019-11-04 6 375 364 0 0 6 0 0 1 0 0 0
+raw_new 2019-11-05 48 2502 2378 0 0 29 19 14 3 7 6 1
+raw_new 2019-11-06 26 1261 1102 0 0 16 10 7 9 3 4 0
+raw_new 2019-11-11 10 651 638 0 0 10 0 0 0 0 0 0
+raw_old [('mark', 1), ('no_passing_peak', 117), ('other_lag_or_hits', 8), ('outside_quartet', 30), ('retained', 130)]
+raw_new [('mark', 1), ('no_passing_peak', 118), ('other_lag_or_hits', 8), ('outside_quartet', 33), ('retained', 126)]

@@ -1,0 +1,22 @@
+# R4.x261.000.0022.zip of GRIIDC, packed anew for each download: compare the files inside
+5077009a35a2f10d28ea5b6b89d1344fa2ba03707583a8e0f7c0abccaa7f0323  Daily_activity_2015_N.csv
+caf05306009199719f931359a34bb4f55faa958b492a40ce9b1e2959d4260ac5  Daily_activity_2015_S.csv
+4deb4d883791d056f9ee037a94c9baeee4a8dd3dee2bec560956ab8b97dbcb19  Daily_activity_2015_W.csv
+78f251fd12adb971aa357458b36bdd11fd4f451d89b9d89017a6c6216df6672a  Daily_activity_2016_S.csv
+# R4.x261.000.0007.zip, files used
+386ec603dc9b49b5538d994ffe3d244eea72bae1b4129b072ae5485e42e61363  Buoy2_AllDisks.csv
+0874c0cade2517b46edf51d7071d8099957861db4bc177cbe7cd7745063f83de  Buoy3_AllDisks.csv
+cd35a87f4a6768bf170415c3cc2b98882159abfa4e45023368ef170856132976  Buoy4_AllDisks.csv
+50dbf9d8c8edb5646aed776a3ac95747df46ff66a2d2e899b560a4a1c0296d98  Buoy5_AllDisks.csv
+da82497efc1b84c6054f2f6301fdfb94246d60645a0c7d3f9036ce89f23d400c  Buoy9_AllDisks.csv
+5a879667fea5dd4830de2abef707b746fcf4c07bb6481f41bf794c6c48014e9e  Buoy10_AllDisks.csv
+# the same archive, used by origin.py only
+2e66a4598368aaa4fbed9a6210754f303f02a6218b9ab7e2ae2a0393d43cc777  Buoy1_AllDisks.csv
+1025aed09e3d6caad0951c7dfda1dfc8c51fe72affd81bc38e73f7a463867f26  Buoy6_AllDisks.csv
+# ship lists of T-2706
+c5b50c414030a04181fdee59402bd22ec45f9a73f175a1ea08ea011e82a1748a  passes_2015.csv
+d4f63387a3dff9481ef287bad94a9557dff874bee283bc29fd935250d7a979b5  passes_2016.csv
+# inventory of the recorders, in R4.x261.233.0005.zip
+6501d30f20209ef18a34d5cec3be9d271d3a3b873267302d01d90daaa34b1b4d  LADC-GEMM Acoustic files directory_updated.docx
+# R4.x267.180.0012.zip (S397G): the hash over its 218 XML members is in SOURCES.md
+# pieces of T-2802: commit a74c7736f75b8a179d7ebfa3887224f5e1a1ee72 of boris-timofeenko/whales2human

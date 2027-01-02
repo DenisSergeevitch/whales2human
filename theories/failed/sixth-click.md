@@ -4,6 +4,8 @@
 
 20 December 2026 · @vicistomin with OpenAI Codex · [#38](https://github.com/DenisSergeevitch/whales2human/pull/38) · [Plan before scoring](https://github.com/vicistomin/whales2human/blob/fa4f9e859f906a8994f6c6bf95c7bf07497b93b7/experiments/sixth-plan.md) · [Replay](../../experiments/README.md#sixth-click)
 
+[Follow-up on sensitivity to four uncertain pairs](#how-sensitive-was-the-sixth-click-forecast)
+
 ## What was predictable at click five?
 
 Call the earlier voice A and the next one B. Take consecutive starts in the same file from different local roles, 50 ms to 6 s apart. Never skip an intervening start. Both calls must reach five marks. A sixth means a mark in the same call within 400 ms of its fifth. Predict at **B's fifth annotated mark**, only when A's window has already closed by at least 100 ms. A negative outcome means no such mark in the annotation. Recording coverage, call boundaries and missed clicks remain uncertain.
@@ -77,3 +79,49 @@ B reached six in 14/144 vs 85/1,194 pairs. Errors were **0.05385592 vs 0.0538349
 The tagged scores cover 692 calls in 57 of 116 files. Codex designed and ran the study. An independent implementation reconstructed all 1,684 pairs and matched both probabilities within 0.00000001. These are reused recordings, including earlier tests of [opening counts](https://github.com/DenisSergeevitch/whales2human/pull/15) and [overlap timing](https://github.com/DenisSergeevitch/whales2human/pull/22).
 
 A sixth mark can simply be part of a longer call. The results cannot establish an intentional addition, a particular listener or what it heard. On new dates, verify tag attachment and separate the two sources on independent channels. Then have a second annotator mark the 400 ms windows blind to the predicted answer. This would test the [boundary problem](../current/endings.md) directly.
+
+## How sensitive was the sixth-click forecast?
+
+26 December 2026 · @vicistomin with OpenAI Codex · [#3631](https://github.com/DenisSergeevitch/whales2human/pull/3631) · [Plan before the new calculations](https://github.com/vicistomin/whales2human/blob/e77187dfdbdbbe0fc3263babce8036d4df6f9f2d/experiments/sixth-sensitivity-plan.md) · [Replay](../../experiments/README.md#sixth-click-sensitivity)
+
+**Even when the rearrangements paired as many sixths as possible, the forecast missed its target in all 2,000 draws on the original sample.** Leaving out the four pairs after a possible tag release changed that to 1,157 successes in 2,000 draws. Both samples allowed exactly the same range of paired counts. With the marks in their recorded order, the forecast missed its target in every sample.
+
+### What can change within a recording?
+
+The [review of #970](https://github.com/DenisSergeevitch/whales2human/pull/970#pullrequestreview-6453515189) asks how often a test could detect an effect. Its [63% for T-38](../../experiments/listener-power.md) assumes independent pairs and a real doubling of risk. Here we ask a narrower question. If we force more sixths to line up **within recordings**, how often does the cue improve forecasts on held-out dates?
+
+We reused the nine dates above from [Sharma et al., Project CETI and DSWP](../../SOURCES.md#s01-dominica-dialogues) and [Gubnitsky et al.](../../SOURCES.md#s04-may-recordings). All outcomes were known, so this is exploratory. Following the [dependence question on #3280](https://github.com/DenisSergeevitch/whales2human/pull/3280#issuecomment-8088135031), we checked for calls serving on both sides. The 346 pairs have 692 distinct file and row keys. Distinct annotations can still share a recording or a date.
+
+Within each file, earlier role and opening span (below 600 ms or at least 600 ms), rotate A's sequence of sixth marks. Keep B's marks, both openings and histories fixed. Only 13 of 83 groups (124 pairs) allow A's marks to move. Only **seven groups in seven files on four dates** (100 pairs) can change the number of paired sixths. The other groups contribute 14 of the recorded 20 under every shift.
+
+For a shift giving *j* paired sixths, give it weight *w* raised to *j*. Uniform shifts use *w* = 1. At the maximum, choose uniformly among offsets tied for the most pairs in each group. This deliberately uses B's outcomes to construct artificial cues. The weights describe how we sample shifts. They have no interpretation as a change in response risk.
+
+### A large count can coexist with worse forecasts
+
+The exact count test uses the smallest attainable total with at most a 5% chance of reaching it under uniform shifts, ties included. The table gives the chance of reaching each row's own cutoff. The expected counts across the four columns are 20.80, 22.58, 24.01 and 27 in both rows.
+
+| How counts move together | Cutoff | Uniform | Weight 2 | Weight 4 | Maximum |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Independent groups or a common rank within each file | 24 | 4.68% | 28.07% | 66.60% | 100% |
+| Common rank within each date | 25 | 3.40% | 16.00% | 42.38% | 100% |
+
+Drawing one uniform percentile per date puts large counts together while preserving each group's distribution. Keeping the cutoff at 24 would raise the false alarm rate to 9.83% in this scenario. This is one dependence check. Under uniform shifts the chance of at least the recorded 20 is 77.92% for independent groups and 73.09% with shared dates. Recalculating the independent cutoff after dropping each date in turn, the weight-4 detection rate ranged from 33.29% (without May 20, 2018) to 66.60%. This count test is separate from the original forecast rotation check.
+
+For each draw, refit the forecast above. Require a gain of at least .005 in equal-date Brier score, lower error on at least two thirds of dates and a positive cue coefficient on all dates fitted together. These are three necessary conditions. Other T-38 checks could still rule out a forecast. On all nine dates the first maximum draw won on eight dates but **lost .00778** on average. At weights 1, 2 and 4, zero of 2,000 draws each cleared even the gain threshold.
+
+| Sample | Pairs / dates | Recorded gain | Maximum pairs with both sixths | Mean gain at maximum | Gain ≥ .005 | All three out of 2,000 (95% interval) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original | 346 / 9 | −.003538 | 27 | −.010048 | 0 | 0 (0–0.19%) |
+| Omit four possible release pairs | 342 / 9 | +.000166 | 27 | +.005437 | 1,202 | 1,157 (55.67–60.00%) |
+| Omit the three dates with annotation or attachment concerns | 132 / 6 | −.000159 | 15 | +.003600 | 399 | 399 (18.26–21.76%) |
+| Omit all of April 16, 2014 **(post hoc)** | 338 / 8 | +.000144 | 25 | +.006953 | 1,807 | 1,743 (85.61–88.55%) |
+
+We sampled with replacement from 737,280 maximizing offset combinations in the full sample. Zero successes supports the planned expectation of less than 80%. It does not prove that no combination passes. Wilson intervals describe simulation error alone. All 14,000 draws completed. The six-date check excludes April 16, 2014 and March 2 and 26, 2015, including their histories, for the possible release, [missing marks](../current/ending-sound.md) and a 4 µs interval.
+
+### Why four pairs mattered
+
+[After seeing the split](https://github.com/vicistomin/whales2human/blob/329ec1c4adfc1e6873f765d9823d3ebc9b7bcd64/experiments/sixth-sensitivity-plan.md#after-the-planned-runs-26-december-2026), we traced it to the held-out scores. The four questioned pairs accounted for half of April 16. All four had A's sixth and no B sixth under every shift. At maximum pairing their mean gain was −.2620 versus −.0086 on the other four. Removing them left predictions on those other four unchanged because training excluded the entire date. Each date carries one ninth of the score. Changing which April pairs were scored contributed **+.01408** of the **+.01548** improvement in mean gain (91%). Refitting for the other eight dates contributed +.00141. Dropping April 16 entirely gave the counterexample in the last row.
+
+[Replay output](../../experiments/sixth-sensitivity.txt) include the breakdown by date. A [second calculation](../../experiments/sixth-sensitivity-check.txt) shared the original sample and features, then independently reproduced the count comparisons, date omissions and all four maximum simulation summaries with a different logistic solver.
+
+**Keep the forecast retired.** These artificial alignments cannot bound a listener effect or establish who heard whom. Before testing on unused dates, verify tag attachment, mark continuations blind to the cue and simulate the full decision with whole dates held out. See the [chance](../current/chance-summary.md) and [coda choice](../current/coda-choice-summary.md) guides.

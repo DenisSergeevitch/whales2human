@@ -1,0 +1,27 @@
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+first 1 7 60 [2092, 2101]
+first 10 7 60 [2092, 2100]
+first 25 7 60 [2092, 2100]
+first 50 15 186.7085 [2092, 2095, 2098, 2101]
+first 61 20 197.7085 [2092, 2095, 2096, 2098, 2101]
+first 62 infeasible
+first 75 infeasible
+first 100 infeasible
+second 1 24 60 [2166, 2169, 2171, 2173, 2181, 2182, 2186, 2190]
+second 10 24 145.73425 [2166, 2169, 2171, 2173, 2181, 2182, 2186, 2190]
+second 17 44 171.60635 [2166, 2168, 2171, 2174, 2180, 2182, 2186, 2190]
+second 18 infeasible
+second 25 infeasible
+second 50 infeasible
+second 75 infeasible
+second 100 infeasible
+joint 1 31 60 [2092, 2101, 2166, 2169, 2171, 2173, 2181, 2182, 2186, 2190]
+joint 10 31 145.73425 [2092, 2101, 2166, 2169, 2171, 2173, 2181, 2182, 2186, 2190]
+joint 17 51 171.60635 [2092, 2101, 2166, 2168, 2171, 2174, 2180, 2182, 2186, 2190]
+witness minimum spacing 17 worst error ms 9.094947017729282e-13
+joint 18 infeasible
+joint 25 infeasible
+joint 50 infeasible
+joint 75 infeasible
+joint 100 infeasible

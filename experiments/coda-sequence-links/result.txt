@@ -1,0 +1,220 @@
+Tags: short, incomplete, unparseable, longer, unsafe five, eligible five
+sw090a 2 0 0 38 0 294
+sw090b 3 0 0 49 0 245
+sw091a 1 0 0 20 0 98
+sw091b 0 0 0 12 0 118
+sw119a 2 0 0 4 0 89
+sw119b 2 0 0 5 1 86
+Roster eligible, unique, parent, selected 366 366 246 136
+Known A queries: width_ms, pool, reference, different, abstain, after deletion
+1 two 130 0 6 0
+1 panel 130 1 5 1
+1 date 130 1 5 2
+2 two 134 0 2 3
+2 panel 133 1 2 10
+2 date 133 1 2 18
+Alternatives: query tag, linked/other ms, apart s, section, present/lost/lost twice
+Order of flags: nearest, mutual, one-to-one, ordered. Y forced, ? optional, - absent.
+width 1 reverse_B False drop_short_gaps False
+date/query, rule, n pass same other skip may sub skip1 maybe twice forced2 possible2 size unique possible extra neither
+sw119 edges, longest reference subset 65 65
+sw119/A near 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/A mutual 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/A one 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/A order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/B near 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/B mutual 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/B one 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/B order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw090 edges, longest reference subset 155 155
+sw090/A near 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/A mutual 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/A one 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/A order 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/B near 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/B mutual 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/B one 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/B order 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw091 edges, longest reference subset 57 54
+alternative sw091a 1.54930 0.92500 7163.270 other Y-?- Y-?- YYY-
+alternative sw091a 0.30830 0.94170 18.641 same --?- Y-?- YYY-
+alternative sw091a 0.16670 0.87500 18.641 same --?- Y-?- YYY-
+sw091/A near 64 54 54 1 9 54 3 61 3 3 3 3 55 55 55 1 0
+sw091/A mutual 64 54 54 0 10 54 0 64 0 3 3 3 54 54 54 0 0
+sw091/A one 64 54 51 0 13 54 0 64 3 3 3 3 54 51 57 0 0
+sw091/A order 64 54 54 0 10 54 0 64 0 3 0 0 54 54 54 0 0
+alternative sw091b 0.15000 0.92500 7163.224 other --?- YYY- YYY-
+alternative sw091b 0.30830 0.87500 18.641 same --?- Y-?- YYY-
+alternative sw091b 0.16670 0.94170 18.641 same --?- Y-?- YYY-
+sw091/B near 64 54 54 0 10 54 3 61 3 3 3 3 54 54 54 0 0
+sw091/B mutual 64 54 54 0 10 54 1 63 1 3 3 3 54 54 54 0 0
+sw091/B one 64 54 51 0 13 54 1 63 3 3 3 3 54 51 57 0 0
+sw091/B order 64 54 54 0 10 54 0 64 0 3 0 0 54 54 54 0 0
+2014/A near 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/A mutual 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/A one 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/A order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/B near 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/B mutual 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/B one 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/B order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2015/A near 280 209 209 1 70 209 3 277 3 3 3 3 210 210 210 1 0
+2015/A mutual 280 209 209 0 71 209 0 280 0 3 3 3 209 209 209 0 0
+2015/A one 280 209 206 0 74 209 0 280 3 3 3 3 209 206 212 0 0
+2015/A order 280 209 209 0 71 209 0 280 0 3 0 0 209 209 209 0 0
+2015/B near 280 209 209 0 71 209 3 277 3 3 3 3 209 209 209 0 0
+2015/B mutual 280 209 209 0 71 209 1 279 1 3 3 3 209 209 209 0 0
+2015/B one 280 209 206 0 74 209 1 279 3 3 3 3 209 206 212 0 0
+2015/B order 280 209 209 0 71 209 0 280 0 3 0 0 209 209 209 0 0
+total/A near 366 274 274 1 91 274 3 363 3 3 3 3 275 275 275 1 0
+total/A mutual 366 274 274 0 92 274 0 366 0 3 3 3 274 274 274 0 0
+total/A one 366 274 271 0 95 274 0 366 3 3 3 3 274 271 277 0 0
+total/A order 366 274 274 0 92 274 0 366 0 3 0 0 274 274 274 0 0
+total/B near 366 274 274 0 92 274 3 363 3 3 3 3 274 274 274 0 0
+total/B mutual 366 274 274 0 92 274 1 365 1 3 3 3 274 274 274 0 0
+total/B one 366 274 271 0 95 274 1 365 3 3 3 3 274 271 277 0 0
+total/B order 366 274 274 0 92 274 0 366 0 3 0 0 274 274 274 0 0
+width 2 reverse_B False drop_short_gaps False
+date/query, rule, n pass same other skip may sub skip1 maybe twice forced2 possible2 size unique possible extra neither
+sw119 edges, longest reference subset 71 69
+alternative sw119a 0.01670 1.71670 8.677 same --?- Y-?- YYY?
+alternative sw119a 0.01670 1.70830 8.677 same --?- Y-?- YYY?
+sw119/A near 86 69 69 0 17 69 2 84 2 2 2 2 69 69 69 0 0
+sw119/A mutual 86 69 69 0 17 69 0 86 0 2 2 2 69 69 69 0 0
+sw119/A one 86 69 67 0 19 69 0 86 2 2 2 2 69 67 71 0 0
+sw119/A order 86 69 69 0 17 69 0 86 0 2 0 2 69 69 69 0 0
+alternative sw119b 0.01670 1.70830 8.677 same --?- Y-?- YYY?
+alternative sw119b 0.01670 1.71670 8.677 same --?- Y-?- YYY?
+sw119/B near 86 69 69 0 17 69 2 84 2 2 2 2 69 69 69 0 0
+sw119/B mutual 86 69 69 0 17 69 0 86 0 2 2 2 69 69 69 0 0
+sw119/B one 86 69 67 0 19 69 0 86 2 2 2 2 69 67 71 0 0
+sw119/B order 86 69 69 0 17 69 0 86 0 2 0 2 69 69 69 0 0
+sw090 edges, longest reference subset 163 160
+alternative sw090a 3.37160 1.83910 8498.300 other --?- --?- --Y-
+alternative sw090a 3.37160 1.45040 3836.553 other Y-?- Y-?- YYY-
+alternative sw090a 2.97020 1.49750 12.026 same Y-?? Y-?? YYYY
+sw090/A near 216 160 160 2 54 160 2 214 2 3 2 2 162 162 162 2 0
+sw090/A mutual 216 160 160 0 56 160 0 216 0 3 2 2 160 160 160 0 0
+sw090/A one 216 160 157 0 59 160 0 216 2 3 3 3 160 157 163 0 0
+sw090/A order 216 160 159 0 57 160 0 216 1 3 1 1 160 159 161 0 0
+alternative sw090b 0.20000 1.83910 8498.251 other --?- Y-Y- Y-Y-
+alternative sw090b 0.12380 1.49750 12.026 same --?? YYYY YYYY
+alternative sw090b 0.16330 1.45040 3836.532 other --?- YYY- YYY-
+sw090/B near 216 160 160 0 56 160 3 213 3 3 3 3 160 160 160 0 0
+sw090/B mutual 216 160 160 0 56 160 2 214 2 3 2 2 160 160 160 0 0
+sw090/B one 216 160 157 0 59 160 3 213 3 3 3 3 160 157 163 0 0
+sw090/B order 216 160 159 0 57 160 1 215 1 3 1 1 160 159 161 0 0
+sw091 edges, longest reference subset 85 57
+alternative sw091a 0.04240 1.60760 7320.130 other --?- Y-Y- Y-Y-
+alternative sw091a 0.02460 1.96460 105.283 other ---- ---- --?-
+alternative sw091a 0.02460 1.83540 22257.540 other --?- --?-
+alternative sw091a 0.02460 1.73960 22355.799 other --?- YY?-
+alternative sw091a 0.01440 1.72500 96.950 other --?- Y-?- YYY-
+alternative sw091a 0.01440 1.77970 7264.394 other ---- --?- --Y-
+alternative sw091a 0.01660 1.95830 7140.562 other --?- Y-?- YYY-
+alternative sw091a 0.02500 1.20000 22171.699 other --?- YY?-
+alternative sw091a 0.02500 1.72500 22190.102 other --?- --?-
+alternative sw091a 0.12500 1.70000 22228.513 other --?- YYY-
+alternative sw091a 0.01670 1.74550 96.950 other --?- Y-?- YYY-
+alternative sw091a 0.15000 1.11820 7163.270 other --?- YY?- YYY-
+alternative sw091a 0.29160 1.93340 7140.562 other --?- Y-?- YYY-
+alternative sw091a 0.28330 1.41660 15020.212 other --?- YYY-
+alternative sw091a 0.02510 1.69990 76.488 other --?- Y-?- YYY-
+alternative sw091a 1.54930 0.92500 7163.270 other Y-?- Y-?- YYY-
+alternative sw091a 0.31670 1.99850 14914.593 other --?- Y-Y-
+alternative sw091a 0.30830 1.80830 8.491 same --?- --?- --?-
+alternative sw091a 0.30830 0.94170 18.641 same --?- Y-?- YY?-
+alternative sw091a 0.30830 1.69540 14906.102 other --?- --?-
+alternative sw091a 0.58070 1.72830 76.488 other --?- Y-?- YYY-
+alternative sw091a 0.18580 1.79750 4.634 same --Y- YYY? YYY?
+alternative sw091a 2.31220 1.59240 107.817 other Y--- Y-?- YYY-
+alternative sw091a 2.31220 1.99170 4.634 same --Y- --?- --Y?
+alternative sw091a 0.01670 1.61670 14924.795 other --?- YYY-
+alternative sw091a 0.16670 1.81670 7320.130 other --?- ---- --?-
+alternative sw091a 0.16670 0.87500 18.641 same --?- Y-?- YY?-
+alternative sw091a 0.16670 1.77780 14887.461 other --?? --?Y
+sw091/A near 64 57 56 2 6 56 19 45 19 18 13 13 58 58 58 2 0
+sw091/A mutual 64 57 56 0 8 56 7 57 7 18 12 12 56 56 56 0 0
+sw091/A one 64 57 39 2 23 56 6 58 19 18 13 18 58 41 81 2 0
+sw091/A order 64 57 56 0 8 57 1 63 2 18 0 2 57 56 58 0 0
+alternative sw091b 0.04240 1.81670 7320.082 other --?- Y-?- Y-?-
+alternative sw091b 0.01440 1.74550 96.951 other --?- Y-?- YYY-
+alternative sw091b 0.01660 1.93340 7140.521 other --?- Y-?- YYY-
+alternative sw091b 0.46540 1.96460 105.283 other ---- Y-?- Y-?-
+alternative sw091b 0.01670 1.72500 96.951 other --?- Y-?- YYY-
+alternative sw091b 0.15000 0.92500 7163.224 other --?- YY?- YYY-
+alternative sw091b 0.29160 1.95830 7140.521 other --?- Y-?- YYY-
+alternative sw091b 0.00830 1.59240 107.813 other ---- YY?- YYY-
+alternative sw091b 0.02510 1.72830 76.489 other --?- Y-?- YYY-
+alternative sw091b 1.54930 1.77970 7264.348 other ---- --?- --Y-
+alternative sw091b 1.54930 1.11820 7163.224 other Y-?- Y-?- YYY-
+alternative sw091b 0.31670 1.80830 8.491 same --?- Y-?- Y-?-
+alternative sw091b 0.30830 0.87500 18.641 same --?- Y-?- YY?-
+alternative sw091b 0.58070 1.69990 76.489 other --?- Y-?- YYY-
+alternative sw091b 0.18580 1.99170 4.632 same --Y- Y-Y? Y-Y?
+alternative sw091b 2.31220 1.79750 4.632 same Y-Y- Y-?- YYY?
+alternative sw091b 0.16670 1.60760 7320.082 other --?- --?- --Y-
+alternative sw091b 0.16670 0.94170 18.641 same --?- Y-?- YY?-
+sw091/B near 64 57 56 2 6 56 16 48 16 18 16 16 66 66 66 10 0
+sw091/B mutual 64 57 56 0 8 56 2 62 2 18 12 12 56 56 56 0 0
+sw091/B one 64 57 39 2 23 56 1 63 16 18 13 18 58 41 81 2 0
+sw091/B order 64 57 56 0 8 57 0 64 1 18 0 2 57 56 58 0 0
+2014/A near 86 69 69 0 17 69 2 84 2 2 2 2 69 69 69 0 0
+2014/A mutual 86 69 69 0 17 69 0 86 0 2 2 2 69 69 69 0 0
+2014/A one 86 69 67 0 19 69 0 86 2 2 2 2 69 67 71 0 0
+2014/A order 86 69 69 0 17 69 0 86 0 2 0 2 69 69 69 0 0
+2014/B near 86 69 69 0 17 69 2 84 2 2 2 2 69 69 69 0 0
+2014/B mutual 86 69 69 0 17 69 0 86 0 2 2 2 69 69 69 0 0
+2014/B one 86 69 67 0 19 69 0 86 2 2 2 2 69 67 71 0 0
+2014/B order 86 69 69 0 17 69 0 86 0 2 0 2 69 69 69 0 0
+2015/A near 280 217 216 4 60 216 21 259 21 21 15 15 220 220 220 4 0
+2015/A mutual 280 217 216 0 64 216 7 273 7 21 14 14 216 216 216 0 0
+2015/A one 280 217 196 2 82 216 6 274 21 21 16 21 218 198 244 2 0
+2015/A order 280 217 215 0 65 217 1 279 3 21 1 3 217 215 219 0 0
+2015/B near 280 217 216 2 62 216 19 261 19 21 19 19 226 226 226 10 0
+2015/B mutual 280 217 216 0 64 216 4 276 4 21 14 14 216 216 216 0 0
+2015/B one 280 217 196 2 82 216 4 276 19 21 16 21 218 198 244 2 0
+2015/B order 280 217 215 0 65 217 1 279 2 21 1 3 217 215 219 0 0
+total/A near 366 286 285 4 77 285 23 343 23 23 17 17 289 289 289 4 0
+total/A mutual 366 286 285 0 81 285 7 359 7 23 16 16 285 285 285 0 0
+total/A one 366 286 263 2 101 285 6 360 23 23 18 23 287 265 315 2 0
+total/A order 366 286 284 0 82 286 1 365 3 23 1 5 286 284 288 0 0
+total/B near 366 286 285 2 79 285 21 345 21 23 21 21 295 295 295 10 0
+total/B mutual 366 286 285 0 81 285 4 362 4 23 16 16 285 285 285 0 0
+total/B one 366 286 263 2 101 285 4 362 21 23 18 23 287 265 315 2 0
+total/B order 366 286 284 0 82 286 1 365 2 23 1 5 286 284 288 0 0
+width 1 reverse_B True drop_short_gaps False
+date/query, rule, n pass same other skip may sub skip1 maybe twice forced2 possible2 size unique possible extra neither
+sw119 edges, longest reference subset 65 1
+sw119/A order 86 65 0 0 86 65 0 86 0 0 0 0 1 0 65 0 0
+sw119/B order 86 65 0 0 86 65 0 86 0 0 0 0 1 0 65 0 0
+sw090 edges, longest reference subset 155 1
+sw090/A order 216 155 0 0 216 155 0 216 0 0 0 0 1 0 155 0 0
+sw090/B order 216 155 0 0 216 155 0 216 0 0 0 0 1 0 155 0 0
+sw091 edges, longest reference subset 57 1
+sw091/A order 64 54 0 2 62 6 0 64 2 3 0 2 3 2 8 2 0
+sw091/B order 64 54 0 2 62 6 0 64 2 3 0 2 3 2 8 2 0
+2014/A order 86 65 0 0 86 65 0 86 0 0 0 0 1 0 65 0 0
+2014/B order 86 65 0 0 86 65 0 86 0 0 0 0 1 0 65 0 0
+2015/A order 280 209 0 2 278 161 0 280 2 3 0 2 4 2 163 2 0
+2015/B order 280 209 0 2 278 161 0 280 2 3 0 2 4 2 163 2 0
+total/A order 366 274 0 2 364 226 0 366 2 3 0 2 5 2 228 2 0
+total/B order 366 274 0 2 364 226 0 366 2 3 0 2 5 2 228 2 0
+width 1 reverse_B False drop_short_gaps True
+date/query, rule, n pass same other skip may sub skip1 maybe twice forced2 possible2 size unique possible extra neither
+Rows removed by 15 ms screen 0
+sw119 edges, longest reference subset 65 65
+sw119/A order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw119/B order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+sw090 edges, longest reference subset 155 155
+sw090/A order 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw090/B order 216 155 155 0 61 155 0 216 0 0 0 0 155 155 155 0 0
+sw091 edges, longest reference subset 57 54
+sw091/A order 64 54 54 0 10 54 0 64 0 3 0 0 54 54 54 0 0
+sw091/B order 64 54 54 0 10 54 0 64 0 3 0 0 54 54 54 0 0
+2014/A order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2014/B order 86 65 65 0 21 65 0 86 0 0 0 0 65 65 65 0 0
+2015/A order 280 209 209 0 71 209 0 280 0 3 0 0 209 209 209 0 0
+2015/B order 280 209 209 0 71 209 0 280 0 3 0 0 209 209 209 0 0
+total/A order 366 274 274 0 92 274 0 366 0 3 0 0 274 274 274 0 0
+total/B order 366 274 274 0 92 274 0 366 0 3 0 0 274 274 274 0 0

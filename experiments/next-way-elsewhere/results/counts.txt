@@ -1,0 +1,9 @@
+Blake Escarpment              4578 forecasts,  4032 with an outcome,  770 recordings,   95 days,  61 weeks worth  12.4,  325 with all neighbours more than 90 degrees away, 3949 with older whales
+Cape Hatteras                  279 forecasts,   191 with an outcome,   72 recordings,   38 days,  28 weeks worth   5.7,    4 with all neighbours more than 90 degrees away,  151 with older whales
+Charleston Bump                  4 forecasts,     4 with an outcome,    3 recordings,    2 days,   2 weeks worth   1.6,    0 with all neighbours more than 90 degrees away,    2 with older whales
+Gulf of Maine, second site      50 forecasts,    32 with an outcome,   17 recordings,    9 days,   8 weeks worth   3.8,    5 with all neighbours more than 90 degrees away,   23 with older whales
+Jacksonville                   134 forecasts,   107 with an outcome,   40 recordings,   17 days,  13 weeks worth   5.1,   25 with all neighbours more than 90 degrees away,   98 with older whales
+Northeast Channel             2234 forecasts,  1156 with an outcome,  594 recordings,  131 days,  59 weeks worth  25.5,  499 with all neighbours more than 90 degrees away,  996 with older whales
+Savannah Deep                  163 forecasts,   138 with an outcome,   47 recordings,   22 days,  19 weeks worth   6.3,   18 with all neighbours more than 90 degrees away,  102 with older whales
+Virginia Canyons              1119 forecasts,   748 with an outcome,  313 recordings,   97 days,  40 weeks worth  16.6,  137 with all neighbours more than 90 degrees away,  659 with older whales
+Wilmington                     160 forecasts,   124 with an outcome,   50 recordings,   27 days,  25 weeks worth  12.9,   21 with all neighbours more than 90 degrees away,   70 with older whales

@@ -1,0 +1,9 @@
+rows T-3399 calls coarse and we have a time for 2276 on 21 days; doubled in ETP 2274
+doubled in ETP but not coarse 287
+ETP gaps on a 25 ms grid rounded to 10 ms: coarse rows 0.977 of 7353 gaps
+  other rows, their gaps first rounded to 10 ms 0.399 of 64093 gaps
+ETP gap exactly 2 x S02 gap, in ms, coarse and doubled rows: 1.000
+commonest ETP gaps, ms {280: 430, 300: 600, 330: 530, 350: 462, 380: 387, 400: 329, 430: 369, 500: 344, 530: 325}
+4 clicks, median length ms: doubled rows ETP 1560, S02 780; other rows 676
+5 clicks, median length ms: doubled rows ETP 2270, S02 1135; other rows 701
+6 clicks, median length ms: doubled rows ETP 2560, S02 1280; other rows 1184

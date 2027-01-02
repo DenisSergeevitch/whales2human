@@ -1,0 +1,869 @@
+microphones,how,s,east,north,depth,published_east,published_north,off
+GHIJ,"full sound, depth searched",15,10302.9,14962.2,858.8,10022,15052,295.0
+GHIJ,"full sound, depth searched",35,10315.1,15000.5,857.7,10030,15096,300.7
+GHIJ,"full sound, depth searched",55,10316.3,15015.2,859.4,10027,15106,303.2
+GHIJ,"full sound, depth searched",75,10329.6,15058.4,876.0,10030,15149,313.0
+GHIJ,"full sound, depth searched",95,10335.9,15078.6,880.5,10041,15182,312.5
+GHIJ,"full sound, depth searched",115,10327.3,15091.5,877.0,10035,15203,312.8
+GHIJ,"full sound, depth searched",135,10341.7,15142.3,883.5,10041,15247,318.4
+GHIJ,"full sound, depth searched",155,10342.3,15168.3,884.1,10046,15268,312.6
+GHIJ,"full sound, depth searched",175,10344.8,15179.1,886.0,10041,15300,326.9
+GHIJ,"full sound, depth searched",195,10336.5,15202.6,878.1,10030,15333,333.1
+GHIJ,"full sound, depth searched",215,10302.1,15238.6,859.7,9997,15354,326.1
+GHIJ,"full sound, depth searched",235,10293.7,15258.0,848.8,9986,15376,329.5
+GHIJ,"full sound, depth searched",255,10274.0,15313.3,832.1,9986,15425,309.0
+GHIJ,"full sound, depth searched",275,10260.5,15335.2,828.3,9970,15451,312.7
+GHIJ,"full sound, depth searched",295,10262.4,15351.7,835.2,10024,15468,265.2
+GHIJ,"full sound, depth searched",315,10273.2,15389.1,824.8,9981,15511,316.6
+GHIJ,"full sound, depth searched",335,10278.5,15403.0,822.2,9986,15516,313.6
+GHIJ,"full sound, depth searched",355,10293.3,15414.7,820.6,10008,15538,310.8
+GHIJ,"full sound, depth searched",375,10312.7,15423.9,819.6,10030,15543,306.8
+GHIJ,"full sound, depth searched",395,10356.9,15433.6,828.9,10095,15538,281.9
+GHIJ,"full sound, depth searched",415,10396.5,15427.7,847.8,10122,15538,295.8
+GHIJ,"full sound, depth searched",435,10432.8,15419.7,865.0,10143,15538,313.1
+GHIJ,"full sound, depth searched",455,10464.0,15404.1,861.5,10186,15516,299.7
+GHIJ,"full sound, depth searched",475,10492.5,15394.7,865.9,10222,15511,294.5
+GHIJ,"full sound, depth searched",495,10512.5,15388.7,868.9,10235,15511,303.2
+GHIJ,"full sound, depth searched",535,10557.8,15427.8,885.9,10289,15538,290.5
+GHIJ,"full sound, depth searched",555,10560.1,15435.3,885.1,10300,15570,292.9
+GHIJ,"full sound, depth told",15,10022.6,15047.1,700.0,10022,15052,4.9
+GHIJ,"full sound, depth told",35,10022.6,15097.1,700.0,10030,15096,7.5
+GHIJ,"full sound, depth told",55,10022.6,15097.1,700.0,10027,15106,9.9
+GHIJ,"full sound, depth told",75,10022.6,15147.1,700.0,10030,15149,7.6
+GHIJ,"full sound, depth told",95,10022.6,15147.1,700.0,10041,15182,39.4
+GHIJ,"full sound, depth told",115,10022.6,15197.1,700.0,10035,15203,13.7
+GHIJ,"full sound, depth told",135,10072.6,15247.1,700.0,10041,15247,31.6
+GHIJ,"full sound, depth told",155,10022.6,15247.1,700.0,10046,15268,31.4
+GHIJ,"full sound, depth told",175,10022.6,15297.1,700.0,10041,15300,18.6
+GHIJ,"full sound, depth told",195,10022.6,15297.1,700.0,10030,15333,36.6
+GHIJ,"full sound, depth told",215,10022.6,15347.1,700.0,9997,15354,26.5
+GHIJ,"full sound, depth told",235,10022.6,15397.1,700.0,9986,15376,42.2
+GHIJ,"full sound, depth told",255,9972.6,15397.1,700.0,9986,15425,30.9
+GHIJ,"full sound, depth told",275,9972.6,15447.1,700.0,9970,15451,4.7
+GHIJ,"full sound, depth told",295,9972.6,15497.1,700.0,10024,15468,59.1
+GHIJ,"full sound, depth told",315,9972.6,15497.1,700.0,9981,15511,16.2
+GHIJ,"full sound, depth told",335,9972.6,15497.1,700.0,9986,15516,23.2
+GHIJ,"full sound, depth told",355,10022.6,15547.1,700.0,10008,15538,17.2
+GHIJ,"full sound, depth told",375,10022.6,15547.1,700.0,10030,15543,8.5
+GHIJ,"full sound, depth told",395,10072.6,15547.1,700.0,10095,15538,24.2
+GHIJ,"full sound, depth told",415,10122.6,15547.1,700.0,10122,15538,9.1
+GHIJ,"full sound, depth told",435,10122.6,15547.1,700.0,10143,15538,22.4
+GHIJ,"full sound, depth told",455,10172.6,15497.1,700.0,10186,15516,23.2
+GHIJ,"full sound, depth told",475,10222.6,15497.1,700.0,10222,15511,13.9
+GHIJ,"full sound, depth told",495,10222.6,15497.1,700.0,10235,15511,18.6
+GHIJ,"full sound, depth told",535,10272.6,15547.1,700.0,10289,15538,18.8
+GHIJ,"full sound, depth told",555,10272.6,15547.1,700.0,10300,15570,35.7
+GHIJ,"full sound, depth told",575,10322.6,15597.1,700.0,10327,15592,6.8
+GHIJ,"echoes taken out, depth searched",15,10013.5,15049.9,730.1,10022,15052,8.7
+GHIJ,"echoes taken out, depth searched",35,10017.1,15093.4,725.8,10030,15096,13.1
+GHIJ,"echoes taken out, depth searched",55,10018.4,15108.7,729.7,10027,15106,9.0
+GHIJ,"echoes taken out, depth searched",75,10022.4,15143.1,728.7,10030,15149,9.6
+GHIJ,"echoes taken out, depth searched",95,10032.5,15178.7,753.9,10041,15182,9.1
+GHIJ,"echoes taken out, depth searched",115,10020.5,15193.1,749.7,10035,15203,17.6
+GHIJ,"echoes taken out, depth searched",135,10030.5,15246.7,756.3,10041,15247,10.5
+GHIJ,"echoes taken out, depth searched",155,10033.5,15276.9,759.9,10046,15268,15.3
+GHIJ,"echoes taken out, depth searched",175,10036.0,15293.9,762.8,10041,15300,7.9
+GHIJ,"echoes taken out, depth searched",195,10003.3,15323.2,746.5,10030,15333,28.4
+GHIJ,"echoes taken out, depth searched",215,9990.7,15349.4,741.6,9997,15354,7.8
+GHIJ,"echoes taken out, depth searched",235,9982.0,15372.9,729.5,9986,15376,5.1
+GHIJ,"echoes taken out, depth searched",255,9976.2,15427.2,718.5,9986,15425,10.1
+GHIJ,"echoes taken out, depth searched",275,9966.0,15444.4,717.4,9970,15451,7.8
+GHIJ,"echoes taken out, depth searched",295,9954.2,15471.1,720.6,10024,15468,69.8
+GHIJ,"echoes taken out, depth searched",315,9968.4,15513.1,705.0,9981,15511,12.7
+GHIJ,"echoes taken out, depth searched",335,9977.3,15522.7,703.7,9986,15516,11.0
+GHIJ,"echoes taken out, depth searched",355,9988.0,15534.0,697.3,10008,15538,20.4
+GHIJ,"echoes taken out, depth searched",375,10018.8,15546.4,693.7,10030,15543,11.8
+GHIJ,"echoes taken out, depth searched",395,10062.1,15556.1,690.3,10095,15538,37.5
+GHIJ,"echoes taken out, depth searched",415,10103.7,15549.6,702.2,10122,15538,21.7
+GHIJ,"echoes taken out, depth searched",435,10131.4,15545.4,709.1,10143,15538,13.7
+GHIJ,"echoes taken out, depth searched",455,10181.0,15522.4,702.9,10186,15516,8.1
+GHIJ,"echoes taken out, depth searched",475,10204.9,15515.8,696.3,10222,15511,17.7
+GHIJ,"echoes taken out, depth searched",495,10235.9,15504.8,698.9,10235,15511,6.3
+GHIJ,"echoes taken out, depth searched",515,10245.4,15503.6,707.7,10268,15516,25.8
+GHIJ,"echoes taken out, depth searched",535,10282.3,15545.5,703.7,10289,15538,10.0
+GHIJ,"echoes taken out, depth searched",555,10287.7,15555.9,701.8,10300,15570,18.7
+GHIJ,"echoes taken out, depth searched",575,10315.3,15584.2,697.7,10327,15592,14.1
+GHIJ,"echoes taken out, depth told",15,10022.6,15047.1,700.0,10022,15052,4.9
+GHIJ,"echoes taken out, depth told",35,10022.6,15097.1,700.0,10030,15096,7.5
+GHIJ,"echoes taken out, depth told",55,10022.6,15097.1,700.0,10027,15106,9.9
+GHIJ,"echoes taken out, depth told",75,10022.6,15147.1,700.0,10030,15149,7.6
+GHIJ,"echoes taken out, depth told",95,10022.6,15147.1,700.0,10041,15182,39.4
+GHIJ,"echoes taken out, depth told",115,10022.6,15197.1,700.0,10035,15203,13.7
+GHIJ,"echoes taken out, depth told",135,10022.6,15247.1,700.0,10041,15247,18.4
+GHIJ,"echoes taken out, depth told",155,10022.6,15247.1,700.0,10046,15268,31.4
+GHIJ,"echoes taken out, depth told",175,10022.6,15297.1,700.0,10041,15300,18.6
+GHIJ,"echoes taken out, depth told",195,9972.6,15297.1,700.0,10030,15333,67.7
+GHIJ,"echoes taken out, depth told",215,9972.6,15347.1,700.0,9997,15354,25.4
+GHIJ,"echoes taken out, depth told",235,10022.6,15397.1,700.0,9986,15376,42.2
+GHIJ,"echoes taken out, depth told",255,9972.6,15397.1,700.0,9986,15425,30.9
+GHIJ,"echoes taken out, depth told",275,9972.6,15447.1,700.0,9970,15451,4.7
+GHIJ,"echoes taken out, depth told",295,9922.6,15447.1,700.0,10024,15468,103.5
+GHIJ,"echoes taken out, depth told",315,9972.6,15497.1,700.0,9981,15511,16.2
+GHIJ,"echoes taken out, depth told",335,9972.6,15497.1,700.0,9986,15516,23.2
+GHIJ,"echoes taken out, depth told",355,9972.6,15547.1,700.0,10008,15538,36.6
+GHIJ,"echoes taken out, depth told",375,10022.6,15547.1,700.0,10030,15543,8.5
+GHIJ,"echoes taken out, depth told",395,10072.6,15547.1,700.0,10095,15538,24.2
+GHIJ,"echoes taken out, depth told",415,10122.6,15547.1,700.0,10122,15538,9.1
+GHIJ,"echoes taken out, depth told",435,10122.6,15547.1,700.0,10143,15538,22.4
+GHIJ,"echoes taken out, depth told",455,10172.6,15497.1,700.0,10186,15516,23.2
+GHIJ,"echoes taken out, depth told",475,10172.6,15497.1,700.0,10222,15511,51.3
+GHIJ,"echoes taken out, depth told",495,10222.6,15497.1,700.0,10235,15511,18.6
+GHIJ,"echoes taken out, depth told",535,10272.6,15547.1,700.0,10289,15538,18.8
+GHIJ,"echoes taken out, depth told",555,10272.6,15547.1,700.0,10300,15570,35.7
+GHIJ,"echoes taken out, depth told",575,10322.6,15597.1,700.0,10327,15592,6.8
+GHIJ,echoes as ears,55,10019.5,15120.4,717.4,10027,15106,16.2
+GHIJ,echoes as ears,75,10023.0,15147.9,721.9,10030,15149,7.1
+GHIJ,echoes as ears,95,10029.3,15174.5,721.9,10041,15182,13.9
+GHIJ,echoes as ears,115,10019.4,15199.5,727.3,10035,15203,16.0
+GHIJ,echoes as ears,135,10017.4,15230.0,730.0,10041,15247,29.1
+GHIJ,echoes as ears,155,10031.1,15269.5,727.4,10046,15268,15.0
+GHIJ,echoes as ears,175,10020.1,15298.0,722.6,10041,15300,21.0
+GHIJ,echoes as ears,195,10005.6,15326.5,716.3,10030,15333,25.2
+GHIJ,echoes as ears,215,9990.4,15356.8,708.0,9997,15354,7.2
+GHIJ,echoes as ears,235,9983.5,15390.2,694.4,9986,15376,14.4
+GHIJ,echoes as ears,255,9973.1,15421.5,686.9,9986,15425,13.4
+GHIJ,echoes as ears,275,9956.6,15449.6,688.6,9970,15451,13.4
+GHIJ,echoes as ears,295,9956.4,15480.8,685.6,10024,15468,68.8
+GHIJ,echoes as ears,315,9963.4,15506.8,680.2,9981,15511,18.1
+GHIJ,echoes as ears,335,9978.3,15525.9,672.2,9986,15516,12.5
+GHIJ,echoes as ears,355,10003.4,15539.7,665.3,10008,15538,4.9
+GHIJ,echoes as ears,375,10033.7,15547.5,663.6,10030,15543,5.8
+GHIJ,echoes as ears,395,10069.7,15548.4,668.2,10095,15538,27.4
+GHIJ,echoes as ears,415,10066.4,15565.5,681.5,10122,15538,62.1
+GHIJ,echoes as ears,435,10083.6,15565.1,688.1,10143,15538,65.3
+GHIJ,echoes as ears,455,10126.6,15543.6,686.5,10186,15516,65.5
+GHIJ,echoes as ears,475,10188.3,15520.6,679.4,10222,15511,35.1
+GHIJ,echoes as ears,495,10231.9,15507.5,675.4,10235,15511,4.7
+GHIJ,echoes as ears,515,10255.2,15505.2,675.1,10268,15516,16.7
+GHIJ,echoes as ears,535,10274.8,15541.0,672.4,10289,15538,14.5
+GHIJ,echoes as ears,555,10295.8,15569.8,669.5,10300,15570,4.2
+GHIJ,echoes as ears,575,10318.2,15590.9,666.3,10327,15592,8.9
+GHIJ,"echoes as ears, mended numbers",55,10029.9,15121.4,708.7,10027,15106,15.7
+GHIJ,"echoes as ears, mended numbers",75,10031.6,15149.4,713.7,10030,15149,1.6
+GHIJ,"echoes as ears, mended numbers",95,10033.3,15176.7,716.6,10041,15182,9.3
+GHIJ,"echoes as ears, mended numbers",115,10032.6,15207.2,720.1,10035,15203,4.8
+GHIJ,"echoes as ears, mended numbers",135,10033.4,15239.5,723.6,10041,15247,10.7
+GHIJ,"echoes as ears, mended numbers",155,10036.8,15273.9,726.9,10046,15268,11.0
+GHIJ,"echoes as ears, mended numbers",175,10028.9,15300.9,720.7,10041,15300,12.1
+GHIJ,"echoes as ears, mended numbers",195,10016.9,15328.5,713.2,10030,15333,13.8
+GHIJ,"echoes as ears, mended numbers",215,10000.5,15358.5,705.4,9997,15354,5.7
+GHIJ,"echoes as ears, mended numbers",235,9993.3,15391.1,692.9,9986,15376,16.8
+GHIJ,"echoes as ears, mended numbers",255,9982.0,15422.7,684.8,9986,15425,4.6
+GHIJ,"echoes as ears, mended numbers",275,9963.8,15452.5,683.3,9970,15451,6.4
+GHIJ,"echoes as ears, mended numbers",295,9965.6,15480.1,686.9,10024,15468,59.7
+GHIJ,"echoes as ears, mended numbers",315,9974.3,15506.6,684.2,9981,15511,8.0
+GHIJ,"echoes as ears, mended numbers",335,9990.1,15532.0,673.0,9986,15516,16.5
+GHIJ,"echoes as ears, mended numbers",355,10016.7,15547.9,668.3,10008,15538,13.2
+GHIJ,"echoes as ears, mended numbers",375,10047.3,15555.8,666.3,10030,15543,21.5
+GHIJ,"echoes as ears, mended numbers",395,10082.0,15554.6,666.9,10095,15538,21.1
+GHIJ,"echoes as ears, mended numbers",415,10115.8,15549.3,673.9,10122,15538,12.8
+GHIJ,"echoes as ears, mended numbers",435,10148.7,15539.8,677.6,10143,15538,6.0
+GHIJ,"echoes as ears, mended numbers",455,10180.5,15525.8,677.3,10186,15516,11.2
+GHIJ,"echoes as ears, mended numbers",475,10215.1,15513.0,675.6,10222,15511,7.2
+GHIJ,"echoes as ears, mended numbers",495,10248.2,15507.9,675.5,10235,15511,13.6
+GHIJ,"echoes as ears, mended numbers",515,10279.8,15511.5,677.1,10268,15516,12.6
+GHIJ,"echoes as ears, mended numbers",535,10289.4,15543.7,677.1,10289,15538,5.7
+GHIJ,"echoes as ears, mended numbers",555,10305.4,15570.6,675.3,10300,15570,5.4
+GHI,"full sound, depth searched",415,9494.1,15804.8,513.1,10122,15538,682.2
+GHI,"full sound, depth searched",435,9492.1,15813.6,504.3,10143,15538,706.9
+GHI,"full sound, depth searched",455,9497.7,15808.8,464.7,10186,15516,748.0
+GHI,"full sound, depth searched",475,9551.7,15789.9,454.2,10222,15511,726.0
+GHI,"full sound, depth searched",495,9573.0,15783.3,441.8,10235,15511,715.8
+GHI,"full sound, depth searched",535,9482.0,15891.2,380.1,10289,15538,880.9
+GHI,"full sound, depth searched",555,9475.3,15907.0,370.7,10300,15570,890.9
+GHI,"full sound, depth searched",575,9523.9,15938.5,350.5,10327,15592,874.7
+GHI,"full sound, depth told",15,11408.0,14597.1,700.0,10022,15052,1458.8
+GHI,"full sound, depth told",35,11408.0,14647.1,700.0,10030,15096,1449.3
+GHI,"full sound, depth told",55,11408.0,14647.1,700.0,10027,15106,1455.3
+GHI,"full sound, depth told",75,11458.0,14697.1,700.0,10030,15149,1497.8
+GHI,"full sound, depth told",95,11408.0,14697.1,700.0,10041,15182,1450.5
+GHI,"full sound, depth told",115,11458.0,14697.1,700.0,10035,15203,1510.3
+GHI,"full sound, depth told",135,11458.0,14747.1,700.0,10041,15247,1502.6
+GHI,"full sound, depth told",155,11458.0,14747.1,700.0,10046,15268,1505.0
+GHI,"full sound, depth told",175,11458.0,14797.1,700.0,10041,15300,1503.6
+GHI,"full sound, depth told",195,11458.0,14797.1,700.0,10030,15333,1525.3
+GHI,"full sound, depth told",215,11458.0,14847.1,700.0,9997,15354,1546.5
+GHI,"full sound, depth told",235,11408.0,14847.1,700.0,9986,15376,1517.2
+GHI,"full sound, depth told",255,11408.0,14847.1,700.0,9986,15425,1535.0
+GHI,"full sound, depth told",275,11408.0,14897.1,700.0,9970,15451,1541.0
+GHI,"full sound, depth told",295,11408.0,14897.1,700.0,10024,15468,1497.2
+GHI,"full sound, depth told",315,11408.0,14947.1,700.0,9981,15511,1534.4
+GHI,"full sound, depth told",335,11408.0,14947.1,700.0,9986,15516,1531.6
+GHI,"full sound, depth told",355,11408.0,14997.1,700.0,10008,15538,1500.9
+GHI,"full sound, depth told",375,11408.0,14997.1,700.0,10030,15543,1482.2
+GHI,"full sound, depth told",395,11458.0,14997.1,700.0,10095,15538,1466.4
+GHI,"full sound, depth told",415,11458.0,14997.1,700.0,10122,15538,1441.4
+GHI,"full sound, depth told",435,11458.0,14997.1,700.0,10143,15538,1421.9
+GHI,"full sound, depth told",455,11508.0,14997.1,700.0,10186,15516,1420.2
+GHI,"full sound, depth told",475,11508.0,14947.1,700.0,10222,15511,1404.2
+GHI,"full sound, depth told",495,11508.0,14997.1,700.0,10235,15511,1372.8
+GHI,"full sound, depth told",535,11558.0,14997.1,700.0,10289,15538,1379.5
+GHI,"full sound, depth told",555,11558.0,14997.1,700.0,10300,15570,1382.3
+GHI,"full sound, depth told",575,11558.0,15047.1,700.0,10327,15592,1346.2
+GHI,"echoes taken out, depth searched",155,8613.8,15776.1,613.1,10046,15268,1519.6
+GHI,"echoes taken out, depth searched",175,8570.7,15811.5,620.6,10041,15300,1556.8
+GHI,"echoes taken out, depth searched",195,8662.7,15804.6,605.0,10030,15333,1446.4
+GHI,"echoes taken out, depth searched",215,8598.2,15857.5,605.5,9997,15354,1486.6
+GHI,"echoes taken out, depth searched",235,8599.1,15882.3,583.4,9986,15376,1476.4
+GHI,"echoes taken out, depth searched",255,8604.8,15946.8,561.4,9986,15425,1476.5
+GHI,"echoes taken out, depth searched",275,8577.4,15975.2,567.7,9970,15451,1487.9
+GHI,"echoes taken out, depth searched",295,8593.7,15996.4,581.3,10024,15468,1524.8
+GHI,"echoes taken out, depth searched",335,8551.3,16094.2,520.6,9986,15516,1546.9
+GHI,"echoes taken out, depth searched",355,8509.1,16137.7,492.5,10008,15538,1614.5
+GHI,"echoes taken out, depth searched",375,8575.3,16160.8,429.8,10030,15543,1580.4
+GHI,"echoes taken out, depth searched",395,8659.9,16138.1,415.1,10095,15538,1555.6
+GHI,"echoes taken out, depth searched",415,8575.2,16188.0,399.7,10122,15538,1677.8
+GHI,"echoes taken out, depth searched",435,8576.2,16197.0,385.6,10143,15538,1699.7
+GHI,"echoes taken out, depth searched",455,8544.7,16207.9,318.8,10186,15516,1781.2
+GHI,"echoes taken out, depth searched",475,8548.8,16211.0,275.4,10222,15511,1813.7
+GHI,"echoes taken out, depth searched",495,8586.4,16198.1,251.1,10235,15511,1786.0
+GHI,"echoes taken out, depth searched",535,8625.4,16262.5,200.4,10289,15538,1814.5
+GHI,"echoes taken out, depth searched",555,8572.2,16331.3,154.6,10300,15570,1888.1
+GHI,"echoes taken out, depth searched",575,8589.4,16357.1,126.8,10327,15592,1898.6
+GHI,"echoes taken out, depth told",15,10058.0,15047.1,700.0,10022,15052,36.4
+GHI,"echoes taken out, depth told",35,10108.0,15097.1,700.0,10030,15096,78.0
+GHI,"echoes taken out, depth told",55,10008.0,15097.1,700.0,10027,15106,20.9
+GHI,"echoes taken out, depth told",75,9958.0,15147.1,700.0,10030,15149,72.0
+GHI,"echoes taken out, depth told",115,10058.0,15197.1,700.0,10035,15203,23.8
+GHI,"echoes taken out, depth told",135,10058.0,15247.1,700.0,10041,15247,17.0
+GHI,"echoes taken out, depth told",155,10058.0,15247.1,700.0,10046,15268,24.1
+GHI,"echoes taken out, depth told",175,10058.0,15297.1,700.0,10041,15300,17.3
+GHI,"echoes taken out, depth told",195,10058.0,15297.1,700.0,10030,15333,45.5
+GHI,"echoes taken out, depth told",215,10058.0,15347.1,700.0,9997,15354,61.4
+GHI,"echoes taken out, depth told",235,10058.0,15347.1,700.0,9986,15376,77.6
+GHI,"echoes taken out, depth told",255,10058.0,15347.1,700.0,9986,15425,106.1
+GHI,"echoes taken out, depth told",275,10058.0,15397.1,700.0,9970,15451,103.2
+GHI,"echoes taken out, depth told",295,10058.0,15397.1,700.0,10024,15468,78.6
+GHI,"echoes taken out, depth told",315,10158.0,15397.1,700.0,9981,15511,210.5
+GHI,"echoes taken out, depth told",335,10158.0,15447.1,700.0,9986,15516,185.3
+GHI,"echoes taken out, depth told",355,10158.0,15447.1,700.0,10008,15538,175.4
+GHI,"echoes taken out, depth told",375,10108.0,15497.1,700.0,10030,15543,90.5
+GHI,"echoes taken out, depth told",395,10158.0,15497.1,700.0,10095,15538,75.1
+GHI,"echoes taken out, depth told",415,10158.0,15497.1,700.0,10122,15538,54.5
+GHI,"echoes taken out, depth told",475,10058.0,15597.1,700.0,10222,15511,185.2
+GHI,"echoes taken out, depth told",495,10058.0,15597.1,700.0,10235,15511,196.8
+GHI,"echoes taken out, depth told",535,10158.0,15597.1,700.0,10289,15538,143.7
+GHI,"echoes taken out, depth told",555,10208.0,15597.1,700.0,10300,15570,95.9
+GHI,"echoes taken out, depth told",575,10208.0,15647.1,700.0,10327,15592,131.1
+GHI,echoes as ears,55,9974.3,15135.4,718.9,10027,15106,60.4
+GHI,echoes as ears,75,9972.2,15165.1,724.3,10030,15149,60.0
+GHI,echoes as ears,95,9966.2,15195.7,728.0,10041,15182,76.0
+GHI,echoes as ears,115,9965.0,15226.7,732.9,10035,15203,73.9
+GHI,echoes as ears,135,9967.6,15258.3,736.5,10041,15247,74.3
+GHI,echoes as ears,155,9975.3,15291.1,738.1,10046,15268,74.3
+GHI,echoes as ears,175,9974.2,15315.2,728.4,10041,15300,68.5
+GHI,echoes as ears,195,9965.1,15342.5,720.2,10030,15333,65.6
+GHI,echoes as ears,215,9945.5,15376.2,716.3,9997,15354,56.0
+GHI,echoes as ears,235,9932.1,15410.4,704.2,9986,15376,63.9
+GHI,echoes as ears,255,9918.2,15442.3,697.8,9986,15425,69.9
+GHI,echoes as ears,275,9902.9,15471.0,700.5,9970,15451,70.0
+GHI,echoes as ears,295,9891.8,15504.4,695.9,10024,15468,137.1
+GHI,echoes as ears,315,9900.6,15532.0,690.1,9981,15511,83.1
+GHI,echoes as ears,335,9935.1,15551.7,683.6,9986,15516,62.1
+GHI,echoes as ears,355,9959.1,15568.1,676.5,10008,15538,57.4
+GHI,echoes as ears,375,9990.1,15574.6,673.8,10030,15543,50.9
+GHI,echoes as ears,395,10030.5,15569.4,676.2,10095,15538,71.7
+GHI,echoes as ears,415,10056.8,15569.9,683.4,10122,15538,72.6
+GHI,echoes as ears,435,10089.1,15561.6,686.8,10143,15538,58.8
+GHI,echoes as ears,455,10129.1,15542.6,685.5,10186,15516,62.8
+GHI,echoes as ears,475,10169.7,15528.1,681.9,10222,15511,55.0
+GHI,echoes as ears,495,10199.8,15525.5,679.9,10235,15511,38.1
+GHI,echoes as ears,515,10218.4,15536.0,679.7,10268,15516,53.4
+GHI,echoes as ears,535,10237.5,15561.9,678.6,10289,15538,56.8
+GHI,echoes as ears,555,10258.8,15585.9,676.3,10300,15570,44.1
+GHI,echoes as ears,575,10282.6,15607.5,672.9,10327,15592,47.1
+GHI,"echoes as ears, mended numbers",55,10033.7,15120.1,709.3,10027,15106,15.6
+GHI,"echoes as ears, mended numbers",75,10032.8,15149.1,714.5,10030,15149,2.8
+GHI,"echoes as ears, mended numbers",95,10027.4,15179.1,716.4,10041,15182,13.9
+GHI,"echoes as ears, mended numbers",115,10025.8,15209.9,720.7,10035,15203,11.5
+GHI,"echoes as ears, mended numbers",135,10030.0,15240.8,724.4,10041,15247,12.6
+GHI,"echoes as ears, mended numbers",155,10042.3,15271.5,726.7,10046,15268,5.1
+GHI,"echoes as ears, mended numbers",175,10025.1,15300.9,722.8,10041,15300,15.9
+GHI,"echoes as ears, mended numbers",195,10008.3,15329.9,716.4,10030,15333,22.0
+GHI,"echoes as ears, mended numbers",215,9997.1,15358.6,707.4,9997,15354,4.6
+GHI,"echoes as ears, mended numbers",235,9992.8,15390.6,693.5,9986,15376,16.1
+GHI,"echoes as ears, mended numbers",255,9985.2,15421.1,685.1,9986,15425,4.0
+GHI,"echoes as ears, mended numbers",275,9972.0,15449.0,685.1,9970,15451,2.9
+GHI,"echoes as ears, mended numbers",295,9958.6,15483.6,689.3,10024,15468,67.2
+GHI,"echoes as ears, mended numbers",315,9967.0,15510.3,685.9,9981,15511,14.0
+GHI,"echoes as ears, mended numbers",335,10003.8,15526.0,672.2,9986,15516,20.4
+GHI,"echoes as ears, mended numbers",355,10026.2,15544.0,668.1,10008,15538,19.2
+GHI,"echoes as ears, mended numbers",375,10055.7,15552.1,666.9,10030,15543,27.3
+GHI,"echoes as ears, mended numbers",395,10094.9,15547.8,668.5,10095,15538,9.8
+GHI,"echoes as ears, mended numbers",415,10114.3,15551.0,674.2,10122,15538,15.1
+GHI,"echoes as ears, mended numbers",435,10142.9,15543.8,677.5,10143,15538,5.8
+GHI,"echoes as ears, mended numbers",455,10183.3,15524.3,678.0,10186,15516,8.7
+GHI,"echoes as ears, mended numbers",475,10208.0,15517.7,678.1,10222,15511,15.6
+GHI,"echoes as ears, mended numbers",495,10235.9,15516.6,678.1,10235,15511,5.7
+GHI,"echoes as ears, mended numbers",515,10267.9,15520.9,678.1,10268,15516,4.9
+GHI,"echoes as ears, mended numbers",535,10288.6,15544.8,677.2,10289,15538,6.8
+GHI,"echoes as ears, mended numbers",555,10305.9,15569.8,675.0,10300,15570,5.9
+GIJ,"full sound, depth searched",275,10439.1,16502.7,552.6,9970,15451,1151.6
+GIJ,"full sound, depth searched",295,10397.8,16453.2,308.4,10024,15468,1053.7
+GIJ,"full sound, depth searched",335,10375.0,16435.8,139.2,9986,15516,998.7
+GIJ,"full sound, depth searched",355,10384.5,16435.7,115.6,10008,15538,973.4
+GIJ,"full sound, depth told",15,10572.6,16303.6,700.0,10022,15052,1367.4
+GIJ,"full sound, depth told",35,10572.6,16353.6,700.0,10030,15096,1369.7
+GIJ,"full sound, depth told",55,10572.6,16353.6,700.0,10027,15106,1361.7
+GIJ,"full sound, depth told",95,10572.6,16403.6,700.0,10041,15182,1332.3
+GIJ,"full sound, depth told",115,10572.6,16403.6,700.0,10035,15203,1315.5
+GIJ,"full sound, depth told",155,10572.6,16503.6,700.0,10046,15268,1343.2
+GIJ,"full sound, depth told",195,10522.6,16503.6,700.0,10030,15333,1270.0
+GIJ,"full sound, depth told",215,10522.6,16503.6,700.0,9997,15354,1264.1
+GIJ,"full sound, depth told",255,10472.6,16503.6,700.0,9986,15425,1183.3
+GIJ,"full sound, depth told",295,10472.6,16553.6,700.0,10024,15468,1174.7
+GIJ,"full sound, depth told",315,10472.6,16553.6,700.0,9981,15511,1152.7
+GIJ,"full sound, depth told",335,10472.6,16553.6,700.0,9986,15516,1146.1
+GIJ,"full sound, depth told",355,10472.6,16553.6,700.0,10008,15538,1116.8
+GIJ,"full sound, depth told",435,10622.6,16603.6,700.0,10143,15538,1168.6
+GIJ,"full sound, depth told",475,10672.6,16553.6,700.0,10222,15511,1135.8
+GIJ,"full sound, depth told",495,10672.6,16553.6,700.0,10235,15511,1130.7
+GIJ,"full sound, depth told",535,10722.6,16553.6,700.0,10289,15538,1104.3
+GIJ,"full sound, depth told",555,10722.6,16553.6,700.0,10300,15570,1070.6
+GIJ,"full sound, depth told",575,10722.6,16553.6,700.0,10327,15592,1039.8
+GIJ,"echoes taken out, depth searched",15,9935.8,14890.4,610.9,10022,15052,183.2
+GIJ,"echoes taken out, depth searched",35,9938.7,14933.2,596.7,10030,15096,186.7
+GIJ,"echoes taken out, depth searched",55,9949.3,14968.5,611.1,10027,15106,158.0
+GIJ,"echoes taken out, depth searched",75,9898.9,14896.3,529.4,10030,15149,284.7
+GIJ,"echoes taken out, depth searched",95,9899.9,14914.4,525.9,10041,15182,302.5
+GIJ,"echoes taken out, depth searched",115,9908.9,14972.0,546.4,10035,15203,263.2
+GIJ,"echoes taken out, depth searched",135,9892.2,14973.4,496.6,10041,15247,311.4
+GIJ,"echoes taken out, depth searched",175,9895.1,15056.8,503.6,10041,15300,283.6
+GIJ,"echoes taken out, depth searched",195,9853.1,15031.5,432.7,10030,15333,349.6
+GIJ,"echoes taken out, depth searched",215,9861.8,15109.8,469.7,9997,15354,279.1
+GIJ,"echoes taken out, depth searched",255,9747.7,15008.0,251.8,9986,15425,480.3
+GIJ,"echoes taken out, depth searched",275,9745.7,15085.7,276.7,9970,15451,428.6
+GIJ,"echoes taken out, depth searched",295,9753.8,15114.9,283.1,10024,15468,444.6
+GIJ,"echoes taken out, depth searched",335,9709.4,15054.4,130.8,9986,15516,538.1
+GIJ,"echoes taken out, depth searched",355,9702.0,15034.2,86.3,10008,15538,589.4
+GIJ,"echoes taken out, depth searched",375,9740.3,15045.7,74.7,10030,15543,575.5
+GIJ,"echoes taken out, depth searched",415,9825.7,15034.4,67.0,10122,15538,584.3
+GIJ,"echoes taken out, depth searched",455,9903.8,14979.3,63.9,10186,15516,606.4
+GIJ,"echoes taken out, depth searched",475,9961.8,14997.5,93.8,10222,15511,575.7
+GIJ,"echoes taken out, depth searched",495,9957.8,14940.9,54.6,10235,15511,633.9
+GIJ,"echoes taken out, depth searched",535,10041.2,15046.7,86.0,10289,15538,550.2
+GIJ,"echoes taken out, depth searched",555,10058.5,15080.1,97.8,10300,15570,546.2
+GIJ,"echoes taken out, depth searched",575,10089.9,15113.8,76.6,10327,15592,533.8
+GIJ,"echoes taken out, depth told",15,9972.6,15003.6,700.0,10022,15052,69.1
+GIJ,"echoes taken out, depth told",35,9972.6,15003.6,700.0,10030,15096,108.8
+GIJ,"echoes taken out, depth told",55,9972.6,15053.6,700.0,10027,15106,75.5
+GIJ,"echoes taken out, depth told",75,9972.6,15053.6,700.0,10030,15149,111.3
+GIJ,"echoes taken out, depth told",95,9972.6,15103.6,700.0,10041,15182,104.0
+GIJ,"echoes taken out, depth told",115,9972.6,15103.6,700.0,10035,15203,117.3
+GIJ,"echoes taken out, depth told",135,9972.6,15153.6,700.0,10041,15247,115.7
+GIJ,"echoes taken out, depth told",155,9972.6,15153.6,700.0,10046,15268,135.9
+GIJ,"echoes taken out, depth told",175,9972.6,15203.6,700.0,10041,15300,118.2
+GIJ,"echoes taken out, depth told",195,9972.6,15253.6,700.0,10030,15333,98.0
+GIJ,"echoes taken out, depth told",215,9972.6,15303.6,700.0,9997,15354,56.0
+GIJ,"echoes taken out, depth told",255,9922.6,15353.6,700.0,9986,15425,95.5
+GIJ,"echoes taken out, depth told",275,9922.6,15403.6,700.0,9970,15451,67.0
+GIJ,"echoes taken out, depth told",295,9922.6,15403.6,700.0,10024,15468,120.1
+GIJ,"echoes taken out, depth told",335,9972.6,15503.6,700.0,9986,15516,18.2
+GIJ,"echoes taken out, depth told",355,9972.6,15503.6,700.0,10008,15538,49.3
+GIJ,"echoes taken out, depth told",375,10022.6,15553.6,700.0,10030,15543,13.0
+GIJ,"echoes taken out, depth told",395,10072.6,15553.6,700.0,10095,15538,27.3
+GIJ,"echoes taken out, depth told",415,10122.6,15553.6,700.0,10122,15538,15.6
+GIJ,"echoes taken out, depth told",435,10122.6,15553.6,700.0,10143,15538,25.7
+GIJ,"echoes taken out, depth told",455,10172.6,15503.6,700.0,10186,15516,18.2
+GIJ,"echoes taken out, depth told",475,10172.6,15503.6,700.0,10222,15511,50.0
+GIJ,"echoes taken out, depth told",495,10222.6,15503.6,700.0,10235,15511,14.4
+GIJ,"echoes taken out, depth told",535,10272.6,15553.6,700.0,10289,15538,22.7
+GIJ,"echoes taken out, depth told",555,10272.6,15553.6,700.0,10300,15570,31.9
+GIJ,"echoes taken out, depth told",575,10322.6,15603.6,700.0,10327,15592,12.4
+GIJ,echoes as ears,55,10005.1,15091.3,708.1,10027,15106,26.4
+GIJ,echoes as ears,75,10006.2,15118.0,712.0,10030,15149,39.1
+GIJ,echoes as ears,95,10008.1,15145.3,714.7,10041,15182,49.3
+GIJ,echoes as ears,115,10008.1,15178.1,719.3,10035,15203,36.6
+GIJ,echoes as ears,135,10009.4,15211.6,722.4,10041,15247,47.4
+GIJ,echoes as ears,155,10013.2,15245.1,722.8,10046,15268,40.0
+GIJ,echoes as ears,175,10007.9,15278.1,717.2,10041,15300,39.7
+GIJ,echoes as ears,195,9998.0,15310.5,710.0,10030,15333,39.1
+GIJ,echoes as ears,215,9983.0,15341.9,701.2,9997,15354,18.5
+GIJ,echoes as ears,235,9970.7,15374.2,691.9,9986,15376,15.4
+GIJ,echoes as ears,255,9957.6,15404.6,686.0,9986,15425,35.0
+GIJ,echoes as ears,275,9943.0,15432.3,684.8,9970,15451,32.9
+GIJ,echoes as ears,295,9943.6,15457.0,683.4,10024,15468,81.1
+GIJ,echoes as ears,315,9953.3,15484.6,679.7,9981,15511,38.3
+GIJ,echoes as ears,335,9973.2,15516.3,673.0,9986,15516,12.8
+GIJ,echoes as ears,355,9998.9,15531.1,666.4,10008,15538,11.4
+GIJ,echoes as ears,375,10029.0,15538.3,663.5,10030,15543,4.9
+GIJ,echoes as ears,395,10063.8,15537.3,665.2,10095,15538,31.2
+GIJ,echoes as ears,415,10096.9,15530.3,670.9,10122,15538,26.3
+GIJ,echoes as ears,435,10129.8,15520.0,674.0,10143,15538,22.4
+GIJ,echoes as ears,455,10162.5,15506.4,674.0,10186,15516,25.4
+GIJ,echoes as ears,475,10197.5,15494.9,672.7,10222,15511,29.4
+GIJ,echoes as ears,495,10231.1,15490.5,673.0,10235,15511,20.8
+GIJ,echoes as ears,515,10263.2,15493.9,675.2,10268,15516,22.6
+GIJ,echoes as ears,535,10272.3,15526.3,673.0,10289,15538,20.4
+GIJ,echoes as ears,555,10288.1,15553.2,669.8,10300,15570,20.6
+GIJ,echoes as ears,575,10311.3,15573.8,665.6,10327,15592,24.0
+GIJ,"echoes as ears, mended numbers",55,10030.2,15123.1,709.8,10027,15106,17.4
+GIJ,"echoes as ears, mended numbers",75,10031.6,15148.0,713.5,10030,15149,1.8
+GIJ,"echoes as ears, mended numbers",95,10034.0,15168.5,712.6,10041,15182,15.2
+GIJ,"echoes as ears, mended numbers",115,10032.1,15203.3,718.5,10035,15203,2.9
+GIJ,"echoes as ears, mended numbers",135,10032.2,15238.5,723.3,10041,15247,12.3
+GIJ,"echoes as ears, mended numbers",155,10036.3,15271.3,724.7,10046,15268,10.2
+GIJ,"echoes as ears, mended numbers",175,10030.3,15302.8,718.4,10041,15300,11.0
+GIJ,"echoes as ears, mended numbers",195,10019.9,15334.0,710.9,10030,15333,10.2
+GIJ,"echoes as ears, mended numbers",215,10004.5,15365.1,703.0,9997,15354,13.4
+GIJ,"echoes as ears, mended numbers",235,9991.8,15396.3,692.9,9986,15376,21.1
+GIJ,"echoes as ears, mended numbers",255,9978.7,15426.4,686.7,9986,15425,7.4
+GIJ,"echoes as ears, mended numbers",275,9964.9,15455.2,686.2,9970,15451,6.6
+GIJ,"echoes as ears, mended numbers",295,9963.7,15477.1,685.0,10024,15468,61.0
+GIJ,"echoes as ears, mended numbers",315,9972.2,15503.4,681.5,9981,15511,11.7
+GIJ,"echoes as ears, mended numbers",335,9992.0,15536.0,675.0,9986,15516,20.9
+GIJ,"echoes as ears, mended numbers",355,10017.3,15549.6,669.2,10008,15538,14.8
+GIJ,"echoes as ears, mended numbers",375,10047.3,15556.4,666.6,10030,15543,21.9
+GIJ,"echoes as ears, mended numbers",395,10082.7,15556.3,667.8,10095,15538,22.1
+GIJ,"echoes as ears, mended numbers",415,10115.6,15548.7,673.1,10122,15538,12.5
+GIJ,"echoes as ears, mended numbers",435,10148.2,15538.3,676.3,10143,15538,5.2
+GIJ,"echoes as ears, mended numbers",455,10180.6,15524.9,676.9,10186,15516,10.5
+GIJ,"echoes as ears, mended numbers",475,10211.3,15510.2,674.8,10222,15511,10.7
+GIJ,"echoes as ears, mended numbers",495,10245.0,15505.1,675.2,10235,15511,11.7
+GIJ,"echoes as ears, mended numbers",515,10282.2,15510.4,678.6,10268,15516,15.2
+GIJ,"echoes as ears, mended numbers",535,10289.5,15543.2,676.3,10289,15538,5.2
+GIJ,"echoes as ears, mended numbers",555,10304.1,15569.4,673.1,10300,15570,4.2
+HIJ,"full sound, depth searched",15,10303.5,14954.6,386.3,10022,15052,297.9
+HIJ,"full sound, depth searched",35,10315.3,14993.1,256.0,10030,15096,303.3
+HIJ,"full sound, depth searched",55,10315.0,15006.5,176.7,10027,15106,304.7
+HIJ,"full sound, depth searched",75,10329.6,15053.2,108.0,10030,15149,314.5
+HIJ,"full sound, depth searched",115,10325.6,15085.5,209.9,10035,15203,313.5
+HIJ,"full sound, depth searched",135,10343.5,15141.4,327.7,10041,15247,320.4
+HIJ,"full sound, depth searched",155,10342.9,15167.6,150.6,10046,15268,313.4
+HIJ,"full sound, depth searched",215,10312.6,15245.1,477.4,9997,15354,333.8
+HIJ,"full sound, depth searched",255,10272.5,15317.1,295.7,9986,15425,306.1
+HIJ,"full sound, depth searched",275,10256.8,15327.8,441.2,9970,15451,312.1
+HIJ,"full sound, depth searched",295,10258.0,15358.3,204.9,10024,15468,258.5
+HIJ,"full sound, depth searched",315,10267.2,15395.6,173.6,9981,15511,308.6
+HIJ,"full sound, depth searched",335,10274.4,15411.3,191.3,9986,15516,306.8
+HIJ,"full sound, depth searched",355,10288.7,15421.9,217.8,10008,15538,303.7
+HIJ,"full sound, depth searched",375,10306.6,15430.7,215.6,10030,15543,298.6
+HIJ,"full sound, depth searched",395,10356.2,15440.7,277.9,10095,15538,278.7
+HIJ,"full sound, depth searched",435,10435.7,15430.3,129.1,10143,15538,311.8
+HIJ,"full sound, depth searched",475,10472.0,15412.3,224.2,10222,15511,268.8
+HIJ,"full sound, depth searched",495,10517.8,15392.8,420.4,10235,15511,306.5
+HIJ,"full sound, depth searched",535,10565.4,15436.4,172.5,10289,15538,294.5
+HIJ,"full sound, depth searched",575,10580.0,15453.4,479.7,10327,15592,288.4
+HIJ,"full sound, depth told",15,10022.6,15047.1,700.0,10022,15052,4.9
+HIJ,"full sound, depth told",35,10022.6,15097.1,700.0,10030,15096,7.5
+HIJ,"full sound, depth told",55,10022.6,15097.1,700.0,10027,15106,9.9
+HIJ,"full sound, depth told",75,10022.6,15147.1,700.0,10030,15149,7.6
+HIJ,"full sound, depth told",95,10022.6,15147.1,700.0,10041,15182,39.4
+HIJ,"full sound, depth told",115,10022.6,15197.1,700.0,10035,15203,13.7
+HIJ,"full sound, depth told",135,10072.6,15247.1,700.0,10041,15247,31.6
+HIJ,"full sound, depth told",155,10022.6,15247.1,700.0,10046,15268,31.4
+HIJ,"full sound, depth told",175,10022.6,15297.1,700.0,10041,15300,18.6
+HIJ,"full sound, depth told",195,9972.6,15297.1,700.0,10030,15333,67.7
+HIJ,"full sound, depth told",215,10022.6,15347.1,700.0,9997,15354,26.5
+HIJ,"full sound, depth told",235,9972.6,15347.1,700.0,9986,15376,31.8
+HIJ,"full sound, depth told",255,9972.6,15397.1,700.0,9986,15425,30.9
+HIJ,"full sound, depth told",275,9972.6,15447.1,700.0,9970,15451,4.7
+HIJ,"full sound, depth told",295,9922.6,15447.1,700.0,10024,15468,103.5
+HIJ,"full sound, depth told",315,9972.6,15497.1,700.0,9981,15511,16.2
+HIJ,"full sound, depth told",335,9972.6,15497.1,700.0,9986,15516,23.2
+HIJ,"full sound, depth told",355,9972.6,15497.1,700.0,10008,15538,54.1
+HIJ,"full sound, depth told",375,10022.6,15547.1,700.0,10030,15543,8.5
+HIJ,"full sound, depth told",395,10072.6,15547.1,700.0,10095,15538,24.2
+HIJ,"full sound, depth told",415,10122.6,15547.1,700.0,10122,15538,9.1
+HIJ,"full sound, depth told",435,10122.6,15547.1,700.0,10143,15538,22.4
+HIJ,"full sound, depth told",455,10172.6,15547.1,700.0,10186,15516,33.9
+HIJ,"full sound, depth told",495,10222.6,15497.1,700.0,10235,15511,18.6
+HIJ,"full sound, depth told",535,10272.6,15547.1,700.0,10289,15538,18.8
+HIJ,"full sound, depth told",555,10272.6,15547.1,700.0,10300,15570,35.7
+HIJ,"full sound, depth told",575,10322.6,15597.1,700.0,10327,15592,6.8
+HIJ,"echoes taken out, depth searched",15,9999.8,15044.8,167.1,10022,15052,23.3
+HIJ,"echoes taken out, depth searched",35,10002.4,15090.4,120.5,10030,15096,28.1
+HIJ,"echoes taken out, depth searched",55,10002.0,15105.2,118.8,10027,15106,25.0
+HIJ,"echoes taken out, depth searched",75,10015.4,15158.3,143.0,10030,15149,17.3
+HIJ,"echoes taken out, depth searched",95,10017.4,15178.3,150.6,10041,15182,23.9
+HIJ,"echoes taken out, depth searched",115,10003.3,15192.2,94.8,10035,15203,33.5
+HIJ,"echoes taken out, depth searched",155,10017.2,15282.4,85.7,10046,15268,32.2
+HIJ,"echoes taken out, depth searched",175,10023.4,15301.6,145.7,10041,15300,17.7
+HIJ,"echoes taken out, depth searched",195,10004.4,15316.7,240.2,10030,15333,30.3
+HIJ,"echoes taken out, depth searched",215,9980.5,15357.7,85.3,9997,15354,16.9
+HIJ,"echoes taken out, depth searched",255,9966.2,15433.7,321.9,9986,15425,21.7
+HIJ,"echoes taken out, depth searched",295,9948.3,15475.5,455.7,10024,15468,76.1
+HIJ,"echoes taken out, depth searched",335,9962.3,15534.1,221.8,9986,15516,29.8
+HIJ,"echoes taken out, depth searched",375,10017.9,15567.6,247.8,10030,15543,27.4
+HIJ,"echoes taken out, depth searched",415,10097.3,15555.8,385.4,10122,15538,30.5
+HIJ,"echoes taken out, depth searched",435,10127.2,15551.3,437.3,10143,15538,20.7
+HIJ,"echoes taken out, depth searched",475,10201.1,15520.8,417.7,10222,15511,23.1
+HIJ,"echoes taken out, depth searched",495,10234.4,15508.6,467.3,10235,15511,2.5
+HIJ,"echoes taken out, depth searched",535,10277.4,15558.1,198.6,10289,15538,23.2
+HIJ,"echoes taken out, depth searched",555,10281.4,15570.7,125.9,10300,15570,18.6
+HIJ,"echoes taken out, depth told",15,10022.6,15047.1,700.0,10022,15052,4.9
+HIJ,"echoes taken out, depth told",35,10022.6,15097.1,700.0,10030,15096,7.5
+HIJ,"echoes taken out, depth told",55,9972.6,15097.1,700.0,10027,15106,55.1
+HIJ,"echoes taken out, depth told",75,10022.6,15147.1,700.0,10030,15149,7.6
+HIJ,"echoes taken out, depth told",95,10072.6,15197.1,700.0,10041,15182,35.0
+HIJ,"echoes taken out, depth told",115,10022.6,15197.1,700.0,10035,15203,13.7
+HIJ,"echoes taken out, depth told",135,10022.6,15247.1,700.0,10041,15247,18.4
+HIJ,"echoes taken out, depth told",155,10022.6,15247.1,700.0,10046,15268,31.4
+HIJ,"echoes taken out, depth told",175,10022.6,15297.1,700.0,10041,15300,18.6
+HIJ,"echoes taken out, depth told",195,9972.6,15297.1,700.0,10030,15333,67.7
+HIJ,"echoes taken out, depth told",215,9972.6,15347.1,700.0,9997,15354,25.4
+HIJ,"echoes taken out, depth told",235,10022.6,15397.1,700.0,9986,15376,42.2
+HIJ,"echoes taken out, depth told",255,9972.6,15397.1,700.0,9986,15425,30.9
+HIJ,"echoes taken out, depth told",275,9972.6,15447.1,700.0,9970,15451,4.7
+HIJ,"echoes taken out, depth told",295,9922.6,15447.1,700.0,10024,15468,103.5
+HIJ,"echoes taken out, depth told",315,9972.6,15497.1,700.0,9981,15511,16.2
+HIJ,"echoes taken out, depth told",335,9972.6,15497.1,700.0,9986,15516,23.2
+HIJ,"echoes taken out, depth told",355,9972.6,15497.1,700.0,10008,15538,54.1
+HIJ,"echoes taken out, depth told",375,10022.6,15547.1,700.0,10030,15543,8.5
+HIJ,"echoes taken out, depth told",395,10072.6,15547.1,700.0,10095,15538,24.2
+HIJ,"echoes taken out, depth told",415,10122.6,15547.1,700.0,10122,15538,9.1
+HIJ,"echoes taken out, depth told",435,10122.6,15547.1,700.0,10143,15538,22.4
+HIJ,"echoes taken out, depth told",455,10172.6,15497.1,700.0,10186,15516,23.2
+HIJ,"echoes taken out, depth told",475,10172.6,15497.1,700.0,10222,15511,51.3
+HIJ,"echoes taken out, depth told",495,10222.6,15497.1,700.0,10235,15511,18.6
+HIJ,"echoes taken out, depth told",515,10222.6,15497.1,700.0,10268,15516,49.2
+HIJ,"echoes taken out, depth told",535,10272.6,15547.1,700.0,10289,15538,18.8
+HIJ,"echoes taken out, depth told",555,10272.6,15547.1,700.0,10300,15570,35.7
+HIJ,"echoes taken out, depth told",575,10322.6,15597.1,700.0,10327,15592,6.8
+HIJ,echoes as ears,55,10019.3,15120.6,701.3,10027,15106,16.4
+HIJ,echoes as ears,75,10021.2,15148.7,705.9,10030,15149,8.8
+HIJ,echoes as ears,95,10023.2,15176.1,709.3,10041,15182,18.8
+HIJ,echoes as ears,115,10022.5,15206.8,713.4,10035,15203,13.0
+HIJ,echoes as ears,135,10023.3,15239.0,716.1,10041,15247,19.4
+HIJ,echoes as ears,155,10026.8,15272.7,716.6,10046,15268,19.7
+HIJ,echoes as ears,175,10018.5,15299.3,712.3,10041,15300,22.5
+HIJ,echoes as ears,195,10006.2,15326.9,705.3,10030,15333,24.6
+HIJ,echoes as ears,215,9990.0,15357.0,695.2,9997,15354,7.6
+HIJ,echoes as ears,235,9982.9,15390.4,679.9,9986,15376,14.7
+HIJ,echoes as ears,255,9972.1,15422.3,671.7,9986,15425,14.1
+HIJ,echoes as ears,275,9955.1,15451.5,674.2,9970,15451,14.9
+HIJ,echoes as ears,295,9955.9,15480.4,680.3,10024,15468,69.2
+HIJ,echoes as ears,315,9964.2,15507.0,679.1,9981,15511,17.3
+HIJ,echoes as ears,335,9980.4,15530.7,668.1,9986,15516,15.7
+HIJ,echoes as ears,355,10007.0,15547.2,663.7,10008,15538,9.3
+HIJ,echoes as ears,375,10037.3,15555.2,661.8,10030,15543,14.3
+HIJ,echoes as ears,395,10071.5,15553.4,662.7,10095,15538,28.1
+HIJ,echoes as ears,415,10106.8,15549.7,665.6,10122,15538,19.1
+HIJ,echoes as ears,435,10140.1,15540.7,668.5,10143,15538,4.0
+HIJ,echoes as ears,455,10171.0,15525.8,671.3,10186,15516,17.9
+HIJ,echoes as ears,475,10204.9,15513.6,662.9,10222,15511,17.3
+HIJ,echoes as ears,495,10238.6,15509.0,662.8,10235,15511,4.1
+HIJ,echoes as ears,515,10272.2,15512.8,672.2,10268,15516,5.3
+HIJ,echoes as ears,535,10280.1,15543.7,671.2,10289,15538,10.6
+HIJ,echoes as ears,555,10295.4,15570.1,668.9,10300,15570,4.6
+HIJ,echoes as ears,575,10318.7,15591.2,665.2,10327,15592,8.4
+HIJ,"echoes as ears, mended numbers",55,10029.9,15121.4,708.5,10027,15106,15.6
+HIJ,"echoes as ears, mended numbers",75,10031.7,15149.5,713.1,10030,15149,1.7
+HIJ,"echoes as ears, mended numbers",95,10033.6,15176.9,716.6,10041,15182,9.0
+HIJ,"echoes as ears, mended numbers",115,10032.8,15207.5,720.5,10035,15203,5.0
+HIJ,"echoes as ears, mended numbers",135,10033.6,15239.7,723.3,10041,15247,10.5
+HIJ,"echoes as ears, mended numbers",155,10037.1,15273.6,724.1,10046,15268,10.5
+HIJ,"echoes as ears, mended numbers",175,10028.7,15300.1,719.6,10041,15300,12.3
+HIJ,"echoes as ears, mended numbers",195,10016.4,15327.5,712.7,10030,15333,14.7
+HIJ,"echoes as ears, mended numbers",215,10000.2,15357.4,703.1,9997,15354,4.7
+HIJ,"echoes as ears, mended numbers",235,9993.1,15390.8,688.1,9986,15376,16.4
+HIJ,"echoes as ears, mended numbers",255,9981.9,15422.9,679.9,9986,15425,4.6
+HIJ,"echoes as ears, mended numbers",275,9964.1,15452.5,682.1,9970,15451,6.1
+HIJ,"echoes as ears, mended numbers",295,9966.2,15480.7,688.0,10024,15468,59.1
+HIJ,"echoes as ears, mended numbers",315,9975.0,15507.0,686.9,9981,15511,7.1
+HIJ,"echoes as ears, mended numbers",335,9990.4,15531.2,676.3,9986,15516,15.8
+HIJ,"echoes as ears, mended numbers",355,10016.9,15547.7,671.1,10008,15538,13.2
+HIJ,"echoes as ears, mended numbers",375,10047.2,15555.6,668.7,10030,15543,21.3
+HIJ,"echoes as ears, mended numbers",395,10081.2,15553.4,669.3,10095,15538,20.7
+HIJ,"echoes as ears, mended numbers",415,10116.3,15550.3,672.1,10122,15538,13.6
+HIJ,"echoes as ears, mended numbers",435,10149.6,15541.5,674.8,10143,15538,7.5
+HIJ,"echoes as ears, mended numbers",455,10180.9,15526.1,677.3,10186,15516,11.3
+HIJ,"echoes as ears, mended numbers",475,10212.9,15514.7,670.9,10222,15511,9.8
+HIJ,"echoes as ears, mended numbers",495,10247.2,15510.0,671.1,10235,15511,12.3
+HIJ,"echoes as ears, mended numbers",515,10284.2,15512.4,678.8,10268,15516,16.6
+HIJ,"echoes as ears, mended numbers",535,10290.2,15543.9,678.1,10289,15538,6.0
+HIJ,"echoes as ears, mended numbers",555,10304.6,15570.4,675.9,10300,15570,4.6
+GHJ,"full sound, depth searched",275,9459.1,15160.1,1354.5,9970,15451,587.9
+GHJ,"full sound, depth searched",295,9449.9,15169.3,1457.8,10024,15468,647.2
+GHJ,"full sound, depth searched",315,9438.9,15192.0,1396.3,9981,15511,629.0
+GHJ,"full sound, depth searched",335,9450.5,15200.5,1332.3,9986,15516,621.6
+GHJ,"full sound, depth searched",355,9427.1,15194.6,1457.8,10008,15538,674.8
+GHJ,"full sound, depth searched",375,9450.7,15198.6,1358.7,10030,15543,673.9
+GHJ,"full sound, depth searched",395,9458.2,15188.3,1356.0,10095,15538,726.5
+GHJ,"full sound, depth searched",415,9479.7,15166.7,1429.5,10122,15538,741.9
+GHJ,"full sound, depth searched",435,9499.8,15156.4,1414.5,10143,15538,747.8
+GHJ,"full sound, depth searched",455,9551.6,15129.3,1279.3,10186,15516,743.0
+GHJ,"full sound, depth searched",495,9548.7,15077.9,1395.2,10235,15511,811.5
+GHJ,"full sound, depth searched",535,9558.9,15093.0,1331.4,10289,15538,855.0
+GHJ,"full sound, depth searched",555,9534.6,15089.2,1430.4,10300,15570,903.9
+GHJ,"full sound, depth searched",575,9526.9,15091.9,1424.9,10327,15592,943.5
+GHJ,"full sound, depth told",15,12722.6,16647.1,700.0,10022,15052,3136.5
+GHJ,"full sound, depth told",35,12772.6,16697.1,700.0,10030,15096,3175.7
+GHJ,"full sound, depth told",55,12722.6,16697.1,700.0,10027,15106,3130.2
+GHJ,"full sound, depth told",75,12772.6,16747.1,700.0,10030,15149,3174.2
+GHJ,"full sound, depth told",95,12722.6,16747.1,700.0,10041,15182,3104.9
+GHJ,"full sound, depth told",115,12672.6,16747.1,700.0,10035,15203,3056.3
+GHJ,"full sound, depth told",135,12722.6,16797.1,700.0,10041,15247,3097.4
+GHJ,"full sound, depth told",155,12722.6,16847.1,700.0,10046,15268,3107.7
+GHJ,"full sound, depth told",175,12722.6,16897.1,700.0,10041,15300,3121.2
+GHJ,"full sound, depth told",195,12672.6,16897.1,700.0,10030,15333,3070.8
+GHJ,"full sound, depth told",215,12672.6,16947.1,700.0,9997,15354,3114.0
+GHJ,"full sound, depth told",255,12522.6,16947.1,700.0,9986,15425,2958.2
+GHJ,"full sound, depth told",295,12422.6,16947.1,700.0,10024,15468,2818.0
+GHJ,"full sound, depth told",335,12372.6,16947.1,700.0,9986,15516,2782.8
+GHJ,"full sound, depth told",355,12372.6,16947.1,700.0,10008,15538,2752.6
+GHJ,"full sound, depth told",375,12372.6,16947.1,700.0,10030,15543,2731.2
+GHJ,"full sound, depth told",415,12472.6,16947.1,700.0,10122,15538,2740.6
+GHJ,"full sound, depth told",435,12472.6,16947.1,700.0,10143,15538,2722.6
+GHJ,"full sound, depth told",455,12472.6,16897.1,700.0,10186,15516,2671.3
+GHJ,"full sound, depth told",475,12522.6,16897.1,700.0,10222,15511,2685.9
+GHJ,"full sound, depth told",495,12572.6,16897.1,700.0,10235,15511,2717.7
+GHJ,"full sound, depth told",535,12522.6,16847.1,700.0,10289,15538,2589.0
+GHJ,"full sound, depth told",555,12472.6,16847.1,700.0,10300,15570,2520.2
+GHJ,"full sound, depth told",575,12472.6,16847.1,700.0,10327,15592,2485.7
+GHJ,"echoes taken out, depth searched",15,9629.8,14816.2,1318.6,10022,15052,457.6
+GHJ,"echoes taken out, depth searched",35,9626.5,14855.0,1283.0,10030,15096,470.0
+GHJ,"echoes taken out, depth searched",55,9597.1,14855.8,1467.3,10027,15106,497.4
+GHJ,"echoes taken out, depth searched",95,9620.2,14926.9,1377.3,10041,15182,492.1
+GHJ,"echoes taken out, depth searched",115,9595.8,14937.1,1443.4,10035,15203,513.4
+GHJ,"echoes taken out, depth searched",135,9601.3,14985.2,1376.5,10041,15247,511.8
+GHJ,"echoes taken out, depth searched",155,9590.0,15008.3,1403.4,10046,15268,524.7
+GHJ,"echoes taken out, depth searched",175,9641.2,15050.3,1209.0,10041,15300,471.4
+GHJ,"echoes taken out, depth searched",195,9551.0,15050.5,1414.4,10030,15333,556.1
+GHJ,"echoes taken out, depth searched",215,9537.1,15072.4,1382.0,9997,15354,539.3
+GHJ,"echoes taken out, depth searched",255,9480.7,15129.2,1379.9,9986,15425,585.5
+GHJ,"echoes taken out, depth searched",275,9443.8,15154.2,1460.5,9970,15451,604.1
+GHJ,"echoes taken out, depth searched",295,9456.0,15171.2,1404.8,10024,15468,640.8
+GHJ,"echoes taken out, depth searched",315,9438.9,15192.0,1396.3,9981,15511,629.0
+GHJ,"echoes taken out, depth searched",335,9441.5,15196.4,1377.2,9986,15516,631.3
+GHJ,"echoes taken out, depth searched",355,9444.5,15201.6,1343.0,10008,15538,656.2
+GHJ,"echoes taken out, depth searched",375,9442.5,15195.4,1405.7,10030,15543,682.6
+GHJ,"echoes taken out, depth searched",395,9451.6,15182.3,1415.1,10095,15538,735.2
+GHJ,"echoes taken out, depth searched",415,9494.3,15173.0,1343.5,10122,15538,726.1
+GHJ,"echoes taken out, depth searched",435,9530.6,15171.4,1270.8,10143,15538,713.7
+GHJ,"echoes taken out, depth searched",455,9515.6,15113.3,1480.3,10186,15516,782.1
+GHJ,"echoes taken out, depth searched",475,9541.1,15092.4,1398.5,10222,15511,799.3
+GHJ,"echoes taken out, depth searched",495,9551.2,15078.8,1378.1,10235,15511,808.9
+GHJ,"echoes taken out, depth searched",535,9541.8,15084.9,1431.9,10289,15538,873.9
+GHJ,"echoes taken out, depth searched",555,9531.8,15088.3,1455.8,10300,15570,906.7
+GHJ,"echoes taken out, depth searched",575,9522.1,15090.6,1468.5,10327,15592,948.3
+GHJ,"echoes taken out, depth told",15,10022.6,15047.1,700.0,10022,15052,4.9
+GHJ,"echoes taken out, depth told",35,9972.6,15047.1,700.0,10030,15096,75.4
+GHJ,"echoes taken out, depth told",55,10022.6,15097.1,700.0,10027,15106,9.9
+GHJ,"echoes taken out, depth told",75,10022.6,15147.1,700.0,10030,15149,7.6
+GHJ,"echoes taken out, depth told",95,10072.6,15197.1,700.0,10041,15182,35.0
+GHJ,"echoes taken out, depth told",115,10022.6,15197.1,700.0,10035,15203,13.7
+GHJ,"echoes taken out, depth told",135,10072.6,15247.1,700.0,10041,15247,31.6
+GHJ,"echoes taken out, depth told",155,10022.6,15247.1,700.0,10046,15268,31.4
+GHJ,"echoes taken out, depth told",175,10022.6,15297.1,700.0,10041,15300,18.6
+GHJ,"echoes taken out, depth told",195,9972.6,15297.1,700.0,10030,15333,67.7
+GHJ,"echoes taken out, depth told",215,9922.6,15297.1,700.0,9997,15354,93.7
+GHJ,"echoes taken out, depth told",235,9922.6,15347.1,700.0,9986,15376,69.7
+GHJ,"echoes taken out, depth told",255,9872.6,15347.1,700.0,9986,15425,137.6
+GHJ,"echoes taken out, depth told",275,9922.6,15397.1,700.0,9970,15451,71.8
+GHJ,"echoes taken out, depth told",295,9822.6,15397.1,700.0,10024,15468,213.5
+GHJ,"echoes taken out, depth told",315,9872.6,15447.1,700.0,9981,15511,125.8
+GHJ,"echoes taken out, depth told",335,9872.6,15447.1,700.0,9986,15516,132.7
+GHJ,"echoes taken out, depth told",355,9872.6,15447.1,700.0,10008,15538,163.1
+GHJ,"echoes taken out, depth told",375,9872.6,15447.1,700.0,10030,15543,184.3
+GHJ,"echoes taken out, depth told",395,9922.6,15447.1,700.0,10095,15538,194.9
+GHJ,"echoes taken out, depth told",415,9972.6,15447.1,700.0,10122,15538,174.9
+GHJ,"echoes taken out, depth told",435,9922.6,15397.1,700.0,10143,15538,261.6
+GHJ,"echoes taken out, depth told",455,9922.6,15347.1,700.0,10186,15516,312.9
+GHJ,"echoes taken out, depth told",475,9972.6,15347.1,700.0,10222,15511,298.4
+GHJ,"echoes taken out, depth told",495,9922.6,15297.1,700.0,10235,15511,378.6
+GHJ,"echoes taken out, depth told",535,9922.6,15297.1,700.0,10289,15538,438.5
+GHJ,"echoes taken out, depth told",555,9972.6,15347.1,700.0,10300,15570,396.1
+GHJ,"echoes taken out, depth told",575,9972.6,15347.1,700.0,10327,15592,430.8
+GHJ,echoes as ears,55,10090.4,15166.1,698.4,10027,15106,87.3
+GHJ,echoes as ears,75,10105.1,15201.6,701.4,10030,15149,91.7
+GHJ,echoes as ears,95,10128.7,15240.4,701.1,10041,15182,105.3
+GHJ,echoes as ears,115,10145.1,15279.8,704.4,10035,15203,134.2
+GHJ,echoes as ears,135,10145.6,15312.1,709.6,10041,15247,123.2
+GHJ,echoes as ears,155,10124.4,15333.8,716.9,10046,15268,102.3
+GHJ,echoes as ears,175,10126.9,15372.1,711.3,10041,15300,112.1
+GHJ,echoes as ears,195,10123.1,15408.0,703.9,10030,15333,119.6
+GHJ,echoes as ears,215,10108.8,15438.9,695.5,9997,15354,140.4
+GHJ,echoes as ears,235,10109.7,15475.5,682.3,9986,15376,158.7
+GHJ,echoes as ears,255,10111.9,15512.8,675.1,9986,15425,153.5
+GHJ,echoes as ears,275,10114.8,15550.7,675.2,9970,15451,175.8
+GHJ,echoes as ears,295,10172.5,15619.1,673.3,10024,15468,211.8
+GHJ,echoes as ears,315,10166.0,15637.1,670.1,9981,15511,223.9
+GHJ,echoes as ears,335,10092.7,15603.0,665.5,9986,15516,137.7
+GHJ,echoes as ears,355,10136.9,15630.3,660.6,10008,15538,158.6
+GHJ,echoes as ears,375,10160.2,15634.1,657.6,10030,15543,158.9
+GHJ,echoes as ears,395,10168.5,15618.6,656.4,10095,15538,109.1
+GHJ,echoes as ears,415,10302.1,15677.1,657.4,10122,15538,227.5
+GHJ,echoes as ears,435,10306.8,15648.5,665.7,10143,15538,197.6
+GHJ,echoes as ears,455,10208.7,15550.7,678.3,10186,15516,41.4
+GHJ,echoes as ears,475,10165.5,15491.1,661.4,10222,15511,59.9
+GHJ,echoes as ears,495,9949.4,15319.4,696.4,10235,15511,343.9
+GHJ,echoes as ears,515,9688.4,15124.4,756.1,10268,15516,699.5
+GHJ,echoes as ears,535,10272.0,15537.3,675.1,10289,15538,17.0
+GHJ,echoes as ears,555,10274.4,15555.7,661.8,10300,15570,29.3
+GHJ,"echoes as ears, mended numbers",55,10691.5,15559.1,702.7,10027,15106,804.3
+GHJ,"echoes as ears, mended numbers",75,10659.1,15563.1,706.4,10030,15149,753.2
+GHJ,"echoes as ears, mended numbers",95,10615.7,15556.6,703.6,10041,15182,686.0
+GHJ,"echoes as ears, mended numbers",115,10593.2,15576.6,709.9,10035,15203,671.6
+GHJ,"echoes as ears, mended numbers",135,10572.2,15596.3,716.5,10041,15247,635.8
+GHJ,"echoes as ears, mended numbers",155,10550.1,15611.3,721.9,10046,15268,609.9
+GHJ,"echoes as ears, mended numbers",175,10519.7,15626.8,715.9,10041,15300,579.6
+GHJ,"echoes as ears, mended numbers",195,10494.6,15648.5,708.8,10030,15333,561.6
+GHJ,"echoes as ears, mended numbers",215,10477.4,15678.0,701.3,9997,15354,579.5
+GHJ,"echoes as ears, mended numbers",235,10448.4,15693.4,686.7,9986,15376,560.8
+GHJ,"echoes as ears, mended numbers",255,10429.3,15718.6,680.3,9986,15425,531.7
+GHJ,"echoes as ears, mended numbers",275,10422.4,15756.0,683.8,9970,15451,545.6
+GHJ,"echoes as ears, mended numbers",295,10357.7,15737.9,680.1,10024,15468,429.2
+GHJ,"echoes as ears, mended numbers",315,10333.2,15741.9,676.2,9981,15511,421.1
+GHJ,"echoes as ears, mended numbers",335,10351.2,15769.5,672.3,9986,15516,444.6
+GHJ,"echoes as ears, mended numbers",355,10318.7,15746.7,667.1,10008,15538,374.2
+GHJ,"echoes as ears, mended numbers",375,10298.5,15720.5,664.9,10030,15543,321.8
+GHJ,"echoes as ears, mended numbers",395,10289.1,15690.7,665.6,10095,15538,246.9
+GHJ,"echoes as ears, mended numbers",415,10263.7,15647.1,674.4,10122,15538,178.9
+GHJ,"echoes as ears, mended numbers",435,10248.4,15605.5,678.1,10143,15538,125.2
+GHJ,"echoes as ears, mended numbers",455,10240.6,15565.1,677.4,10186,15516,73.4
+GHJ,"echoes as ears, mended numbers",475,10220.9,15521.0,671.6,10222,15511,10.1
+GHJ,"echoes as ears, mended numbers",495,10166.6,15453.8,676.8,10235,15511,89.2
+GHJ,"echoes as ears, mended numbers",515,10106.6,15388.5,687.6,10268,15516,205.6
+GHJ,"echoes as ears, mended numbers",535,10249.7,15516.5,674.6,10289,15538,44.8
+GHJ,"echoes as ears, mended numbers",555,10257.9,15540.0,673.5,10300,15570,51.7
+GH,"echoes as ears, side told",55,10084.9,15166.0,697.6,10027,15106,83.4
+GH,"echoes as ears, side told",75,10061.7,15190.3,706.3,10030,15149,52.0
+GH,"echoes as ears, side told",95,10007.4,15204.0,720.1,10041,15182,40.1
+GH,"echoes as ears, side told",115,9944.8,15222.1,736.3,10035,15203,92.2
+GH,"echoes as ears, side told",135,9954.5,15255.5,739.7,10041,15247,87.0
+GH,"echoes as ears, side told",155,10070.2,15310.5,724.1,10046,15268,48.9
+GH,"echoes as ears, side told",175,10123.9,15370.1,712.1,10041,15300,108.5
+GH,"echoes as ears, side told",195,10145.4,15417.9,701.8,10030,15333,143.3
+GH,"echoes as ears, side told",215,10132.1,15450.2,693.3,9997,15354,165.8
+GH,"echoes as ears, side told",235,10058.7,15451.3,687.4,9986,15376,104.7
+GH,"echoes as ears, side told",255,9959.5,15452.8,692.5,9986,15425,38.4
+GH,"echoes as ears, side told",275,9834.1,15456.5,710.2,9970,15451,136.0
+GH,"echoes as ears, side told",295,9983.3,15530.8,688.4,10024,15468,74.9
+GH,"echoes as ears, side told",315,10001.8,15556.1,681.9,9981,15511,49.7
+GH,"echoes as ears, side told",335,9880.6,15529.4,691.8,9986,15516,106.3
+GH,"echoes as ears, side told",355,9994.7,15579.8,674.1,10008,15538,43.9
+GH,"echoes as ears, side told",375,10151.4,15661.0,667.3,10030,15543,169.3
+GH,"echoes as ears, side told",395,10336.5,15763.4,670.9,10095,15538,330.4
+GH,"echoes as ears, side told",415,10211.0,15664.0,678.5,10122,15538,154.3
+GH,"echoes as ears, side told",435,10171.7,15606.5,681.8,10143,15538,74.2
+GH,"echoes as ears, side told",455,10208.5,15587.9,681.6,10186,15516,75.4
+GH,"echoes as ears, side told",475,10319.6,15637.6,684.4,10222,15511,159.9
+GH,"echoes as ears, side told",495,10477.8,15782.1,704.0,10235,15511,364.0
+GH,"echoes as ears, side told",515,10630.7,15952.7,729.6,10268,15516,567.7
+GH,"echoes as ears, side told",535,10373.4,15675.3,691.8,10289,15538,161.2
+GH,"echoes as ears, side told",555,10137.6,15517.8,686.8,10300,15570,170.5
+GH,"echoes as ears, side told, mended numbers",55,10032.7,15123.6,706.2,10027,15106,18.5
+GH,"echoes as ears, side told, mended numbers",75,10008.1,15147.4,715.3,10030,15149,22.0
+GH,"echoes as ears, side told, mended numbers",95,9954.0,15162.8,729.8,10041,15182,89.1
+GH,"echoes as ears, side told, mended numbers",115,9895.0,15183.3,746.1,10035,15203,141.4
+GH,"echoes as ears, side told, mended numbers",135,9902.4,15214.4,749.2,10041,15247,142.4
+GH,"echoes as ears, side told, mended numbers",155,10006.7,15259.9,733.0,10046,15268,40.1
+GH,"echoes as ears, side told, mended numbers",175,10035.8,15303.6,721.4,10041,15300,6.4
+GH,"echoes as ears, side told, mended numbers",195,10040.9,15340.4,711.4,10030,15333,13.2
+GH,"echoes as ears, side told, mended numbers",215,10023.2,15368.5,703.0,9997,15354,30.0
+GH,"echoes as ears, side told, mended numbers",235,9990.6,15390.9,693.1,9986,15376,15.6
+GH,"echoes as ears, side told, mended numbers",255,9996.2,15424.9,684.0,9986,15425,10.2
+GH,"echoes as ears, side told, mended numbers",275,10046.9,15472.7,676.0,9970,15451,79.9
+GH,"echoes as ears, side told, mended numbers",295,9879.2,15459.8,699.7,10024,15468,145.0
+GH,"echoes as ears, side told, mended numbers",315,9796.1,15459.9,708.5,9981,15511,191.8
+GH,"echoes as ears, side told, mended numbers",335,9805.4,15474.8,701.0,9986,15516,185.3
+GH,"echoes as ears, side told, mended numbers",355,9833.3,15487.1,693.2,10008,15538,181.9
+GH,"echoes as ears, side told, mended numbers",375,9904.4,15498.9,684.6,10030,15543,133.1
+GH,"echoes as ears, side told, mended numbers",395,10011.3,15509.7,675.8,10095,15538,88.4
+GH,"echoes as ears, side told, mended numbers",415,10003.6,15502.1,684.7,10122,15538,123.8
+GH,"echoes as ears, side told, mended numbers",435,10027.3,15488.2,686.9,10143,15538,125.9
+GH,"echoes as ears, side told, mended numbers",455,10073.8,15469.4,684.0,10186,15516,121.5
+GH,"echoes as ears, side told, mended numbers",475,10070.4,15453.9,687.9,10222,15511,162.0
+GH,"echoes as ears, side told, mended numbers",495,9963.4,15389.2,700.0,10235,15511,297.7
+GH,"echoes as ears, side told, mended numbers",515,9820.8,15308.8,714.1,10268,15516,492.9
+GH,"echoes as ears, side told, mended numbers",535,10093.3,15436.3,687.3,10289,15538,220.6
+GH,"echoes as ears, side told, mended numbers",555,10114.3,15462.3,684.0,10300,15570,214.7
+GI,"echoes as ears, side told",75,10101.1,15006.1,690.5,10030,15149,159.6
+GI,"echoes as ears, side told",95,10089.1,15039.6,696.3,10041,15182,150.3
+GI,"echoes as ears, side told",115,10091.6,15076.6,701.2,10035,15203,138.4
+GI,"echoes as ears, side told",135,10102.9,15105.8,703.3,10041,15247,154.1
+GI,"echoes as ears, side told",155,10125.3,15111.7,699.0,10046,15268,175.2
+GI,"echoes as ears, side told",175,10047.8,15221.2,712.1,10041,15300,79.1
+GI,"echoes as ears, side told",195,9994.5,15324.6,717.0,10030,15333,36.5
+GI,"echoes as ears, side told",235,10042.0,15344.9,677.5,9986,15376,64.0
+GI,"echoes as ears, side told",255,10028.3,15334.5,665.9,9986,15425,99.9
+GI,"echoes as ears, side told",275,10039.5,15338.7,660.3,9970,15451,132.1
+GI,"echoes as ears, side told",295,9942.8,15459.2,683.9,10024,15468,81.7
+GI,"echoes as ears, side told",315,9905.0,15531.8,691.7,9981,15511,78.8
+GI,"echoes as ears, side told",335,10000.8,15487.3,663.4,9986,15516,32.3
+GI,"echoes as ears, side told",355,10062.0,15459.0,649.9,10008,15538,95.7
+GI,"echoes as ears, side told",375,10073.7,15482.6,653.9,10030,15543,74.6
+GI,"echoes as ears, side told",395,10017.3,15581.6,681.4,10095,15538,89.1
+GI,"echoes as ears, side told",415,10064.1,15563.6,682.9,10122,15538,63.4
+GI,"echoes as ears, side told",435,10103.6,15548.9,684.1,10143,15538,40.9
+GI,"echoes as ears, side told",455,10119.9,15553.9,688.3,10186,15516,76.2
+GI,"echoes as ears, side told",475,10198.5,15490.1,673.0,10222,15511,31.5
+GI,"echoes as ears, side told",495,10269.3,15429.6,660.0,10235,15511,88.3
+GI,"echoes as ears, side told",515,10326.2,15378.3,651.0,10268,15516,149.5
+GI,"echoes as ears, side told",535,10345.0,15428.8,652.5,10289,15538,122.7
+GI,"echoes as ears, side told",555,10360.7,15467.3,652.0,10300,15570,119.3
+GI,"echoes as ears, side told",575,10374.4,15489.7,649.2,10327,15592,112.7
+GI,"echoes as ears, side told, mended numbers",75,10077.9,15104.0,699.2,10030,15149,65.7
+GI,"echoes as ears, side told, mended numbers",95,10083.8,15107.8,701.4,10041,15182,85.7
+GI,"echoes as ears, side told, mended numbers",115,10089.6,15138.9,705.5,10035,15203,84.2
+GI,"echoes as ears, side told, mended numbers",135,10096.4,15171.3,709.1,10041,15247,93.8
+GI,"echoes as ears, side told, mended numbers",155,10106.3,15185.3,710.2,10046,15268,102.4
+GI,"echoes as ears, side told, mended numbers",175,10042.8,15274.0,719.4,10041,15300,26.1
+GI,"echoes as ears, side told, mended numbers",195,9974.3,15366.7,726.9,10030,15333,65.1
+GI,"echoes as ears, side told, mended numbers",215,9937.2,15425.2,725.6,9997,15354,93.0
+GI,"echoes as ears, side told, mended numbers",235,9941.9,15443.1,709.1,9986,15376,80.3
+GI,"echoes as ears, side told, mended numbers",255,9971.2,15434.4,689.2,9986,15425,17.5
+GI,"echoes as ears, side told, mended numbers",275,10031.1,15390.7,668.8,9970,15451,85.8
+GI,"echoes as ears, side told, mended numbers",295,9939.6,15502.0,692.0,10024,15468,91.0
+GI,"echoes as ears, side told, mended numbers",315,9900.4,15573.5,700.8,9981,15511,102.0
+GI,"echoes as ears, side told, mended numbers",335,9995.7,15531.1,671.9,9986,15516,18.0
+GI,"echoes as ears, side told, mended numbers",355,10056.6,15503.7,658.3,10008,15538,59.5
+GI,"echoes as ears, side told, mended numbers",375,10068.7,15526.0,662.3,10030,15543,42.3
+GI,"echoes as ears, side told, mended numbers",395,10014.1,15620.9,689.9,10095,15538,115.8
+GI,"echoes as ears, side told, mended numbers",415,10062.0,15601.8,691.1,10122,15538,87.6
+GI,"echoes as ears, side told, mended numbers",435,10102.2,15586.4,692.0,10143,15538,63.4
+GI,"echoes as ears, side told, mended numbers",455,10118.8,15590.9,696.2,10186,15516,100.6
+GI,"echoes as ears, side told, mended numbers",475,10199.9,15524.7,679.8,10222,15511,26.0
+GI,"echoes as ears, side told, mended numbers",495,10271.7,15464.2,666.0,10235,15511,59.4
+GI,"echoes as ears, side told, mended numbers",515,10327.6,15416.0,657.1,10268,15516,116.4
+GI,"echoes as ears, side told, mended numbers",535,10345.3,15465.9,659.1,10289,15538,91.5
+GI,"echoes as ears, side told, mended numbers",555,10361.3,15502.6,658.8,10300,15570,91.1
+HI,"echoes as ears, side told",55,9899.1,15156.5,716.4,10027,15106,137.6
+HI,"echoes as ears, side told",75,9856.9,15203.3,731.8,10030,15149,181.5
+HI,"echoes as ears, side told",95,9756.5,15265.5,761.9,10041,15182,296.5
+HI,"echoes as ears, side told",115,10011.9,15209.2,718.2,10035,15203,23.9
+HI,"echoes as ears, side told",135,10127.9,15202.9,696.2,10041,15247,97.5
+HI,"echoes as ears, side told",155,9799.3,15352.3,751.1,10046,15268,260.7
+HI,"echoes as ears, side told",175,9861.5,15355.0,734.8,10041,15300,187.8
+HI,"echoes as ears, side told",195,9944.0,15349.3,715.3,10030,15333,87.5
+HI,"echoes as ears, side told",215,9843.0,15411.0,730.3,9997,15354,164.2
+HI,"echoes as ears, side told",235,9760.4,15472.3,723.2,9986,15376,245.3
+HI,"echoes as ears, side told",255,9724.2,15515.9,709.3,9986,15425,277.2
+HI,"echoes as ears, side told",275,9806.1,15508.6,694.1,9970,15451,173.7
+HI,"echoes as ears, side told",295,9689.4,15584.6,721.0,10024,15468,354.4
+HI,"echoes as ears, side told",315,9554.5,15669.5,748.0,9981,15511,455.0
+HI,"echoes as ears, side told",335,9593.7,15686.2,725.3,9986,15516,427.6
+HI,"echoes as ears, side told",355,9654.4,15689.4,714.2,10008,15538,384.7
+HI,"echoes as ears, side told",375,9710.2,15689.7,709.6,10030,15543,351.9
+HI,"echoes as ears, side told",395,9710.1,15700.1,712.7,10095,15538,417.6
+HI,"echoes as ears, side told",415,9722.3,15708.1,720.4,10122,15538,434.4
+HI,"echoes as ears, side told",435,9716.0,15721.6,734.2,10143,15538,464.8
+HI,"echoes as ears, side told",455,9586.9,15769.2,768.0,10186,15516,650.4
+HI,"echoes as ears, side told",475,9534.7,15791.1,774.7,10222,15511,742.2
+HI,"echoes as ears, side told",495,9566.3,15785.0,763.1,10235,15511,722.6
+HI,"echoes as ears, side told",515,9874.0,15685.8,727.6,10268,15516,429.0
+HI,"echoes as ears, side told, mended numbers",55,10616.0,14931.7,621.7,10027,15106,614.2
+HI,"echoes as ears, side told, mended numbers",75,10690.4,14933.2,617.5,10030,15149,694.8
+HI,"echoes as ears, side told, mended numbers",95,10774.1,14929.2,620.2,10041,15182,775.5
+HI,"echoes as ears, side told, mended numbers",115,10747.6,14964.9,621.2,10035,15203,751.4
+HI,"echoes as ears, side told, mended numbers",135,10685.0,15014.3,624.3,10041,15247,684.7
+HI,"echoes as ears, side told, mended numbers",155,10635.3,15061.5,637.0,10046,15268,624.5
+HI,"echoes as ears, side told, mended numbers",175,10653.1,15076.9,631.9,10041,15300,651.5
+HI,"echoes as ears, side told, mended numbers",195,10674.5,15088.9,623.7,10030,15333,689.2
+HI,"echoes as ears, side told, mended numbers",215,10608.7,15135.3,630.6,9997,15354,649.7
+HI,"echoes as ears, side told, mended numbers",235,10508.0,15198.9,627.2,9986,15376,551.3
+HI,"echoes as ears, side told, mended numbers",255,10435.7,15252.2,617.4,9986,15425,481.7
+HI,"echoes as ears, side told, mended numbers",275,10545.1,15231.4,598.7,9970,15451,615.6
+HI,"echoes as ears, side told, mended numbers",295,10475.1,15282.7,610.7,10024,15468,487.7
+HI,"echoes as ears, side told, mended numbers",315,10316.7,15370.9,636.1,9981,15511,363.8
+HI,"echoes as ears, side told, mended numbers",335,10133.2,15474.9,657.3,9986,15516,152.8
+HI,"echoes as ears, side told, mended numbers",355,10192.5,15476.4,647.8,10008,15538,194.5
+HI,"echoes as ears, side told, mended numbers",375,10316.0,15447.7,631.5,10030,15543,301.5
+HI,"echoes as ears, side told, mended numbers",395,10137.8,15529.8,660.0,10095,15538,43.6
+HI,"echoes as ears, side told, mended numbers",415,10133.5,15542.9,668.7,10122,15538,12.5
+HI,"echoes as ears, side told, mended numbers",435,10165.8,15539.9,675.6,10143,15538,22.9
+HI,"echoes as ears, side told, mended numbers",455,9854.5,15663.2,735.5,10186,15516,362.7
+HI,"echoes as ears, side told, mended numbers",475,9829.4,15673.4,740.4,10222,15511,424.8
+HI,"echoes as ears, side told, mended numbers",495,10000.2,15608.5,710.5,10235,15511,254.2
+HI,"echoes as ears, side told, mended numbers",515,10382.7,15475.7,660.3,10268,15516,121.5

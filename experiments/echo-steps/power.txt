@@ -1,0 +1,8 @@
+62 clean known recordings, 120 drawn each time
+1 find: 100 of 100 (known 6.7 false of 100, scatter 0.8)
+2 take out, lines gone: 100 of 100 (known 85.8, scatter 1.5)
+3 distance: 100 of 100, half the effect 99 of 100 (known -0.49, scatter 0.05)
+4 waves: 95 of 100, half the effect 36 of 100 (known +0.49 from 39 recordings, 75 expected, needs 0.29)
+5 ground: 10 hydrophones with 3 known recordings and 9 or more to be read
+   what comes back: 84 of 100 (scatter between hydrophones 5.9, between recordings of one 5.6)
+   stretch: 55 of 100 (scatter between hydrophones 0.15, between recordings of one 0.21)

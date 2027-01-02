@@ -1,0 +1,10 @@
+going down = faster than 0.2 m/s
+  exact                   161 of  161   tags 11
+  other quick even five    19 of   21   tags 6
+  other fast five          25 of   32   tags 7
+  slow five               200 of  822   tags 19
+going down = faster than 0.5 m/s
+  exact                   161 of  161   tags 11
+  other quick even five    19 of   21   tags 6
+  other fast five          24 of   32   tags 7
+  slow five               132 of  822   tags 19

@@ -1,0 +1,36 @@
+forward
+L shallow, deep, closure
+fixed 47.474185 14.091522 123.131412
+continue -8.799047 13.052848 8.507601
+half return -9.224508 -74.040852 -166.530720
+ridge -37.933719 27.237881 -21.391676
+M closure, best scale, best closure gain 45.339482 2.715766 334.396073
+best simultaneous L and gain per side 18.544505 30.339885
+first issued per test run
+L shallow, deep, closure
+fixed 44.925647 -5.592904 78.665488
+continue 36.550964 -28.010469 17.080989
+half return -14.869597 -74.999783 -179.738759
+ridge -11.198390 -12.794845 -47.986470
+M closure, best scale, best closure gain 67.413062 1.166918 91.796141
+best simultaneous L and gain per side -5.592904 0.000000
+including missing
+L m, proposed lower and upper gain, best Lcoef, best possible gain
+0 -144.309671 -144.309671 84.844237 162.932896
+30 -210.983557 -77.635784 118.181181 316.126370
+60 -277.657444 -10.961898 151.518124 519.628836
+120 -411.005217 120.456333 217.227240 1068.052601
+270 -683.666154 417.646860 365.822503 3029.039306
+540 -1153.711544 952.589808 633.293977 9077.678357
+1500 -1486.347262 1847.347062 1080.672604 26433.359274
+proposed lower no sign change
+proposed upper zero m 64.932320
+best Lcoef no sign change
+reverse
+L shallow, deep, closure
+fixed -12.658604 10.005251 -5.306705
+continue 13.279075 25.417498 77.393146
+half return 142.997681 -95.897083 94.201197
+ridge -44.764683 -60.701969 -210.933305
+M closure, best scale, best closure gain 59.814865 1.574879 148.355522
+best simultaneous L and gain per side 19.551470 25.562875

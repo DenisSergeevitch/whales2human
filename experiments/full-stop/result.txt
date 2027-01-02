@@ -1,0 +1,41 @@
+
+GULF: 3238 rows in the table of T-3250, 3181 same, 1 differs, 0 missing, 35 edge, 21 unread
+  kinds of end, in brackets those that are sure: slow 789 (610), pace 1252 (629), between 740 (538), went_on 46 (32), open 354 (175)
+  check 1: 100.0% of the rows that we read and that do not lie at an edge came out the same (95 asked for): holds
+  check 2: likeness of the two halves of one row 0.69 (2566 pairs), of rows minutes apart 0.26 (9709), of rows at the same time 0.35 (567); 0.5 asked for, 0.3 more than the other two, and 100 pairs of these: holds
+    laid with slow end: read so, and the end is sure: 596 of 881, 68% | second row found: 371 of 404, 92% | own rows with a second row 0.592, alone -0.058
+    laid with end at full pace: read so, and the end is sure: 591 of 876, 67% | second row found: 364 of 399, 91% | own rows with a second row 0.572, alone -0.047
+  check 3: after a slow end we find 1.04 times (0.96 to 1.12) as much of the second row as after an end at full pace (.8 to 1.25 asked for), and where there is none we find 10% of it (15 at most): holds
+  check 4: the encounters with both kinds of end are worth 11.1 equal ones (5 asked for): holds
+  THE ANSWER, low mark from rows minutes apart (0.26): NO SIGN OF A FULL STOP
+    own rows, 10 s after against 10 s before                     left 1.00 (0.76 to 1.33) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+    own rows, 10 to 20 s after against 10 s before               left 1.26 (0.73 to 2.96) | 570 and 604 rows, 46 encounters worth 11.1, arms x1.30
+  THE ANSWER, low mark from rows at the same time (0.35): OPEN
+    own rows, 10 s after against 10 s before                     left 0.08 (0.05 to 1.90) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+    own rows, 10 to 20 s after against 10 s before               left nan (nan to nan) | 570 and 604 rows, 46 encounters worth 11.1, arms x1.30
+  -> OPEN, it hangs on the low mark
+  beside it, with the first mark:
+  slow ends                   own rows in the 10 s before 0.39, in the 10 s after 0.44 | rows of anybody before 2.27, after 2.46
+  ends at full pace           own rows in the 10 s before 0.43, in the 10 s after 0.47 | rows of anybody before 3.22, after 2.91
+  in between                  own rows in the 10 s before 0.50, in the 10 s after 0.46 | rows of anybody before 2.59, after 2.67
+  went on after the wide gap  own rows in the 10 s before 0.45, in the 10 s after 0.40 | rows of anybody before 2.03, after 2.59
+  own rows after the row, by themselves                          left 0.95 (0.72 to 1.22) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  own rows before the row, by themselves                         left 0.96 (0.68 to 1.28) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  3 s after against 10 s before                                  left 1.14 (0.88 to 1.47) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  5 s after against 10 s before                                  left 1.07 (0.78 to 1.41) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  20 s after against 10 s before                                 left 1.07 (0.79 to 1.47) | 570 and 604 rows, 46 encounters worth 11.1, arms x1.30
+  30 s after against 10 s before                                 left 1.12 (0.76 to 1.63) | 569 and 601 rows, 46 encounters worth 11.1, arms x1.30
+  10 s after against 5 s before                                  left 1.07 (0.81 to 1.41) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  10 s after against 20 s before                                 left 1.01 (0.73 to 1.36) | 570 and 604 rows, 46 encounters worth 11.1, arms x1.30
+  10 s after against 30 s before                                 left 1.08 (0.71 to 1.53) | 564 and 594 rows, 46 encounters worth 11.0, arms x1.31
+  rows whose end is not sure left in                             left 1.23 (0.81 to 1.84) | 765 and 1225 rows, 53 encounters worth 8.7, arms x1.31
+  against rows that slowed less than W01 asks                    left 1.16 (0.83 to 1.57) | 577 and 523 rows, 45 encounters worth 13.6, arms x1.25
+  against all rows about which W01 says nothing                  left 1.08 (0.83 to 1.40) | 594 and 1131 rows, 52 encounters worth 13.3, arms x1.28
+  rows that went on after the wide gap, for slow ends            left 0.82 (-0.08 to 2.61) | 31 and 390 rows, 14 encounters worth 6.2, arms x1.57
+  rows of 9 to 15 clicks                                         left 0.94 (0.63 to 1.42) | 314 and 376 rows, 40 encounters worth 13.6, arms x1.32
+  rows of 16 clicks or more                                      left 0.94 (0.28 to 1.85) | 221 and 204 rows, 25 encounters worth 5.7, arms x1.40
+  under 28 dB                                                    left 1.01 (0.58 to 1.68) | 303 and 344 rows, 40 encounters worth 11.4, arms x1.29
+  28 dB or more                                                  left 0.97 (0.56 to 1.62) | 227 and 238 rows, 25 encounters worth 8.0, arms x1.40
+  rows of anybody                                                left 1.23 (0.98 to 1.39) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  rows of other voices                                           left 1.27 (0.98 to 1.48) | 571 and 608 rows, 46 encounters worth 11.1, arms x1.30
+  without any one of the 20 encounters with most slow ends: 0.96 (without dep04_s3 101) to 1.05 (without dep02_s9_2 38)

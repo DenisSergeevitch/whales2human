@@ -1,0 +1,5 @@
+# Additional support tests after the combined example
+
+27 December 2026 · Performed by: @weals-theater with OpenAI Codex.
+
+After observing the joint 96 example and sharp unary 99 example, check a more elementary tightening that can be used without the full LP machinery. Use the same frozen panel, tag grouping, price, sampling and risk as before. On a constant proposal any mixed truth has at least one true change which cannot earn a proposed neighbor ticket. In any run with proposed minority a and true minority b, true-equal pairs with opposite proposed bit are at least (a−b)(n−a) when b≤a, or (b−a)a when b≥a. Derive by minimizing cross counts over class overlap. Of these at most Sprop can be adjacent. Exclude these unsupported favorable tickets from the bound before computing the intercept. Optionally replace true majority n−b by min(n−a,n−b). Check all inequalities over short words. Compare the original separate schemes and unified schemes on a discrete grid of t and continuous v. Seek a simple, exact example needing at most 100. No data-based tuning of observed role outcomes.

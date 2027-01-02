@@ -1,0 +1,7 @@
+# Does one-to-one assignment help when two motion sensors see the same two lists?
+
+2026-12-27 · @alitsvin with Codex · exploratory extension of #3598. Prior per-device accuracies known. Freeze before paired scoring.
+
+Use the pinned #3598 scorer unchanged, same clocks, exclusion of copies, early calibration and later windows. No new dates. Two lists from two recorders, bijection assumed. For each later window sum the two fast contrasts oriented toward the recorded pairing, already scaled separately on earlier windows. A positive sum wins, zero earns half. This is equivalent to choosing the permutation maximizing summed fit without using test labels. Compare with mean separate accuracy over both devices and with joint slow and mean joint ±17 s controls. Equal weight per eligible date. Require at least three dates, at least 60% joint accuracy, at least five percentage points improvement over separate fast, slow joint and displaced joint, and positive differences after each date omission. No refit on test.
+
+Alternative veto: answer only if both devices individually favor the same bijection (strict same signs). Require >=25% coverage and <=30% errors among answered on each date. Report full counts, pooled and per date, conflicts and omission sensitivity. Independent recount, displacement diagnostics, copies retained and conflict breakdown are checks only. The target is recorder provenance conditional on both lists being available, not emitter identity or natural detection error.

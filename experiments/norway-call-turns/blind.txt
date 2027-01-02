@@ -1,0 +1,33 @@
+41 tags on 33 days, 287 codas on 17 tags, 604 h in which 18 minutes follow; 29 first calls after half an hour without one
+net way of a tagged whale 6 to 18 min after any full minute: -0.001, sd 0.45
+  sw08_152a minute  115  at the surface             age   1 min, depth   0 m, ship's test in the hour before: yes  alike cycles 156 on 33 tags
+  sw08_152a minute  244  at the surface             age  42 min, depth   0 m, ship's test in the hour before: yes  alike cycles  50 on 23 tags
+  sw08_152a minute  326  at the surface             age   8 min, depth   1 m, ship's test in the hour before: yes  alike cycles 129 on 32 tags
+  sw09_141a minute  110  under water, not yet deep  age  81 min, depth  27 m, ship's test in the hour before: no   alike cycles  68 on 26 tags
+  sw09_141a minute  143  at the surface             age 114 min, depth   0 m, ship's test in the hour before: no   alike cycles  93 on 33 tags
+  sw09_141a minute  295  at the surface             age 100 min, depth   0 m, ship's test in the hour before: yes  alike cycles  50 on 24 tags
+  sw09_141a minute  336  at the surface             age   1 min, depth   0 m, ship's test in the hour before: yes  alike cycles 156 on 33 tags
+  sw09_160a minute  288  coming up from the deep    age  24 min, depth 319 m, ship's test in the hour before: yes  alike cycles  55 on 22 tags
+  sw10_149a minute  432  coming up from the deep    age  20 min, depth  24 m, ship's test in the hour before: no   alike cycles  78 on 24 tags
+  sw16_130a minute  558  at the surface             age   8 min, depth   0 m, ship's test in the hour before: yes  alike cycles 129 on 32 tags
+  sw16_131a minute  414  at the surface             age  18 min, depth   0 m, ship's test in the hour before: no   alike cycles  22 on 15 tags
+  sw16_134b minute  825  at the surface             age   0 min, depth   0 m, ship's test in the hour before: yes  alike cycles 157 on 33 tags
+  sw16_135a minute  450  at the surface             age  99 min, depth   0 m, ship's test in the hour before: yes  alike cycles  50 on 24 tags
+  sw16_135a minute  604  under water, not yet deep  age  78 min, depth  33 m, ship's test in the hour before: yes  alike cycles  42 on 21 tags
+  sw16_135a minute  646  at the surface             age   0 min, depth   0 m, ship's test in the hour before: yes  alike cycles 157 on 33 tags
+  sw17_179a minute  541  at the surface             age   1 min, depth   0 m, ship's test in the hour before: yes  alike cycles 157 on 33 tags
+  sw17_182a minute 1125  at the surface             age   2 min, depth   0 m, ship's test in the hour before: no   alike cycles 386 on 39 tags
+  sw17_182b minute  397  at the surface             age 164 min, depth   0 m, ship's test in the hour before: no   alike cycles  88 on 32 tags
+  sw17_182b minute  479  at the surface             age 246 min, depth   0 m, ship's test in the hour before: yes  alike cycles  48 on 23 tags
+  sw17_182b minute  601  at the surface             age  88 min, depth   0 m, ship's test in the hour before: yes  alike cycles  48 on 23 tags
+  sw17_186b minute  523  going down, deep           age   5 min, depth 433 m, ship's test in the hour before: no   alike cycles 253 on 36 tags
+  sw19_241a minute  378  at the surface             age  18 min, depth   3 m, ship's test in the hour before: yes  alike cycles  12 on  9 tags
+  sw19_241a minute  528  coming up from the deep    age  38 min, depth 328 m, ship's test in the hour before: yes  alike cycles  65 on 22 tags
+  sw19_241a minute 1134  coming up from the deep    age  32 min, depth 329 m, ship's test in the hour before: no   alike cycles 167 on 31 tags
+  sw19_248b minute  353  going down, deep           age   3 min, depth 273 m, ship's test in the hour before: no   alike cycles 321 on 40 tags
+  sw19_254a minute  200  coming up from the deep    age  40 min, depth 125 m, ship's test in the hour before: no   alike cycles 136 on 30 tags
+  sw19_254a minute  249  coming up from the deep    age  35 min, depth  44 m, ship's test in the hour before: no   alike cycles 171 on 35 tags
+  sw19_259b minute  406  at the surface             age   6 min, depth   0 m, ship's test in the hour before: no   alike cycles 381 on 39 tags
+  sw19_259b minute  696  at the surface             age 100 min, depth   0 m, ship's test in the hour before: no   alike cycles  93 on 33 tags
+29 calls on 15 days count. From such moments without a call the net way is +0.294, and 27% leave the surface 6 to 12 min later
+cases in which a second tagged whale of the day could be asked: 4

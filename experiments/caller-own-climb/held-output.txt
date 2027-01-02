@@ -1,0 +1,91 @@
+## Development dates
+sw061b 2015-03-02 sw15_061bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 26800 s, where the tag came off] codas=1270 own=407 points=621 C1+=198 C2+=55 skipped={'shallow': 400}
+sw078a 2015-03-19 sw15_078aprh10.mat sha256 ok [2 faults of the depth bridged; ends at 35570 s, where the tag came off] codas=182 own=70 points=15 C1+=4 C2+=4 skipped={'shallow': 172}
+sw078b 2015-03-19 sw15_078bprh10.mat sha256 ok [2 faults of the depth bridged] codas=14 own=9 points=36 C1+=7 C2+=2 skipped={'shallow': 10}
+sw078c 2015-03-19 sw15_078cprh10.mat sha256 ok [ends at 36143 s, where the tag came off; NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown] codas=58 own=22 points=36 C1+=12 C2+=10 skipped={'shallow': 61}
+sw085a 2015-03-26 sw15_085aprh10.mat sha256 ok [ends at 34230 s, where the tag came off] codas=427 own=199 points=93 C1+=32 C2+=14 skipped={'edge': 2, 'shallow': 353}
+sw090a 2015-03-31 sw15_090aprh10.mat sha256 ok [ends at 36851 s, where the tag came off] codas=333 own=142 points=189 C1+=37 C2+=27 skipped={'shallow': 256}
+sw090b 2015-03-31 sw15_090bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 32480 s, where the tag came off] codas=295 own=40 points=177 C1+=21 C2+=17 skipped={'shallow': 214}
+sw106a 2014-04-16 sw14_106aprh10.mat sha256 ok [1 faults of the depth bridged; ends at 30625 s, where the tag came off] codas=105 own=50 points=54 C1+=21 C2+=13 skipped={'edge': 95}
+sw106b 2014-04-16 sw14_106bprh10.mat sha256 ok [1 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 32120 s, where the tag came off] codas=68 own=35 points=36 C1+=9 C2+=9 skipped={'shallow': 53}
+sw114a 2014-04-24 sw14_114aprh10.mat sha256 ok [2 faults of the depth bridged; ends at 27988 s, where the tag came off] codas=1 own=1 points=12 C1+=1 C2+=0 skipped={}
+sw114b 2014-04-24 sw14_114bprh10.mat sha256 ok [1 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 23360 s, where the tag came off] codas=50 own=28 points=80 C1+=22 C2+=6 skipped={'shallow': 14}
+sw119a 2014-04-29 sw14_119aprh10.mat sha256 ok [1 faults of the depth bridged; ends at 33440 s, where the tag came off] codas=95 own=59 points=75 C1+=25 C2+=14 skipped={'shallow': 77}
+sw119b 2014-04-29 sw14_119bprh10.mat sha256 ok [3 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 31580 s, where the tag came off] codas=94 own=54 points=82 C1+=25 C2+=14 skipped={'shallow': 70}
+total points 1506; C1+ 414; C2+ 185; mean y +0.0041 m/s, sd 0.1474
+
+## Development selection (leave one development date out)
+ C1
+  2014-04-16: n=90 cue+=30 rival=0.01921 cue=0.01931 gain=-0.000099 contrast=+0.0531 scored
+  2014-04-24: n=92 cue+=23 rival=0.01436 cue=0.01438 gain=-0.000017 contrast=-0.0233 scored
+  2014-04-29: n=157 cue+=50 rival=0.00672 cue=0.00672 gain=+0.000004 contrast=-0.0187 scored
+  2015-03-02: n=621 cue+=198 rival=0.02956 cue=0.02956 gain=-0.000001 contrast=-0.0203 scored
+  2015-03-19: n=87 cue+=23 rival=0.01209 cue=0.01241 gain=-0.000314 contrast=+0.0490 scored
+  2015-03-26: n=93 cue+=32 rival=0.01399 cue=0.01421 gain=-0.000219 contrast=+0.0279 scored
+  2015-03-31: n=366 cue+=58 rival=0.01921 cue=0.01919 gain=+0.000021 contrast=-0.0285 scored
+  C1: equal-date mean gain -0.000089 (m/s)^2; positive on 2/7 scored dates; contrast K +0.0056 m/s
+ C2
+  2014-04-16: n=90 cue+=22 rival=0.01921 cue=0.01945 gain=-0.000241 contrast=+0.0428 scored
+  2014-04-24: n=92 cue+=6 rival=0.01436 cue=0.01412 gain=+0.000241 contrast=-0.1595 scored
+  2014-04-29: n=157 cue+=28 rival=0.00672 cue=0.00699 gain=-0.000269 contrast=+0.0141 scored
+  2015-03-02: n=621 cue+=55 rival=0.02956 cue=0.02956 gain=+0.000001 contrast=-0.0435 scored
+  2015-03-19: n=87 cue+=16 rival=0.01209 cue=0.01228 gain=-0.000185 contrast=+0.0324 scored
+  2015-03-26: n=93 cue+=14 rival=0.01399 cue=0.01406 gain=-0.000077 contrast=+0.0361 scored
+  2015-03-31: n=366 cue+=44 rival=0.01921 cue=0.01914 gain=+0.000061 contrast=-0.0450 scored
+  C2: equal-date mean gain -0.000067 (m/s)^2; positive on 3/7 scored dates; contrast K -0.0175 m/s
+selection: C1 -0.000089, C2 -0.000067 -> chosen C1 (default: neither positive)
+frozen cue model on all 1506 development points: cue coefficient -0.01067 m/s per cue; standardized weights const=+0.0041 depth=+0.0317 v0=-0.1634 v1=+0.0643 pitch=+0.1066 dpitch=+0.0153 absroll=-0.0165 maxd=-0.0697 tsurf=+0.0324 ownhist=-0.0052 heard=+0.0014 elapsed=-0.0147 C1=-0.0048
+
+## Held-out dates
+sw091a 2015-04-01 sw15_091aprh10.mat sha256 ok [ends at 31520 s, where the tag came off; NOT repaired: the record skips 11.23 s at 6,432 s] codas=119 own=56 points=124 C1+=34 C2+=30 skipped={'shallow': 50}
+sw091b 2015-04-01 sw15_091bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 29540 s, where the tag came off] codas=128 own=54 points=143 C1+=48 C2+=44 skipped={'shallow': 14}
+sw097a 2015-04-07 sw15_097aprh10.mat sha256 ok [ends at 23060 s, where the tag came off] codas=44 own=15 points=52 C1+=13 C2+=11 skipped={}
+sw100a 2015-04-10 sw15_100aprh10.mat sha256 ok [ends at 20510 s, where the tag came off] codas=47 own=25 points=51 C1+=20 C2+=0 skipped={'shallow': 18}
+sw100b 2015-04-10 sw15_100bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 33920 s, where the tag came off] codas=173 own=55 points=73 C1+=26 C2+=14 skipped={'shallow': 81}
+sw103a 2016-04-12 sw16_103aprh10.mat sha256 ok [1 faults of the depth bridged; ends at 22118 s, where the tag came off] codas=134 own=47 points=202 C1+=45 C2+=0 skipped={'shallow': 16}
+sw115b 2016-04-24 sw16_115bprh10.mat sha256 ok [3 faults of the depth bridged; ends at 3220 s, where the tag came off] codas=45 own=7 points=47 C1+=7 C2+=0 skipped={'edge': 3}
+sw133a 2016-05-12 sw16_133aprh10.mat sha256 ok [2 faults of the depth bridged; ends at 22280 s, where the tag came off] codas=52 own=31 points=84 C1+=29 C2+=20 skipped={'shallow': 24}
+sw133b: excluded (no own codas)
+sw134a 2016-05-13 sw16_134aprh13.mat sha256 ok [3 faults of the depth bridged; ends at 13510 s, where the tag came off] codas=42 own=17 points=42 C1+=6 C2+=0 skipped={'edge': 10, 'shallow': 10}
+total points 818; C1+ 228; C2+ 119; mean y -0.0013 m/s, sd 0.1705
+
+## Held-out test, frozen development models, cue C1
+  2015-04-01: n=267 cue+=82 rival=0.02962 cue=0.02962 gain=-0.000004 contrast=+0.0103 scored
+  2015-04-07: n=52 cue+=13 rival=0.05114 cue=0.05104 gain=+0.000097 contrast=+0.0066 scored
+  2015-04-10: n=124 cue+=46 rival=0.02511 cue=0.02512 gain=-0.000009 contrast=-0.0051 scored
+  2016-04-12: n=202 cue+=45 rival=0.02189 cue=0.02180 gain=+0.000088 contrast=-0.0274 scored
+  2016-04-24: n=47 cue+=7 rival=0.02654 cue=0.02615 gain=+0.000389 contrast=-0.0360 scored
+  2016-05-12: n=84 cue+=29 rival=0.01042 cue=0.01046 gain=-0.000032 contrast=+0.0144 scored
+  2016-05-13: n=42 cue+=6 rival=0.01524 cue=0.01544 gain=-0.000201 contrast=+0.0811 scored
+  held: equal-date mean gain +0.000047 (m/s)^2; positive on 3/7 scored dates; contrast K +0.0063 m/s
+
+## Rotation null (999 draws; own codas rotated within each tag's covered time)
+gain: null mean +0.000005 95th pct +0.000175 p=0.344
+contrast (one-sided, sign of frozen coefficient -1): null mean -0.0008 p=0.604
+
+## Future placebo (own coda starting in (t+10, t+15]), fitted on development
+  2015-04-01: placebo+=71 gain=+0.001613
+  2015-04-07: placebo+=10 gain=-0.001208
+  2015-04-10: placebo+=37 gain=-0.001504
+  2016-04-12: placebo+=40 gain=-0.000948
+  2016-04-24: placebo+=5 gain=+0.000685
+  2016-05-12: placebo+=17 gain=-0.000763
+  2016-05-13: placebo+=3 gain=+0.000566
+placebo mean gain on scored dates -0.000223 (real +0.000047)
+
+## Sensitivities (do not change the verdict)
+  without 2015-04-01: +0.000055 (3/6)
+  without 2015-04-07: +0.000039 (2/6)
+  without 2015-04-10: +0.000056 (3/6)
+  without 2016-04-12: +0.000040 (2/6)
+  without 2016-04-24: -0.000010 (2/6)
+  without 2016-05-12: +0.000060 (3/6)
+  without 2016-05-13: +0.000088 (3/6)
+  without 115b: -0.000010 (2/6) K +0.0133
+  without absolute pitch: +0.000061 (5/7) K +0.0035
+  drop disputed cue points (128): +0.000028 (3/4) K -0.0088
+  deep only (>=100 m): +0.000061 (4/5) K -0.0066
+  descriptive mean y (cue vs none) per held date: 2015-04-01 -0.004 vs -0.006; 2015-04-07 -0.021 vs +0.016; 2015-04-10 -0.013 vs +0.012; 2016-04-12 -0.044 vs +0.003; 2016-04-24 -0.026 vs +0.016; 2016-05-12 +0.001 vs +0.002; 2016-05-13 +0.076 vs +0.004
+
+## Verdict (plan rule)
+NOT HELD

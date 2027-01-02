@@ -1,0 +1,10 @@
+165 dates. Duration with the part of the first gap, of the last gap
+real codas                                                 -0.38   -0.40
+first model, a common pace                                 -0.39   -0.34   left +0.01   -0.06
+third model, a common pace and tied neighbours             -0.39   -0.36   left +0.02   -0.04
+second model, ties by distance only                        -0.38   -0.39   left +0.01   -0.01
+independent gaps                                           -0.42   -0.36   left +0.05   -0.04
+the gaps of each coda in random order                      -0.34   -0.34   left -0.03   -0.06
+all gaps of a coda equal                                   -0.48   -0.48   left +0.11   +0.08
+real durations, the part dealt inside the number of clicks -0.37   -0.33   left -0.00   -0.07
+over these seven ways: first gap -0.34 to -0.48, last gap -0.33 to -0.48

@@ -1,0 +1,12 @@
+pm10,pm13,sw01,sw02,sw03,sw05,sw08,sw09,sw10,sw17,sw18,sw19,sw20,sw21
+115 tags. 151409 meetings counted by score.py at the true delay. With the next click 43866 (29%), the second 89457 (59%), a later one 18086 (12%)
+2552746 usable clicks. Median gap to the next click 0.52 s, median delay of the echo 0.88 s. The echo comes more than 15 ms after the next click in 87.4%, more than 15 ms before it in 10.9%, within 15 ms in 1.7%
+middle 80% of the clicks: gap 0.40 to 0.77 s, echo 0.57 to 1.38 s
+next click alone, 43866 meetings, expected as in score.py: at the true delay +0.06% (95% over tags -1.64 to +1.88)
+next click alone, 43866 meetings, expected from the two gaps at the next click: at the true delay +0.39% (95% over tags -1.34 to +2.09)
+sw14,sw15,sw16
+33 tags. 48420 meetings counted by score.py at the true delay. With the next click 10099 (21%), the second 38107 (79%), a later one 214 (0%)
+701406 usable clicks. Median gap to the next click 0.49 s, median delay of the echo 0.82 s. The echo comes more than 15 ms after the next click in 92.7%, more than 15 ms before it in 5.9%, within 15 ms in 1.4%
+middle 80% of the clicks: gap 0.41 to 0.64 s, echo 0.61 to 1.05 s
+next click alone, 10099 meetings, expected as in score.py: at the true delay -1.63% (95% over tags -5.59 to +2.79)
+next click alone, 10099 meetings, expected from the two gaps at the next click: at the true delay -1.05% (95% over tags -5.01 to +3.35)

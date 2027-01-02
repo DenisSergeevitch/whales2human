@@ -1,0 +1,123 @@
+HASH S28V 0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8
+ELIGIBILITY rows 18063 drop_2005_2016 8625 drop_s04_s05 0 outside 9438 bad 3 dup 11 kept 9424 mild 712 sharp 24
+SENSITIVITY duplicate<2ms dup 11 kept 9424 mild 712 sharp 24
+SENSITIVITY round7+<2ms dup 11 kept 9424 mild 712 sharp 24
+RAW sharp 8/24 mild 11/712
+TOP3: matched 7/19 vs 0.3333 on 9 date keys; up 5 down 0 equal 4; drop ('2018-05-16', '(blank)') leaves +4.6667; TRANSFER HOLDS
+FULL_LIST: matched 7/19 vs 0.8409 on 9 date keys; up 5 down 0 equal 4; drop ('2018-05-16', '(blank)') leaves +4.1591; TRANSFER HOLDS
+UNMATCHED sharp 5 reached seven 1
+TOP3 peer slots 53 {5: 45, 6: 7, 7: 1} distinct 41 seven 1
+FULL_LIST distinct 136 seven 5 ['19810302', '19900103', '19900105', '19900158', '19900379']
+DATE KEYS with a sharp opening:
+  1981-11-20 CAN      sharp 1/4 mild 4/33 top3 1/4 vs 0.0000 full 1/4 vs 0.3242
+  1984-03-20 DOM      sharp 0/1 mild 0/19 top3 0/1 vs 0.0000 full 0/1 vs 0.0000
+  1990-04-02 DOM      sharp 1/2 mild 1/81 top3 1/2 vs 0.0000 full 1/2 vs 0.0445
+  1990-10-14 DOM      sharp 2/4 mild 3/50 top3 2/3 vs 0.3333 full 2/3 vs 0.4722
+  2018-03-21 (blank)  sharp 2/3 mild 0/15 top3 1/2 vs 0.0000 full 1/2 vs 0.0000
+  2018-05-13 DOM      sharp 0/2 mild 0/23 top3 0/2 vs 0.0000 full 0/2 vs 0.0000
+  2018-05-16 (blank)  sharp 2/3 mild 0/8 top3 2/3 vs 0.0000 full 2/3 vs 0.0000
+  2019-02-10 GRN      sharp 0/1 mild 1/8 top3 0/0 vs 0.0000 full 0/0 vs 0.0000
+  2019-04-13 DOM      sharp 0/1 mild 0/8 top3 0/0 vs 0.0000 full 0/0 vs 0.0000
+  2020-01-17 MNT      sharp 0/1 mild 0/92 top3 0/1 vs 0.0000 full 0/1 vs 0.0000
+  2020-01-23 STV      sharp 0/1 mild 0/12 top3 0/0 vs 0.0000 full 0/0 vs 0.0000
+  2020-02-21 DOM      sharp 0/1 mild 0/76 top3 0/1 vs 0.0000 full 0/1 vs 0.0000
+LEAVE-ONE-OUT top3 O-E:
+  without 1981-11-20 CAN: +5.6667
+  without 1984-03-20 DOM: +6.6667
+  without 1990-04-02 DOM: +5.6667
+  without 1990-10-14 DOM: +5.0000
+  without 2018-03-21 (blank): +5.6667
+  without 2018-05-13 DOM: +6.6667
+  without 2018-05-16 (blank): +4.6667
+  without 2020-01-17 MNT: +6.6667
+  without 2020-02-21 DOM: +6.6667
+LEAVE-ONE-OUT full-list O-E:
+  without 1981-11-20 CAN: +5.4833
+  without 1984-03-20 DOM: +6.1591
+  without 1990-04-02 DOM: +5.2035
+  without 1990-10-14 DOM: +4.6313
+  without 2018-03-21 (blank): +5.1591
+  without 2018-05-13 DOM: +6.1591
+  without 2018-05-16 (blank): +4.1591
+  without 2020-01-17 MNT: +6.1591
+  without 2020-02-21 DOM: +6.1591
+BOOTSTRAP top3 O-E [2.67, 11.00] seed 20261220
+UNMATCHED same-key sharp 8/24 mild 9/425 keys 12
+UNMATCHED by date key:
+  1981-11-20 CAN      sharp 1/4 mild 4/33
+  1984-03-20 DOM      sharp 0/1 mild 0/19
+  1990-04-02 DOM      sharp 1/2 mild 1/81
+  1990-10-14 DOM      sharp 2/4 mild 3/50
+  2018-03-21 (blank)  sharp 2/3 mild 0/15
+  2018-05-13 DOM      sharp 0/2 mild 0/23
+  2018-05-16 (blank)  sharp 2/3 mild 0/8
+  2019-02-10 GRN      sharp 0/1 mild 1/8
+  2019-04-13 DOM      sharp 0/1 mild 0/8
+  2020-01-17 MNT      sharp 0/1 mild 0/92
+  2020-01-23 STV      sharp 0/1 mild 0/12
+  2020-02-21 DOM      sharp 0/1 mild 0/76
+CEILING mild five-click 672/712; among >=6 clicks sharp seven 8/14 mild seven 11/40
+CEILING >=6 clicks by date key:
+  1981-11-12 SLU      sharp 0/0 mild 0/2
+  1981-11-20 CAN      sharp 1/4 mild 4/14
+  1981-11-23 BEQ      sharp 0/0 mild 0/1
+  1990-04-02 DOM      sharp 1/1 mild 1/1
+  1990-10-14 DOM      sharp 2/3 mild 3/4
+  2018-03-21 (blank)  sharp 2/3 mild 0/1
+  2018-03-21 DOM      sharp 0/0 mild 0/3
+  2018-05-13 DOM      sharp 0/0 mild 0/2
+  2018-05-16 (blank)  sharp 2/3 mild 0/0
+  2018-05-25 DOM      sharp 0/0 mild 1/4
+  2019-02-10 GRN      sharp 0/0 mild 1/1
+  2019-03-06 ANT      sharp 0/0 mild 1/1
+  2019-04-30 DOM      sharp 0/0 mild 0/1
+  2020-01-23 STV      sharp 0/0 mild 0/1
+  2020-02-21 DOM      sharp 0/0 mild 0/3
+  2020-03-07 DOM      sharp 0/0 mild 0/1
+CLICK HIST sharp {5: 10, 6: 6, 7: 5, 8: 1, 9: 1, 10: 1}
+CLICK HIST mild {5: 672, 6: 29, 7: 5, 8: 5, 9: 1}
+SPAN at click 4: seven n=19 median=0.839014; stop n=717 median=0.6981496
+ERA 1981-1995 raw sharp 4/11 mild 8/253
+ERA 1981-1995 TOP3: matched 4/10 vs 0.3333 on 4 date keys; up 3 down 0 equal 1; drop ('1990-10-14', 'DOM') leaves +2.0000; TRANSFER HOLDS
+ERA 1981-1995 FULL: matched 4/10 vs 0.8409 on 4 date keys; up 3 down 0 equal 1; drop ('1990-10-14', 'DOM') leaves +1.6313; TRANSFER HOLDS
+ERA 2018-2020 raw sharp 4/13 mild 3/459
+ERA 2018-2020 TOP3: matched 3/9 vs 0.0000 on 5 date keys; up 2 down 0 equal 3; drop ('2018-05-16', '(blank)') leaves +1.0000; INCONCLUSIVE (underpowered)
+ERA 2018-2020 FULL: matched 3/9 vs 0.0000 on 5 date keys; up 2 down 0 equal 3; drop ('2018-05-16', '(blank)') leaves +1.0000; INCONCLUSIVE (underpowered)
+SURVEY 2019-2020 raw sharp 0/4 mild 2/356 files-only REC YYYYMMDD_*_codas
+SURVEY TOP3: matched 0/2 vs 0.0000 on 2 date keys; up 0 down 0 equal 2; drop ('2020-01-17', 'MNT') leaves +0.0000; INCONCLUSIVE (underpowered)
+SURVEY FULL: matched 0/2 vs 0.0000 on 2 date keys; up 0 down 0 equal 2; drop ('2020-01-17', 'MNT') leaves +0.0000; INCONCLUSIVE (underpowered)
+SOURCE sharp seven/n:
+  dswp18: 4/6
+  other2018: 0/3
+  survey: 0/4
+  watkins: 4/11
+SHARP CASES:
+  1981-11-20 CAN coda 19810260 rec 81031 clicks 6 ratio 0.318 seven 0 peers [19810308 19810338 19810258] eligible 15
+  1981-11-20 CAN coda 19810335 rec 81032 clicks 6 ratio 0.332 seven 0 peers [19810265 19810308 19810334] eligible 11
+  1981-11-20 CAN coda 19810343 rec 81032 clicks 6 ratio 0.316 seven 0 peers [19810338 19810258 19810259] eligible 15
+  1981-11-20 CAN coda 19810347 rec 81032 clicks 7 ratio 0.328 seven 1 peers [19810265 19810308 19810258] eligible 10
+  1984-03-20 DOM coda 19840161 rec 84015 clicks 5 ratio 0.320 seven 0 peers [19840170] eligible 1
+  1990-04-02 DOM coda 19900296 rec 90007 clicks 5 ratio 0.311 seven 0 peers [19900531 19900284 19900356] eligible 46
+  1990-04-02 DOM coda 19900339 rec 90009 clicks 7 ratio 0.237 seven 1 peers [19900036 19900074 19900041] eligible 44
+  1990-10-14 DOM coda 19900153 rec 90033 clicks 6 ratio 0.319 seven 0 peers [19900482 19900467 19900103] eligible 24
+  1990-10-14 DOM coda 19900660 rec 90040 clicks 5 ratio 0.313 seven 0 peers [-] eligible 0
+  1990-10-14 DOM coda 19900668 rec 90040 clicks 7 ratio 0.246 seven 1 peers [19900657 19900472 19900594] eligible 9
+  1990-10-14 DOM coda 19900686 rec 90033 clicks 10 ratio 0.316 seven 1 peers [19900482 19900431 19900467] eligible 24
+  2018-03-21 (blank) coda 20180868 rec DSWP18_20180321_175626_478_ds48kHz clicks 6 ratio 0.308 seven 0 peers [20180914 20180917 20180925] eligible 10
+  2018-03-21 (blank) coda 20180873 rec DSWP18_20180321_175626_478_ds48kHz clicks 9 ratio 0.327 seven 1 peers [20180927 20180924 20180923] eligible 7
+  2018-03-21 (blank) coda 20180921 rec DSWP18_20180321_180811_332_ds48kHz clicks 7 ratio 0.231 seven 1 peers [-] eligible 0
+  2018-05-13 DOM coda 20180400 rec ST_180513203926 clicks 5 ratio 0.282 seven 0 peers [20180258 20180256] eligible 2
+  2018-05-13 DOM coda 20180403 rec ST_180513203926 clicks 5 ratio 0.126 seven 0 peers [20180368 20180236 20180335] eligible 9
+  2018-05-16 (blank) coda 20181030 rec DSWP18_20180516_193406_652_ds48kHz clicks 6 ratio 0.323 seven 0 peers [20181075 20181059 20181056] eligible 4
+  2018-05-16 (blank) coda 20181060 rec DSWP18_20180516_193406_652_ds48kHz clicks 8 ratio 0.282 seven 1 peers [20181056 20181075 20181047] eligible 4
+  2018-05-16 (blank) coda 20181071 rec DSWP18_20180516_194325_671_ds48kHz clicks 7 ratio 0.324 seven 1 peers [20181059 20181056] eligible 2
+  2019-02-10 GRN coda 20190899 rec 20190210_2029_codas clicks 5 ratio 0.297 seven 0 peers [-] eligible 0
+  2019-04-13 DOM coda 20190161 rec DSWP19_20190413_202225_556 clicks 5 ratio 0.218 seven 0 peers [-] eligible 0
+  2020-01-17 MNT coda 20200025 rec 20200117_1026_codas clicks 5 ratio 0.326 seven 0 peers [20200063 20200064 20200143] eligible 10
+  2020-01-23 STV coda 20200664 rec 20200123_1148_codas clicks 5 ratio 0.329 seven 0 peers [-] eligible 0
+  2020-02-21 DOM coda 20202044 rec 20200221_1303_codas clicks 5 ratio 0.328 seven 0 peers [20201994 20202101 20201995] eligible 4
+TOP3 dup<2ms: matched 7/19 vs 0.3333 on 9 date keys; up 5 down 0 equal 4; drop ('2018-05-16', '(blank)') leaves +4.6667; TRANSFER HOLDS
+TOP3 round7+<2ms: matched 7/19 vs 0.3333 on 9 date keys; up 5 down 0 equal 4; drop ('2018-05-16', '(blank)') leaves +4.6667; TRANSFER HOLDS
+S01 CHECK rows 4930 sharp 4/11 mild 6/271 matched 4/7 vs 1.0000
+REPRODUCTION MATCHES published T-28 counts
+AUDIT HOLDS ON THIS TABLE

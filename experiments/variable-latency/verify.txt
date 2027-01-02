@@ -1,0 +1,10 @@
+minimal chains 8 sizes 2 through 9
+interval and insertion tests 2448 boundary and duplicate checks passed
+rows=3933 keyed=3933 adjacent=3664 unique=3643 assigned=771 two=771 attached=761 overlapping=138 linked=23 train_flags=28 restricted=97
+dates 13 views 17
+observed group and rate checks 359
+near edge 0 0 12737/8000 answers 0 0 1
+near edge 0 4 12737/8000 answers 0 0 1
+near edge 1/10 0 10247/8000 answers 0 0 1
+near edge 1/10 4 10247/8400 answers 0 0 1
+single removals 388

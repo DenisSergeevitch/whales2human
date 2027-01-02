@@ -1,0 +1,4 @@
+S19A coupled 552824 678498
+S19A balanced 10 455 gain lower times 10^9 -661630
+S01 coupled 406782 665884
+S01 balanced 49 1979 gain lower times 10^9 -16957408

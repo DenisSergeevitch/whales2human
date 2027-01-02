@@ -1,0 +1,9 @@
+421 whales in 228 recordings on 57 days
+plain product, same side                      +0.513 (+0.144 to +0.773) 79 pairs, 12 days, 9 above 0, worth 5.8; signs p 0.0552
+plain product, across                         -1.000 (-1.000 to -1.000) 1 pairs, 1 days, 0 above 0, worth 1.0; signs p 1.0000
+rates differ by more than two errors in 32 of 80 pairs (5% by chance)
+one whale surely slower than the other: 13 pairs; surely less than half as fast 5
+rests about the lines go together: r +0.038 in 59 pairs
+   days drawn again: -0.068 to +0.167
+noise between the clicks: 17 recordings on 9 days with a direction (error under 0.5 degrees a minute); slope on the drift of the whales +0.45 (-0.65 to +1.25); 1 = the recorder turns, 0 = it does not
+   noise surely moves less than half as fast as whales that move over 0.4 degrees a minute: 3 of 7 recordings, on 1 days

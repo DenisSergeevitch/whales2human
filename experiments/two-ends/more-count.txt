@@ -1,0 +1,12 @@
+pace, development, rule first: 1300 pairs, 683 later whales on 43 days worth 20.3 equal ones, without the two heavy days 683
+pace, development, rule ends: 1084 pairs, 590 later whales on 41 days worth 19.1 equal ones, without the two heavy days 590
+pace, development, rule sure: 994 pairs, 549 later whales on 41 days worth 18.6 equal ones, without the two heavy days 549
+pace, test, rule first: 1344 pairs, 325 later whales on 24 days worth 2.9 equal ones, without the two heavy days 81
+pace, test, rule ends: 1183 pairs, 296 later whales on 20 days worth 2.5 equal ones, without the two heavy days 62
+pace, test, rule sure: 630 pairs, 197 later whales on 13 days worth 2.2 equal ones, without the two heavy days 29
+sideways, development, rule first: 1002 pairs, 527 later whales on 40 days worth 19.4 equal ones, without the two heavy days 527
+sideways, development, rule ends: 829 pairs, 451 later whales on 36 days worth 17.9 equal ones, without the two heavy days 451
+sideways, development, rule sure: 791 pairs, 441 later whales on 36 days worth 18.1 equal ones, without the two heavy days 441
+sideways, test, rule first: 1156 pairs, 286 later whales on 25 days worth 3.2 equal ones, without the two heavy days 78
+sideways, test, rule ends: 999 pairs, 256 later whales on 20 days worth 2.9 equal ones, without the two heavy days 63
+sideways, test, rule sure: 600 pairs, 175 later whales on 10 days worth 2.4 equal ones, without the two heavy days 30

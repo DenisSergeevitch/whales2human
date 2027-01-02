@@ -1,0 +1,14 @@
+56 recordings a study, 1000 studies a row
+                                                                   together  not answered  undecided
+nobody answers                                                        0.021         0.709      0.270
+nobody answers, 25% of close pairs are not listed                     0.000         0.931      0.069
+a third of the second callers answer within a minute                  0.929         0.000      0.071
+  and 14% of close pairs are not listed, as measured                  0.803         0.010      0.187
+  and 25% of close pairs are not listed                               0.648         0.032      0.320
+a quarter answer                                                      0.686         0.030      0.284
+a sixth answers                                                       0.392         0.111      0.497
+FAULT one whale heard from two directions in a fifth                  0.001         0.931      0.068
+FAULT a fifth is one whale that moved, nobody answers                 0.006         0.863      0.131
+FAULT a fifth is one whale that moved, a third of the rest answer     0.664         0.020      0.316
+FAULT both heard in one half of the recording only, in a fifth        0.098         0.399      0.503
+FAULT the same, in half of them                                       0.461         0.073      0.466

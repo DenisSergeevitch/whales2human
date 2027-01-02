@@ -1,0 +1,1357 @@
+{
+  "exclusions": {
+    "rows": 5291,
+    "contamination": 412,
+    "other_count": 1577,
+    "duplicate": 83,
+    "small_group": 399,
+    "kept_groups": 169,
+    "kept_calls": 2820
+  },
+  "panels": [
+    {
+      "model": "timestamp",
+      "width_ms": "0",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.348146739",
+        "0.348146740"
+      ],
+      "equal_date": [
+        "0.373815145",
+        "0.373815146"
+      ],
+      "positive_dates": 66,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.348146739",
+        "0.348146740"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.140155111",
+        "0.140155112"
+      ],
+      "equal_date": [
+        "0.112769058",
+        "0.112769059"
+      ],
+      "positive_dates": 33,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.140155111",
+        "0.140155112"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.367750626",
+        "0.367750627"
+      ],
+      "equal_date": [
+        "0.367758162",
+        "0.367758163"
+      ],
+      "positive_dates": 35,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.367750626",
+        "0.367750627"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.270974482",
+        "0.270974483"
+      ],
+      "equal_date": [
+        "0.306884922",
+        "0.306884923"
+      ],
+      "positive_dates": 65,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.270974482",
+        "0.270974483"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.1",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.299134827",
+        "0.398703013"
+      ],
+      "equal_date": [
+        "0.320968943",
+        "0.428634283"
+      ],
+      "positive_dates": 64,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.347475767",
+        "0.347475768"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.1",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.114542069",
+        "0.165978904"
+      ],
+      "equal_date": [
+        "0.087284077",
+        "0.138322476"
+      ],
+      "positive_dates": 32,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.139961520",
+        "0.139961521"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.1",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.310145547",
+        "0.426736256"
+      ],
+      "equal_date": [
+        "0.309868227",
+        "0.426686784"
+      ],
+      "positive_dates": 31,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.366668822",
+        "0.366668823"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.1",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.222141038",
+        "0.321494638"
+      ],
+      "equal_date": [
+        "0.252523877",
+        "0.363475482"
+      ],
+      "positive_dates": 62,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.270612967",
+        "0.270612968"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.25",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.228116131",
+        "0.477778834"
+      ],
+      "equal_date": [
+        "0.244898510",
+        "0.514941319"
+      ],
+      "positive_dates": 53,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.346482026",
+        "0.346482027"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.25",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.076195883",
+        "0.205556289"
+      ],
+      "equal_date": [
+        "0.048989765",
+        "0.176998116"
+      ],
+      "positive_dates": 28,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.139673147",
+        "0.139673148"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.25",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.225565831",
+        "0.518451757"
+      ],
+      "equal_date": [
+        "0.224453328",
+        "0.517661493"
+      ],
+      "positive_dates": 28,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.365061434",
+        "0.365061435"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.25",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.151694314",
+        "0.400814755"
+      ],
+      "equal_date": [
+        "0.174754400",
+        "0.452960084"
+      ],
+      "positive_dates": 53,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.270071968",
+        "0.270071969"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.5",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.115160793",
+        "0.619745285"
+      ],
+      "equal_date": [
+        "0.125250482",
+        "0.671127745"
+      ],
+      "positive_dates": 46,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.344858774",
+        "0.344858775"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.5",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.012046993",
+        "0.274396831"
+      ],
+      "equal_date": [
+        "-0.015514101",
+        "0.242686288"
+      ],
+      "positive_dates": 19,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.139197854",
+        "0.139197855"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.5",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.086996540",
+        "0.684123164"
+      ],
+      "equal_date": [
+        "0.083724979",
+        "0.679374705"
+      ],
+      "positive_dates": 17,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.362422118",
+        "0.362422119"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "0.5",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.040222947",
+        "0.545568409"
+      ],
+      "equal_date": [
+        "0.053270501",
+        "0.617170311"
+      ],
+      "positive_dates": 44,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.269173686",
+        "0.269173687"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "1",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "-0.099698644",
+        "0.959122327"
+      ],
+      "equal_date": [
+        "-0.096869502",
+        "1.048463764"
+      ],
+      "positive_dates": 32,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.341729994",
+        "0.341729995"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "1",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "-0.120473178",
+        "0.426416154"
+      ],
+      "equal_date": [
+        "-0.148990913",
+        "0.381002824"
+      ],
+      "positive_dates": 9,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.138266957",
+        "0.138266958"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "1",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "-0.193625633",
+        "1.099465808"
+      ],
+      "equal_date": [
+        "-0.202803357",
+        "1.064004210"
+      ],
+      "positive_dates": 8,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.357284614",
+        "0.357284615"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "1",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "-0.169733230",
+        "0.900483557"
+      ],
+      "equal_date": [
+        "-0.169690435",
+        "1.024469384"
+      ],
+      "positive_dates": 26,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.267389712",
+        "0.267389713"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "2",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "-0.546644232",
+        "1.995490352"
+      ],
+      "equal_date": [
+        "-0.536044139",
+        "2.216872920"
+      ],
+      "positive_dates": 8,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.335901166",
+        "0.335901167"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "2",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "-0.436238384",
+        "0.821641077"
+      ],
+      "equal_date": [
+        "-0.456567018",
+        "0.709184773"
+      ],
+      "positive_dates": 1,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.136481730",
+        "0.136481731"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "2",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "-0.861152150",
+        "2.517824680"
+      ],
+      "equal_date": [
+        "-0.885171736",
+        "2.305510517"
+      ],
+      "positive_dates": 3,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.347520496",
+        "0.347520497"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "2",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "-0.606470828",
+        "2.046928543"
+      ],
+      "equal_date": [
+        "-0.607195911",
+        "2.345523146"
+      ],
+      "positive_dates": 3,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.263871375",
+        "0.263871376"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "5",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "-2.730536052",
+        "13.269344554"
+      ],
+      "equal_date": [
+        "-2.572140224",
+        "14.858579833"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.321150677",
+        "0.321150678"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "5",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "-2.171126168",
+        "3.479608667"
+      ],
+      "equal_date": [
+        "-2.103863445",
+        "2.712941532"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.131697783",
+        "0.131697784"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "5",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "-5.312029917",
+        "22.804282063"
+      ],
+      "equal_date": [
+        "-5.464809031",
+        "19.760568006"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.321441558",
+        "0.321441559"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "timestamp",
+      "width_ms": "5",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "-2.805639073",
+        "16.336074180"
+      ],
+      "equal_date": [
+        "-2.671773584",
+        "18.631766733"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 15,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.253698541",
+        "0.253698542"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.348146739",
+        "0.348146740"
+      ],
+      "equal_date": [
+        "0.373815145",
+        "0.373815146"
+      ],
+      "positive_dates": 66,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.348146739",
+        "0.348146740"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.140155111",
+        "0.140155112"
+      ],
+      "equal_date": [
+        "0.112769058",
+        "0.112769059"
+      ],
+      "positive_dates": 33,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.140155111",
+        "0.140155112"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.367750626",
+        "0.367750627"
+      ],
+      "equal_date": [
+        "0.367758162",
+        "0.367758163"
+      ],
+      "positive_dates": 35,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.367750626",
+        "0.367750627"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.270974482",
+        "0.270974483"
+      ],
+      "equal_date": [
+        "0.306884922",
+        "0.306884923"
+      ],
+      "positive_dates": 65,
+      "candidate_count": 1,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.270974482",
+        "0.270974483"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.1",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.318788377",
+        "0.377966998"
+      ],
+      "equal_date": [
+        "0.342201837",
+        "0.406045960"
+      ],
+      "positive_dates": 65,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.347622444",
+        "0.347622445"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.1",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.124336397",
+        "0.156034613"
+      ],
+      "equal_date": [
+        "0.096992448",
+        "0.128559441"
+      ],
+      "positive_dates": 32,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.140024756",
+        "0.140024757"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.1",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.332620486",
+        "0.403254765"
+      ],
+      "equal_date": [
+        "0.332353201",
+        "0.403411741"
+      ],
+      "positive_dates": 33,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.367082885",
+        "0.367082886"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.1",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.241650464",
+        "0.300806535"
+      ],
+      "equal_date": [
+        "0.274321524",
+        "0.340149004"
+      ],
+      "positive_dates": 62,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.270645468",
+        "0.270645469"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.25",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.275533840",
+        "0.423630146"
+      ],
+      "equal_date": [
+        "0.295834992",
+        "0.455621227"
+      ],
+      "positive_dates": 61,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.346839273",
+        "0.346839274"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.25",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.100631807",
+        "0.180071491"
+      ],
+      "equal_date": [
+        "0.073302631",
+        "0.152320478"
+      ],
+      "positive_dates": 29,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.139829588",
+        "0.139829589"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.25",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.280481328",
+        "0.457323608"
+      ],
+      "equal_date": [
+        "0.279617033",
+        "0.457468721"
+      ],
+      "positive_dates": 29,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.366084705",
+        "0.366084706"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.25",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.198546620",
+        "0.346581417"
+      ],
+      "equal_date": [
+        "0.226712362",
+        "0.391440820"
+      ],
+      "positive_dates": 60,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.270153388",
+        "0.270153389"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.5",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.205260239",
+        "0.502513897"
+      ],
+      "equal_date": [
+        "0.221032992",
+        "0.541825740"
+      ],
+      "positive_dates": 49,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.345542619",
+        "0.345542620"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.5",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "0.061042494",
+        "0.221007944"
+      ],
+      "equal_date": [
+        "0.033612668",
+        "0.192263515"
+      ],
+      "positive_dates": 24,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.139505274",
+        "0.139505275"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.5",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.194351484",
+        "0.550279945"
+      ],
+      "equal_date": [
+        "0.192194622",
+        "0.549739374"
+      ],
+      "positive_dates": 24,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.364430144",
+        "0.364430145"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "0.5",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "0.128775364",
+        "0.425938028"
+      ],
+      "equal_date": [
+        "0.150321394",
+        "0.481004728"
+      ],
+      "positive_dates": 49,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.269337073",
+        "0.269337074"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "1",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "0.069798272",
+        "0.673073282"
+      ],
+      "equal_date": [
+        "0.078840809",
+        "0.729801357"
+      ],
+      "positive_dates": 45,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.342981110",
+        "0.342981111"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "1",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "-0.019011092",
+        "0.306787003"
+      ],
+      "equal_date": [
+        "-0.047178199",
+        "0.273816980"
+      ],
+      "positive_dates": 14,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.138860231",
+        "0.138860232"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "1",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "0.022127310",
+        "0.753097423"
+      ],
+      "equal_date": [
+        "0.016399905",
+        "0.746916781"
+      ],
+      "positive_dates": 17,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.361154517",
+        "0.361154518"
+      ],
+      "verdict": "positive_for_all"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "1",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "-0.005070679",
+        "0.601003506"
+      ],
+      "equal_date": [
+        "0.006077882",
+        "0.679640018"
+      ],
+      "positive_dates": 38,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.267718583",
+        "0.267718584"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "2",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "-0.195376645",
+        "1.092919878"
+      ],
+      "equal_date": [
+        "-0.191136191",
+        "1.197996917"
+      ],
+      "positive_dates": 22,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.337980995",
+        "0.337980996"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "2",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "-0.190828798",
+        "0.501665196"
+      ],
+      "equal_date": [
+        "-0.218711252",
+        "0.448820717"
+      ],
+      "positive_dates": 4,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.137584219",
+        "0.137584220"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "2",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "-0.349371887",
+        "1.277397919"
+      ],
+      "equal_date": [
+        "-0.362853623",
+        "1.227840263"
+      ],
+      "positive_dates": 7,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.354733310",
+        "0.354733311"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "2",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "-0.264537769",
+        "1.043500347"
+      ],
+      "equal_date": [
+        "-0.264585033",
+        "1.188924656"
+      ],
+      "positive_dates": 21,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.264536840",
+        "0.264536841"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "5",
+      "sample": "all",
+      "dates": 77,
+      "gaps": 8460,
+      "groups": 169,
+      "gap_weighted": [
+        "-1.168421011",
+        "3.621198583"
+      ],
+      "equal_date": [
+        "-1.116858992",
+        "4.041800246"
+      ],
+      "positive_dates": 1,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.323884055",
+        "0.323884056"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "5",
+      "sample": "BAL",
+      "dates": 42,
+      "gaps": 5547,
+      "groups": 96,
+      "gap_weighted": [
+        "-0.924957095",
+        "1.413009074"
+      ],
+      "equal_date": [
+        "-0.921908584",
+        "1.174047974"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.133863680",
+        "0.133863681"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "5",
+      "sample": "HEL",
+      "dates": 37,
+      "gaps": 2913,
+      "groups": 73,
+      "gap_weighted": [
+        "-2.140822402",
+        "4.989271519"
+      ],
+      "equal_date": [
+        "-2.185529265",
+        "4.463605515"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.336436785",
+        "0.336436786"
+      ],
+      "verdict": "unresolved"
+    },
+    {
+      "model": "direct_gap",
+      "width_ms": "5",
+      "sample": "omit_2006-08-09",
+      "dates": 76,
+      "gaps": 8340,
+      "groups": 165,
+      "gap_weighted": [
+        "-1.227973498",
+        "3.967448041"
+      ],
+      "equal_date": [
+        "-1.192582064",
+        "4.547726364"
+      ],
+      "positive_dates": 0,
+      "candidate_count": 8,
+      "nonpositive_candidates": 0,
+      "lowest_candidate": [
+        "0.255408098",
+        "0.255408099"
+      ],
+      "verdict": "unresolved"
+    }
+  ]
+}

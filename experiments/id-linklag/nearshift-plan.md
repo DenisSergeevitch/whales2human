@@ -1,0 +1,5 @@
+# Does the clock convention create or remove timing rivals?
+
+Exploratory check on the [same S01 panel](near-plan.md). Use its 366 ledger pairs and all eligible 4–6 click offers unchanged, including the original fault exclusions. Cross the parent A-minus-B line evaluated at A onset with the printed constant model as alternatives, each using either raw starts or the prescribed +11.23 s step for sw091a after 6432 s. Use the resulting A time consistently on both sides of the residual. Constants for sw119, sw090, sw091 are 1870.173055, 1449.799275, 2011.428742 s respectively from [#3643](../click-source-clocks/results.txt) at 90c46bc71d. No fitting.
+
+For each date and direction count reference and rival inclusion, multiple rivals, unique correct, wrong and absent substitutions under timing alone at ≤100 ms. Report reference losses and gains and changed rival sets against the corrected line. Expect the step to matter on sw091. Differences in timing coverage cannot establish a preferable physical clock given shared timing in reference selection.

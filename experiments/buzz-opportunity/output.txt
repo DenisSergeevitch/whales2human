@@ -1,0 +1,63 @@
+minimum BUZZ duration (ms) 200
+group grid eligible cue matched lost_exposed lost_control scored
+199 5252 0 0 0 0 0 0
+182 3920 208 26 14 0 0 14
+186 3664 212 55 18 0 0 18
+244 5276 0 0 0 0 0 0
+255 3054 0 0 0 0 0 0
+259 3288 305 99 50 0 0 50
+mode/date pairs empty partial full seconds raw quiet retained controls net
+recent/182 14 11 2 1 70.000 1 0 0 1 -1
+recent/186 18 15 3 0 45.500 1 0 0 0 +0
+recent/259 50 12 21 17 912.470 25 22 20 16 +4
+recent/all 82 38 26 18 1027.970 27 22 20 17 +3
+gap60/182 3 2 0 1 30.000 0 0 0 1 -1
+gap60/186 7 7 0 0 0.000 0 0 0 0 +0
+gap60/259 26 1 1 24 741.280 15 15 14 14 +0
+gap60/all 36 10 1 25 771.280 15 15 14 15 -1
+stale/182 14 7 4 3 150.200 2 2 0 1 -1
+stale/186 13 10 2 1 65.000 1 0 0 1 -1
+stale/259 42 6 18 18 901.280 20 19 16 15 +1
+stale/all 69 23 24 22 1116.480 23 21 16 17 -1
+date scored starts lost_no_cue lost_cue recent_changed better stale_changed better Brier_pooled recent stale
+182 208 24 0 0 1 1 2 1 0.20415140 0.20405942 0.20531313
+186 208 45 4 0 0 0 0 0 0.18912605 0.18912605 0.18912605
+259 305 134 0 0 19 11 18 7 0.25538788 0.25605744 0.25930982
+recent scored starts no_prior changed changed_starts
+0 541 148 199 14 4
+1 180 55 58 6 2
+omitted recent_net Brier_pooled recent stale
+none +3 0.21622178 0.21641430 0.21791633
+182 +4 0.22225696 0.22259174 0.22421793
+186 +3 0.22976964 0.23005843 0.23231147
+259 -1 0.19663873 0.19659273 0.19721959
+259a clock sweep: 259 pairs, 259 net, all net (min/max)
+40/66 -7/16 -8/15
+all net <0, =0, >0 across 151 clocks: 30 10 111
+
+A B issue_s control_s latency_ms duration_ms last_end_ms first_exclusion
+182b 182a 13050 13020 27900 12800 -90000 quiet
+186a 186b 630 600 27400 8600 -90000 quiet
+259a 259b 5130 5100 5820 11900 -1730 age
+259a 259b 9030 9000 2730 12870 14700 duration
+259a 259b 9210 9180 15730 11570 20000 duration
+259a 259b 9810 9780 20570 10380 20000 quiet
+259a 259b 12810 12780 13510 6790 20000 duration
+259a 259b 13530 13500 12760 7700 20000 duration
+259b 259a 7710 7680 23300 10510 20000 quiet
+259b 259a 9660 9600 9700 10470 -60000 age
+259b 259a 15510 15480 16750 7030 20000 duration
+259b 259a 15570 15450 24890 6970 110000 copy
+259b 259a 19650 19620 21540 10380 20000 quiet
+A B pairs after_copy controls after_duration controls
+182a 182b 5 0 1 0 1
+182b 182a 9 0 0 0 0
+186a 186b 2 0 0 0 0
+186b 186a 16 0 0 0 0
+259a 259b 23 12 7 8 7
+259b 259a 27 7 9 6 9
+all 82 19 17 14 17
+259a clock sweep: scored windows, recent minus history, full passes
+721 775 -0.00102445 +0.00180265 42
+
+verified issues, matches, retained starts, controls, copy screen, whole marks: 725 82 20 17 19 14

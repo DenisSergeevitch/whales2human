@@ -1,0 +1,13 @@
+mode,cap,scope,triples,abstain,violations,series,disjoint,omit_min,omit_max
+proxy,4,all,68,0,8,6,6,5,8
+proxy,4,within,38,0,8,6,6,5,8
+proxy,4,crossing,30,0,0,0,0,0,0
+proxy,12,all,68,0,2,2,2,1,2
+proxy,12,within,38,0,2,2,2,1,2
+proxy,12,crossing,30,0,0,0,0,0,0
+fixed,4,all,68,0,0,0,0,0,0
+fixed,4,within,38,0,0,0,0,0,0
+fixed,4,crossing,30,0,0,0,0,0,0
+fixed,12,all,68,0,0,0,0,0,0
+fixed,12,within,38,0,0,0,0,0,0
+fixed,12,crossing,30,0,0,0,0,0,0

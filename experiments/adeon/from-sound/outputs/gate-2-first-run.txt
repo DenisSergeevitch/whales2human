@@ -1,0 +1,76 @@
+G2 file: 40 seasons, recordings 210, pair-minutes 1251, range bias -0.016 sd 0.035 far 0.002, depth -28 sd 19, mixed 0.066 | true +0.518 (sd 0.100)
+   all_real               mean +0.352 se 0.022 sd 0.137 | below 0 0% above 0 85%, widened 0% 52% | holds the true value 48%, r with true 0.62
+   all_turned             mean +0.097 se 0.016 sd 0.103 | below 0 0% above 0 42%, widened 0% 8%
+   all_beyond             mean +0.255 se 0.016 sd 0.099 | below 0 0% above 0 75%, widened 0% 28%
+   all_strangers          mean -0.072 se 0.026 sd 0.165 | below 0 38% above 0 10%, widened 18% 2%
+   all_less               mean +0.424 se 0.036 sd 0.225 | below 0 0% above 0 78%, widened 0% 48%
+   others_real            mean +0.321 se 0.022 sd 0.138 | below 0 0% above 0 82%, widened 0% 25% | holds the true value 35%, r with true 0.47
+   others_turned          mean +0.093 se 0.016 sd 0.103 | below 0 0% above 0 50%, widened 0% 8%
+   others_beyond          mean +0.228 se 0.016 sd 0.101 | below 0 0% above 0 70%, widened 0% 22%
+   others_strangers       mean -0.069 se 0.026 sd 0.164 | below 0 40% above 0 12%, widened 18% 0%
+   others_less            mean +0.389 se 0.036 sd 0.230 | below 0 0% above 0 78%, widened 0% 30%
+   other_recs_real        mean +0.401 se 0.022 sd 0.142 | below 0 0% above 0 80%, widened 0% 45% | holds the true value 55%, r with true 0.67
+   other_recs_turned      mean +0.096 se 0.017 sd 0.107 | below 0 0% above 0 28%, widened 0% 0%
+   other_recs_beyond      mean +0.305 se 0.016 sd 0.101 | below 0 0% above 0 88%, widened 0% 38%
+   other_recs_strangers   mean -0.060 se 0.028 sd 0.179 | below 0 35% above 0 10%, widened 12% 5%
+   other_recs_less        mean +0.460 se 0.040 sd 0.253 | below 0 0% above 0 70%, widened 0% 42%
+   depth_real             mean +0.029 se 0.009 sd 0.057 | below 0 0% above 0 8%, widened 0% 0%
+   depth_free             mean -0.002 se 0.008 sd 0.048 | below 0 12% above 0 5%, widened 5% 0%
+   depth_less             mean +0.021 se 0.009 sd 0.059 | below 0 2% above 0 8%, widened 0% 0%
+G2 none: 120 seasons, recordings 213, pair-minutes 1433, range bias -0.016 sd 0.034 far 0.002, depth -27 sd 19, mixed 0.043 | true +0.024 (sd 0.124)
+   all_real               mean +0.003 se 0.010 sd 0.110 | below 0 2% above 0 7%, widened 0% 0% | holds the true value 93%, r with true 0.80
+   all_turned             mean +0.018 se 0.005 sd 0.060 | below 0 2% above 0 12%, widened 0% 2%
+   all_beyond             mean -0.015 se 0.008 sd 0.085 | below 0 9% above 0 3%, widened 1% 1%
+   all_strangers          mean -0.042 se 0.010 sd 0.109 | below 0 35% above 0 7%, widened 15% 2%
+   all_less               mean +0.046 se 0.016 sd 0.172 | below 0 4% above 0 14%, widened 1% 4%
+   others_real            mean +0.015 se 0.011 sd 0.117 | below 0 4% above 0 8%, widened 0% 1% | holds the true value 89%, r with true 0.69
+   others_turned          mean +0.028 se 0.006 sd 0.067 | below 0 2% above 0 21%, widened 0% 2%
+   others_beyond          mean -0.013 se 0.008 sd 0.091 | below 0 7% above 0 5%, widened 1% 0%
+   others_strangers       mean -0.050 se 0.011 sd 0.116 | below 0 39% above 0 10%, widened 18% 1%
+   others_less            mean +0.065 se 0.017 sd 0.186 | below 0 7% above 0 24%, widened 1% 7%
+   other_recs_real        mean -0.005 se 0.012 sd 0.132 | below 0 5% above 0 8%, widened 2% 2% | holds the true value 94%, r with true 0.82
+   other_recs_turned      mean +0.006 se 0.006 sd 0.063 | below 0 6% above 0 6%, widened 0% 0%
+   other_recs_beyond      mean -0.011 se 0.010 sd 0.105 | below 0 8% above 0 9%, widened 1% 2%
+   other_recs_strangers   mean -0.023 se 0.011 sd 0.121 | below 0 30% above 0 14%, widened 12% 6%
+   other_recs_less        mean +0.018 se 0.018 sd 0.196 | below 0 8% above 0 13%, widened 2% 4%
+   depth_real             mean +0.020 se 0.005 sd 0.050 | below 0 1% above 0 2%, widened 1% 1%
+   depth_free             mean -0.005 se 0.004 sd 0.046 | below 0 6% above 0 1%, widened 2% 0%
+   depth_less             mean +0.012 se 0.005 sd 0.054 | below 0 2% above 0 2%, widened 1% 2%
+G2 none+2: 40 seasons, recordings 214, pair-minutes 1619, range bias -0.027 sd 0.074 far 0.004, depth -27 sd 27, mixed 0.045 | true +0.017 (sd 0.118)
+   all_real               mean +0.008 se 0.015 sd 0.093 | below 0 2% above 0 5%, widened 0% 2% | holds the true value 95%, r with true 0.74
+   all_turned             mean +0.015 se 0.010 sd 0.060 | below 0 8% above 0 12%, widened 0% 5%
+   all_beyond             mean -0.006 se 0.010 sd 0.064 | below 0 0% above 0 2%, widened 0% 0%
+   all_strangers          mean -0.042 se 0.014 sd 0.089 | below 0 35% above 0 10%, widened 18% 0%
+   all_less               mean +0.051 se 0.023 sd 0.145 | below 0 5% above 0 10%, widened 0% 8%
+   others_real            mean +0.025 se 0.017 sd 0.106 | below 0 0% above 0 2%, widened 0% 0% | holds the true value 88%, r with true 0.57
+   others_turned          mean +0.026 se 0.009 sd 0.060 | below 0 5% above 0 18%, widened 0% 2%
+   others_beyond          mean -0.000 se 0.012 sd 0.079 | below 0 8% above 0 2%, widened 2% 0%
+   others_strangers       mean -0.041 se 0.015 sd 0.094 | below 0 38% above 0 5%, widened 12% 0%
+   others_less            mean +0.066 se 0.025 sd 0.157 | below 0 5% above 0 20%, widened 2% 5%
+   other_recs_real        mean -0.022 se 0.019 sd 0.122 | below 0 8% above 0 2%, widened 2% 0% | holds the true value 98%, r with true 0.75
+   other_recs_turned      mean -0.000 se 0.012 sd 0.076 | below 0 10% above 0 5%, widened 0% 0%
+   other_recs_beyond      mean -0.021 se 0.013 sd 0.081 | below 0 10% above 0 0%, widened 0% 0%
+   other_recs_strangers   mean -0.010 se 0.017 sd 0.110 | below 0 28% above 0 18%, widened 8% 5%
+   other_recs_less        mean -0.012 se 0.030 sd 0.188 | below 0 10% above 0 10%, widened 5% 2%
+   depth_real             mean +0.033 se 0.008 sd 0.052 | below 0 0% above 0 2%, widened 0% 2%
+   depth_free             mean +0.016 se 0.008 sd 0.053 | below 0 5% above 0 0%, widened 0% 0%
+   depth_less             mean +0.029 se 0.009 sd 0.056 | below 0 0% above 0 2%, widened 0% 2%
+G2 rank: 60 seasons, recordings 202, pair-minutes 1409, range bias -0.013 sd 0.033 far 0.002, depth -26 sd 19, mixed 0.070 | true -0.499 (sd 0.086)
+   all_real               mean -0.329 se 0.015 sd 0.114 | below 0 72% above 0 0%, widened 40% 0% | holds the true value 28%, r with true 0.64
+   all_turned             mean -0.025 se 0.006 sd 0.045 | below 0 12% above 0 3%, widened 0% 0%
+   all_beyond             mean -0.304 se 0.013 sd 0.103 | below 0 77% above 0 0%, widened 47% 0%
+   all_strangers          mean -0.064 se 0.011 sd 0.086 | below 0 42% above 0 2%, widened 22% 0%
+   all_less               mean -0.265 se 0.019 sd 0.145 | below 0 45% above 0 0%, widened 17% 0%
+   others_real            mean -0.284 se 0.016 sd 0.127 | below 0 63% above 0 0%, widened 17% 0% | holds the true value 13%, r with true 0.64
+   others_turned          mean -0.007 se 0.006 sd 0.049 | below 0 5% above 0 8%, widened 0% 3%
+   others_beyond          mean -0.277 se 0.014 sd 0.105 | below 0 70% above 0 0%, widened 32% 0%
+   others_strangers       mean -0.091 se 0.013 sd 0.102 | below 0 60% above 0 2%, widened 28% 0%
+   others_less            mean -0.193 se 0.023 sd 0.177 | below 0 28% above 0 2%, widened 8% 0%
+   other_recs_real        mean -0.436 se 0.014 sd 0.105 | below 0 93% above 0 0%, widened 52% 0% | holds the true value 87%, r with true 0.74
+   other_recs_turned      mean -0.060 se 0.006 sd 0.043 | below 0 23% above 0 0%, widened 8% 0%
+   other_recs_beyond      mean -0.376 se 0.013 sd 0.101 | below 0 90% above 0 0%, widened 52% 0%
+   other_recs_strangers   mean -0.013 se 0.012 sd 0.093 | below 0 25% above 0 22%, widened 10% 3%
+   other_recs_less        mean -0.423 se 0.018 sd 0.138 | below 0 80% above 0 0%, widened 40% 0%
+   depth_real             mean +0.233 se 0.016 sd 0.124 | below 0 0% above 0 80%, widened 0% 28%
+   depth_free             mean +0.202 se 0.015 sd 0.113 | below 0 0% above 0 72%, widened 0% 18%
+   depth_less             mean +0.233 se 0.017 sd 0.129 | below 0 0% above 0 78%, widened 0% 33%

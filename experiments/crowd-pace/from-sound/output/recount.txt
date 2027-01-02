@@ -1,0 +1,11 @@
+8994 mixes 194 lone 399 hosts 20261 tracks 1390 whales in 775 recordings; sum by recorder {'AMAR384': 729, 'AMAR705': 661}
+all ('384', '705') planned -2.25 | a +0.23 | which +0.38 | no whale -2.85 | against own host +0.19 | mean of host -2.41 | weight -0.24 | every -3.11 before -2.74 difference -0.39 | count before -2.13 | finder/before -2.32 | only planted +0.61
+even ('384', '705') planned -1.96 | a +0.19 | which +0.51 | no whale -2.64 | against own host +0.12 | mean of host -1.94 | weight -0.20 | every -2.89 before -2.41 difference -0.49 | count before -1.71 | finder/before -2.01 | only planted +0.70
+all ('384',) planned -0.97 | a +0.24 | which +0.76 | no whale -1.95 | against own host +0.12 | mean of host -1.01 | weight +0.51 | every -1.71 before -1.93 difference +0.23 | count before -1.28 | finder/before -1.00 | only planted +1.00
+all ('705',) planned -3.70 | a +0.23 | which -0.11 | no whale -3.82 | against own host +0.28 | mean of host -3.98 | weight -1.16 | every -4.88 before -3.76 difference -1.16 | count before -3.11 | finder/before -3.83 | only planted +0.12
+8970 crowds 369 whales
+lot all +0.25 (-0.03 to +0.53)
+lot even +0.56 (+0.14 to +0.99)
+close all +0.16 (-0.69 to +1.00)
+close even +0.64 (-0.52 to +1.79)
+whale-free 0.251 planted 0.306 ratio 0.82, 179 hosts

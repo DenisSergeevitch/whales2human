@@ -1,0 +1,91 @@
+119a [697,33363) 10.0 Hz 1 faults of the depth bridged ends at 33440 s, where the tag came off
+119b [0,31572) 10.0 Hz 3 faults of the depth bridged ends at 31580 s, where the tag came off
+078a [0,35538) 10.0 Hz 2 faults of the depth bridged ends at 35570 s, where the tag came off
+078b [642,18930) 10.0 Hz 2 faults of the depth bridged
+078c [0,16346) 10.0 Hz ends at 36143 s, where the tag came off NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown
+090a [0,36851) 10.0 Hz ends at 36851 s, where the tag came off
+090b [0,32423) 10.0 Hz 1 faults of the depth bridged ends at 32480 s, where the tag came off
+091a [6433,31504) 10.0 Hz ends at 31520 s, where the tag came off NOT repaired: the record skips 11.23 s at 6,432 s
+091b [5373,29500) 10.0 Hz 1 faults of the depth bridged ends at 29540 s, where the tag came off
+133a [0,22222) 10.0 Hz 2 faults of the depth bridged ends at 22280 s, where the tag came off
+133b [2343,16260) 12.5 Hz 4 faults of the depth bridged ends at 16260 s, where the tag came off NOT repaired: unsteady magnetometer: heading not usable
+B,A, B minus A 078a,078b 1224.223900 078a,078c 2466.838300 078b,078a -1224.223900 078b,078c 1242.614400 078c,078a -2466.838300 078c,078b -1242.614400 090a,090b 1449.715000 090b,090a -1449.715000 091a,091b 2000.202000 091b,091a -2000.202000 119a,119b 1870.160750 119b,119a -1870.160750 133a,133b 109.238000 133b,133a -109.238000
+pairs, roster, hits/total by depth 1385 1365 [(23, 263), (777, 840), (38, 63), (0, 199)]
+
+shift 0 match 0 excluded (reason, shallow) {('A coverage', False): 24, ('B coverage', False): 6}
+shallow misses/total (deepening, other) [(88, 102), (152, 161)]
+exchange {'078': (3, 0.0), '090+091': (6, -0.12103)} equal -0.06052 omit {'119': -0.06052, '078': -0.12103, '090+091': 0.0, '133': -0.06052}
+depth {'078': (4, 0.0), '090+091': (6, 0.01389)} equal 0.00694 omit {'119': 0.00694, '078': 0.01389, '090+091': 0.0, '133': 0.00694}
+flow {'depth': 604, 'no ascent': 251, 'eligible': 308, 'deepening': 160, 'history': 12}
+all hit (0, 0, 225) miss (0, 0, 83) dives 0 +330 hit/miss 225 83 bias 0.00000 0.00000 -0.26948 0.00000 risks 0.00000 0.00000 0.00000
+shallow hit (0, 0, 23) miss (0, 0, 80) dives 0 +330 hit/miss 23 80 bias 0.00000 0.00000 -0.77670 0.00000 risks 0.00000 0.00000 0.00000
+first hit (0, 0, 8) miss (0, 0, 4) dives 0 +330 hit/miss 8 4 bias 0.00000 0.00000 -0.33333 0.00000 risks 0.00000 0.00000 0.00000
+078a [(0, 0), (0, 0)]
+078b [(36, 36), (68, 68)]
+078c [(23, 23), (32, 32)]
+090a [(9, 12), (29, 30)]
+090b [(2, 12), (1, 9)]
+091a [(8, 8), (10, 10)]
+091b [(9, 9), (12, 12)]
+119a [(0, 0), (0, 0)]
+119b [(1, 2), (0, 0)]
+133a [(0, 0), (0, 0)]
+133b [(0, 0), (0, 0)]
+119 [(1, 2), (0, 0)]
+119 hit (0, 0, 62) miss (0, 0, 1) dives 0 +330 hit/miss 62 1 bias 0.00000 0.00000 -0.01587 0.00000 risks 0.00000 0.00000 0.00000
+078 [(59, 59), (100, 100)]
+078 hit (0, 0, 0) miss (0, 0, 0) dives 0 +330 hit/miss 0 0 bias - risks -
+090 [(11, 24), (30, 39)]
+090 hit (0, 0, 163) miss (0, 0, 43) dives 0 +330 hit/miss 163 43 bias 0.00000 0.00000 -0.20874 0.00000 risks 0.00000 0.00000 0.00000
+091 [(17, 17), (22, 22)]
+091 hit (0, 0, 0) miss (0, 0, 39) dives 0 +330 hit/miss 0 39 bias - risks -
+133 [(0, 0), (0, 0)]
+133 hit (0, 0, 0) miss (0, 0, 0) dives 0 +330 hit/miss 0 0 bias - risks -
+omit none pooled 0.00000 0.00000 -0.26948 0.00000 equal 2 0.00000 0.00000 -0.17528 0.00000
+omit 119 pooled 0.00000 0.00000 -0.33469 0.00000 equal 1 0.00000 0.00000 -0.33469 0.00000
+omit 078 pooled 0.00000 0.00000 -0.26948 0.00000 equal 2 0.00000 0.00000 -0.17528 0.00000
+omit 090+091 pooled 0.00000 0.00000 -0.01587 0.00000 equal 1 0.00000 0.00000 -0.01587 0.00000
+omit 133 pooled 0.00000 0.00000 -0.26948 0.00000 equal 2 0.00000 0.00000 -0.17528 0.00000
+date positives/n, ticks Y0/Y1, K0/K1, outer risk, one extra
+119 0 63 11653 1645 46 17 0.00000 0.21250 0.00000 0.01562
+078 0 0 4882 1082 21 11 -
+090 0 206 23426 1130 83 12 0.00000 0.05505 0.00000 0.00483
+091 0 39 8074 1350 31 14 0.00000 0.26415 0.00000 0.02500
+133 0 0 12420 1110 45 13 -
+
+shift 0 match links excluded (reason, shallow) {('A coverage', False): 24, ('B coverage', False): 6}
+shallow misses/total (deepening, other) [(86, 102), (151, 161)]
+exchange {'078': (3, 0.0), '090+091': (6, -0.125)} equal -0.0625 omit {'119': -0.0625, '078': -0.125, '090+091': 0.0, '133': -0.0625}
+depth {'078': (4, 0.0), '090+091': (6, 0.0)} equal 0.0 omit {'119': 0.0, '078': 0.0, '090+091': 0.0, '133': 0.0}
+flow {'depth': 604, 'no ascent': 251, 'eligible': 308, 'deepening': 160, 'history': 12}
+all hit (0, 0, 231) miss (0, 0, 77) dives 0 +330 hit/miss 231 77 bias 0.00000 0.00000 -0.25000 0.00000 risks 0.00000 0.00000 0.00000
+shallow hit (0, 0, 26) miss (0, 0, 77) dives 0 +330 hit/miss 26 77 bias 0.00000 0.00000 -0.74757 0.00000 risks 0.00000 0.00000 0.00000
+first hit (0, 0, 8) miss (0, 0, 4) dives 0 +330 hit/miss 8 4 bias 0.00000 0.00000 -0.33333 0.00000 risks 0.00000 0.00000 0.00000
+
+shift 0 match -20 excluded (reason, shallow) {('A coverage', False): 24, ('B coverage', False): 6}
+shallow misses/total (deepening, other) [(97, 102), (158, 161)]
+exchange {'078': (3, 0.0), '090+091': (6, 0.01984)} equal 0.00992 omit {'119': 0.00992, '078': 0.01984, '090+091': 0.0, '133': 0.00992}
+depth {'078': (4, 0.0), '090+091': (6, -0.00694)} equal -0.00347 omit {'119': -0.00347, '078': -0.00694, '090+091': 0.0, '133': -0.00347}
+
+shift 0 match 20 excluded (reason, shallow) {('A coverage', False): 24, ('B coverage', False): 6}
+shallow misses/total (deepening, other) [(101, 102), (160, 161)]
+exchange {'078': (3, 0.0), '090+091': (6, 0.00992)} equal 0.00496 omit {'119': 0.00496, '078': 0.00992, '090+091': 0.0, '133': 0.00496}
+depth {'078': (4, 0.0), '090+091': (6, 0.02381)} equal 0.0119 omit {'119': 0.0119, '078': 0.02381, '090+091': 0.0, '133': 0.0119}
+
+shift -1 match 0 excluded (reason, shallow) {('A coverage', False): 24, ('B coverage', False): 6}
+shallow misses/total (deepening, other) [(85, 102), (155, 161)]
+exchange {'078': (3, 0.0), '090+091': (6, -0.14444), '119': (1, -1.0)} equal -0.38148 omit {'119': -0.07222, '078': -0.57222, '090+091': -0.5, '133': -0.38148}
+depth {'078': (5, 0.0), '090+091': (6, -0.10833), '119': (1, -1.0)} equal -0.36944 omit {'119': -0.05417, '078': -0.55417, '090+091': -0.5, '133': -0.36944}
+flow {'depth': 604, 'no ascent': 251, 'eligible': 309, 'deepening': 159, 'history': 12}
+all hit (0, 0, 226) miss (0, 0, 83) dives 0 +330 hit/miss 226 83 bias 0.00000 0.00000 -0.26861 0.00000 risks 0.00000 0.00000 0.00000
+shallow hit (0, 0, 23) miss (0, 0, 80) dives 0 +330 hit/miss 23 80 bias 0.00000 0.00000 -0.77670 0.00000 risks 0.00000 0.00000 0.00000
+first hit (0, 0, 9) miss (0, 0, 4) dives 0 +330 hit/miss 9 4 bias 0.00000 0.00000 -0.30769 0.00000 risks 0.00000 0.00000 0.00000
+
+shift 1 match 0 excluded (reason, shallow) {('A coverage', False): 24, ('B coverage', False): 7}
+shallow misses/total (deepening, other) [(84, 95), (156, 168)]
+exchange {'078': (4, 0.0), '090+091': (6, -0.10463)} equal -0.05231 omit {'119': -0.05231, '078': -0.10463, '090+091': 0.0, '133': -0.05231}
+depth {'078': (5, 0.0), '090+091': (6, 0.03333)} equal 0.01667 omit {'119': 0.01667, '078': 0.03333, '090+091': 0.0, '133': 0.01667}
+flow {'depth': 603, 'no ascent': 251, 'eligible': 306, 'deepening': 162, 'history': 12}
+all hit (0, 0, 223) miss (0, 0, 83) dives 0 +330 hit/miss 223 83 bias 0.00000 0.00000 -0.27124 0.00000 risks 0.00000 0.00000 0.00000
+shallow hit (0, 0, 23) miss (0, 0, 80) dives 0 +330 hit/miss 23 80 bias 0.00000 0.00000 -0.77670 0.00000 risks 0.00000 0.00000 0.00000
+first hit (0, 0, 9) miss (0, 0, 4) dives 0 +330 hit/miss 9 4 bias 0.00000 0.00000 -0.30769 0.00000 risks 0.00000 0.00000 0.00000

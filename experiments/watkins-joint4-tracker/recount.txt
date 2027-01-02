@@ -1,0 +1,142 @@
+INDEPENDENT BLIND PLAN-ONLY RECOUNT: watkins-joint4-tracker
+SHA-256 verification: 100/100 evaluation FLACs verified OK (nominal FS=40000 Hz)
+Groups: reused_s63w=23 (6 dates), fresh_1972=2 (1 date), combined=25 (7 dates)
+Workers: 4, elapsed: 239.7 s, planted seed: 20261225
+
+PER-GROUP SUMMARY TABLE
+role        gid      date        dur_s  c_dom c_opp R_asy R_ctl trst V0_tr V0_gh J4_tr J4_gh null
+reused_s63w s84016a  20-Mar-1984   44.0    24     0  24.0  24.0 YES     11     4    14     0    0
+reused_s63w s84016b  20-Mar-1984   43.6    61     1  61.0   9.5 YES     15     3    11     0    0
+reused_s63w s84018a  21-Mar-1984   95.6     0     0   0.0   0.0 no       8     0    12     0    0
+reused_s63w s84018b  21-Mar-1984  115.9    15     0  15.0  15.0 YES     11     1    13     0    0
+reused_s63w s90043a  15-Oct-1990  406.9   357    25  14.3  13.5 YES    107    11   150     3    0
+reused_s63w s90046a  19-Oct-1990   28.7    35     1  35.0  10.6 YES     13     0    18     0    0
+reused_s63w s90046b  19-Oct-1990   68.9     0     0   0.0   0.0 no       1     0    32     1    0
+reused_s63w s90046c  19-Oct-1990   61.1   462    38  12.2   7.0 YES     83     1    52     1    0
+reused_s63w s90046d  19-Oct-1990  159.6   703    61  11.5   5.1 YES    174     2   198     2    1
+reused_s63w s90046e  19-Oct-1990  148.1   837   104   8.0   5.3 YES    149     5   142     1    1
+reused_s63w s90046f  19-Oct-1990  174.0  2876   365   7.9   5.8 YES    418     1   221     3    1
+reused_s63w s90065a  22-Oct-1990  129.2   139    14   9.9  27.3 YES     19     3    31     1    0
+reused_s63w s90065b  22-Oct-1990   40.7     5     1   5.0   5.0 no       8     1    12     0    0
+reused_s63w s90065c  22-Oct-1990  122.8    12     0  12.0   5.7 YES     13     0    23     0    0
+reused_s63w s90065d  22-Oct-1990   64.1     0     0   0.0   0.0 no       5     0    16     0    0
+reused_s63w s90065e  22-Oct-1990   77.4     7     0   7.0   7.0 no       4     1     4     0    0
+reused_s63w s90065f  22-Oct-1990   13.7    19     3   6.3  13.6 YES      9     0     2     0    0
+reused_s63w s90065g  22-Oct-1990   46.3     7     1   7.0   2.6 no      10     0    11     0    0
+reused_s63w s95001a  27-Apr-1995  408.2     0     0   0.0   0.0 no       0     0     0     0    0
+reused_s63w s95001b  27-Apr-1995  127.9     0     0   0.0   0.0 no       0     0     0     0    0
+reused_s63w s95001c  27-Apr-1995  194.7     0     0   0.0   0.0 no       0     0     0     0    0
+reused_s63w s95001d  27-Apr-1995  218.1     0     0   0.0   0.0 no       0     0     0     0    0
+reused_s63w s95001e  27-Apr-1995  173.6     0     0   0.0   0.0 no       0     0     0     0    0
+fresh_1972  f72009a  06-Aug-1972   58.6   577    35  16.5  11.3 YES     84     9    29     0    1
+fresh_1972  f72009b  06-Aug-1972   74.6   766    38  20.2  15.6 YES     84     6    29     0    0
+
+====================================================================================
+COHORT: reused_s63w (23 groups, 6 dates; 12 p12-trusted across 5 dates)
+====================================================================================
+
+CLAIM 1 (Witness v2) -- FAIL [G1_s2b=True, G2_mismatch=True, G3_placebo=True, G4_net=False]
+  Trusted groups evaluated: 12/23
+  Adversarial S2b_1.00x: D=0/90 (0.00%), F=82/90 (91.11%), U=8, pl_off=0, pl_pre=0
+  Adversarial S2b_0.25x: D=0/90 (0.00%), F=80/90 (88.89%), U=10, pl_off=0, pl_pre=0
+  Adversarial S2b_0.00x: D=0/90 (0.00%), F=0/90 (0.00%), U=90, pl_off=0, pl_pre=0
+  Real mismatched-whale bearing control: false_D=0/31 (0.00%)
+  Real ghost_50 (p12-trusted): N=31, D=4 (12.9%), F=13 (41.9%), U=14, pl_off=0, pl_pre=1 (max_pl=3.23%)
+  Real ghost_50 net confirmed: pooled=+9.68 pp, date-equal=+7.13 pp, pos_dates=2/5
+    date 15-Oct-1990: N=11, D=2, max_pl=0, net=+18.18 pp
+    date 19-Oct-1990: N=9, D=0, max_pl=1, net=-11.11 pp
+    date 20-Mar-1984: N=7, D=2, max_pl=0, net=+28.57 pp
+    date 21-Mar-1984: N=1, D=0, max_pl=0, net=+0.00 pp
+    date 22-Oct-1990: N=3, D=0, max_pl=0, net=+0.00 pp
+  Mechanism split (<= 12ms, primary): mech=ipi 4/23 (17.4%), mech=ref_echo 0/8 (0.0%)
+  Mechanism split (<= 10ms, sens): mech=ipi 4/23 (17.4%), mech=ref_echo 0/8 (0.0%)
+  Mechanism split (<= 15ms, sens): mech=ipi 4/24 (16.7%), mech=ref_echo 0/7 (0.0%)
+  [Sensitivity: union-of-leaders ghost_50 on p12-trusted] N=182, D=8 (4.4%), F=41 (22.5%), U=133, pl_off=0, pl_pre=14 (max_pl=7.69%), net_pooled=-3.30 pp, net_date_eq=+19.51 pp, pos_dates=3/5, mismatch=0/126 (0.00%)
+  [Sensitivity: all 23 groups ignoring #2952 gate] N=33, D=4 (12.1%), F=13, U=16, pl_off=0, pl_pre=1, net_pooled=+9.09 pp, net_date_eq=+7.13 pp
+
+CLAIM 2 (joint4_v6 vs V0_base) -- FAIL [G1_null=True, G2_ghost=False, G3_excess=False, G4_recall=True, G5_fj=True]
+  Real unfiltered (23 groups, single-leader ghost_50): V0_base 1058 tracks (24983 clicks, ghost_50=33 = 3.12%) vs joint4_v6 962 tracks (16938 clicks, ghost_50=12 = 1.25%, ratio=0.400x, rel_change=-60.0%)
+  Real unfiltered (union-of-leaders ghost_50 sensitivity): V0_base ghost_50=184 (17.39%) vs joint4_v6 ghost_50=14 (1.46%, ratio=0.084x, rel_change=-91.6%)
+  Incommensurate shifted null (+23.137s, +47.319s): 3/962 (0.31%)
+  #456 LOCO >= 2.0 ms 3D separation: 6219/6838 (90.9%)
+  #2846-style 5-click continuity (ch2-3 -> target, N_trains=855): V0_base 118/855 (13.8%) unique, 29/118 (24.6%) single-label vs joint4_v6 193/855 (22.6%) unique, 66/193 (34.2%) single-label (shifted=1)
+  Independent equal-SNR planted 4-ch suite (12 groups (p12-trusted groups), seed=20261225, 15 trials/group):
+    S1a_p1_louder : V0 100.0% (180/180, ex=15, fj=0) -> J4v6  99.7% (180/180, ex=3, fj=0) [d_recall=-0.3 pp]
+    S1c_ref_echo  : V0  91.2% (165/180, ex=2, fj=0) -> J4v6  98.9% (178/180, ex=3, fj=0) [d_recall=+7.7 pp]
+    S1d_4ch_echo  : V0  90.5% (164/180, ex=6, fj=0) -> J4v6  98.7% (178/180, ex=5, fj=0) [d_recall=+8.2 pp]
+    S2_close_2w   : V0  96.5% (355/360, ex=0, fj=16) -> J4v6  98.9% (359/360, ex=0, fj=0) [d_recall=+2.4 pp]
+    S2b_1.00x     : V0  62.1% (224/360, ex=0, fj=0) -> J4v6  92.0% (331/360, ex=0, fj=0) [d_recall=+29.9 pp]
+    S2b_0.25x     : V0  62.1% (224/360, ex=0, fj=0) -> J4v6  51.1% (184/360, ex=0, fj=0) [d_recall=-11.0 pp]
+    S2b_0.00x     : V0  70.3% (127/180, ex=97, fj=0) -> J4v6 100.0% (180/180, ex=0, fj=0) [d_recall=+29.7 pp, decoy_hijack=0/180 (0.0%)]
+
+====================================================================================
+COHORT: fresh_1972 (2 groups, 1 dates; 2 p12-trusted across 1 dates)
+====================================================================================
+
+CLAIM 1 (Witness v2) -- PASS [G1_s2b=True, G2_mismatch=True, G3_placebo=True, G4_net=True]
+  Trusted groups evaluated: 2/2
+  Adversarial S2b_1.00x: D=0/13 (0.00%), F=11/13 (84.62%), U=2, pl_off=0, pl_pre=0
+  Adversarial S2b_0.25x: D=0/13 (0.00%), F=11/13 (84.62%), U=2, pl_off=0, pl_pre=0
+  Adversarial S2b_0.00x: D=0/13 (0.00%), F=0/13 (0.00%), U=13, pl_off=0, pl_pre=0
+  Real mismatched-whale bearing control: false_D=0/14 (0.00%)
+  Real ghost_50 (p12-trusted): N=15, D=4 (26.7%), F=2 (13.3%), U=9, pl_off=0, pl_pre=0 (max_pl=0.00%)
+  Real ghost_50 net confirmed: pooled=+26.67 pp, date-equal=+26.67 pp, pos_dates=1/1
+    date 06-Aug-1972: N=15, D=4, max_pl=0, net=+26.67 pp
+  Mechanism split (<= 12ms, primary): mech=ipi 4/14 (28.6%), mech=ref_echo 0/1 (0.0%)
+  Mechanism split (<= 10ms, sens): mech=ipi 4/13 (30.8%), mech=ref_echo 0/2 (0.0%)
+  Mechanism split (<= 15ms, sens): mech=ipi 4/14 (28.6%), mech=ref_echo 0/1 (0.0%)
+  [Sensitivity: union-of-leaders ghost_50 on p12-trusted] N=67, D=10 (14.9%), F=13 (19.4%), U=44, pl_off=0, pl_pre=0 (max_pl=0.00%), net_pooled=+14.93 pp, net_date_eq=+14.93 pp, pos_dates=1/1, mismatch=2/55 (3.64%)
+
+CLAIM 2 (joint4_v6 vs V0_base) -- FAIL [G1_null=False, G2_ghost=True, G3_excess=False, G4_recall=True, G5_fj=True]
+  Real unfiltered (2 groups, single-leader ghost_50): V0_base 168 tracks (3602 clicks, ghost_50=15 = 8.93%) vs joint4_v6 58 tracks (1495 clicks, ghost_50=0 = 0.00%, ratio=0.000x, rel_change=-100.0%)
+  Real unfiltered (union-of-leaders ghost_50 sensitivity): V0_base ghost_50=67 (39.88%) vs joint4_v6 ghost_50=0 (0.00%, ratio=0.000x, rel_change=-100.0%)
+  Incommensurate shifted null (+23.137s, +47.319s): 1/58 (1.72%)
+  #456 LOCO >= 2.0 ms 3D separation: 270/293 (92.2%)
+  #2846-style 5-click continuity (ch2-3 -> target, N_trains=171): V0_base 39/171 (22.8%) unique, 2/39 (5.1%) single-label vs joint4_v6 54/171 (31.6%) unique, 33/54 (61.1%) single-label (shifted=0)
+  Independent equal-SNR planted 4-ch suite (2 groups (p12-trusted groups), seed=20261225, 15 trials/group):
+    S1a_p1_louder : V0  89.8% (28/30, ex=15, fj=0) -> J4v6  98.5% (30/30, ex=3, fj=0) [d_recall=+8.7 pp]
+    S1c_ref_echo  : V0  70.8% (22/30, ex=0, fj=0) -> J4v6  99.6% (30/30, ex=1, fj=0) [d_recall=+28.8 pp]
+    S1d_4ch_echo  : V0  66.0% (20/30, ex=0, fj=0) -> J4v6  94.8% (29/30, ex=2, fj=0) [d_recall=+28.8 pp]
+    S2_close_2w   : V0  89.7% (55/60, ex=0, fj=4) -> J4v6  99.1% (60/60, ex=0, fj=0) [d_recall=+9.5 pp]
+    S2b_1.00x     : V0  50.9% (32/60, ex=4, fj=0) -> J4v6  79.7% (48/60, ex=0, fj=0) [d_recall=+28.8 pp]
+    S2b_0.25x     : V0  50.9% (32/60, ex=4, fj=0) -> J4v6  51.6% (31/60, ex=0, fj=0) [d_recall=+0.8 pp]
+    S2b_0.00x     : V0  58.7% (19/30, ex=17, fj=0) -> J4v6 100.0% (30/30, ex=0, fj=0) [d_recall=+41.3 pp, decoy_hijack=0/30 (0.0%)]
+
+====================================================================================
+COHORT: evaluation (combined) (25 groups, 7 dates; 14 p12-trusted across 6 dates)
+====================================================================================
+
+CLAIM 1 (Witness v2) -- FAIL [G1_s2b=True, G2_mismatch=True, G3_placebo=True, G4_net=False]
+  Trusted groups evaluated: 14/25
+  Adversarial S2b_1.00x: D=0/103 (0.00%), F=93/103 (90.29%), U=10, pl_off=0, pl_pre=0
+  Adversarial S2b_0.25x: D=0/103 (0.00%), F=91/103 (88.35%), U=12, pl_off=0, pl_pre=0
+  Adversarial S2b_0.00x: D=0/103 (0.00%), F=0/103 (0.00%), U=103, pl_off=0, pl_pre=0
+  Real mismatched-whale bearing control: false_D=0/45 (0.00%)
+  Real ghost_50 (p12-trusted): N=46, D=8 (17.4%), F=15 (32.6%), U=23, pl_off=0, pl_pre=1 (max_pl=2.17%)
+  Real ghost_50 net confirmed: pooled=+15.22 pp, date-equal=+10.38 pp, pos_dates=3/6
+    date 06-Aug-1972: N=15, D=4, max_pl=0, net=+26.67 pp
+    date 15-Oct-1990: N=11, D=2, max_pl=0, net=+18.18 pp
+    date 19-Oct-1990: N=9, D=0, max_pl=1, net=-11.11 pp
+    date 20-Mar-1984: N=7, D=2, max_pl=0, net=+28.57 pp
+    date 21-Mar-1984: N=1, D=0, max_pl=0, net=+0.00 pp
+    date 22-Oct-1990: N=3, D=0, max_pl=0, net=+0.00 pp
+  Mechanism split (<= 12ms, primary): mech=ipi 8/37 (21.6%), mech=ref_echo 0/9 (0.0%)
+  Mechanism split (<= 10ms, sens): mech=ipi 8/36 (22.2%), mech=ref_echo 0/10 (0.0%)
+  Mechanism split (<= 15ms, sens): mech=ipi 8/38 (21.1%), mech=ref_echo 0/8 (0.0%)
+  [Sensitivity: union-of-leaders ghost_50 on p12-trusted] N=249, D=18 (7.2%), F=54 (21.7%), U=177, pl_off=0, pl_pre=14 (max_pl=5.62%), net_pooled=+1.61 pp, net_date_eq=+18.74 pp, pos_dates=4/6, mismatch=2/181 (1.10%)
+  [Sensitivity: all 25 groups ignoring #2952 gate] N=48, D=8 (16.7%), F=15, U=25, pl_off=0, pl_pre=1, net_pooled=+14.58 pp, net_date_eq=+10.38 pp
+
+CLAIM 2 (joint4_v6 vs V0_base) -- FAIL [G1_null=True, G2_ghost=False, G3_excess=False, G4_recall=True, G5_fj=True]
+  Real unfiltered (25 groups, single-leader ghost_50): V0_base 1226 tracks (28585 clicks, ghost_50=48 = 3.92%) vs joint4_v6 1020 tracks (18433 clicks, ghost_50=12 = 1.18%, ratio=0.300x, rel_change=-70.0%)
+  Real unfiltered (union-of-leaders ghost_50 sensitivity): V0_base ghost_50=251 (20.47%) vs joint4_v6 ghost_50=14 (1.37%, ratio=0.067x, rel_change=-93.3%)
+  Incommensurate shifted null (+23.137s, +47.319s): 4/1020 (0.39%)
+  #456 LOCO >= 2.0 ms 3D separation: 6489/7131 (91.0%)
+  #2846-style 5-click continuity (ch2-3 -> target, N_trains=1026): V0_base 157/1026 (15.3%) unique, 31/157 (19.7%) single-label vs joint4_v6 247/1026 (24.1%) unique, 99/247 (40.1%) single-label (shifted=1)
+  Independent equal-SNR planted 4-ch suite (14 groups (p12-trusted groups), seed=20261225, 15 trials/group):
+    S1a_p1_louder : V0  98.5% (208/210, ex=30, fj=0) -> J4v6  99.6% (210/210, ex=6, fj=0) [d_recall=+1.0 pp]
+    S1c_ref_echo  : V0  88.3% (187/210, ex=2, fj=0) -> J4v6  99.0% (208/210, ex=4, fj=0) [d_recall=+10.7 pp]
+    S1d_4ch_echo  : V0  87.0% (184/210, ex=6, fj=0) -> J4v6  98.1% (207/210, ex=7, fj=0) [d_recall=+11.1 pp]
+    S2_close_2w   : V0  95.5% (410/420, ex=0, fj=20) -> J4v6  99.0% (419/420, ex=0, fj=0) [d_recall=+3.4 pp]
+    S2b_1.00x     : V0  60.5% (256/420, ex=4, fj=0) -> J4v6  90.2% (379/420, ex=0, fj=0) [d_recall=+29.8 pp]
+    S2b_0.25x     : V0  60.5% (256/420, ex=4, fj=0) -> J4v6  51.2% (215/420, ex=0, fj=0) [d_recall=-9.3 pp]
+    S2b_0.00x     : V0  68.6% (146/210, ex=114, fj=0) -> J4v6 100.0% (210/210, ex=0, fj=0) [d_recall=+31.4 pp, decoy_hijack=0/210 (0.0%)]

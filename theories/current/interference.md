@@ -15,6 +15,10 @@ clicks had identical positive values in their respective inter-pulse
 interval (IPI) fields. The tables share observations. Whether two distinct clicks reached the
 recorder remains an open question.
 
+**Later, 2026-12-24.** [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) sees the same in all
+965 overlapping pairs of S19A. Of 276 mark pairs less than 0.1 ms apart, 275
+have the same IPI in both rows.
+
 [Plan](../../experiments/interference-plan.md) ·
 [Analysis](../../experiments/interference.py) ·
 [Post-result plan](../../experiments/interference-audit.md) ·
@@ -148,6 +152,8 @@ timing accuracy. We kept the original denominators and rotations for all three r
 - **From 0.1 through 10 ms** there were seven against 23.96 (1.55%
   against 7.11% by date).
 - **Above 10 ms** there were 255 against 253.83 (93.01% against 91.37%).
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) it is 246 against 246.06 (93.03% against 91.55%). The answer stays inconclusive.
 
 Allow each start to vary by ±0.05 ms with intervals fixed. Across
 feasible relative shifts the pairwise bounds are 0–20 flags below

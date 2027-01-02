@@ -1,0 +1,14 @@
+page,claim,id,which,place,line
+theories/current/after-overlap.md,The rest stays on the 13 Dominica dates,27,1,range 2,"beta, beyond the clocks: -0.520 95% -0.913 to -0.241 (recordings -0.913 to -0.241, dates -0.851 to -0.189, one-sided low -0.861)"
+theories/current/agreement-scale.md,Whales in one episode off Dominica often use the same kind of coda.,30,1,range 1,"episode over day: +0.105 [+0.031, +0.176], 8/11 dates"
+theories/failed/coda-delay.md,"Two whales do start their codas nearly together, far more often than two unlinked whales would.",419,1,p 5,"S2 starts together (g <= 1 s) n 623 share 0.607 decoupled 0.256 excess +0.351 p 0.001 without 2 March 0.001 dates up 12/12 mean +0.341 [+0.245, +0.429] excess"
+theories/current/companion-regular.md,Other whales' codas near a descending tag wearer were regular four times as often.,3739,1,p 2,"H8 within-tag regular share, descent minus level: +0.392 over 8 tags, p = 0.0001 (plan: >= 0.2 and p < 0.05)"
+theories/current/exchange-state.md,Going down can be told from the rest.,831,1,p 4,"MAIN: 95.6% of pairs ranked right, chance 50.3% (30.7% to 69.2%), p = 0.0002"
+theories/current/exchange-state.md,Going down can be told from the rest.,832,1,p 4,"HELD OUT: 90.5% of pairs ranked right, chance 51.2% (27.1% to 81.3%), p = 0.0036"
+theories/failed/hawaii-pause.md,On tags off Dominica the tagged whale starts fewer codas for about two seconds after another whale's.,1032,1,p 9,"Dominica tags 2014-16 1027 starts, 143 in the cue window vs 168.5 | HR 0.74 (0.51-1.07), one-sided lower limit 0.54, p 0.002 | uncorrected 0.76, no-effect worlds 1.03"
+theories/current/setting-dive.md,We now know most of the reason: it goes with the dive.,2987,1,range 4,episode over another stage +0.203 (+0.058 to +0.348); same stage over another +0.202 (+0.055 to +0.353)
+theories/current/stillness.md,By our frozen rule the drop held on 302 calls,3178,1,p 2,"2-4 s, p by date 0.0045 (all 0.0038)"
+theories/current/stillness.md,By our frozen rule the drop held on 302 calls,3178,3,p 2,"2-4 s, p by date 0.0038 (all 0.0032)"
+theories/current/tempo-agreement-windows.md,Tempo closeness in Dominica dialogues spans 0–15 s,3378,1,p 9,"W_0_5 calls 1963 ep 98 days 9/13 step +0.052283 [+0.017960, +0.091626] null +0.004961 excess +0.047321 p 0.001 raw 0.001 | low over 1000 seeds +0.016694, above 0 in 1.000"
+theories/current/tempo-agreement-windows.md,Tempo closeness in Dominica dialogues spans 0–15 s,3378,2,p 9,"W_0_5 calls 1920 ep 129 days 10/14 step +0.045057 [+0.014083, +0.083658] null +0.004602 excess +0.040455 p 0.001 raw 0.001 | low over 1000 seeds +0.014149, above 0 in 1.000"
+experiments/w03-public-labels-funnels-part1.md,Joint switches have shorter lags,3762,1,p 6,F2 relax prev-regular gate opps= 907 close=324 far=583 joint_close=29 joint_far=21 AUC=0.358 p_rot=0.000 med_joint_lag=205 ms med_non_lag=400 ms FAIL_frozen_rule(p>=.05_or_AUC<.75)

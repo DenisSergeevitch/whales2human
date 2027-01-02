@@ -1,0 +1,3 @@
+280 m raw wins recovered [2, 4, 9] compatible rays [13]
+tested 15 recovered there 6 empty joint placements 12 of 15
+full conflicts 15 including angle control 16 remaining [6]

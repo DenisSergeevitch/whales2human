@@ -1,0 +1,39 @@
+1770 calls in 57 encounters, on 58 recorder days, 58 dates. The five biggest encounters hold 1031 of them
+   hawaii_k_33: 41 calls, 12 fast, 12 encounters, 12 dates
+   hawaii_k_36: 23 calls, 17 fast, 11 encounters, 11 dates
+   phr_b_13: 981 calls, 599 fast, 14 encounters, 15 dates
+   phr_b_15: 269 calls, 142 fast, 10 encounters, 10 dates
+   phr_b_16: 456 calls, 263 fast, 10 encounters, 10 dates
+
+Count one, by encounter: 28: 1 up, 30: 1 level, 32: 5 level, 33: 2 level, 34: 4 level 2 up, 35: 3 down, 37: 1 down, 40: 1 down, 51: 4 level
+Deep callers on the move: all 8 of 24 (33%), without the biggest encounter (20200611, 6 of them) 6 of 18 (33%). Leaving out one encounter after the other gives 24% to 42%
+Hunting whales on the move: all 105 of 306 (34%) on 24 days, without the biggest day (50 of them) 88 of 256 (34%)
+Fast callers that go down: all 9 of 49 (18%), without the biggest encounter (20240315, 10 of them) 9 of 44 (20%). Leaving out one encounter after the other gives 15% to 20%
+Slower callers that go down: all 7 of 45 (16%), without the biggest encounter (20240315, 10 of them) 7 of 40 (18%). Leaving out one encounter after the other gives 14% to 18%
+
+Level callers: 16, 10 of them in 3 exchanges
+   20200514_220000@1067.3685: 1 call in 0 s, echo at 101 to 101 ms
+   20200603_054500@834.7672: 4 calls in 72 s, echo at 224 to 227 ms
+   20200603_054500@1668.1332: 1 call in 0 s, echo at 305 to 305 ms
+   20200607_214615@15.3206: 2 calls in 9 s, echo at 143 to 143 ms
+   20200611_220115@1728.9085: 1 call in 0 s, echo at 101 to 101 ms
+   20200611_223845@43.1673: 1 call in 0 s, echo at 115 to 115 ms
+   20200611_223845@1684.0882: 1 call in 0 s, echo at 159 to 159 ms
+   20200611_231615@772.0029: 1 call in 0 s, echo at 247 to 247 ms
+   20240315_144230@2073.0827: 4 calls in 111 s, echo at 155 to 165 ms
+
+Gulf of Mexico: 96 callers with an echo at 100 ms or more, the way of 16 beyond doubt, in 10 encounters. In 9 of these all are on the move, in 1 none
+votes on the move: Gulf 9 of 10, Pacific 4 of 9; as different or more by chance p = 0.057
+   Gulf: the best line behind a caller scores 5.0 in the middle, 20 of 96 (21%) reach the 6 that the rule asks for
+   Pacific: the best line behind a caller scores 9.4 in the middle, 35 of 59 (59%) reach the 6 that the rule asks for
+
+Whales that leave the surface in the quarter hour after the call: 7, forecast 3.2, in 5 of 34 encounters
+   20191014_035845@50.6396: 3 where 0.03 were forecast, 3.8, 6.4, 10.8 min after the call
+   20200607_203115@958.0954: 1 where 0.16 were forecast, 10.3 min after the call
+   20200612_030115@1411.9438: 1 where 0.00 were forecast, 9.4 min after the call
+   20200623_140115@1990.0624: 1 where 0.03 were forecast, 1.6 min after the call
+   20230306_103730@1775.2731: 1 where 0.01 were forecast, 9.0 min after the call
+   without 20191014: 4 where 3.1 were forecast, 1.3 times
+   8 whales would have been needed for p = 0.025 in c. If calls did what they seem to do in the Gulf, 2.06 times the forecast, that comes in 33% of tries
+
+If 84% of deep callers were on the move here too, as in the Gulf, 4 or fewer of 9 votes would come in 0.75% of tries. If two of three were, in 14%. With 9 votes the upper limit falls below two of three at 2 or fewer. With 10 more votes and a share of 34%, like that of hunting whales, it would do so in 84% of tries

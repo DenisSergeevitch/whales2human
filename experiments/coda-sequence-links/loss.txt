@@ -1,0 +1,4 @@
+date rival_ms K L incompatible nonincident lower_possible lower_forced witness_possible witness_forced
+091 0.87500 54 47 8 6 7 8 7 8
+091 0.92500 54 35 20 19 19 20 19 20
+091 0.94170 54 47 8 6 7 8 7 8

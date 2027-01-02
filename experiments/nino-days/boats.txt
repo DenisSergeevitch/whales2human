@@ -1,0 +1,37 @@
+The search of the boats: 48,047 points, one every five minutes of search, 2002-04-03 to 2022-10-28
+45 field periods. In 45 the points of the same year and month are as many as stand behind the hours of the table
+   Cuvier's beaked whale: in 45 periods the table counts the sightings that have the same year and month in the list
+   Blainville's beaked whale: in 45 periods the table counts the sightings that have the same year and month in the list
+149 sightings, 143 of them on a day within the period of their own year and month. The other 6, by line of the list:
+   19: 2004-11-21 11:39, Cuvier's beaked whale, month 12. 67 points of search on this day (lines 4528 to 4594), the nearest 4 min away, all with the month 11
+   20: 2004-11-23 07:55, Blainville's beaked whale, month 12. 41 points of search on this day (lines 4620 to 4660), the nearest 3 min away, all with the month 11
+   21: 2004-11-28 10:02, Cuvier's beaked whale, month 12. 107 points of search on this day (lines 4795 to 4901), the nearest 2 min away, all with the month 11
+   22: 2004-11-28 12:22, Cuvier's beaked whale, month 12. 107 points of search on this day (lines 4795 to 4901), the nearest 2 min away, all with the month 11
+   23: 2004-12-09 08:06, Blainville's beaked whale, month 12. 69 points of search on this day (lines 5349 to 5417), the nearest 3 min away, all with the month 11
+   150: 2022-11-13, Cuvier's beaked whale, month 11. No search on this day, the points end on 2022-10-28
+The period 2004, month 11: lines 4326 to 5417 of the search, 1,092 points or 91 hours, 2004-11-18 to 2004-12-09. The table counts 0 Cuvier's beaked whale, 0 Blainville's beaked whale. Below each lost sighting is put into the period of its day
+Without a visual cue, by which the paper chose: Blainville's beaked whale, 9/2002, cue 'Not recorded' 
+
+goose-beaked whale
+   boats, sightings in 100 hours, as in their table: La Nina 1.76, neutral 2.41, El Nino 3.92. El Nino over La Nina 2.23 (1.12 to 4.43)
+      with NOAA's index of today 2.15. As high in 0 of 25 other years
+      rank test of the three phases p 0.094, with NOAA's index of today 0.118. As strong in 4 of 25 other years
+   boats, sightings in 100 hours, with 3 lost sightings back: La Nina 1.76, neutral 2.64, El Nino 3.92. El Nino over La Nina 2.23 (1.12 to 4.43)
+      with NOAA's index of today 2.42. As high in 0 of 25 other years
+      rank test of the three phases p 0.072, with NOAA's index of today 0.023. As strong in 1 of 25 other years
+   recorder, hours of 100 with a click, in 23 deployments: La Nina 0.47, neutral 0.31, El Nino 0.65. El Nino over La Nina 1.38 (0.22 to 8.51)
+      with NOAA's index of today 1.38. As high in 11 of 34 other years
+   recorder, hours of 100 with a click, without Hawaii 10: La Nina 0.20, neutral 0.31, El Nino 0.65. El Nino over La Nina 3.27 (1.36 to 7.84)
+Blainville's beaked whale
+   boats, sightings in 100 hours, as in their table: La Nina 1.00, neutral 1.32, El Nino 2.12. El Nino over La Nina 2.13 (1.23 to 3.70)
+      with NOAA's index of today 1.58. As high in 1 of 25 other years
+      rank test of the three phases p 0.042, with NOAA's index of today 0.200. As strong in 3 of 25 other years
+   boats, sightings in 100 hours, with 2 lost sightings back: La Nina 1.00, neutral 1.48, El Nino 2.12. El Nino over La Nina 2.13 (1.23 to 3.70)
+      with NOAA's index of today 1.90. As high in 0 of 25 other years
+      rank test of the three phases p 0.028, with NOAA's index of today 0.069. As strong in 0 of 25 other years
+   boats, sightings in 100 hours, and without the one that has no visual cue: La Nina 1.00, neutral 1.48, El Nino 1.96. El Nino over La Nina 1.97 (1.09 to 3.56)
+      with NOAA's index of today 1.74. As high in 1 of 25 other years
+      rank test of the three phases p 0.099, with NOAA's index of today 0.200. As strong in 2 of 25 other years
+   recorder, hours of 100 with a click, in 24 deployments: La Nina 4.39, neutral 2.53, El Nino 3.01. El Nino over La Nina 0.69 (0.31 to 1.52)
+      with NOAA's index of today 0.69. As high in 22 of 34 other years
+   recorder, hours of 100 with a click, without Hawaii 10: La Nina 3.47, neutral 2.53, El Nino 3.01. El Nino over La Nina 0.87 (0.37 to 2.04)

@@ -45,6 +45,8 @@ two scripts use different random seeds.
    19.16 expected if the two new calls were split-five independently. Pooled
    one-sided Fisher p=0.0008. Part 5 shows the excess sits on development
    dates, mostly 2015-03-02, and not on the already scored dates.
+   *Corrected 28 December 2026 ([#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038)):*
+   the close share is higher there too, but an excess is not shown.
 3. **Margin.** 84.3% of close pairs and 14.2% of farther pairs have a negative
    margin. A negative margin follows from a short lag plus a split-five first
    gap, so it adds no evidence beyond the lag ([#778](https://github.com/DenisSergeevitch/whales2human/pull/778)).

@@ -1,0 +1,57 @@
+1089 calls with a voice, halves alike by 0.32 in the middle
+
+Likely calls, all encounters
+   after .6 to 2.5 s: one direction 25 pairs, alike 0.70 (0.38 to 1.01). Two directions 37 pairs, alike 0.40 (0.05 to 1.04)
+   after 2.5 to 10 s: one direction 182 pairs, alike 0.87 (0.79 to 0.95). Two directions 42 pairs, alike 0.38 (0.24 to 0.58)
+   1 to 5 minutes apart: one direction 273 pairs, alike 0.43 (0.25 to 0.59). Two directions 3478 pairs, alike 0.34 (0.31 to 0.39)
+   the same whale next, by direction: 40 (27 to 62) after short pauses, 81 (72 to 91) after long ones, step 41 (23 to 56)
+   the same whale next, by voice, as in the count: 42 (-8 to 111) after short pauses, 102 (83 to 123) after long ones, step 60 (0 to 108)
+   the same whale next, by voice, if callers keep what those from one direction do here: 57 (-30 to 190) after short pauses, 87 (77 to 95) after long ones, step 30 (-100 to 121)
+
+Likely calls, 19 July 2017
+   after .6 to 2.5 s: one direction 12 pairs, alike 0.86 (0.54 to 1.17). Two directions 32 pairs, alike 0.35 (-0.02 to 1.07)
+   after 2.5 to 10 s: one direction 55 pairs, alike 0.85 (0.60 to 1.09). Two directions 33 pairs, alike 0.37 (0.25 to 0.54)
+   1 to 5 minutes apart: one direction 187 pairs, alike 0.50 (0.31 to 0.70). Two directions 2783 pairs, alike 0.32 (0.30 to 0.39)
+   the same whale next, by direction: 27 (15 to 38) after short pauses, 62 (45 to 81) after long ones, step 35 (12 to 60)
+   the same whale next, by voice, as in the count: 38 (-32 to 123) after short pauses, 79 (37 to 120) after long ones, step 41 (-39 to 112)
+   the same whale next, by voice, if callers keep what those from one direction do here: 36 (-70 to 152) after short pauses, 70 (50 to 89) after long ones, step 34 (-77 to 144)
+
+Likely calls, the other encounters
+   after .6 to 2.5 s: one direction 13 pairs, alike 0.56 (0.20 to 1.07). Two directions 5 pairs, alike 0.78 (0.05 to 2.34)
+   after 2.5 to 10 s: one direction 127 pairs, alike 0.88 (0.80 to 0.95). Two directions 9 pairs, alike 0.43 (-0.09 to 1.44)
+   1 to 5 minutes apart: one direction 86 pairs, alike 0.25 (0.10 to 0.41). Two directions 695 pairs, alike 0.39 (0.30 to 0.46)
+   the same whale next, by direction: 72 (41 to 95) after short pauses, 93 (87 to 98) after long ones, step 21 (0 to 51)
+   the same whale next, by voice, as in the count: 50 (-29 to 156) after short pauses, 116 (93 to 135) after long ones, step 65 (-36 to 141)
+   the same whale next, by voice, if callers keep what those from one direction do here: 122 (-278 to 385) after short pauses, 96 (87 to 102) after long ones, step -26 (-288 to 375)
+
+Likely calls, how alike next calls sound by how far their directions lie apart
+   after .6 to 2.5 s: 0 to 0.05 ms 8 pairs, alike 0.92 (0.63 to 1.20). 0.05 to 0.3 ms 17 pairs, alike 0.61 (0.28 to 0.99). 0.05 to 0.1 ms 6 pairs, alike 0.34 (0.00 to 1.26). 0.1 to 0.2 ms 8 pairs, alike 0.62 (0.24 to 1.04). 0.2 to 0.3 ms 3 pairs, alike 0.95 (0.00 to 1.09)
+   after 2.5 to 10 s: 0 to 0.05 ms 54 pairs, alike 0.88 (0.78 to 0.97). 0.05 to 0.3 ms 128 pairs, alike 0.87 (0.77 to 0.95). 0.05 to 0.1 ms 43 pairs, alike 0.93 (0.82 to 1.07). 0.1 to 0.2 ms 52 pairs, alike 0.81 (0.66 to 0.95). 0.2 to 0.3 ms 33 pairs, alike 0.89 (0.72 to 1.09)
+
+Clear calls, all encounters
+   after .6 to 2.5 s: one direction 61 pairs, alike 0.61 (0.39 to 0.87). Two directions 55 pairs, alike 0.30 (0.08 to 0.55)
+   after 2.5 to 10 s: one direction 212 pairs, alike 0.86 (0.79 to 0.94). Two directions 61 pairs, alike 0.32 (0.16 to 0.55)
+   1 to 5 minutes apart: one direction 683 pairs, alike 0.42 (0.30 to 0.54). Two directions 6079 pairs, alike 0.35 (0.31 to 0.42)
+   the same whale next, by direction: 53 (40 to 72) after short pauses, 78 (70 to 85) after long ones, step 25 (9 to 37)
+   the same whale next, by voice, as in the count: 22 (-9 to 61) after short pauses, 95 (76 to 116) after long ones, step 73 (37 to 107)
+   the same whale next, by voice, if callers keep what those from one direction do here: 42 (-51 to 91) after short pauses, 83 (71 to 93) after long ones, step 41 (-7 to 129)
+
+Clear calls, 19 July 2017
+   after .6 to 2.5 s: one direction 21 pairs, alike 0.53 (0.33 to 1.02). Two directions 45 pairs, alike 0.31 (0.03 to 0.64)
+   after 2.5 to 10 s: one direction 51 pairs, alike 0.87 (0.70 to 1.13). Two directions 39 pairs, alike 0.33 (0.17 to 0.58)
+   1 to 5 minutes apart: one direction 308 pairs, alike 0.56 (0.43 to 0.72). Two directions 4479 pairs, alike 0.34 (0.30 to 0.45)
+   the same whale next, by direction: 32 (19 to 51) after short pauses, 57 (43 to 69) after long ones, step 25 (3 to 43)
+   the same whale next, by voice, as in the count: 5 (-30 to 57) after short pauses, 66 (29 to 113) after long ones, step 61 (10 to 122)
+   the same whale next, by voice, if callers keep what those from one direction do here: 14 (-408 to 332) after short pauses, 56 (33 to 77) after long ones, step 42 (-288 to 449)
+
+Clear calls, the other encounters
+   after .6 to 2.5 s: one direction 40 pairs, alike 0.65 (0.36 to 1.01). Two directions 10 pairs, alike 0.24 (-0.03 to 0.70)
+   after 2.5 to 10 s: one direction 161 pairs, alike 0.86 (0.78 to 0.94). Two directions 22 pairs, alike 0.31 (-0.10 to 0.88)
+   1 to 5 minutes apart: one direction 375 pairs, alike 0.29 (0.21 to 0.41). Two directions 1600 pairs, alike 0.37 (0.29 to 0.45)
+   the same whale next, by direction: 80 (67 to 92) after short pauses, 88 (82 to 93) after long ones, step 8 (-5 to 21)
+   the same whale next, by voice, as in the count: 44 (-9 to 110) after short pauses, 107 (89 to 128) after long ones, step 63 (1 to 118)
+   the same whale next, by voice, if callers keep what those from one direction do here: 72 (1 to 119) after short pauses, 94 (84 to 100) after long ones, step 21 (-28 to 93)
+
+Clear calls, how alike next calls sound by how far their directions lie apart
+   after .6 to 2.5 s: 0 to 0.05 ms 21 pairs, alike 0.91 (0.60 to 1.25). 0.05 to 0.3 ms 40 pairs, alike 0.48 (0.24 to 0.76). 0.05 to 0.1 ms 16 pairs, alike 0.51 (0.22 to 1.06). 0.1 to 0.2 ms 16 pairs, alike 0.44 (0.15 to 0.72). 0.2 to 0.3 ms 8 pairs, alike 0.53 (-0.45 to 1.43)
+   after 2.5 to 10 s: 0 to 0.05 ms 64 pairs, alike 0.87 (0.78 to 0.97). 0.05 to 0.3 ms 148 pairs, alike 0.85 (0.76 to 0.95). 0.05 to 0.1 ms 49 pairs, alike 0.92 (0.78 to 1.11). 0.1 to 0.2 ms 69 pairs, alike 0.80 (0.71 to 0.93). 0.2 to 0.3 ms 30 pairs, alike 0.85 (0.70 to 1.04)

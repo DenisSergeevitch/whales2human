@@ -1,0 +1,26 @@
+day side stratum k queries trials correct wrong withheld hidden every
+sw119 A different 4 86 1720 0 0 1720 0 0
+sw119 A different 3 86 1720 1393 0 327 3 63
+sw119 A equal 4 86 430 332 0 98 0 64
+sw119 A equal 3 86 430 396 0 34 1 75
+sw119 B different 4 86 1720 0 0 1720 0 0
+sw119 B different 3 86 1720 1396 3 321 3 64
+sw119 B equal 4 86 430 332 0 98 0 64
+sw119 B equal 3 86 430 396 0 34 1 76
+sw090 A different 4 216 4320 0 0 4320 0 0
+sw090 A different 3 216 4320 3458 0 862 0 155
+sw090 A equal 4 216 1080 815 0 265 0 155
+sw090 A equal 3 216 1080 1013 0 67 0 195
+sw090 B different 4 216 4320 0 0 4320 0 0
+sw090 B different 3 216 4320 3458 0 862 0 155
+sw090 B equal 4 216 1080 815 0 265 0 155
+sw090 B equal 3 216 1080 1013 0 67 0 195
+sw091 A different 4 64 1280 0 0 1280 0 0
+sw091 A different 3 64 1280 1134 0 146 0 54
+sw091 A equal 4 64 320 276 0 44 0 54
+sw091 A equal 3 64 320 306 0 14 0 60
+sw091 B different 4 64 1280 0 0 1280 0 0
+sw091 B different 3 64 1280 1134 0 146 0 54
+sw091 B equal 4 64 320 276 0 44 0 54
+sw091 B equal 3 64 320 306 0 14 0 60
+pass False
