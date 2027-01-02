@@ -10210,3 +10210,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+2027-01-02 · @dominiksipowicz with OpenAI Codex · [pending PR](https://github.com/dominiksipowicz/whales2human/tree/audit/next-caller-attribution) · No discovery changed. [NEW · Next-role timing](theories/current/next-start-margin.md) partitions an existing score on reused dates. A majority of gain from later starts depends on one date.
