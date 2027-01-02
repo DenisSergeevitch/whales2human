@@ -268,6 +268,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4089 · Within-segment click-pace spread IQR(ln ICI) vs. deepest listed click depth in S429C](s429c-segment-ici-iqr-vs-max-depth.md) · @kviz781 · [#4089](https://github.com/DenisSergeevitch/whales2human/pull/4089). `SUPPORTED` (`P1 = +0.2276`, `p = 0.0001`, `46/70` pos tags, `G1`–`G4` all `p < 0.01` incl. rapid-click removal and day clustering, reused `S429C`). Next: Test `IQR(ln ICI)` vs. maximum dive depth restricted strictly to the bottom phase of dives on continuous-pressure DTAGs.
 
+[T-5922 · EC1 opening share and the 1+1+3 contrast](opening-ec1.md) · [#5922](https://github.com/DenisSergeevitch/whales2human/pull/5922) · With 7,161 rows the corrected credit is +.17750 of +.29408. All 85 single-date deletions retain a majority. Removing 1+1+3 and reranking still gives +.07552.
+
 [T-4087 · Permutation-referenced lag-1 autocorrelation of deepest listed click depth per segment in S429C](s429c-segment-max-depth-lag1-perm.md) · @kviz781 · [#4087](https://github.com/DenisSergeevitch/whales2human/pull/4087). `SUPPORTED` (`P1 = +0.3650`, `p = 0.0005`, `38/48` pos tags, `G1`–`G4` all `p < 0.01` incl. rapid-click removal and day clustering, reused `S429C`). Next: Test lag-1 maximum dive depth persistence on multi-day pressure-sensor tags while controlling for local seafloor bathymetry.
 
 [T-4574 · Can a quiet control manufacture an apparent reply?](reply-background.md) · @eugeneasib · [#4574](https://github.com/DenisSergeevitch/whales2human/pull/4574) · Synthetic test. Measure background classification errors before interpreting a paired excess.

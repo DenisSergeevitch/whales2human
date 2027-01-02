@@ -232,6 +232,8 @@
 
 T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-cannot-explain-june) · [#5456](https://github.com/DenisSergeevitch/whales2human/pull/5456) · [Plan](pm05-joins/phase.md). 96/96 long June steps off phase.
 
+[T-5922 · EC1 opening share and the 1+1+3 contrast](../theories/current/opening-ec1.md) · [#5922](https://github.com/DenisSergeevitch/whales2human/pull/5922) · [Plan](opening-ec1/plan.md) · [Program](opening-ec1/analysis.py) · [Output](opening-ec1/result.txt). With 7,161 rows the corrected credit is +.17750 of +.29408. All 85 single-date deletions retain a majority. Removing 1+1+3 and reranking still gives +.07552.
+
 [T-5122 · PM05 file boundaries](../theories/failed/pm05-joins.md#replay) · [Plan](pm05-joins/plan.md). Archive replay and independent recount, 12,126 gaps over one second.
 
 [T-5506 · Norway pressure in shared blocks](../theories/current/side-blocks.md) · [Plan](side-blocks/plan.md) · [Replay](../theories/current/side-blocks.md#replay) · [Results](side-blocks/results.txt) · [#5506](https://github.com/DenisSergeevitch/whales2human/pull/5506)
