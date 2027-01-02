@@ -8,7 +8,7 @@
 
 ## Plain-language summary
 
-Within regular `5R1` 5-click codas (`nClicks == 5`, 4 intervals) in reused `S01`, does `ln(ICI4 / ICI1)` differ systematically from zero across recording dates? Across `58` qualifying dates (`1459` `5R1` codas), `P1` is **`-0.3066`** (`1/58` positive dates, `p = 0.0001`, 95% CI `[-0.3363, -0.2762]`). Guards: `G1` `-0.3037` (`U=46`, `p=0.0001`), `G2` `-0.3141` (`U=10`, `p=0.0019`), `G3` `-0.3234` (`U=57`, `p=0.0001`), `G4` `-0.3066` (`U=58`, `p=0.0001`). Outcome: **`Exploratory`**.
+Within regular `5R1` 5-click codas (`nClicks == 5`, 4 intervals) in reused `S01`, does `ln(ICI4 / ICI1)` differ systematically from zero across recording dates? Across `55` normalized calendar dates (`1459` `5R1` codas), `P1` is **`-0.3036`** (`1/55` positive dates, `p = 0.0001`, 95% CI `[-0.3359, -0.2722]`; `-0.3034` on `1358` rows after removing paired copies). Guards: `G1` `-0.2997` (`U=43`, `p=0.0001`, 95% CI `[-0.3273, -0.2701]`), `G2` `-0.3141` (`U=10`, `p=0.0019`, 95% CI `[-0.3573, -0.2703]`), `G3` `-0.3214` (`U=54`, `p=0.0001`, 95% CI `[-0.3487, -0.2933]`), `G4` `-0.3036` (`U=55`, `p=0.0001`, 95% CI `[-0.3345, -0.2717]`). Outcome: **`Exploratory`**.
 
 ## Observed results vs. pre-registered guards
 

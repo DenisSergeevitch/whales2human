@@ -64360,4 +64360,4 @@ python3 -I experiments/s01-5r1-last-vs-first-ici-ratio/score.py --data-dir "$D" 
 python3 -I experiments/s01-5r1-last-vs-first-ici-ratio/check.py --data-dir "$D" --score-json "$D/t4183.json"
 ```
 
-Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `-0.3066`, `p = 0.0001`), and `CHECK_PASS max_diff=5.551e-17`.
+Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `-0.3036`, `p = 0.0001`), and `CHECK_PASS max_diff=5.551e-17`.
