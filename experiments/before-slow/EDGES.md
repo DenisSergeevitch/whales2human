@@ -1,5 +1,7 @@
 # What overlaps when the second alert is issued?
 
+Historical plan preserved. The initial result below predates the [review correction](BEARING.md).
+
 2 January 2027 · exploratory after [the overlap check](overlap.txt). The 244 pairs matching a completed row had 6.49% fewer detections than predicted, but the 286 matching singles had 14.04% fewer. Of the 3,008 pairs, 2,342 began on an issued single, 1,872 with the same B center. In all, 199 completed starts were shared. An early deficit could already be present before the second alert. I have not examined the window partitions.
 
 Use the [main cases and forecasts](PLAN.md) unchanged. Match each pair on first-event timestamp within file to a unique issued single with exactly the same B center. Exclude ambiguous matches. Give results for all such links, then separately where both refer to the same listed row by the original tolerances, and the remainder. These labels require the future. No new fits. Compare the two observed totals and the two predictions on the same links, plus the same contrast at the earlier negative control. For each panel report mean observed divided by mean predicted minus one at each anchor, and the difference second minus first. Report week bounds as before, summing over links on the original week draws. A negative difference would be consistent with further suppression, though the forecasts already account for recent activity.

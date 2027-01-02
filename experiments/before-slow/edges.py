@@ -30,7 +30,9 @@ def links(root, names, v):
                     continue
                 i = matches[0]
                 times = t[b["angle"](az, row[3]) < 6]
-                bearings = az[[int(v[i, 0]), int(row[0])]]
+                start = b["event"](t, az, data[3], int(row[0]))
+                assert start is not None and t[start] == row[2]
+                bearings = az[[int(v[i, 0]), start]]
                 common = any(abs(first-row[2]) <= .7 and max(b["angle"](bearings, c)) <= 10
                              for first, c in slow)
                 for j, offset in enumerate((3.1, -30)):

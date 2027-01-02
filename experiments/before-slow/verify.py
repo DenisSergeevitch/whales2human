@@ -36,9 +36,9 @@ def anchors(t, az, low, duration):
                     (last == len(x)-1 or u[last+1]-u[last] > 2.5))
         if not isolated(p):
             continue
-        prev = [u[j] for j in range(p) if u[j] >= t[i]-28 and low[x[j]] > .55 and isolated(j)]
-        if not prev or len(prev) == 1 and 4.3 < t[i]-prev[0] < 8:
-            yield i, prev[0] if prev else t[i]
+        prev = [x[j] for j in range(p) if u[j] >= t[i]-28 and low[x[j]] > .55 and isolated(j)]
+        if not prev or len(prev) == 1 and 4.3 < t[i]-t[prev[0]] < 8:
+            yield i, prev[0] if prev else i
 
 
 def listener(t, az, i):
@@ -72,7 +72,8 @@ def verify(root, year, cases):
                 if not q[4]:
                     singles[q[1]].append(q[3])
             total.update((name, j) for j in range(len(slow)))
-            for i, first in anchors(t, az, low, seconds):
+            for i, start in anchors(t, az, low, seconds):
+                first = t[start]
                 pair = int(first < t[i])
                 flow["pair" if pair else "single"] += 1
                 center = listener(t, az, i)
@@ -82,7 +83,12 @@ def verify(root, year, cases):
                 q = byfile[name].pop(i)
                 assert q[1] == t[i] and q[2] == first and q[3]*10 == center and q[4] == pair
                 matched = {(name, j) for j, (u, a0) in enumerate(slow)
-                           if abs(u-first) <= .7 and circle(az[i], round(10*a0)) <= 100}
+                           if abs(u-first) <= .7 and circle(az[start], round(10*a0)) <= 100}
+                former = any(abs(u-first) <= .7 and circle(az[i], round(10*a0)) <= 100
+                             for u, a0 in slow)
+                if bool(matched) != former:
+                    assert pair
+                    flow["gained" if matched else "lost"] += 1
                 assert bool(matched) == bool(q[5])
                 seen[pair].update(matched)
                 if pair:
@@ -92,7 +98,7 @@ def verify(root, year, cases):
                     flow["within_6"] += int(any(circle(center, round(10*b)) <= 60 for b in fits))
                 end = t.searchsorted(t[i]+3.1, side="right")
                 cropped = [v[:end] for v in data]
-                assert build["event"](cropped[0], cropped[1], cropped[3], i) == first
+                assert build["event"](cropped[0], cropped[1], cropped[3], i) == start
                 assert build["choose"](cropped[0], cropped[1], i) == center/10
                 inner = []
                 for j, u in enumerate((t[i]+3.1, t[i]-30)):

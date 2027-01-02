@@ -8,6 +8,10 @@ University of New Hampshire and JASCO Applied Sciences, [AEON Raw Passive Acoust
 
 Put the three original files [2022](https://github.com/lemonleks/whales2human/releases/download/whale-minutes/2022.parquet), [2023](https://github.com/lemonleks/whales2human/releases/download/whale-minutes/2023.parquet) and [2024](https://github.com/lemonleks/whales2human/releases/download/whale-minutes/2024.parquet) in a private directory outside the clone with filenames unchanged. [Input hashes](inputs.sha256) for those files are relative to that directory, for six existing compressed tables relative to [whale-minutes](../whale-minutes). Use a new directory for the derived CSVs and inner counts. No downloaded programs or manual annotations needed. Scripts run offline.
 
+## Review correction
+
+[Plan before rerun](https://github.com/maximlafe/whales2human/blob/60710b505637fffbad416b00ffeaa3117acfee28/experiments/before-slow/BEARING.md). The published plans for the additional checks record the initial results. The old implementation looked up the first mark time with the second bearing. In AMAR370 on 20240904T192124Z, the pair starts at 295.73157 s and −109.3°, followed at 300.42651 s and −114.0°. The listed start is 295.6 s and −103.2°. The correct separation is 6.1° instead of 10.8°. This was the sole changed label in 27,751 decisions, also in the floating-point sensitivity. No fields besides the label changed. The 245 matched pairs still cover 244 distinct starts. Both link analyses now compare the single with the first mark of the pair. The verifier locates that mark independently by index. [Regression checks](bearings.py) include simultaneous timestamps, a gain, a loss and the circular boundary.
+
 ## Order and checks
 
 1. [Original plan](https://github.com/maximlafe/whales2human/blob/d25fa7038a53e6448f78b42c8eb030e33a86669a/experiments/before-slow/PLAN.md) before extraction. [Precision note](https://github.com/maximlafe/whales2human/blob/37fc943f219e9dbe48a5ed01112235be8af13dbc/experiments/before-slow/PLAN.md) after the first season's case count, before scoring. The proposed warning and prospective rejection rule are in [PLAN.md](PLAN.md).
@@ -23,6 +27,7 @@ set -eo pipefail
 export OPENBLAS_NUM_THREADS=1
 data=../sonar-work
 d=experiments/before-slow
+python3 -IB "$d/bearings.py" | diff -u "$d/bearings.txt" -
 python3 -IB "$d/build.py" "$data" | diff -u "$d/build.txt" -
 python3 -IB "$d/build.py" "$data" --float | diff -u "$d/float.txt" -
 for y in 2022 2023 2024

@@ -2,7 +2,7 @@
 
 [T-3274](../current/slow-click-summary.md) · [#5961](https://github.com/DenisSergeevitch/whales2human/pull/5961) · @maximlafe with Codex · 2 January 2027 · [Inputs, code and ordered plans](../../experiments/before-slow/README.md)
 
-**Retire the 9.4% reduction for this warning.** On 3,008 pairs, predicting fewer clicks in another direction raised mean squared error by 2.30%. Only 244 pairs matched the start of a catalogued slow-click series. When a series did follow, a deficit was already visible in a forecast issued on its first event. That observation depends on which directions we keep. These records do not establish a response or its absence.
+**Retire the 9.4% reduction for this warning.** On 3,008 pairs, predicting fewer clicks in another direction raised mean squared error by 2.30%. Only 245 pairs matched the start of a catalogued slow-click series. When a series did follow, a deficit was already visible in a forecast issued on its first event. That observation depends on which directions we keep. These records do not establish a response or its absence.
 
 ## What was available when the warning went out?
 
@@ -31,9 +31,11 @@ Relative to prediction the pair count was 3.81% high and the single count 0.45% 
 
 ## Which pairs actually began a listed series?
 
-The comparison to a [completed slow row](../../experiments/before-slow/OVERLAP.md) uses the **first** event within 0.7 s and 10° of its start. It never requires the second event to be the listed second click. With hindsight 244 pairs (8.1%) and 286 singles (1.2%) matched. They cover 244 and 283 distinct starts among 1,079, with 199 in common. Unmatched pairs can include genuine slow clicks, ongoing trains, unrelated sources and noise.
+**Review correction.** The [first run](https://github.com/maximlafe/whales2human/tree/e1ba9464834fe98294b4fbecd6b492fd7d6fee1d/experiments/before-slow) incorrectly combined the first time and second bearing for pairs. Using the [first mark for both](../../experiments/before-slow/BEARING.md) adds one pair on 4 September 2024 to an already covered start, taking 244 matches to 245. Forecasts and outcomes are unchanged.
 
-On those 244 pairs the reduction saved 1.93 squared counts (−11.82 to +13.62). Detections fell 6.49% short of prediction. Compared to all singles the adjusted deficit was 6.04 points. Compared only to the 286 matched singles the contrast reversed to **+7.55** points. Those singles were themselves 14.04% below prediction. The choice of control changes the interpretation.
+The comparison to a [completed slow row](../../experiments/before-slow/OVERLAP.md) uses the **first** event within 0.7 s and 10° of its start. It never requires the second event to be the listed second click. With hindsight 245 pairs (8.1%) and 286 singles (1.2%) matched. They cover 244 and 283 distinct starts among 1,079, with 199 in common. Unmatched pairs can include genuine slow clicks, ongoing trains, unrelated sources and noise.
+
+On those 245 pairs the reduction saved 1.83 squared counts (−11.94 to +13.60). Detections fell 6.20% short of prediction. Compared to all singles the adjusted deficit was 5.75 points. Compared only to the 286 matched singles the contrast reversed to **+7.84** points. Those singles were themselves 14.04% below prediction. The choice of control changes the interpretation.
 
 [Additional checks](../../experiments/before-slow/overlap.txt) on all pairs still lost when excluding whole pair files from training or giving each file equal weight in training or grading. The update also lost separately in the central 3° and the outer part of B. This gives no simple case of a loss in the center canceled by an excess at the edge.
 

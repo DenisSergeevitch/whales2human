@@ -62,6 +62,7 @@ def angle(a, b):
 
 
 def event(t, az, low, i):
+    """Index of the first admitted mark, including for a single."""
     u = t[i]
     left = t.searchsorted(u-31)
     right = t.searchsorted(u+3.1, side="right")
@@ -82,11 +83,11 @@ def event(t, az, low, i):
             continue
         if k[a] == i:
             if not past:
-                return u
-            if len(past) == 1 and 4.3 < u-past[0] < 8:
+                return i
+            if len(past) == 1 and 4.3 < u-t[past[0]] < 8:
                 return past[0]
             return None
-        past.append(v)
+        past.append(k[a])
     return None
 
 
@@ -134,16 +135,17 @@ def decisions(arrays, duration, slow, counts):
     keys = np.flatnonzero((low > .55) & (t >= 90) & (t+23.1 <= duration))
     counts["candidates"] += len(keys)
     for i in keys:
-        v = event(t, az, low, i)
-        if v is None:
+        start = event(t, az, low, i)
+        if start is None:
             continue
+        v = t[start]
         pair = v < t[i]
         counts["pair" if pair else "single"] += 1
         b = choose(t, az, i)
         if b is None:
             continue
         counts["pair_B" if pair else "single_B"] += 1
-        matched = any(abs(v-first) <= .7 and angle(az[i], bearing) <= 10 for first, bearing in slow)
+        matched = any(abs(v-first) <= .7 and angle(az[start], bearing) <= 10 for first, bearing in slow)
         real, y = features(arrays, duration, i, b, t[i]+3.1)
         pre, z = features(arrays, duration, i, b, t[i]-30)
         yield [i, t[i], v, b, int(pair), int(matched), y, z, *real, *pre]

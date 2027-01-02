@@ -23,9 +23,10 @@ def collect(root, names, v):
                 continue
             targets = np.flatnonzero((low > .55) & (t >= 90) & (t+23.1 <= duration))
             for j in targets:
-                u = b["event"](t, az, low, j)
-                if u is None or u == t[j]:
+                start = b["event"](t, az, low, j)
+                if start is None or start == j:
                     continue
+                u = t[start]
                 flow["pair"] += 1
                 indices = singles[name, u]
                 if len(indices) != 1:
@@ -38,7 +39,7 @@ def collect(root, names, v):
                     continue
                 orig = b["choose"](t, az, j)
                 flow["not_issued" if orig is None else "same" if orig == center else "different"] += 1
-                both = az[[int(v[i, 0]), j]]
+                both = az[[int(v[i, 0]), start]]
                 common = any(abs(first-u) <= .7 and max(b["angle"](both, c)) <= 10
                              for first, c in slow)
                 times = t[b["angle"](az, center) < 6]

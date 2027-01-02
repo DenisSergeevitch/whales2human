@@ -1,5 +1,7 @@
 # Does one row supply its own control?
 
+Historical plan preserved. The initial result below predates the [review correction](BEARING.md).
+
 2 January 2027 · after the pooled scores. I know 244 of 3,008 pairs and 286 of 24,743 singles match a listed start. Pair error rose 2.30%, adjusted residual +4.26 points with a 95% interval just above zero, change from the earlier contrast spanning zero. I have not split scores by match or joined pairs to singles yet. The initial float extraction produced byte-identical decisions.
 
 The first event of a pair can itself be an eligible single. In the [original panel](PLAN.md) count distinct completed rows by the planned match on each anchor, including how many are shared. Also join to an issued single at the first event time in the same file (exact released second, including any tie). Count those with exactly the same chosen B and with B centers within 6°. The two future windows would overlap. A repeated file always stays in its own deployment.
