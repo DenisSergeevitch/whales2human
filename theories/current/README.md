@@ -12,6 +12,8 @@
 
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
+[T-5845 · Keeping adjacent changes in pace forces at least 331 turns in the Gulf and 109 in the Pacific Islands](turn-constraints.md) · [#5845](https://github.com/DenisSergeevitch/whales2human/pull/5845) · The minimum is 331 for 497 observed turns in the Gulf and 109 for 273 in the Pacific Islands. A majority in both seas fails. At eight clicks the minimum is zero in both.
+
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.

@@ -1,0 +1,68 @@
+
+GULF
+codas-gulf kept 1117 all=4999 wrong grade=1618 wrong length=2264 nonpositive=0 low range=90 tie after range=13 variable=1014 missing UTC=0
+left-out-gulf kept 242 all=2624 wrong grade=2007 wrong length=375 nonpositive=0 low range=88 tie after range=5 variable=149 missing UTC=0
+clear
+panel                  n  seen   min   max   random  min/seen
+6                    656   354   288   400   337.22  81.36%
+7                    304   109    43   140   103.27  39.45%
+8                    157    34     0    56    29.69   0.00%
+pooled              1117   497   331   596   470.18  66.60%
+recorder-day        1117   497   427   541   489.51  85.92%
+mirror              1117    42     0    99    30.08   0.00%
+mirror recorder-day  1117    42    13    71    41.00  30.95%
+date blocks 85 largest first date 20190214
+omission: fraction date n seen min max random
+least 0.60241 20190214 1028 415 250 510 391.52
+most 0.74066 20181226 1031 482 357 570 465.63
+largest 0.60241 20190214 1028 415 250 510 391.52
+majority forced even after omissions
+pieces
+panel                  n  seen   min   max   random  min/seen
+6                    104    29    19    38    29.32  65.52%
+7                     83    17     7    34    18.40  41.18%
+8                     55     6     0    16     5.74   0.00%
+pooled               242    52    26    88    53.45  50.00%
+recorder-day         242    52    40    64    53.20  76.92%
+mirror               242    10     0    32     8.56   0.00%
+mirror recorder-day   242    10     5    16     9.14  50.00%
+date blocks 55 largest first date 20190810
+omission: fraction date n seen min max random
+least 0.43478 20190214 235 46 20 81 47.72
+most 0.59574 20190810 199 47 28 73 46.87
+largest 0.59574 20190810 199 47 28 73 46.87
+full minimum does not force a majority
+
+PACIFIC
+codas-pacific kept 1074 all=4132 wrong grade=1485 wrong length=1573 nonpositive=0 low range=130 tie after range=10 variable=934 missing UTC=8
+left-out-pacific kept 254 all=2521 wrong grade=1860 wrong length=407 nonpositive=0 low range=113 tie after range=5 variable=136 missing UTC=0
+clear
+panel                  n  seen   min   max   random  min/seen
+6                    388   126    96   145   126.57  76.19%
+7                    369    83    13   122    87.90  15.66%
+8                    317    64     0   110    55.73   0.00%
+pooled              1074   273   109   377   270.19  39.93%
+recorder-day        1074   273   183   341   270.83  67.03%
+mirror              1074    24     0    86    35.20   0.00%
+mirror recorder-day  1074    24     1    69    31.07   4.17%
+date blocks 42 largest first date 20110618
+omission: fraction date n seen min max random
+least 0.33333 20110705 1019 237 79 335 234.82
+most 0.47561 20110618 910 246 117 329 248.06
+largest 0.47561 20110618 910 246 117 329 248.06
+full minimum does not force a majority
+pieces
+panel                  n  seen   min   max   random  min/seen
+6                     96    19     5    26    16.46  26.32%
+7                     93    11     0    21    11.66   0.00%
+8                     65    10     0    19     8.18   0.00%
+pooled               254    40     5    66    36.30  12.50%
+recorder-day         254    40    32    51    40.21  80.00%
+mirror               254    19     0    40    14.86   0.00%
+mirror recorder-day   254    19     9    31    19.02  47.37%
+date blocks 30 largest first date 20200603
+omission: fraction date n seen min max random
+least 0.05882 20200623 223 34 2 56 30.47
+most 0.17949 20240309 248 39 7 65 35.67
+largest 0.08108 20200603 208 37 3 59 34.11
+full minimum does not force a majority
