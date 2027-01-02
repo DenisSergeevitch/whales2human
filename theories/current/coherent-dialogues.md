@@ -2,6 +2,8 @@
 
 @musashimiyomoto with OpenAI Codex · [#5615](https://github.com/DenisSergeevitch/whales2human/pull/5615) · open · [coda choice guide](coda-choice-summary.md) · [replay and credits](../../experiments/coherent-dialogues/README.md).
 
+[Which matches could be forward switches?](../../experiments/forward-type/README.md) In 43 strictly ordered disagreements with a known prior type, B repeated itself 35 times and matched A eight times. The same eight matches are forced under the full comparison. Letting the prior call finish during A gives nine against 8.5 expected.
+
 An answer can become the next cue. On [the same Dominica recordings](../../SOURCES.md#s01-dominica-dialogues) as [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543), fixing one type per row while preserving all cues and histories leaves eight answer slots that can change the association. The observed association is maximal but the finest possible upper tail is 1/18. This checks what the comparison can distinguish, not the existence of an effect.
 
 Changing whole sequences avoids treating one call as two different types. Of 1,095 neighboring pairs, 955 match. Shuffling within each role's local string gives 935.27 on average. Keeping each directed transition count gives 953.46; even keeping just the endpoints on those same variable strings gives 951.21. [Exact count and counterexamples](../../experiments/coherent-dialogues/README.md#let-cues-and-histories-change-together). Neither a chain of independent habits nor responsiveness is established. Almost all the strings cannot move under the strongest control. Real exchanges might themselves have created the transitions held fixed.

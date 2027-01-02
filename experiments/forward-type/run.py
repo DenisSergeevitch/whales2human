@@ -1,5 +1,7 @@
 """Which parts of the fixed #5615 panel supply its excess matches?"""
+import csv
 import sys
+from decimal import Decimal
 from collections import Counter, defaultdict
 from fractions import Fraction
 from itertools import product
@@ -88,7 +90,31 @@ def main():
     for label in ('unknown', 'late-H', 'late-A', 'agree', 'conflict'):
         sample = [p for p in pairs if part(p) == label]
         report(label, sample, draws, pairs, full)
-    target = sample
+    target = [p for p in pairs if part(p) == 'conflict']
+    disagreements = [p for p in pairs if p.h and p.h.kind != OTHER and p.a.kind != p.h.kind]
+    with open(sys.argv[1], encoding='utf-8-sig') as source:
+        raw = dict(enumerate(csv.DictReader(source), 2))
+
+    def bounds(c):
+        row = raw[c.line]
+        start = Decimal(row['TsTo'])
+        return start, start + Decimal(row['Duration'])
+
+    shown_miss = False
+    for p in disagreements:
+        a, b, h = p
+        gap1 = bounds(a)[0] - bounds(h)[1]
+        gap2 = bounds(b)[0] - bounds(a)[1]
+        assert (gap1 > 0 and gap2 > 0) == (p in target)
+        assert (gap2 > 0) == (a.end < b.t)
+        assert (bounds(h)[1] < bounds(a)[1]) == (h.end < a.end)
+        if p in target and (a.kind == b.kind or not shown_miss):
+            print('cue' if a.kind == b.kind else 'miss', h.line, a.line, b.line)
+            shown_miss |= a.kind != b.kind
+    early = [p for p in disagreements if p.a.end < p.b.t]
+    report('H-by-A-end', [p for p in early if p.h.end < p.a.end], draws, pairs, full)
+    report('any-H-end', early, draws, pairs, full)
+    report('unfinished-A', [p for p in disagreements if p not in early], draws, pairs, full)
     print('conflict outcomes', Counter('own' if p.b.kind == p.h.kind else
           'cue' if p.b.kind == p.a.kind else 'neither' for p in target))
     for day in sorted({p.b.day for p in pairs}):
