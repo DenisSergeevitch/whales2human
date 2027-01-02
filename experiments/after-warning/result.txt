@@ -1,0 +1,133 @@
+gulf first 3243 opening exclusions 0
+Gulf eligible rows, pairs 3243 128
+Example k, IDs, gaps ending at k and k+1 (tenths ms), remaining 9 356 379 (1058, 602) (544, 582) 0 1
+Example k, IDs, gaps ending at k and k+1 (tenths ms), remaining 9 432 568 (5839, 298) (481, 270) 3 1
+Example k, IDs, gaps ending at k and k+1 (tenths ms), remaining 9 1032 1054 (1019, 668) (426, 585) 0 53
+Example k, IDs, gaps ending at k and k+1 (tenths ms), remaining 9 1164 1444 (1001, 346) (478, 435) 145 21
+joint near endings [((False, False), 68), ((False, True), 14), ((True, False), 35), ((True, True), 11)]
+Counts at 0/1/more (wide vs peer) [[31, 15, 82], [9, 16, 103]]
+Group key, counts at 0/1/more (wide vs peer)
+1 1 0 1 0 0 2
+95 1 1 1 0 3 0
+98 0 1 0 0 0 1
+162 0 0 1 0 0 1
+388 0 0 1 0 1 0
+741 0 0 1 0 0 1
+778 0 0 1 0 0 1
+882 2 0 1 0 0 3
+1026 1 0 2 1 0 2
+1060 1 0 0 0 0 1
+1087 15 6 40 6 5 50
+1967 4 1 9 1 1 12
+2131 3 4 9 1 1 14
+2526 0 1 3 0 0 4
+2589 1 0 10 0 3 8
+2955 2 1 2 0 2 3
+Groups 16 pooled 0.164062 group 0 and 1 [0.217358, -0.042844]
+Overall +0.174515 interval [-0.069393,+0.403727] omit [+0.119482,+0.252816]
+Reverse ties eligible rows, pairs 3243 128
+joint near endings [((False, False), 68), ((False, True), 14), ((True, False), 35), ((True, True), 11)]
+Counts at 0/1/more (wide vs peer) [[31, 15, 82], [9, 16, 103]]
+Group key, counts at 0/1/more (wide vs peer)
+1 1 0 1 0 0 2
+95 1 1 1 0 3 0
+98 0 1 0 0 0 1
+162 0 0 1 0 0 1
+388 0 0 1 0 1 0
+741 0 0 1 0 0 1
+778 0 0 1 0 0 1
+882 2 0 1 0 0 3
+1026 1 0 2 1 0 2
+1060 1 0 0 0 0 1
+1087 15 6 40 6 5 50
+1967 4 1 9 1 1 12
+2131 3 4 9 1 1 14
+2526 0 1 3 0 0 4
+2589 1 0 10 0 3 8
+2955 2 1 2 0 2 3
+Groups 16 pooled 0.164062 group 0 and 1 [0.217358, -0.042844]
+Overall +0.174515 interval [-0.069393,+0.403727] omit [+0.119482,+0.252816]
+Late k eligible rows, pairs 3243 69
+joint near endings [((False, False), 35), ((False, True), 7), ((True, False), 21), ((True, True), 6)]
+Counts at 0/1/more (wide vs peer) [[18, 9, 42], [7, 6, 56]]
+Group key, counts at 0/1/more (wide vs peer)
+1 1 0 0 0 0 1
+95 0 1 1 0 2 0
+162 0 0 1 0 0 1
+882 1 0 0 0 0 1
+1026 0 0 1 0 0 1
+1087 10 3 23 5 0 31
+1967 3 0 6 1 0 8
+2131 2 3 5 1 1 8
+2526 0 1 2 0 0 3
+2589 0 0 3 0 1 2
+2955 1 1 0 0 2 0
+Groups 11 pooled 0.202899 group 0 and 1 [0.269192, -0.065152]
+Overall +0.204040 interval [-0.045455,+0.481818] omit [+0.124444,+0.274444]
+gulf second 3243 opening exclusions 0
+Other reader eligible rows, pairs 3243 225
+joint near endings [((False, False), 147), ((False, True), 21), ((True, False), 43), ((True, True), 14)]
+Counts at 0/1/more (wide vs peer) [[34, 23, 168], [19, 16, 190]]
+Group key, counts at 0/1/more (wide vs peer)
+1 1 0 6 0 0 7
+95 1 2 5 0 1 7
+98 0 2 1 0 1 2
+162 0 0 4 0 0 4
+223 0 0 2 0 1 1
+388 4 2 0 5 0 1
+586 0 1 0 0 0 1
+621 0 1 0 0 0 1
+688 1 0 1 1 0 1
+741 1 0 3 0 0 4
+778 0 0 1 0 0 1
+882 0 1 1 1 0 1
+924 0 0 2 0 0 2
+1026 1 0 4 1 0 4
+1060 1 0 1 0 1 1
+1087 11 6 69 3 4 79
+1967 0 1 18 0 0 19
+2131 7 1 15 2 3 18
+2400 0 0 1 0 0 1
+2494 0 0 2 0 1 1
+2526 1 0 2 0 0 3
+2589 3 3 15 5 1 15
+2955 1 2 5 1 2 5
+3063 0 0 1 0 0 1
+3070 0 1 2 0 0 3
+3143 1 0 7 0 1 7
+Groups 26 pooled 0.097778 group 0 and 1 [0.039412, 0.08016]
+Overall +0.119572 interval [+0.000662,+0.247777] omit [+0.084355,+0.144355]
+pacific first 1951 opening exclusions 0
+Pacific eligible rows, pairs 1951 59
+joint near endings [((False, False), 33), ((False, True), 5), ((True, False), 14), ((True, True), 7)]
+Counts at 0/1/more (wide vs peer) [[12, 9, 38], [4, 8, 47]]
+Group key, counts at 0/1/more (wide vs peer)
+3371 0 0 1 0 0 1
+3378 0 1 3 0 0 4
+3449 1 0 2 0 1 2
+3624 1 0 0 0 0 1
+3694 1 1 1 1 0 2
+3742 5 5 4 3 4 7
+4196 0 0 2 0 1 1
+4430 2 1 4 0 2 5
+4591 0 0 1 0 0 1
+4700 0 0 1 0 0 1
+4811 2 1 19 0 0 22
+Groups 11 pooled 0.152542 group 0 and 1 [0.168438, -0.025089]
+Overall +0.143349 interval [-0.050866,+0.355483] omit [+0.057684,+0.207684]
+Planted eligible rows, pairs 389 118
+joint near endings [((False, False), 109), ((False, True), 9)]
+Counts at 0/1/more (wide vs peer) [[0, 0, 118], [3, 6, 109]]
+Group key, counts at 0/1/more (wide vs peer)
+1 0 0 118 3 6 109
+Groups 1 pooled -0.076271 group 0 and 1 [-0.025424, -0.050847]
+Overall -0.076271, only one pool
+Recovered eligible rows, pairs 328 102
+joint near endings [((False, False), 95), ((False, True), 6), ((True, False), 1)]
+Counts at 0/1/more (wide vs peer) [[0, 1, 101], [3, 3, 96]]
+Group key, counts at 0/1/more (wide vs peer)
+1 0 1 101 3 3 96
+Groups 1 pooled -0.04902 group 0 and 1 [-0.029412, -0.019608]
+Overall -0.049020, only one pool
+Controls True
+Decision unresolved
