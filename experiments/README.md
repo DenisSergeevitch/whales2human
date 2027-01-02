@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5956 · Equal adjacent gaps coincide across tags in 530 positions versus 331 after exchange](../theories/current/equal-on-both.md) · [#5956](https://github.com/DenisSergeevitch/whales2human/pull/5956) · [Plan](equal-on-both/plan.md) · [Code](equal-on-both/analysis.py) · [Output](equal-on-both/result.txt) · Across 423 paired calls, 530 positions were marked equal on both tags versus 330.98 expected using a different partner from the same date, tags and click count.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -27,6 +25,8 @@
 [T-5776 · A new pursuit during an ongoing buzz](../theories/failed/buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · [Plan](buzz-interrupt/plan.md) · Run `python3 -I experiments/buzz-interrupt/count.py` and `python3 -I experiments/buzz-interrupt/verify.py` with Python 3.11+. All 73 outcomes and 677 earlier links agree. Equal-group gain −.006379561.
 
 [T-5775 · Naming two returning directions](../theories/failed/both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · [Plan](both-bearings/plan.md) · [Replay](both-bearings/check.py). Run `python3 -IB experiments/both-bearings/check.py`. Separate choices assign 72/279 returning pairs to one reference. Ranking both spacings fixes 43 of those.
+
+[T-5956 · Equal adjacent gaps coincide across tags in 530 positions versus 331 after exchange](../theories/current/equal-on-both.md) · [#5956](https://github.com/DenisSergeevitch/whales2human/pull/5956) · [Plan](equal-on-both/plan.md) · [Code](equal-on-both/analysis.py) · [Output](equal-on-both/result.txt) · Across 423 paired calls, 530 positions were marked equal on both tags versus 330.98 expected using a different partner from the same date, tags and click count.
 
 [T-5774 · Time left after the slowdown](../experiments/lead-clock/README.md) · [#5774](https://github.com/DenisSergeevitch/whales2human/pull/5774) · [Plan](lead-clock/plan.md) · [Every deadline transition](lead-clock/result.txt). Run `python3 -I experiments/lead-clock/lead.py S01.csv` on the S01 dialogue table. The daily fixed counter first catches up near 192 ms.
 
