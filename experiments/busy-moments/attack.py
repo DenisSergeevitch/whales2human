@@ -5,8 +5,6 @@
 Uses the tables, the turning and the setting of the chances from score.py. Blocks of 2 s only.
 """
 import argparse
-from multiprocessing import Pool
-
 import numpy as np
 
 import score as S
@@ -47,6 +45,12 @@ def world(table, made, rng):
                 x[k] = a + rng.integers(0, span)
         out.append(x)
     return np.concatenate(out)
+
+
+def ready(tables):
+    """Runs in every worker when it starts."""
+    S.world = world
+    S.TABLE.update(tables)
 
 
 def fitted(pool, name, move, label, seen=None):
@@ -101,12 +105,11 @@ def main():
     ap.add_argument("folder")
     ap.add_argument("--tables", type=int, default=1000)
     a = ap.parse_args()
-    S.world = world
     for name in S.SETS:
         S.TABLE[name] = S.Table(name, a.folder)
     print("dates in two halves")
     halves(a.folder)
-    with Pool(1) as pool:
+    with S.workers(prepare=ready) as pool:
         print("1. Other seed")
         S.SEED += 1
         for name in S.SETS:

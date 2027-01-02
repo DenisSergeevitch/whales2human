@@ -17,7 +17,7 @@ import contextlib
 import io
 import sys
 import zlib
-from multiprocessing import Pool
+from multiprocessing import get_context
 from pathlib import Path
 
 import numpy as np
@@ -205,6 +205,17 @@ def world(table, made, rng):
 TABLE = {}
 
 
+def fill(tables):
+    """Runs in every worker when it starts. A spawned worker begins with an empty TABLE."""
+    TABLE.update(tables)
+
+
+def workers(procs=1, method=None, prepare=fill):
+    """Workers that are handed the tables when they start, so that it does not matter whether
+    the system forks or spawns them."""
+    return get_context(method).Pool(procs, initializer=prepare, initargs=(dict(TABLE),))
+
+
 def one(job):
     name, made, seed, full = job
     t, rng = TABLE[name], np.random.default_rng(seed)
@@ -294,8 +305,19 @@ def power(pool, name, n):
             print("    'busy moments needed' in blocks of " + say([(v > high).mean(0) for v in rows]), flush=True)
 
 
-def score(pool, name, n):
-    """The planned score."""
+def word(up, down, w):
+    """Reading 1 for w = 2 and reading 2 for w = 8 from the p-values of the two ways to move."""
+    if max(up) < LINE[0]:
+        return "busy moments needed"
+    if min(up) <= LINE[1]:
+        return "undecided"
+    if w == 2 and min(down) <= LINE[1]:
+        return "undecided, the made-up whales keep more than the recorded ones"
+    return "busy moments not needed" if w == 2 else "not shown"
+
+
+def score(pool, name, n, keep=None):
+    """The planned score. keep: folder outside the repository for the shares of every table."""
     t, rng = TABLE[name], np.random.default_rng([SEED, 2])
     grids = {w: t.turned(t.others, w, REAL_TURNS, rng) for w in WIDTHS}
     rec = np.array([np.mean([m for m, _ in grids[w]]) for w in WIDTHS]) / float(t.excess(t.others))
@@ -314,6 +336,8 @@ def score(pool, name, n):
             up, down = ((1 + (v >= rec).sum(0)) / (1 + len(v)), (1 + (v <= rec).sum(0)) / (1 + len(v)))
             if not share:
                 p[move] = up, down
+                if keep:
+                    np.savez(Path(keep) / f"{name}, {move}.npz", shares=v, dial=made[2])
             print(what + "; ".join(f"{w} s {a:.3f} ({b:.3f} to {c:.3f}), as high {x:.4f}, as low {y:.4f}"
                                    for w, a, b, c, x, y in zip(WIDTHS, *np.quantile(v, (.5, .025, .975), axis=0),
                                                                up, down)), flush=True)
@@ -325,15 +349,7 @@ def score(pool, name, n):
             print(f"  {what}: no reading, this collection could not show it")
             continue
         up, down = [p[m][0][w] for m in MOVES], [p[m][1][w] for m in MOVES]
-        if max(up) < LINE[0]:
-            word = "busy moments needed"
-        elif min(up) <= LINE[1]:
-            word = "undecided"
-        elif w == 0 and min(down) <= LINE[1]:
-            word = "undecided, the made-up whales keep more than the recorded ones"
-        else:
-            word = "busy moments not needed" if w == 0 else "not shown"
-        print(f"  {what}{', side' if name == LESS else ''} ({WIDTHS[w]} s blocks): {word}", flush=True)
+        print(f"  {what}{', side' if name == LESS else ''} ({WIDTHS[w]} s blocks): {word(up, down, WIDTHS[w])}", flush=True)
 
 
 def main():
@@ -344,15 +360,21 @@ def main():
     ap.add_argument("--score", action="store_true")
     ap.add_argument("--tables", type=int, default=0, help="made-up tables in a row, for a trial")
     ap.add_argument("--procs", type=int, default=1)
+    ap.add_argument("--method", choices=("fork", "spawn", "forkserver"), help="how workers start")
+    ap.add_argument("--only", choices=SETS + (LESS,))
+    ap.add_argument("--keep", help="folder for the share kept of every made-up table")
     a = ap.parse_args()
-    names = SETS if a.power else SETS + (LESS,)
+    names = [n for n in (SETS if a.power else SETS + (LESS,)) if a.only in (None, n)]
     for name in names:
         TABLE[name] = Table(name, a.folder)
         gate(name, 2000 if a.power else REAL_TURNS)
     if a.power or a.score:
-        with Pool(a.procs) as pool:
+        with workers(a.procs, a.method) as pool:
             for name in names:
-                (power if a.power else score)(pool, name, a.tables or (400 if a.power else 5000))
+                if a.power:
+                    power(pool, name, a.tables or 400)
+                else:
+                    score(pool, name, a.tables or 5000, a.keep)
 
 
 if __name__ == "__main__":
