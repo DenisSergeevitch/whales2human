@@ -1,11 +1,14 @@
 # Current theories
 
+[T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
 
+[T-5595 · Does the form of a coda tell who calls next?](next-caller-form.md) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · A published score of .607 comes back at .600, and at .602 with the other whales' calls moved. Inside one caller and recording .542 is left, undecided.
 [How much of a rapid series could precede the next voice?](fast-entries.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Two of three remaining starts predate the ending. [Short gaps and their order lost as forecasts](../failed/fast-four.md); no near-reversal at comparable wearer timing.
 
 [T-5598 · Would our widest listener test have shown a whale that answers?](own-minute.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598) · About half of an answer of 10 m a minute. Of the 21 limits of T-1667, 8 hold for it, 11 fall and 2 could not be tried. Planned verdict undecided. An audit, no claim about whales.
@@ -1841,7 +1844,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-71 · Voice marker](voice-marker.md) | Pulse intervals measured from raw tag audio of new deployments, to check who made each call before any listener test. |
 | [T-2589 · One click met the threshold on 12 files but missed it on 32 with valid phase](one-pulse-photo.md) · @eugeneasib [#2589](https://github.com/DenisSergeevitch/whales2human/pull/2589) | The planned one-click gain met the 10-point threshold on 12 files (58.33% vs 36.11% guessing) but missed it on 32 scored files with valid phase (34.90% vs 29.48%). The gain falls to 5.42 points when the unused feature filters are removed. Test unfiltered first clicks with unknown callers allowed. |
 | [T-362 · Deep rise](deep-rise.md) | Coda marks from continuous tag audio while the wearer is level at depth. On the 13 frozen tags, annotated codas at 50 m or deeper fell only in descents and ascents, so 0/384 cases rose. Post hoc, 061b adds 40 cued level times and 12 rises in three 40 s runs on one tag and one date, with no uncued comparison. [Two distinct shallow crossings](../../experiments/deep-rise-return/README.md) followed those runs. On all 19 tags (755 retained, 12/346 vs 0/409, 1 scorable date) still an evidence gap. |
-| [T-416 · Chorus join](chorus-join.md) | New tags annotated for all voices, with five or more overlaps between other whales on each of two dates. Here only one date qualified: 8/24 wearer starts after overlaps vs 93/296 after single codas (post hoc fixes 1–6; 3/13 vs 61/180 after fixes 1–5; first scored 9/26 vs 111/345). |
+| [T-416 · Chorus join](chorus-join.md) | New tags annotated for all voices, with five or more overlaps between other whales on each of two dates. Here only one date qualified: 8/24 wearer starts after overlaps vs 93/296 after single codas (post hoc fixes 1–6; 3/13 vs 61/180 after fixes 1–5; first scored 9/26 vs 111/345). [Sequential sources](sequential-sources.md) found zero pace-matched contrasts on 14 spent dates. |
 | [T-175 · Breaks in feeding buzzes](buzz-gap.md) | Test the two-minute forecast on new pairs with measured arrivals. Two deployments had too few decisions and B’s own history beat the full forecast. |
 | [T-2633 · First clicks and the wearer label](opening-pulse-pair.md) | With order hidden, earlier calls gave 91.89% against 58.74% for the larger reading by date. Test independently localized sources at similar levels on new dates. |
 | [T-914 · Stereo caller label](stereo-caller-label.md) | Longer continuous stereo tag audio (with the wearer's usual clicks) to score #548 and #737 under a direction label on more than one date. On the 2-hour stereo subset of sw061b, 31 of 36 #737 key pairs (mostly overlapping codas) are two sources, so at most 6 of 37 key events could be one source; #548, #465 and #516/#738 lack coverage. |
