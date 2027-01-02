@@ -1,0 +1,25 @@
+pace     as planned                                            2.9 (sd 0.06)    2.6 (sd 0.05)
+pace     one block a place and date, panels drawn apart        2.9 (sd 0.02)    2.6 (sd 0.03)
+pace     and one weight for both, twelve days of the ruler     2.9 (sd 0.03)    2.6 (sd 0.02)
+pace     and any number of them                                2.9 (sd 0.03)    2.6 (sd 0.04)
+pace     slope and real part over such draws of twelve days: correlation -0.10
+bearing  as planned                                            8.7 (sd 0.09)    7.4 (sd 0.13)
+bearing  one block a place and date, panels drawn apart        8.2 (sd 0.09)    6.9 (sd 0.08)
+bearing  and one weight for both, twelve days of the ruler     8.9 (sd 0.12)    7.0 (sd 0.11)
+bearing  and any number of them                                9.0 (sd 0.11)    6.9 (sd 0.09)
+bearing  slope and real part over such draws of twelve days: correlation -0.32
+height   as planned                                           11.9 (sd 0.14)   14.0 (sd 0.28)
+height   one block a place and date, panels drawn apart       11.9 (sd 0.13)   14.1 (sd 0.22)
+height   and one weight for both, twelve days of the ruler    12.2 (sd 0.17)   14.4 (sd 0.16)
+height   and any number of them                               12.5 (sd 0.14)   14.7 (sd 0.19)
+height   slope and real part over such draws of twelve days: correlation -0.13
+loud     as planned                                            7.8 (sd 0.11)    5.8 (sd 0.07)
+loud     one block a place and date, panels drawn apart        8.0 (sd 0.07)    5.9 (sd 0.06)
+loud     and one weight for both, twelve days of the ruler     8.0 (sd 0.10)    5.8 (sd 0.06)
+loud     and any number of them                                8.0 (sd 0.08)    5.8 (sd 0.05)
+loud     slope and real part over such draws of twelve days: correlation +0.07
+count    as planned                                            7.7 (sd 0.10)    2.7 (sd 0.03)
+count    one block a place and date, panels drawn apart        7.8 (sd 0.14)    2.8 (sd 0.03)
+count    and one weight for both, twelve days of the ruler     7.3 (sd 0.08)    2.7 (sd 0.02)
+count    and any number of them                                7.4 (sd 0.12)    2.7 (sd 0.04)
+count    slope and real part over such draws of twelve days: correlation +0.10

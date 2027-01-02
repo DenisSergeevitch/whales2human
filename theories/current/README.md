@@ -472,6 +472,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5527 · Mistimed links with a stationary fit](shifted-point.md) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · @ivanbaluta · Of 45 mistimed links with four separate solutions, 42 passed the common fit. Can waveform agreement help on the seven shared B trains?
 
+[T-5744 · Shape and pulse order on seven trains](wave-match.md) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · @ivanbaluta · Shape favored six original trains. Correct order improved two of seven margins at 24 ms and seven at 12 ms. Does that difference hold on independently paired clicks?
+
 [T-2648 · Ten or forty seconds of noise](longer-mean.md) · [#5210](https://github.com/DenisSergeevitch/whales2human/pull/5210) · @ivanbaluta. Forty seconds retained at least 90% of the known-mean gain at 0.3 and 0.5 in stable synthetic noise. Only at 0.3 did it clearly beat the last ten seconds. Does it still help when only the oldest thirty seconds have a different mean?
 
 [T-4957 · Donor whales in the calibration](beginnings-savannah-later.md#sensitivity-to-the-donor-whales) · @a-sido · [#5123](https://github.com/DenisSergeevitch/whales2human/pull/5123). Sensitivity analysis. The gap between odd and even weeks follows the donors (+30.8 points) more than the hosts (+2.7). Recovery is 88.0% with each donor once and 78.6% without 17 August 2020, so the calibration is fragile.
