@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5987 · Timing from the coda end ranks 53.02% correctly against 51.08% from the start, with a reversal in one omission](pause-origin.md) · [#5987](https://github.com/DenisSergeevitch/whales2human/pull/5987) · Only 201 of 4,826 close-versus-far comparisons changed rank credit between the two clocks. Without 28 October the start clock wins by 0.43 points. Collect independently located starts without an end-gap eligibility rule and compare the two clocks on whole new encounters.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
