@@ -1,0 +1,20 @@
+unique 7 1 2
+grid 458 13 98
+missed by grid [(43, 44)]
+separated close unresolved ticks
+3 0 0 1450
+3 0 1 486
+4 0 0 717
+4 0 1 496
+4 1 2 49
+5 0 0 7
+5 0 1 4021
+5 0 2 761
+5 1 1 292
+5 1 2 907
+6 0 1 520
+6 0 2 294
+passing ticks 8752
+failing ticks 1248
+empty ticks 0
+minimum, maximum 4/5 1

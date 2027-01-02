@@ -10217,6 +10217,26 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [T-5761 · One clock per tag](experiments/hunt-clocks/README.md). No discovery changed. The seven-encounter median stays below the midpoint with one clock per tag. This checks overlap on reused records, with no listener evidence or change to progress.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [T-5762 · Checking both sets of endings](experiments/both-shores/README.md). No discovery changed. These are review requirements for advance warnings, conditional on fixed alarms. The inclusive W01 claim and progress checks stay as before.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [T-5763 · Early energy at the disputed B arrivals](theories/current/late-leakage.md). No discovery changed. The later samples cannot account for the observed early crossings through this filter. Neither the early path nor the caller is verified. Progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [T-5764 · Slow clicks and the comparison weeks](experiments/slow-week-pools/README.md). No discovery changed. Joint resampling broadens the uncertainty about hunting returns while leaving the two readings of #2759 on their earlier sides of 4/6.5. No progress check.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [T-5765 · Role changes on both sides of a long call](theories/failed/turn-boundaries.md). No discovery changed. The directional contrast failed on shared recordings. No biological absence or progress change.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [T-5766 · Two W02 checks together](experiments/w02-combined/README.md). No discovery changed. All eight computed conditions can pass while a joint check weakens, on a synthetic inventory with warnings. The existing instructions ask for no warnings. No effect on published W02 evidence or progress.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [T-5768 · One clock origin at a time](theories/current/clock-origin.md). No discovery changed. A phase sensitivity of a pooled statistic supplies no caller-identity or progress check.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [T-5769 · Choosing a later pulse](theories/current/pulse-choice.md). No discovery changed. The printed spacings did not beat either control. Four conflicts remain even with free 0–10 ms advances under a conditional propagation model. No actual losses or identities established. Progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [T-5770 · Same halves across frequency bands](theories/current/path-band.md). Clarified the [alternate-band row](discoveries/dual-viewpoint-ipi.md). Both match rates reproduce, but only 115 tracks count toward both and 100 of 172 primary matches remain readable on the same halves. Primary discovery, README and progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [T-5771 · First surface departure mark in the Gulf](experiments/gulf-first-start/README.md). No discovery changed. The 15 fitted starts against 6.3 are reproduced. The narrower question of the first start gives 10 in minutes 6–12 and no clear lead over the next six. No independent replication or progress change.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · [T-5772 · Can stranger similarity settle the Gulf test?](theories/current/one-low-mark.md). No discovery changed. This bounds one method of counting same-voice activity on reused Gulf rows. W01 and progress unchanged.
+
 
 2027-01-02 · @lari4 with Grok and Claude Code · [#5645](https://github.com/DenisSergeevitch/whales2human/pull/5645) · No discovery changed and the progress bar is unchanged. [T-5645 · Planted silences on the tag bench under an honest cut](experiments/tag-bench-plants/README.md) runs the step left open by [T-5605](tools/tag-onset-bench.md) and [T-5632](experiments/tag-bench-runs/README.md) on made-up plants: held to 5% false alarms in its own made-up world, in the world that keeps the clock (W0) each of twelve comparisons finds a silence after one cue in five in at least 894 of 1,000 studies of 29 encounters and none in more than 506 of 1,000 studies of 7, where 800 was the bar, and thinning the cues to run starts raises no share by the rule fixed in advance (57 of 96 pairs lower, none higher; in 4 pairs, all with hunts aligned, it gives an honest cut where the full list has none). A method result about tests on tags; the shares are simulation estimates at the planned cutoff, not a power an analyst has, and no real pair of tags is scored.
 
