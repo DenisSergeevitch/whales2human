@@ -1,0 +1,22 @@
+all ticks 194 actual, rotated, gain 0.300548367 0.302420194 0.001871827
+low ticks 109 actual, rotated, gain 0.292390225 0.291986212 -0.000404013
+spaced ticks 84 actual, rotated, gain 0.270045199 0.270326728 0.000281529
+39 rows verified by explicit shifts
+omit ('sw14_119b', 180, 189) fixed, reweighted 0.001694708 0.001205673
+omit ('sw14_119b', 193, 200) fixed, reweighted 0.002605380 0.002688730
+omit ('sw15_061b', 1471, 1474) fixed, reweighted 0.002239050 0.002239050
+omit ('sw15_078a', 83, 89) fixed, reweighted 0.002885406 0.003083544
+omit ('sw15_078a', 868, 876) fixed, reweighted 0.001617078 0.000313904
+omit ('sw15_085a', 82, 92) fixed, reweighted 0.002167656 0.002269505
+omit ('sw15_085a', 94, 101) fixed, reweighted 0.001543455 0.001515257
+omit ('sw15_085a', 109, 116) fixed, reweighted 0.002535943 0.002663429
+omit ('sw15_085a', 120, 124) fixed, reweighted 0.001399292 0.001369298
+omit ('sw15_085a', 216, 224) fixed, reweighted 0.001466393 0.001420164
+omit ('sw15_085a', 2073, 2077) fixed, reweighted 0.001930585 0.001949786
+omit ('sw15_085a', 2190, 2191) fixed, reweighted 0.001910857 0.001917441
+omit ('sw15_090a', 1306, 1308) fixed, reweighted 0.001370881 0.001552235
+omit ('sw15_090a', 2922, 2928) fixed, reweighted 0.000541899 0.000736711
+omit ('sw15_090b', 2778, 2784) fixed, reweighted 0.000296989 0.000296989
+compare ('sw15_090a', 1306, 1308) ('sw15_090b', 2778, 2784) 256 -1449.806 -1449.645 signed overlap seconds -16109.806 -16109.645
+compare ('sw15_090a', 2922, 2928) ('sw15_090b', 2778, 2784) 256 -1449.806 -1449.645 signed overlap seconds 90.194 90.355
+omit ('sw15_090a', 2922, 2928) ('sw15_090b', 2778, 2784) fixed, reweighted -0.001032939 -0.000838127

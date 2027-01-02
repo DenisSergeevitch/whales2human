@@ -10,7 +10,7 @@
 
 **Three predictions are wrong.** `Oh` was expected not to find the silence in the headline cell. It finds it, at 894 of 1,000. `Mp` was expected to lose more there, nominal at .05 minus honest, than `Ta`, `Tn`, `S2`, `S20` and `Rf`. `Mp` loses 7 studies. Each of those five loses from 13 to 36. `Me` loses 68 and `Mr` loses 55, so those two come out as written. Of the twelve pairs at size 7 and the twelve at size 29, on W0 and one cue in five, both sets are 12 of 12 thinned-lower. Size 7 does not separate more of them.
 
-**An honest share is an upper bound, not a power an analyst has.** The cut is taken from the null studies of the same made-up world. An analyst of real tags does not know that world and cannot pick the cut. The plant is made-up. The listeners and the cues are strangers. No real pair is scored.
+**An honest share is a simulation estimate, not a power an analyst has.** It is not an upper bound either, as the first version of this page said ([corrected after a review](#corrected-after-a-review)). The cut is taken from the null studies of the same made-up world. An analyst of real tags does not know that world and cannot pick the cut. The plant is made-up. The listeners and the cues are strangers. No real pair is scored.
 
 A comparison finds the silence when its honest share is at least 800 of the 1,000 planted studies. A missing honest share does not find it. The mark `not-a-power` sits on a nominal share at .05 whose null has its lower 95% Wilson limit above 5%. That nominal share is not a power. The find rule reads the honest share of the same line.
 
@@ -255,7 +255,7 @@ The plan's predictions were written before any program of this task. A sentence 
 
 These are the same 29 encounters and 44 tags as T-5605. Nothing here is a new recording. The shares say how often a comparison calls a silence that was put into these records, at a cut that holds 5% in the same made-up world. A comparison that finds the silence is not shown to find a silence on another species, site or tag. A comparison that misses it is not shown to be useless at another window or another hunt gap. No claim is made about what a whale does.
 
-The cut knows the world. W0 and W1 are made-up. An analyst with two real tags does not know which of those worlds, or what world between them, the pair sits in. The honest share is an upper bound on what the comparison can find there. It is not a power the analyst has.
+The cut knows the world. W0 and W1 are made-up. An analyst with two real tags does not know which of those worlds, or what world between them, the pair sits in. The honest share is an estimate made with a cut that knows the world. It is not a power the analyst has, and it is not an upper bound: the first version of this page called it one, and that is [corrected below](#corrected-after-a-review).
 
 The silence deletes buzzes in the two minutes after the cue and leaves clicking as it was. A response that is not that silence was not tested. `Rf` cannot see a pattern every stranger shares. The gate says the thinned reference still holds on these eight cells. It does not say a fresh stranger is a good control for a real pair.
 
@@ -274,6 +274,7 @@ python3 -I experiments/tag-bench-plants/test_plants.py
 python3 -I experiments/tag-bench-plants/test_table.py
 python3 -I experiments/tag-bench-plants/plants.py --jobs 4
 python3 -I experiments/tag-bench-plants/table.py
+python3 -I -B experiments/tag-bench-plants/edge.py --jobs 4 | diff experiments/tag-bench-plants/edge.txt -
 ```
 
 `test_plants.py` and `test_table.py` use made-up numbers. They do not read the extract. `--smoke` writes no `checks.txt` and no `plant.txt`, and a smoke file is not a result. The full command is `plants.py --jobs K`. It writes `checks.txt` and `plant.txt`. The same bytes come out for any K. The supervisor's run was `--jobs 12` and again `--jobs 7`, at commit `fbc3e3be80`, and the bytes matched. On 12 processes the run took a few minutes. `table.py` reads the two files and writes `tables.md`. It does not score a cell.
@@ -285,6 +286,22 @@ Added by the supervisor. [`reread.py`](reread.py) reads `plant.txt` with its own
 What stands behind the planted numbers themselves is the two checks of the run and not a second program. Check A: the eight null cells print the counts of T-5632 for every comparison, 180 of 180 lines. Check B: on the cues as they are, under the plan's count, the planted cells print the found counts, honest shares and cuts that T-5605 published, 208 of 208 lines. So on the eight unthinned cells the plant and the chance sets agree with the published ones in every printed count, share and cut; that is agreement of summaries, not of single studies. The eight thinned planted cells, which carry the thinning result, have no published counterpart: for them only the null side is checked, by check A. The nearer-side p on a planted study and the honest cut on it were computed by one program only.
 
 One thing to keep beside the thinning result: a thinned study has about a sixth of the cues (814.0 against 5,066.8 a study in the headline cell). The fall of the honest share comes with that loss. This page does not separate the two.
+
+## Corrected after a review
+
+The first version of this page, like the plan, called an honest share "an upper bound". That was wrong, and the maintainer's review of [#5655](https://github.com/DenisSergeevitch/whales2human/pull/5655) showed it with one cell: W0, 7 encounters, thinned cues, one cue in five, `Zt`. The honest cut there is 0.063371, with 100 of 2,000 null studies found and 195 of 1,000 planted. A cut of 0.0638 finds the same 100 null studies and 196 planted.
+
+The honest cut is the largest null p at which at most 5% of the null studies are found. Every cut from there up to just under the next larger null p finds the same null studies, so the honest share is the least of the shares such cuts give, not the most. [`edge.py`](edge.py) runs the same cells again and counts, for each of the 178 result lines that have an honest cut, the planted studies under the next null p ([`edge.txt`](edge.txt)). 173 lines are the same count. Five lines find more, all of them `Zt`, whose p is not on a grid:
+
+| Cell | Honest cut | Planted at the cut | Next null p | Planted under it |
+| --- | ---: | ---: | ---: | ---: |
+| W0, 7, thinned, one cue in five | 0.063371 | 195 of 1,000 | 0.063957 | 196 of 1,000 |
+| W1, 29, thinned, one cue in five | 0.008548 | 199 of 1,000 | 0.008689 | 200 of 1,000 |
+| W0, 7, cues as they are, one cue in two | 0.062202 | 740 of 1,000 | 0.062259 | 742 of 1,000 |
+| W0, 7, thinned, one cue in two | 0.063371 | 679 of 1,000 | 0.063957 | 683 of 1,000 |
+| W1, 7, cues as they are, one cue in two | 0.059812 | 844 of 1,000 | 0.060000 | 845 of 1,000 |
+
+The largest difference is 4 of 1,000. No count on this page moved, no comparison crosses 800 of 1,000 under the other cut, and the 96 thinning pairs are as printed. What changes is the word. An honest share is an estimate from 2,000 null and 1,000 planted made-up studies, with a cut that is itself estimated from those null studies. It is not a bound in either direction. The limit that stays is the other half of the old sentence: the cut is taken from the made-up world, which an analyst of real tags does not know, so the share is not a power the analyst has.
 
 ## Credits
 

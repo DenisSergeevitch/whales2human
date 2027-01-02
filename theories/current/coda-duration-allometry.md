@@ -39,3 +39,7 @@ Within canonical recording dates across **`4 <= n <= 10`** click codas, total co
 Within-date duration-vs-click-count scaling mixes **within-coda-type elasticity** with **cross-type repertoire composition** (for example, Dominica's slow 5-click `1+1+3` codas vs. faster 6–10-click codas, or Hellenic Trench's fast 4-click codas vs. slower multi-click codas, which drives `I^2 = 98.1%`).
 
 **Next:** Test whether sub-linear duration compression holds **within single identified callers** and **within-coda-type or within-rhythm-family subsets** on independent caller-attributed multi-ocean recordings.
+
+## Dated note, 2 January 2027
+
+[A follow-up on reused recordings](../../experiments/allometry-within-whales/README.md) ([#5648](https://github.com/DenisSergeevitch/whales2human/pull/5648), exploratory) asked this inside single whales and rhythm families. By its planned rule the slope is below 1 inside 7 named Dominica whales (−0.23, 95% −1.23 to 0.78) and inside regular codas of 9 clans (0.54, 0.19 to 0.89). This is not shown to be compression: the negative sign inside whales comes largely from the slow 1+1+3 coda mixed with other types (without it 0.39, −0.20 to 0.97, post hoc). It is not shown in the Pacific FP clan, and the REG clan is near proportional.
