@@ -1,0 +1,39 @@
+screen 250 461 7183680afaa37025a5ff338014dbb66916b5434d7435eb753795ff9fa9f90cbd
+page2 211 461 a11abf16e3a744eeea165f8e138eee904672df9af7968dd7f623afa5029428ad
+full 254 254 edb705235d0df674e9bf6f45746cb48c3e8fff88eb60447d9173c405ac0dcde7
+context 20 20 1710af2a286ce7cafa3884bd568f4fbbff63135cb59be80e99bc10f15ce3c48c
+Distinct DOI by query page 250 211 254 20
+Overlap of pages 1 and 2 0
+Extra by large title request 0
+Extra by context 1
+Union 462
+Title keyword 63
+Title keyword or context 67
+Selected DOI string in source ledger 41
+No exact ledger string found among selected
+10.15468/b2vx8v
+10.15468/dy8hrc
+10.15468/nrskvn
+10.15468/vqvz8u
+10.17632/98j23jpzfn
+10.17632/msvscjgtfp
+10.17632/msvscjgtfp.1
+10.2210/pdb1fcs/pdb
+10.2210/pdb1swm/pdb
+10.5061/dryad.53g73
+10.5281/zenodo.13879842
+10.5281/zenodo.19143485
+10.5281/zenodo.19143486
+10.5281/zenodo.20066658
+10.5281/zenodo.20816662
+10.5281/zenodo.21454988
+10.5281/zenodo.21454989
+10.5281/zenodo.22082031
+10.5281/zenodo.22879231
+10.5281/zenodo.22960189
+10.5281/zenodo.4273696
+10.5281/zenodo.4273697
+10.7266/n7-2pr4-4754
+10.7266/n7-8jdk-7848
+10.82144/11f81611
+10.82144/2de981dc
