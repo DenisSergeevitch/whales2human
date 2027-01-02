@@ -71,6 +71,8 @@
 
 [T-5316 · Two stations](hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
 
+[T-5984 · Only 49 of 225 three-minute pace windows have all four measurements on both Blake landers](four-track-windows.md) · [#5984](https://github.com/DenisSergeevitch/whales2human/pull/5984) · 49/225 windows (21.8%) across nine dates support simultaneous checks of pace, depth and both speeds. Within-track pace rotations also give 49 on average. Require consecutive paired coverage across modalities when planning a joint calibration on new tracked encounters.
+
 [T-5541 · Stereo delay and interleaved tracks](interleaved-tracks.md) · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · @eugeneasib with OpenAI Codex. Stereo lost to the mono combination on supplied times. Extra detected peaks blocked full recovery on both stereo dates.
 
 [T-5316 · HI03 noise](hi03-noise.md) · [#5334](https://github.com/DenisSergeevitch/whales2human/pull/5334) · The January quality flag did not predict a 3 dB rise in all three bands.

@@ -71,6 +71,8 @@
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
+[T-5984 · Only 49 of 225 three-minute pace windows have all four measurements on both Blake landers](../theories/failed/four-track-windows.md) · [#5984](https://github.com/DenisSergeevitch/whales2human/pull/5984) · [Plan](four-track-windows/plan.md) · [Code](four-track-windows/analysis.py) · [Output](four-track-windows/result.txt) · 49/225 windows (21.8%) across nine dates support simultaneous checks of pace, depth and both speeds. Within-track pace rotations also give 49 on average.
+
 [T-5735 · A tenth of the real change](next-minute-ruler/README.md) · [#5735](https://github.com/DenisSergeevitch/whales2human/pull/5735) · [Plan](next-minute-ruler/plan.md) · An audit of five next-minute tests with a second recorder. `python3 -I experiments/next-minute-ruler/check.py` needs the standard library alone and ends with `falls 1 stands 4 cannot tell 0`.
 
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
