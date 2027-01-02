@@ -288,6 +288,16 @@ Expect `scored_pairs 586`, `primary 5.883821`, `shift_p 0.4050` and `VERDICT inc
 
 [T-2826 · Off-axis timing in layered water](layered-offaxis/README.md) · @SeiOkami with Codex · [#4846](https://github.com/DenisSergeevitch/whales2human/pull/4846) · Run `python -I experiments/layered-offaxis/check.py`. At ±5 ms, the layered bound separates 2/8 offsets versus 3/8 at constant speed.
 
+## T-5598 Would the listener map show a whale that answers?
+
+[Result](../theories/current/own-minute.md) · [plan](own-minute/plan.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598). Python 3 with NumPy and SciPy. `$D` holds `S06/`, `clall.txt` and `retag.csv`, the 15 files of [inputs.sha256](listener-map/inputs.sha256).
+
+```sh
+python3 -I experiments/own-minute/score.py "$D" --plan   # invented tracks only, as plan-output-2.txt, 2 minutes
+python3 -I experiments/own-minute/score.py "$D"          # as output.txt, 7 minutes on two cores: 8 hold, 11 fall, 2 not tried, undecided
+python3 -I experiments/own-minute/recount.py "$D"        # second program, as recount.txt, 3 minutes: 8 hold, 10 fall, 2 not tried
+```
+
 ## Opening-gap predictability of remaining coda duration
 
 [Catalogue holdouts](gap-catalogue/README.md) compare three pooling rules on the corrected summaries. Run `python3 -I experiments/gap-catalogue/score.py`.
@@ -960,6 +970,26 @@ python3 -I experiments/search-after-chase/score.py ../Supplement_data.csv --rows
 
 [T-3775 · The sign of a dive response](../theories/current/dive-sign.md) · [Plan](dive-sign/plan.md) · [Results](dive-sign/result.txt). Run `python3 -I experiments/dive-sign/paths.py` and `python3 -I experiments/dive-sign/check.py` with no inputs. The forward tree and separate risk calculation agree on both horizons. Four mechanisms share all 23,700 recorded probabilities.
 
+## T-5543 Does another whale's call tell the type of the next call beyond the caller's own last call?
+
+[Page](../theories/failed/own-last-type.md), [plan](own-last-type/plan.md), [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). `$D` holds `sperm-whale-dialogues.csv` and `DominicaCodas.csv` of [S01](../SOURCES.md#s01-dominica-dialogues) and the table of [S19A](../SOURCES.md#s19a-retagged-deployment) as `retag.csv`. Needs numpy 2.5.3 and scikit-learn 1.9.1, `check.py` only numpy. Run from the root of the repository.
+
+```bash
+python3 -IB experiments/own-last-type/score.py coverage "$D"
+python3 -IB experiments/own-last-type/score.py worlds "$D"
+python3 -IB experiments/own-last-type/score.py score "$D"
+python3 -IB experiments/own-last-type/after.py worlds "$D"
+python3 -IB experiments/own-last-type/after.py score "$D"
+python3 -IB experiments/own-last-type/after.py cases "$D"
+python3 -IB experiments/own-last-type/review.py coverage "$D"
+python3 -IB experiments/own-last-type/review.py worlds "$D"
+python3 -IB experiments/own-last-type/review.py score "$D"
+python3 -IB experiments/own-last-type/review.py more "$D"
+python3 -IB experiments/own-last-type/review.py exact "$D"
+python3 -IB experiments/own-last-type/check.py "$D"
+```
+
+The result is in `review.py exact`: p .04927 by every way to deal the types, with each whale kept apart ([output](own-last-type/review-exact.txt), 10 seconds), undecided. `review.py score` has p .0511 by 9,999 shuffles ([output](own-last-type/review.txt), about 15 minutes, [counts](own-last-type/review-coverage.txt), [worlds](own-last-type/review-worlds.txt), [two more counts](own-last-type/review-more.txt)). Before it, expect 1,224 pairs and the planned reading `more` with p .0006 from a shuffle that mixes whales ([output](own-last-type/output.txt)), the [worlds before the score](own-last-type/worlds.txt) (about 20 minutes), the [checks chosen after it](own-last-type/after.txt) with [their worlds](own-last-type/after-worlds.txt), [26 single cases](own-last-type/cases.csv), and 1,223 pairs in the [second count](own-last-type/check.txt).
 ## T-5612 Four counts off Monterey on 2023 to 2026, and a calendar since 2015
 
 [Page](monterey-2026/README.md), [rules](monterey-2026/plan.md), [every date](monterey-2026/every-day.csv), [every train](monterey-2026/trains.csv.gz). In `experiments/monterey-2026`, with numpy, pandas, scipy and numba, without sound: `python3 replay.py days`, `pace`, `lengths` and `stay` give the lines of `days.txt`, `pace.txt`, `lengths.txt` and `stay.txt`. The last takes four minutes, the others seconds. `python3 months.py` draws the picture and gives `months.txt`, with matplotlib.
@@ -8106,6 +8136,8 @@ See the [T-1869 matched-dive buzz follow-up](../theories/current/orca-buzz-catch
 [T-2900 · A second quiet after sunset](dusk/README.md)
 
 [T-2802 · Before sunrise in the Gulf](twilight/README.md)
+
+[T-2802 · Paired Gulf mornings](gulf-dawn-pairs/README.md) · [#5678](https://github.com/DenisSergeevitch/whales2human/pull/5678). The correct dates beat adjacent swaps in 14 blocks and lost in six, with 25 ties.
 
 [T-2802 · Winter and April Gulf twilight detections](../theories/current/gulf-twilight-season.md) · [Plan](gulf-twilight-season/plan.md) · From the repo root run `python -I experiments/gulf-twilight-season/check.py` with Git and Python 3.11. Five pinned derived files, seven exact comparisons, insufficient measured-noise overlap.
 
@@ -58212,6 +58244,19 @@ The scorer checks all three SHA-256 values. Python 3.12, numpy 2.2.6, rdata 0.11
 
 Each takes under a minute. Expect 46 hunts, +0.33, p .1944 and `not supported`. The recount gives +0.3305.
 
+## Counting each minute of swimming once
+
+[T-2061 · Counting each swim once](../theories/failed/buzz-once.md) · [Plan and dated additions](buzz-once/plan.md) · [Scores and misses](buzz-once/output.txt) · [Independent count](buzz-once/recount.txt)
+
+Use the unchanged `clall.txt` from Related Files in the [S429C supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), revision f35af43. Keep it outside the checkout in `$D`. Both programs verify SHA-256. Run from the repository root with Python 3.11.16 and NumPy 2.4.6. No manual scoring.
+
+```sh
+python3 -I experiments/buzz-once/score.py "$D/clall.txt"
+python3 -I experiments/buzz-once/recount.py "$D/clall.txt"
+```
+
+The [scorer](buzz-once/score.py) reuses the [within-hunt study](buzz-hunt-control/README.md) and runs the [past-only forecasts](buzz-once/forecast.py). Expect 72 of 93 Dominica minutes, +2.65441 to +9.13639 m. Deleting hunt 9 allows +1.14355 m. The [recount](buzz-once/recount.py) reconstructs those bounds directly. The immediate forecast scores 265 minutes across seven recipients, with no overlap within a recipient. Five beat both comparisons.
+
 ## Comparing buzzes within hunts
 
 [Braking during an approach, T-2061](partner-buzz-approach-braking/README.md) · [Plan](partner-buzz-approach-braking/plan.md) · [Independent check](partner-buzz-approach-braking/check.py). Two Norwegian minute archives and a pinned chart key yield 386 forecasts on three reused dates. Only S148M contributes scored cases. Cue and baseline both give 22.018 m MAE.
@@ -75582,4 +75627,27 @@ python3 -I experiments/openwhale-coda-audit/recount.py
 ```
 
 Expect `NO_WRITE_CHECK PASS: 0 differences from summary.txt` and `RECOUNT PASS: verified 186/186 data lines (100.0%, 0 skipped, 0 mismatches)`, with verdicts `HYGIENE_VERDICT=MATERIAL_CONCENTRATION_AND_ARTIFACTS`, `T5076_VERDICT=FILTER_CONFOUNDED`, `W01_VERDICT=UNDERPOWERED`, and `OVERALL_VERDICT=FILTER_CONFOUNDED`.
+
+### T-4106 · Within-date coda click count vs. primary spectral peak frequency (mean_pk1) in S03 (NOT_SUPPORTED)
+
+[Result](../theories/failed/s03-pk1-vs-click-count.md) · [plan](s03-pk1-vs-click-count/plan.md) · [scorer](s03-pk1-vs-click-count/score.py) · [stdlib verifier](s03-pk1-vs-click-count/check.py). Reuses pinned `S03` (`s03_galapagos_2023.csv`, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`) outside the repository; no separate dataset license was apparent in the project metadata; local analysis only.
+
+```bash
+python3 -I experiments/s03-pk1-vs-click-count/score.py --self-test
+python3 -I experiments/s03-pk1-vs-click-count/score.py --data-dir "$D" --json-out "$D/t4106.json"
+python3 -I experiments/s03-pk1-vs-click-count/check.py --data-dir "$D" --score-json "$D/t4106.json"
+```
+
+Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `-0.0058`, `p = 0.9210`), and `CHECK_PASS max_diff=1.388e-17`.
+
+## Norwegian click trains read as their authors read them
+
+[Result](norway-trains/README.md) · [Plan with dated notes](norway-trains/plan.md) · [The changed words, sentences and effects](norway-trains/changes.csv) · [Every command](norway-trains/commands.csv) · [Days, whales and trains behind each word](norway-trains/denominators.csv). In [S299R](../SOURCES.md#s299r-regular-search-trains) `Focal` does not say whose clicks a train holds, and one regular train in five is a fragment that the authors leave out. [copies.py](norway-trains/copies.py) writes six copies of the table that read these marks as the authors do, [replay.py](norway-trains/replay.py) runs a published command on the table and on the copies, [denominators.py](norway-trains/denominators.py) counts what stands behind a word, and [fragments.py](norway-trains/fragments.py) compares the fragments with the other trains. `Supplement_data.csv` is the file pinned in the source entry, and `OUT` a new folder. Python 3.9 or later. Only the programs that `replay.py` and `denominators.py` start need packages.
+
+```sh
+python3 -I experiments/norway-trains/copies.py Supplement_data.csv OUT
+python3 -I experiments/norway-trains/fragments.py Supplement_data.csv
+```
+
+Expect for the copies 1,600, 1,478, 1,478, 3,018, 37 and 5,042 changed rows with the [six checksums of the plan](norway-trains/plan.md#copies), and then `7,466 regular trains, 1,478 doubtful, 434 of them a single click`. How to run one command again stands [on the page](norway-trains/README.md#use-it).
 

@@ -2,6 +2,8 @@
 
 **Prediction unsupported.** At the onset of a recorded regular search train (RC), adding whether the immediately preceding event was a feeding BUZZ worsened the effort forecast on 304 matched pairs from 12 reused S299R dates. Mean held-day MSE rose from 0.255209 to 0.256798 on log RMS overall dynamic body acceleration (ODBA). Mean relative improvement across dates was −0.477% (95% day bootstrap interval −1.113% to +0.113%, 5 of 12 dates improved).
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) the forecast gains 1.35% on 260 pairs in place of losing 0.48% on 304, and the frozen rule gives `INCONCLUSIVE`. In 8 of 20 copies that lack as many trains drawn by lot it does so too, and in 11 of 20 more that keep the doubtful ones. The raw difference D below changes more: +0.041 (−0.053 to +0.131) in place of +0.291 (+0.078 to +0.515). In the first 20 copies it stays between +0.061 and +0.378, in the others between +0.131 and +0.394 ([T-5512](../../experiments/norway-trains/README.md)).
+
 @SeiOkami with OpenAI Codex · [#3121](https://github.com/DenisSergeevitch/whales2human/pull/3121) · [Frozen plan](https://github.com/SeiOkami/whales2human/blob/05eee0377dec347337f2510e77a22d20b6def480/experiments/recheck-s299r-flanking-effort/plan.md)
 
 ## What changed from T-2926

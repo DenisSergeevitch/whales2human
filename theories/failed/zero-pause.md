@@ -7,6 +7,8 @@ within two seconds when A's peak rate rose made the forecasts worse
 on both paired dates. **81 of 177 outcomes remain unresolved.** Either
 sign of the effect remains possible across all eligible trials.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* This test counts a return as unresolved if the next train is a doubtful one (at most 5 clicks, or more than 5 a second; the table's authors leave these out). If such trains are left out *before* the next one is looked for, 26 of 177 remain unresolved. The raised forecast is then better on 1 July (by 0.0037 on 48 trials) and worse on 5 July (by 0.0169 on 103), and on 5 July no choice of the unresolved outcomes makes it better. In 20 copies that lack as many trains drawn by lot 1 July is better five times, and in 20 more that keep the doubtful ones never. The rotated forecast beats it on both dates, so it stays retired ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## A zero can precede a late train
 
 Isojunno and Miller's [S101B](../../SOURCES.md#s101b-buzz-tables)
