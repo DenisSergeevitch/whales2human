@@ -1,0 +1,122 @@
+Toy order, exact boundary and common-choice checks passed
+Original 461 4516, 5862, common 441 441 439
+Only 4516 [(1458, 1473), (3513, 3608)] only 5862 [(2266, 2561), (2267, 2562)]
+Date columns: blocks, links, incompatible blocks, omissions, leave-date-out omissions
+roster v sigma_us anchors_only 4516 9/2 500 False
+Individual unmatched 153 options per link distribution [(1, 421), (2, 17), (3, 2), (4, 1)]
+078 8 26 2 2 without 27
+090 20 243 7 17 without 12
+091 7 69 3 7 without 22
+119 8 93 2 3 without 26
+133 2 10 0 0 without 29
+Total blocks, links, conflicts, omissions 45 441 14 29
+roster v sigma_us anchors_only 5862 9/2 500 False
+Individual unmatched 154 options per link distribution [(1, 421), (2, 17), (3, 2), (4, 1)]
+078 8 25 2 2 without 28
+090 20 245 7 18 without 12
+091 7 69 3 7 without 23
+119 8 92 2 3 without 27
+133 2 10 0 0 without 30
+Total blocks, links, conflicts, omissions 45 441 14 30
+roster v sigma_us anchors_only common 9/2 500 False
+Individual unmatched 153 options per link distribution [(1, 419), (2, 17), (3, 2), (4, 1)]
+078 8 25 2 2 without 27
+090 20 243 7 17 without 12
+091 7 69 3 7 without 22
+119 8 92 2 3 without 26
+133 2 10 0 0 without 29
+Total blocks, links, conflicts, omissions 45 439 14 29
+roster v sigma_us anchors_only primary 9/2 500 False
+Individual unmatched 82 options per link distribution [(1, 357), (2, 9), (3, 2), (4, 1)]
+One optimum, keep all others in block (2031, 2316) omit (2039, 2324)
+Incompatible across all alternatives (2039, 2324) (2040, 2325)
+Example conflict, ranks then signed dx dy and lag bound (ms) 4 4 3 3 -111.654200 -107.785900 3.316629
+One optimum, keep all others in block (2163, 2451) omit (2178, 2465) (2180, 2467) (2190, 2477) (2192, 2479)
+Incompatible across all alternatives (2178, 2465) (2179, 2466)
+Example conflict, ranks then signed dx dy and lag bound (ms) 3 3 3 3 -38.986900 -42.183500 2.487018
+One optimum, keep all others in block (2237, 2524) omit (2245, 2532) (2248, 2535)
+Incompatible across all alternatives (2245, 2532) (2246, 2533)
+Example conflict, ranks then signed dx dy and lag bound (ms) 4 4 3 3 -44.536800 -47.824900 2.554165
+One optimum, keep all others in block (2264, 2559) omit (2268, 2563) (2270, 2565)
+Incompatible across all alternatives (2268, 2563) (2269, 2564)
+Example conflict, ranks then signed dx dy and lag bound (ms) 3 3 2 2 -21.473900 -24.658600 2.276793
+One optimum, keep all others in block (2679, 2749) omit (2679, 2749) (2684, 2754) (2686, 2756) (2690, 2760)
+Incompatible across all alternatives (2679, 2749) (2680, 2750)
+Example conflict, ranks then signed dx dy and lag bound (ms) 2 2 1 1 33.758300 30.073700 2.382989
+One optimum, keep all others in block (3507, 3602) omit (3515, 3610)
+Incompatible across all alternatives (3515, 3610) (3516, 3611)
+Example conflict, ranks then signed dx dy and lag bound (ms) 5 5 4 4 -31.591600 -35.233800 2.400949
+One optimum, keep all others in block (3537, 3631) omit (3540, 3634) (3544, 3638)
+Incompatible across all alternatives (3540, 3634) (3541, 3635)
+Example conflict, ranks then signed dx dy and lag bound (ms) 4 4 3 3 28.166700 24.851400 2.318106
+078 5 15 0 0 without 16
+090 20 193 4 9 without 7
+091 7 61 1 4 without 12
+119 8 90 2 3 without 13
+133 2 10 0 0 without 16
+Total blocks, links, conflicts, omissions 42 369 7 16
+roster v sigma_us anchors_only primary 9/2 2500 False
+Individual unmatched 20 options per link distribution [(1, 368), (2, 1)]
+One optimum, keep all others in block (2031, 2316) omit (2031, 2316)
+Incompatible across all alternatives (2031, 2316) (2032, 2317)
+Example conflict, ranks then signed dx dy and lag bound (ms) 3 3 2 2 -105.426900 -92.661400 11.188519
+One optimum, keep all others in block (2163, 2451) omit (2190, 2477)
+Incompatible across all alternatives (2190, 2477) (2191, 2478)
+Example conflict, ranks then signed dx dy and lag bound (ms) 2 2 1 1 221.744500 234.726400 12.738801
+078 5 15 0 0 without 2
+090 20 193 2 2 without 0
+091 7 61 0 0 without 2
+119 8 90 0 0 without 2
+133 2 10 0 0 without 2
+Total blocks, links, conflicts, omissions 42 369 2 2
+Strict away from clock-skip dates 12 contrast passes False
+roster v sigma_us anchors_only primary 9/2 1000 False
+Individual unmatched 54 options per link distribution [(1, 361), (2, 7), (3, 1)]
+078 5 15 0 0 without 5
+090 20 193 1 2 without 3
+091 7 61 1 1 without 4
+119 8 90 2 2 without 3
+133 2 10 0 0 without 5
+Total blocks, links, conflicts, omissions 42 369 4 5
+roster v sigma_us anchors_only primary 9 500 False
+Individual unmatched 46 options per link distribution [(1, 363), (2, 6)]
+078 5 15 0 0 without 16
+090 20 193 4 10 without 6
+091 7 61 1 2 without 14
+119 8 90 2 4 without 12
+133 2 10 0 0 without 16
+Total blocks, links, conflicts, omissions 42 369 7 16
+roster v sigma_us anchors_only primary 9/2 500 True
+Individual unmatched 82 options per link distribution [(1, 357), (2, 9), (3, 2), (4, 1)]
+078 5 15 0 0 without 2
+090 20 193 1 1 without 1
+091 7 61 1 1 without 1
+119 8 90 0 0 without 2
+133 2 10 0 0 without 2
+Total blocks, links, conflicts, omissions 42 369 2 2
+Post hoc: across links ignore order but keep the absolute lag inequality
+roster v sigma_us anchors_only relaxed 9/2 500 False
+Individual unmatched 82 options per link distribution [(1, 357), (2, 9), (3, 2), (4, 1)]
+078 5 15 0 0 without 16
+090 20 193 4 9 without 7
+091 7 61 1 4 without 12
+119 8 90 2 3 without 13
+133 2 10 0 0 without 16
+Total blocks, links, conflicts, omissions 42 369 7 16
+roster v sigma_us anchors_only relaxed 9/2 2500 False
+Individual unmatched 20 options per link distribution [(1, 368), (2, 1)]
+078 5 15 0 0 without 2
+090 20 193 2 2 without 0
+091 7 61 0 0 without 2
+119 8 90 0 0 without 2
+133 2 10 0 0 without 2
+Total blocks, links, conflicts, omissions 42 369 2 2
+Post hoc: freeze the 500 us within-link alignments, loosen between links
+roster v sigma_us anchors_only original-options 9/2 2500 False
+Individual unmatched 82 options per link distribution [(1, 357), (2, 9), (3, 2), (4, 1)]
+078 5 15 0 0 without 1
+090 20 193 1 1 without 0
+091 7 61 0 0 without 1
+119 8 90 0 0 without 1
+133 2 10 0 0 without 1
+Total blocks, links, conflicts, omissions 42 369 1 1

@@ -149,6 +149,8 @@
 
 [T02 · Pulse continuation or restart](pulse-or-echo/README.md) · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · Can two tags distinguish pulse continuation from a delayed packet? Packet pairing recovered 48/48 clean delayed copies versus 8/48. All 48 masked trains also looked like restarts. Five field links remain unresolved.
 
+[T-5892 · One delay curve across calls](../theories/failed/one-delay.md) · [#5892](https://github.com/DenisSergeevitch/whales2human/pull/5892) · [Plan](one-delay/plan.md) · [Program](one-delay/analysis.py) · [Output](one-delay/result.txt). At 0.5 ms at least 16 of 369 links must give up their optimum or be omitted. At 2.5 ms two still fail on 31 March 2015, against a forecast of none.
+
 [T-5072 · Call order within submergences](still-dive-order/README.md) · [#5532](https://github.com/DenisSergeevitch/whales2human/pull/5532) · [Plan](still-dive-order/plan.md) · [Recount](still-dive-order/check.txt) · One date supplied both orders in disjoint pairs. No two disjoint pairs of opposite order fit one submergence.
 
 [T-2639 · Cross call clocks](cross-clock/README.md) · [#5442](https://github.com/DenisSergeevitch/whales2human/pull/5442) · Piece clocks recovered 23 starts versus one with continuous time.
