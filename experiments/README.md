@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5964 · No weighting of four tag groups makes click pace help at both first-buzz lead times](../theories/failed/buzz-site-mixture.md) · [#5964](https://github.com/DenisSergeevitch/whales2human/pull/5964) · [Plan](buzz-site-mixture/plan.md) · [Code](buzz-site-mixture/analysis.py) · [Output](buzz-site-mixture/result.txt) · The best common mix still loses at least 0.000468 nats per point at one lead, versus losses of 0.00235 and 0.00269 at observed weights.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
