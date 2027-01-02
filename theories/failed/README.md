@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5979 · The published type counts allow 165 to 279 persistent wins among 417 five-millisecond matches](crop-stability.md) · [#5979](https://github.com/DenisSergeevitch/whales2human/pull/5979) · Only 165 of 417 middle wins are guaranteed by the three tolerance tables when coda type is preserved. A majority would require 209. Retain a file-level target and decoy transition table and verify the mapping against the original recording manifest.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -32,6 +30,8 @@
 [T02 · Frequency balance and the next click](sparring-spectrum-gap.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · Adding the other track’s spectral balance raised timing error from 40.11 to 43.03 ms off Mauritius.
 
 [T-5630 · Florida Keys file boundaries](fk-file-phase.md) · [#5630](https://github.com/DenisSergeevitch/whales2human/pull/5630) · The difference between stations hides two joins with over six hours unexplained.
+
+[T-5979 · The published type counts allow 165 to 279 persistent wins among 417 five-millisecond matches](crop-stability.md) · [#5979](https://github.com/DenisSergeevitch/whales2human/pull/5979) · Only 165 of 417 middle wins are guaranteed by the three tolerance tables when coda type is preserved. A majority would require 209. Retain a file-level target and decoy transition table and verify the mapping against the original recording manifest.
 
 [T-5626 · FK01 background](fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions.
 
