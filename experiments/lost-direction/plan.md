@@ -1,0 +1,17 @@
+# Can unresolved and missing calls erase the rise in same-direction pairs after long pauses?
+
+Performed by: @weals-theater with OpenAI Codex · Exploratory follow-up to [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778), [#3086](https://github.com/DenisSergeevitch/whales2human/pull/3086), [#1539](https://github.com/DenisSergeevitch/whales2human/pull/1539).
+
+Use [#5778’s likely screen](../voice-weights/plan.md) and the same 2017 Hawaiian encounters. Drop flags with the token double and require likely at least .5 (blank zero). Within exact encounter string stable sort by floating start before checking voices. For adjacent rows take next start minus current end in seconds, [.6,2.5) short, [2.5,10) long. Voice availability requires both (encounter,literal start) keys. For available pairs use absolute float delay_ms difference ≤.3 for close, ≥1 for far. Otherwise abstain. Verify close counts of 25/62 and 182/224. Keep dates linked by field_encounter in one connected group. Repeat after each group omission. Endfire, turning and uncertain or missing views cannot establish identity. S08 front phones can fail and files can be short. No duration, unobserved absence or physical separation is inferred.
+
+#5778 compared direction and voice on resolved calls. Instead complete the direction table by counting both unavailable voices and ambiguous delays. Allow any of these pair labels to be close or far separately, even when they share calls. Bound the long-minus-short difference of close fractions by assigning them adversarially in opposite directions. Repeat for missing alone (remove ambiguous) and ambiguous alone (remove missing). Check bounds by enumerating counts of close assignments. Predict strictly positive lower bound for the full table, including all group omissions with both arms. A nonpositive value defeats the guarantee. Report the smallest number of favorable unresolved labels that would be required in the long arm to keep the lead even with all short unresolved set close. This is a bound on binary completion, not a claim that all assignments can be embedded in consistent trajectories.
+
+## Scope and replay
+
+[S08](../../SOURCES.md#s08-hawaiian-array) (HICEAS 2017, NOAA PIFSC) via @yesetsissenov #1539 and @Tenischev #3086, coverage bounds from catalogue and available voice keys. Only the S08 tables are used.  Only the published summaries below enter. Prior results and example values were visible before this plan. These are spent observations in one development set, including any overlapping views and uncertain dates. No reserve, new biological replication, caller assignment, listener test or inference from silence. The question concerns the measurement or comparison alone. See the [project guide](../../theories/current/README.md#start-with-a-question) and the source ledger for prior uses and terms. No recordings are copied.
+
+From the repository root run `python3 -I experiments/lost-direction/analysis.py`. Check SHA-256 against the [input revision](https://github.com/DenisSergeevitch/whales2human/commit/d601248fda22a5688f2113385397e3ff55a92059) before computing.
+
+- [hawaii-codas.csv](../hawaii-codas.csv) — `04df1e8bec4fb3bce690b22d05907c230fab2968a7a2e4c9f48d2c12a0f99ba0`
+- [hawaii-codas-encounters.csv](../hawaii-codas-encounters.csv) — `5967a39e721ffb9d7ab20a0d706ecfa26fd75d4eb28d6e7bb45540c433f7ea66`
+- [who-calls-next/known-voices.csv](../who-calls-next/known-voices.csv) — `c813b0819ce8e0b4a70fe7096f97b0cede0182a3317c925a1ffe9594ed0c10d8`
