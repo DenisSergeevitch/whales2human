@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5984 · Only 49 of 225 three-minute pace windows have all four measurements on both Blake landers](four-track-windows.md) · [#5984](https://github.com/DenisSergeevitch/whales2human/pull/5984) · 49/225 windows (21.8%) across nine dates support simultaneous checks of pace, depth and both speeds. Within-track pace rotations also give 49 on average. Require consecutive paired coverage across modalities when planning a joint calibration on new tracked encounters.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -68,6 +66,8 @@
 [T01 · A fast opening ends the exchange](turn-exit.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · Two gains and three losses. Both tags recorded two later series on one descent.
 
 [T-5316 · Two stations](hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
+
+[T-5984 · Only 49 of 225 three-minute pace windows have all four measurements on both Blake landers](four-track-windows.md) · [#5984](https://github.com/DenisSergeevitch/whales2human/pull/5984) · 49/225 windows (21.8%) across nine dates support simultaneous checks of pace, depth and both speeds. Within-track pace rotations also give 49 on average. Require consecutive paired coverage across modalities when planning a joint calibration on new tracked encounters.
 
 [T-5541 · Stereo delay and interleaved tracks](interleaved-tracks.md) · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · @eugeneasib with OpenAI Codex. Stereo lost to the mono combination on supplied times. Extra detected peaks blocked full recovery on both stereo dates.
 

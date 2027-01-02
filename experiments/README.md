@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5984 · Only 49 of 225 three-minute pace windows have all four measurements on both Blake landers](../theories/failed/four-track-windows.md) · [#5984](https://github.com/DenisSergeevitch/whales2human/pull/5984) · [Plan](four-track-windows/plan.md) · [Code](four-track-windows/analysis.py) · [Output](four-track-windows/result.txt) · 49/225 windows (21.8%) across nine dates support simultaneous checks of pace, depth and both speeds. Within-track pace rotations also give 49 on average.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -66,6 +64,8 @@
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
+
+[T-5984 · Only 49 of 225 three-minute pace windows have all four measurements on both Blake landers](../theories/failed/four-track-windows.md) · [#5984](https://github.com/DenisSergeevitch/whales2human/pull/5984) · [Plan](four-track-windows/plan.md) · [Code](four-track-windows/analysis.py) · [Output](four-track-windows/result.txt) · 49/225 windows (21.8%) across nine dates support simultaneous checks of pace, depth and both speeds. Within-track pace rotations also give 49 on average.
 
 [T-5735 · A tenth of the real change](next-minute-ruler/README.md) · [#5735](https://github.com/DenisSergeevitch/whales2human/pull/5735) · [Plan](next-minute-ruler/plan.md) · An audit of five next-minute tests with a second recorder. `python3 -I experiments/next-minute-ruler/check.py` needs the standard library alone and ends with `falls 1 stands 4 cannot tell 0`.
 
