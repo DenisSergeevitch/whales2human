@@ -101,6 +101,8 @@
 
 [T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).
 
+[T-5866 · Which early waveform belongs to this click?](../theories/failed/early-copy.md) · [#5866](https://github.com/DenisSergeevitch/whales2human/pull/5866) · [Plan](early-copy/plan.md) · [Program](early-copy/analysis.py) · [Output](early-copy/result.txt). 5/15 hits against 2/15 shifted, 15/15 planted and 5/15 with a shared planted shape. The target was nine.
+
 [T02 · Relative tightening](relative-close/README.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · [Plan](relative-close/plan.md) · [Retired forecast](../theories/failed/relative-close.md). On 804 held-block forecasts, a 10% adjustment for the change in the fourth-to-third gap ratio raised mean squared displacement error from 0.1909 to 0.3758 m².
 
 [T-5627 · OC02 spectral step](../theories/failed/oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.

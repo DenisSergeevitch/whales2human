@@ -94,6 +94,8 @@
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · No discovery changed. T-5541, [Two interleaved click trains](theories/failed/interleaved-tracks.md). Delay failed to improve both splits and separated all nine simulated echoes. Hearing stays at 3/4.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5866](https://github.com/DenisSergeevitch/whales2human/pull/5866) · No discovery changed. [T-5866](theories/failed/early-copy.md) · 5/15 hits against 2/15 shifted, 15/15 planted and 5/15 with a shared planted shape. The target was nine. The shape test failed. Early energy in #5763 stands. The same single encounter cannot establish a path or source.
+
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5485](https://github.com/DenisSergeevitch/whales2human/pull/5485) · No discovery changed. The [optional target log summary](tools/audio-overlap.md#what-if-the-log-is-missing) separates missing records from recorded misses. Overlapping planned intervals do not establish actual use or independent encounters. [Synthetic checks](tools/test_target_search.py). <!-- w2h50-M02 -->
 
 2026-12-31 · @AlexandrYZ with OpenAI Codex · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · No discovery changed. [T-5356 · Whole train loss](theories/current/train-loss.md) failed a loud-pulse control in Hawaii and fell short of two points at Stellwagen. This measures detector errors on added pulses. No translation check passed.
