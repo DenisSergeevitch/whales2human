@@ -1,0 +1,22 @@
+# Does opening gap order help forecast a sixth mark in the other sea at click three?
+
+T-5076 · [#5076](https://github.com/DenisSergeevitch/whales2human/pull/5076) · [Related work](../../theories/current/endings.md) · @weals-theater with OpenAI Codex · 2027-01-02
+
+## Design
+
+[Click two](https://github.com/DenisSergeevitch/whales2human/pull/5935) targets time left on the same two seas. [The next gap](https://github.com/DenisSergeevitch/whales2human/pull/5875) tests interval error. Here the target is whether the catalogue will reach six marks, conditioning only on a third click already present. Opening speed and how unequal the two gaps are might account for all portable information even if speeding up matters within one recorder.
+
+Use all dated clear calls. Train in the Gulf and score in the Pacific Islands, then reverse. The two panels are geographically separate even on shared calendar dates. At click three take gaps a,b in 0.1 ms units. Bin their sum by floor((a+b)/500), i.e. 50 ms, and their unsigned difference by floor(10 abs(a−b)/(a+b)). For each such cell predict p=(s+1)/(n+2), s the training calls with ≥6 marks out of n. Test q=(t+10p)/(m+10), t successes among m in the same cell with the same sign of b−a (zero separate). Thus q=p for an empty directional cell. With mixed outcomes and opposite opening orders, q can move either way. These ten prior observations limit rare-bin influence. No grade, final count or duration enters either prediction. Clear status is known afterwards, so this measures catalogue transport, not live detection. Compare pooled squared binary error (Brier), predict lower for q in both directions and after every test block omission with the other sea held fixed. Count per-call wins, losses and ties.
+
+These are exploratory checks of already studied catalogue marks. I have read the prior results, inspected columns and example rows and seen the published totals. No recordings are reserved. I use [the two T-5722 lists](../coda-catalogue/README.md) of @Tenischev from [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings) (BOEM, Cornell, WHOI, NCEI terms) and [SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality) (NOAA PIFSC, CC0). Gulf 2018–20 and Pacific Islands 2011–24 share sound with earlier finder work. I inherit the catalogue's copy and continuation screens. Unassigned callers, path ambiguity and missed clicks remain. No recipient, behavioral prediction, silence or progress check is at issue.
+
+Use only clear entries with UTC, excluding S9 from 2020-04-02 onward and recorders kauai_a_01 and phr_a_05 (see [faults](../../tools/known-faults.csv)). Use the printed nClicks−1 successive gaps, in 0.1 ms units, require all positive and fail on malformed data. Work separately by sea. Use all eligible calendar dates, joining chains of consecutive UTC dates within sea across instruments for omission checks, with the first date as label. Such blocks can still share whales. No time shift. No fitting unless explicitly specified. Report support, paired comparison and the range after dropping each contributing block, not an interval for a population. A direction counts as stable only if it holds overall and on every single block omission with at least three contributing blocks per sea, otherwise fail the stated rule. Every input is pinned below by SHA-256.
+
+- `experiments/coda-catalogue/codas-gulf.csv` · `d2f5cd43c3e43d2eba0574e1cc7d5ae45539f787be32954cad687e2ee63a686d`
+- `experiments/coda-catalogue/codas-pacific.csv` · `f864edb935565e52db42521b99765321286f25642205945617fa9213c941c944`
+
+## Provenance and scope
+
+Reuses @Tenischev’s T-5722 Gulf and Pacific tables in `experiments/coda-catalogue/codas-*.csv` (BOEM, Cornell, WHOI and NOAA PIFSC) to predict a sixth mark from ordered versus unordered openings across seas. See [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings), [SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality) for original credit and terms. The source revision is [`83d5a51041`](https://github.com/DenisSergeevitch/whales2human/commit/83d5a51041ea7833dcaa172b656c794e1a9f8be0). This is an exploratory audit of derived results. All overlapping views stay in development. No new encounters are reserved and no absence of listener response will be inferred.
+
+Run from the repository root with `python3 -I experiments/order-at-three/run.py`.
