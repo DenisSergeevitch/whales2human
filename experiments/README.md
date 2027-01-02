@@ -61257,6 +61257,20 @@ python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-worl
 
 The two last commands print nothing. No manual step.
 
+## Stranger references over eight lock draws at 7 encounters
+
+[T-5827](tag-draws-seven/README.md) · [Plan](tag-draws-seven/plan.md), public in `a0ffa8a41b` before any program · [Output](tag-draws-seven/seven.txt) · [Checks](tag-draws-seven/checks.txt) · [Tables](tag-draws-seven/tables.md) · [Second count](tag-draws-seven/recount.txt) · Programs [seven.py](tag-draws-seven/seven.py), [table.py](tag-draws-seven/table.py), [recount.py](tag-draws-seven/recount.py) and tests [of the program](tag-draws-seven/test_seven.py) and [of the tables](tag-draws-seven/test_table.py) · @lari4 · [#5827](https://github.com/DenisSergeevitch/whales2human/pull/5827). Sits on T-5805 ([#5805](https://github.com/DenisSergeevitch/whales2human/pull/5805)). `seven.py` and `test_seven.py` need numpy and scipy, `recount.py` needs numpy; `table.py` and its tests need neither.
+
+~~~sh
+python3 -I experiments/tag-draws-seven/test_seven.py                                                # made-up records, no extract
+python3 -I experiments/tag-draws-seven/seven.py --jobs 9                                            # the checks, then the 32 cells; about 19 minutes
+python3 -I experiments/tag-draws-seven/test_table.py
+python3 -I experiments/tag-draws-seven/table.py --check                                             # tables.md is the print of the outputs
+python3 -I -B experiments/tag-draws-seven/recount.py experiments/tag-draws-seven/seven.txt | diff experiments/tag-draws-seven/recount.txt -
+~~~
+
+The last command prints nothing. No manual step.
+
 ## Stranger references over eight lock draws
 
 [T-5805](tag-ref-locks/README.md) · [Plan](tag-ref-locks/plan.md), public in `6424b2dd15` before any program · [Output](tag-ref-locks/reflocks.txt) · [Checks](tag-ref-locks/checks.txt) · [Tables](tag-ref-locks/tables.md) · [Second count](tag-ref-locks/recount.txt) · Programs [reflocks.py](tag-ref-locks/reflocks.py), [table.py](tag-ref-locks/table.py), [recount.py](tag-ref-locks/recount.py) and tests [of the program](tag-ref-locks/test_reflocks.py) and [of the tables](tag-ref-locks/test_table.py) · @lari4 · [#5805](https://github.com/DenisSergeevitch/whales2human/pull/5805). Sits on T-5734 ([#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734)) and T-5737 ([#5737](https://github.com/DenisSergeevitch/whales2human/pull/5737)). `reflocks.py` and `test_reflocks.py` need numpy and scipy, `recount.py` needs numpy; `table.py` and its tests need neither, and `table.py` loads the shared rules of `tag-lock-draws/table.py`.
