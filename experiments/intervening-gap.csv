@@ -1,0 +1,78 @@
+comparison,date,n,left,right
+G5a main context-first ms,2014-04-16,1,0.75443437933383,0.0
+G5a main context-first ms,2014-04-29,2,-0.6549441475645352,0.0
+G5a main context-first ms,2015-03-02,16,3.231064477371315,0.0
+G5a main context-first ms,2015-03-19,6,-1.0514372860861414,0.0
+G5a main context-first ms,2015-03-26,6,-4.290217570150671,0.0
+G5a main context-first ms,2015-03-31,7,-0.04995602720947342,0.0
+G5a main context-first ms,2015-04-01,18,0.42177618570382847,0.0
+G5a main context-first ms,2015-04-07,4,-0.06148248036486237,0.0
+G5a main context-first ms,2015-04-10,2,-4.504913787198561,0.0
+G5a main context-first ms,2016-04-24,3,0.6053548019625149,0.0
+G5a main internal-first ms,2014-04-16,1,0.7680260541044817,0.0
+G5a main internal-first ms,2014-04-29,2,-2.883777573071484,0.0
+G5a main internal-first ms,2015-03-02,16,0.3485320551181177,0.0
+G5a main internal-first ms,2015-03-19,6,-0.569949559547363,0.0
+G5a main internal-first ms,2015-03-26,6,-4.963023307939622,0.0
+G5a main internal-first ms,2015-03-31,7,-0.12753725992794177,0.0
+G5a main internal-first ms,2015-04-01,18,0.09050775275865261,0.0
+G5a main internal-first ms,2015-04-07,4,-0.29490469148062814,0.0
+G5a main internal-first ms,2015-04-10,2,-3.360116182599178,0.0
+G5a main internal-first ms,2016-04-24,3,0.8753977626352499,0.0
+G5a main copy-first ms,2014-04-16,1,-1.1129826320688352,0.0
+G5a main copy-first ms,2014-04-29,2,0.41522336464306875,0.0
+G5a main copy-first ms,2015-03-02,16,-0.846317865307423,0.0
+G5a main copy-first ms,2015-03-19,6,2.523910781415689,0.0
+G5a main copy-first ms,2015-03-26,6,-12.065324630234782,0.0
+G5a main copy-first ms,2015-03-31,7,-4.685838013861836,0.0
+G5a main copy-first ms,2015-04-01,18,-4.393530154182063,0.0
+G5a main copy-first ms,2015-04-07,4,-2.155246898008693,0.0
+G5a main copy-first ms,2015-04-10,2,-9.494520050243068,0.0
+G5a main copy-first ms,2016-04-24,3,-13.269182979525008,0.0
+G5a reverse context-first ms,2014-04-16,1,-3.843299684791319,0.0
+G5a reverse context-first ms,2014-04-29,2,0.6198180338806196,0.0
+G5a reverse context-first ms,2015-03-02,16,2.2067713204193664,0.0
+G5a reverse context-first ms,2015-03-19,6,-2.423556911505557,0.0
+G5a reverse context-first ms,2015-03-26,6,-2.8089522151333504,0.0
+G5a reverse context-first ms,2015-03-31,7,-0.08227822922734772,0.0
+G5a reverse context-first ms,2015-04-01,18,-0.13246477374683252,0.0
+G5a reverse context-first ms,2015-04-07,4,0.0037933834852594828,0.0
+G5a reverse context-first ms,2015-04-10,2,2.0822350276038293,0.0
+G5a reverse context-first ms,2016-04-24,3,-0.8373553151840175,0.0
+G5a five context-first ms,2014-04-29,2,-4.490183900526844,0.0
+G5a five context-first ms,2015-03-02,13,-0.5938525649422803,0.0
+G5a five context-first ms,2015-03-19,4,0.4560161894591417,0.0
+G5a five context-first ms,2015-03-26,6,2.2642188511086445,0.0
+G5a five context-first ms,2015-03-31,6,1.5262166433634239,0.0
+G5a five context-first ms,2015-04-01,18,-0.6802014946228377,0.0
+G5a five context-first ms,2015-04-07,3,0.35749022152695886,0.0
+G5a five context-first ms,2015-04-10,2,0.783547491964427,0.0
+G5a unseen context-first ms,2014-04-16,1,0.75443437933383,0.0
+G5a unseen context-first ms,2014-04-29,2,-0.6549441475645352,0.0
+G5a unseen context-first ms,2015-03-02,16,3.231064477371315,0.0
+G5a unseen context-first ms,2015-03-19,6,-4.230156405472243,0.0
+G5a unseen context-first ms,2015-03-26,6,-6.026511671311717,0.0
+G5a unseen context-first ms,2015-03-31,7,-0.9184440058234661,0.0
+G5a unseen context-first ms,2015-04-01,18,0.013200435049053598,0.0
+G5a unseen context-first ms,2015-04-07,4,-0.1753851272143443,0.0
+G5a unseen context-first ms,2015-04-10,2,-4.504913787198561,0.0
+G5a unseen context-first ms,2016-04-24,3,0.6053548019625149,0.0
+G5a no_abbrev context-first ms,2014-04-16,1,0.49637990431165235,0.0
+G5a no_abbrev context-first ms,2014-04-29,2,-0.9180641823719071,0.0
+G5a no_abbrev context-first ms,2015-03-19,6,-2.5882072522999144,0.0
+G5a no_abbrev context-first ms,2015-03-26,6,-1.4623137694158856,0.0
+G5a no_abbrev context-first ms,2015-03-31,7,0.22684507665756012,0.0
+G5a no_abbrev context-first ms,2015-04-01,18,0.37833964447198476,0.0
+G5a no_abbrev context-first ms,2015-04-07,4,0.014188187834314192,0.0
+G5a no_abbrev context-first ms,2015-04-10,2,-5.122248404492652,0.0
+G5a no_abbrev context-first ms,2016-04-24,3,1.1016775102057086,0.0
+G5a omitted date context-first ms,2014-04-16,64,-0.45298257888931126,0.0
+G5a omitted date context-first ms,2014-04-29,63,-1.0231561453220366,0.0
+G5a omitted date context-first ms,2015-03-02,49,-0.8748225872332377,0.0
+G5a omitted date context-first ms,2015-03-19,59,-0.8257691909746004,0.0
+G5a omitted date context-first ms,2015-03-26,59,-0.34922201134688147,0.0
+G5a omitted date context-first ms,2015-03-31,58,-0.9557107973782737,0.0
+G5a omitted date context-first ms,2015-04-01,47,-0.908752848170781,0.0
+G5a omitted date context-first ms,2015-04-07,61,-0.6964110088623237,0.0
+G5a omitted date context-first ms,2015-04-10,63,-0.3511765876200094,0.0
+G5a omitted date context-first ms,2016-04-24,62,-0.672268831158294,0.0
