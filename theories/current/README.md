@@ -257,6 +257,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4087 · Permutation-referenced lag-1 autocorrelation of deepest listed click depth per segment in S429C](s429c-segment-max-depth-lag1-perm.md) · @kviz781 · [#4087](https://github.com/DenisSergeevitch/whales2human/pull/4087). `SUPPORTED` (`P1 = +0.3650`, `p = 0.0005`, `38/48` pos tags, `G1`–`G4` all `p < 0.01` incl. rapid-click removal and day clustering, reused `S429C`). Next: Test lag-1 maximum dive depth persistence on multi-day pressure-sensor tags while controlling for local seafloor bathymetry.
 
+[T-5923 · How much viewing angles can explain](lander-speed-angle.md) · [#5923](https://github.com/DenisSergeevitch/whales2human/pull/5923) · 136 of 356 failed, on 89 matched track pairs and all ten dates. With unequal printed ranges, 104 of 294. At 5 m/s and factors .5 to 2, only 32 of 356.
+
 [T-4574 · Can a quiet control manufacture an apparent reply?](reply-background.md) · @eugeneasib · [#4574](https://github.com/DenisSergeevitch/whales2human/pull/4574) · Synthetic test. Measure background classification errors before interpreting a paired excess.
 
 [T-5044 · What can we infer about dives when some rhythms go unread?](unread-orders.md) · @eugeneasib · [#5044](https://github.com/DenisSergeevitch/whales2human/pull/5044). Keep stratified counts of movements among unread cases and check which order totals are independently known. The [audit comparison](../../experiments/unread-orders/audit.md) checks which reference counts would guarantee the margin without linking individual orders and dives.
