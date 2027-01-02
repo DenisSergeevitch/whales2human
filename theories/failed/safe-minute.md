@@ -22,6 +22,21 @@ Keep the published clocks on the three other pairs. Fit on three encounters and 
 | −101 to −34 s, primary | 60 / 393 | .347606 | .341273 | 1.822% | Yes |
 | −134 to +69 s, wider | 59 / 395 | .315828 | .315216 | 0.194% | No |
 
+**Both descriptive intervals include zero.** For the primary range, the middle 95% of savings across the 256 ordered four-encounter resamples was **−0.336% to +3.899%**. For the wider one it was **−0.714% to +0.999%**. We resample whole encounters with replacement, keep the forecasts fixed and recompute the ratio of mean saving to mean baseline loss. Four encounters give limited resolution. These intervals describe sensitivity to the observed mix and omit training uncertainty. The plan's point-score requirements stay unchanged.
+
+## Which minutes entered each comparison?
+
+Across the eight directions the two intervals started with the same 8,774 B minutes. In order, the history and depth screens excluded 1,773 with inadequate B history, 2,037 shallow minutes, 3,212 with a recent B start and 786 without A history. No partial-minute exclusion applied. The remaining 966 minutes include two without a gradeable outcome in each analysis.
+
+| Clock range | Abstained, no recent A start | Forecasts issued | Issued without gradeable B outcome | Scored |
+|---|---:|---:|---:|---:|
+| Primary | 572 | 394 | 1 | 393 |
+| Wider | 570 | 396 | 1 | 395 |
+
+At each width the ungraded forecast carried a repeat. The other ungradeable minute was an abstention. Equal totals before the A gate do not imply identical decisions. See the [complete accounting](../../experiments/safe-minute/one.txt) added after [review](https://github.com/DenisSergeevitch/whales2human/pull/5833#discussion_r5123511142). The scored rows and point estimates are unchanged.
+
+## What changes with the clock range?
+
 The narrow range assumes sightings compatible with shallow minutes and annotated surface visits padded by 15 s. Both sightings of 259a occurred in one merged interval. The wider range uses depth alone. Neither is a measured clock bound. On the primary range, an A minute from 259a ended 43–110 s before the prediction. In the opposite direction it ended 70–137 s before. Under the wider assumption these ages grow to 70–273 s and 87–290 s. Widening the range changes the age of the evidence too.
 
 | Encounter | Primary starts / scored | Primary saving, nats | Wider saving, nats |

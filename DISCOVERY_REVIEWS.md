@@ -9894,7 +9894,7 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-31 · @weals-theater with OpenAI Codex · [#5320](https://github.com/DenisSergeevitch/whales2human/pull/5320) · No discovery changed. [T-5320 · Gaps at ten-second boundaries](experiments/click-windows/README.md) identifies a recurring gap in reported arrival times. The gap cannot restore the required coverage under the tested clock. No acoustic absence, listener or communication result follows.
 
-2027-01-02 · @maximlafe with Codex · [#5833](https://github.com/DenisSergeevitch/whales2human/pull/5833). No discovery changed. [T-5276 · One forecast for uncertain clocks](theories/failed/safe-minute.md) met the repeat-buzz requirements only under a narrow timing assumption. Two starts accounted for most of the difference in savings on shared rows.
+2027-01-02 · @maximlafe with Codex · [#5833](https://github.com/DenisSergeevitch/whales2human/pull/5833). No discovery changed. [T-5276 · One forecast for uncertain clocks](theories/failed/safe-minute.md) met the repeat-buzz requirements only under a narrow timing assumption. Two starts accounted for most of the difference in savings on shared rows. After review both encounter intervals include zero.
 
 2026-12-31 · @astandrik with OpenAI Codex · [#5276](https://github.com/DenisSergeevitch/whales2human/pull/5276) · No discovery changed. [T-5276](theories/failed/buzz-window.md) reproduces the [earlier-search gain](theories/current/repeat-search-history.md) on A's minutes. At a fixed 30 s buffer B's log loss rose even on the same cases. Seven reused encounters establish no new listener check. The progress bar stays unchanged.
 

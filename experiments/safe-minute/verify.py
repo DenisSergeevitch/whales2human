@@ -1,6 +1,7 @@
 """Rebuild both analyses from #5276's loaded tag arrays, not its joins or fits."""
 from bisect import bisect_right
-from itertools import pairwise
+from collections import Counter
+from itertools import pairwise, product
 from math import exp, isfinite, log, log1p
 from pathlib import Path
 import sys
@@ -45,7 +46,7 @@ def search(tag, stop):
 
 
 def rows(tags, limit):
-    out = {}
+    out, c, candidates = {}, Counter(), set()
     for pair, (a, b) in one.PAIR.items():
         for src, dst in [(a, b), (b, a)]:
             A, B = tags[src], tags[dst]
@@ -53,16 +54,34 @@ def rows(tags, limit):
             clocks = [0] if pair != "259" else [s if dst == b else -s for s in limit]
             for i, key in enumerate(B.ids):
                 m = history(B, i)
-                if (not m or not B.base[i] or B.marks[i] < 0 or B.z[i] < 20
-                        or any(B.marks[i-3:i])):
+                if not m:
+                    c["B history"] += 1
+                    continue
+                if B.z[i] < 20:
+                    c["shallow"] += 1
+                    continue
+                if any(B.marks[i-3:i]):
+                    c["B gap"] += 1
                     continue
                 t = B.t0+i*60000
                 j = min(bisect_right(grid, t+s-30000)-1 for s in clocks)
                 if j == len(grid)-1 and grid[j]+60000 <= t+min(clocks)-30000:
+                    c["A history"] += 1
                     continue
                 n = history(A, j)
-                if not n or max(A.marks[j-3:j-1]) == 0:
+                if not n:
+                    c["A history"] += 1
                     continue
+                usable = B.base[i] and B.marks[i] >= 0
+                if usable:
+                    candidates.add(key)
+                if max(A.marks[j-3:j-1]) == 0:
+                    c["no recent A"] += 1
+                    continue
+                if not usable:
+                    c["unscored "+str(A.marks[j-1])] += 1
+                    continue
+                c["scored"] += 1
                 ages = [t+s-grid[j] for s in clocks]
                 assert 30000 <= min(ages) < 90000
                 stop = t-max(ages)-60000
@@ -70,7 +89,7 @@ def rows(tags, limit):
                 z = m+B.marks[i-5:i-3]+n+[abs(m[0]-n[0]), min(ages)/1000]
                 out[key] = (pair, j, A.marks[j-1], B.marks[i],
                             z+A.marks[j-5:j-1]+search(B, stop))
-    return out
+    return out, c, candidates
 
 
 def predict(A, labels, T):
@@ -94,8 +113,10 @@ def predict(A, labels, T):
 
 
 def check(tags, bounds):
-    r = rows(tags, bounds)
+    r, counts, candidates = rows(tags, bounds)
     p = one.fixed(tags, bounds, rotate=False)
+    assert candidates == p.candidates and counts == Counter(p.stats)
+    assert sum(counts.values()) == sum(len(tags[n].ids) for ab in one.PAIR.values() for n in ab)
     assert r.keys() == p.y.keys()
     for item in p.rows:
         pair, j, x, y, z = r[item.key]
@@ -103,6 +124,7 @@ def check(tags, bounds):
         assert max(abs(u-v) for u, v in zip(z, item.design(), strict=True)) < 1e-10
     scores = one.f.evaluate(p, rotation=False)
     total = np.zeros(2)
+    by_pair = []
     for pair in one.PAIR:
         train = [v for v in r.values() if v[0] != pair]
         test = [k for k in r if r[k][0] == pair]
@@ -115,7 +137,19 @@ def check(tags, bounds):
             c, u = [log1p(exp((1-2*r[k][3])*v)) for v in (t, f)]
             assert abs(c-scores[k]["C"]) < 1e-10 and abs(u-scores[k]["F"]) < 1e-10
             loss += (c, u)
+        by_pair.append(loss/len(test))
         total += loss/len(test)/4
+    # Compute the percent saving directly from the two independently refitted losses.
+    pct = []
+    for draw in product(by_pair, repeat=4):
+        base, full = sum(draw)
+        pct.append(100*(base-full)/base)
+    pct.sort()
+    reported = one.f.summarize(scores, True)["interval"]["pct"]
+    for prob, value in zip((.025, .975), reported, strict=True):
+        rank = prob*(len(pct)-1)
+        j = int(rank)
+        assert abs(pct[j]+(rank-j)*(pct[j+1]-pct[j])-value) < 1e-8
     print(bounds, len(r), "C F gain_pct", *(f"{v:.9f}" for v in [*total, 100*(1-total[1]/total[0])]))
 
 

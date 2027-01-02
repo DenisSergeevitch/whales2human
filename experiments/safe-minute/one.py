@@ -1,5 +1,6 @@
 """One forecast for a set of possible relative tag clocks, in milliseconds."""
 from dataclasses import replace
+from collections import Counter
 from pathlib import Path
 import hashlib
 import sys
@@ -25,27 +26,56 @@ def point(tags, k, ping=False, rotate=True):
 def fixed(tags, bounds, ping=False, through=False, rotate=True):
     lo, hi = bounds
     assert lo <= hi
-    # Native rows including their rotations need only one direction's
-    # lower endpoint. Opposite directions have opposite offsets.
-    first, last = (point(tags, k, ping, rotate) for k in bounds)
-    rows, y = [], {}
-    for panel, reverse in ((first, False), (last, True)):
-        for r in panel.rows:
-            if (r.b == "259a") != reverse:
-                continue
-            t = tags[r.b].start(r.i)
-            low = r.u + round(1000*r.lag)-t
-            high = low+(hi-lo if r.pair == "259" else 0)
-            if r.pair == "259":
-                assert (low, high) == ((-hi, -lo) if reverse else (lo, hi))
-            assert r.u <= t+low-30000 < r.u+M
-            end = t if through else r.u-M-high
-            assert end <= t
-            rc = regular_summary(tags[r.b].rc, end)
-            assert r.key not in y
-            rows.append(replace(r, rc=rc))
-            y[r.key] = panel.y[r.key]
-    return f.Panel(rows, y, {}, set())
+    # Choose the endpoint before counting exclusions, including unscored B minutes.
+    rows, y, stats, candidates = [], {}, Counter(), set()
+    for pair, (left, right) in PAIR.items():
+        for a, b in ((left, right), (right, left)):
+            shift = hi if b == "259a" else lo
+            shifts = {"259b": shift, **(PING if ping else {})}
+            A, B = tags[a], tags[b]
+            ready, c = f.direction(pair, A, B, shifts=shifts)
+            chosen, gates = [], {}
+            for r in ready:
+                observed = B.usable(r.i)
+                if observed:
+                    gates[r.i] = r.flags
+                    candidates.add(r.key)
+                if not any(r.flags[-3:-1]):
+                    c["no recent A"] += 1
+                    continue
+                if not observed:
+                    c["unscored "+str(r.x)] += 1
+                    continue
+                t = B.start(r.i)
+                low = r.u + round(1000*r.lag)-t
+                high = low+(hi-lo if pair == "259" else 0)
+                if pair == "259":
+                    assert (low, high) == ((-hi, -lo) if b == "259a" else (lo, hi))
+                assert r.u <= t+low-30000 < r.u+M
+                end = t if through else r.u-M-high
+                assert end <= t and r.key not in y
+                chosen.append(replace(r, rc=regular_summary(B.rc, end)))
+                y[r.key] = B.marks[r.i]
+                c["scored"] += 1
+            assert sum(c.values()) == len(B.ids)
+            rows.extend(f.rotated(chosen, gates, c) if rotate else chosen)
+            stats.update(c)
+    assert len(rows) == len(y) and y.keys() <= candidates
+    return f.Panel(rows, y, dict(stats), candidates)
+
+
+def accounting(p, summary):
+    c = Counter(p.stats)
+    stages = ("B history", "shallow", "B gap", "A history", "A partial",
+              "no recent A", "unscored 0", "unscored 1", "scored")
+    total = sum(c[k] for k in stages)
+    assert c["scored"] == len(p.rows)
+    print("B minutes, B history, shallow, B gap, A history, A partial, abstain,"
+          " ungraded0, ungraded1, scored", total, *(c[k] for k in stages))
+    print("gradeable before A gate, issued", len(p.candidates),
+          c["scored"]+c["unscored 0"]+c["unscored 1"])
+    for k in ("G", "pct", "D"):
+        print("encounter percentiles 2.5 97.5", k, *(f"{v:+.9f}" for v in summary["interval"][k]))
 
 
 def describe(name, p):
@@ -54,6 +84,7 @@ def describe(name, p):
     passed = all(v for k, v in gates.items() if k != "stricter")
     print(name, "scored positive repeat, C F G D pct, pass", z["n"], z["positive"], z["repeat"],
           *(f"{e[k]:.9f}" for k in ("C", "F", "G", "D", "pct")), int(passed))
+    accounting(p, s)
     print("gates", *(f"{k}={int(v)}" for k, v in gates.items()))
     print("pair n starts repeats C F G D omit_G omit_D")
     for pair, row in s["folds"].items():
@@ -69,6 +100,7 @@ def run(tags):
     assert abs(zero-1.859336254) < 1e-8 and len(nominal.y) == 392
     for k in (0, *NARROW):
         p, q = fixed(tags, (k, k)), point(tags, k)
+        assert p.stats == q.stats and p.candidates == q.candidates
         assert p.y == q.y and {r.key: r for r in p.rows} == {r.key: r for r in q.rows}
     decisions, refits = [], []
     for name, bounds in (("primary", NARROW), ("wide", WIDE)):
