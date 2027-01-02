@@ -67,6 +67,8 @@
 
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
+[T-5982 · Only three fast and slower openings can be matched by date and prior speed on W02 trips](opening-momentum.md) · [#5982](https://github.com/DenisSergeevitch/whales2human/pull/5982) · Three pairs on two dates yield −1.845 to −0.650 m extra downward travel after fast openings. Without speed matching 17 pairs allow either sign. Collect repeated fast and slower openings within independently verified callers at comparable speed, depth and dive stage.
+
 [T01 · A fast opening ends the exchange](turn-exit.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · Two gains and three losses. Both tags recorded two later series on one descent.
 
 [T-5316 · Two stations](hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
