@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5953 · Three endpoint readers miss together on 208 Gulf insertions and 308 Pacific ones, far above the product of their error rates](common-tail-errors.md) · [#5953](https://github.com/DenisSergeevitch/whales2human/pull/5953) · All three readers missed the last planted arrival 208 times out of 1,149 in the Gulf and 308 out of 991 in the Pacific. Conditional independence predicts 68.85 and 138.24. Score a genuinely separate receiver on the same insertions and measure whether its misses overlap these failures after matching signal conditions.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

@@ -1,0 +1,32 @@
+experiments/own-clicks/made-gulf.csv excluded 51
+1149 triple misses 208 conditional 68.8548 feasible 12 261
+marginal errors 283 395 521 unstratified 44.1145
+as 380 59 vs 18.5804
+lot 375 66 vs 18.6289
+on 394 83 vs 31.6454
+host 59 omission excess 118.7169 (20200528) to 139.3294 (20190907)
+donor 4 omission excess 41.2040 (20180707) to 129.8443 (20180730)
+lowest within-date excess -0.2500 on 20200603, 0 vs 0.2500
+experiments/own-clicks/made-pacific.csv excluded 209
+991 triple misses 308 conditional 138.2441 feasible 35 369
+marginal errors 426 480 452 unstratified 94.1113
+as 315 92 vs 38.4938
+lot 306 89 vs 37.4809
+on 370 127 vs 62.2695
+host 58 omission excess 135.0926 (20200603) to 170.5580 (20240705)
+donor 4 omission excess 65.1779 (20110618) to 158.6377 (20110418)
+lowest within-date excess 0.0000 on 20100316, 0 vs 0.0000
+experiments/own-clicks/slow-gulf.csv excluded 52
+348 triple misses 52 conditional 13.1160 feasible 3 58
+marginal errors 59 91 159 unstratified 7.0491
+as 348 52 vs 13.1160
+host 58 omission excess 32.4292 (20181223) to 38.9585 (20190118)
+donor 4 omission excess 6.4062 (20180707) to 36.4495 (20180730)
+lowest within-date excess -0.5000 on 20190214, 2 vs 2.5000
+experiments/own-clicks/slow-pacific.csv excluded 156
+244 triple misses 62 conditional 22.6470 feasible 11 67
+marginal errors 76 86 97 unstratified 10.6489
+as 244 62 vs 22.6470
+host 47 omission excess 31.8613 (20200603) to 39.4342 (20200203)
+donor 4 omission excess 16.1072 (20110618) to 34.7308 (20110418)
+lowest within-date excess 0.0000 on 20100316, 0 vs 0.0000
