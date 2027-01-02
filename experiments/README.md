@@ -7856,6 +7856,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1335 · Calls and the caller's own strokes](swim-rhythm/README.md)
 
+[T-1335 follow-up · Caller stroke interruption](recheck-own-coda-stroke-interruption/README.md). Exact replay and independent recount of the zero-pair coverage result.
+
 [T-3809 · Coda order and movement](stroke-clock/README.md) · [#3809](https://github.com/DenisSergeevitch/whales2human/pull/3809) · Replay two calculations on 11 dates and remove the same sensor offsets around every listed click for both schedules. After review, condition on nearby starts on the same recordings.
 
 [T02 · Does a listener follow the sound, or the beat?](#off-beat-starts)
