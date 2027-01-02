@@ -61177,7 +61177,7 @@ The two last commands print nothing. No manual step.
 
 ## Eight lock draws on two seed sets
 
-[T-5737](tag-lock-draws/README.md) · [Plan](tag-lock-draws/plan.md), public in `a0d4e5e317` before any program · [Output](tag-lock-draws/locks.txt) · [Checks](tag-lock-draws/checks.txt) · [Worlds](tag-lock-draws/worlds.txt) · [Tables](tag-lock-draws/tables.md) · [Second count](tag-lock-draws/recount.txt) · Programs [locks.py](tag-lock-draws/locks.py), [table.py](tag-lock-draws/table.py), [recount.py](tag-lock-draws/recount.py) and tests [of the program](tag-lock-draws/test_locks.py) and [of the tables](tag-lock-draws/test_table.py) · @lari4 · [#5737](https://github.com/DenisSergeevitch/whales2human/pull/5737). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). The programs need numpy.
+[T-5737](tag-lock-draws/README.md) · [Plan](tag-lock-draws/plan.md), public in `a0d4e5e317` before any program · [Output](tag-lock-draws/locks.txt) · [Checks](tag-lock-draws/checks.txt) · [Worlds](tag-lock-draws/worlds.txt) · [Tables](tag-lock-draws/tables.md) · [Second count](tag-lock-draws/recount.txt) · Programs [locks.py](tag-lock-draws/locks.py), [table.py](tag-lock-draws/table.py), [recount.py](tag-lock-draws/recount.py) and tests [of the program](tag-lock-draws/test_locks.py) and [of the tables](tag-lock-draws/test_table.py) · @lari4 · [#5737](https://github.com/DenisSergeevitch/whales2human/pull/5737). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). `locks.py`, `test_locks.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
 
 ~~~sh
 python3 -I experiments/tag-lock-draws/test_locks.py                                                 # made-up records, no extract

@@ -57,6 +57,7 @@ These are the plan's words, fixed before any new cell was run.
 - **How blunt it is:** "If the lock spread equals the seed spread left, F crosses in 38% of tries. At half of it, 12%. At one and a half times, 68%. At twice, 86%."
 - **The headline** counts the lock draws that are too generous on both seed sets, on one, on neither. Five or more on both is "mostly too generous", five or more on neither is "mostly not too generous", anything else is "split".
 - **The orders.** The lock draws of set A are paired with those of set B in each of the 40,320 orders, the same order for all fifteen comparisons. That keeps the dependence between the comparisons.
+- **An assumption the plan does not name** (found in review, after the results). The 5% of the F line, the powers above and the one-sided limit also need the noise of the eight counts of a seed set to be independent between the lock draws once the part shared by the set is taken out. The eight share their 2,000 seeds, so that is not given, and a single F reading could cross more or less often than 5% by chance. The count over the orders does not need it: the lock draws are drawn alike and independently. The mean number of crossings over the orders, 0.8954 and 0.7438 of 15, is near the 0.75 the line promises.
 
 In the count tables **bold** is too generous, *italic* is too strict, and plain holds. "One sample" is the spread independent samples of one rate would have. "Two samples" is the same for a difference of two.
 
