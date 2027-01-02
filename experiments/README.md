@@ -1,5 +1,11 @@
 # Reproduce the findings
 
+[T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
+
+[T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
+
+[T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
+
 [T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
 
 [T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
