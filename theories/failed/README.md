@@ -2,6 +2,8 @@
 
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
+[T-5888 · Choosing the most misleading weeks](partner-weeks.md) · [#5888](https://github.com/DenisSergeevitch/whales2human/pull/5888) · At most 114 and 40 hits vs 129 and 43 observed. Under uniform draws within the best partner weeks, leads of 40.25 and 25.35 points. Four Pacific omissions leave less than 25.
+
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
 
 [T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
