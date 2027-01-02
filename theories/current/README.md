@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
+
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
@@ -40,6 +42,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Does within-segment depth SD correlate with median ICI in deep S429C segments? | [T-4829 · Depth SD vs. median ICI in S429C (`+0.2121`, `p=0.0001`, 96 tags; all four sensitivity checks pass under equal tag weighting)](s429c-seg-depth-sd-vs-ici-med.md) |
 | Does ln(ICI4 / ICI1) correlate with duration in single-view 5-click S19A codas? | [T-4866 · 5-click `ln(ICI4/ICI1)` vs. duration in S19A (`-0.5727`, `p=0.0001`, 14 dates; all four sensitivity checks pass on reused data)](s19a-5click-ici41-vs-dur.md) |
 | Does segment click rate correlate with within-segment depth SD in deep S429C segments? | [T-4904 · Click rate vs. depth SD in S429C (`-0.2335`, `p=0.0001`, 96 tags; four sensitivity checks pass on reused data)](s429c-seg-crate-vs-depth-sd.md) |
+| In deduplicated focal pre-sonar `S299R` `RC` trains, does opening click interval (`ICI_first`) correlate with body acceleration (`odba_rms`)? | [T-4857 · Opening click interval (`ICI_first`) vs. body acceleration (`odba_rms`) in focal pre-sonar `S299R` `RC` trains](s299r-focal-rc-ici-first-vs-odba.md) — `SUPPORTED` by the frozen plan (`P1 = -0.3512`, `p = 0.0005`, 12 dates; all four sensitivity checks pass), `NOT_SUPPORTED` once both `Focal` and `RC` marks are read as the authors of the table read them (`P1 = -0.2347`, `G2 = -0.2200`, `p = 0.0195`). |
 | Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`) in `S299R`, does body acceleration (`odba_rms`) correlate with median inter-click interval (`ICI_med`) across deployment dates? | [T-4450 · Body acceleration (odba_rms) vs. median click interval (ICI_med) in pre-sonar S299R RC trains](s299r-rc-odba-vs-ici-med.md) |
 | Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`) in `S299R`, does click rate (`ClickN / duration`) correlate with `odba_rms` across deployment dates? | [T-4457 · Click rate (ClickN / duration) vs. body acceleration (odba_rms) in pre-sonar S299R RC trains](s299r-rc-click-rate-vs-odba.md) |
 | Across named-clan Pacific codas (`>= 4` clicks, complete `ICI1`–`ICI30` matching `nclicks`) in `S02`, does the opening interval's share `ICI1 / sum(ICIs)` correlate with total coda duration? | [T-4465 · Opening interval share (ICI1 / sum(ICIs)) vs. total coda duration in Pacific codas (S02)](s02-ici1-share-vs-duration.md) |
@@ -2353,6 +2356,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [Would our listener tests notice a language?](human-control.md) | T-866 finds people talking in 99 of 100 samples, T-896 in none. A test of what comes next that first works on people. |
 | [T-2499 · Would the closing-word test notice a human goodbye?](goodbye-control.md) | It does in 60 of 100 samples of the whale size, in 33 with as many other silences as whales have. Tags with known sound cover, fine coda types, and the end of a whole exchange scored apart. |
 | [T-736 · Changes in spacing](spacing-transfer.md) | Resolve travel time with independent source positions and direct arrivals at the recipient on multiple dates. |
+| [T-4908 · Advance warning at another buoy](pulse-warning.md) | Only three dates supplied prior links. Test with measured relay times on new dates. |
 | [T02 · Closing leads](arrival-rebound.md) | Measure travel time to identified recipients and test the rebound on new dates with qualifying leads. |
 | [T-1030 · Ten-second pace coupling on four buoys](array-pace-coupling.md) | Across 15 sampled S09 dates (1 dev + 14 held-out test dates), only 8 test dates produced a scored window (26 windows on 5 dates in Cycle 1; 10 on 3 unscored dates in Cycle 2), and both cycles lost to recipient history and persistence. Scan full multi-hour wide-baseline S09 recordings with 3-of-4 continuation after 4-buoy seeding, or test synchronized multi-whale tags. |
 | [T02 · Which signals were played on Nov 27?](shared-rhythm.md#key-search) | Two broadcasts match none of the 180 stored signals. Find a transmitter log before changing any label. |
