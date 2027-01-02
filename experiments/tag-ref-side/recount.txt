@@ -1,0 +1,109 @@
+tag-ref-side recount
+SIDES cue=W0 share=- size=7 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=W0 share=- size=7 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=L50a share=- size=7 ref=L50a studies=2000 same=2000/2000 same
+SIDES cue=L50a share=- size=7 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=L50a share=- size=7 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=L50b share=- size=7 ref=L50b studies=2000 same=2000/2000 same
+SIDES cue=L50b share=- size=7 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=L50b share=- size=7 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=L75a share=- size=7 ref=L75a studies=2000 same=2000/2000 same
+SIDES cue=L75a share=- size=7 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=L75a share=- size=7 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=L75b share=- size=7 ref=L75b studies=2000 same=2000/2000 same
+SIDES cue=L75b share=- size=7 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=L75b share=- size=7 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=W1 share=- size=7 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=W1 share=- size=7 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=W0 share=- size=29 ref=W0 studies=2000 same=2000/2000 same
+SIDES cue=W0 share=- size=29 ref=W1 studies=2000 same=2000/2000 same
+SIDES cue=W0 share=0.2 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=W0 share=0.2 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=W0 share=0.5 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=W0 share=0.5 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L50a share=0.2 size=7 ref=L50a studies=1000 same=1000/1000 same
+SIDES cue=L50a share=0.2 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L50a share=0.2 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L50a share=0.5 size=7 ref=L50a studies=1000 same=1000/1000 same
+SIDES cue=L50a share=0.5 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L50a share=0.5 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L50b share=0.2 size=7 ref=L50b studies=1000 same=1000/1000 same
+SIDES cue=L50b share=0.2 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L50b share=0.2 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L50b share=0.5 size=7 ref=L50b studies=1000 same=1000/1000 same
+SIDES cue=L50b share=0.5 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L50b share=0.5 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L75a share=0.2 size=7 ref=L75a studies=1000 same=1000/1000 same
+SIDES cue=L75a share=0.2 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L75a share=0.2 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L75a share=0.5 size=7 ref=L75a studies=1000 same=1000/1000 same
+SIDES cue=L75a share=0.5 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L75a share=0.5 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L75b share=0.2 size=7 ref=L75b studies=1000 same=1000/1000 same
+SIDES cue=L75b share=0.2 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L75b share=0.2 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=L75b share=0.5 size=7 ref=L75b studies=1000 same=1000/1000 same
+SIDES cue=L75b share=0.5 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=L75b share=0.5 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=W1 share=0.2 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=W1 share=0.2 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=W1 share=0.5 size=7 ref=W1 studies=1000 same=1000/1000 same
+SIDES cue=W1 share=0.5 size=7 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=W0 share=0.2 size=29 ref=W0 studies=1000 same=1000/1000 same
+SIDES cue=W0 share=0.2 size=29 ref=W1 studies=1000 same=1000/1000 same
+recount of sides: 52 of 52 cells the same
+NULL cue=W0 size=7 ref=W0 falls=60 rises=49 split_p=0.338185 lean=none run=[no lean] same
+NULL cue=W0 size=7 ref=W1 falls=62 rises=51 split_p=0.346893 lean=none run=[no lean] same
+NULL cue=L50a size=7 ref=L50a falls=44 rises=49 split_p=0.678532 lean=none run=[no lean] same
+NULL cue=L50a size=7 ref=W1 falls=32 rises=55 split_p=0.017828 lean=rise run=[leans to the rise side] same
+NULL cue=L50a size=7 ref=W0 falls=37 rises=73 split_p=0.000769 lean=rise run=[leans to the rise side] same
+NULL cue=L50b size=7 ref=L50b falls=65 rises=44 split_p=0.054909 lean=none run=[no lean] same
+NULL cue=L50b size=7 ref=W1 falls=53 rises=44 split_p=0.416775 lean=none run=[no lean] same
+NULL cue=L50b size=7 ref=W0 falls=67 rises=57 split_p=0.419074 lean=none run=[no lean] same
+NULL cue=L75a size=7 ref=L75a falls=41 rises=45 split_p=0.746534 lean=none run=[no lean] same
+NULL cue=L75a size=7 ref=W1 falls=38 rises=62 split_p=0.020979 lean=rise run=[leans to the rise side] same
+NULL cue=L75a size=7 ref=W0 falls=52 rises=77 split_p=0.034187 lean=rise run=[leans to the rise side] same
+NULL cue=L75b size=7 ref=L75b falls=44 rises=41 split_p=0.828423 lean=none run=[no lean] same
+NULL cue=L75b size=7 ref=W1 falls=38 rises=45 split_p=0.510410 lean=none run=[no lean] same
+NULL cue=L75b size=7 ref=W0 falls=46 rises=55 split_p=0.426160 lean=none run=[no lean] same
+NULL cue=W1 size=7 ref=W1 falls=43 rises=40 split_p=0.826405 lean=none run=[no lean] same
+NULL cue=W1 size=7 ref=W0 falls=67 rises=77 split_p=0.453372 lean=none run=[no lean] same
+NULL cue=W0 size=29 ref=W0 falls=57 rises=48 split_p=0.435114 lean=none run=[no lean] same
+NULL cue=W0 size=29 ref=W1 falls=66 rises=27 split_p=0.000065 lean=fall run=[leans to the fall side] same
+recount of null cells: 18 of 18 the same
+DG cue=W0 share=0.2 size=7 ref=W1 G50=330.00 matched=350.33 Dg=-20.33 interval=-81.28..+30.52 not-told-apart run=[not told apart] same
+DG cue=W0 share=0.5 size=7 ref=W1 G50=834.00 matched=821.50 Dg=+12.50 interval=-25.69..+49.43 not-told-apart run=[not told apart] same
+DG cue=L50a share=0.2 size=7 ref=W1 G50=606.00 matched=594.27 Dg=+11.73 interval=-37.63..+58.91 not-told-apart run=[not told apart] same
+DG cue=L50a share=0.2 size=7 ref=W0 G50=585.00 matched=594.27 Dg=-9.27 interval=-59.26..+49.17 not-told-apart run=[not told apart] same
+DG cue=L50a share=0.5 size=7 ref=W1 G50=964.00 matched=956.82 Dg=+7.18 interval=-9.77..+20.40 not-told-apart run=[not told apart] same
+DG cue=L50a share=0.5 size=7 ref=W0 G50=947.50 matched=956.82 Dg=-9.32 interval=-25.55..+8.98 not-told-apart run=[not told apart] same
+DG cue=L50b share=0.2 size=7 ref=W1 G50=541.75 matched=512.12 Dg=+29.63 interval=-10.78..+73.78 not-told-apart run=[not told apart] same
+DG cue=L50b share=0.2 size=7 ref=W0 G50=521.64 matched=512.12 Dg=+9.53 interval=-35.52..+50.75 not-told-apart run=[not told apart] same
+DG cue=L50b share=0.5 size=7 ref=W1 G50=936.00 matched=918.65 Dg=+17.35 interval=-1.89..+35.33 not-told-apart run=[not told apart] same
+DG cue=L50b share=0.5 size=7 ref=W0 G50=927.57 matched=918.65 Dg=+8.92 interval=-8.71..+24.92 not-told-apart run=[not told apart] same
+DG cue=L75a share=0.2 size=7 ref=W1 G50=642.92 matched=662.40 Dg=-19.48 interval=-63.80..+23.20 not-told-apart run=[not told apart] same
+DG cue=L75a share=0.2 size=7 ref=W0 G50=639.83 matched=662.40 Dg=-22.57 interval=-73.05..+35.00 not-told-apart run=[not told apart] same
+DG cue=L75a share=0.5 size=7 ref=W1 G50=967.38 matched=973.10 Dg=-5.72 interval=-16.40..+4.93 not-told-apart run=[not told apart] same
+DG cue=L75a share=0.5 size=7 ref=W0 G50=957.50 matched=973.10 Dg=-15.60 interval=-33.41..+0.04 not-told-apart run=[not told apart] same
+DG cue=L75b share=0.2 size=7 ref=W1 G50=665.00 matched=693.50 Dg=-28.50 interval=-65.34..+11.80 not-told-apart run=[not told apart] same
+DG cue=L75b share=0.2 size=7 ref=W0 G50=659.56 matched=693.50 Dg=-33.94 interval=-69.01..+21.63 not-told-apart run=[not told apart] same
+DG cue=L75b share=0.5 size=7 ref=W1 G50=979.43 matched=976.75 Dg=+2.68 interval=-5.82..+11.43 not-told-apart run=[not told apart] same
+DG cue=L75b share=0.5 size=7 ref=W0 G50=967.11 matched=976.75 Dg=-9.64 interval=-22.00..+1.61 not-told-apart run=[not told apart] same
+DG cue=W1 share=0.2 size=7 ref=W0 G50=640.40 matched=699.92 Dg=-59.52 interval=-111.69..-6.80 fewer run=[fewer] same
+DG cue=W1 share=0.5 size=7 ref=W0 G50=975.80 matched=994.58 Dg=-18.78 interval=-32.22..-6.50 fewer run=[fewer] same
+DG cue=W0 share=0.2 size=29 ref=W1 G50=939.82 matched=934.90 Dg=+4.92 interval=-10.40..+43.12 not-told-apart run=[not told apart] same
+recount of pairs: 21 of 21 the same
+PAIR 1 cue=L50a share=0.2 ref=W1 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 2 cue=L50a share=0.2 ref=W0 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 3 cue=L50a share=0.5 ref=W0 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 4 cue=L75a share=0.2 ref=W1 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 5 cue=L75a share=0.2 ref=W0 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 6 cue=L75a share=0.5 ref=W1 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 7 cue=L75a share=0.5 ref=W0 Dg=not-told-apart null=rise: explains run=[explains] same
+PAIR 8 cue=L75b share=0.2 ref=W1 Dg=not-told-apart null=none: cannot-be-told run=[cannot be told] same
+PAIR 9 cue=L75b share=0.2 ref=W0 Dg=not-told-apart null=none: cannot-be-told run=[cannot be told] same
+PAIR 10 cue=L75b share=0.5 ref=W0 Dg=not-told-apart null=none: cannot-be-told run=[cannot be told] same
+PAIR 11 cue=W1 share=0.2 ref=W0 Dg=fewer null=none: fails run=[fails] same
+PAIR 12 cue=W1 share=0.5 ref=W0 Dg=fewer null=none: fails run=[fails] same
+recount of verdicts: 12 of 12 the same
+HEADLINE of=12 explains=7 fails=2 cannot-be-told=3: neither run=[neither] same
