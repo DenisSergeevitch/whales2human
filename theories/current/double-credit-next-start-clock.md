@@ -1,0 +1,7 @@
+# T02 · Can disputed caller credits change which clock predicts a next start?
+
+2026-12-31 · @SeiOkami with OpenAI Codex · [#5302](https://github.com/DenisSergeevitch/whales2human/pull/5302) · Open after a coverage audit
+
+Across three reused Dominica encounters, two tag annotations claimed the same 48 linked codas as their own. None of the resulting 96 receiver nominations had even one clean, paired complementary credit for that receiver in the same recorder sections. The frozen forecast required two earlier credits to establish the receiver's own period. It issued no predictions, consistent with the preceding [within-coda pace audit](double-credit-recipient-pace.md). [Evidence and independent recount](../../experiments/recheck-double-credit-next-start-clock/README.md).
+
+With the receiver, target onset and recordings fixed, does crediting the cue to the other wearer favor projecting the next start from the cue's terminal arrival over projecting from the receiver's own recurrence? A reset at the cue's onset regardless of source remains a rival. If both receiving directions are usable, assign one source per physical cue across both. Score both source alternatives without choosing an allocation based on the observed target. Verify a direct arrival, and attribute the receiver's preceding marks and next start independently of the tested timing. Seek two earlier verified receiver marks in each usable direction before opening the target. Compare the two clocks on fresh encounters where they can give different predictions.
