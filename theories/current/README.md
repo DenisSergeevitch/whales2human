@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5956 · Equal adjacent gaps coincide across tags in 530 positions versus 331 after exchange](equal-on-both.md) · [#5956](https://github.com/DenisSergeevitch/whales2human/pull/5956) · Across 423 paired calls, 530 positions were marked equal on both tags versus 330.98 expected using a different partner from the same date, tags and click count. Link a new set by independent spatial tracks and blind time windows before measuring agreement at each position.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
