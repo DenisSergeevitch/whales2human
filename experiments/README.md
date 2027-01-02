@@ -1,5 +1,31 @@
 # Reproduce the findings
 
+[T-5772 · Can stranger similarity settle the Gulf test?](../theories/current/one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · [Plan](one-low-mark/plan.md) · [Continuous bounds and verification](one-low-mark/README.md). No common calibration between the T-5611 marks gives a 10 s upper limit below one with either draw matrix.
+
+[T-5771 · First surface departure mark in the Gulf](../experiments/gulf-first-start/README.md) · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [Plan](gulf-first-start/plan.md) · Run `python3 -I experiments/gulf-first-start/count.py` with NumPy. Ten of 15 middle starts were first, with an excess over the next six minutes of 1.20 percentage points (−10.15 to +12.15).
+
+[T-5770 · Same halves across frequency bands](../theories/current/path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [Plan](path-band/plan.md) · [Replay](path-band/check.py). Run `python3 -IB experiments/path-band/check.py`. Keeping the same halves across bands leaves 100 readable primary matches, 97 stable. Only 17 are readable in the Pacific.
+
+[T-5769 · Choosing a later pulse](../theories/current/pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [Plan](pulse-choice/plan.md) · [Replay](pulse-choice/check.py). Run `python3 -IB experiments/pulse-choice/check.py S19A.csv --details`. Of 59 original timing conflicts, 21 fit after one printed shift vs 23 fixed, 22.39 under rotation.
+
+[T-5768 · One clock origin at a time](../theories/current/clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [Plan](clock-origin/plan.md) · [Exact sweep and replay](clock-origin/README.md). Separation reaches 80% at one clock origin despite 97.24% pooled.
+
+[T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
+
+[T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
+
+[T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
+
+[T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
+
+[T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
+
+[T-5761 · One clock per tag](../experiments/hunt-clocks/README.md) · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [Plan](hunt-clocks/plan.md) · Run `python3 -I experiments/hunt-clocks/audit.py` with NumPy. The median on 27 directions ranges from −.1582 to +.1486.
+
+[T-5760 · Which type orders fit the duration?](../theories/current/type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [Plan](type-at-duration/plan.md) · [Two checks and replay](type-at-duration/README.md). At fixed durations 65 of 107 pairs can change, 19 when reusing each profile once.
+
+[T-5759 · Intervening starts on two peak lists](../theories/current/paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [Plan](paired-openings/plan.md) · [Script](paired-openings/check.py). Run `python3 -IB experiments/paired-openings/check.py DATA` on eight S04 originals. Expect 29/34 openings and 2/3 complete interruptions against none at 20 displaced clocks.
+
 [T-1762 follow-up · Four geometries of a five-click mirror decoder](coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758) · Frozen log direction decoder 98.01% on later Dominica versus 53.59% on a separately recorded historical Pacific subset; all four fixed scales fail the absolute transport gate. Retrospective method-only check. [Plan](coda-mirror-scale/protocol/SCALE-TRANSFER.md) · [Replay](coda-mirror-scale/replay.py).
 
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
