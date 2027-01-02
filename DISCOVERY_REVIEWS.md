@@ -10268,3 +10268,11 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [T-5789 · Two pairs of gaps](theories/current/two-pairs.md). No discovery changed. The exact rank expectation applies to the same selected calls. No claim of production, perception or progress.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [T-5790 · How much do the other five marks add?](theories/failed/weakest-mark.md). No discovery changed. Replayed all 18 commitments and reproduced the T-3615 product and constant Brier scores. The stronger matched ordering prediction failed. README and progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5792](https://github.com/DenisSergeevitch/whales2human/pull/5792) · [T-5792 · Turn copying versus heading alignment](theories/failed/turn-copy.md). No discovery changed. Copying A’s signed turn after a buzz cost 6.86% on six groups. The close pair has no table for one tag. No listener or progress change.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5794](https://github.com/DenisSergeevitch/whales2human/pull/5794) · [T-5794 · Matching sites across recorder changes](theories/current/returning-sites.md). Added a follow-up to [Two numbers](discoveries/two-numbers.md) on the supplementary full profile. Six of six first choices among four candidates, five in reverse, two of three with delayed first returns. No change to the two-number result, README or progress.
+
