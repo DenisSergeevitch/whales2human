@@ -16,6 +16,7 @@ from scipy.stats import t as student_t
 
 ROOT = Path(__file__).resolve().parents[1]
 S19A_SHA = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
+PAIR_SHA = "61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b"
 DEPLOY_SHA = "a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee"
 
 
@@ -34,6 +35,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--s19a", type=Path, required=True)
     parser.add_argument("--s06-dir", type=Path, required=True)
+    parser.add_argument("--coda-pairs", type=Path, help="exclude both rows in each pinned pair marked focal on both tags")
     parser.add_argument("--without-090b-cut", action="store_true", help="replay the deployment-end sensitivity")
     args = parser.parse_args()
     if hashlib.sha256(args.s19a.read_bytes()).hexdigest() != S19A_SHA:
@@ -60,11 +62,13 @@ def main() -> None:
 
     opportunities = set()
     focal_calls = defaultdict(list)
+    focal_lines = set()
     seen = set()
     with args.s19a.open(encoding="utf-8-sig", newline="") as f:
-        for r in csv.DictReader(f):
+        for line, r in enumerate(csv.DictReader(f), start=2):
             if r["Focal"].strip() not in {"1", "1.0", "True", "TRUE"}:
                 continue
+            focal_lines.add(line)
             tag = r["Tag"].strip().lower()
             raw_day = r["Date"].strip()
             if not tag or not raw_day:
@@ -72,19 +76,35 @@ def main() -> None:
             day = day_key(raw_day)
             key = (tag, day)
             opportunities.add(key)
-            if r["overlap_pair"].strip() in {"1", "1.0", "True", "TRUE"}:
-                continue
             try:
                 onset = float(r["TsTo"])
             except ValueError:
                 continue
             signature = (tag, day, onset, r["nClicks"], tuple(r[f"ICI{i}"] for i in range(1, 41)))
             if signature not in seen:
-                focal_calls[key].append((onset, r["decision_tree_coda_type"].strip() == "1+1+3"))
+                focal_calls[key].append((line, onset, r["decision_tree_coda_type"].strip() == "1+1+3"))
                 seen.add(signature)
+
+    excluded_lines = set()
+    if args.coda_pairs is not None:
+        if hashlib.sha256(args.coda_pairs.read_bytes()).hexdigest() != PAIR_SHA:
+            raise SystemExit("coda-pairs.csv checksum mismatch")
+        pair_count = 0
+        with args.coda_pairs.open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                if row["table"] == "S19A":
+                    members = {int(row["line"]), int(row["other_line"])}
+                    if members <= focal_lines:
+                        pair_count += 1
+                        excluded_lines.update(members)
+        print(f"count=without_disputed_copies double_focal_pairs={pair_count} "
+              f"excluded_focal_rows={len(excluded_lines)}")
+    else:
+        print("count=listed_rows")
 
     per_tag_date = []
     trim_seconds = trim_target = trim_all = 0
+    removed, removed_targets = [0]*3, [0]*3
     for tag, day in sorted(opportunities):
         if tag.endswith("115a") or tag not in mats_by_tag or tag not in deployments:
             continue
@@ -153,10 +173,16 @@ def main() -> None:
                 continue
             bands[sec] = band
             seconds[band] += 1
-        for onset, is_target in focal_calls.get((tag, day), []):
+        for line, onset, is_target in focal_calls.get((tag, day), []):
             if not math.isfinite(onset):
                 continue
             sec = math.floor(onset)
+            if line in excluded_lines:
+                if min(seconds[:2]) >= 60 and sec in bands:
+                    band = bands[sec]
+                    removed[band] += 1
+                    removed_targets[band] += is_target
+                continue
             if sec in trimmed:
                 trim_all += 1
                 trim_target += is_target
@@ -198,6 +224,8 @@ def main() -> None:
     print(f"shallow={n_shallow}/{s_shallow}s submerged={n_sub}/{s_sub}s pooled_RR={rr:.6f}")
     print(f"equal_date_delta_per_h {np.mean([ds - ss for _, ss, ds in date_rows]):.6f}")
     print(f"trim_seconds={trim_seconds} trim_target_calls={trim_target} trim_all_focal_calls={trim_all}")
+    if args.coda_pairs is not None:
+        print(f"removed_focal_rows_by_band={removed} removed_target_rows_by_band={removed_targets}")
     all_shallow, all_sub, all_deep = (sum(x[i] for x in per_tag_date) for i in (8, 9, 10))
     all_ratio = (all_sub / s_sub) / (all_shallow / s_shallow)
     print(f"all_focal_shallow={all_shallow}/{s_shallow}s all_focal_submerged={all_sub}/{s_sub}s "
@@ -206,6 +234,7 @@ def main() -> None:
     print(f"descriptive_200_400m_target={deep_n}/{deep_s}s all_focal={all_deep}/{deep_s}s")
     print(f"listing_upper_1653={rr * .48 / .53:.6f} listing_upper_1992_corrected={rr * .50 / .53:.6f}")
     print(f"equal_encounter_delta_per_hour={mean:.6f} CI95=[{mean-half:.6f},{mean+half:.6f}]")
+    print(f"encounters_submerged_higher={np.count_nonzero(contrasts > 0)}/{len(contrasts)}")
     print(f"tag_dates_submerged_higher={sum(x[5]/x[3]>x[4]/x[2] for x in per_tag_date)}/{len(per_tag_date)} dates_submerged_higher={sum(x[2]>x[1] for x in date_rows)}/{len(date_rows)}")
     loo = []
     for i in range(len(contrasts)):

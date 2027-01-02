@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "experiments" / "behaviour-labels" / "inputs.sha256"
 DEPLOYMENTS = ROOT / "experiments" / "behaviour-labels" / "deployments.csv"
 S19A_SHA = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
+CODA_PAIRS_SHA = "61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b"
 # T-1632 bouts.csv: start of the final deep descent in sw15_090b.
 LAST_DEEP_DIVE_090B = 32141
 DEPLOYMENT_SHA = "a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee"
@@ -81,44 +82,61 @@ def load_deployments() -> dict[str, tuple[int, int]]:
     return result
 
 
-def read_calls(path: Path) -> dict[str, dict[str, dict[str, int]]]:
+def read_calls(path: Path, coda_pairs: Path | None) -> dict[str, dict[str, dict[str, int]]]:
     if hashlib.sha256(path.read_bytes()).hexdigest() != S19A_SHA:
         raise SystemExit("S19A hash mismatch")
     out = defaultdict(lambda: defaultdict(lambda: {"shallow": 0, "submerged": 0, "excluded": 0}))
     seen = set()
     with path.open(encoding="utf-8-sig", newline="") as f:
-        for r in csv.DictReader(f):
-            if r.get("Focal", "").strip() not in ("1", "1.0", "True", "TRUE"):
-                continue
-            tag = r.get("Tag", "").strip().lower()
-            day = norm_date(r.get("Date", ""))
-            if not tag or not day:
-                continue
-            bucket = out[tag][day]
-            target = r.get("decision_tree_coda_type", "").strip() == "1+1+3"
-            try:
-                sec = float(r["TsTo"])
-            except (ValueError, KeyError):
-                bucket["excluded"] += int(target)
-                continue
-            if r.get("overlap_pair", "").strip() in ("1", "1.0", "True", "TRUE"):
-                bucket["excluded"] += int(target)
-                continue
-            clicks = r.get("nClicks", "")
-            intervals = tuple(r.get(f"ICI{i}", "") for i in range(1, 41))
-            key = (tag, day, sec, clicks, intervals)
-            if key in seen:
-                continue
-            seen.add(key)
-            bucket.setdefault("_calls", []).append((sec, target))
+        focal_rows = {
+            i: row for i, row in enumerate(csv.DictReader(f), start=2)
+            if row.get("Focal", "").strip() in ("1", "1.0", "True", "TRUE")
+        }
+    excluded_lines = set()
+    if coda_pairs is not None:
+        if hashlib.sha256(coda_pairs.read_bytes()).hexdigest() != CODA_PAIRS_SHA:
+            raise SystemExit("coda-pairs.csv hash mismatch")
+        with coda_pairs.open(encoding="utf-8", newline="") as f:
+            pairs = [
+                (int(row["line"]), int(row["other_line"]))
+                for row in csv.DictReader(f) if row["table"] == "S19A"
+            ]
+        disputed = [(a, b) for a, b in pairs if a in focal_rows and b in focal_rows]
+        excluded_lines = {i for pair in disputed for i in pair}
+        print(f"count=without_disputed_copies double_focal_pairs={len(disputed)} "
+              f"excluded_focal_rows={len(excluded_lines)}")
+    else:
+        print("count=listed_rows")
+    for line, r in focal_rows.items():
+        tag = r.get("Tag", "").strip().lower()
+        day = norm_date(r.get("Date", ""))
+        if not tag or not day:
+            continue
+        bucket = out[tag][day]
+        target = r.get("decision_tree_coda_type", "").strip() == "1+1+3"
+        try:
+            sec = float(r["TsTo"])
+        except (ValueError, KeyError):
+            bucket["excluded"] += int(target)
+            continue
+        clicks = r.get("nClicks", "")
+        intervals = tuple(r.get(f"ICI{i}", "") for i in range(1, 41))
+        key = (tag, day, sec, clicks, intervals)
+        if key in seen:
+            continue
+        seen.add(key)
+        if line in excluded_lines:
+            bucket["excluded"] += int(target)
+            continue
+        bucket.setdefault("_calls", []).append((sec, target))
     return out
 
 
-def score(s19a: Path, s06_dir: Path, *, cut_090b: bool = True) -> list[dict]:
+def score(s19a: Path, s06_dir: Path, *, cut_090b: bool = True, coda_pairs: Path | None = None) -> list[dict]:
     if hashlib.sha256(s19a.read_bytes()).hexdigest() != S19A_SHA:
         raise SystemExit("S19A hash mismatch")
     load_pins(s06_dir)
-    deps, calls = load_deployments(), read_calls(s19a)
+    deps, calls = load_deployments(), read_calls(s19a, coda_pairs)
     rows = []
     trim_seconds = trim_target = trim_all = 0
     for tag, days in calls.items():
@@ -194,9 +212,10 @@ def main() -> None:
     ap.add_argument("--s06-dir", type=Path, required=True)
     ap.add_argument("--self-check", action="store_true")
     ap.add_argument("--details", action="store_true")
+    ap.add_argument("--coda-pairs", type=Path, help="exclude both rows in each pinned pair marked focal on both tags")
     ap.add_argument("--without-090b-cut", action="store_true", help="replay the deployment-end sensitivity")
     a = ap.parse_args()
-    rows = score(a.s19a, a.s06_dir, cut_090b=not a.without_090b_cut)
+    rows = score(a.s19a, a.s06_dir, cut_090b=not a.without_090b_cut, coda_pairs=a.coda_pairs)
     print("tag,date,shallow_s,submerged_s,shallow_n,submerged_n,excluded_n,shallow_per_h,submerged_per_h")
     for r in rows:
         print(f"{r['tag']},{r['date']},{r['shallow_s']},{r['submerged_s']},{r['shallow_n']},{r['submerged_n']},{r['excluded_n']},{r['shallow_hr']:.6g},{r['submerged_hr']:.6g}")
