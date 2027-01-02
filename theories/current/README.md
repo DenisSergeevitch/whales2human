@@ -171,6 +171,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3751 · Surface codas and deep search](surface-to-search.md) All 29 projections fell on one dive without receiver annotations. Check arrival and earlier search on new pairs.
 
+[T-5878 · Which planted sources survive?](exit-selection.md) · [#5878](https://github.com/DenisSergeevitch/whales2human/pull/5878) · 120 of 324 planted multi-pulse sources recovered. Even assigning all 87 missing labels to near, recovery is 91/209 near vs 29/115 far. Within-host lower-tail probability at most 0.00589.
+
 [T-4430 · After a coda on its tag, does a male off Norway go down?](norway-coda-dives.md) · @sergekzhr · [#4430](https://github.com/DenisSergeevitch/whales2human/pull/4430). Far more than in the hours around the coda (+.435), but from the same point of a dive without a recorded coda most of it comes too: +.081 is left (−.098 to +.264, 29 codas on 15 days). No difference shown, a weak tie stays open. The data do not say who made the codas. Next, tags whose lists name the caller.
 
 [T-4475 · Earlier cycles and the dive forecast](past-cycle.md) · A rule using a previous cycle saved 8.80% over 28 supported onsets. The paired advantage changed sign with control timing on nine. Test attributed nonwearer codas on new synchronized tags with earlier support at both comparison moments.

@@ -127,6 +127,8 @@
 
 [T01 · Check clocks on two tags](tag-sync/README.md) · [Table plan](tag-sync/plan.md) · [Audio plan](tag-sync/audio-plan.md) · [Pair audit](tag-sync/results/pairs.csv). Check 253 combinations and 64 waveform pairings.
 
+[T-5878 · Which planted sources survive?](../theories/current/exit-selection.md) · [#5878](https://github.com/DenisSergeevitch/whales2human/pull/5878) · [Plan](exit-selection/plan.md) · [Program](exit-selection/analysis.py) · [Output](exit-selection/result.txt). 120 of 324 planted multi-pulse sources recovered. Even assigning all 87 missing labels to near, recovery is 91/209 near vs 29/115 far. Within-host lower-tail probability at most 0.00589.
+
 [T-5573 · Visible counts and longer returns](../theories/failed/visible-overrun.md) · [Plan](visible-overrun/plan.md) · [Score](visible-overrun/score.py) · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573)
 
 [T-5356 · SB02 coverage](stellwagen-flanks/README.md) · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · All 56 extended windows cross a file boundary.
