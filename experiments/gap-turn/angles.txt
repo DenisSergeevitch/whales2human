@@ -1,0 +1,47 @@
+second clock change 0
+day grid history motion marks original gap rise both no60 buffer missing sparse sensor warning control warning_ungraded control_ungraded
+119 2218 138 1454 316 310 3 39 1 0 12 0 0 0 3 295 0 1
+061 1776 256 1056 80 384 1 57 0 0 0 0 0 0 1 383 0 0
+078 1330 106 1020 55 149 4 23 1 0 0 0 0 0 4 145 0 0
+090 2250 98 1614 94 444 2 80 0 0 0 0 0 0 2 442 0 0
+B issue observed baseline baseline_sq updated_sq fifth_distance_sq
+061c 11760 29.3157 62.7790 1119.7873 1889.0517 5.7783
+078a 13530 89.5955 43.8635 2091.4217 1276.7804 15.8402
+078b 11790 47.4188 80.2252 1076.2595 1832.3874 8.7210
+078b 12870 37.5043 72.4482 1221.0809 2019.9602 16.0017
+078b 18690 36.1563 67.6674 992.9488 1723.1707 12.6986
+090a 30120 92.3572 61.0577 979.6566 453.6673 6.1634
+090b 30060 31.9991 71.4796 1558.7102 2448.3203 4.4050
+119a 6690 84.9253 77.0386 62.2009 4.4658 11.6900
+119b 10260 112.7659 65.7116 2214.1074 1373.0213 8.2660
+119b 24180 69.5756 72.8111 10.4682 175.1772 14.8443
+date observed baseline baseline_sq updated_sq
+061 29.3157 62.7790 1119.7873 1889.0517
+078 52.6687 66.0511 1345.4277 1713.0747
+090 62.1781 66.2686 1269.1834 1450.9938
+119 89.0889 71.8537 762.2588 517.5548
+magnetic scored abstain ungraded dates controls maxreuse 10 0 0 4 47 2 obs base MSE_base MSE_new saved_pct 58.31288 66.73810 1124.16431 1392.66874 -23.88480
+sign tail 6 / 16
+omit 061 scored abstain ungraded dates controls maxreuse 9 0 0 3 40 2 obs base MSE_base MSE_new saved_pct 67.97860 71.02503 716.79608 877.72459 -22.45109
+omit 078 scored abstain ungraded dates controls maxreuse 6 0 0 3 27 2 obs base MSE_base MSE_new saved_pct 60.19427 68.09770 1125.79315 1383.86174 -22.92327
+omit 090 scored abstain ungraded dates controls maxreuse 8 0 0 3 36 2 obs base MSE_base MSE_new saved_pct 57.02447 60.56776 924.80402 1095.66979 -18.47589
+omit 119 scored abstain ungraded dates controls maxreuse 7 0 0 3 33 2 obs base MSE_base MSE_new saved_pct 48.05420 65.45777 1346.31438 1794.38590 -33.28134
+decision retire
+acceleration scored abstain ungraded dates controls maxreuse 10 0 0 4 47 2 obs base MSE_base MSE_new saved_pct 64.79095 68.57255 1494.47242 1670.10452 -11.75211
+without angles scored abstain ungraded dates controls maxreuse 10 0 0 4 39 4 obs base MSE_base MSE_new saved_pct 58.31288 59.38450 1203.64331 1325.07561 -10.08873
+copy flags warnings controls 3 64
+without copies scored abstain ungraded dates controls maxreuse 7 0 0 4 34 2 obs base MSE_base MSE_new saved_pct 63.30086 68.74386 962.95694 1171.81685 -21.68943
+second clock change -3
+day grid history motion marks original gap rise both no60 buffer missing sparse sensor warning control warning_ungraded control_ungraded
+119 2218 138 1458 317 305 3 38 2 0 12 0 1 0 3 289 0 1
+061 1776 256 1057 80 383 2 60 0 0 0 0 0 0 2 381 0 0
+078 1330 106 1022 53 149 4 23 1 0 0 0 0 0 4 145 0 0
+090 2250 98 1619 94 439 3 80 0 0 0 0 0 0 3 436 0 0
+magnetic scored abstain ungraded dates controls maxreuse 12 0 0 4 55 3 obs base MSE_base MSE_new saved_pct 64.44587 66.47955 1093.12606 1233.79961 -12.86892
+second clock change 3
+day grid history motion marks original gap rise both no60 buffer missing sparse sensor warning control warning_ungraded control_ungraded
+119 2218 138 1447 323 310 3 37 1 0 12 0 0 0 3 295 0 1
+061 1776 256 1062 78 380 2 55 0 0 0 0 0 0 2 378 0 0
+078 1330 106 1020 54 150 5 23 1 0 0 0 0 0 5 145 0 0
+090 2250 98 1615 95 442 3 80 0 0 0 0 0 0 3 439 0 0
+magnetic scored abstain ungraded dates controls maxreuse 13 0 0 4 60 3 obs base MSE_base MSE_new saved_pct 62.31524 64.84806 1179.77355 1330.42994 -12.76994
