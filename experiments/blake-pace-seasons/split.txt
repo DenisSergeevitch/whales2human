@@ -1,0 +1,227 @@
+T-2150's two rows for pace come back: +0.35 (+0.15 to +0.62) near, +0.41 (+0.16 to +0.92) far
+
+ble 2019-2020: 734 whales with a pace, mean +0.160, spread 1.019
+ble 2017-2018: 947 whales with a pace, mean -0.124, spread 0.967
+sav 2019-2020: 71 whales with a pace, mean -0.147, spread 0.831
+sav 2017-2018: 38 whales with a pace, mean +0.275, spread 1.209
+wil 2019-2020: 24 whales with a pace, mean -0.998, spread 1.044
+wil 2017-2018: 152 whales with a pace, mean +0.158, spread 0.896
+  ble AMAR501: 267 whales, mean +0.116
+  ble AMAR508: 680 whales, mean -0.219
+  ble AMAR705: 734 whales, mean +0.160
+  sav AMAR505: 29 whales, mean +0.288
+  sav AMAR510: 9 whales, mean +0.233
+  sav AMAR679: 71 whales, mean -0.147
+  wil AMAR379: 120 whales, mean +0.321
+  wil AMAR511: 32 whales, mean -0.456
+  wil AMAR532: 24 whales, mean -0.998
+
+AS SCORED BY T-2150 · all three stations
+  closer than 1.5 km
+    both seasons                       +0.35 (+0.15 to +0.62)  315 pairs, 37 station-days
+      without its heaviest day (78)    +0.38 (+0.16 to +0.67)  237 pairs, 36 station-days
+      every day alike                  +0.47 (+0.17 to +0.82)  315 pairs, 37 station-days
+    2017-2018                          +0.35 (+0.12 to +0.74)  178 pairs, 19 station-days
+      without its heaviest day (78)    +0.41 (+0.13 to +0.83)  100 pairs, 18 station-days
+      every day alike                  +0.42 (+0.07 to +0.93)  178 pairs, 19 station-days
+    2019-2020                          +0.36 (+0.06 to +0.85)  137 pairs, 18 station-days
+      without its heaviest day (29)    +0.41 (+0.07 to +0.94)  108 pairs, 17 station-days
+      every day alike                  +0.52 (+0.08 to +1.07)  137 pairs, 18 station-days
+    2019-2020 less 2017-2018           +0.01 (-0.48 to +0.55)
+  3 km apart or more
+    both seasons                       +0.41 (+0.16 to +0.92)  425 pairs, 22 station-days
+      without its heaviest day (143)   +0.44 (+0.14 to +1.03)  282 pairs, 21 station-days
+      every day alike                  +0.68 (+0.26 to +1.33)  425 pairs, 22 station-days
+    2017-2018                          +0.20 (+0.02 to +0.43)  258 pairs, 11 station-days
+      without its heaviest day (143)   +0.17 (-0.01 to +0.49)  115 pairs, 10 station-days
+      every day alike                  +0.24 (-0.00 to +0.51)  258 pairs, 11 station-days
+    2019-2020                          +0.65 (+0.14 to +1.89)  167 pairs, 11 station-days
+      without its heaviest day (63)    +0.87 (+0.27 to +2.30)  104 pairs, 10 station-days
+      every day alike                  +1.13 (+0.36 to +2.31)  167 pairs, 11 station-days
+    2019-2020 less 2017-2018           +0.45 (-0.10 to +1.73)
+  all distances
+    both seasons                       +0.43 (+0.23 to +0.74)  1252 pairs, 49 station-days
+      without its heaviest day (392)   +0.47 (+0.24 to +0.79)  860 pairs, 48 station-days
+      every day alike                  +0.64 (+0.35 to +0.98)  1252 pairs, 49 station-days
+    2017-2018                          +0.40 (+0.18 to +0.90)  764 pairs, 25 station-days
+      without its heaviest day (392)   +0.47 (+0.18 to +1.01)  372 pairs, 24 station-days
+      every day alike                  +0.57 (+0.20 to +1.08)  764 pairs, 25 station-days
+    2019-2020                          +0.47 (+0.17 to +0.98)  488 pairs, 24 station-days
+      without its heaviest day (146)   +0.53 (+0.19 to +1.09)  342 pairs, 23 station-days
+      every day alike                  +0.72 (+0.30 to +1.24)  488 pairs, 24 station-days
+    2019-2020 less 2017-2018           +0.07 (-0.50 to +0.64)
+
+AS SCORED BY T-2150 · Blake Escarpment alone
+  closer than 1.5 km
+    both seasons                       +0.25 (+0.09 to +0.48)  307 pairs, 32 station-days
+      without its heaviest day (78)    +0.27 (+0.09 to +0.51)  229 pairs, 31 station-days
+      every day alike                  +0.31 (+0.07 to +0.60)  307 pairs, 32 station-days
+    2017-2018                          +0.23 (+0.08 to +0.41)  175 pairs, 17 station-days
+      without its heaviest day (78)    +0.27 (+0.07 to +0.44)  97 pairs, 16 station-days
+      every day alike                  +0.23 (+0.00 to +0.51)  175 pairs, 17 station-days
+    2019-2020                          +0.28 (-0.00 to +0.73)  132 pairs, 15 station-days
+      without its heaviest day (29)    +0.32 (+0.00 to +0.85)  103 pairs, 14 station-days
+      every day alike                  +0.39 (-0.01 to +0.96)  132 pairs, 15 station-days
+    2019-2020 less 2017-2018           +0.04 (-0.28 to +0.53)
+  3 km apart or more
+    both seasons                       +0.43 (+0.16 to +0.95)  424 pairs, 21 station-days
+      without its heaviest day (143)   +0.46 (+0.15 to +1.06)  281 pairs, 20 station-days
+      every day alike                  +0.73 (+0.30 to +1.39)  424 pairs, 21 station-days
+    2017-2018                          +0.22 (+0.04 to +0.47)  257 pairs, 10 station-days
+      without its heaviest day (143)   +0.19 (+0.01 to +0.54)  114 pairs, 9 station-days
+      every day alike                  +0.30 (+0.09 to +0.55)  257 pairs, 10 station-days
+    2019-2020                          +0.65 (+0.14 to +1.89)  167 pairs, 11 station-days
+      without its heaviest day (63)    +0.87 (+0.27 to +2.30)  104 pairs, 10 station-days
+      every day alike                  +1.13 (+0.36 to +2.31)  167 pairs, 11 station-days
+    2019-2020 less 2017-2018           +0.44 (-0.12 to +1.70)
+  all distances
+    both seasons                       +0.36 (+0.20 to +0.63)  1239 pairs, 42 station-days
+      without its heaviest day (392)   +0.39 (+0.20 to +0.67)  847 pairs, 41 station-days
+      every day alike                  +0.54 (+0.28 to +0.85)  1239 pairs, 42 station-days
+    2017-2018                          +0.30 (+0.16 to +0.55)  757 pairs, 22 station-days
+      without its heaviest day (392)   +0.34 (+0.16 to +0.61)  365 pairs, 21 station-days
+      every day alike                  +0.43 (+0.17 to +0.74)  757 pairs, 22 station-days
+    2019-2020                          +0.43 (+0.13 to +0.96)  482 pairs, 20 station-days
+      without its heaviest day (146)   +0.49 (+0.14 to +1.08)  336 pairs, 19 station-days
+      every day alike                  +0.66 (+0.21 to +1.24)  482 pairs, 20 station-days
+    2019-2020 less 2017-2018           +0.13 (-0.26 to +0.68)
+
+EACH STATION AND SEASON FROM ITS OWN MEAN (decides) · all three stations
+  closer than 1.5 km
+    both seasons                       +0.33 (+0.13 to +0.61)  315 pairs, 37 station-days
+      without its heaviest day (78)    +0.36 (+0.15 to +0.66)  237 pairs, 36 station-days
+      every day alike                  +0.43 (+0.15 to +0.84)  315 pairs, 37 station-days
+    2017-2018                          +0.36 (+0.10 to +0.96)  178 pairs, 19 station-days
+      without its heaviest day (78)    +0.44 (+0.12 to +1.08)  100 pairs, 18 station-days
+      every day alike                  +0.52 (+0.06 to +1.27)  178 pairs, 19 station-days
+    2019-2020                          +0.29 (+0.06 to +0.60)  137 pairs, 18 station-days
+      without its heaviest day (29)    +0.33 (+0.07 to +0.66)  108 pairs, 17 station-days
+      every day alike                  +0.35 (+0.08 to +0.71)  137 pairs, 18 station-days
+    2019-2020 less 2017-2018           -0.08 (-0.70 to +0.36)
+  3 km apart or more
+    both seasons                       +0.33 (+0.11 to +0.76)  425 pairs, 22 station-days
+      without its heaviest day (143)   +0.36 (+0.09 to +0.85)  282 pairs, 21 station-days
+      every day alike                  +0.56 (+0.21 to +1.10)  425 pairs, 22 station-days
+    2017-2018                          +0.15 (-0.02 to +0.43)  258 pairs, 11 station-days
+      without its heaviest day (143)   +0.14 (-0.05 to +0.50)  115 pairs, 10 station-days
+      every day alike                  +0.22 (-0.03 to +0.52)  258 pairs, 11 station-days
+    2019-2020                          +0.53 (+0.09 to +1.53)  167 pairs, 11 station-days
+      without its heaviest day (63)    +0.72 (+0.22 to +1.86)  104 pairs, 10 station-days
+      every day alike                  +0.90 (+0.29 to +1.88)  167 pairs, 11 station-days
+    2019-2020 less 2017-2018           +0.38 (-0.12 to +1.39)
+  all distances
+    both seasons                       +0.40 (+0.19 to +0.73)  1252 pairs, 49 station-days
+      without its heaviest day (392)   +0.44 (+0.21 to +0.80)  860 pairs, 48 station-days
+      every day alike                  +0.58 (+0.29 to +0.98)  1252 pairs, 49 station-days
+    2017-2018                          +0.43 (+0.14 to +1.14)  764 pairs, 25 station-days
+      without its heaviest day (392)   +0.52 (+0.15 to +1.31)  372 pairs, 24 station-days
+      every day alike                  +0.67 (+0.20 to +1.38)  764 pairs, 25 station-days
+    2019-2020                          +0.37 (+0.13 to +0.74)  488 pairs, 24 station-days
+      without its heaviest day (146)   +0.42 (+0.15 to +0.82)  342 pairs, 23 station-days
+      every day alike                  +0.49 (+0.20 to +0.88)  488 pairs, 24 station-days
+    2019-2020 less 2017-2018           -0.06 (-0.79 to +0.44)
+
+EACH STATION AND SEASON FROM ITS OWN MEAN (decides) · Blake Escarpment alone
+  closer than 1.5 km
+    both seasons                       +0.24 (+0.09 to +0.42)  307 pairs, 32 station-days
+      without its heaviest day (78)    +0.26 (+0.10 to +0.45)  229 pairs, 31 station-days
+      every day alike                  +0.28 (+0.07 to +0.54)  307 pairs, 32 station-days
+    2017-2018                          +0.19 (+0.05 to +0.39)  175 pairs, 17 station-days
+      without its heaviest day (78)    +0.23 (+0.06 to +0.44)  97 pairs, 16 station-days
+      every day alike                  +0.23 (-0.01 to +0.58)  175 pairs, 17 station-days
+    2019-2020                          +0.28 (+0.03 to +0.63)  132 pairs, 15 station-days
+      without its heaviest day (29)    +0.33 (+0.04 to +0.71)  103 pairs, 14 station-days
+      every day alike                  +0.34 (+0.02 to +0.78)  132 pairs, 15 station-days
+    2019-2020 less 2017-2018           +0.09 (-0.23 to +0.46)
+  3 km apart or more
+    both seasons                       +0.34 (+0.11 to +0.78)  424 pairs, 21 station-days
+      without its heaviest day (143)   +0.37 (+0.10 to +0.87)  281 pairs, 20 station-days
+      every day alike                  +0.60 (+0.25 to +1.15)  424 pairs, 21 station-days
+    2017-2018                          +0.17 (-0.00 to +0.47)  257 pairs, 10 station-days
+      without its heaviest day (143)   +0.16 (-0.03 to +0.56)  114 pairs, 9 station-days
+      every day alike                  +0.28 (+0.05 to +0.58)  257 pairs, 10 station-days
+    2019-2020                          +0.53 (+0.09 to +1.53)  167 pairs, 11 station-days
+      without its heaviest day (63)    +0.72 (+0.22 to +1.86)  104 pairs, 10 station-days
+      every day alike                  +0.90 (+0.29 to +1.88)  167 pairs, 11 station-days
+    2019-2020 less 2017-2018           +0.36 (-0.15 to +1.38)
+  all distances
+    both seasons                       +0.32 (+0.16 to +0.55)  1239 pairs, 42 station-days
+      without its heaviest day (392)   +0.35 (+0.17 to +0.59)  847 pairs, 41 station-days
+      every day alike                  +0.48 (+0.24 to +0.76)  1239 pairs, 42 station-days
+    2017-2018                          +0.27 (+0.11 to +0.59)  757 pairs, 22 station-days
+      without its heaviest day (392)   +0.32 (+0.11 to +0.67)  365 pairs, 21 station-days
+      every day alike                  +0.45 (+0.16 to +0.81)  757 pairs, 22 station-days
+    2019-2020                          +0.37 (+0.12 to +0.77)  482 pairs, 20 station-days
+      without its heaviest day (146)   +0.43 (+0.13 to +0.87)  336 pairs, 19 station-days
+      every day alike                  +0.51 (+0.16 to +0.97)  482 pairs, 20 station-days
+    2019-2020 less 2017-2018           +0.10 (-0.30 to +0.54)
+
+EACH RECORDER FROM ITS OWN MEAN (added after the score) · all three stations
+  closer than 1.5 km
+    both seasons                       +0.25 (+0.10 to +0.44)  315 pairs, 37 station-days
+      without its heaviest day (78)    +0.28 (+0.11 to +0.47)  237 pairs, 36 station-days
+      every day alike                  +0.32 (+0.11 to +0.55)  315 pairs, 37 station-days
+    2017-2018                          +0.22 (+0.03 to +0.50)  178 pairs, 19 station-days
+      without its heaviest day (78)    +0.27 (+0.04 to +0.56)  100 pairs, 18 station-days
+      every day alike                  +0.29 (-0.01 to +0.64)  178 pairs, 19 station-days
+    2019-2020                          +0.29 (+0.06 to +0.60)  137 pairs, 18 station-days
+      without its heaviest day (29)    +0.33 (+0.07 to +0.66)  108 pairs, 17 station-days
+      every day alike                  +0.35 (+0.08 to +0.71)  137 pairs, 18 station-days
+    2019-2020 less 2017-2018           +0.07 (-0.29 to +0.44)
+  3 km apart or more
+    both seasons                       +0.32 (+0.09 to +0.74)  425 pairs, 22 station-days
+      without its heaviest day (143)   +0.35 (+0.08 to +0.83)  282 pairs, 21 station-days
+      every day alike                  +0.53 (+0.18 to +1.06)  425 pairs, 22 station-days
+    2017-2018                          +0.13 (-0.05 to +0.36)  258 pairs, 11 station-days
+      without its heaviest day (143)   +0.12 (-0.08 to +0.40)  115 pairs, 10 station-days
+      every day alike                  +0.16 (-0.06 to +0.42)  258 pairs, 11 station-days
+    2019-2020                          +0.53 (+0.09 to +1.53)  167 pairs, 11 station-days
+      without its heaviest day (63)    +0.72 (+0.22 to +1.86)  104 pairs, 10 station-days
+      every day alike                  +0.90 (+0.29 to +1.88)  167 pairs, 11 station-days
+    2019-2020 less 2017-2018           +0.40 (-0.09 to +1.42)
+  all distances
+    both seasons                       +0.33 (+0.16 to +0.56)  1252 pairs, 49 station-days
+      without its heaviest day (392)   +0.36 (+0.18 to +0.61)  860 pairs, 48 station-days
+      every day alike                  +0.47 (+0.25 to +0.72)  1252 pairs, 49 station-days
+    2017-2018                          +0.29 (+0.09 to +0.67)  764 pairs, 25 station-days
+      without its heaviest day (392)   +0.35 (+0.09 to +0.77)  372 pairs, 24 station-days
+      every day alike                  +0.46 (+0.15 to +0.83)  764 pairs, 25 station-days
+    2019-2020                          +0.37 (+0.13 to +0.74)  488 pairs, 24 station-days
+      without its heaviest day (146)   +0.42 (+0.15 to +0.82)  342 pairs, 23 station-days
+      every day alike                  +0.49 (+0.20 to +0.88)  488 pairs, 24 station-days
+    2019-2020 less 2017-2018           +0.09 (-0.35 to +0.51)
+
+EACH RECORDER FROM ITS OWN MEAN (added after the score) · Blake Escarpment alone
+  closer than 1.5 km
+    both seasons                       +0.21 (+0.06 to +0.39)  307 pairs, 32 station-days
+      without its heaviest day (78)    +0.23 (+0.07 to +0.42)  229 pairs, 31 station-days
+      every day alike                  +0.24 (+0.04 to +0.48)  307 pairs, 32 station-days
+    2017-2018                          +0.14 (-0.02 to +0.32)  175 pairs, 17 station-days
+      without its heaviest day (78)    +0.17 (-0.03 to +0.37)  97 pairs, 16 station-days
+      every day alike                  +0.15 (-0.09 to +0.41)  175 pairs, 17 station-days
+    2019-2020                          +0.28 (+0.03 to +0.63)  132 pairs, 15 station-days
+      without its heaviest day (29)    +0.33 (+0.04 to +0.71)  103 pairs, 14 station-days
+      every day alike                  +0.34 (+0.02 to +0.78)  132 pairs, 15 station-days
+    2019-2020 less 2017-2018           +0.14 (-0.17 to +0.52)
+  3 km apart or more
+    both seasons                       +0.33 (+0.10 to +0.76)  424 pairs, 21 station-days
+      without its heaviest day (143)   +0.36 (+0.09 to +0.86)  281 pairs, 20 station-days
+      every day alike                  +0.57 (+0.22 to +1.12)  424 pairs, 21 station-days
+    2017-2018                          +0.14 (-0.03 to +0.39)  257 pairs, 10 station-days
+      without its heaviest day (143)   +0.14 (-0.07 to +0.44)  114 pairs, 9 station-days
+      every day alike                  +0.22 (+0.02 to +0.46)  257 pairs, 10 station-days
+    2019-2020                          +0.53 (+0.09 to +1.53)  167 pairs, 11 station-days
+      without its heaviest day (63)    +0.72 (+0.22 to +1.86)  104 pairs, 10 station-days
+      every day alike                  +0.90 (+0.29 to +1.88)  167 pairs, 11 station-days
+    2019-2020 less 2017-2018           +0.39 (-0.11 to +1.40)
+  all distances
+    both seasons                       +0.29 (+0.14 to +0.52)  1239 pairs, 42 station-days
+      without its heaviest day (392)   +0.32 (+0.15 to +0.56)  847 pairs, 41 station-days
+      every day alike                  +0.44 (+0.22 to +0.70)  1239 pairs, 42 station-days
+    2017-2018                          +0.22 (+0.06 to +0.50)  757 pairs, 22 station-days
+      without its heaviest day (392)   +0.26 (+0.06 to +0.55)  365 pairs, 21 station-days
+      every day alike                  +0.37 (+0.11 to +0.67)  757 pairs, 22 station-days
+    2019-2020                          +0.37 (+0.12 to +0.77)  482 pairs, 20 station-days
+      without its heaviest day (146)   +0.43 (+0.13 to +0.87)  336 pairs, 19 station-days
+      every day alike                  +0.51 (+0.16 to +0.97)  482 pairs, 20 station-days
+    2019-2020 less 2017-2018           +0.15 (-0.22 to +0.58)

@@ -70,6 +70,8 @@
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5562](https://github.com/DenisSergeevitch/whales2human/pull/5562) · No discovery changed. [The timing screen](experiments/tag-sync/README.md) recovers a known hour discrepancy and two clip offsets. Absolute clocks and caller attribution remain unresolved.
 
+2027-01-02 · @solucas1 with Claude Code · [#5755](https://github.com/DenisSergeevitch/whales2human/pull/5755) · No verdict changed and the progress bar is unchanged. The README row of [T-2150](discoveries/shared-reach.md) now says that three other recorders inside the Gulf of Maine do show a common pace ([T-2388](discoveries/gulf-second-look.md)). [T-2150 by season](experiments/blake-pace-seasons/README.md): together the far pairs (three stations, all but one pair from Blake Escarpment) hold, alone only 2019-2020 stays clear of zero. Exploratory.
+
 2027-01-01 · @AlexandrYZ with OpenAI Codex · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · No discovery changed. [T-2331 · Size of the next vertical move](theories/failed/vertical-distance.md) tested unsigned displacement on the same tracks. The latest step lost to memory and the seasons disagreed. The published depth and signed speed results stand.
 
 2027-01-01 · @nadezhdaz with OpenAI Codex · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573) · No discovery changed. [T-5573](theories/failed/visible-overrun.md) failed its directional test on reused dates. A pooled lead reversed in matched pairs. No progress check changed. The March 2 audit ties seven losses to two excess entries in line 779. The decision stands.
@@ -1286,6 +1288,8 @@
 2026-12-30 · @eugeneasib with OpenAI Codex · [#5172](https://github.com/DenisSergeevitch/whales2human/pull/5172) · No discovery changed. [T-5172](theories/current/signal-choice.md) tested six per-signal choices in development. On 240 fresh synthetic backgrounds the selected rule C25 produced 5 correct pairs versus 72 for D2 at equal delays in P5. False full labels on fourth omissions fell from 89 to 3 per 480. The coverage loss was strongly directional. In 18 of 36 cells even the best retrospective choice among the three component outputs fell short of 216 pairs. No change to a field finding or progress check.
 
 2026-12-28 · @ormeilu · [#4303](https://github.com/DenisSergeevitch/whales2human/pull/4303) · No discovery changed. [T-4303](theories/failed/search-layer.md) missed its 1% search-time forecast target on both reused pairs. Past feeding depths do not establish prey distribution or receipt of a buzz. The listener stage stays unchanged.
+
+2027-01-02 · @maximlafe with Codex · [#5756](https://github.com/DenisSergeevitch/whales2human/pull/5756). No discovery changed. [T01 · The next 20 seconds of search](theories/failed/prompt-search.md) failed even with prompt interruptions retained. A ten-gap alert matched only 39 of 751 cue seconds. Arrival and hearing remain unknown.
 
 2026-12-26 · @eugeneasib with OpenAI Codex · [#3590](https://github.com/DenisSergeevitch/whales2human/pull/3590) · No discovery changed. [T-3590](experiments/prey-layer-control/README.md) One observed tag supplied the depth profile. Pairs and responses are simulated. Layer depth is a proxy.
 
