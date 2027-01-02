@@ -44,7 +44,7 @@ None of this changes the verdict ([output](../../experiments/virginia-summer/res
 
 ## What it means
 
-- **The caller goes on through the summer,** and only by night. With the [earlier recordings](https://github.com/codeproger/whales2human/blob/f824556242cb133d906d36fd9a8b24762cad92d8/theories/current/virginia-ticks.md#what-we-found) it is there from March to August, in different years and at two spots 4 km apart.
+- **The caller goes on through the summer,** and only by night. With the [earlier recordings](https://github.com/codeproger/whales2human/blob/f824556242cb133d906d36fd9a8b24762cad92d8/theories/current/virginia-ticks.md#what-we-found) it is there from March to August, in different years and at three spots within a few kilometres. *Corrected on 2 January 2027 by @buftio ([#5811](https://github.com/DenisSergeevitch/whales2human/pull/5811)): we first wrote two spots. The recorder of 2018 [had been dragged some 3 km](../../experiments/dragged-lander/README.md) on 26 June.*
 - **It keeps the hours of the New Jersey chorus, and in July nearly its every-night habit, but not in August.** That makes the same kind of caller neither proven nor unlikely. It is another year, place and depth.
 - **For the click tables** of [T-2986](../../tools/whale-minutes.md) these nights change nothing. It listened to 63 of our night recordings of July and August, and 34 of them hold a row of double clicks. But its tables have no whale in any of the 63, because from 26 June 2018 the delays at this recorder [no longer fit the array](../../tools/whale-minutes.md). *Corrected on 27 December 2026: we first wrote that we had not looked, and that one should leave these hours out.*
 

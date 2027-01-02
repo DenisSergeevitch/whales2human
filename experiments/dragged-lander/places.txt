@@ -1,0 +1,29 @@
+recorder     report page  archive to drop  drop to floor estimate
+BLE2017-501  AR25      4         2877.7 m                 102.4 m
+CHB2017-507  AR25      4            0.0 m                  96.3 m
+HAT2017-509  AR25      4            0.0 m                  52.5 m
+JAX2017-504  AR25      4            0.0 m                 158.9 m
+SAV2017-510  AR25      4            0.0 m                 211.7 m
+WIL2017-511  AR25      4            0.0 m                   0.0 m
+BLE2018-508  EN615     5            0.0 m                  89.0 m
+CHB2018-493  EN615     5            0.0 m                 118.0 m
+HAT2018-381  EN615     5            0.0 m                  53.0 m
+JAX2018-494  EN615     5            1.6 m                 214.1 m
+SAV2018-505  EN615     5            0.0 m                 249.2 m
+VAC2018-506  EN615     5            0.0 m                  18.1 m
+WIL2018-379  EN615     5            0.0 m                 253.7 m
+BLE2018-384  EN626     5            0.0 m                  35.9 m
+CHB2018-507  EN626     5            0.4 m                 258.6 m
+HAT2018-501  EN626     5            0.4 m                 213.2 m
+JAX2018-511  EN626     5            0.4 m                  52.1 m
+SAV2018-509  EN626     5            0.0 m                 160.1 m
+VAC2018-510  EN626     5            0.0 m                   3.3 m
+WIL2018-504  EN626     5            9.6 m                 277.0 m
+BLE2019-705  AR040     6            3.2 m                  59.8 m
+CHB2019-706  AR040     6            3.1 m                  29.4 m
+HAT2019-378  AR040     6            1.5 m                 113.5 m
+SAV2019-679  AR040     6            1.6 m                 160.8 m
+VAC2019-510  AR040     6            0.0 m                  23.0 m
+WIL2019-532  AR040     6            1.5 m                 237.2 m
+25 of 26 are listed within 10 m of the drop
+No place in these four tables: 2022, 2023, 2024, AE22023-705, JAX2020-495, WIL2020-371

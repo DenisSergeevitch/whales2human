@@ -36,6 +36,8 @@ In the test above we knew the clicks before we saw the temperature. So we took c
 
 ![Two panels. Left: the gap in every recording of July and August 2018 with a row of double clicks, and the line foretold from the temperature. Until 26 July most dots lie on the line or just below it, from 27 July on most lie about 5% above it, and both rise and fall with the line. Right: the means of the 62 nights against the temperature. They fall from 4.8 ms at 10 °C to 4.1 ms at 13 °C, like the nights of spring 2019, in part above them.](../../experiments/virginia-warmth/virginia-forecast.png)
 
+*Added on 2 January 2027 by @buftio ([#5811](https://github.com/DenisSergeevitch/whales2human/pull/5811)): it was not the spot of VAC2018-510. Four days before these nights the recorder had been [dragged some 3 km](../../experiments/dragged-lander/README.md) to the north-northeast, and its thermometer with it. So this summer comes from a third spot. The verdicts stay. The change per degree held at a new place, and the level was foretold from a recorder some 3 km away.*
+
 | Foretold | Found in 771 recordings with a row, all 62 nights | Verdict by the plan |
 |---|---|---|
 | The gap changes by −4.7% per degree (−5.3 to −4.0) | **−4.3%** (−5.6 to −3.0). −4.7% lies inside. With a level for every 14 nights −4.0% (−5.5 to −2.6). As strong on none of 70 wrong dates | **the forecast holds** |
@@ -93,7 +95,7 @@ These are looks at the springs of 2019 and 2020. We looked for what could fool u
 - **Not which animal.** Crabs and squid are as warm as the water too. A change of 4.7% per degree fits a sound made by muscle, it does not prove one.
 - **Other animals may take over.** Animals with a shorter gap could come when the water gets warm, even to the same place. The best test is one animal within one night, and we have too few cases for it: 32 pairs of trains from one direction, about an hour apart, give −2.6% (−5.1 to +0.7). This fits the whole link and also no link. Trains from different directions in one night give −4.4% (−6.9 to −2.6, 193 pairs on 47 nights), but those are different callers. In the summer of 2018 the two sets of gaps that are heard all summer each follow the water. That speaks against it, but a set can hold more than one animal.
 - **Something else in the water.** Currents or another water mass come and go with the temperature. We cannot tell them apart.
-- **Two spots, 4 km apart.** The summer of 2018 is new clicks from an old spot. Whether the same holds elsewhere, we do not know.
+- **Three spots within a few kilometres.** Whether the same holds elsewhere, we do not know. *Corrected on 2 January 2027 by @buftio ([#5811](https://github.com/DenisSergeevitch/whales2human/pull/5811)): we first wrote two spots, and that the summer of 2018 came from an old one. [The recorder had been dragged](../../experiments/dragged-lander/README.md).*
 
 ## What it changes
 
