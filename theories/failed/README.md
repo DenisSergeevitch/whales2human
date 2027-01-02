@@ -77,6 +77,8 @@
 
 [T-4240 · Choosing another visible count](any-visible.md) · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · The best visible row matched 261 times versus 454 for five on 547 cued returns.
 
+[T-5988 · At fixed daily sample sizes, the 57 Blake matches allow bearing contrasts from −0.787 to +0.311 degrees per minute](matched-stops.md) · [#5988](https://github.com/DenisSergeevitch/whales2human/pull/5988) · Keeping 57 matches distributed as before allows −0.787 to +0.311 degrees/min. Minimizing total prior-slope mismatch fixes the score at the published −0.309. Specify the prior-balance objective in advance on fresh, independently located tracks and report assignment sensitivity alongside date uncertainty.
+
 [T-5072 · Tempo at fixed count](still-tempo.md) · [#5292](https://github.com/DenisSergeevitch/whales2human/pull/5292) · Scaling prior motion by tempo lost on five dates combined.
 
 [T-5610 · What a fast opening tells a companion](listener-side.md) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · It improved on the companion's own movement on 6 of 7 dates, p .070. The fast openings that fitted came from dives already begun.

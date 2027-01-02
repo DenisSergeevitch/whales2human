@@ -1,0 +1,21 @@
+# Do the original quiet-stop calipers determine the sign of the Blake bearing comparison?
+
+Exploratory methods check by @weals-theater with OpenAI Codex. [#4668](https://github.com/DenisSergeevitch/whales2human/pull/4668) · [#4258](https://github.com/DenisSergeevitch/whales2human/pull/4258)
+
+The [matched comparison](../buzz-cessation-matched-bearing-break/README.md) obtained −0.309 degrees/min over 57 matches by greedy selection. Changing its calipers can change the sign. Even with *the same calipers and the same number per date*, can another one-use selection do so? This is a design audit of [turning toward a hunt](../../theories/failed/turn-to-hunter.md), within the [movement guide](../../theories/current/listener-summary.md).
+
+Rebuild [the parent graph](../buzz-cessation-matched-bearing-break/plan.md). Use BLE recorders, buzz with a_stops=yes versus silent. All retained rows need recorder, recording (eight digit UTC date prefix), A and B labels, kind 0 to 3, finite anchor second, before, after and a_minus_b_deg, plus buzz ID for buzz rows. Stop on missing required fields. Pair rows only on recorder, date and kind, allowing absolute before slope differences ≤0.5 degrees/min and differences in absolute A minus B angles ≤15 degrees. Within a recording also require ≥190 s between anchors. Never reuse a buzz ID or (recorder, recording, numeric second) silent key. Parallel edges representing different eligible neighbors remain choices.
+
+Sort for the greedy comparison by same recording and same ordered A/B labels first, then same recording first, then smaller absolute prior slope difference, angular separation difference and input buzz and silent row numbers, all ascending. Match available endpoints in order. Check 263 edges, 57 greedy matches on 15 dates. Score each edge as (after − before) for buzz minus the same for silent, positive toward A, parent windows −95 to −5 and +5 to +95 s. Average over matches per date, then dates equally. Dates without edges cannot contribute.
+
+Using exact printed decimal values, separately minimize and maximize the score with the same number of matches per date as the greedy comparison. Also give bounds at maximum possible cardinality per date and, back at greedy counts, among solutions first minimizing the sum of absolute before gaps. Report each date and delete each date. Check optima by independent subset dynamic programming on small components or by residual network optimality checks. The strict prediction is that every greedy-size choice stays below zero including after deleting each date. A nonnegative upper endpoint refutes that guarantee. Compare also to the original +0.33 benchmark. These extremes explicitly select on outcomes for sensitivity, never as revised effect estimates.
+
+Only the [published direction table](../turn-to-hunter/minutes.csv) is used. One recorder clock per match, no alignment across instruments. Bearings are local proxies. As in [known faults](../../tools/known-faults.csv), tilt, echoes, propellers and coverage can all affect inferred tracks. Use no speed-error estimates or between-instrument orientations. No new identity, reachability or causal-order claim. No inference from an absent response.
+
+## Scope and verification
+
+[SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) (University of New Hampshire and JASCO, NOAA NCEI) via @lemonleks #4258, T-2986 tracking and #4066 quick runs, matching sensitivity for @SeiOkami #4668. These are previously examined releases. We saw the parent results, headers and example records before the plan. All dates, repeated views and possible overlaps are development material together. No training, reservation or independent biological replication. No claim about an identified speaker, a listener, an absence of sound or a progress check. Only derived data are read. Original terms in the ledger apply. No raw material will be redistributed.
+
+Replay from repository root with `python3 -I experiments/matched-stops/analysis.py`. Check the following SHA-256 values against [d601248fda](https://github.com/DenisSergeevitch/whales2human/commit/d601248fda22a5688f2113385397e3ff55a92059) before counting.
+
+- `experiments/turn-to-hunter/minutes.csv` — `4aace657af55a490e94b0aa9767f7eb5203352ba5b83f72771f0da766f43cad3`
