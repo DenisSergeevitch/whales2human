@@ -17,7 +17,7 @@ def checked(path, digest):
 
 
 def credit(x, y):
-    return Fraction(1, 2) if not x or not y else int(x * y > 0)
+    return Fraction(1, 2) if not x or not y else Fraction(int(x * y > 0))
 
 
 def analyse(label, groups):

@@ -1,0 +1,51 @@
+{
+  "gates": {
+    "gain": true,
+    "absolute_sensitivity": false,
+    "sham_upper": false,
+    "sham_diff": true,
+    "event_coverage": true
+  },
+  "supported": false,
+  "diff": {
+    "regime": 0,
+    "D": 30,
+    "contrast": "A-B",
+    "sensitivity_diff": 0.43944444444444447,
+    "sens_lo": 0.42833333333333334,
+    "sens_hi": 0.45055555555555554,
+    "sham_diff": 0.011111111111111112,
+    "sham_lo": -0.005555555555555556,
+    "sham_hi": 0.028888888888888888
+  },
+  "on_time": [
+    0.4633333333333333,
+    0.02388888888888889
+  ],
+  "sham_false": [
+    55,
+    45
+  ],
+  "sham_wilson_upper": [
+    0.07560591953856882,
+    0.06335636644572366
+  ],
+  "event_coverage": [
+    1.0,
+    1.0
+  ],
+  "halves": [
+    {
+      "sensitivity_A": 0.4622222222222222,
+      "sensitivity_B": 0.03222222222222222,
+      "sham_A": 0.05555555555555555,
+      "sham_B": 0.057777777777777775
+    },
+    {
+      "sensitivity_A": 0.46444444444444444,
+      "sensitivity_B": 0.015555555555555555,
+      "sham_A": 0.06666666666666667,
+      "sham_B": 0.042222222222222223
+    }
+  ]
+}

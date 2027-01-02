@@ -153,6 +153,8 @@ timing accuracy. We kept the original denominators and rotations for all three r
   against 7.11% by date).
 - **Above 10 ms** there were 255 against 253.83 (93.01% against 91.37%).
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) it is 246 against 246.06 (93.03% against 91.55%). The answer stays inconclusive.
+
 Allow each start to vary by ±0.05 ms with intervals fixed. Across
 feasible relative shifts the pairwise bounds are 0–20 flags below
 0.1 ms and 27–27 at 10 ms. A shared mark can prevent simultaneous

@@ -1,0 +1,42 @@
+3 Ali 102 {'B_history': 3, 'A_age': 8, 'A_history': 1, 'scored': 89, 'last': 1}
+3 Daren 95 {'B_history': 3, 'scored': 77, 'A_age': 15}
+4 Ali 74 {'B_history': 6, 'A_age': 15, 'A_history': 3, 'scored': 49, 'last': 1}
+4 Daren 142 {'B_history': 3, 'scored': 58, 'A_age': 78, 'A_history': 3}
+8 Ali 82 {'B_history': 3, 'scored': 41, 'A_age': 38}
+8 Daren 53 {'B_history': 3, 'A_age': 34, 'A_history': 1, 'scored': 14, 'last': 1}
+9 Ali 49 {'B_history': 3, 'A_age': 13, 'A_history': 2, 'scored': 30, 'last': 1}
+9 Daren 79 {'B_history': 3, 'scored': 51, 'A_age': 25}
+All errors in ms. Gain relative to baseline.
+8 array          55  base 40.106960  spectrum 43.032974  median 20.628977  gain -7.296%  W/L/T 13/42/0
+unique A 31
+Ali              41  base 33.250846  spectrum 37.691833  median 12.600229  gain -13.356%  W/L/T 4/37/0
+Daren            14  base 60.185581  spectrum 58.674887  median 44.141741  gain +2.510%  W/L/T 9/5/0
+first half       27  base 38.833461  spectrum 42.250890  median 22.167679  gain -8.800%  W/L/T 7/20/0
+second half      28  base 41.334978  spectrum 43.787126  median 19.145229  gain -5.932%  W/L/T 6/22/0
+both linked      26  base 31.307321  spectrum 35.401253  median 18.630108  gain -13.077%  W/L/T 4/22/0
+three linked     23  base 32.412994  spectrum 37.215806  median 19.876359  gain -14.818%  W/L/T 2/21/0
+post hoc: leave one A out, excess 2.504905 to 3.569242 ms
+post hoc: own median closer than spectrum 47
+B Ali t=15.1021953 A=14.8088008 observed=141.28906 baseline=152.54258 full=163.56559
+B Ali t=13.1064531 A=12.9725742 observed=229.47266 baseline=161.14583 full=169.83844
+shift mean 43.072027  as good 246/520
+4 array         107  base 57.598231  spectrum 59.250374  median 48.082031  gain -2.868%  W/L/T 26/81/0
+unique A 77
+Ali              49  base 67.862225  spectrum 68.758204  median 68.313058  gain -1.320%  W/L/T 18/31/0
+Daren            58  base 48.926926  spectrum 51.217897  median 30.990302  gain -4.682%  W/L/T 8/50/0
+first half       53  base 84.024378  spectrum 84.937319  median 70.623231  gain -1.087%  W/L/T 16/37/0
+second half      54  base 31.661457  spectrum 34.039113  median 25.958261  gain -7.510%  W/L/T 10/44/0
+both linked      26  base 34.366971  spectrum 36.078321  median 31.211989  gain -4.980%  W/L/T 8/18/0
+three linked     18  base 23.749096  spectrum 26.864693  median 13.334201  gain -13.119%  W/L/T 3/15/0
+9 array          81  base 37.352895  spectrum 36.456487  median 15.934703  gain +2.400%  W/L/T 48/33/0
+unique A 60
+Ali              30  base 38.367523  spectrum 38.617072  median 17.416406  gain -0.650%  W/L/T 12/18/0
+Daren            51  base 36.756055  spectrum 35.185555  median 15.063113  gain +4.273%  W/L/T 36/15/0
+first half       40  base 37.850839  spectrum 37.366517  median 17.579395  gain +1.280%  W/L/T 22/18/0
+second half      41  base 36.867097  spectrum 35.568653  median 14.330126  gain +3.522%  W/L/T 26/15/0
+both linked      21  base 33.827899  spectrum 32.981792  median 18.193638  gain +2.501%  W/L/T 11/10/0
+three linked     13  base 29.458300  spectrum 28.932581  median 14.838642  gain +1.785%  W/L/T 7/6/0
+8 H0             55  base 38.472243  spectrum 40.092975  median 20.628977  gain -4.213%  W/L/T 15/40/0
+8 H1             55  base 37.341319  spectrum 36.938706  median 20.628977  gain +1.078%  W/L/T 42/13/0
+8 H2             55  base 37.883743  spectrum 39.931941  median 20.628977  gain -5.407%  W/L/T 19/36/0
+Primary criterion False Robustness criterion False

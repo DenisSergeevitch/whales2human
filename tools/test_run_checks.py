@@ -48,6 +48,7 @@ def main() -> None:
         "tools/test_five_questions.py",
         "tools/test_ledger_pilot.py",
         "tools/test_listener_family.py",
+        "tools/test_no_answer.py",
         "tools/test_onset_bench.py",
         "tools/test_originals.py",
         "tools/test_pair_inventory.py",
@@ -56,9 +57,11 @@ def main() -> None:
         "tools/test_prior_work_scan.py",
         "tools/test_recheck.py",
         "tools/test_relations.py",
+        "tools/test_replay_merges.py",
         "tools/test_replays.py",
         "tools/test_shared_clicks.py",
         "tools/test_source_wear.py",
+        "tools/test_try_faults.py",
         "tools/test_who_was_asked.py",
     ):
         assert listed.count(expected) == 1, f"expected exactly one {expected} in {listed}"

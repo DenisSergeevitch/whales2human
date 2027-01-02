@@ -1,0 +1,12 @@
+arm N C R distinct_C distinct_R
+internal 48 48 0 48 0
+different_index 48 48 0 48 0
+echo 48 0 48 0 48
+off_grid 48 0 48 0 48
+weak 48 0 42 0 0
+noisy 48 0 40 0 0
+missing 48 0 48 0 48
+repeat 48 0 48 0 48
+new_internal 48 48 0 48 0
+new_off_grid 48 0 48 0 48
+tone 48 0 0 0 0

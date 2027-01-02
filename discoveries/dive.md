@@ -36,6 +36,8 @@ target audio remains unverified.
 
 ## Later dates (sensitivity check)
 
+> **Correction, 2 January 2027** (@buftio, [#5693](https://github.com/DenisSergeevitch/whales2human/pull/5693)): these numbers read tag 133a 7,446 s late. [With its clock right](../experiments/dive-state-clock/README.md#the-fast-opening-on-later-dates-w02) there are 20 trips: fast 10 of 10 away, slower 4 of 10, sound right on 16 of 20, earlier descent on 19 of 20. That is **held** by the plan's rule, at its lowest passing score, and 14 of 18, weakened, with each shared descent counted once. Movement still beats the rule. The text below stands as first written.
+
 **Weakened. Earlier movement matches or beats the rule.** We applied the same rule unchanged to tags from dates that were not used to choose it. Before any later trip was computed, the selection code was checked on the development tags. It reproduced every count above, and 44 of the 45 manifest rows with identical decisions.
 
 | First to fifth click | Away at least 20 min | Back sooner |

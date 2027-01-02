@@ -1,0 +1,63 @@
+Stage A. Directions of the release turned back to the array T-2038 used.
+Exploratory reproduction. Not a new test. The floors decide the check. The loss counts do not.
+
+2022 recordings 3654, admitted clicks 2114026, admitted with echo true 4274, bouts 450, listeners 718, caller rows left out 0
+2023 recordings 3030, admitted clicks 2050427, admitted with echo true 4137, bouts 344, listeners 677, caller rows left out 0
+2024 recordings 2695, admitted clicks 1494012, admitted with echo true 5291, bouts 305, listeners 579, caller rows left out 0
+
+score stage A, earlier directions
+2022+2024
+6349 recordings, 755 bouts in 629 recordings on 207 days
+  1. listeners, clicking after minus before      -0.011  95% [-0.028, +0.003]  1078 listeners at 528 beginnings, 54 weeks. Before: 0.275 of the time
+     random moments of the same recordings       +0.001, 95% of them between -0.014 and +0.015
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording -0.015  95% [-0.051, +0.020]  0.130 against 0.145, 755 bouts, 62 weeks
+    -> NOT ANSWERED, at most half as often again
+Without a vote
+  the caller's own usual clicks, after minus before -0.042  95% [-0.057, -0.028]  a whale that does change
+  30 s before and after                          -0.018  95% [-0.038, -0.000]  1234 listeners
+  120 s before and after                         +0.002  95% [-0.014, +0.017]  721 listeners
+  listeners that clicked a quarter of the time   -0.147  95% [-0.169, -0.124]  503. Random moments -0.123
+  the louder half of the callers                 -0.012  95% [-0.032, +0.007]  535 listeners
+  pace of the listeners, change of its logarithm -0.014  95% [-0.040, +0.014]  156 listeners
+  hunting whales 1 to 2 hours after a bout       +0.101  95% [-0.014, +0.217]  1.12 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.081  95% [-0.022, +0.189]  0.89 whales on average
+  hunting whales 8 to 24 hours after a bout      +0.008  95% [-0.058, +0.080]  0.72 whales on average
+
+2023
+3030 recordings, 344 bouts in 282 recordings on 84 days
+  1. listeners, clicking after minus before      -0.015  95% [-0.035, +0.009]  574 listeners at 235 beginnings, 25 weeks. Before: 0.286 of the time
+     random moments of the same recordings       -0.004, 95% of them between -0.024 and +0.017
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording +0.017  95% [-0.051, +0.085]  0.169 against 0.151, 344 bouts, 30 weeks
+    -> open
+Without a vote
+  the caller's own usual clicks, after minus before -0.026  95% [-0.048, -0.008]  a whale that does change
+  30 s before and after                          -0.008  95% [-0.026, +0.015]  654 listeners
+  120 s before and after                         -0.019  95% [-0.035, +0.001]  384 listeners
+  listeners that clicked a quarter of the time   -0.117  95% [-0.151, -0.076]  293. Random moments -0.124
+  the louder half of the callers                 -0.019  95% [-0.049, +0.014]  278 listeners
+  pace of the listeners, change of its logarithm -0.002  95% [-0.024, +0.018]  95 listeners
+  hunting whales 1 to 2 hours after a bout       +0.150  95% [-0.055, +0.338]  1.49 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.197  95% [-0.055, +0.462]  1.24 whales on average
+  hunting whales 8 to 24 hours after a bout      +0.111  95% [-0.075, +0.340]  1.05 whales on average
+
+Floors
+cases 2022+2024: 1006 of 1047, floor 943: PASS
+cases 2023: 547 of 559, floor 476: PASS
+score 2022+2024: -0.010745207174, distance 0.000745207174 from -0.010, limit 0.015: PASS
+score 2023: -0.015243902439, distance 0.004243902439 from -0.011, limit 0.020: PASS
+bouts found: 1044 of 1069 (not a floor)
+bouts found 2022: 431 of 439 (not a floor)
+bouts found 2023: 324 of 332 (not a floor)
+bouts found 2024: 289 of 298 (not a floor)
+stage A: PASS
+
+Loss counts, counted with the check, do not decide it
+published bouts not found: 25
+no clicks in the window: 0
+none within 6°: 0
+the screen: 25
+published cases not found: 53
+beginning not found: 48
+beginning found, listener not within 4°: 5

@@ -1,0 +1,16 @@
+$ python3 chance.py practice-rows.csv practice-pairs.csv calls.csv
+made-up tests with 720 slow ends and 1039 ends at full pace in 89 encounters, 56 of them with both, worth 10.0 equal ones
+practice rows of the gulf: 134 rows within 10 s after 58, 36% of them of the same voice; chance by likeness: 2% 3% 16% 31% 55% 80% 91% 92% 91%
+  full stops, 0% of the slow ends            left 1.01, range 0.76 to 1.30 | of 100 tests: 99 NO SIGN OF A FULL STOP, 1 SOMETIMES A FULL STOP
+  full stops, 25% of the slow ends           left 0.84, range 0.63 to 1.10 | of 100 tests: 78 NO SIGN OF A FULL STOP, 11 FEWER ROWS AT FIRST, 7 SOMETIMES A FULL STOP, 2 OPEN, it hangs on the low mark, 2 OPEN
+  full stops, 50% of the slow ends           left 0.64, range 0.48 to 0.84 | of 100 tests: 54 OPEN, 21 SOMETIMES A FULL STOP, 11 OPEN, it hangs on the low mark, 11 FEWER ROWS AT FIRST, 3 NO SIGN OF A FULL STOP
+  full stops, 75% of the slow ends           left 0.43, range 0.32 to 0.57 | of 100 tests: 85 OPEN, 9 A FULL STOP, 6 OPEN, it hangs on the low mark
+  full stops, 100% of the slow ends          left 0.25, range 0.17 to 0.34 | of 100 tests: 98 A FULL STOP, 1 OPEN, 1 OPEN, it hangs on the low mark
+  a pause 5 s longer after every slow end    left 0.63, range 0.47 to 0.83 | of 100 tests: 60 OPEN, 24 FEWER ROWS AT FIRST, 9 OPEN, it hangs on the low mark, 7 NO SIGN OF A FULL STOP
+practice rows of the pacific: 535 rows within 10 s after 211, 30% of them of the same voice; chance by likeness: 4% 7% 14% 23% 50% 68% 83% 82% 79%
+  full stops, 0% of the slow ends            left 0.99, range 0.62 to 1.44 | of 100 tests: 74 OPEN, it hangs on the low mark, 26 OPEN
+  full stops, 25% of the slow ends           left 0.76, range 0.49 to 1.14 | of 100 tests: 59 OPEN, 41 OPEN, it hangs on the low mark
+  full stops, 50% of the slow ends           left 0.58, range 0.33 to 0.90 | of 100 tests: 96 OPEN, 4 OPEN, it hangs on the low mark
+  full stops, 75% of the slow ends           left 0.35, range 0.18 to 0.59 | of 100 tests: 82 OPEN, 18 OPEN, it hangs on the low mark
+  full stops, 100% of the slow ends          left 0.14, range -0.00 to 0.28 | of 100 tests: 89 OPEN, it hangs on the low mark, 11 OPEN
+  a pause 5 s longer after every slow end    left 0.70, range 0.43 to 1.08 | of 100 tests: 78 OPEN, 22 OPEN, it hangs on the low mark

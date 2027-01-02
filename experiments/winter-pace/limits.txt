@@ -1,0 +1,24 @@
+Raw pace, compared only within a week
+  winter, 23 weeks with both: -3.4% (-11.8 to +4.8)
+  summer, 39 weeks with both: -9.0% (-11.9 to -6.3)
+  winter less summer: +6.2% (-3.5 to +15.8)
+Longer blocks in place of weeks
+  14 days, start moved by 0: -1.4% (-7.1 to +4.9)
+  14 days, start moved by 7: -1.4% (-7.5 to +5.5)
+  28 days, start moved by 0: -1.4% (-7.4 to +5.7)
+  28 days, start moved by 14: -1.4% (-7.4 to +5.0)
+Pulse spacing less its usual value, by day less evening
+  winter: +8.3% (+3.1 to +14.7)
+  summer: -5.9% (-11.8 to -0.1)
+Spread of the pace less its usual value, logarithm: clean 0.198 clear 0.195
+Power with the real hours, the sign of each week turned at random, 500 runs
+  0% after the usual pace is taken off, as in power.txt: holds 4%, not clear 2%, not there at the size of summer 92%, the opposite 2%
+  0% in the raw pace: holds 4%, not clear 2%, not there at the size of summer 92%, the opposite 2%
+  3% after the usual pace is taken off, as in power.txt: holds 22%, not clear 7%, not there at the size of summer 71%, the opposite 0%
+  3% in the raw pace: holds 17%, not clear 7%, not there at the size of summer 76%, the opposite 0%
+  5% after the usual pace is taken off, as in power.txt: holds 49%, not clear 10%, not there at the size of summer 41%
+  5% in the raw pace: holds 35%, not clear 13%, not there at the size of summer 52%
+  7% after the usual pace is taken off, as in power.txt: holds 75%, not clear 6%, not there at the size of summer 19%
+  7% in the raw pace: holds 61%, not clear 8%, not there at the size of summer 31%
+  10% after the usual pace is taken off, as in power.txt: holds 97%, not clear 1%, not there at the size of summer 2%
+  10% in the raw pace: holds 89%, not clear 3%, not there at the size of summer 8%

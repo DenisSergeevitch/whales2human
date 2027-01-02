@@ -1,0 +1,24 @@
+learned from 5448 of 7268 · typed 2790
+pairs 1223 · both-copies rule 1094 · dates 12
+as in the preprint   mix        seen 0.1932 · shuffled 0.1200 · p 0.0002 · alike 1067 · expected 1009.0
+as in the preprint   own        seen 0.1932 · shuffled 0.1707 · p 0.0005 · alike 1067 · expected 1052.7
+as in the preprint   own+down   seen 0.1932 · shuffled 0.1839 · p 0.0497 · alike 1067 · expected 1060.5
+as in the preprint   own+talk   seen 0.1932 · shuffled 0.1876 · p 0.1627 · alike 1067 · expected 1062.8
+as in the preprint   own+stage  seen 0.1932 · shuffled 0.1880 · p 0.1727 · alike 1067 · expected 1063.2
+both-copies rule     mix        seen 0.1516 · shuffled 0.0857 · p 0.0002 · alike 954 · expected 903.9
+both-copies rule     own        seen 0.1516 · shuffled 0.1316 · p 0.0012 · alike 954 · expected 941.7
+both-copies rule     own+down   seen 0.1516 · shuffled 0.1428 · p 0.0692 · alike 954 · expected 948.4
+both-copies rule     own+talk   seen 0.1516 · shuffled 0.1463 · p 0.2187 · alike 954 · expected 950.5
+both-copies rule     own+stage  seen 0.1516 · shuffled 0.1443 · p 0.1167 · alike 954 · expected 949.1
+own, largest p without one date (0.010994502748625687, '2015-03-26')
+own and other differ 115 · repeats its own 101 · takes the other's 14
+own and other agree 826 · leaves it 12
+
+After the review: numbers of whales without the tag hold inside one conversation of S19A
+all                          pairs 1094 · can change 61 · seen 0.1516 · shuffled 0.1428 · p 0.0537 · alike 954 · expected 948.5
+second whale wears the tag   pairs 421 · can change 20 · seen 0.1811 · shuffled 0.1661 · p 0.0430 · alike 370 · expected 367.1
+second whale is another      pairs 673 · can change 41 · seen 0.1358 · shuffled 0.1298 · p 0.2837 · alike 584 · expected 581.3
+
+After the second review: every way to deal the types
+both-copies rule             pairs 1094 · alike 954 · 4405440 of 89413632 ways, 140 tables, exact p 0.04927 · own as planned p 0.0005
+stricter, either copy        pairs 1092 · alike 952 · 4405440 of 89413632 ways, 140 tables, exact p 0.04927 · own as planned p 0.0010

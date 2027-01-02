@@ -1,0 +1,6 @@
+winter: two large spacings of one day alike in 59% (93 days). If they change places within the hydrophone, too: 31%, at most 36%. Above it
+   until August 2024: 115 trains with 7 ms or more on 31 days, median 7.99 ms
+   from April 2025: 358 trains with 7 ms or more on 79 days, median 8.80 ms
+summer: two large spacings of one day alike in 59% (118 days). If they change places within the hydrophone, too: 27%, at most 32%. Above it
+   until August 2024: 116 trains with 7 ms or more on 36 days, median 8.77 ms
+   from April 2025: 458 trains with 7 ms or more on 108 days, median 8.66 ms

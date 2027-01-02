@@ -1,0 +1,7 @@
+162 pairs: 2024 less 2023 +6.79 points, asked are +16. Higher in 3 months, asked are 4
+points without any 28 days in a row: lowest +0.74, without those from 04 July, highest +13.33, without those from 12 June
+rows that keep the beat of a clock left out: +6.79 points
+noise of 2024 less 2023, median of the day, mean of the month in dB: 02 -0.6, 03 -2.2, 04 +0.4, 05 -1.5, 06 +1.9, 07 -2.9
+   pairs on which 2024 was quieter: 91, +31.9 points
+   pairs on which 2024 was noisier: 71, -25.4 points
+   pairs on which 2024 was as noisy: 0, +nan points

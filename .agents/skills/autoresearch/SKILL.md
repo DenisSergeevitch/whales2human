@@ -20,6 +20,8 @@ Use [paper lookup](../paper-lookup/SKILL.md) for a new source, [hypothesis gener
 
 Read [AGENTS.md](../../../AGENTS.md) and relevant [failures](../../../theories/failed/). Before choosing a hypothesis, check [LOG.md](../../../LOG.md) and [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) for ongoing research, [SOURCES.md](../../../SOURCES.md) for previously used data, and [issue #1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) for new datasets and ongoing data requests.
 
+Optional, in addition to these checks: [search plans offline](../../../tools/prior-work-scan.md#plans-and-open-pull-requests) with your draft plan, and open PRs if you choose to make a snapshot. No match does not show that a question is new.
+
 Avoid duplicating completed or ongoing research unless you are independently verifying a result, correcting an error, testing a different explanation, or using genuinely new evidence.
 
 Check for a draft on your own branch before starting another. Resume from its last recorded decision if present.

@@ -160,10 +160,14 @@ def reconstruct(pairs, clicks):
             for donor, target, aa, bb in ((a, b, aw, bw), (b, a, bw, aw)):
                 key = (site, stamp, a, b, cut, donor, target)
                 phase, features = history(site, aa, bb, end)
+                # Rebuild from pre-cutoff marks, including rejected histories.
+                def prefix(track):
+                    marks = clicks.get((site, stamp, track), ())
+                    return minutes([row for row in marks if row[0] < cut])
+
+                if (phase, features) != history(site, prefix(donor), prefix(target), end):
+                    raise ValueError(f"Post-cutoff marks changed issue state: {key}")
                 if features is not None:
-                    # In-place replacement of all post-issue bins with absent marks.
-                    assert (phase, features) == history(site, aa[:end] + [None] * (10 - end),
-                                                       bb[:end] + [None] * (10 - end), end)
                     if bb[end] is None:
                         phase = "target"
                     else:
@@ -345,6 +349,7 @@ def main():
     misses = [r for r in scored if any(r["losses"][1] >= r["losses"][i] for i in (0, 2, 3))]
     print(f"Geometry misses or ties at least one rival: {len(misses)}/{len(scored)}")
     print(f"VERDICT: {verdict}")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(dict(scored=scored, audit=audit, attrition=attrition, full=full,
                                         removed=removed, busiest=busiest, verdict=verdict, misses=misses),
                                    indent=2, allow_nan=False) + "\n", encoding="utf-8")

@@ -1,0 +1,28 @@
+S01 360 role 3 S19A candidates (line, offset magnitude) [(356, 0.0)]
+S01 702 role 2 S19A candidates (line, offset magnitude) [(695, 0.0)]
+S01 2332 role 2 S19A candidates (line, offset magnitude) [(2298, 0.0)]
+S01 3813 role 2 S19A candidates (line, offset magnitude) [(3906, 0.0)]
+S19A: total / roster / outside / wearer / other
+3933 3041 1967 1074 0
+S04: {'sheets': 27, 'rows': 758, 'outside': 171, 'wearer': 228, 'disputed': 116, 'no role': 243}
+arm
+sw061b 645 last gaps ms 70.0763 78.4951 101.4211 B -
+sw061b 1063 last gaps ms 64.4583 84.1917 121.8500 B -
+sw061b 1182 last gaps ms 91.5311 75.4399 119.8109 B -
+sw091b 2703 first gaps ms 102.8500 83.7750 74.6583 B 2704
+sw091b 2741 first gaps ms 111.5500 86.9166 66.9250 B 2742
+sw091b 2743 first gaps ms 114.1166 96.5334 79.8833 B 2744
+  sw061b 1178/1182 hits 0/0 span=41.4603ms gap-max=26.9168ms B-age-diff=0.0000s
+  sw061b 1179/1182 hits 0/0 span=49.2135ms gap-max=32.0533ms B-age-diff=0.0000s
+  sw061b 1182/1189 hits 0/0 span=24.8609ms gap-max=21.3587ms B-age-diff=19.8544s
+  sw061b 1182/1202 hits 0/0 span=4.9063ms gap-max=21.3163ms B-age-diff=0.0000s
+G edges / discordant / close / mirror / history: 4 0 1 0 0
+M edges / discordant / close / mirror / history: 0 0 0 0 0
+G changed=3/47 hits=0 baseline-blind=-0.0014749 blind-ordered=+0.0000847 baseline-ordered=-0.0013901
+M changed=0/3 hits=0 baseline-blind=-0.0070088 blind-ordered=+0.0000000 baseline-ordered=-0.0070088
+relative
+  sw106a 3236/3240 hits 0/0 span=2.7275ms gap-max=8.5623ms B-age-diff=8.2804s
+G edges / discordant / close / mirror / history: 101 3 5 1 0
+M edges / discordant / close / mirror / history: 0 0 0 0 0
+G changed=48/796 hits=2 baseline-blind=-0.0018541 blind-ordered=+0.0000530 baseline-ordered=-0.0018011
+M changed=0/54 hits=0 baseline-blind=+0.0048789 blind-ordered=+0.0000000 baseline-ordered=+0.0048789

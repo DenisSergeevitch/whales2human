@@ -12,6 +12,8 @@ clicks are counted changes which forecast wins**. The [source check](#where-is-t
 traces the extra interval to the earlier workbook. No recording
 could be verified for this specific opening.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) none of 1,095 comparisons qualifies. The three pairs went from one conversation of 2 March 2015 into another. The answer stays inconclusive.
+
 [Plan before scoring](../../experiments/rhythm-return-plan.md) ·
 [Subsequent diagnostics](../../experiments/rhythm-return-checks.md) ·
 [Replay and every case](../../experiments/README.md#rhythm-after-a-return)

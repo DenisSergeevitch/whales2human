@@ -1,0 +1,78 @@
+inputs checked: 23, mismatches: 0
+rows: 3933, rows without caller flag: 157
+wearer codas credited to two wearers: 109
+tag without wearer rows, left out: sw133b (157 rows)
+
+== 1. Pairs of T-2637 ==
+pairs 1183, unanswered 568, answered 615
+tags 21, dates 14, sessions 93
+exclusions (applied in this order):
+  (not a pair: different sessions): 84
+  more than 30 s apart: 33
+  b starts before a ends: 0
+  coda credited to two wearers: 101
+  without a type: 0
+  row without caller flag between: 0
+date        pairs unanswered answered
+2014-04-16     75         45       30
+2014-04-24     23         10       13
+2014-04-29     34         25        9
+2015-03-02    379        139      240
+2015-03-19     89         45       44
+2015-03-26    185         86       99
+2015-03-31    149         94       55
+2015-04-01     77         36       41
+2015-04-07     13          5        8
+2015-04-10     74         33       41
+2016-04-12     39         21       18
+2016-04-24      6          1        5
+2016-05-12     25         21        4
+2016-05-13     15          7        8
+
+== 2. Pairs by band ==
+band / reason                                        total unanswered answered
+listed                                                 987        456      531
+surface                                                 59         26       33
+other: deeper than 200 m (whole stretch)                68         42       26
+other: deeper than 200 m (stretch crosses 200 m)        13          8        5
+other: crosses the upper limit (2 m)                    21         10       11
+other: before the tag was on the whale                   0          0        0
+other: after the end of the record                      23         14        9
+other: 078c after 16,346 s                              12         12        0
+other: no depth file                                     0          0        0
+other: depth is NaN                                      0          0        0
+deeper than 200 m, both kinds together                  81         50       31
+all other                                              137         86       51
+all                                                   1183        568      615
+support: dates with >= 5 listed pairs of each kind: 9
+
+== 3. Raw repeats / pairs ==
+set          unanswered answered
+all pairs       459/568  492/615
+listed          380/456  423/531
+surface           21/26    28/33
+other             58/86    41/51
+listed by date
+2014-04-16        9/18     5/11
+2014-04-24         5/7      2/2
+2014-04-29       25/25      8/9
+2015-03-02      99/125  167/220
+2015-03-19       13/22    34/42
+2015-03-26       72/83    79/97
+2015-03-31       75/83    44/49
+2015-04-01       29/31    30/34
+2015-04-07         1/3      6/8
+2015-04-10       25/28    27/31
+2016-04-12       14/16     9/15
+2016-04-24         1/1      5/5
+2016-05-12        9/10      4/4
+2016-05-13         3/4      3/4
+
+== 4. Raw difference, unanswered minus answered, percentage points ==
+all pairs: +0.8099
+listed: +3.6723
+
+== Checks on readings ==
+pairs whose b ends after the record: 23
+078c pairs with a before 16,346 s and b after: 0
+all repeats: 951/1183
