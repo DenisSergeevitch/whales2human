@@ -149,6 +149,8 @@
 
 [T-4240 · Choosing any visible count](any-visible/README.md) · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · [Plan](any-visible/plan.md) · [Reproduce](any-visible/README.md#scope-and-reproduction) · Expect 261 possible matches on 547 cued returns and a ceiling of .000286 bits.
 
+[T-5887 · After another ordinary gap](../theories/current/after-warning.md) · [#5887](https://github.com/DenisSergeevitch/whales2human/pull/5887) · [Plan](after-warning/plan.md) · [Program](after-warning/analysis.py) · [Output](after-warning/result.txt). On 128 Gulf pairs the excess is +17.45 points, 95% interval −6.94 to +40.37. At the last click 31 vs 9, with one left 15 vs 16.
+
 [T-5072 · Tempo at fixed count](still-tempo/README.md) · [#5292](https://github.com/DenisSergeevitch/whales2human/pull/5292) · [Plan](still-tempo/plan.md) · [Pairs](still-tempo/result.txt)
 
 [T01 · A change of echo or clock?](clock-step/echo-review.md) · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · [Plan](clock-step/echo-plan.md) · [270 cases](clock-step/echo-results/final.csv). Compare a change in relative lag with the arrival that became louder.
