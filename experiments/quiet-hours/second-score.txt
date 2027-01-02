@@ -1,0 +1,3 @@
+cases 1085, weeks 65
+mean change -0.0167, 95% interval -0.0296 to -0.0049
+moved rows, 400 sets: mean +0.0022, band -0.0133 to +0.0161; the score lies outside
