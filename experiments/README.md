@@ -71636,6 +71636,8 @@ Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `+0.0441`, exact `p = 
 
 ## After a call, who goes down
 
+[T-4413 · Two descents before a shared coda](pinchy-fork-opening/README.md) · [#5749](https://github.com/DenisSergeevitch/whales2human/pull/5749) · On the one linked opening among 21 entries, both tags were already descending before the coda. The later direction averages were positive.
+
 **Can a second tag supply the caller's movement?** [T-4413 coverage audit](paired-surface/README.md) · [#5567](https://github.com/DenisSergeevitch/whales2human/pull/5567) · @Billibonk with OpenAI Codex. One candidate in 21 receiver entries, none among the nine surface entries. Use the same `T` and `D` as below, with only 090a/b and 091a/b required from S06.
 
 ```sh
