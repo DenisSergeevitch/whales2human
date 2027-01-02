@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5960 · Three of 443 links must be omitted for both start and finish order to agree](../theories/current/order-on-tags.md) · [#5960](https://github.com/DenisSergeevitch/whales2human/pull/5960) · [Plan](order-on-tags/plan.md) · [Code](order-on-tags/analysis.py) · [Output](order-on-tags/result.txt) · 440 of 443 linked calls can stay under strict start and finish ordering across tags. With a 5 ms margin, at most 438 stay.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -100,6 +98,8 @@
 [T-2666 · Third S1 of the Gulf](gulf-recorder/README.md) · [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709) · The place of one recorder put right by 98 km. [Distances and speed](gulf-recorder/where.py) · [The crew's sheets](gulf-recorder/sheets.py) · [Echo and wind again](gulf-recorder/waves.py) · [Before a gale again](gulf-recorder/gale.py) · [Output](gulf-recorder/result.txt). Expect 19.9 against 10.1 knots, +0.67 (+0.49 to +0.79), and +17.4% before a gale.
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
+
+[T-5960 · Three of 443 links must be omitted for both start and finish order to agree](../theories/current/order-on-tags.md) · [#5960](https://github.com/DenisSergeevitch/whales2human/pull/5960) · [Plan](order-on-tags/plan.md) · [Code](order-on-tags/analysis.py) · [Output](order-on-tags/result.txt) · 440 of 443 linked calls can stay under strict start and finish ordering across tags. With a 5 ms margin, at most 438 stay.
 
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
 
