@@ -129,6 +129,8 @@
 
 [T-2648 · Testing the midpoint at a shift of 0.50](half-transfer.md) · [#5460](https://github.com/DenisSergeevitch/whales2human/pull/5460) · @ivanbaluta. The midpoint retained 34.95% of the full gain at 0.50. Both rules beat the constant, but the midpoint missed the 90% target in all 30 exclusions. Test changing only the lower weight at both shifts.
 
+[T-5949 · All 16 lake windows admit two compact arrival fronts when peak choice is free](lake-alternatives.md) · [#5949](https://github.com/DenisSergeevitch/whales2human/pull/5949) · The earliest two choices violate the generous span limit in seven windows. Exhausting the retained peaks leaves zero violations even at the nominal limit. Choose one association from an independent drive segment and check full geometry and depth on a separate transmission.
+
 [T-4956 · Matching the first two peaks by order](lake-depth.md) · [#4956](https://github.com/DenisSergeevitch/whales2human/pull/4956). No stop recovered both speaker settings on both windows. Keep the [span bound](../../experiments/lake-depth/bounds.md).
 
 [T-2648 · Matching the RMS gap to the earlier false switch rate](rms-window.md) · [#5222](https://github.com/DenisSergeevitch/whales2human/pull/5222) · @ivanbaluta. The RMS gap lowered RMSE by 2.08% against the signed mean gap but lost by 0.134% to ten seconds. The paired stable switch difference met the planned one percentage point margin.
