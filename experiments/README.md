@@ -75569,7 +75569,7 @@ python3 -I experiments/openwhale-coda-audit/recount.py
 
 Expect `NO_WRITE_CHECK PASS: 0 differences from summary.txt` and `RECOUNT PASS: verified 186/186 data lines (100.0%, 0 skipped, 0 mismatches)`, with verdicts `HYGIENE_VERDICT=MATERIAL_CONCENTRATION_AND_ARTIFACTS`, `T5076_VERDICT=FILTER_CONFOUNDED`, `W01_VERDICT=UNDERPOWERED`, and `OVERALL_VERDICT=FILTER_CONFOUNDED`.
 
-## Monterey 2026 (#5612) H3 IPI anomaly and 1,898 slow click trains audit
+## T-5681: Monterey 2026 (parent T-5612 / #5612) H3 IPI anomaly and 1,898 slow click trains audit
 
 [Results](monterey-2026-audit/results.md), [Plan](monterey-2026-audit/plan.md), [Summary](monterey-2026-audit/summary.txt), [analyze.py](monterey-2026-audit/analyze.py), [recount.py](monterey-2026-audit/recount.py). Pure Python standard library on 12 pinned local repository files from [S470M](../SOURCES.md#s470m-monterey-recordings) and [S470O](../SOURCES.md#s470o-monterey-catalogue) derived tables (zero downloads, zero external packages; [#5681](https://github.com/DenisSergeevitch/whales2human/pull/5681)).
 
