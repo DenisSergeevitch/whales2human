@@ -8,9 +8,9 @@ Draw a and draw b of a level differ in two things: which hunts are locked, and t
 seeds of the 2,000 studies. If the locks did not matter, the two counts would be two
 samples of one rate, and their difference would seldom be more than 1.96 times
 
-    sqrt(ka * (1 - ka / n) + kb * (1 - kb / n))
+    sqrt(2 * n * p * (1 - p))      with p = (ka + kb) / (2 * n)
 
-which is the spread of a difference of two counts of n studies. This file prints
+which is the spread of a difference of two counts of n studies at that one rate. This file prints
 that ratio for each comparison, size and level, and how many of them are at or over
 1.96. About 1 in 20 would be, from the seeds alone. The comparisons of one cell are
 read on the same 2,000 studies, so the pairs are not 90 separate trials: one unusual
@@ -58,7 +58,8 @@ def read_cells(text):
 
 
 def ratio(ka, kb, n=N):
-    spread = math.sqrt(ka * (1 - ka / n) + kb * (1 - kb / n))
+    p = (ka + kb) / (2 * n)
+    spread = math.sqrt(2 * n * p * (1 - p))
     return (ka - kb) / spread
 
 

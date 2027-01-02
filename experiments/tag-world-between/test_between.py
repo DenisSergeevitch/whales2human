@@ -273,18 +273,31 @@ def main():
         [(c["world"], c["size"], c["base"]) for c in published],
         [("W0", 7, 0), ("W0", 29, 2000), ("W1", 7, 4000), ("W1", 29, 6000)],
     )
+    test_reading()
+    test_check_a_stops()
+    test_check_w_stops()
+    test_full_command_stops()
 
 
 class _Result:
-    """A made-up cell result: k studies found at .05 for each comparison."""
+    """A made-up cell result: k studies found at .05 for each comparison.
+
+    A pair (plan, rank) gives the two counts of one comparison different values.
+    """
 
     def __init__(self, world, size, found):
         self.cell = {"world": world, "size": size}
         self.p = {"buzz": {}}
         for comp in between.runs.ORDER:
             k = found.get(comp, 100)
-            values = [0.01] * k + [0.9] * (between.runs.NULL_N - k)
-            self.p["buzz"][comp] = {"plan": values, "rank": values}
+            if isinstance(k, tuple):
+                plan_k, rank_k = k
+            else:
+                plan_k = rank_k = k
+            self.p["buzz"][comp] = {
+                "plan": [0.01] * plan_k + [0.9] * (between.runs.NULL_N - plan_k),
+                "rank": [0.01] * rank_k + [0.9] * (between.runs.NULL_N - rank_k),
+            }
 
 
 def test_reading():
@@ -300,7 +313,9 @@ def test_reading():
         for size in (7, 29):
             found = {}
             if (world, size) == ("L50a", 29):
-                found = {"Ck": 134, "Zt": 75}
+                # Ck: the plan's count holds and the nearer-side count does not. The run reads the second.
+                # Zt has one count, kept under "plan"; a wrong "rank" list must not be read.
+                found = {"Ck": (100, 134), "Zt": (75, 100)}
             if (world, size) == ("L75a", 29):
                 found = {"Ta": 150}
             if (world, size) == ("L75b", 29):
@@ -327,17 +342,23 @@ def test_reading():
 
 
 def test_check_a_stops():
-    """A published count that does not come back is a FAIL, and the run stops."""
+    """A published count that does not come back is a FAIL with a STOP line."""
     published = {}
     for comp in between.runs.ORDER:
         zero = comp in between.runs.ZERO or comp == "Zt"
         published[("W1", 7, "buzz", comp)] = {"plan": 100, "rank": None if zero else 100}
     ok, lines = between.check_a([_Result("W1", 7, {})], published)
     check("check A passes when every count comes back", (ok, lines[-1]), (True, "CHECK A 15/15 PASS"))
-    ok, lines = between.check_a([_Result("W1", 7, {"Rf": 101})], published)
-    check("check A fails on one count", ok, False)
+    ok, lines = between.check_a([_Result("W1", 7, {"Rf": (100, 101)})], published)
+    check("check A fails when only the nearer-side count is off", ok, False)
     check("check A names the comparison", [line for line in lines if line.endswith("FAIL") and " Rf " in line],
-          ["CHECK A world=W1 size=7 score=buzz Rf plan 101/100 rank 101/100 FAIL"])
+          ["CHECK A world=W1 size=7 score=buzz Rf plan 100/100 rank 101/100 FAIL"])
+    ok, plan_lines = between.check_a([_Result("W1", 7, {"Rf": (101, 100)})], published)
+    check("check A fails when only the plan's count is off", (ok, plan_lines[-2]), (False, "CHECK A 14/15 FAIL"))
+    ok, zero_lines = between.check_a([_Result("W1", 7, {"Zf": (101, 100)})], published)
+    check("check A reads the only count of a reading against zero", (ok, zero_lines[-2]), (False, "CHECK A 14/15 FAIL"))
+    ok, zero_lines = between.check_a([_Result("W1", 7, {"Zf": (100, 101)})], published)
+    check("check A does not read a second count of a reading against zero", ok, True)
     check("check A counts the matches", lines[-2], "CHECK A 14/15 FAIL")
     check("check A says the new cells were not run", lines[-1].startswith("STOP "), True)
     missing = dict(published)
@@ -365,8 +386,52 @@ def test_check_w_stops():
     check("same values in another type are not the same list", between.same_cues(np.asarray([30], dtype=np.int64), np.asarray([30], dtype=np.int32)), False)
 
 
+def test_full_command_stops():
+    """When check A fails, the full command writes the checks, runs no new cell and writes no between.txt."""
+    import contextlib
+    import io
+    import tempfile
+
+    kept = {name: getattr(between, name) for name in ("CHECKS_TXT", "BETWEEN_TXT", "install_worlds", "parse_published", "check_a", "format_reading")}
+    kept_ensure = tb.ensure
+    kept_execute = between.runs._execute
+    ran = []
+
+    def execute(cells, jobs):
+        ran.append([cell["world"] for cell in cells])
+        return []
+
+    with tempfile.TemporaryDirectory() as folder:
+        folder = Path(folder)
+        stale = folder / "between.txt"
+        stale.write_text("an older result\n")
+        try:
+            between.CHECKS_TXT = folder / "checks.txt"
+            between.BETWEEN_TXT = stale
+            between.install_worlds = lambda data: data
+            between.parse_published = lambda text: {}
+            tb.ensure = lambda: {}
+            between.runs._execute = execute
+            between.check_a = lambda results, published: (False, ["CHECK A 0/1 FAIL", "STOP made-up"])
+            with contextlib.redirect_stdout(io.StringIO()):
+                code = between.cmd_full(1)
+            check("a failed check A returns 2", code, 2)
+            check("a failed check A runs the published cells and no new cell", ran, [["W0", "W0", "W1", "W1"]])
+            check("a failed check A writes the checks", (folder / "checks.txt").read_text().splitlines()[-1], "STOP made-up")
+            check("a failed check A leaves no between.txt, not even an older one", stale.exists(), False)
+            ran.clear()
+            between.check_a = lambda results, published: (True, ["CHECK A 1/1 PASS"])
+            between.format_reading = lambda published, results: ["READ made-up"]
+            with contextlib.redirect_stdout(io.StringIO()):
+                code = between.cmd_full(1)
+            check("a passed check A goes on to the new cells", (code, [len(x) for x in ran]), (0, [4, 12]))
+            check("a passed check A writes between.txt", stale.read_text().splitlines()[:2], ["tag-world-between", "CHECK A PASS"])
+        finally:
+            for name, value in kept.items():
+                setattr(between, name, value)
+            tb.ensure = kept_ensure
+            between.runs._execute = kept_execute
+
+
 if __name__ == "__main__":
     main()
-    test_reading()
-    test_check_a_stops()
-    test_check_w_stops()
