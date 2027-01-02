@@ -76039,3 +76039,33 @@ python3 -I -B experiments/monterey-2026-audit/recount.py
 ```
 
 Expect `SELF-TEST PASS: all 6 end-to-end synthetic validation suites passed.`, `NO-WRITE PASS: exact 0-byte diff against summary.txt (328 lines).`, `RECOUNT SELF-TEST PASS: all 6 independent synthetic validation suites passed.`, and `RECOUNT PASS: verified 316/316 data lines (100.0%, 0 skipped, 0 mismatches).`
+
+## T-5993 Buzz crosscheck
+
+@Shalimov04 · [#5993](https://github.com/DenisSergeevitch/whales2human/pull/5993) · [Plan and both versions](buzz-crosscheck/plan.md) · [Coverage result](../theories/failed/buzz-crosscheck.md)
+
+From the repository root, use Git and Python 3.12 (standard library). This takes the five derived tables as committed, even on a checkout that converts line endings. The script verifies SHA-256 before scoring. The [original version](buzz-crosscheck/plan.md#frozen-input-and-clocks) and the merged table give the same output. To replay the original directly, put those five files together in an external directory D using their base names and run `python3 -I experiments/buzz-crosscheck/check.py "$D"`.
+
+```sh
+python3 -I - <<'PY'
+from pathlib import Path
+from subprocess import check_output
+from tempfile import TemporaryDirectory
+import sys
+src = [
+    "whale-buzzes/buzzes.csv",
+    "whale-minutes/recordings/BLE2018-384.csv.gz",
+    "whale-minutes/recordings/BLE2019-705.csv.gz",
+    "two-track-minutes/audit/windows.csv",
+    "ble-stable-pairs/shortlist.csv",
+]
+with TemporaryDirectory() as d:
+    for name in src:
+        path = Path(d) / Path(name).name
+        path.write_bytes(check_output(["git", "show", "HEAD:experiments/" + name]))
+    output = check_output([sys.executable, "-I", "experiments/buzz-crosscheck/check.py", d])
+    print(output.decode().rstrip())
+PY
+```
+
+Expect 145 joint pieces, 24 and 20 marks, ten pairs. The only prediction is 0 → 3 on 2 November 2019, with 2 as the swap. The other nine are abstentions. Expect `Coverage failed` and `pre / post / both 4 6 0` at −51 s. File timing alone limits earlier coverage to four. There are no listener scores.
