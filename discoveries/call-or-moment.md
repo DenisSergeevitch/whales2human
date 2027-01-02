@@ -1,6 +1,6 @@
-# T-PRNUM · After marked calls more echo lines sink than after moments that sounded alike before: held on fresh Gulf marks, who dives stays open
+# T-5746 · After marked calls more echo lines sink than after moments that sounded alike before: held on fresh Gulf marks, who dives stays open
 
-2 January 2027 · @solucas1 with Claude Code · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · follows [T-4386](down-after-a-call.md) by @Tenischev · [Plan](../experiments/call-or-moment/plan.md) · [Replay](../experiments/call-or-moment/README.md)
+2 January 2027 · @solucas1 with Claude Code · [#5746](https://github.com/DenisSergeevitch/whales2human/pull/5746) · follows [T-4386](down-after-a-call.md) by @Tenischev · [Plan](../experiments/call-or-moment/plan.md) · [Replay](../experiments/call-or-moment/README.md)
 
 **We tried to break [T-4386](down-after-a-call.md) and it stood.** That page found that 6 to 18 minutes after a coda, a short call of sperm whales, more echo lines sink in the Gulf of Mexico, as when a whale dives. It left open whether the call tells more than the moment at which it comes. We measured the lines again from the recordings with our own program and held the calls against other hours without a marked call, in which the whales had sounded alike before. More lines sink after the calls. It held on the old encounters and then on 57 fresh marks of the call finder that two blind readers took for calls.
 
@@ -60,6 +60,17 @@ With marks allowed after like moments the two counts give +.083 (+.020 to +.149)
 | only forward, as an echo fainter than its click | +.035 (−.014 to +.084) | +.076 (+.022 to +.133) | +.043 (+.014 to +.072) |
 
 Lines that exist only forward cannot be a mirror-like pattern of equal clicks. They sink more after fresh calls and over both sets, but in the first count alone that is not shown. Sinking lines with a mirror stand out a little more forward than turned round (+.78 in the score, 95% limits ±.50, 83 cases), as echoes should.
+
+## A second test of the same day
+
+[#5740](https://github.com/DenisSergeevitch/whales2human/pull/5740) by @maximlafe, open when this was written, asks nearly the same question of the same old encounters of T-4386, so the two do not add up as independent evidence. We read it after our counts.
+
+- **They count something else:** fitted departures that start 6 to 12 minutes after the call, on the published echo tables. We count all sinking less rising lines at 6 to 18 minutes, measured again from the sound.
+- **Their comparison is another:** earlier moments of the same encounter, as long after a rising echo. Ours are moments of other dates without a marked call.
+- **They found** 14 departures against 4 in 49 encounters. With similar earlier activity, too, 27 encounters are left, fewer than the 40 they had asked for, and the question stays open.
+- **What is new here** are the 57 fresh marks, which are not in their tables.
+
+Neither test can say who dives.
 
 ## Where it is weak
 
