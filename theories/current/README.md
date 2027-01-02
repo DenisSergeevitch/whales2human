@@ -221,6 +221,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5391 · When can a clock alarm protect event order?](reset-alarm.md) · @eugeneasib with Codex · [#5391](https://github.com/DenisSergeevitch/whales2human/pull/5391). An uncertain reading can rule out some orders even when it cannot rule out a large reset. Nearby site identification still falls short. [Replay](../../experiments/reset-alarm/README.md).
 
+[T-5905 · When one gap changes the partner](lost-span.md) · [#5905](https://github.com/DenisSergeevitch/whales2human/pull/5905) · At worst 77/80 and 8/8 survive 10 s per minute. Three erased timestamps spanning 1.9299 s reverse one choice. At 20 s the floors drop to 62/80 and 5/8.
+
 [T-4950 · Can a pulse screen ignore gap order?](rhythm-fold.md) · @eugeneasib · [#4950](https://github.com/DenisSergeevitch/whales2human/pull/4950) · On one synthetic pair the same backgrounds survived in both orders, with a loss of sensitivity. Another pair broke the symmetry.
 
 [T-4256 · Five of six grown males click at the pace taken for females in five windows in a row](pace-of-males.md) · @lemonleks · [#4256](https://github.com/DenisSergeevitch/whales2human/pull/4256). Fast clicks alone do not tell females. Next: users of the published procedures who sort these tags blind, or tags on males at other places.

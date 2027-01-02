@@ -1,0 +1,48 @@
+Toy overlap, tie, beneficial cut and competition checks passed
+Panel 2942 times in ticks of 0.1 ms from minute start
+minute 1700948490 limit_s 20 cut B 407564 596120 lost 1 of 1 misses q/i/j, result [((4220, 4240, 4241), 'empty')]
+minute 1700960610 limit_s 20 cut B 3703 159420 lost 1 of 1 misses q/i/j, result [((494, 511, 513), 'empty')]
+minute 1701893730 limit_s 20 cut A 311390 489536 lost 1 of 1 misses q/i/j, result [((5267, 5229, 5228), 'tie')]
+minute 1701894930 limit_s 20 cut A 343248 485845 lost 2 of 2 misses q/i/j, result [((5309, 5335, 5336), 'tie'), ((5335, 5309, 5310), 'rival')]
+minute 1701895050 limit_s 20 cut B 437061 556169 lost 1 of 2 misses q/i/j, result [((5342, 5315, 5316), 'rival')]
+minute 1701895470 limit_s 10 cut A 367047 460738 lost 1 of 4 misses q/i/j, result [((5401, 5369, 5366), 'tie')]
+Lengths before and after, ratios as (hits, denominator) [52, 28, 59] [52, 19, 51] [(20, 52), (13, 59)] [(12, 52), (12, 52)]
+minute 1701895470 limit_s 20 cut A 367047 460738 lost 1 of 4 misses q/i/j, result [((5401, 5369, 5366), 'tie')]
+minute 1701902610 limit_s 10 cut A 59084 153293 lost 1 of 2 misses q/i/j, result [((12936, 12912, 12913), 'tie')]
+Lengths before and after, ratios as (hits, denominator) [31, 27, 40] [31, 18, 31] [(13, 31), (6, 40)] [(5, 31), (5, 31)]
+minute 1701902610 limit_s 20 cut A 59084 153293 lost 1 of 2 misses q/i/j, result [((12936, 12912, 12913), 'tie')]
+minute 1701902790 limit_s 20 cut A 26669 168492 lost 1 of 1 misses q/i/j, result [((12942, 12919, 12917), 'rival')]
+minute 1701909750 limit_s 20 cut A 275120 406722 lost 1 of 1 misses q/i/j, result [((1965, 1944, 1942), 'tie')]
+minute 1701916170 limit_s 20 cut B 382102 542225 lost 2 of 2 misses q/i/j, result [((9252, 9305, 9301), 'tie'), ((9305, 9252, 9256), 'rival')]
+minute 1701916770 limit_s 20 cut B 102031 243484 lost 1 of 2 misses q/i/j, result [((9345, 9401, 9397), 'rival')]
+minute 1701919770 limit_s 20 cut B 20736 201376 lost 1 of 1 misses q/i/j, result [((9776, 9828, 9825), 'tie')]
+minute 1702070190 limit_s 20 cut B 209887 370052 lost 1 of 1 misses q/i/j, result [((6229, 6201, 6200), 'empty')]
+minute 1702074330 limit_s 20 cut A 413566 589174 lost 1 of 1 misses q/i/j, result [((13303, 13278, 13277), 'empty')]
+minute 1702079070 limit_s 5 cut A 35414 54713 lost 1 of 1 misses q/i/j, result [((13604, 13580, 13579), 'rival')]
+minute 1702079070 limit_s 10 cut A 35414 54713 lost 1 of 1 misses q/i/j, result [((13604, 13580, 13579), 'rival')]
+Lengths before and after, ratios as (hits, denominator) [28, 19, 52] [28, 16, 52] [(9, 28), (12, 52)] [(6, 28), (12, 52)]
+minute 1702079070 limit_s 20 cut A 35414 54713 lost 1 of 1 misses q/i/j, result [((13604, 13580, 13579), 'rival')]
+minute 1702079310 limit_s 20 cut B 422221 591466 lost 1 of 1 misses q/i/j, result [((13615, 13590, 13591), 'rival')]
+Intact, pace, evenings, minutes, nonempty cuts 80 68 3 59 168354
+limit_s 1 shared_hits 80 independent_hits 80 one_per_evening_hits 80 shortest_ticks >limit chosen outcomes [('hit', 80)]
+limit_s 5 shared_hits 79 independent_hits 79 one_per_evening_hits 79 shortest_ticks 19299 chosen outcomes [('hit', 79), ('rival', 1)]
+limit_s 10 shared_hits 77 independent_hits 77 one_per_evening_hits 78 shortest_ticks 19299 chosen outcomes [('hit', 77), ('rival', 1), ('tie', 2)]
+2023-11-25 19 19 without 58 61
+2023-12-06 40 42 without 37 38
+2023-12-08 18 19 without 59 61
+Pass including all omissions True
+limit_s 20 shared_hits 62 independent_hits 62 one_per_evening_hits 76 shortest_ticks 19299 chosen outcomes [('empty', 4), ('hit', 62), ('rival', 7), ('tie', 7)]
+Panel 2956 times in ticks of 0.1 ms from minute start
+minute 1703043510 limit_s 20 cut B 52272 215121 lost 1 of 1 misses q/i/j, result [((4461, 4449, 4451), 'rival')]
+minute 1703043690 limit_s 20 cut B 442517 585109 lost 1 of 1 misses q/i/j, result [((4503, 4468, 4466), 'rival')]
+minute 1703375610 limit_s 20 cut B 385867 567019 lost 1 of 1 misses q/i/j, result [((6435, 6453, 6452), 'tie')]
+Intact, pace, evenings, minutes, nonempty cuts 8 8 4 8 17182
+limit_s 1 shared_hits 8 independent_hits 8 one_per_evening_hits 8 shortest_ticks >limit chosen outcomes [('hit', 8)]
+limit_s 5 shared_hits 8 independent_hits 8 one_per_evening_hits 8 shortest_ticks >limit chosen outcomes [('hit', 8)]
+limit_s 10 shared_hits 8 independent_hits 8 one_per_evening_hits 8 shortest_ticks >limit chosen outcomes [('hit', 8)]
+2023-12-19 4 4 without 4 4
+2023-12-21 2 2 without 6 6
+2023-12-23 1 1 without 7 7
+2023-12-25 1 1 without 7 7
+Pass including all omissions True
+limit_s 20 shared_hits 5 independent_hits 5 one_per_evening_hits 6 shortest_ticks 142592 chosen outcomes [('hit', 5), ('rival', 2), ('tie', 1)]
