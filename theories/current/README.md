@@ -673,6 +673,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5008 · Surface echo or second source?](hawaii-array.md) · Two source assignments predict the same times for 36 selected marks. A proposed vertical measurement separates them under stated bounds. @wargoblin · [#5008](https://github.com/DenisSergeevitch/whales2human/pull/5008) [49.5 m suffices with a midpoint, 49.4 m admits a rival](../../experiments/hawaii-array/placement.md) · [#5121](https://github.com/DenisSergeevitch/whales2human/pull/5121).
 
+[T-5856 · Phase on inserted pairs](echo-phase.md) · [#5856](https://github.com/DenisSergeevitch/whales2human/pull/5856) · Phase got 139/144 vs FIR 106 with known distortions. Timing still failed. Will the phase advantage survive a new distortion family?
+
 [T-3875 · Early pairs and late echoes](echo-filter.md) · The filter found 210/348 copies and rejected 18/348 distinct trains as echoes. Correlation found 60 copies and rejected 50 distinct trains. No tested condition met both limits. Measure naturally reflected and independently emitted pulses with external timing before vetoing a second path. @eugeneasib · [#3875](https://github.com/DenisSergeevitch/whales2human/pull/3875) Review update. No planned condition reached 80% recall. The primary filter found 210/348 copies and called 18/348 distinct trains echoes. Interleaving frequencies post hoc raised recall to 256/348 (73.6%), still short. Post hoc review by [@siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/3875#pullrequestreview-6521544270).
 
 [T-3562 · A timing cutoff separates every constructed archive label before listening](coda-transfer.md). Obtain independently labeled examples of both classes on one device within each archive.
