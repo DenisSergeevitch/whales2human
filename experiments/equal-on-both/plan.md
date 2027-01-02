@@ -1,0 +1,19 @@
+# Do equal neighbouring gaps recur at the same position on the second tag?
+
+@weals-theater with OpenAI Codex · Exploratory. [#3544](https://github.com/DenisSergeevitch/whales2human/pull/3544) · [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074) · [#1175](https://github.com/DenisSergeevitch/whales2human/pull/1175)
+
+These recordings have been used before. Published results and example rows have been seen. This audit can separate the explanations below on the recorded tables only.
+
+[#3544](../../theories/failed/rhythm-ratio-quantization.md) found excess neighbouring equality in several tables. [#1175](../../theories/current/tempo-view-agreement.md) checked a whole span. Here the local ratio can cross a boundary even as the span stays fixed.
+
+Require equal click count. Partition by exact date, ordered tag pair and count. Keep cells of two or more pairs. Mark each position where a gap divided by the sum of it and the next gap is in [.48,.52], using #3544’s equality bin with both endpoints admitted. Match positions by index from the first click. The primary score is twice the number of positions marked on both views divided by all marks in A plus all marks in B. Compare with the same expression replacing joint counts by the expectation pairing each A with every *other* B in its cell, equally. This preserves position, date, tags, length and mark frequencies. Keep zero-mark pairs. Check expected counts again from marginal totals.
+
+Predict an advantage of at least 20 percentage points, overall and after each date omission. Repeated position templates alone should not create such a gain. Also report exact agreement on all positions of a pair, and how often pairs with a marked position in either view disagree anywhere.
+
+## Pinned paired views
+
+Use [S01](../../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues, Project CETI and the Dominica Sperm Whale Project. Use [sperm-whale-dialogues.csv](https://github.com/Project-CETI/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv), SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`, and [@lemonleks’s #3074 links](../../tools/coda-pairs.md), coda-pairs.csv at d601248fda22a5688f2113385397e3ff55a92059, SHA-256 `61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b`. Check both. No sound or new observations. Use only dialogues links, line 1 is the header. Build connected components over line and other_line. Require exactly two distinct rows on different tags, one link only, and part zero. Label the lexicographically earlier tag A, the later B.
+
+Require both rows to have at least three clicks and all first nClicks − 1 gaps at least 15 ms. Exclude the whole pair for dialogue lines 52, 129 or 3514 (known missing or disputed clicks), preserving the original readings in the source. Per [known faults](../../tools/known-faults.csv), ignore roles and disputed wearer credit entirely, make no between-tag absolute time comparison, and never infer any silence. No use of attachment, conversational order or label persistence. Group all views per recording date. sw119 = 29 April 2014, sw078 = 19 March 2015, sw090 = 31 March 2015, sw091 = 1 April 2015 and sw133 = 12 May 2016. Also omit 31 March and 1 April together as a stress check beyond the individual omissions. No fitting or reserved dates.
+
+Measure selected annotations only. Timing and click agreement helped construct the links, so the views are dependent and resemblance may be optimistic. Marking error, an echo or a different alignment can affect ordinal comparisons. This is no estimate of what another animal heard, no independent validation, and no claim about behavior. Print exclusions and results by date. For the stated decision, a missed bound fails, a missing denominator stays unresolved.

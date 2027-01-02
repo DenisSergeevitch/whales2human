@@ -30,6 +30,8 @@
 
 [T-5775 · Naming two returning directions](../theories/failed/both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · [Plan](both-bearings/plan.md) · [Replay](both-bearings/check.py). Run `python3 -IB experiments/both-bearings/check.py`. Separate choices assign 72/279 returning pairs to one reference. Ranking both spacings fixes 43 of those.
 
+[T-5956 · Equal adjacent gaps coincide across tags in 530 positions versus 331 after exchange](../theories/current/equal-on-both.md) · [#5956](https://github.com/DenisSergeevitch/whales2human/pull/5956) · [Plan](equal-on-both/plan.md) · [Code](equal-on-both/analysis.py) · [Output](equal-on-both/result.txt) · Across 423 paired calls, 530 positions were marked equal on both tags versus 330.98 expected using a different partner from the same date, tags and click count.
+
 [T-5774 · Time left after the slowdown](../experiments/lead-clock/README.md) · [#5774](https://github.com/DenisSergeevitch/whales2human/pull/5774) · [Plan](lead-clock/plan.md) · [Every deadline transition](lead-clock/result.txt). Run `python3 -I experiments/lead-clock/lead.py S01.csv` on the S01 dialogue table. The daily fixed counter first catches up near 192 ms.
 
 [T-5772 · Can stranger similarity settle the Gulf test?](../theories/current/one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · [Plan](one-low-mark/plan.md) · [Continuous bounds and verification](one-low-mark/README.md). No common calibration between the T-5611 marks gives a 10 s upper limit below one with either draw matrix.
