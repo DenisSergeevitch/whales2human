@@ -97,6 +97,8 @@
 
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
 
+[T-5865 · Both limits on the 200 ms warning](silence-gates.md) · [#5865](https://github.com/DenisSergeevitch/whales2human/pull/5865) · With lost ends wrong, 1,557/2,000 Gulf and 786/2,000 Pacific repeats clear both limits. Applying only forced timing changes raises these to 1,898 and 1,193.
+
 [T-5354 · Are quiet clicks marked late?](quiet-midpoint.md) · [#5354](https://github.com/DenisSergeevitch/whales2human/pull/5354) · Neither array supported a 2 ms delay.
 
 [T-5034 · Bearing scatter](bearing-scatter.md) · [#5034](https://github.com/DenisSergeevitch/whales2human/pull/5034). Extra deviations of 0.082° and 0.034° fell short of 0.2° at two arrays.
