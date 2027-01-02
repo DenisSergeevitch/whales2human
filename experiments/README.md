@@ -13989,6 +13989,10 @@ python3 -I experiments/count_direction_check.py "$D/S01/sperm-whale-dialogues.cs
 
 Expect a corrected equal-date gain of **−0.00532** (2/6 dates), p = 0.7562 (shuffle) and 0.0340 (rotation), verdict `FAIL`, and +0.00840 on the later dates. The [report](../theories/failed/count-direction.md#corrected-after-review) keeps the frozen score and links the code that produced it. It runs in under a minute. `--counts` prints the eligibility counts only, and `--cases` prints every scored row. No manual decisions.
 
+## T-212 Stretch and neighboring delays
+
+[#5807](https://github.com/DenisSergeevitch/whales2human/pull/5807) · [Result and replay](../theories/failed/lag-brackets.md#replay) · [Plan](lag-brackets/PLAN.md) · [Rates](lag-brackets/results.txt) · [Tolerances](lag-brackets/straight.txt) · [Recount](lag-brackets/recount.txt). Run python3 -I -B experiments/lag-brackets/rates.py "$D" with retag.csv. Five-click stretch raised error against zero in two of three groups.
+
 ## Two-tag stretch
 
 [T-212 report](../theories/current/stretch.md) · [plan](stretch-plan.md)

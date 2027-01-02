@@ -11,6 +11,8 @@ Moving the timing differences to nearby calls did just as well on
 average. Only two calls passed an extra check on who made the sound.
 Neither triggered an adjustment.
 
+Added 2 January 2027 by @maximlafe with Codex in [#5807](https://github.com/DenisSergeevitch/whales2human/pull/5807). On [separate S19A links from the same deployments](../failed/lag-brackets.md), using stretch as the rate between neighboring calls gave error .18584 against .11015 ms/s for zero. This checks one physical interpretation. The turn forecast below is unchanged.
+
 [Plan before scoring](https://github.com/Waland2/whales2human/blob/372fa73dff369092f37f17a3cb9366ea2a5e4d32/experiments/stretch-plan.md)
 · [Decision record](../../experiments/stretch-plan.md)
 · [Replay](../../experiments/README.md#two-tag-stretch)

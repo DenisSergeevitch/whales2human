@@ -19,6 +19,8 @@ Two whales that hunt together share the hour, the depth and the prey. So a click
 
 **One page as an example.** On [T-212](stretch.md) the time between five clicks helped to foretell how far another whale turned. It saved 0.040° of error. Sounds moved in time did as well in half of the shuffles. For the ten seconds *before* the clicks arrived it saved more, 0.069°. The turn cannot have been an answer to clicks that had not come.
 
+A [check of the timing measure](../failed/lag-brackets.md) on 88 triples of calls found 56 agreements in sign with the neighboring delay change and 30 disagreements. Two were ties. Using the full size of the change inside five clicks raised error relative to predicting zero.
+
 ## The two planned votes, three times
 
 One page has at most one row for each stand-in, the first that it prints. The range comes from drawing the page owners again (97.5%, as there are two votes).
