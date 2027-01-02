@@ -61198,15 +61198,18 @@ python3 -I -B experiments/tag-pair-worlds/clock.py | diff experiments/tag-pair-w
 ~~~
 
 Under a minute in all. The last two commands print nothing. No manual step.
+
 ## Power of the stranger reference placed another way than the cues
 
 [T-5741](tag-ref-power/README.md) · [Plan](tag-ref-power/plan.md), public in `03c9a33421` before any program · [Output](tag-ref-power/power.txt) · [Checks](tag-ref-power/checks.txt) · [Tables](tag-ref-power/tables.md) · [Second count](tag-ref-power/recount.txt) · Programs [power.py](tag-ref-power/power.py), [table.py](tag-ref-power/table.py), [recount.py](tag-ref-power/recount.py) and tests [of the program](tag-ref-power/test_power.py) and [of the tables](tag-ref-power/test_table.py) · @lari4 · [#5741](https://github.com/DenisSergeevitch/whales2human/pull/5741). Sits on T-5734 ([#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734)). `power.py`, `test_power.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
 
+~~~sh
 python3 -I experiments/tag-ref-power/test_power.py                                                  # made-up records, no extract
 python3 -I experiments/tag-ref-power/power.py --jobs 6                                              # checks A and B, then the 24 groups; about 35 minutes on a busy machine
 python3 -I experiments/tag-ref-power/test_table.py
 python3 -I experiments/tag-ref-power/table.py --check                                               # tables.md is the print of the outputs
 python3 -I -B experiments/tag-ref-power/recount.py experiments/tag-ref-power/power.txt | diff experiments/tag-ref-power/recount.txt -
+~~~
 
 The last command prints nothing. No manual step.
 
@@ -61214,12 +61217,14 @@ The last command prints nothing. No manual step.
 
 [T-5734](tag-ref-mismatch/README.md) · [Plan](tag-ref-mismatch/plan.md), public in `65dab93cea` before any program · [Output](tag-ref-mismatch/mismatch.txt) · [Checks](tag-ref-mismatch/checks.txt) · [Tables](tag-ref-mismatch/tables.md) · [Second count](tag-ref-mismatch/recount.txt) · [Paired reading](tag-ref-mismatch/paired.txt), added after the results · Programs [mismatch.py](tag-ref-mismatch/mismatch.py), [table.py](tag-ref-mismatch/table.py), [recount.py](tag-ref-mismatch/recount.py), [paired.py](tag-ref-mismatch/paired.py) and tests [of the program](tag-ref-mismatch/test_mismatch.py) and [of the tables](tag-ref-mismatch/test_table.py) · @lari4 · [#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). The programs need numpy.
 
+~~~sh
 python3 -I experiments/tag-ref-mismatch/test_mismatch.py                                            # made-up records, no extract
 python3 -I experiments/tag-ref-mismatch/mismatch.py --jobs 12                                       # four published cells again, then the 40 new ones; about 15 minutes
 python3 -I experiments/tag-ref-mismatch/test_table.py
 python3 -I experiments/tag-ref-mismatch/table.py --check                                            # tables.md is the print of the outputs
 python3 -I -B experiments/tag-ref-mismatch/recount.py experiments/tag-ref-mismatch/mismatch.txt | diff experiments/tag-ref-mismatch/recount.txt -
 python3 -I -B experiments/tag-ref-mismatch/paired.py | diff experiments/tag-ref-mismatch/paired.txt -
+~~~
 
 The two last commands print nothing. No manual step.
 
