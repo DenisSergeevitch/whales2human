@@ -1,0 +1,102 @@
+wide exception: matched, earliest best lag (us), width (us), reversed best, nearby B buzz
+13 -8272000 1142 11 True
+flanks: lag change (us), before matches/tried, after matches/tried
+0 0 0 2 13
+-100000 0 0 1 13
+100000 0 0 1 13
+
+direction starts template reused alleligible recovered ambiguousPlant atLag wide wideDense wideHit wideRev
+05_199a>05_199b 150 0 0 0 0 0 0 0 0 0 0
+05_199b>05_199a 201 0 0 0 0 0 0 0 0 0 0
+17_182a>17_182b 142 138 0 75 75 1 75 75 3 0 0
+17_182b>17_182a 88 83 0 83 83 0 83 83 6 0 0
+17_186a>17_186b 192 25 0 17 17 0 17 17 2 1 0
+17_186b>17_186a 279 254 0 235 235 0 235 235 2 0 0
+19_241a>19_241b 448 381 0 345 345 1 345 345 40 0 0
+19_241b>19_241a 388 155 1 155 155 1 155 155 30 0 0
+19_254a>19_255b 557 525 0 179 179 0 179 179 13 0 0
+19_255b>19_254a 358 318 0 202 202 0 202 202 10 0 0
+total 2803 1879 1 1291 1291 3 1291 1291 106 1 0
+
+all
+
+direction eligible dense hit ambiguous unique reverse competing denseBoth hitBoth
+05_199a>05_199b 0 0 0 0 0 0 0 0 0
+05_199b>05_199a 0 0 0 0 0 0 0 0 0
+17_182a>17_182b 75 1 0 0 0 0 1 1 0
+17_182b>17_182a 83 6 0 0 0 0 1 1 0
+17_186a>17_186b 17 1 0 0 0 0 0 0 0
+17_186b>17_186a 235 1 0 0 0 0 9 0 0
+19_241a>19_241b 345 15 0 0 0 0 31 13 0
+19_241b>19_241a 155 16 0 0 0 0 14 12 0
+19_254a>19_255b 179 6 0 0 0 0 4 3 0
+19_255b>19_254a 202 4 0 0 0 0 4 3 0
+total 1291 50 0 0 0 0 64 33 0
+
+direction n-120 -120unique false-120 n-30 -30unique false-30 n30 30unique false30 n120 120unique false120
+05_199a>05_199b 0 0 0 0 0 0 0 0 0 0 0 0
+05_199b>05_199a 0 0 0 0 0 0 0 0 0 0 0 0
+17_182a>17_182b 75 0 0 75 0 0 75 0 0 75 0 0
+17_182b>17_182a 83 0 0 83 0 0 83 0 0 83 0 0
+17_186a>17_186b 17 0 0 17 0 0 17 0 0 17 0 0
+17_186b>17_186a 235 0 0 235 0 0 235 0 0 235 0 0
+19_241a>19_241b 345 0 0 345 0 0 345 0 0 344 0 0
+19_241b>19_241a 155 0 0 155 0 0 155 0 0 155 0 0
+19_254a>19_255b 177 0 0 178 0 0 179 0 0 179 0 0
+19_255b>19_254a 202 0 0 202 0 0 202 0 0 202 0 0
+total 1289 0 0 1290 0 0 1291 0 0 1290 0 0
+
+prior
+
+direction eligible dense hit ambiguous unique reverse competing denseBoth hitBoth
+05_199a>05_199b 0 0 0 0 0 0 0 0 0
+05_199b>05_199a 0 0 0 0 0 0 0 0 0
+17_182a>17_182b 51 1 0 0 0 0 1 1 0
+17_182b>17_182a 39 0 0 0 0 0 0 0 0
+17_186a>17_186b 6 0 0 0 0 0 0 0 0
+17_186b>17_186a 120 0 0 0 0 0 5 0 0
+19_241a>19_241b 183 12 0 0 0 0 25 12 0
+19_241b>19_241a 78 11 0 0 0 0 13 11 0
+19_254a>19_255b 46 3 0 0 0 0 3 3 0
+19_255b>19_254a 37 2 0 0 0 0 3 2 0
+total 560 29 0 0 0 0 50 29 0
+
+direction n-120 -120unique false-120 n-30 -30unique false-30 n30 30unique false30 n120 120unique false120
+05_199a>05_199b 0 0 0 0 0 0 0 0 0 0 0 0
+05_199b>05_199a 0 0 0 0 0 0 0 0 0 0 0 0
+17_182a>17_182b 51 0 0 51 0 0 51 0 0 51 0 0
+17_182b>17_182a 39 0 0 39 0 0 39 0 0 39 0 0
+17_186a>17_186b 6 0 0 6 0 0 6 0 0 6 0 0
+17_186b>17_186a 120 0 0 120 0 0 120 0 0 120 0 0
+19_241a>19_241b 183 0 0 183 0 0 183 0 0 182 0 0
+19_241b>19_241a 78 0 0 78 0 0 78 0 0 78 0 0
+19_254a>19_255b 44 0 0 45 0 0 46 0 0 46 0 0
+19_255b>19_254a 37 0 0 37 0 0 37 0 0 37 0 0
+total 558 0 0 559 0 0 560 0 0 559 0 0
+
+slow control
+
+direction starts template eligible hit reverse
+19_241a>19_241b 1455 1006 904 16 0
+19_241b>19_241a 1189 861 861 12 2
+total 2644 1867 1765 28 2
+
+block prior hits qualifies remainingWins
+05_199a 0 0 False 0
+17_182a 90 0 False 0
+17_186a 126 0 False 0
+19_241a 261 0 False 0
+19_254a 83 0 False 0
+support False
+
+verified primary and wide 1291 1291
+different years, by recipient block and wide exception
+
+direction trials dense hit stronger
+17_182a 837 837 0 0
+17_186a 372 316 0 0
+19_241a 910 858 2 1
+19_254a 299 297 1 1
+exceptionA 93 88 3 2
+exceptionB 93 93 0 0
+total 2418 2308 3 2
