@@ -10260,6 +10260,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [T-5785 · Five-click share at matched pressure](theories/failed/pressure-five.md). No discovery changed. The predicted two-tag shortfall failed its bounds on a selected date. No biological identity or progress result.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · [T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](theories/current/return-packing.md) · No discovery changed. 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. One March group supplies all observations. Distinct dives still share animals and conditions. Reused evidence. No progress check changes.
+
 2027-01-02 · @weals-theater with OpenAI Codex · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [T-5786 · Shared evidence in the Blake list](theories/current/blake-limits.md). Clarified the [Blake list](discoveries/coda-makers.md#a-list-to-start-from). The counts 15 and 4 assume comparison rates cap the realized fraction. 22 of 71 comparison rows recur on the list. Main 15/24, 9/29 and 4/71 results reproduce. README and progress unchanged.
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [T-5788 · Brief hunting click counts inside the Gulf of Maine](theories/current/interior-count.md). No discovery changed. The brief count comparison remains open with either baseline inside the Gulf. The minute change of −0.842 points reproduces. No hearing evidence or progress change.
@@ -10270,4 +10272,3 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
 
-2027-01-02 · @weals-theater with OpenAI Codex · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · [T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](theories/current/return-packing.md) · No discovery changed. 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. One March group supplies all observations. Distinct dives still share animals and conditions. Reused evidence. No progress check changes.

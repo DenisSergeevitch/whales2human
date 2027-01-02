@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](../theories/current/return-packing.md) · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · [Plan](return-packing/plan.md) · [Code](return-packing/analysis.py) · [Output](return-packing/result.txt) · 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -146,6 +144,8 @@
 [T-5560 · Leftover Gulf marks after a blind look](gulf-eye-check/README.md) · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · [Plan](gulf-eye-check/plan.md) · Look took 18 of 53 marks for calls. Rest-and-quiet score +.016 on 17 encounters; floor missed; inconclusive.
 
 [T01 · Check clocks on two tags](tag-sync/README.md) · [Table plan](tag-sync/plan.md) · [Audio plan](tag-sync/audio-plan.md) · [Pair audit](tag-sync/results/pairs.csv). Check 253 combinations and 64 waveform pairings.
+
+[T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](../theories/current/return-packing.md) · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · [Plan](return-packing/plan.md) · [Code](return-packing/analysis.py) · [Output](return-packing/result.txt) · 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count.
 
 [T-5573 · Visible counts and longer returns](../theories/failed/visible-overrun.md) · [Plan](visible-overrun/plan.md) · [Score](visible-overrun/score.py) · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573)
 

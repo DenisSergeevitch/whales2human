@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](return-packing.md) · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. Compare disjoint matches with feasible rearrangements on a fresh group with synchronized tags.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -229,6 +227,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [`< 3.74 ms` Social-coda dual-path IPI & `T-2994` bridge](social-coda-dual-ipi.md) · `@rskvazh` · [#4172](https://github.com/DenisSergeevitch/whales2human/pull/4172). Pre-registered blind 4-half test on `PIPAN_200` and `DCLDE 2018` (`4,920` screened, `120` full files, `0` errors) is `UNDERPOWERED` (`0/63` clean social tracks cleared `min(d1_q, d2_q) >= 2.0`, `0/11` Stratum C single calls verified), while secondary all-class diagnostics (concentrated in `ladd_d_03`) show `14/15` (`93.3%`) `q >= 1.5` echo agreement and `0` seabed-shifted tracks (`11/14` 2-half matches). Needs `>= 180–300 s` isolated foraging/mixed windows or single-click waveform IPI.
 
 [T-4573 · Does a two-channel lag identify the same click source?](pulse-lag-continuity.md) · @eugeneasib · [#4573](https://github.com/DenisSergeevitch/whales2human/pull/4573) · Synthetic test. Bound motion, clock drift and projected separation independently.
+
+[T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](return-packing.md) · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. Compare disjoint matches with feasible rearrangements on a fresh group with synchronized tags.
 
 [T-5552 · Thirty seconds after a birth bout starts](birth-alignment.md) · @eugeneasib with OpenAI Codex · [#5552](https://github.com/DenisSergeevitch/whales2human/pull/5552) · Coverage unresolved. Find independent clock landmarks and verify continuous views of both animals. [Sensitivity check](../../experiments/birth-alignment/disjoint.md). Five pairs overlap among the 13 nominal windows, leaving at most ten disjoint windows. Even separate ±60 s shifts allow only 14 on either clock in this one birth, with no inference about recipient visibility.
 
