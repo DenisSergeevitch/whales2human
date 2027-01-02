@@ -194,8 +194,6 @@ def main():
     check("both too strict", between.combine_level(["too-strict", "too-strict"]), ("too-strict", False))
     mixed = between.combine_level(["holds", "too-strict"])
     check("draws disagree and neither is too generous", mixed, ("disagree", True))
-    check("that level is not too generous", between.level_too_generous(["holds", "too-strict"]), False)
-    check("a generous draw makes the level too generous", between.level_too_generous(["holds", "too-generous"]), True)
     check("first level 0", between.first_too_generous(["too-generous", "holds", "holds", "holds", "holds"]), "0")
     check("first level 25", between.first_too_generous(["holds", "too-generous", "holds", "holds", "holds"]), "25")
     check("first level none", between.first_too_generous(["holds", "disagree", "too-strict", "holds", "too-strict"]), "none")
@@ -277,5 +275,98 @@ def main():
     )
 
 
+class _Result:
+    """A made-up cell result: k studies found at .05 for each comparison."""
+
+    def __init__(self, world, size, found):
+        self.cell = {"world": world, "size": size}
+        self.p = {"buzz": {}}
+        for comp in between.runs.ORDER:
+            k = found.get(comp, 100)
+            values = [0.01] * k + [0.9] * (between.runs.NULL_N - k)
+            self.p["buzz"][comp] = {"plan": values, "rank": values}
+
+
+def test_reading():
+    """The headline the run prints, on made-up cells: Ck too generous in one draw at 50."""
+    published = {}
+    for world in ("W0", "W1"):
+        for size in (7, 29):
+            for comp in between.runs.ORDER:
+                zero = comp in between.runs.ZERO or comp == "Zt"
+                published[(world, size, "buzz", comp)] = {"plan": 100, "rank": None if zero else 100}
+    results = []
+    for world in between.NEW_WORLDS:
+        for size in (7, 29):
+            found = {}
+            if (world, size) == ("L50a", 29):
+                found = {"Ck": 134, "Zt": 75}
+            if (world, size) == ("L75a", 29):
+                found = {"Ta": 150}
+            if (world, size) == ("L75b", 29):
+                found = {"Ta": 150}
+            results.append(_Result(world, size, found))
+    lines = between.format_reading(published, results)
+    names = list(between.runs.ORDER)
+    at50 = [name for name in names if name != "Ck"]
+    at75 = [name for name in names if name != "Ta"]
+    check("headline at 50 leaves out the comparison with one generous draw",
+          [line for line in lines if line.startswith("HEADLINE size=29 at=50")],
+          ["HEADLINE size=29 at=50 not-too-generous " + " ".join(at50)])
+    check("headline at 75 leaves out the comparison with two generous draws",
+          [line for line in lines if line.startswith("HEADLINE size=29 at=75")],
+          ["HEADLINE size=29 at=75 not-too-generous " + " ".join(at75)])
+    start = lines.index("READ size=29")
+    ck = lines.index("COMP Ck", start)
+    check("one generous draw: the level is too generous and the draws disagree",
+          lines[ck + 3], "LEVEL 50 word=too-generous the draws disagree mean=117.0 L50a 134/2000 too-generous L50b 100/2000 holds")
+    zt = lines.index("COMP Zt", start)
+    check("too strict against holds: the level word is disagree, and Zt stays in the headline",
+          lines[zt + 3], "LEVEL 50 word=disagree the draws disagree mean=87.5 L50a 75/2000 too-strict L50b 100/2000 holds")
+    check("first level of Ck", lines[ck + 6], "FIRST Ck 50")
+
+
+def test_check_a_stops():
+    """A published count that does not come back is a FAIL, and the run stops."""
+    published = {}
+    for comp in between.runs.ORDER:
+        zero = comp in between.runs.ZERO or comp == "Zt"
+        published[("W1", 7, "buzz", comp)] = {"plan": 100, "rank": None if zero else 100}
+    ok, lines = between.check_a([_Result("W1", 7, {})], published)
+    check("check A passes when every count comes back", (ok, lines[-1]), (True, "CHECK A 15/15 PASS"))
+    ok, lines = between.check_a([_Result("W1", 7, {"Rf": 101})], published)
+    check("check A fails on one count", ok, False)
+    check("check A names the comparison", [line for line in lines if line.endswith("FAIL") and " Rf " in line],
+          ["CHECK A world=W1 size=7 score=buzz Rf plan 101/100 rank 101/100 FAIL"])
+    check("check A counts the matches", lines[-2], "CHECK A 14/15 FAIL")
+    check("check A says the new cells were not run", lines[-1].startswith("STOP "), True)
+    missing = dict(published)
+    del missing[("W1", 7, "buzz", "Zf")]
+    ok, lines = between.check_a([_Result("W1", 7, {})], missing)
+    check("check A fails on a missing published count", (ok, lines[-2]), (False, "CHECK A 14/15 FAIL"))
+
+
+def test_check_w_stops():
+    """One cue list that differs at an endpoint stops the report before any position."""
+    cache = {}
+    for exposure in (False, True):
+        cache[("hear", "other", "W0", "buzz", exposure)] = np.asarray([10, 20], dtype=np.int32)
+        cache[("hear", "other", "W1", "buzz", exposure)] = np.asarray([30], dtype=np.int32)
+        cache[("hear", "other", "L0a", "buzz", exposure)] = np.asarray([10, 20], dtype=np.int32)
+        cache[("hear", "other", "L0b", "buzz", exposure)] = np.asarray([10, 20], dtype=np.int32)
+        cache[("hear", "other", "L100a", "buzz", exposure)] = np.asarray([30], dtype=np.int32)
+        cache[("hear", "other", "L100b", "buzz", exposure)] = np.asarray([30], dtype=np.int32)
+    cache[("hear", "other", "L100b", "buzz", True)] = np.asarray([31], dtype=np.int32)
+    data = {"encounters": [(0, "hear", ["hear"])], "pool": {"hear": ["other"]}, "cache": cache}
+    ok, lines = between.endpoint_report(data)
+    check("check W fails on one list", (ok, lines[2]), (False, "CHECK W 7/8 FAIL"))
+    check("check W names the list", lines[3], "MISMATCH listener=hear stranger=other exposure=1 world=L100b mapping=W1 got=1 want=1")
+    check("check W prints no position after a mismatch", [line for line in lines if line.startswith(("POSITION", "SUMMARY"))], [])
+    check("same values in another type are not the same list", between.same_cues(np.asarray([30], dtype=np.int64), np.asarray([30], dtype=np.int32)), False)
+
+
 if __name__ == "__main__":
     main()
+    test_reading()
+    test_check_a_stops()
+    test_check_w_stops()

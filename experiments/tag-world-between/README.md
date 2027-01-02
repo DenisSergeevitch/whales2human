@@ -10,7 +10,7 @@ The headline is size 29, the buzz score, no gap between cues. Holds is the bench
 
 Of 68 predictions, 14 were wrong. The word at 50 and at 75 for Ck was predicted "holds", and the word at 75 for Zt was predicted "too strict". The counts were predicted to fall for Zb, Zf, Zs, Zt, Me and Rf, and to rise for Ta, S20 and Mr. Each of those nine is does-not-rise. The plan says "The two draws are predicted to share it." Ck's draws do not, at 50 and at 75. The headline named Zf, Zs, Zt, Ck and Rf as not too generous at 50, and the same five at 75 with Zt too strict. The ten comparisons other than those five are too generous at both levels, as the last sentence of the headline said.
 
-Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. Each middle level has two draws, and at size 29 they differ by more than their study seeds alone would give in 8 of 45 pairs of counts, so two draws do not show how far a third would lie. The run is the buzz score, cue buzz, with no gap rule. A comparison that holds here is not shown to be safe on real pairs. Rf holds in these cells because the reference uses the same locks, and that does not say Rf is safe on a real pair, where the companion shares hunts with the listener and the strangers of the reference do not.
+Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. Each middle level has two draws. At size 29 the two cells of a level differ by 1.96 spreads or more in 8 of 45 pairs of counts, where seeds alone would give about 2; the run cannot split that into locks and seeds, and two draws do not show how far a third would lie. The run is the buzz score, cue buzz, with no gap rule. A comparison that holds here is not shown to be safe on real pairs. Rf holds in these cells because the reference uses the same locks, and that does not say Rf is safe on a real pair, where the companion shares hunts with the listener and the strangers of the reference do not.
 
 ## The worlds and where they sit
 
@@ -42,6 +42,19 @@ Twelve new cells: L25a, L25b, L50a, L50b, L75a and L75b, at size 7 and at size 2
 On 2,000 studies the same interval covers 5% for a count of 81 through 119. A count of 80 or fewer is too strict. A count of 120 or more is too generous. A level with two draws is too generous if either draw is. If the two words differ and neither is too generous, the level word is disagree, and the level is not too generous. The counts rise when each step is at least the step before it and the count at 100 is greater than the count at 0. They fall when each step is at most the step before it and the count at 100 is smaller. Otherwise they do not rise. At 25, 50 and 75 the step uses the mean of the two draws. That mean is printed only on the move lines. It is not a rate for a claim.
 
 The cells are not independent samples of whales. A listener can enter more than one cell, and the strangers are drawn from the same 29 encounters.
+
+### The fifteen comparisons
+
+The names are the bench's. Every rule and constant is on [the bench page](../../tools/tag-onset-bench.md#what-each-comparison-does) and, for `Mr` and `Zt`, on [the page of T-5632](../tag-bench-runs/README.md). This is a short copy of those two pages. Each comparison reads the same score, buzzing in the 120 s after a cue minus the 120 s before it.
+
+- `Zb`, `Zf`, `Zs` and `Zt` read the encounter means against zero and use no control: a bootstrap of the means, sign flips, a sign test and a t-test.
+- `Ta` moves every cue of a listener by one offset around the record. `Tn` is the same and refuses an offset under 60 s.
+- `S2` and `S20` are the same circle and refuse an offset under 120 s and under 1,200 s.
+- `Ck` moves the cues by 120 to 1,200 s, earlier or later, not around a circle. Cues that leave the record are dropped.
+- `In` turns the cues inside each hunt and inside each gap between hunts.
+- `Me` takes, for each cue, a control second in the same third of the same hunt or gap, at least 120 s away. `Mp` uses the same control seconds and weights every cue equally. `Mr` moves a whole run of cues onto one new second.
+- `Oh` takes the same fraction along each of the listener's other hunts.
+- `Rf` draws a new stranger for each listener from the same list, placed by the same world.
 
 ## Size 29
 
@@ -250,13 +263,13 @@ Three level words at size 29 do depend on one draw. In at 25 is too generous bec
 
 ### Are two draws enough?
 
-Added by the supervisor after the results were seen; it is not in the plan. [`draws.py`](draws.py) reads `between.txt` and asks, for each comparison at each middle level, whether the counts of draw a and draw b differ by more than two samples of one rate would: it divides the difference by the spread of a difference of two counts of 2,000 studies and marks a ratio at or over 1.96. From the seeds alone about 1 pair in 20 would be marked, which is 2 of 45.
+Added by the supervisor after the results were seen; it is not in the plan. [`draws.py`](draws.py) reads `between.txt`. For each comparison at each middle level it divides the difference between the counts of draw a and draw b by the spread that a difference of two counts of 2,000 studies has when both are samples of one rate, and it marks a ratio at or over 1.96. The mark uses the ratio before rounding: `Zb` at 50, size 29, is 1.955 and is not marked. From the seeds alone about 1 pair in 20 would be marked, which is 2 of 45.
 
-At size 7, 2 of 45 pairs are marked: Me at 25 (238 against 287, ratio −2.30) and Mp at 50 (184 against 223, −2.04). At size 29, 8 of 45 are: Ck at 25 (122 against 160, −2.35), In at 25 (116 against 160, −2.75), Me at 25 (249 against 317, −3.09), Mr at 25 (223 against 278, −2.63), In at 50 (133 against 189, −3.26), S2 at 75 (182 against 146, 2.08), S20 at 75 (185 against 146, 2.24) and Mr at 75 (306 against 251, 2.51). So at size 29 which hunts are locked moves some counts by more than the seeds do. Two draws of the locks are then too few to say where a third would lie, and a count at a middle level is one world's count, not the level's.
+At size 7, 2 of 45 pairs are marked: Me at 25 (238 against 287, ratio −2.296) and Mp at 50 (184 against 223, −2.041). At size 29, 8 of 45 are: Ck at 25 (122 against 160, −2.349), In at 25 (116 against 160, −2.747), Me at 25 (249 against 317, −3.089), Mr at 25 (223 against 278, −2.630), In at 50 (133 against 189, −3.259), S2 at 75 (182 against 146, 2.076), S20 at 75 (185 against 146, 2.240) and Mr at 75 (306 against 251, 2.514).
 
-The two pairs that decide the word for Ck are not among them: 134 against 114 at 50 has a ratio of 1.31 and 120 against 97 at 75 has 1.61. Seeds alone can give those differences, so this run does not tell whether Ck is too generous at 50 and at 75 or holds there. The rule fixed in the plan calls the level too generous, and that stays the reading.
+What the marks can say is narrow. A draw differs from the other in its locks and in the seeds of its studies, and a mark does not tell the two apart. The eight marks at size 29 come from three pairs of cells, and the comparisons of one cell are read on the same 2,000 studies: the four marks at 25 all have draw b higher, and the three at 75 all have draw a higher. One unusual batch of studies can mark several comparisons at once, so the 45 pairs are not 45 separate trials and the count is a description, not a test. It does not show that the locks move the counts. It shows that the two cells of one level can differ by 36 to 68 studies of 2,000 on some comparisons, whatever the cause. That is the reason a count at a middle level is read here as one cell's count and not as the level's, and the reason two draws say little about a third.
 
-The comparisons of one cell are read on the same 2,000 studies, so the 45 pairs are not 45 separate trials. The count is a description, not a test.
+The two pairs that decide the word for Ck are not marked: 134 against 114 at 50 has a ratio of 1.312, and 120 against 97 at 75 has 1.606. If the two draws are two samples of one rate they can be added. At 50 that is 248 of 4,000, with a Wilson interval from 5.49% to 6.99%, above 5%. At 75 it is 217 of 4,000, from 4.76% to 6.17%, which covers 5%. So at 50 Ck is too generous by the plan's rule and by the added count. At 75 it is too generous by the plan's rule and holds by the added count, and this run does not settle it. The rule fixed in the plan stays the reading. Added the same way, the other ten comparisons that the rule calls too generous at 50 and at 75 at size 29 are too generous at both levels, Zf, Zt and Rf hold, and Zs is too strict ([`draws.txt`](draws.txt)).
 
 ## What holds by construction
 
@@ -351,9 +364,9 @@ The 14 wrong lines are Ck's word at 50, Ck's word at 75, Zt's word at 75, the mo
 
 This is a check of methods on made-up worlds. It is exploratory. It claims nothing about whales. It cannot move the progress bar. No row of the discovery table changes.
 
-A comparison that holds here is not shown to be safe on real pairs. One that fails here at a level real pairs reach has a named reason to be distrusted there. The two encounters over the middle of the scale sit nearest 50 and 75. At size 29, Ta, Tn, S2, S20, In, Me, Mp, Oh and Mr are too generous at both of those levels, in both draws. The plan's reason is that the control can leave the hunt fraction: a shift, a turn, another second of the same third, or the same fraction of another hunt. Ck is too generous at those two levels in draw a only. Zb is too generous there too, and it was already too generous at 0 and at 100. Zb uses no control, so the hunt-fraction story is not its reason. These are explanations of counts on made-up studies.
+A comparison that holds here is not shown to be safe on real pairs. One that fails here at a level real pairs reach has a named reason to be distrusted there. The two encounters over the middle of the scale sit nearest 50 and 75. At size 29, Ta, Tn, S2, S20, In, Me, Mp, Oh and Mr are too generous at both of those levels, in both draws. The plan's reason is that the control can leave the hunt fraction: a shift, a turn, another second of the same third, or the same fraction of another hunt. Ck is too generous at those two levels in draw a only; with the two draws added it is too generous at 50 and holds at 75. Zb is too generous there too, and it was already too generous at 0 and at 100. Zb uses no control, so the hunt-fraction story is not its reason. These are explanations of counts on made-up studies.
 
-Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. The run has two draws at each middle level, not a larger set of lock patterns, and at size 29 the draws differ by more than their seeds in 8 of 45 pairs of counts ([above](#are-two-draws-enough)). It is one score, buzz against buzz, with no gap rule.
+Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. The run has two draws at each middle level, not a larger set of lock patterns. At size 29 the two cells of a level differ by 1.96 spreads or more in 8 of 45 pairs of counts, and the run cannot split that into locks and seeds ([above](#are-two-draws-enough)). It is one score, buzz against buzz, with no gap rule.
 
 ## Counted once more
 
@@ -378,16 +391,16 @@ Nested locks: yes. Recount: all the same.
 
 ## How to repeat it
 
-No manual step. `worlds` and `recount.py` take a few seconds each. The full command took 5 minutes 20 seconds on 12 processes. The same command with `--jobs 7` wrote the same bytes of `checks.txt` and `between.txt`. Those two files contain no job count and no time. `table.py` reads the four output files and writes `tables.md`. It recomputes each Wilson interval with z = 1.96 and stops if a printed word, a level, or a cell is missing or does not match.
+No manual step. `worlds`, `recount.py` and `draws.py` take a few seconds each. `recount.py` and `draws.py` print and write nothing, so each is run against its committed output, and the two `diff` lines print nothing. The full command took 5 minutes 20 seconds on 12 processes. The same command with `--jobs 7` wrote the same bytes of `checks.txt` and `between.txt`. Those two files contain no job count and no time. `table.py` reads the four output files and writes `tables.md`. It recomputes each Wilson interval with z = 1.96 and stops if a printed word, a level, or a cell is missing or does not match.
 
 ```sh
 python3 -I experiments/tag-world-between/test_between.py
 python3 -I experiments/tag-world-between/test_table.py
 python3 -I experiments/tag-world-between/between.py worlds
-python3 -I experiments/tag-world-between/recount.py
+python3 -I -B experiments/tag-world-between/recount.py | diff experiments/tag-world-between/recount.txt -
 python3 -I experiments/tag-world-between/between.py --jobs 12
 python3 -I experiments/tag-world-between/table.py
-python3 -I experiments/tag-world-between/draws.py
+python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-world-between/draws.txt -
 ```
 
 ## Credits
@@ -400,4 +413,4 @@ The parents are [T-5605](../../tools/tag-onset-bench.md), the bench, and [T-5632
 
 The first next step is the mismatch that was not run. Take the cues from a world at a level above 0, and place the reference strangers by the clock. That is the shape of a real pair: the companion shares hunts with the listener, and the strangers of the reference do not. This page does not choose a comparison for that pair.
 
-The second is more draws of the locks at size 29, at 50 and at 75, to see how far the counts of one level spread and on which side Ck falls.
+The second is more draws of the locks at size 29, at 50 and at 75, with the seeds held apart from the locks, to see how far the counts of one level spread, how much of that is the locks, and on which side Ck falls at 75.

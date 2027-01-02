@@ -133,10 +133,6 @@ def place_buzzes(stranger, listener, u, q):
     return arr[np.argsort(arr, kind="stable")]
 
 
-def _world_name(q, draw):
-    return f"L{q}{draw}"
-
-
 def _parse_world(name):
     """L25a -> (25, 0). The draw letter is the last character."""
     draw = name[-1]
@@ -476,10 +472,6 @@ def combine_level(words):
     if disagree:
         return "disagree", True
     return words[0], False
-
-
-def level_too_generous(words):
-    return any(word == "too-generous" for word in words)
 
 
 def move_word(counts):

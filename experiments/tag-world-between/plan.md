@@ -235,3 +235,5 @@ The supervisor ran `python3 -I experiments/tag-world-between/between.py --jobs 1
 Note of 2 January 2027, by the supervisor, after the results were seen. `draws.py` and the section "Are two draws enough?" of the page are not in this plan. They compare the two draws of each level with the spread two samples of one rate would have. The reading rule above is unchanged, and the page keeps the words it gives.
 
 Note of 2 January 2027, by the supervisor. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5690 and T-5690; the header of this plan keeps its placeholders.
+
+Note of 2 January 2027, by the supervisor, after a review. Two functions that nothing in `between.py` called were removed (`level_too_generous`, `_world_name`), and the full command was run again: the same bytes of `checks.txt` and `between.txt`. The tests now call the functions the run uses: the reading with its headline, check A with a count that does not come back, and check W with one list that differs. `draws.py` no longer writes its own output file; it prints three decimals and the two draws added together. No rule above changed.

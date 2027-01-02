@@ -297,5 +297,46 @@ def main():
     print("all ok")
 
 
+def stops(name, fn, needle):
+    try:
+        fn()
+    except SystemExit as exc:
+        if needle not in str(exc):
+            raise SystemExit(f"FAIL {name}: stopped with another message: {exc}")
+        print(f"ok {name}")
+        return
+    raise SystemExit(f"FAIL {name}: did not stop")
+
+
+def test_contradictions_stop():
+    """The real outputs with one line changed: table.py has to stop, not print a table."""
+    import tempfile
+
+    def changed(old, new):
+        folder = Path(tempfile.mkdtemp())
+        for name in ("between.txt", "checks.txt", "worlds.txt", "recount.txt"):
+            text = (HERE / name).read_text()
+            if name == "between.txt":
+                if text.count(old) != 1:
+                    raise SystemExit(f"FAIL the line to change is not there once: {old}")
+                text = text.replace(old, new)
+            (folder / name).write_text(text)
+        return folder
+
+    headline = "HEADLINE size=29 at=50 not-too-generous Zf Zs Zt Rf"
+    stops("a headline that lists a too-generous comparison stops",
+          lambda: table.load_dir(changed(headline, headline.replace("Zt Rf", "Zt Ck Rf"))), "headline at 50")
+    stops("a headline that drops a comparison stops",
+          lambda: table.load_dir(changed(headline, headline.replace(" Rf", ""))), "headline at 50")
+    level = "LEVEL 50 word=too-generous the draws disagree mean=124.0 L50a 134/2000 too-generous L50b 114/2000 holds"
+    stops("a level count that is not the cell's count stops",
+          lambda: table.load_dir(changed(level, level.replace("L50a 134/2000", "L50a 135/2000"))), "does not match the cell")
+    stops("a level word that is not the rule's word stops",
+          lambda: table.load_dir(changed(level, level.replace("word=too-generous the draws disagree", "word=holds"))), "does not match")
+    stops("a move that is not the rule's move stops",
+          lambda: table.load_dir(changed("MOVE Tn rise\nCOMP S2\nLEVEL 0 word=too-generous mean=129.0", "MOVE Tn fall\nCOMP S2\nLEVEL 0 word=too-generous mean=129.0")), "READ MOVE Tn")
+
+
 if __name__ == "__main__":
     main()
+    test_contradictions_stop()

@@ -13,10 +13,17 @@ samples of one rate, and their difference would seldom be more than 1.96 times
 which is the spread of a difference of two counts of n studies. This file prints
 that ratio for each comparison, size and level, and how many of them are at or over
 1.96. About 1 in 20 would be, from the seeds alone. The comparisons of one cell are
-read on the same 2,000 studies, so the pairs are not 90 separate trials and the
-count is a description, not a test.
+read on the same 2,000 studies, so the pairs are not 90 separate trials: one unusual
+batch of studies can mark several comparisons at once. A mark cannot say whether the
+locks or the seeds made the difference, and the count is a description, not a test.
 
-    python3 -I experiments/tag-world-between/draws.py
+Each line also gives the two draws added together, of 4,000 studies, with a Wilson
+interval at z = 1.96 and the bench's word for it. That is the reading under which
+the two draws are two samples of one rate.
+
+It prints and writes nothing:
+
+    python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-world-between/draws.txt -
 """
 import math
 import re
@@ -55,6 +62,22 @@ def ratio(ka, kb, n=N):
     return (ka - kb) / spread
 
 
+def wilson(k, n, z=1.96):
+    p = k / n
+    centre = (p + z * z / (2 * n)) / (1 + z * z / n)
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return centre - half, centre + half
+
+
+def word(k, n, rate=0.05):
+    low, high = wilson(k, n)
+    if low > rate:
+        return "too-generous"
+    if high < rate:
+        return "too-strict"
+    return "holds"
+
+
 def main():
     cells = read_cells((HERE / "between.txt").read_text())
     lines = ["tag-world-between draws"]
@@ -74,11 +97,13 @@ def main():
                 if abs(r) >= 1.96:
                     over += 1
                     mark = " over"
-                lines.append(f"size={size} {comp} level={level} a={ka} b={kb} difference={ka - kb} ratio={r:.2f}{mark}")
+                low, high = wilson(ka + kb, 2 * N)
+                lines.append(
+                    f"size={size} {comp} level={level} a={ka} b={kb} difference={ka - kb} ratio={r:.3f}{mark} "
+                    f"together={ka + kb}/{2 * N} Wilson {100 * low:.2f}-{100 * high:.2f} {word(ka + kb, 2 * N)}"
+                )
         lines.append(f"SUMMARY size={size} pairs={pairs} at_or_over_1.96={over}")
-    text = "\n".join(lines) + "\n"
-    (HERE / "draws.txt").write_text(text)
-    sys.stdout.write(text)
+    sys.stdout.write("\n".join(lines) + "\n")
     return 0
 
 
