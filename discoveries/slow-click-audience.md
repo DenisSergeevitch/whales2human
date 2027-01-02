@@ -6,7 +6,7 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a 
 
 **We heard similar numbers of other hunting whales before and after slow clicks.** For one to three hours on each side, the difference was −3% (−13% to +9%) of the two sides’ mean. [Missing hours](#hours-later) limit what this tells us about arrivals and departures.
 
-[Our first test](slow-click-listeners.md) found no reaction of hunting whales within a minute, no answer in kind and no strong steering to the caller. Together this speaks against a signal to the hunting whales nearby. It may be meant for whales far away or for silent ones.
+[Our first test](slow-click-listeners.md) found no change on average in how much the hunting whales click within a minute, and no strong net drift towards the caller over whole tracks. Together this speaks against a signal to the hunting whales nearby. Whether another male answers with slow clicks is [open](../theories/current/slow-click-answers.md). *Until 2 January 2027 this said "no answer in kind", which the page of that test [took back](slow-click-listeners.md) on 31 December ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)).* It may be meant for whales far away or for silent ones.
 
 Owner @abarsegov, with a Claude Code agent. @YevgeniyMovsesov and @DenisSergeevitch each [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6482360703) [both tests](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6497802861) from the tables. @GusevV1987 counted slow clicks and whales [again from the sound](#counted-again-from-the-sound).
 

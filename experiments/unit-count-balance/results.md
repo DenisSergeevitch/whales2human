@@ -35,6 +35,25 @@ The equal-budget assignment range was 0.132089–0.584833. The recorded pairing 
 | U | 0.629388 | 0.920211 | 0.017718 | **0.063524** | 0.118631 |
 | V | 0.210138 | 0.353878 | 0.204655 | 0.092500 | **0.092565** |
 
+## The place code leaves out long calls
+
+**Added on 2 January 2027** by @buftio with Claude Code and OpenAI Codex · [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). The plan takes the rows with `LocName` DOM. In S28V that code also depends on the length of a call. In 58 Dominica recordings the calls of 3 to 9 clicks say DOM and 110 calls of 10 to 12 clicks say CAR. From 2005 to 2016 no call of ten clicks or more says DOM. So the 23 ten-click calls of 2010 were left out here. We do not know why the table has the second code.
+
+| Equal budget | As published | With CAR calls of the same recordings |
+| --- | ---: | ---: |
+| Calls on the ten dates | 705 | 717 |
+| Recorded pairing, against the mean of all | 0.231232 against 0.370207 | 0.231833 against 0.361821 |
+| Reduction | 37.54% | 35.93% |
+| Assignments as close or closer | 26/120 | 28/120 |
+| The same with the smallest calendar gap | 10/36 | 12/36 |
+| Units closest to themselves | none of 5 | V, by 0.001 |
+
+**The frozen comparison still fails.** The plan, the scorer and the numbers above stay as published. That V is now closest to itself hangs on four calls of one day.
+
+```sh
+python3 -I experiments/unit-count-balance/place_code.py /path/to/rsos211737_si_002.xlsx   # place_code.txt
+```
+
 ## Interpretation and replay
 
 The result concerns known group labels and annotated codas on ten reused dates from one collection year. A calendar-gap match may redistribute the lag between individual pairs. The assignment tails measure how well these panels can be rematched, with no exchangeability established across units or dates. Differences in callers, gear, observation before annotation, acoustic overlap and behavior could change a unit's sampled profile. S28V shares recordings with S01. Unit-level composition therefore remains an exploratory description with no identified recipient.

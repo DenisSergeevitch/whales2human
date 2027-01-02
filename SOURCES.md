@@ -10,6 +10,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2027-01-02 | @buftio with Claude Code (Claude Opus 5.6) and OpenAI Codex (GPT-6.3 Astra) · [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN) | [T-NNNN · The place code of S28V leaves out long calls](experiments/unit-count-balance/results.md#the-place-code-leaves-out-long-calls) | Reuse sheet FULL of [S28V](#s28v-caribbean-repertoires). No new recording. |
 | 2027-01-01 | @rashevskiivv · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) | T-5595 · [The form of a coda and who calls next](theories/current/next-caller-form.md) | [S01](#s01-dominica-dialogues) at 7228c8e, Sharma, Gero and others with the Dominica Sperm Whale Project: all 3,840 dialogue rows, `rhythms.p` (SHA-256 `cd204bef…`, 3,840 class numbers, read from the opcodes) and `ornaments.p`. [S19A](#s19a-retagged-deployment), Assayag, Gero, Paradise and Diamant: `Tag`, `TsTo`, `Whale` and `Bout`, for the limits of the conversations, and as input of `tools/no_answer.py`. New [S5595L](#s5595l-lachevre-2026-on-the-timing-of-codas): the printed scores. 13 days, all used before. No rows in the diff |
 | 2027-01-02 | @rashevskiivv · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) | [T-5599 · Does the coda finder hide joint starts?](theories/current/overlap-loss.md) | [S08](#s08-hawaiian-array), NOAA PIFSC, HICEAS 2017, cruise 1706: 35 one-minute files of 19 July 2017, phones 3, 4 and 5, read on 1 January 2027, SHA-256 in [far-groups.sha256](experiments/far-groups.sha256), no sound published. Tables and finder of @lemonleks ([#1090](https://github.com/DenisSergeevitch/whales2human/pull/1090)), pulse spacings and pair rules of @svetamorag ([#1475](https://github.com/DenisSergeevitch/whales2human/pull/1475)). Rates by lag on the tags ([S19A](#s19a-retagged-deployment)) from @solucas1. Encounter used before by all of these. |
 | 2027-01-02 | @weals-theater with OpenAI Codex · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) | [T-5759 · Intervening starts on two peak lists](theories/current/paired-openings.md) | Reused [S04](#s04-may-recordings), Gubnitsky et al. (2025), DSWP and Project CETI, on 20 May 2018. Scan the four [pinned](experiments/sensor-shape.sha256) A15/B19 and A16/B21 FLACs separately. Score [#5095's targets](experiments/may-next-start/arrivals.tsv) from the four first-sheet time lists. Separate file terms unclear, no raw material included. |
@@ -9018,6 +9019,9 @@ ID used by @vsem-azamat in [#28](https://github.com/DenisSergeevitch/whales2huma
   opening similarities by unit. On 12 April 2016 only, compare
   sw103a REC, count and gaps with S19A and read SGUnit, FVUnit and
   FVgrp for context after transfer. No new encounter from this link.
+
+  `LocName` [depends on the length of a call](experiments/unit-count-balance/results.md#the-place-code-leaves-out-long-calls): Dominica calls of ten
+  clicks or more say CAR from 2005 to 2016, the shorter ones DOM ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)).
 
   T-86 reuses the frozen PR #28 filtering and outcomes for an exploratory
   `FVgrp`/`FVgvOLD` sensitivity analysis. The source has no per-coda type
