@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5963 · Directional balance accounts for over half the Gulf net change even where direction is undefined](../theories/current/echo-direction-share.md) · [#5963](https://github.com/DenisSergeevitch/whales2human/pull/5963) · [Plan](echo-direction-share/plan.md) · [Code](echo-direction-share/analysis.py) · [Output](echo-direction-share/result.txt) · In the 73-call panel direction contributes at least 0.07357 of 0.11542. In the 87 earlier encounters it contributes at least 0.07253 of 0.12672.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -21,6 +19,8 @@
 [T-5781 · Vertical turn order on hunting tracks](../theories/failed/depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · [Plan](depth-turn-order/plan.md) · Run `python3 -I experiments/depth-turn-order/turn.py` with NumPy and `python3 -I experiments/depth-turn-order/check.py` with pandas and SciPy too. Both programs agree on 203 evaluation comparisons and the near tie in 2019–20.
 
 [T-5778 · Direction on the voice scale](../theories/current/voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · [Plan](voice-weights/plan.md) · [Weights, omissions and replay](voice-weights/README.md). Accounting for clarity leaves a 22.66-point long-minus-short discrepancy on 286 Hawaiian pairs.
+
+[T-5963 · Directional balance accounts for over half the Gulf net change even where direction is undefined](../theories/current/echo-direction-share.md) · [#5963](https://github.com/DenisSergeevitch/whales2human/pull/5963) · [Plan](echo-direction-share/plan.md) · [Code](echo-direction-share/analysis.py) · [Output](echo-direction-share/result.txt) · In the 73-call panel direction contributes at least 0.07357 of 0.11542. In the 87 earlier encounters it contributes at least 0.07253 of 0.12672.
 
 [T-5777 · Calibrating the third hydrophone](../theories/current/third-clock.md) · [#5777](https://github.com/DenisSergeevitch/whales2human/pull/5777) · [Plan](third-clock/plan.md) · [Code](third-clock/check.py). Run `python3 -IB experiments/third-clock/check.py` with NumPy and SciPy. At zero shift the original third-receiver predictions have 16, 86 and 144 direct hits. A shared earlier offset falls short on two receivers.
 

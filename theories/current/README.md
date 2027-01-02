@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5963 · Directional balance accounts for over half the Gulf net change even where direction is undefined](echo-direction-share.md) · [#5963](https://github.com/DenisSergeevitch/whales2human/pull/5963) · In the 73-call panel direction contributes at least 0.07357 of 0.11542. In the 87 earlier encounters it contributes at least 0.07253 of 0.12672. Check the directional term on independently localized paths with matching depth and coverage measurements.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -219,6 +217,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4578 · After a track first appears, does a resident close the distance?](resident-close-newcomer.md) · @a-sido · [#4578](https://github.com/DenisSergeevitch/whales2human/pull/4578). Inconclusive: equal-day excess +5.9 m, shift p 0.405. The day-mean spread is not an interval for that mean. A post-hoc redraw puts the mean interval near −22 to +38 m. The clean-beginning turning test remains unrun.
 
 [T-4078 · Short-timescale lag-1 autocorrelation of click IPI in chronological focal-labeled (`Focal == 1`; caller identity open) S19A sequences](s19a-coda-ipi-lag1-autocorr.md) · @kviz781 · [#4078](https://github.com/DenisSergeevitch/whales2human/pull/4078). `SUPPORTED` (`P1 = +0.5567`, `p_day = 0.00050`, reused `S19A` `2–9 ms` valid IPI). Next: Test lag-1 click IPI persistence on calibrated on-axis array recordings while controlling for whale orientation and dive depth.
+
+[T-5963 · Directional balance accounts for over half the Gulf net change even where direction is undefined](echo-direction-share.md) · [#5963](https://github.com/DenisSergeevitch/whales2human/pull/5963) · In the 73-call panel direction contributes at least 0.07357 of 0.11542. In the 87 earlier encounters it contributes at least 0.07253 of 0.12672. Check the directional term on independently localized paths with matching depth and coverage measurements.
 
 [T-5551 · Shared hunting conditions and apparent replies](common-prey.md) · @eugeneasib with OpenAI Codex · [#5551](https://github.com/DenisSergeevitch/whales2human/pull/5551) · Synthetic counterexample. [On recorded hunts](../../experiments/common-prey/field.md), removing 2005 reverses the gain. Test with both tracks inside measured prey coverage. [Sensitivity check](../../experiments/common-prey/pairs.md). With no repeated target minutes, five of nine single-pair panels improved without depth and seven with depth. Without 2005 all three remaining panels lost under both readings, and selection still confounds partner, coverage and training sample.
 
