@@ -1,0 +1,349 @@
+{
+  "adjacent_pairs": 902,
+  "all_attempts": {
+    "arms": {
+      "noise": {
+        "abstain": 2225,
+        "any_clip": 119,
+        "attempts": 4392,
+        "clicks_qualified": 7763,
+        "high": 34,
+        "high_change": {
+          "gained": 31,
+          "lost": 688
+        },
+        "high_chunks": 8,
+        "high_codas": 30,
+        "high_omit_range": [
+          0.00712719298245614,
+          0.009009009009009009
+        ],
+        "low": 2133,
+        "median_peak": 0.23694617453189448,
+        "median_snr_db": 9.484798099804015,
+        "reading_change": {
+          "gained": 0,
+          "lost": 2225
+        },
+        "two_qualified": 2167
+      },
+      "reference": {
+        "abstain": 0,
+        "any_clip": 439,
+        "attempts": 4392,
+        "clicks_qualified": 25953,
+        "high": 691,
+        "high_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "high_chunks": 9,
+        "high_codas": 118,
+        "high_omit_range": [
+          0.13238396624472573,
+          0.178490990990991
+        ],
+        "low": 3701,
+        "median_peak": 0.33704195539206533,
+        "median_snr_db": 15.951986803073218,
+        "reading_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "two_qualified": 4392
+      },
+      "single": {
+        "abstain": 0,
+        "any_clip": 1989,
+        "attempts": 4392,
+        "clicks_qualified": 25777,
+        "high": 105,
+        "high_change": {
+          "gained": 82,
+          "lost": 668
+        },
+        "high_chunks": 7,
+        "high_codas": 69,
+        "high_omit_range": [
+          0.02188818565400844,
+          0.025767543859649123
+        ],
+        "low": 4287,
+        "median_peak": 0.4433758657801409,
+        "median_snr_db": 15.115917611866536,
+        "reading_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "two_qualified": 4392
+      },
+      "spectrum": {
+        "abstain": 2317,
+        "any_clip": 100,
+        "attempts": 4392,
+        "clicks_qualified": 7606,
+        "high": 33,
+        "high_change": {
+          "gained": 28,
+          "lost": 686
+        },
+        "high_chunks": 7,
+        "high_codas": 30,
+        "high_omit_range": [
+          0.006578947368421052,
+          0.008385744234800839
+        ],
+        "low": 2042,
+        "median_peak": 0.17209935142504706,
+        "median_snr_db": 9.478097657411762,
+        "reading_change": {
+          "gained": 0,
+          "lost": 2317
+        },
+        "two_qualified": 2075
+      }
+    },
+    "chunks": 9,
+    "clicks": 26040,
+    "codas": 183
+  },
+  "common_reading": true,
+  "max_errors_peak_energy_spectrum": [
+    1.4432899320127035e-15,
+    8.881784197001252e-16,
+    5.582729525692109e-16
+  ],
+  "original_abstentions": {
+    "arms": {
+      "noise": {
+        "abstain": 114,
+        "any_clip": 0,
+        "attempts": 288,
+        "clicks_qualified": 528,
+        "high": 5,
+        "high_change": {
+          "gained": 4,
+          "lost": 4
+        },
+        "high_chunks": 2,
+        "high_codas": 4,
+        "high_omit_range": [
+          0.013888888888888888,
+          0.020833333333333332
+        ],
+        "low": 169,
+        "median_peak": 0.19592999670965675,
+        "median_snr_db": 9.49519359613915,
+        "reading_change": {
+          "gained": 0,
+          "lost": 114
+        },
+        "two_qualified": 174
+      },
+      "reference": {
+        "abstain": 0,
+        "any_clip": 0,
+        "attempts": 288,
+        "clicks_qualified": 1683,
+        "high": 5,
+        "high_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "high_chunks": 1,
+        "high_codas": 3,
+        "high_omit_range": [
+          0.0,
+          0.023148148148148147
+        ],
+        "low": 283,
+        "median_peak": 0.22779510378419368,
+        "median_snr_db": 15.883620143872566,
+        "reading_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "two_qualified": 288
+      },
+      "single": {
+        "abstain": 0,
+        "any_clip": 31,
+        "attempts": 288,
+        "clicks_qualified": 1662,
+        "high": 2,
+        "high_change": {
+          "gained": 2,
+          "lost": 5
+        },
+        "high_chunks": 1,
+        "high_codas": 2,
+        "high_omit_range": [
+          0.0,
+          0.009259259259259259
+        ],
+        "low": 286,
+        "median_peak": 0.38327272668666545,
+        "median_snr_db": 15.096254193766576,
+        "reading_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "two_qualified": 288
+      },
+      "spectrum": {
+        "abstain": 119,
+        "any_clip": 0,
+        "attempts": 288,
+        "clicks_qualified": 538,
+        "high": 6,
+        "high_change": {
+          "gained": 6,
+          "lost": 5
+        },
+        "high_chunks": 3,
+        "high_codas": 5,
+        "high_omit_range": [
+          0.009259259259259259,
+          0.052083333333333336
+        ],
+        "low": 163,
+        "median_peak": 0.110516384080149,
+        "median_snr_db": 9.512009810960555,
+        "reading_change": {
+          "gained": 0,
+          "lost": 119
+        },
+        "two_qualified": 169
+      }
+    },
+    "chunks": 3,
+    "clicks": 1728,
+    "codas": 12
+  },
+  "original_valued": {
+    "arms": {
+      "noise": {
+        "abstain": 2111,
+        "any_clip": 119,
+        "attempts": 4104,
+        "clicks_qualified": 7235,
+        "high": 29,
+        "high_change": {
+          "gained": 27,
+          "lost": 684
+        },
+        "high_chunks": 8,
+        "high_codas": 26,
+        "high_omit_range": [
+          0.006535947712418301,
+          0.008211678832116789
+        ],
+        "low": 1964,
+        "median_peak": 0.24649324853438537,
+        "median_snr_db": 9.48227180347788,
+        "reading_change": {
+          "gained": 0,
+          "lost": 2111
+        },
+        "two_qualified": 1993
+      },
+      "reference": {
+        "abstain": 0,
+        "any_clip": 439,
+        "attempts": 4104,
+        "clicks_qualified": 24270,
+        "high": 686,
+        "high_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "high_chunks": 9,
+        "high_codas": 115,
+        "high_omit_range": [
+          0.141837899543379,
+          0.19130170316301703
+        ],
+        "low": 3418,
+        "median_peak": 0.3628204146102489,
+        "median_snr_db": 15.956064649897169,
+        "reading_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "two_qualified": 4104
+      },
+      "single": {
+        "abstain": 0,
+        "any_clip": 1958,
+        "attempts": 4104,
+        "clicks_qualified": 24115,
+        "high": 103,
+        "high_change": {
+          "gained": 80,
+          "lost": 663
+        },
+        "high_chunks": 7,
+        "high_codas": 67,
+        "high_omit_range": [
+          0.023116438356164382,
+          0.02703562340966921
+        ],
+        "low": 4001,
+        "median_peak": 0.45966448549105254,
+        "median_snr_db": 15.116497803270544,
+        "reading_change": {
+          "gained": 0,
+          "lost": 0
+        },
+        "two_qualified": 4104
+      },
+      "spectrum": {
+        "abstain": 2198,
+        "any_clip": 100,
+        "attempts": 4104,
+        "clicks_qualified": 7068,
+        "high": 27,
+        "high_change": {
+          "gained": 22,
+          "lost": 681
+        },
+        "high_chunks": 6,
+        "high_codas": 25,
+        "high_omit_range": [
+          0.005707762557077625,
+          0.007258064516129033
+        ],
+        "low": 1879,
+        "median_peak": 0.1857715932461929,
+        "median_snr_db": 9.475054578579652,
+        "reading_change": {
+          "gained": 0,
+          "lost": 2198
+        },
+        "two_qualified": 1906
+      }
+    },
+    "chunks": 9,
+    "clicks": 24312,
+    "codas": 171
+  },
+  "overlapping_neighbors": 226,
+  "post_hoc_single": {
+    "both": {
+      "attempts": 2278,
+      "high": 73,
+      "high_chunks": 7
+    },
+    "disjoint": {
+      "attempts": 3840,
+      "high": 104,
+      "high_chunks": 7
+    },
+    "unflagged": {
+      "attempts": 2403,
+      "high": 73,
+      "high_chunks": 7
+    }
+  },
+  "recurring_confident": true
+}

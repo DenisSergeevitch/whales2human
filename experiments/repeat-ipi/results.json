@@ -1,0 +1,197 @@
+{
+  "chunks": 9,
+  "codas": 183,
+  "exclusions": {
+    "duplicate": 0,
+    "fault": 9,
+    "lost": 2,
+    "near_rail": 1,
+    "overloaded": 14,
+    "shared": 8,
+    "short_gap": 1
+  },
+  "full": {
+    "attempts": 23424,
+    "discrepant": 8518,
+    "measured": 23424,
+    "no_initial": 0,
+    "no_repeat": 0,
+    "success": 0.6363558743169399,
+    "within": 14906
+  },
+  "initial": {
+    "any_clipped": 290,
+    "counts": {
+      "confident": 449,
+      "low": 2479
+    },
+    "flagged_clicks": 853,
+    "median_snr_db": 15.942698801331026
+  },
+  "measured_only": {
+    "high": 0.7949478551751279,
+    "high_minus_low": 0.05217629907970811,
+    "high_minus_snr": 0.037150460019778175,
+    "low": 0.7427715560954198,
+    "snr": 0.7577973951553497,
+    "uniform": 0.7647727272727273,
+    "versus_low": {
+      "loss": 24,
+      "tie": 11,
+      "win": 75
+    },
+    "versus_snr": {
+      "loss": 23,
+      "tie": 34,
+      "win": 53
+    }
+  },
+  "mixed": 110,
+  "mixed_by_chunk": [
+    1,
+    1,
+    6,
+    11,
+    13,
+    17,
+    19,
+    19,
+    23
+  ],
+  "mixed_initial": {
+    "any_clipped": 88,
+    "counts": {
+      "confident": 449,
+      "low": 1311
+    },
+    "flagged_clicks": 188,
+    "median_snr_db": 16.015271445913932
+  },
+  "mixed_with_repeat": 110,
+  "omit_chunk": [
+    [
+      0.0547269008464063,
+      0.04318298078600269
+    ],
+    [
+      0.048199480931439664,
+      0.03234631204992022
+    ],
+    [
+      0.04650917705353186,
+      0.025716237913818496
+    ],
+    [
+      0.0526549807226413,
+      0.03749128992821649
+    ],
+    [
+      0.05357241191530182,
+      0.03863807891904225
+    ],
+    [
+      0.042446494278390756,
+      0.03464587376225303
+    ],
+    [
+      0.04971347095746137,
+      0.037759873006267264
+    ],
+    [
+      0.055495742332863474,
+      0.03932422445680017
+    ],
+    [
+      0.06591628380776737,
+      0.045067405884713585
+    ]
+  ],
+  "original": {
+    "any_clipped": 1,
+    "counts": {
+      "abstain": 12,
+      "confident": 128,
+      "low": 43
+    },
+    "flagged_clicks": 1,
+    "median_snr_db": 72.34894368329697
+  },
+  "pooled": {
+    "high": {
+      "attempts": 3592,
+      "discrepant": 588,
+      "measured": 3592,
+      "no_initial": 0,
+      "no_repeat": 0,
+      "success": 0.8363028953229399,
+      "within": 3004
+    },
+    "low": {
+      "attempts": 19832,
+      "discrepant": 7930,
+      "measured": 19832,
+      "no_initial": 0,
+      "no_repeat": 0,
+      "success": 0.6001411859620814,
+      "within": 11902
+    }
+  },
+  "post_hoc": {
+    "copies_after_abstention": {
+      "confident": 5,
+      "low": 283
+    },
+    "no_flags": {
+      "codas": 146,
+      "mixed": 92,
+      "rates": {
+        "high": 0.7703407326369283,
+        "high_minus_low": 0.04740048221705828,
+        "high_minus_snr": 0.03139819495118401,
+        "low": 0.72294025041987,
+        "snr": 0.7389425376857442,
+        "uniform": 0.7443953804347826
+      }
+    },
+    "original_valued": {
+      "codas": 171,
+      "mixed": 108,
+      "rates": {
+        "high": 0.8038820747154081,
+        "high_minus_low": 0.05044190955649286,
+        "high_minus_snr": 0.033208801871996374,
+        "low": 0.7534401651589152,
+        "snr": 0.7706732728434117,
+        "uniform": 0.7756799768518519
+      }
+    }
+  },
+  "primary": {
+    "high": 0.7949478551751279,
+    "high_minus_low": 0.05217629907970811,
+    "high_minus_snr": 0.037150460019778175,
+    "low": 0.7427715560954198,
+    "snr": 0.7577973951553497,
+    "uniform": 0.7647727272727273,
+    "versus_low": {
+      "loss": 24,
+      "tie": 11,
+      "win": 75
+    },
+    "versus_snr": {
+      "loss": 23,
+      "tie": 34,
+      "win": 53
+    }
+  },
+  "repeat": {
+    "any_clipped": 149,
+    "counts": {
+      "confident": 242,
+      "low": 1222
+    },
+    "flagged_clicks": 436,
+    "median_snr_db": 15.964631655756053
+  },
+  "verdict": "failed"
+}
