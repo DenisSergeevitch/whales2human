@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](echo-speed-floor.md) · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s. Validate shallow and slow movement on a synchronized array and pressure tag with direct and reflected paths identified.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
