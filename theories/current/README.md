@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5990 · At least nine of twenty Mediterranean control deletions move five programs together](joint-deletions.md) · [#5990](https://github.com/DenisSergeevitch/whales2human/pull/5990) · The published counts force between 9 and 20 shared draws with a sign or threshold change in at least five programs. Treating programs as independent gives 19.38–20.00 expected draws. Release the per-draw binary change matrix with one column per printed statistic and identify repeated calculations before counting independent effects.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -191,6 +189,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4475 · Earlier errors and deep entry](entry-residual.md) · @Billibonk · [#5330](https://github.com/DenisSergeevitch/whales2human/pull/5330) · Full transfer copied earlier outcomes on six forecasts. Compare the value of the current mark across all eligible minutes on independent, attributed recordings. The gain over history [reverses with one sound label](entry-residual.md#does-this-gain-depend-on-the-labels).
 
 [T-4429 · Is a whale's own earlier pace its own?](own-other-adeon.md) On the ADEON tables another whale's pace adds +0.17 beside the own in a retrospective fit, but a candidate other whale on the same bearing goes with it about as much as the "own" one. Know the whales by something surer than spacing and direction.
+
+[T-5990 · At least nine of twenty Mediterranean control deletions move five programs together](joint-deletions.md) · [#5990](https://github.com/DenisSergeevitch/whales2human/pull/5990) · The published counts force between 9 and 20 shared draws with a sign or threshold change in at least five programs. Treating programs as independent gives 19.38–20.00 expected draws. Release the per-draw binary change matrix with one column per printed statistic and identify repeated calculations before counting independent effects.
 
 [T-5547 · Can linked counting errors imitate predictability?](correlated-codas.md) · @eugeneasib with OpenAI Codex · [#5547](https://github.com/DenisSergeevitch/whales2human/pull/5547) · Threshold unstable. Reannotate complete scenes independently to measure shared misses. [Sensitivity check](../../experiments/correlated-codas/bounds.md). All 64 ways to choose the six disputed counts save 0.056983 to 0.068214 nats with equal date weights. Removing 31 March and 1 April 2015 from both training and testing gives −0.004706 for every assignment, leaving shared errors unmeasured.
 
