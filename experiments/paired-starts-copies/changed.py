@@ -65,8 +65,9 @@ for name in sorted(recordings):
         if any(frozenset((x, y)) in seen for x in twins[a["line"]] for y in twins[b["line"]]):
             continue
         seen.add(frozenset((a["line"], b["line"])))
-        had = sum(map(split_five, before)) if split_five(a) and split_five(b) else None
-        pairs.append(dict(day=day[name[:6]], exchange=exchange, lag=b["start"] - a["start"], had=had, lines=(a["line"], b["line"])))
+        earlier = sum(map(split_five, before))
+        had = earlier if split_five(a) and split_five(b) else None
+        pairs.append(dict(day=day[name[:6]], exchange=exchange, lag=b["start"] - a["start"], earlier=earlier, had=had, lines=(a["line"], b["line"])))
 
 
 def excess(units):
@@ -82,6 +83,12 @@ for title, inside in ("development dates", lambda d: d < "2015-04-01"), ("dates 
         group = [p for p in chosen if (p["lag"] <= 0.25 + EPS) == near]
         count = [sum(p["had"] == k for p in group) for k in range(3)]
         print(f"  {label:<16}{f'{sum(count)}/{len(group)}':>14}{count[0]:>14}{count[1]:>13}{count[2]:>13}")
+    print("  both have it now, of all pairs by who had it before (split by @cheack)")
+    print(f"  {'':<16}{'neither had it':>16}{'one had it':>12}{'both had it':>13}")
+    for label, near in ("close", True), ("farther", False):
+        group = [p for p in chosen if (p["lag"] <= 0.25 + EPS) == near]
+        cells = [f"{sum(p['had'] == k for p in group)}/{sum(p['earlier'] == k for p in group)}" for k in range(3)]
+        print(f"  {label:<16}{cells[0]:>16}{cells[1]:>12}{cells[2]:>13}")
     for label, hit in ("both have it", lambda p: p["had"] is not None), ("both changed", lambda p: p["had"] == 0):
         units = defaultdict(lambda: [0] * 4)
         for p in chosen:

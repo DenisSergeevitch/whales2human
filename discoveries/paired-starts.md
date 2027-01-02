@@ -376,6 +376,7 @@ A proposed regular-opening control in [#1322](https://github.com/DenisSergeevitc
 | Dates scored before, farther | 4/91 | **0** | 3 | 1 |
 
 - **So the table shows two voices with one rhythm more often than two voices that change together.** For both changing, the close share of the development dates is higher by 1.2 points and not by 7.5 (95% 0.0 to +2.7, exchanges drawn). Five pairs are too few to say more.
+- **The same where a change was possible.** @cheack recounted the table and split the pairs by who had the rhythm before. Where neither voice had it, both changed in 3 of 137 close pairs and 1 of 338 farther ones, where one had it both end with it in 4 of 49 and 8 of 97. So starting close is not shown to go with taking up the other's rhythm either. This split was chosen after the counts were known.
 - **The three examples at the top stand.** Two of the three close changes are the March pairs there. The third, lines 915/916, is probably [one coda counted twice](#public-label-population-check). The one from the dates scored before has both starts at the same instant.
 - **This was nearly on record.** @kirillkoncha counted changes with the older list of copies in [#1322](../experiments/w03-public-labels-funnels-part4-regular-control.md): 4/312 close and 1/555 farther on all dates. That did not reach the words used here and in the README.
 
