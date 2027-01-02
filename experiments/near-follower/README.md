@@ -126,7 +126,7 @@ python3 -I -B experiments/near-follower/beside.py | diff experiments/near-follow
 
 `count` took 0.2 seconds and writes 11 lines. `check` took 0.6 seconds and writes 7 lines, each ending in `PASS`. `trial` took 85 seconds and writes 298 lines, ending with `GATE open no` and `DAYS layout 4 days 88 ... meets yes`. It makes the count and the checks again first and refuses to run if one fails, and so does `score`. `score` prints one line and exits with status 2. The tests are 14 cases on made-up numbers and do not read the gzip tables. `beside.py` takes about five minutes. One process. No package install.
 
-No second program ran this trial: `beside.py` counts the forecasts by its own code, and calls the functions of `near.py` for everything else. The checks call the same formulas as [forecast.py](../forecast/forecast.py) and [score.py](../true-gap/score.py) and compare them with the published lines. [test_near.py](test_near.py) checks the arithmetic on made-up numbers.
+*Note of 2 January 2027: a second program, written from the plans with `near.py` closed, has since reached the counts of forecasts and the truths of this trial exactly, and its verdict counts within a band fixed in advance ([T-5641](../near-follower-second/README.md), [#5641](https://github.com/DenisSergeevitch/whales2human/pull/5641)).* No second program ran this trial at the time: `beside.py` counts the forecasts by its own code, and calls the functions of `near.py` for everything else. The checks call the same formulas as [forecast.py](../forecast/forecast.py) and [score.py](../true-gap/score.py) and compare them with the published lines. [test_near.py](test_near.py) checks the arithmetic on made-up numbers.
 
 ## Credits
 
