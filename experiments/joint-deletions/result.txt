@@ -1,0 +1,86 @@
+signs and p
+lines 47 retained 42 programs 20
+threshold, min, max, independent low and high expected counts
+1 15 20 19.9999 20.0
+2 13 20 19.9978 20.0
+3 12 20 19.9771 20.0
+4 10 20 19.856 20.0
+example loads at minimum [14, 13, 13, 13, 13, 13, 13, 13, 13, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3]
+example loads at maximum [11, 11, 11, 11, 11, 11, 11, 11, 11, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+5 9 20 19.3825 19.9999
+6 6 20 18.0742 19.9961
+7 4 20 15.443 19.9421
+8 2 20 11.5288 19.5679
+9 0 20 7.1915 18.1147
+10 0 20 3.6091 14.7012
+11 0 18 1.4122 9.6443
+12 0 15 0.4194 4.7926
+13 0 12 0.0922 1.7247
+14 0 9 0.0146 0.4343
+15 0 7 0.0016 0.0737
+16 0 5 0.0001 0.008
+17 0 4 0.0 0.0005
+18 0 2 0.0 0.0
+19 0 0 0.0 0.0
+20 0 0 0.0 0.0
+omit experiments/choice_pairs.py line counts [8, 14] threshold 5 7 20 18.7299 19.9961
+omit experiments/coda_1139.py line counts [14] threshold 5 7 20 18.7299 19.9997
+omit experiments/coda_1221.py line counts [2, 2] threshold 5 9 20 19.3313 19.9999
+omit experiments/coda_1237.py line counts [13, 13] threshold 5 8 20 18.8111 19.9961
+omit experiments/coda_order_reversibility.py line counts [3] threshold 5 9 20 19.3026 19.9999
+omit experiments/cross-ocean-gap-elasticity/score.py line counts [0, 0, 11] threshold 5 8 20 18.9513 19.9998
+omit experiments/crossings.py line counts [2] threshold 5 9 20 19.3313 19.9999
+omit experiments/file_vote.py line counts [15] threshold 5 7 20 18.6406 19.9996
+omit experiments/fourth-return/extra.py line counts [10, 10, 12, 10, 10, 10, 10, 11] threshold 5 8 20 18.8847 19.9961
+omit experiments/greeting/score.py line counts [9, 4, 5] threshold 5 8 20 19.0657 19.9991
+omit experiments/inner-clock/why_check.py line counts [5] threshold 5 9 20 19.2374 19.9999
+omit experiments/long-hello/score.py line counts [4] threshold 5 9 20 19.2714 19.9999
+omit experiments/longer_faster_check.py line counts [15] threshold 5 7 20 18.6406 19.9996
+omit experiments/residual-profile-tempo-coupling/score.py line counts [12, 6, 13] threshold 5 8 20 18.8111 19.9961
+omit experiments/skew_sign.py line counts [7] threshold 5 9 20 19.1596 19.9999
+omit experiments/tempo-edges/check.py line counts [3, 3, 3] threshold 5 9 20 19.3026 19.9998
+omit experiments/type_flags.py line counts [0] threshold 5 9 20 19.3825 19.9999
+omit experiments/typeexpiry_med.py line counts [6, 13] threshold 5 8 20 18.8111 19.9981
+omit experiments/typeexpiry_med_check.py line counts [0] threshold 5 9 20 19.3825 19.9999
+omit experiments/yield_diversity.py line counts [2, 1, 0, 0] threshold 5 9 20 19.3313 19.9999
+signs alone
+lines 47 retained 37 programs 18
+threshold, min, max, independent low and high expected counts
+1 15 20 19.9983 20.0
+2 13 20 19.9705 20.0
+3 11 20 19.7692 20.0
+4 9 20 18.9287 20.0
+example loads at minimum [12, 12, 11, 11, 11, 11, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3]
+example loads at maximum [9, 9, 9, 9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+5 6 20 16.6828 19.9911
+6 3 20 12.6634 19.7509
+7 1 20 7.7497 18.2014
+8 0 20 3.6241 13.9296
+9 0 16 1.2466 7.9391
+10 0 12 0.3071 3.1647
+11 0 9 0.0529 0.8539
+12 0 6 0.0062 0.1514
+13 0 5 0.0005 0.0168
+14 0 4 0.0 0.0011
+15 0 2 0.0 0.0
+16 0 0 0.0 0.0
+17 0 0 0.0 0.0
+18 0 0 0.0 0.0
+omit experiments/choice_pairs.py line counts [8, 14] threshold 5 3 20 14.1703 19.7509
+omit experiments/coda_1139.py line counts [14] threshold 5 3 20 14.1703 19.9702
+omit experiments/coda_1221.py line counts [2, 2] threshold 5 6 20 16.4434 19.9888
+omit experiments/coda_1237.py line counts [13, 13] threshold 5 4 20 14.4156 19.7509
+omit experiments/coda_order_reversibility.py line counts [3] threshold 5 6 20 16.3116 19.9895
+omit experiments/cross-ocean-gap-elasticity/score.py line counts [0, 0] threshold 5 6 20 16.6828 19.9911
+omit experiments/crossings.py line counts [2] threshold 5 6 20 16.4434 19.9901
+omit experiments/file_vote.py line counts [15] threshold 5 3 20 13.9203 19.9643
+omit experiments/fourth-return/extra.py line counts [10, 10, 12, 10, 10, 10, 10, 11] threshold 5 4 20 14.6541 19.7509
+omit experiments/greeting/score.py line counts [4] threshold 5 6 20 16.1709 19.9888
+omit experiments/long-hello/score.py line counts [4] threshold 5 6 20 16.1709 19.9888
+omit experiments/residual-profile-tempo-coupling/score.py line counts [12, 6, 13] threshold 5 4 20 14.4156 19.7509
+omit experiments/skew_sign.py line counts [7] threshold 5 5 20 15.6881 19.9863
+omit experiments/tempo-edges/check.py line counts [3, 3, 3] threshold 5 6 20 16.3116 19.9838
+omit experiments/type_flags.py line counts [0] threshold 5 6 20 16.6828 19.9911
+omit experiments/typeexpiry_med.py line counts [6, 13] threshold 5 4 20 14.4156 19.8215
+omit experiments/typeexpiry_med_check.py line counts [0] threshold 5 6 20 16.6828 19.9911
+omit experiments/yield_diversity.py line counts [2, 1, 0, 0] threshold 5 6 20 16.4434 19.9895

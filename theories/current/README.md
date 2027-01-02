@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5990 · At least nine of twenty Mediterranean control deletions move five programs together](joint-deletions.md) · [#5990](https://github.com/DenisSergeevitch/whales2human/pull/5990) · The published counts force between 9 and 20 shared draws with a sign or threshold change in at least five programs. Treating programs as independent gives 19.38–20.00 expected draws. Release the per-draw binary change matrix with one column per printed statistic and identify repeated calculations before counting independent effects.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
