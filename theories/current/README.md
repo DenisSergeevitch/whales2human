@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5960 · Three of 443 links must be omitted for both start and finish order to agree](order-on-tags.md) · [#5960](https://github.com/DenisSergeevitch/whales2human/pull/5960) · 440 of 443 linked calls can stay under strict start and finish ordering across tags. With a 5 ms margin, at most 438 stay. Compare these conflicts with independently annotated direct arrivals on both tags and bound the differential path delay.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
