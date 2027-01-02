@@ -82,4 +82,4 @@ Neither frozen verdict changes.
 
 **Caller labels that do not rest on pulse intervals, on any remote recording.** Without them, no remote timing result can separate a whale's own rhythm from its reaction to others.
 
-The direct test of the other whales on these tags is done in [#1083](https://github.com/DenisSergeevitch/whales2human/pull/1083), with the wearer's coda as a cue that cannot be the listener's own: 93 starts against 140 expected, HR 0.63 (0.39–1.02), inconclusive by its frozen rule.
+The direct test of the other whales on these tags is done in [#1083](https://github.com/DenisSergeevitch/whales2human/pull/1083), with the wearer's coda as a cue that cannot be the listener's own: 93 starts against 140 expected, HR 0.63 (0.39–1.02), inconclusive by its frozen rule. With each conversation of 2 March 2015 a recording of its own it is 0.68 (0.37–1.25).

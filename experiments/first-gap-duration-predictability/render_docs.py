@@ -462,6 +462,8 @@ def render_theory(data: dict[str, Any]) -> str:
         "This is an exploratory cross-ocean reanalysis of five familiar public catalogues measuring within-coda tempo coupling (`ICI_1` vs remaining duration `Dur_rem = Duration - ICI_1`). "
         "It makes **zero** listener, semantic, or translation claims and does not alter any discovery-table row or progress bar.",
         "",
+        "> **Note, 2027-01-02.** With a Hartung-Knapp interval the pooled correlation still excludes 0 (with click count: r 0.48 to 0.78 on 12 cohorts, 0.48 to 0.89 with the seven Pacific clans counted as one). In that second count a 95% prediction interval for a new group runs from -0.11 to 0.97: **the group mean stands but a new group could go the other way**. With 12 cohorts it runs from 0.03 to 0.91. [Recount](../../experiments/few-group-intervals/README.md) ([#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650)), exploratory.",
+        "",
         f"@lebedevilya with Antigravity · 2026-12-29 · "
         f"[plan]({exp_dir}/plan.md) (frozen in [`{plan_sha}`]({REPO_URL}/commit/{plan_sha})) · "
         f"[report]({exp_dir}/report.md) · [scorer]({exp_dir}/score.py) · [check]({exp_dir}/check.py) · "

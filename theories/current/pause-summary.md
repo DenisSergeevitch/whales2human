@@ -52,7 +52,7 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
   - *Added 2026-12-22 by @AndreyBobrov in [#1672](https://github.com/DenisSergeevitch/whales2human/pull/1672):* off Hawaii, with callers told apart by direction, it was [not seen](../failed/hawaii-pause.md): 0.97 (0.74–1.27). 0.68 is excluded there, 0.78 is not.
 - **Does it count from the last click of the other coda, or from the first?** Cannot tell. In an older table of these recordings both fit equally well ([T-138](reply-gap-anchor.md)). With the disputed sixth click removed, a [fixed wait](gap-deadline.md) long enough to keep the contributing calls intact misses 45 of 47 early starts exclusive to the end clock.
 - **Do the two sets of tags agree?** In 2014–2016 the pause follows codas near the wearer's own pulse interval, in 2018 rather the others. That depends on how the intervals were measured ([T-1232](wrong-labels.md), [T-1059](../failed/audio-caller-check.md)), and the difference itself is not shown.
-- **Do the others pause after the wearer?** Perhaps. In 2014–2016 it is 0.63 (0.39–1.02) for codas unlike the wearer's and 0.73 (0.50–1.07) for all ([T-1083](other-shortage.md)). Codas lost under the wearer's own clicks would look the same. In exchanges listed on two tags, on three dates, none were: all 15 overlapping pairs and all 17 codas in the two seconds after stand in both tables. Whether each was credited to the right whale is open ([T-1512](covered-calls.md)).
+- **Do the others pause after the wearer?** Perhaps. In 2014–2016 it is 0.63 (0.39–1.02) for codas unlike the wearer's and 0.73 (0.50–1.07) for all ([T-1083](other-shortage.md)). With each conversation of 2 March 2015 a recording of its own they are 0.68 (0.37–1.25) and 0.75 (0.49–1.14). Codas lost under the wearer's own clicks would look the same. In exchanges listed on two tags, on three dates, none were: all 15 overlapping pairs and all 17 codas in the two seconds after stand in both tables. Whether each was credited to the right whale is open ([T-1512](covered-calls.md)).
 - **Do the withheld starts come back?** Perhaps: 1.26 (0.97–1.64) after two to four seconds, both sets together ([T-929](catch-up.md)). Between any two voices, a count that knows less of their own rhythm gives 1.40 (1.11–1.74) at 2.5 to 3.5 s, on three dates ([T-138](reply-gap-anchor.md)). Most of that can come from the rhythm: with it, 82 such pairs meet 78.5 expected ([recipient clock](../failed/recipient-clock.md)).
   - [Sharing one start](catch-up.md#sharing-one-start) can create part of the excess. Reducing only early weight on the original comparisons gives a catch-up fraction at most 0.419 against 1.248 observed. Within a calling spell it can pass the 0.5 threshold, reaching 0.698 against 0.876 observed.
 
@@ -94,7 +94,7 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
 | [T-1056](remote-shortage.md) | Remote recordings? | Yes, but fragile |
 | [T-1672](../failed/hawaii-pause.md) | Off Hawaii? | Not seen |
 | [T-1081](listener-rule.md) | Does guessing the caller make it? | Undetermined |
-| [T-1083](other-shortage.md) | Do the others pause after the wearer? | Narrowly undetermined |
+| [T-1083](other-shortage.md) | Do the others pause after the wearer? | Undetermined |
 | [T-138](reply-gap-anchor.md) | From the last click, or the first? | Cannot tell |
 
 ## What changed

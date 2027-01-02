@@ -1,0 +1,79 @@
+repair,program,repaired,state,named_planned_rule,named_with_pages,first_group,merge_held_at_the_time
+4047,experiments/descent-coordination/other_audio.py,yes,came later,no,no,,
+4047,experiments/external_clock.py,yes,no digest of the file,no,no,,
+4047,experiments/external_clock_association.py,yes,no digest of the file,no,no,,
+4047,experiments/external_clock_input.py,yes,on main,yes,yes,pin the old version,yes
+4047,experiments/external_clock_phase.py,yes,no digest of the file,no,no,,
+4047,experiments/external_clock_score.py,yes,no digest of the file,no,no,,
+4047,experiments/hidden-opening-pairs/corpus.py,yes,on main,yes,yes,pin the old version,yes
+4047,experiments/later-returns/check.py,yes,on main,yes,yes,pin the old version,yes
+4047,experiments/later-returns/run.py,yes,on main,yes,yes,pin the old version,yes
+4047,experiments/pulse_swap.py,yes,no digest of the file,no,no,,
+4047,experiments/pulse_swap_field.py,yes,no digest of the file,no,no,,
+4047,experiments/pulse_swap_input.py,yes,on main,yes,yes,pin the old version,yes
+4047,experiments/two_bin.py,yes,on main,yes,yes,pin the old version,yes
+4047,experiments/two_bin_evidence.py,yes,no digest of the file,no,no,,
+4507,experiments/coda-in-progress/context.py,no,,yes,yes,pin the old version,no
+4507,experiments/coda-in-progress/fetch.py,no,,yes,yes,pin the old version,no
+4507,experiments/coda-in-progress/pacific.py,no,,yes,yes,pin the old version,no
+4507,experiments/descent-click-forecast/score.py,yes,came later,no,no,,
+4507,experiments/quiet-sectors/extract.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/air-gun-minority-tail/analyze.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/air-gun-minority-tail/recount.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/buzz-pair-coordination/analyze.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/buzz-pair-coordination/recount.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/clan-packing-resolution-dates/analyze.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/clan-packing-resolution-dates/recount.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/click-holds/panel.py,yes,came later,no,no,,
+5469,experiments/coda-in-progress/context.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/coda-in-progress/fetch.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/coda-in-progress/pacific.py,no,,yes,yes,pin the old version,yes
+5469,experiments/delay-order/roster.py,yes,came later,no,no,,
+5469,experiments/depth-target/inputs.py,yes,on main,yes,yes,git blob id,yes
+5469,experiments/dual-echo-dive/analyze.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/dual-echo-dive/recount.py,yes,on main,yes,yes,pin the old version,yes
+5469,experiments/end-swap/end_swap.py,yes,came later,no,no,,
+5469,experiments/first-turn-time/first.py,no,,yes,yes,pin the old version,yes
+5469,experiments/fixed-stretches/inputs.py,yes,came later,no,no,,
+5469,experiments/hidden-callers/roster.py,yes,came later,no,no,,
+5469,experiments/hidden-intervals/roster.py,yes,came later,no,no,,
+5469,experiments/joint-order/roster.py,yes,came later,no,no,,
+5469,experiments/listener-evidence-overlap/overlap.py,no,,yes,yes,pin the old version,yes
+5469,experiments/min-ici-tempo-norm/analyze.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/min-ici-tempo-norm/recount.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/pause-exchange/roster.py,yes,came later,no,no,,
+5469,experiments/pulse-loss/lists.py,yes,came later,no,no,,
+5469,experiments/pulse-repair/may.py,no,,yes,yes,pin the old version,yes
+5469,experiments/quiet-support/inputs.py,yes,on main,yes,yes,git blob id,yes
+5469,experiments/role-intervals/roster.py,yes,came later,no,no,,
+5469,experiments/shared-distance/panel.py,yes,came later,no,no,,
+5469,experiments/softer-faster-track-weight/analyze.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/softer-faster-track-weight/recount.py,yes,on main,no,yes,pin the old version,yes
+5469,experiments/surface-lead/check.py,yes,came later,no,no,,
+5469,experiments/third-witness/witness.py,yes,came later,no,no,,
+5469,tools/wearer-splits/splits.py,no,,yes,yes,pin the old version,yes
+5581,experiments/ble-snell-refraction/posthoc_diagnostics.py,yes,no digest of the file,no,no,,
+5581,experiments/ble-snell-refraction/recount.py,yes,came later,no,no,,
+5581,experiments/ble-snell-refraction/snell_audit.py,yes,came later,no,no,,
+5581,experiments/ble-spacing-profile/run.py,no,,yes,yes,pin the old version,no
+5581,experiments/coda-hunters/codas.py,no,,yes,yes,pin the old version,no
+5581,experiments/depth-target/inputs.py,no,,yes,yes,git blob id,yes
+5581,experiments/first-turn-time/first.py,yes,on main,yes,yes,pin the old version,yes
+5581,experiments/heard-click/heard.py,no,,yes,yes,pin the old version,no
+5581,experiments/listener-evidence-overlap/overlap.py,no,,yes,yes,pin the old version,yes
+5581,experiments/pace-change-warning/overlap.py,no,,yes,yes,pin the old version,no
+5581,experiments/pace-change-warning/tracks.py,no,,yes,yes,pin the old version,no
+5581,experiments/pace-depth-choice/check.py,no,,yes,yes,pin the old version,no
+5581,experiments/pace-depth-choice/score.py,no,,yes,yes,pin the old version,no
+5581,experiments/pulse-repair/may.py,no,,yes,yes,pin the old version,yes
+5581,experiments/quiet-support/inputs.py,no,,yes,yes,git blob id,yes
+5581,experiments/recheck-adeon-new-track-directional-pace/check.py,no,,yes,yes,pin the old version,no
+5581,experiments/recheck-adeon-new-track-directional-pace/score.py,no,,yes,yes,pin the old version,no
+5581,experiments/silent-neighbour/after.py,no,,yes,yes,pin the old version,no
+5581,experiments/silent-neighbour/power.py,no,,yes,yes,pin the old version,no
+5581,experiments/silent-neighbour/second.py,no,,yes,yes,pin the old version,no
+5581,experiments/silent-neighbour/silent.py,no,,yes,yes,pin the old version,no
+5581,experiments/two-track-minutes/check.py,no,,no,yes,pin the old version,no
+5581,experiments/two-track-minutes/followup/check.py,no,,yes,yes,pin the old version,no
+5581,experiments/two-track-minutes/independent.py,no,,no,yes,pin the old version,no
+5581,tools/wearer-splits/splits.py,no,,yes,yes,pin the old version,yes

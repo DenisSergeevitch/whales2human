@@ -44,7 +44,7 @@ Of 3,933 S19A rows, 3,918 have consistent counts and positive intervals with no 
 - On sw106a, any click at or beyond [30,625 seconds](../known-faults.csv) makes attachment uncertain. This affects 25 focal and 33 other annotations, including [line 3330](http://127.0.0.1:7874/library#coda-s19a-3330).
 - Both tags label a possible shared event focal in 51 pairs. Both views remain unresolved, including [2059](http://127.0.0.1:7874/library#coda-s19a-2059) and [2344](http://127.0.0.1:7874/library#coda-s19a-2344).
 
-[T-3074](../coda-pairs.md) links possible repeat observations in the notes. Both views remain available. These are annotation counts. They include repeated sightings of the same call and cannot measure independent encounters. No sound is synthesized for timing-only entries.
+[T-3074](../coda-pairs.md) links possible repeat observations in the notes. Of 461 S19A pairs, 459 have two displayed entries. The notes on lines 3513 and 3547 identify their partners by original source lines 3608 and 3641 respectively. Those partners fail the interval screen above and have no library entry. A hidden partner still counts when checking for conflicting focal labels. These are annotation counts. They include repeated sightings of the same call and cannot measure independent encounters. No sound is synthesized for timing-only entries.
 
 ## Browse OpenWhale coda library v1
 

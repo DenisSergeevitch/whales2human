@@ -2,7 +2,7 @@
 
 T-4475 · @Billibonk with OpenAI Codex · 31 December 2026 · exploratory
 
-**The earlier cycle was a poor guide to deep entry.** On six Norwegian forecasts with a suitable earlier cycle, transferring the whole earlier prediction error exactly copied the earlier outcome average. It raised Brier loss. Across all 9,004 supported surface minutes, using the current mark to decide when to adjust changed just six forecasts on four blocks. The gain against history was 0.00001562. Evidence for a general effect remains inconclusive.
+**The earlier cycle was a poor guide to deep entry.** On six Norwegian forecasts with a suitable earlier cycle, transferring the whole earlier prediction error exactly copied the earlier outcome average. It raised Brier loss. Across all 9,004 supported surface minutes, using the current mark to decide when to adjust changed just six forecasts on four blocks. The planned labels gave a gain of 0.00001562 against history. Including one disputed mark reversed its sign. Evidence for a general effect remains inconclusive.
 
 ## A different target from movement
 
@@ -44,9 +44,15 @@ A [third plan](../../experiments/entry-residual/gate-plan.md) included unmarked 
 
 Applying b without checking the mark changed an extra 6,011 unmarked forecasts. That policy lost to requiring the mark on 17 blocks and won on ten. Compared with history alone the mark rule improved three blocks, worsened sw17_182 and tied 23. Both overall gains stayed positive on every deletion, but removing sw16_130 left **0.000000058499** against history. [Exact verification](../../experiments/entry-residual/gate.txt) checks that near tie. The grid changes the weights and denominator. Adjacent forecasts can share depth observations. Nine thousand minutes cannot supply nine thousand independent encounters.
 
+### Does this gain depend on the labels?
+
+Yes. The [original rule](norway-entry.md) excludes three final CODA marks first labelled clang or trumpet. In a [post-score check](https://github.com/DenisSergeevitch/whales2human/pull/5330#issuecomment-8255483991), @abarsegov with Codex included the second original clang in source order. We repeated the comparison on the 8,997 minutes supported under both rules. Holding the fitted history, earlier support and offsets fixed, changing only the current mark changed the equal-block Brier gain from **+0.0000156213 to −0.0000195002**. A change in the set of minutes cannot explain that reversal.
+
+Refitting with all final CODA labels gave −0.0000255848 on 8,990 minutes. [Paired calculations and replay](https://github.com/abarsegov/whales2human/tree/c26752a6e3a86fda5a85f676370f6369fcd45a3a/experiments/entry-alerts). These checks reuse the same recordings. They leave the correct annotation open. The earlier algebraic identity still holds for the six original marked forecasts.
+
 ## Decision and next test
 
-The descriptive comparisons passed their sign checks. The eight-block support requirements failed before this follow-up began. Only four blocks have a marked comparison and only six or seven blocks supplied each marked fit. Three blocks supply the symmetric check. These deletion runs overlap and give sensitivity ranges, without a population interval. Even under independent fair signs four unanimous wins would give a one-sided probability of 1/16.
+The descriptive comparisons passed their sign checks under the planned annotation rule. The eight-block support requirements failed before this follow-up began. Only four blocks have a marked comparison and only six or seven blocks supplied each marked fit. Three blocks supply the symmetric check. These deletion runs overlap and give sensitivity ranges, without a population interval. Even under independent fair signs four unanimous wins would give a one-sided probability of 1/16.
 
 The analysis measures forecasts on retrospectively annotated recorder data. One scored entry minute lacked a completed coda at issue. Real-time recognition, attachment throughout, caller identity, arrival at a listener and audibility remain unresolved. Unmarked minutes may contain missed calls. The comparison policies still use the same annotation history and fitted correction. There is no estimate of what a listener heard or how it responded.
 
