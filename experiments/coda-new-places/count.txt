@@ -1,0 +1,24 @@
+Blake Escarpment: 521 recordings on 150 dates, 2018-11-07 to 2020-11-28, 70.5 hours; codas 122 in 68 recordings on 36 dates, most in one 11; unsure 37; also in the project 138; left out 150
+Blake Plateau: 41 recordings on 37 dates, 2017-07-12 to 2018-06-08, 27.0 hours; codas 40 in 2 recordings on 2 dates, most in one 38; unsure 11; also in the project 0; left out 42
+Cross Seamount: 11 recordings on 10 dates, 2005-05-12 to 2006-05-08, 7.3 hours; codas 2 in 1 recordings on 1 dates, most in one 2; unsure 1; also in the project 0; left out 7
+Howland Island: 45 recordings on 27 dates, 2017-05-07 to 2018-01-22, 29.9 hours; codas 0 in 0 recordings on 0 dates, most in one 0; unsure 0; also in the project 0; left out 13
+Ladd Seamount: 73 recordings on 43 dates, 2007-04-27 to 2009-08-11, 48.5 hours; codas 146 in 23 recordings on 11 dates, most in one 21; unsure 35; also in the project 0; left out 215
+Onslow Bay: 58 recordings on 41 dates, 2011-08-19 to 2012-09-29, 38.5 hours; codas 0 in 0 recordings on 0 dates, most in one 0; unsure 0; also in the project 0; left out 1
+Point Sur: 48 recordings on 46 dates, 2007-02-01 to 2012-03-28, 31.9 hours; codas 4 in 1 recordings on 1 dates, most in one 4; unsure 5; also in the project 0; left out 29
+Saipan: 39 recordings on 33 dates, 2012-06-23 to 2017-03-19, 25.9 hours; codas 14 in 5 recordings on 4 dates, most in one 4; unsure 8; also in the project 0; left out 47
+Southern California: 122 recordings on 81 dates, 2005-10-23 to 2009-04-02, 79.9 hours; codas 2 in 1 recordings on 1 dates, most in one 2; unsure 18; also in the project 0; left out 63
+Wake Island: 10 recordings on 10 dates, 2010-03-28 to 2012-11-09, 6.6 hours; codas 1 in 1 recordings on 1 dates, most in one 1; unsure 1; also in the project 0; left out 3
+all: 968 recordings, 366 hours, {'codas': 331, 'unsure': 116, 'left-out': 570, 'also-in-the-project': 138} rows 1155
+codas by clicks {5: 38, 6: 52, 7: 60, 8: 75, 9: 67, 10: 39} dates 57 recordings 102
+unsure, why {'undecided by eye': 99, 'even row among hunting clicks or unclear sound': 17}
+left out, why {'doubtful': 135, 'piece of a row': 59, '3 or 4 clicks': 214, 'middle gap under 50 or over 400 ms': 95, 'echo copy': 44, 'not a call by eye': 14, 'the sound shows no whale': 9}
+also in the project {'T-3312': 71, 'T-3213': 42, 'T-3213+T-3312': 25}
+surer Gulf codas 565 {'likely': 357, 'doubtful': 208} recordings 88 recorders 15
+
+looks without knowing the source
+nine places, found: 306, call 227, undecided 68, not a call 11
+nine places, made-up: 102, call 4, undecided 19, not a call 79
+Blake Escarpment, found: 164, call 122, undecided 37, not a call 5
+Blake Escarpment, made-up: 54, call 1, undecided 14, not a call 39
+unsure Gulf codas with a known rhythm: 36, call 26, undecided 10, not a call 0
+unsure Gulf codas without a known rhythm: 36, call 8, undecided 16, not a call 12
