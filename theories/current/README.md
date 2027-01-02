@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5989 · Slow and earlier donor cuts hide the very same distant peak in 205 of 207 earlier-sound rescues](shared-erasures.md) · [#5989](https://github.com/DenisSergeevitch/whales2human/pull/5989) · Of 207 rescues under earlier donor sound, 205 also occur with slow clicks in the same placement. On common support, 71 overlaps remain at the actual phase against at most 43 under rotation. Cross multiple unrelated background donors at the same edit centers, match received energy and keep the original detector and a past-only comparator.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -285,6 +283,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4064 · Pitch before deep regular clicking resumes](../../experiments/s299r-nonterminal-buzz-pitch/README.md) · [#4693](https://github.com/DenisSergeevitch/whales2human/pull/4693). Seven matched buzzes in one supported block leave the role of dive ending unresolved. Separate pursuit and ascent using continuous pitch and depth on independent tags.
 
 [T-4057 · After a companion's coda, does the listener close the depth gap?](companion-coda-depth.md) On four spent Dominica pairs, 12 companion Focal codas had both whales at least 5 m deep and at least 10 m apart. None had 8 matched quiet controls. The floor asked for 20 scored cues. New paired dates with frequent like moments are needed.
+
+[T-5989 · Slow and earlier donor cuts hide the very same distant peak in 205 of 207 earlier-sound rescues](shared-erasures.md) · [#5989](https://github.com/DenisSergeevitch/whales2human/pull/5989) · Of 207 rescues under earlier donor sound, 205 also occur with slow clicks in the same placement. On common support, 71 overlaps remain at the actual phase against at most 43 under rotation. Cross multiple unrelated background donors at the same edit centers, match received energy and keep the original detector and a past-only comparator.
 
 [T-4515 · Strictly causal 6-channel S08 test of W01](s08-causal-6ch-w01.md) · @kirill-developer · [#4515](https://github.com/DenisSergeevitch/whales2human/pull/4515). Pre-registered strictly causal 3-hydrophone bearing-locked test across `556` untouched `S08` minutes (`43,661` detected 6-ch clicks, `18` encounters; `v2` `DEV` calibration passed: `6/6` truncation, `91.6% / 98.1%` recovery, null `-0.0685 / -0.1643`). Gate 0 `UNDERPOWERED`: `5` eligible trains in `Stratum A` (`r1` `2/4`, `r2` `2/5`, `0` matched peers), `0` in `Stratum B` (`T-1539` confirms only `1` W01 opening inside the `556` min). Seek fresh multi-channel rapid-coda arrays outside Hawaii.
 
