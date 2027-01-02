@@ -2,6 +2,32 @@
 
 [T-5718 · AS01 band controls](../theories/failed/as01-controls.md) · [#5817](https://github.com/DenisSergeevitch/whales2human/pull/5817) · The flagged dip beat five controls on 5/24 new AS01 dates.
 
+[T-5794 · Matching sites across recorder changes](../theories/current/returning-sites.md) · [#5794](https://github.com/DenisSergeevitch/whales2human/pull/5794) · [Plan](returning-sites/plan.md) · [Replay](returning-sites/check.py). Run `python3 -IB experiments/returning-sites/check.py`. Six returning Gulf sites match by time profile after a change of box, first of 576 constrained assignments.
+
+[T-5792 · Turn copying versus heading alignment](../theories/failed/turn-copy.md) · [#5792](https://github.com/DenisSergeevitch/whales2human/pull/5792) · [Plan](turn-copy/plan.md) · `python3 -I experiments/turn-copy/turn.py`, `check.py` and `challenges.py` use NumPy. Both readers found 518 cases. No gain for copying or alignment.
+
+[T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
+
+[T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
+
+[T-5789 · Two pairs of gaps](../theories/current/two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [Plan](two-pairs/plan.md) · [Calculation and replay](two-pairs/README.md). Randomizing the order within each pair of Dominica 1+1+3 gaps keeps 85.74% of the link between duration and the middle gap ratio. Two exact calculations agree on 56 dates.
+
+[T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
+
+[T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.
+
+[T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
+
+[T-5783 · Missing next depths](../theories/current/missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · [Plan](missing-minute/plan.md) · [Bounds](missing-minute/bounds.py) · [Recount](missing-minute/check.py). Two independent constructions give −4.87 to +9.50 m for the corrected point coefficient at a 30 m cap.
+
+[T-5782 · Higher waves in lighter wind](../theories/failed/wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · [Plan](wind-or-waves/plan.md) · [Code](wind-or-waves/check.py). Run `python3 -IB experiments/wind-or-waves/check.py`. On 59 Gulf, 85 Pacific and 146 Atlantic disagreements the longer echo had no consistent advantage. With #5709 the Gulf pooled order flips, still dependent on one recorder.
+
+[T-5781 · Vertical turn order on hunting tracks](../theories/failed/depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · [Plan](depth-turn-order/plan.md) · Run `python3 -I experiments/depth-turn-order/turn.py` with NumPy and `python3 -I experiments/depth-turn-order/check.py` with pandas and SciPy too. Both programs agree on 203 evaluation comparisons and the near tie in 2019–20.
+
+[T-5778 · Direction on the voice scale](../theories/current/voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · [Plan](voice-weights/plan.md) · [Weights, omissions and replay](voice-weights/README.md). Accounting for clarity leaves a 22.66-point long-minus-short discrepancy on 286 Hawaiian pairs.
+
+[T-5777 · Calibrating the third hydrophone](../theories/current/third-clock.md) · [#5777](https://github.com/DenisSergeevitch/whales2human/pull/5777) · [Plan](third-clock/plan.md) · [Code](third-clock/check.py). Run `python3 -IB experiments/third-clock/check.py` with NumPy and SciPy. At zero shift the original third-receiver predictions have 16, 86 and 144 direct hits. A shared earlier offset falls short on two receivers.
+
 [T-5776 · A new pursuit during an ongoing buzz](../theories/failed/buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · [Plan](buzz-interrupt/plan.md) · Run `python3 -I experiments/buzz-interrupt/count.py` and `python3 -I experiments/buzz-interrupt/verify.py` with Python 3.11+. All 73 outcomes and 677 earlier links agree. Equal-group gain −.006379561.
 
 [T-5775 · Naming two returning directions](../theories/failed/both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · [Plan](both-bearings/plan.md) · [Replay](both-bearings/check.py). Run `python3 -IB experiments/both-bearings/check.py`. Separate choices assign 72/279 returning pairs to one reference. Ranking both spacings fixes 43 of those.
@@ -7971,6 +7997,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-1487 · Whole exchanges missing from the tag tables at the surface](moved-first/README.md)
 
 [T-2702 · Do our verdicts hang on the random numbers?](seed-audit/README.md)
+
+[T-2702 · Do verdicts of our own studies hang on the random numbers?](seed-audit-own/README.md) · 6 of 42 change their word with another set of seeds.
 
 [T-1479 · First and last calls of a day](greeting/README.md)
 
@@ -72472,6 +72500,10 @@ python3 experiments/s429c-seg-elapsed-gap-vs-next-ici-med/check.py --data-dir "$
 ```
 
 Expect: `NOT_SUPPORTED`, `P1=-0.0581` (`p=0.2434`, `86` units, `1024` items), `CHECK_PASS max_diff=2.082e-17`.
+
+## T01 Coda spacing and hunting pace across two regions
+
+[#5779](https://github.com/DenisSergeevitch/whales2human/pull/5779) · [Result and replay](../theories/failed/coda-tempo-transfer.md#replay) · [Plan](coda-tempo-transfer/PLAN.md) · [Scores](coda-tempo-transfer/results.txt) · [Check](coda-tempo-transfer/check.txt). Run python3 -I -B experiments/coda-tempo-transfer/transfer.py from the root with NumPy. Both transfer gains were negative.
 
 ## T-4480 Pace after a call in the Gulf of Mexico
 

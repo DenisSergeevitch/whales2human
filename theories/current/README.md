@@ -16,6 +16,20 @@
 
 [T-5772 · Can stranger similarity settle the Gulf test?](one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · No, for either original draw matrix or 44 date groups. At the half crossing (0.33863), 2,764 of 10,000 draws are undefined in the first matrix.
 
+[T-5777 · Calibrating the third hydrophone](third-clock.md) · [#5777](https://github.com/DenisSergeevitch/whales2human/pull/5777) · Direct hits at zero shift 16/2183, 86/1524, 144/1114. Tuning gives 417, 466 and 215. An earlier offset misses the target on I and G. A known recording gap blocks H controls.
+
+[T-5778 · Direction on the voice scale](voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · The direction step goes from 40.93 to 37.17 points on the voice scale, versus 59.82 measured. The 22.66-point residual falls to 2.48 without 31 July.
+
+[T-5783 · Missing next depths](missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · Corrected complete cases +1.68 m. Point range −4.87 to +9.50, outer station-day percentiles −11.17 to +13.37. Opposite group changes reach +10 at 32.094 m. A common change needs 295.35 m.
+
+[T-5786 · Shared evidence in the Blake list](blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · 1/22 shared rows clear, 3/49 outside Blake. Caps 15 and 4 require fixed rate transfer. Two additions depend on the same single witness.
+
+[T-5788 · Brief hunting click counts inside the Gulf of Maine](interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · 386 cases in 81 weeks. Earlier baseline −10.23% (−25.29 to +9.25), last 20 s −3.16% (−19.47 to +13.94). Matching both histories gave −27.15%, with a median −11.79% at shifted times.
+
+[T-5789 · Two pairs of gaps](two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · In 3,312 1+1+3 calls on 56 dates, independently shuffling each pair retains 85.74% of the mean rank association (−.28182 versus −.32869). Each date omission retains at least 82.54%.
+
+[T-5794 · Matching sites across recorder changes](returning-sites.md) · [#5794](https://github.com/DenisSergeevitch/whales2human/pull/5794) · Six unique first choices in six, best of 576 assignments, five in six in reverse. Restricting first returns to ≥6.5 ms gives two of three.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
@@ -41,6 +55,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 | What do you want to predict? | Read first |
 | --- | --- |
+| Does the 20 s fall in hunting click counts recur inside the Gulf of Maine? | [T-3274 follow-up](interior-count.md) Both baselines remain uncertain on 386 cases. |
 | How much upward movement was already under way? | [Earlier rises](../../experiments/rise-prefix/README.md) · Seven of 18 retained half a metre, below the predicted nine. |
 | Do two whales heard hours apart share a pace, or is it one whale heard again? | [T-5600 · Candidate overlaps](two-at-once.md) · [#5600](https://github.com/DenisSergeevitch/whales2human/pull/5600) · The shared pace off eastern Canada comes back from the sound. Two whales or one: undecided. |
 | After another whale's coda, does a still tagged whale go deeper? | [T-5072 · Still listener after another whale's coda](still-listener-coda.md) · [#5072](https://github.com/DenisSergeevitch/whales2human/pull/5072) · Inconclusive: 0 scored cues, floor missed. |
