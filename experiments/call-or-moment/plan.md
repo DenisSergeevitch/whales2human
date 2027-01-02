@@ -76,3 +76,5 @@ One microphone. It names no caller and no listener. A whale that rests in silenc
 3. **Case:** the first mark of the block that both take for a call. One case a block.
 4. **The same count** as for all calls in the first part: like moments of other dates, the same eight numbers, ascent with ascent, the same limits. **It held if the lower 95% limit is above 0.** With a standard error near .03 and a true +.072 it holds in about two of three tries, so a miss alone does not refute. The difference with the null of +.016 taken off is given beside it.
 5. **Without a vote:** cases with and without an ascent, all marks without the look, the marks that were struck out.
+
+**Dated note, 2 January 2027, before publication.** The clock times of two notes above were first written wrongly and were set to the times of the commits. Model names were taken out. No rule was changed.

@@ -23,6 +23,8 @@
 
 The first count is **exploratory**: the outcome of these encounters was public. The second was planned after the first and before anything after the fresh calls was looked at ([version](https://github.com/solucas1/whales2human/blob/ac4420cd3/experiments/call-or-moment/plan.md)).
 
+With the null of +.016 taken off the fresh count gives +.082 (+.019 to +.148).
+
 **In plain words:** of 100 echo lines after a fresh call 28 sink and 10 rise, after like moments 14 and 10 ([output](../experiments/call-or-moment/extra.txt)). It is far from every call: in 63 of 100 fresh cases more sank than after its like moments, in the first count in 54.
 
 ## How it was done
@@ -50,14 +52,14 @@ All afterwards, without a vote ([output](../experiments/call-or-moment/attack.tx
 
 With marks allowed after like moments the two counts give +.083 (+.020 to +.149) and +.084 (+.024 to +.149).
 
-**Time turned round does not clear it.** That check was planned, without a vote. In the first count the sound turned round gives as much as the sound as it is: +.128 (+.060 to +.196), fresh +.062 (−.002 to +.130). The reason may be simple: near whales are so loud that the echo leads, too, and then the line has a mirror image. T-4386 takes such images out. If we do that, nothing is left turned round (+.002), but that is nearly so by construction. So we split the lines:
+**Time turned round does not clear it.** That check was planned, without a vote. In the first count the sound turned round gives more than the sound as it is (+.100): +.128 (+.060 to +.196), fresh +.062 (−.002 to +.130). The reason may be simple: near whales are so loud that the echo leads, too, and then the line has a mirror image. T-4386 takes such images out. If we do that, nothing is left turned round (+.002), but that is nearly so by construction. So we split the lines:
 
 | Lines | First count | Fresh | Together |
 | --- | --- | --- | --- |
 | with a mirror image | +.134 (+.068 to +.201) | +.070 (+.010 to +.134) | +.081 (+.047 to +.117) |
 | only forward, as an echo fainter than its click | +.035 (−.014 to +.084) | +.076 (+.022 to +.133) | +.043 (+.014 to +.072) |
 
-Lines that exist only forward cannot be a mirror-like pattern of equal clicks. They sink more after fresh calls and over both sets, but in the first count alone that is not shown. Sinking lines with a mirror stand out a little more forward than turned round (+.78 ± .50 in the score), as echoes should.
+Lines that exist only forward cannot be a mirror-like pattern of equal clicks. They sink more after fresh calls and over both sets, but in the first count alone that is not shown. Sinking lines with a mirror stand out a little more forward than turned round (+.78 in the score, 95% limits ±.50, 83 cases), as echoes should.
 
 ## Where it is weak
 
@@ -65,13 +67,15 @@ Lines that exist only forward cannot be a mirror-like pattern of equal clicks. T
 - **Groups that call may differ from whales that do not.** When like moments come only from blocks with a call, the difference is smaller and zero is possible, on 41 cases.
 - **A few calls carry much.** Without the ten that weigh most on either side the first count gives +.031 (−.022 to +.087).
 - **The blind look is a weak filter.** Of 15 marks that T-4386 took for calls it took 11, of 15 that it struck out 8. The marks that both readers struck out show the same (+.097, 27 cases). So **we cannot say that codas do this and other short rows of clicks of a near whale do not.** Or the look threw out real calls.
-- **The pool was changed once, before the count.** After 39 blocks the whales at the calls were nearer than those in the pool, so we drew hours with louder whales for the rest.
+- **One fault found after the counts.** A like moment had to have another date, not a day's distance, so across midnight a few lie within hours of the call. With a day between them the two counts give +.095 (+.034 to +.159) and +.096 (+.034 to +.162).
+- **Two planned splits without a vote include zero:** encounters known before T-4386 after an ascent +.075 (−.015 to +.169, 42 cases), slower calls after an ascent +.071 (−.008 to +.156, 30 cases).
+- **The pool and the matching rule were each changed once, blind, before the count.** After 39 blocks the whales at the calls were nearer than those in the pool, so we drew hours with louder whales for the rest.
 - **The old calls without a heard ascent** show less (+.037, −.000 to +.077).
 - **One sea, the same recorders and years as T-4386.** The fresh calls are new encounters there, not another sea.
 
 ## What it means
 
-T-4386 set the strict comparison inside an encounter at +.031 with zero possible. With like moments from other hours the marked calls keep most of it: together +.079, about +.10 in the units of T-4386, which gave +.12. So **the eight numbers from before that we matched do not explain it**. They foretell only 2.2% of what comes, and a finer ear might hear more. It can still be the caller that dives. The next test needs whales that are seen at the surface or wear tags: after a coda, do they leave sooner than a silent whale that has been up as long?
+T-4386 set the strict comparison inside an encounter at +.031 with zero possible. With like moments from other hours the marked calls keep a difference: together +.079, about +.10 in the units of T-4386, which gave +.12. On lines that exist only forward it is +.043 (+.014 to +.072), about half. So **the eight numbers from before that we matched do not explain it**. They foretell only 2.2% of what comes, and a finer ear might hear more. It can still be the caller that dives. The next test needs whales that are seen at the surface or wear tags: after a coda, do they leave sooner than a silent whale that has been up as long?
 
 **For the progress bar:** nothing. One microphone names no listener.
 
