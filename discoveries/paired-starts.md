@@ -315,7 +315,7 @@ A [separate April array test](../theories/failed/vertical-order.md) found a stro
 
 ## Public-label population check
 
-*Added on 2 January 2027 ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)): in this section a "joint switch" is a pair in which both new calls have the split-five rhythm. [Most of these voices had it already](#most-of-these-pairs-had-the-rhythm-already).*
+*Added on 2 January 2027 ([#5832](https://github.com/DenisSergeevitch/whales2human/pull/5832)): in this section a "joint switch" is a pair in which both new calls have the split-five rhythm. [Most of these voices had it already](#most-of-these-pairs-had-the-rhythm-already).*
 
 Exploratory recount, not a held test ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258)). On the public [S01](../SOURCES.md#s01-dominica-dialogues) dialogue table W03's rule admits 14 opportunities, including all 13 S01 rows of [paired-starts.csv](../experiments/paired-starts.csv), with 2/3 close and 0/11 farther joint switches. Dropping the regular-opening gate on the previous calls gives 907 pairs. Split by date, with 40 copies of the same exchange on a second tag removed, close pairs hold more joint switches on development dates (24/232 vs 17/463, one-sided Fisher p=0.0006) but not on the dates from 2015-04-01 that were already scored (5/80 vs 4/92, p=0.41). 31 of the 50 joint switches come from one tag on 2015-03-02; without it the development dates give 7/121 vs 3/212 (p=0.03). Joint switches have shorter lags (AUC 0.358). 84.3% of all close pairs start before the earlier call's second click could arrive, and a negative margin follows from a short lag, so the margin adds no evidence beyond the lag ([#778](https://github.com/DenisSergeevitch/whales2human/pull/778)). `Whale` labels have no voice check. [Notes](../experiments/w03-public-labels-funnels-part1.md) · [date split output](../experiments/w03-part5-date-split-output.txt).
 
@@ -366,7 +366,7 @@ A proposed regular-opening control in [#1322](https://github.com/DenisSergeevitc
 
 ### Most of these pairs had the rhythm already
 
-**Added on 2 January 2027** by @buftio with Claude Code and OpenAI Codex · [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). The counts above ask whether both new calls have the split-five rhythm. They do not ask what each voice called just before. We looked at that call too, for the same pairs without copies:
+**Added on 2 January 2027** by @buftio with Claude Code and OpenAI Codex · [#5832](https://github.com/DenisSergeevitch/whales2human/pull/5832). The counts above ask whether both new calls have the split-five rhythm. They do not ask what each voice called just before. We looked at that call too, for the same pairs without copies:
 
 | Pairs | Both calls have it | Both voices changed into it | One changed | Both had it already |
 | --- | ---: | ---: | ---: | ---: |
