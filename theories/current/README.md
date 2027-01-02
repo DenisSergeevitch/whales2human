@@ -12,6 +12,8 @@
 
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
+[T-5840 · Even at the slowest score for all 105 lost Gulf tracks, 32 observed endings must change to reach +3](pace-recovery.md) · [#5840](https://github.com/DenisSergeevitch/whales2human/pull/5840) · The upper bound is +1.128. Replacing 31 observed endings reaches +2.960 at best, 32 reach +3.008. Earlier controls need 29 and 25.
+
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
