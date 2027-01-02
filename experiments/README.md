@@ -60790,6 +60790,24 @@ Expect 19 against 14.3, p .13, `not repeated`. `after.py` and `review.py` were c
 
 [Close movement vote comparison](stay-close-vote.md) extends the [W02 long-return result](../theories/failed/long-return.md). The confidence rival and tempo use the same odds-doubling step at different times; because motion was right on all 34/34 trips, a tempo win over the rival was impossible in this sample. New records must include trips where the motion majority is wrong.
 
+## T-5599 Does the coda finder hide whales that start codas together?
+
+[Result](../theories/current/overlap-loss.md) · [plan](overlap-loss/plan.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599). Python 3.11 or later with NumPy, SciPy and soundfile. The sound is public (NOAA, 35 files of one minute, checked by SHA-256). They pass through, and 600 MB of thinned sound stay in `$D`.
+
+```sh
+python3 -I experiments/overlap-loss/loss.py "$D" fetch          # the sound, 10 minutes or more
+python3 -I experiments/overlap-loss/loss.py "$D" rebuild        # as rebuild.txt: 356 of 356 codas come back
+python3 -I experiments/overlap-loss/loss.py "$D" plant "$D/out" # the planned run, half an hour
+python3 -I experiments/overlap-loss/loss.py score "$D/out"      # as output.txt: K 0.928 (0.874 to 0.985), does not hide it
+python3 -I experiments/overlap-loss/lags.py "$D/out"            # as lags.txt: K for each lag, 0.907 (0.853 to 0.964) weighted as on the tags
+python3 -I experiments/overlap-loss/attack.py overlap "$D/out"  # as overlap.txt
+for a in short long faint loud seed; do python3 -I experiments/overlap-loss/attack.py "$D" $a; done   # as attacks.txt, 5 minutes each
+python3 -I experiments/overlap-loss/check.py table "$D/out"     # second program on the same plants
+python3 -I experiments/overlap-loss/border.py                   # as border.txt, a few seconds, no sound needed: 0.11
+python3 -I experiments/overlap-loss/nights.py                   # as nights.txt, a few seconds, no sound needed: 34 and 54 pairs, 11%
+python3 -I experiments/overlap-loss/check.py again "$D" 1500    # second program, its own plants, as check.txt
+```
+
 ## Hawaii within-group onset joining
 
 [T-493 / T-1090 within-group onset joining](../theories/failed/hawaii-within-group-join.md) tests whether individual sperm whales inside one Hawaiian social group (`S08`, 19 July 2017, Groups A, C and D) join each other's coda onsets within `0.05–1.00 s` (and `0.15–1.00 s`) vs `3–10 s`, and tests pre-onset vs post-onset directional lead-placebo asymmetry. Frozen plan: [hawaii-within-group-join-plan.md](hawaii-within-group-join-plan.md) (commit `452a37e26`). Manifest: [hawaii-within-group-join.sha256](hawaii-within-group-join.sha256) (pins `far-groups-codas.csv`, `far-groups-ship.csv`, and all 64 NOAA 6-channel 500 kHz leg FLACs). Pure Python 3 standard library only (`libsndfile.so.1` via `ctypes` only when regenerating per-coda IPIs from raw FLACs).

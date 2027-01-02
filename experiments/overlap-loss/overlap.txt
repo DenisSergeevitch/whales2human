@@ -1,0 +1,4 @@
+close, overlap: 933 near plants, kept 0.561, K 0.948 (0.867 to 1.036)
+close, one after the other: 567 near plants, kept 0.529, K 0.895 (0.781 to 1.025)
+wide, overlap: 667 near plants, kept 0.418, K 0.859 (0.761 to 0.970)
+wide, one after the other: 333 near plants, kept 0.378, K 0.777 (0.579 to 1.043)
