@@ -30,6 +30,8 @@
 
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
+[T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
+
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
@@ -66751,6 +66753,8 @@ Expect `published recipe, all 12: slope -0.420 (-0.448 to -0.392)`, `TEST 1: und
 [T-4566 · Finite turns through the actual waveform detector](appearance-waveform-turn/README.md) · [plan](appearance-waveform-turn/plan.md) · [replay](appearance-waveform-turn/waveform.py) · [results](appearance-waveform-turn/results/summary.txt). 28 synthetic records and 24 pairs. High controls pass; two 2°/30 s plants retain 0.225 and 0.266° at knots (0.2 and 0.3° at minute export), so the strict 0.25° gate fails. Noisier controls fail; no biological claim.
 
 [T-4566 · Source-seeded short-window transfer](seeded-bearing-transfer/README.md) · [plan](seeded-bearing-transfer/plan.md) · [replay](seeded-bearing-transfer/replay.py) · [aggregate results](seeded-bearing-transfer/results/aggregate.json). Six fixed raw ADEON backgrounds, synthetic signed 2°/30 s turns. Oracle short 10/12 vs long 2/12, seeded alone/far 9/12 vs 2/12; near competitor yields 0/12 strict both windows and 3/6 sham alarm hosts. No animal effect measured.
+
+[T-4566 · Which clock owns the turn?](causal-phase-assignment/README.md) · Four different raw host dates; click-phase assignment improved pre-cue and recent precision on synthetic close sources but failed strict warning ownership (0/8 for each reader). [Frozen plan](causal-phase-assignment/plan.md) · [aggregate results](causal-phase-assignment/aggregate.json).
 
 ## T-3642 The way of the neighbours at other places
 
