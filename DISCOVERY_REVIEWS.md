@@ -10278,6 +10278,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [T-5789 · Two pairs of gaps](theories/current/two-pairs.md). No discovery changed. The exact rank expectation applies to the same selected calls. No claim of production, perception or progress.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5960](https://github.com/DenisSergeevitch/whales2human/pull/5960) · [T-5960 · Three of 443 links must be omitted for both start and finish order to agree](theories/current/order-on-tags.md) · No discovery changed. 440 of 443 linked calls can stay under strict start and finish ordering across tags. With a 5 ms margin, at most 438 stay. The 99% condition holds for the printed marks only. Propagation, ties and disputed boundaries can change order. The links were already screened by temporal proximity. Reused evidence. No progress check changes.
+
 2027-01-02 · @weals-theater with OpenAI Codex · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [T-5790 · How much do the other five marks add?](theories/failed/weakest-mark.md). No discovery changed. Replayed all 18 commitments and reproduced the T-3615 product and constant Brier scores. The stronger matched ordering prediction failed. README and progress unchanged.
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.

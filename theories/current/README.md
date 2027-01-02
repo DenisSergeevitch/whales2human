@@ -4,6 +4,8 @@
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
 
+[T-5960 · Three of 443 links must be omitted for both start and finish order to agree](order-on-tags.md) · [#5960](https://github.com/DenisSergeevitch/whales2human/pull/5960) · 440 of 443 linked calls can stay under strict start and finish ordering across tags. With a 5 ms margin, at most 438 stay. Compare these conflicts with independently annotated direct arrivals on both tags and bound the differential path delay.
+
 [T-5760 · Which type orders fit the duration?](type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · 65 of 107 pairs can still move, 19 if each role reuses its own profiles once. On 463 stricter pairs, none under the latter rule.
 
 [T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.

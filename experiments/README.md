@@ -105,6 +105,8 @@
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
+[T-5960 · Three of 443 links must be omitted for both start and finish order to agree](../theories/current/order-on-tags.md) · [#5960](https://github.com/DenisSergeevitch/whales2human/pull/5960) · [Plan](order-on-tags/plan.md) · [Code](order-on-tags/analysis.py) · [Output](order-on-tags/result.txt) · 440 of 443 linked calls can stay under strict start and finish ordering across tags. With a 5 ms margin, at most 438 stay.
+
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
 
 [T-2695 · One extra first-event clock](quiet-two-clocks/README.md) · [#5639](https://github.com/DenisSergeevitch/whales2human/pull/5639) · What can we tell about a quiet restart before an outside call, and without the outside call? [Frozen plan](quiet-two-clocks/plan.md), [results](quiet-two-clocks/population.csv). Run `python3 -I experiments/quiet-two-clocks/replay.py --check` (NumPy).
