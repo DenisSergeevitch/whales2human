@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5985 · Without voice keys the Hawaii direction contrast can reverse in two date omissions](../theories/failed/lost-direction.md) · [#5985](https://github.com/DenisSergeevitch/whales2human/pull/5985) · [Plan](lost-direction/plan.md) · [Code](lost-direction/analysis.py) · [Output](lost-direction/result.txt) · The resolved long-minus-short difference is 40.93 points. Completing every unresolved transition leaves 3.53 to 53.86 points overall but can reverse the sign without 19 July or the September group.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -19,6 +17,8 @@
 [T-5782 · Higher waves in lighter wind](../theories/failed/wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · [Plan](wind-or-waves/plan.md) · [Code](wind-or-waves/check.py). Run `python3 -IB experiments/wind-or-waves/check.py`. On 59 Gulf, 85 Pacific and 146 Atlantic disagreements the longer echo had no consistent advantage. With #5709 the Gulf pooled order flips, still dependent on one recorder.
 
 [T-5781 · Vertical turn order on hunting tracks](../theories/failed/depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · [Plan](depth-turn-order/plan.md) · Run `python3 -I experiments/depth-turn-order/turn.py` with NumPy and `python3 -I experiments/depth-turn-order/check.py` with pandas and SciPy too. Both programs agree on 203 evaluation comparisons and the near tie in 2019–20.
+
+[T-5985 · Without voice keys the Hawaii direction contrast can reverse in two date omissions](../theories/failed/lost-direction.md) · [#5985](https://github.com/DenisSergeevitch/whales2human/pull/5985) · [Plan](lost-direction/plan.md) · [Code](lost-direction/analysis.py) · [Output](lost-direction/result.txt) · The resolved long-minus-short difference is 40.93 points. Completing every unresolved transition leaves 3.53 to 53.86 points overall but can reverse the sign without 19 July or the September group.
 
 [T-5778 · Direction on the voice scale](../theories/current/voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · [Plan](voice-weights/plan.md) · [Weights, omissions and replay](voice-weights/README.md). Accounting for clarity leaves a 22.66-point long-minus-short discrepancy on 286 Hawaiian pairs.
 

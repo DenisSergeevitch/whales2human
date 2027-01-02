@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5985 · Without voice keys the Hawaii direction contrast can reverse in two date omissions](lost-direction.md) · [#5985](https://github.com/DenisSergeevitch/whales2human/pull/5985) · The resolved long-minus-short difference is 40.93 points. Completing every unresolved transition leaves 3.53 to 53.86 points overall but can reverse the sign without 19 July or the September group. Independently locate the missing and ambiguous calls on new dates before fitting a pause-to-direction rule.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -138,6 +136,8 @@
 [T-5773 · Rejecting wrong-time links](train-rejection.md) · [#5773](https://github.com/DenisSergeevitch/whales2human/pull/5773) · @ivanbaluta · Pulse shape gained 0.62 points over relative level at 80% retention. It lost on six of ten dates.
 
 [T-2648 · Changing the direction of a noise shift](shift-direction.md) · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · @ivanbaluta. At a fixed shift length, random directions raised RMSE 2.07% above ten seconds. Equal shifts on all axes still helped on the same records. The absolute mean of three signed differences can be small when the differences point in opposite directions.
+
+[T-5985 · Without voice keys the Hawaii direction contrast can reverse in two date omissions](lost-direction.md) · [#5985](https://github.com/DenisSergeevitch/whales2human/pull/5985) · The resolved long-minus-short difference is 40.93 points. Completing every unresolved transition leaves 3.53 to 53.86 points overall but can reverse the sign without 19 July or the September group. Independently locate the missing and ambiguous calls on new dates before fitting a pause-to-direction rule.
 
 [T-2648 · Fitting a residual scale cutoff with a fixed alternative](fit-scale.md) · [#5474](https://github.com/DenisSergeevitch/whales2human/pull/5474) · @ivanbaluta. The fitted rule beat the upper weight but missed the 0.01% RMSE target against the constant. The sign of that smaller difference remains unresolved. Keep the constant for this test range and stop the cutoff search.
 
