@@ -8,6 +8,8 @@
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
+[T-2695 · One extra first-event clock](quiet-two-clocks/README.md) · [#5639](https://github.com/DenisSergeevitch/whales2human/pull/5639) · What can we tell about a quiet restart before an outside call, and without the outside call? [Frozen plan](quiet-two-clocks/plan.md), [results](quiet-two-clocks/population.csv). Run `python3 -I experiments/quiet-two-clocks/replay.py --check` (NumPy).
+
 [T-5499 / T-2695 · Can the earlier quiet-listener opportunity stay enrolled?](prospective-quiet/README.md) · [#5624](https://github.com/DenisSergeevitch/whales2human/pull/5624) · Exact synthetic histories, encounter-level decisions and an independent arithmetic check.
 
 [T-4060 · Clock of station 16](quake-clock/README.md) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · [Plan](quake-clock/plan.md) · Run `python3 -I experiments/quake-clock/clock.py LEVELS score` with numpy and twelve files of sound levels. Expect `-> UTC` six times.
@@ -3318,6 +3320,8 @@ Expect `P1: 300s descent OLS | tags=117 dives= 826 ints=351320 | b_tag=-1.4743 (
 ## Search for diving calls
 
 T-2847 · [#2847](https://github.com/DenisSergeevitch/whales2human/pull/2847) · [Plan](dive-call-search/plan.md) · [Replay](dive-call-search/README.md) · [Result](../theories/failed/dive-call-search.md). Run `python3 -I check.py` in `experiments/dive-call-search`. Expect `840 v 425` for the Gulf, `611 v 342` for Palmyra 2006 and `print 30, rhythm search 35, both 23`, and `17 of 1847 calls` for the Gulf with the detector first.
+
+[Reef date audit](reef-dates/README.md) · 187.20 test hours on separate dates at the same 12 deployments.
 
 ## T-3293 · Can a turn remove its own vote in the planned coda test?
 
@@ -31311,6 +31315,19 @@ Expect companions against strangers at -0.1, -0.8, -1.3 and 0.0% ([output](forec
 **From the audio.** `minutes.py` makes the three tables of minutes from the tracks of `scan.py`, with `heading.py` and `vertical.py` of [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272). The click intervals come from [the whale ahead or behind](#the-whale-ahead-or-behind). No step needs a manual decision.
 
 [The 5–<15° follow-up](t2331-near-bearing-sideways/README.md) compares recent and older candidate motion on the same minutes and did not meet the coverage rule. Run `python -I experiments/t2331-near-bearing-sideways/check.py` from the repository root. Expect agreement on 336 matched issues across both bearing bands and partitions.
+
+## T-5636 · The follower's share without planting
+
+[T-5636](follower-share/README.md) · [Plan](follower-share/plan.md), public in `a31198c8d5` before any program · [Checks](follower-share/check.txt) · [Trial](follower-share/trial.txt) · [Counted again](follower-share/recount.txt) · Programs [share.py](follower-share/share.py), [recount.py](follower-share/recount.py) and [tests](follower-share/test_share.py). The next step of T-5622. Made-up whales only; there is no score command. Needs numpy; reads the committed forecast tables.
+
+~~~sh
+python3 -I -B experiments/follower-share/test_share.py                                        # made-up arrays
+python3 -I -B experiments/follower-share/share.py check                                       # 23 lines, each PASS, about a second
+python3 -I -B experiments/follower-share/share.py trial                                       # 404 lines; GATE open no is line 395, then 3 DAYS and 6 FADE lines; about two minutes
+python3 -I -B experiments/follower-share/recount.py | diff experiments/follower-share/recount.txt -
+~~~
+
+`check` and `trial` rewrite their files the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
 
 ## T-5622 · Could the near companions exclude a follower?
 
@@ -61019,6 +61036,19 @@ Every other run that the page cites is in one script, written on 28 December aft
 python3 -I experiments/onset-bench/extra.py | diff experiments/onset-bench/extra.txt -     # 10 minutes on eighteen cores
 ~~~
 
+## Runs of cues and the encounter bootstrap on the tag bench
+
+[T-5632](tag-bench-runs/README.md) · [Plan](tag-bench-runs/plan.md), public in `6d4d313e1a` before any program, second attempt fixed in `94cc2015d0` before any tag cell · [Checks](tag-bench-runs/checks.txt), [the first, failed check](tag-bench-runs/checks-first.txt) · [Output](tag-bench-runs/output.txt) · [Tables](tag-bench-runs/tables.md) · [Second program](tag-bench-runs/recount.txt) · Programs [runs.py](tag-bench-runs/runs.py), [table.py](tag-bench-runs/table.py), [recount.py](tag-bench-runs/recount.py) and [tests](tag-bench-runs/test_runs.py). The next step of T-5605. Needs numpy and scipy; reads the committed extract.
+
+~~~sh
+python3 -I experiments/tag-bench-runs/test_runs.py                                            # made-up numbers, no extract
+python3 -I experiments/tag-bench-runs/runs.py --jobs 12                                       # exits 2: check 2 fails at one of sixteen rates
+python3 -I experiments/tag-bench-runs/table.py                                                # writes tables.md again
+python3 -I experiments/tag-bench-runs/recount.py | diff experiments/tag-bench-runs/recount.txt -
+~~~
+
+The full command rewrites `checks.txt` and `output.txt`, the same to the byte for any number of workers (`git status` stays clean), in about twelve minutes on 12 workers. It writes no `plant.txt`. The last command prints nothing. No manual step.
+
 ## Tag onset bench
 
 [T-5605](../tools/tag-onset-bench.md) · [Plan](tag-onset-bench/plan.md), public in `fdefbdeda7` before any program of this task · [Output](tag-onset-bench/output.txt) · [Bands counted by the nearer side](tag-onset-bench/rank.txt) · [Second program](tag-onset-bench/recount.py) and [its output](tag-onset-bench/recount.txt) · @lari4 · [#5605](https://github.com/DenisSergeevitch/whales2human/pull/5605). Numpy builds the score arrays and the chance sets, so the system Python is not enough. The counts, the hashes, the sign test and the Wilson limits are the standard library. It reads the extract of [S2648R](dc-blackfish-audit/extract/README.md), checks the SHA-256 of the two files it opens, and stops on a mismatch. From the repository root:
@@ -75467,3 +75497,5 @@ shasum -a 256 COPY/S19A.csv COPY/dialogues.csv
 ```
 
 Expect `1079 codas changed` for S19A and `1162 codas changed` for the dialogues, then `Matched 3799 codas, 0 with another number. Split: 0 recordings of S01, 0 of S19A`. The two sums are `ab2a5f8741134182a2d666852fe8aa02f41b1254fdf38fb2ba072821642e67cf` and `76b5f8b1b98056fc402d30ad1a20b02d4fe7e492f0b195f61322d60f1b39e8ad`. How to run a single command again stands [on the page](conversation-borders/README.md#use-it).
+
+[T-4566 · Causal turn windows at a trained false-alert budget](causal-turn-budget/README.md) · [plan](causal-turn-budget/plan.md) · [decision](causal-turn-budget/results/decision.json). A shorter window recovers more known finite turns; two frozen gates fail on synthetic bearings.

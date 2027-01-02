@@ -99,6 +99,8 @@ Bold: the share that is there, called excluded. Where nobody follows the two cou
 
 Not more days. First a rule whose planted gain does not depend on whether a follower is already in the rows, tried on made-up whales in both worlds: where nobody follows it has to exclude, and where a follower is there it must not. Then the count of days that such a rule needs. The 539 forecasts stay unscored until then. Two tags with a compass on whales that hunt together remain the other way.
 
+*Note of 2 January 2027 ([T-5636](../follower-share/README.md), [#5636](https://github.com/DenisSergeevitch/whales2human/pull/5636)). Such a rule was tried: the share estimated directly, with nothing planted. It is not fooled by a follower in the rows, and its gate stayed shut: a fifth is excluded in 56 of 400 made-up studies where nobody follows on these 22 days, and in 203 of 400 on 88 copied days.*
+
 ## What this cannot show
 
 "Excluded" here is an average tendency, over these forecasts, for the next two minutes of sideways speed to move toward the companion's last two, seen from one recorder, beside the whale's own last two. It is not a turn in one minute, and it does not say that one whale heard the other. Two whales each 1.2 km from the recorder are not known to be near each other: the cut is the companion's range. The distance between the whales was counted in the plan and not used. Shared prey or water can make companions alike. The world with no follower already shares a recording-level course, of the size of the development turned product. A shut gate says these 22 days cannot separate that world from a fifth of the true gap. It does not say whether whales follow.
