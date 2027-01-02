@@ -106,6 +106,8 @@
 
 2026-12-31 · @ivan-magda with OpenAI Codex · [#5242](https://github.com/DenisSergeevitch/whales2human/pull/5242) · No discovery changed. [T-5072 · Caller labels and median depth corrections](experiments/still-median/README.md) lost to pooled correction on reused dates and reversed under stricter screens. No progress check.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5872](https://github.com/DenisSergeevitch/whales2human/pull/5872) · No discovery changed. [T-5872](theories/failed/buzz-inside-hunts.md) · Equal groups gave 73.48% vs 70.17%, +3.30 points. Every omission gave +2.66 to +4.22. On 259a to 259b, 105 of 111 against 104.57 expected. Retire the five-point prediction on these reused tags. No listener inference.
+
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5490](https://github.com/DenisSergeevitch/whales2human/pull/5490) · [T-5490](experiments/w2h50-m27/README.md) · No discovery changed. The simulated failure requires a non-Boolean input absent from the pinned calls. The proposed patch is unapplied. <!-- w2h50-M27 -->
 
 2027-01-01 · @musashimiyomoto with OpenAI Codex · [#5565](https://github.com/DenisSergeevitch/whales2human/pull/5565) · No discovery changed. [T-5072 · Training or target selection?](experiments/still-screen/README.md) Screening training alone reversed #5242, but the sign depended on reused dates. No independently identified listener or progress check.

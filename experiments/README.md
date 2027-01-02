@@ -109,6 +109,8 @@
 
 [T-5531 · Final click brightness](final-brightness/README.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · Adding brightness raised caller switch log loss on both May dates and both channels in March.
 
+[T-5872 · Timing inside overlapping hunts](../theories/failed/buzz-inside-hunts.md) · [#5872](https://github.com/DenisSergeevitch/whales2human/pull/5872) · [Plan](buzz-inside-hunts/plan.md) · [Program](buzz-inside-hunts/analysis.py) · [Output](buzz-inside-hunts/result.txt). Equal groups gave 73.48% vs 70.17%, +3.30 points. Every omission gave +2.66 to +4.22. On 259a to 259b, 105 of 111 against 104.57 expected.
+
 [T-5521 · PM01 and PM02 starts](../theories/failed/pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
 [T-5522 · Channel Islands clocks](../theories/failed/channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
