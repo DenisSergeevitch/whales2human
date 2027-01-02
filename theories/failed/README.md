@@ -95,6 +95,8 @@
 
 [T-5072 follow-up · A fixed step deeper lost on 36 of 38 still-wearer forecasts](still-bouts.md) · [#5159](https://github.com/DenisSergeevitch/whales2human/pull/5159)
 
+[T-5973 · Gulf six-click shapes switch 76 times versus 84.96 expected within recordings](accelerating-runs.md) · [#5973](https://github.com/DenisSergeevitch/whales2human/pull/5973) · The acceleration label switches 10.55% less often than under random order within each recording, short of the proposed 20%. The reduction is 7.19% when rearranging groups of ten. Score comparable stretches with speakers tracked separately and test for an excess of runs beyond changes in caller mix.
+
 [T-2736 · Within-caller repertoire shift did not dominate](named-repertoire-shift.md) · [#5256](https://github.com/DenisSergeevitch/whales2human/pull/5256). Across eight unit-year pairs the within-caller component was .1052 versus .1660 for shares and coverage.
 
 [T-2405 · The last companion dive did not improve the maximum-depth forecast](companion-dive-maximum.md) · @SeiOkami · [#5260](https://github.com/DenisSergeevitch/whales2human/pull/5260)

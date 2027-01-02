@@ -46,6 +46,8 @@
 
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
 
+[T-5973 · Gulf six-click shapes switch 76 times versus 84.96 expected within recordings](../theories/failed/accelerating-runs.md) · [#5973](https://github.com/DenisSergeevitch/whales2human/pull/5973) · [Plan](accelerating-runs/plan.md) · [Code](accelerating-runs/analysis.py) · [Output](accelerating-runs/result.txt) · The acceleration label switches 10.55% less often than under random order within each recording, short of the proposed 20%. The reduction is 7.19% when rearranging groups of ten.
+
 [T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
 
 [T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
