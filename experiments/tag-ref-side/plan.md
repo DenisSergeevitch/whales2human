@@ -280,3 +280,10 @@ In the session that writes this plan only the tests and `--smoke 10` are run.
 ## Notes
 
 A rule settled while the program is written goes here, with the date, before the full command is run.
+
+Note of 2 January 2027, written with the program, after the tests and `--smoke 10` and before the full command. No rule, seed or prediction above changed.
+
+- `side.txt` prints T-5754's words short: "fewer", "more", "not told apart". They are decided by its function.
+- The smoke holds its first N studies to the first N steps of each line of `pvalues.txt`. It makes no count at the nominal cut, no split and no `G`.
+- In the made-up cases of the tests the constant shift is 0.3 and the noise per study has a standard deviation of 0.7, both in units of the spread of the chance scores. In the shifted case `Dg` is held to less than a quarter of `D` in size and to the word "not told apart", because it carries the noise of 2,000 made-up null studies. A shift the other way must give "more" under the two-sided reading and a lean to the fall side.
+- The program stops before the first group if the "fewer" lines of `roc.txt` are not the 12 pairs above, in that order.
