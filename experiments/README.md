@@ -69063,3 +69063,14 @@ for w in 0 1 2 3 4 5 6 7 8 9; do python3 -I $E/tags.py CODAS.csv clall.txt S06 $
 for w in 1 2 3 6 7 8 9; do python3 -I $E/quieter.py laid $D CODAS.csv clall.txt S06 $w 200 8; done | diff - $E/quieter-laid.txt && echo the same     # a quarter of an hour with 8 processes: question 1 with a stricter silence
 ```
 
+### T-5699 · 8-site causal vs. future vertical elevation-angle shift (`experiments/sadeon-causal-vs-future-elevation-shift/`)
+
+- **PR:** [#5699](https://github.com/DenisSergeevitch/whales2human/pull/5699) (@kviz781, 2027-01-02)
+- **Verdict:** `NOT_SUPPORTED` ([theories/failed/sadeon-causal-vs-future-elevation-shift.md](../theories/failed/sadeon-causal-vs-future-elevation-shift.md))
+- **Replay:**
+  ```bash
+  D=$(mktemp -d)
+  python3 experiments/sadeon-causal-vs-future-elevation-shift/score.py --self-test
+  python3 experiments/sadeon-causal-vs-future-elevation-shift/score.py --json-out "$D/out.json"
+  python3 experiments/sadeon-causal-vs-future-elevation-shift/check.py --json-in "$D/out.json"
+  ```
