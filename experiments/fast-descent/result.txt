@@ -1,0 +1,82 @@
+version original
+encounters 57 readable 985 known 173 by lot 111 accepted 94
+fast slower ((9, 49), (7, 45)) frame 22
+whole table 1770 links 1681 matched rows 1681 distinct IDs 1681 categories [('clear', 793), ('doubtful', 161), ('echo copy', 42), ('likely', 453), ('no opening', 89), ('piece of a row', 208), ('second path', 24)]
+P1809 old lines [(535, 'slower', 'P1809', False), (536, 'slower', None, False)]
+selected fast support: down level up
+clear 4 25 2
+doubtful 0 1 0
+echo copy 0 0 1
+likely 1 6 2
+no opening 3 2 0
+piece of a row 0 1 0
+second path 1 0 0
+clear (4, 31) clear+likely (5, 40) range (4, 44) (9, 36)
+mandatory and upper line IDs in whole.csv (header line 1)
+mandatory 90 163 167 209 242 603 606 616 630 631 665 732 934 941 970 1057 1060 1089 1094 1106 1125 1126 1258 1273 1281 1338 1451 1584 1661 1663 1664
+upper 90 159 163 167 206 209 241 242 603 606 616 630 631 665 732 934 940 941 970 1057 1060 1089 1094 1106 1125 1126 1258 1273 1281 1338 1451 1584 1649 1661 1663 1664
+omit None 9 36 0.250000
+omit 24 8 35 0.228571
+omit 26 9 36 0.250000
+omit 28 8 33 0.242424
+omit 29 7 34 0.205882
+omit 30 9 36 0.250000
+omit 31 8 34 0.235294
+omit 32 9 36 0.250000
+omit 33 9 31 0.290323
+omit 34 9 34 0.264706
+omit 35 7 32 0.218750
+omit 37 9 34 0.264706
+omit 38 8 34 0.235294
+omit 39 9 36 0.250000
+omit 40 9 35 0.257143
+omit 41 9 34 0.264706
+omit 42 9 36 0.250000
+omit 44 9 34 0.264706
+omit 45 9 35 0.257143
+omit 49 9 35 0.257143
+omit 51 9 34 0.264706
+omit 53 9 36 0.250000
+omit 55 8 32 0.250000
+exact draws size 341427877364219557396646723584 empty 131621703842267136 reaching two thirds 2221576770077313685740495 6.506723432e-06
+version mended/
+encounters 57 readable 983 known 173 by lot 111 accepted 93
+fast slower ((9, 48), (8, 45)) frame 22
+whole table 1775 links 1670 matched rows 1670 distinct IDs 1670 categories [('clear', 793), ('doubtful', 158), ('echo copy', 40), ('likely', 452), ('no opening', 105), ('piece of a row', 203), ('second path', 24)]
+selected fast support: down level up
+clear 4 25 2
+doubtful 0 1 0
+echo copy 0 0 1
+likely 1 5 2
+no opening 4 2 0
+piece of a row 0 1 0
+clear (4, 31) clear+likely (5, 39) range (4, 43) (9, 36)
+mandatory and upper line IDs in whole.csv (header line 1)
+mandatory 90 163 167 209 242 606 609 619 634 635 670 737 939 946 974 1058 1061 1089 1094 1106 1126 1127 1262 1277 1285 1342 1456 1589 1666 1668 1669
+upper 90 163 167 206 209 241 242 606 609 619 634 635 670 737 929 939 945 946 974 1058 1061 1089 1094 1106 1126 1127 1262 1277 1285 1342 1456 1589 1654 1666 1668 1669
+omit None 9 36 0.250000
+omit 24 8 35 0.228571
+omit 26 9 36 0.250000
+omit 28 9 34 0.264706
+omit 29 7 34 0.205882
+omit 30 9 36 0.250000
+omit 31 8 34 0.235294
+omit 32 9 36 0.250000
+omit 33 9 31 0.290323
+omit 34 9 34 0.264706
+omit 35 6 31 0.193548
+omit 37 9 34 0.264706
+omit 38 8 34 0.235294
+omit 39 9 36 0.250000
+omit 40 9 35 0.257143
+omit 41 9 34 0.264706
+omit 42 9 36 0.250000
+omit 44 9 34 0.264706
+omit 45 9 35 0.257143
+omit 49 9 35 0.257143
+omit 51 9 34 0.264706
+omit 53 9 36 0.250000
+omit 55 8 32 0.250000
+exact draws size 341427877364219557396646723584 empty 131621703842267136 reaching two thirds 2899208809240761886231981 8.491423816e-06
+joint pass True
+common clear IDs 31 same direction 31
