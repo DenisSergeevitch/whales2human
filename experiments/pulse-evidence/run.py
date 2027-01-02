@@ -9,7 +9,7 @@ import numpy as np
 from scipy.signal import butter, sosfiltfilt
 import detector as model
 
-BATCH = ('white', 'colour', 'stress')
+BATCH = ('white', 'colour', 'stress', 'fixed', 'vary', 'drift')
 FILES = {'echo-blind-pilot/synthetic.py': '49e1d197395ea27bf6e1e394cff015f837bbb16dc2a4866aa365f8be31534bf6',
          'joint-blind/inject.py': 'cb07337a1ffa6b2739d321056013439772e8e149ab7f2954388b0e8d70164988',
          'joint-blind/recount.py': '57e6bdfd416c8837a7384618047fa1f546951b8df1f3af2cbd513ed76a04b3cc'}
@@ -61,7 +61,7 @@ def fixture(batch, i):
 
 
 def block(job):
-    folder, batch, i = job
+    folder, batch, i, adaptive = job
     src = pilot(folder)
     bed, args = fixture(batch, i)
     _, seed, row, onset = args
@@ -72,12 +72,21 @@ def block(job):
         for t in truth['late']:
             sl = slice(t-128, t+160)
             gain[:, sl] = .6*base[:, sl]
+    elif batch >= 4:
+        draws = np.random.default_rng(1070000+batch*1000+i)
+        factors = draws.uniform(.5, 1.9, (1 if batch == 4 else 8, 2))
+        for t, (near, far) in zip(truth['late'], np.broadcast_to(factors, (8, 2)), strict=True):
+            sl = slice(t-128, t+160)
+            gain[:3, sl] = (near-1)*base[:3, sl]
+            gain[3, sl] = (far-1)*base[3, sl]
     single = bed + base + gain
     records = []
     def record(cell, panel, r, view, key=None):
-        records.append(assess(batch, i, cell, panel, r, model.witness(r, view), key))
+        records.append(assess(batch, i, cell, panel, r, model.witness(r, view, adaptive), key))
+    def first(x):
+        return model.first(x, adaptive)
     for name, x in [('bare', bed), ('single', single)]:
-        record('all', name, model.first(x[:3]), x[3])
+        record('all', name, first(x[:3]), x[3])
     for phase, offset in product('CI', (-8, 8)):
         cell = phase+format(offset, '+d')
         x, v, d, y = src['render'](bed, *args, phase, offset, 'B')
@@ -86,13 +95,13 @@ def block(job):
         x += gain[:3]
         v += gain[3]
         d += gain[3]
-        ref = model.first(x)
-        other = model.first(twin+gain[:3])
+        ref = first(x)
+        other = first(twin+gain[:3])
         t = y['late'][i % 8]
         stripped = x.copy()
         stripped[:, t-128:t+160] = single[:3, t-128:t+160]
         # Same bed, unchanged A and first echo. No truth passed to the model.
-        erased = model.first(stripped)
+        erased = first(stripped)
         record(cell, 'overlap', ref, v, y)
         record(cell, 'double', other, echo+gain[3])
         record(cell, 'delete', ref, d)
@@ -106,9 +115,11 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser()
     cli.add_argument('folder', type=Path)
     cli.add_argument('--jobs', type=int, default=1)
+    cli.add_argument('--mode', choices=('original', 'baseline', 'adaptive'), default='original')
     args = cli.parse_args()
     pilot(args.folder)
-    jobs = product([args.folder], range(3), range(36))
+    jobs = product([args.folder], range(3) if args.mode == 'original' else range(3, 6),
+                   range(36), [args.mode == 'adaptive'])
     writer = None
     with ProcessPoolExecutor(max_workers=args.jobs) as pool:
         for data in pool.map(block, jobs):

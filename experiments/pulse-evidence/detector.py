@@ -87,7 +87,7 @@ class Reference:
     raw_late: tuple
 
 
-def first(channels):
+def first(channels, adaptive=False):
     """Commit this output before the witness is available."""
     x = scale(channels, (3, 480000))
     peak = anchor(x[0])
@@ -101,19 +101,33 @@ def first(channels):
     est = echo(direct)
     # Compare fixed-norm echo and a second unknown phase component.
     residual = x[0, late[..., None]+T]
-    score += (2*(residual*est).sum(axis=-1)-B*B).sum(axis=1)
-    total = []
+    total, gains = [], []
     for offset in (-8, 8):
-        y = x[0, late[..., None]+T+offset]-np.roll(est, -offset, axis=-1)
-        if offset < 0:
-            y[..., :8] = x[0, late[..., None]+T[:8]+offset]
+        window = x[0, late[..., None]+T+offset]
+        if adaptive:
+            # Project out either phase of the extra component.
+            q = np.linalg.qr(basis(T-offset)+.8*basis(T-offset-D[:, None]))[0]
+            coeff = np.einsum('ijt,jtk->ijk', est, q)
+            orth = est-np.einsum('ijk,jtk->ijt', coeff, q)
+            num = (residual*orth).sum(axis=(1, 2))
+            den = (orth*orth).sum(axis=(1, 2))
+            gain = np.clip(np.divide(num, den, out=np.zeros_like(num), where=den>0), 0, 2.5)
         else:
-            y[..., -8:] = x[0, late[..., None]+T[-8:]+offset]
-        total.append(score+2*B*energy(y, QL).sum(axis=1))
+            gain = np.ones(len(rows))
+        gains.append(gain)
+        fitted = est*gain[:, None, None]
+        cost = 2*(residual*fitted).sum(axis=-1)
+        cost -= (fitted**2).sum(axis=-1) if adaptive else B*B
+        shifted = np.roll(fitted, -offset, axis=-1)
+        if offset < 0:
+            shifted[..., :8] = 0.
+        else:
+            shifted[..., -8:] = 0.
+        total.append(score+cost.sum(axis=1)+2*B*energy(window-shifted, QL).sum(axis=1))
     side, k = np.unravel_index(np.argmax(total), (2, len(rows)))
     target = late[k]+(-8, 8)[side]
     e, es = search(x[0], centres[k, 0], range(-4, 5), QE)
-    l, ls = search(x[0], target, range(-4, 5), QL, (late[k], est[k]))
+    l, ls = search(x[0], target, range(-4, 5), QL, (late[k], gains[side][k]*est[k]))
     raw, rs = search(x[0], target, range(-4, 5), QL)
     return Reference(int(starts[k]), int(rows[k]), values(e), values(l),
                      values(es >= A/2), values(ls >= B/2), values(rs >= B/2), values(raw))
@@ -128,15 +142,21 @@ class Decision:
     support: tuple
 
 
-def witness(ref, channel):
+def witness(ref, channel, adaptive=False):
     x = scale(channel, (480000,))
     rows = np.array([ref.row, 7-ref.row])
     times = ref.onset+START+GRID[rows, 3]
     early = x[times[..., None]+T]
     k = energy(early, QE).sum(axis=1).argmax()
     centre = ref.onset+START+IMAGE[rows[k], 1]
+    prediction = echo(early[k])
+    if adaptive:
+        den = (prediction**2).sum(axis=1)
+        num = (prediction*x[centre[:, None]+T]).sum(axis=1)
+        ratios = np.divide(num, den, out=np.zeros_like(num), where=den>0)
+        prediction *= np.clip(np.median(ratios), 0, 2.5)
     peak, strength = search(x, np.asarray(ref.late), range(6, 80), QL,
-                            (centre, echo(early[k])))
+                            (centre, prediction))
     # A missing early observation cannot supply an echo model.
     ok = (np.array(ref.early_ok, bool) & np.array(ref.late_ok, bool) &
           (energy(early[k], QE) >= A/2) & (strength >= B/2))
