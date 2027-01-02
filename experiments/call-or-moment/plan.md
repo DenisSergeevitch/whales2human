@@ -15,6 +15,8 @@
 
 The marks of codas are found by the finder of T-4386 on purpose, so that "no call" means the same for both sides. It misses calls. So the controls are moments without a *marked* call.
 
+**Dated note, 06:30 UTC, 2 January, blind:** after the first 39 blocks we compared the pool with the calls in the eight numbers from before the moment, and in nothing else of the calls. Whales at the calls are nearer: loud clicks in the last 3 minutes were .9 spreads more. So every case keeps its first block and the 45 blocks drawn first stay. In place of the others come two blocks for each case whose middle recording has a train of 22 dB or more and 450 clicks or more in the table of T-2666. This gives 431 blocks and not 478. Threshold of a ridge 7, chosen on made-up noise and on the moments of T-4386 that are no calls.
+
 ## Cases, pool and controls
 
 1. **Cases:** the 160 encounters, at the published clock of the call.
