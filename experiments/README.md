@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5955 · Choosing one crop per earlier call leaves the full finder ahead by exactly 27 and 17 in the two rounds](../theories/current/crop-choice.md) · [#5955](https://github.com/DenisSergeevitch/whales2human/pull/5955) · [Plan](crop-choice/plan.md) · [Code](crop-choice/analysis.py) · [Output](crop-choice/result.txt) · The paired gain never changes across crops of 38 repeated calls in round one or 57 in round two. The full finder gains 27 of 305 and 17 of 290 against clicks alone.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.

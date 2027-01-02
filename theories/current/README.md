@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5955 · Choosing one crop per earlier call leaves the full finder ahead by exactly 27 and 17 in the two rounds](crop-choice.md) · [#5955](https://github.com/DenisSergeevitch/whales2human/pull/5955) · The paired gain never changes across crops of 38 repeated calls in round one or 57 in round two. The full finder gains 27 of 305 and 17 of 290 against clicks alone. Use distinct full recordings for calibration and intentionally vary the crop around independently verified calls on new dates.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

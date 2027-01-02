@@ -1,0 +1,45 @@
+input pieces, trials, finds 477 7388 4651
+round 1
+hunting pieces, seconds, budget 118 23690.7523 65
+both 2.54145 above 65 ties 1
+first 2.47129 above 65 ties 1
+calls, trials, repeated, variable 305 356 38 0
+min / equal-call / max gain 27 27.00000 27
+first-crop gain, maximum erosion 27 0
+cannot erase
+strongest single change 0
+gulf
+calls, trials, repeated, variable 202 218 12 0
+min / equal-call / max gain 20 20.00000 20
+first-crop gain, maximum erosion 20 0
+cannot erase
+strongest single change 0
+pacific
+calls, trials, repeated, variable 103 138 26 0
+min / equal-call / max gain 7 7.00000 7
+first-crop gain, maximum erosion 7 0
+cannot erase
+strongest single change 0
+62 date omissions, min-gain range (23, '20200323') (31, '20240626')
+round 2
+hunting pieces, seconds, budget 119 23892.0744 66
+both 2.52622 above 66 ties 1
+first 2.92296 above 66 ties 1
+calls, trials, repeated, variable 290 354 57 0
+min / equal-call / max gain 17 17.00000 17
+first-crop gain, maximum erosion 17 0
+cannot erase
+strongest single change 0
+gulf
+calls, trials, repeated, variable 166 211 38 0
+min / equal-call / max gain 15 15.00000 15
+first-crop gain, maximum erosion 15 0
+cannot erase
+strongest single change 0
+pacific
+calls, trials, repeated, variable 124 143 19 0
+min / equal-call / max gain 2 2.00000 2
+first-crop gain, maximum erosion 2 0
+cannot erase
+strongest single change 0
+60 date omissions, min-gain range (13, '20190823') (23, '20240626')
