@@ -1,0 +1,84 @@
+entrance parent 1047 60s pp -0.99491 retained 1017 starts 434 files 405 days 165
+  now/-30/-60 counts: gap-return active gap double injectable lagged
+[[ 16 207  67  16 101  19]
+ [ 15 197  56  21 114  19]
+ [ 20 197  60  14  97  23]]
+entrance groups=53 pp=0.1586 CI95=[-0.9149,1.2320] one-sided-p=0.384039 placebo=-0.2183 omit=[-0.1131,0.3539] verdict=miss
+entrance-diagnostic-gap groups=53 pp=2.7592 CI95=[-2.2734,7.7918] one-sided-p=0.138161 placebo=0.4124 omit=[0.8892,3.2930] verdict=miss
+entrance-diagnostic-double groups=53 pp=-1.9822 CI95=[-4.7823,0.8180] one-sided-p=0.919282 placebo=2.4032 omit=[-2.2340,-1.0588] verdict=miss
+entrance-diagnostic-delayed groups=53 pp=1.2498 CI95=[-1.0766,3.5761] one-sided-p=0.142996 placebo=-0.4144 omit=[0.3123,1.4661] verdict=miss
+  entrance drop=0 rate=0.0 33/4000 (0.83%, Wilson95 0.59 to 1.16) failed=0
+  entrance drop=0 rate=0.1 320/4000 (8.00%, Wilson95 7.20 to 8.88) failed=0
+  entrance drop=0 rate=0.2 1112/4000 (27.80%, Wilson95 26.43 to 29.21) failed=0
+  entrance drop=0 rate=0.4 3094/4000 (77.35%, Wilson95 76.03 to 78.62) failed=0
+  entrance drop=1 rate=0.0 35/4000 (0.88%, Wilson95 0.63 to 1.21) failed=0
+  entrance drop=1 rate=0.1 324/4000 (8.10%, Wilson95 7.29 to 8.99) failed=0
+  entrance drop=1 rate=0.2 1087/4000 (27.18%, Wilson95 25.82 to 28.58) failed=0
+  entrance drop=1 rate=0.4 2953/4000 (73.83%, Wilson95 72.44 to 75.16) failed=0
+interior parent 386 60s pp -0.84197 retained 380 starts 221 files 211 days 128
+  now/-30/-60 counts: gap-return active gap double injectable lagged
+[[ 6 89 17  4 62  7]
+ [ 7 87 10  3 57  9]
+ [ 8 98 17 10 68  6]]
+interior groups=79 pp=-0.8517 CI95=[-2.5075,0.8041] one-sided-p=0.845509 placebo=-0.5682 omit=[-1.1190,-0.4353] verdict=miss
+interior-diagnostic-gap groups=79 pp=1.0448 CI95=[-3.8526,5.9423] one-sided-p=0.336105 placebo=-0.6981 omit=[-0.2239,2.3402] verdict=miss
+interior-diagnostic-double groups=79 pp=0.4360 CI95=[-0.9805,1.8525] one-sided-p=0.270901 placebo=-3.3780 omit=[-0.1994,0.6980] verdict=miss
+interior-diagnostic-delayed groups=79 pp=0.0425 CI95=[-3.2116,3.2966] one-sided-p=0.489651 placebo=-0.3178 omit=[-1.2390,0.4704] verdict=miss
+  interior drop=0 rate=0.0 31/4000 (0.78%, Wilson95 0.55 to 1.10) failed=0
+  interior drop=0 rate=0.1 258/4000 (6.45%, Wilson95 5.73 to 7.25) failed=0
+  interior drop=0 rate=0.2 1097/4000 (27.43%, Wilson95 26.06 to 28.83) failed=0
+  interior drop=0 rate=0.4 3416/4000 (85.40%, Wilson95 84.27 to 86.46) failed=0
+  interior drop=1 rate=0.0 29/4000 (0.73%, Wilson95 0.51 to 1.04) failed=0
+  interior drop=1 rate=0.1 281/4000 (7.03%, Wilson95 6.27 to 7.86) failed=0
+  interior drop=1 rate=0.2 1017/4000 (25.42%, Wilson95 24.10 to 26.80) failed=0
+  interior drop=1 rate=0.4 3344/4000 (83.60%, Wilson95 82.42 to 84.72) failed=0
+interior-disjoint parent 386 60s pp -0.84197 retained 296 starts 163 files 158 days 103
+  now/-30/-60 counts: gap-return active gap double injectable lagged
+[[ 3 69 11  3 53  6]
+ [ 7 68 10  2 44  6]
+ [ 6 80 14  8 57  5]]
+interior-disjoint groups=67 pp=-1.3241 CI95=[-3.2104,0.5622] one-sided-p=0.917118 placebo=-0.5100 omit=[-1.6472,-0.8391] verdict=miss
+nonfinite lines excluded {('0', 'quiet'): 5, ('1', 'quiet'): 2, ('1', '120 s before'): 3}
+Mexico all/training 119 35 eligible lines {'quiet': 1759, '120 s before': 297, 'bout': 301}
+training quiet 1322 thresholds [1.3314204 0.2004104 0.2935018 0.2997632]
+eligible encounters 47 groups 41 without training overlap 33
+bout moments 178 lines 282 tail counts [27 26 32]
+quiet moments 742 lines 1437 tail counts [139 154 146]
+120 s before moments 177 lines 284 tail counts [23 39 39]
+equal-group percentages bout/quiet/lead [[ 9.7837  9.0176 10.8046]
+ [ 9.5084 10.5636  9.4795]
+ [ 7.1828 13.1005 14.6168]]
+mean residual differences [ 0.051455 -0.001544 -0.001525]
+weak groups=41 pp=0.2753 CI95=[-6.0332,6.5838] one-sided-p=0.465076 placebo=-2.3256 omit=[-1.9470,1.1155] verdict=miss
+weak-no-overlap groups=33 pp=-1.9684 CI95=[-7.4933,3.5565] one-sided-p=0.763357 placebo=-3.2129 omit=[-3.2707,-0.9882] verdict=miss
+paired training increments (-1/0/+1) 64 1177 81
+  weak drop=0 rate=0.0 22/4000 (0.55%, Wilson95 0.36 to 0.83) failed=0
+  weak drop=0 rate=0.1 22/4000 (0.55%, Wilson95 0.36 to 0.83) failed=0
+  weak drop=0 rate=0.2 26/4000 (0.65%, Wilson95 0.44 to 0.95) failed=0
+  weak drop=0 rate=0.4 29/4000 (0.73%, Wilson95 0.51 to 1.04) failed=0
+  weak drop=1 rate=0.0 20/4000 (0.50%, Wilson95 0.32 to 0.77) failed=0
+  weak drop=1 rate=0.1 28/4000 (0.70%, Wilson95 0.48 to 1.01) failed=0
+  weak drop=1 rate=0.2 44/4000 (1.10%, Wilson95 0.82 to 1.47) failed=0
+  weak drop=1 rate=0.4 44/4000 (1.10%, Wilson95 0.82 to 1.47) failed=0
+turn groups=41 pp=-1.5460 CI95=[-6.5887,3.4967] one-sided-p=0.730488 placebo=2.5369 omit=[-2.3422,-0.7253] verdict=miss
+turn-no-overlap groups=33 pp=-1.3342 CI95=[-7.4108,4.7425] one-sided-p=0.671134 placebo=2.9708 omit=[-2.3228,-0.3016] verdict=miss
+paired training increments (-1/0/+1) 104 842 376
+  turn drop=0 rate=0.0 44/4000 (1.10%, Wilson95 0.82 to 1.47) failed=0
+  turn drop=0 rate=0.1 140/4000 (3.50%, Wilson95 2.97 to 4.12) failed=0
+  turn drop=0 rate=0.2 372/4000 (9.30%, Wilson95 8.44 to 10.24) failed=0
+  turn drop=0 rate=0.4 1291/4000 (32.27%, Wilson95 30.84 to 33.74) failed=0
+  turn drop=1 rate=0.0 39/4000 (0.97%, Wilson95 0.71 to 1.33) failed=0
+  turn drop=1 rate=0.1 165/4000 (4.12%, Wilson95 3.55 to 4.79) failed=0
+  turn drop=1 rate=0.2 409/4000 (10.22%, Wilson95 9.32 to 11.20) failed=0
+  turn drop=1 rate=0.4 1277/4000 (31.92%, Wilson95 30.50 to 33.39) failed=0
+sink groups=41 pp=1.3251 CI95=[-5.1792,7.8294] one-sided-p=0.341362 placebo=5.1374 omit=[-1.0281,2.0200] verdict=miss
+sink-no-overlap groups=33 pp=1.6681 CI95=[-6.0866,9.4227] one-sided-p=0.332109 placebo=5.3938 omit=[-1.2628,2.5474] verdict=miss
+paired training increments (-1/0/+1) 66 796 460
+  reverse-proxy drop=0 rate=0.0 21/4000 (0.53%, Wilson95 0.34 to 0.80) failed=0
+  reverse-proxy drop=0 rate=0.1 222/4000 (5.55%, Wilson95 4.88 to 6.30) failed=0
+  reverse-proxy drop=0 rate=0.2 701/4000 (17.52%, Wilson95 16.38 to 18.73) failed=0
+  reverse-proxy drop=0 rate=0.4 2182/4000 (54.55%, Wilson95 53.00 to 56.09) failed=0
+  reverse-proxy drop=1 rate=0.0 19/4000 (0.47%, Wilson95 0.30 to 0.74) failed=0
+  reverse-proxy drop=1 rate=0.1 206/4000 (5.15%, Wilson95 4.51 to 5.88) failed=0
+  reverse-proxy drop=1 rate=0.2 662/4000 (16.55%, Wilson95 15.43 to 17.73) failed=0
+  reverse-proxy drop=1 rate=0.4 2069/4000 (51.73%, Wilson95 50.18 to 53.27) failed=0

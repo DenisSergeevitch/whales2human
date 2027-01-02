@@ -1,0 +1,12 @@
+entrance 1017 events 16 15 20
+entrance matched 53 groups, pp 0.158579
+interior 380 events 6 7 8
+interior matched 79 groups, pp -0.851691
+interior-disjoint 296 events 3 7 6
+interior-disjoint matched 67 groups, pp -1.324062
+weak matched 41 groups, pp 0.275327
+weak-no-overlap matched 33 groups, pp -1.968395
+turn matched 41 groups, pp -1.545986
+turn-no-overlap matched 33 groups, pp -1.334156
+sink matched 41 groups, pp 1.325102
+sink-no-overlap matched 33 groups, pp 1.668065
