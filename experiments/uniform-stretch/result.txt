@@ -1,0 +1,16 @@
+dialogue rows 3840 links 462 linked lines 909 excluded links {'outside two single views': 15, 'count or short gap': 3, 'flagged line': 1} kept pairs 443
+pairs before study restrictions [('2014-04-29', 93), ('2015-03-19', 17), ('2015-03-31', 254), ('2015-04-01', 69), ('2016-05-12', 10)]
+count exclusions 12 example lines {(1, 1, 1): (1347, 1498), (0, 0, 0): (1370, 1505), (0, 1, 1): (1414, 1514)}
+n, shift, stretch, unrestricted, rescued, original failures, rescued share
+all 431 318 324 324 6 113 0.053097
+2014-04-29 91 68 70 70 2 23 0.086957
+omit 2014-04-29 340 250 254 254 4 90 0.044444
+2015-03-19 15 10 11 11 1 5 0.2
+omit 2015-03-19 416 308 313 313 5 108 0.046296
+2015-03-31 248 174 176 176 2 74 0.027027
+omit 2015-03-31 183 144 148 148 4 39 0.102564
+2015-04-01 67 57 58 58 1 10 0.1
+omit 2015-04-01 364 261 266 266 5 103 0.048544
+2016-05-12 10 9 9 9 0 1 0.0
+omit 2016-05-12 421 309 315 315 6 112 0.053571
+omit adjacent 116 87 90 90 3 29 0.103448

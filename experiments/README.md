@@ -139,6 +139,8 @@
 
 [T-5531 · Final click brightness](final-brightness/README.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · Adding brightness raised caller switch log loss on both May dates and both channels in March.
 
+[T-5958 · Uniform stretch restores half-millisecond agreement in only 6 of 113 missed pairs](../theories/failed/uniform-stretch.md) · [#5958](https://github.com/DenisSergeevitch/whales2human/pull/5958) · [Plan](uniform-stretch/plan.md) · [Code](uniform-stretch/analysis.py) · [Output](uniform-stretch/result.txt) · A constant shift fits all click positions in 318 of 431 pairs. A uniform stretch raises that to 324, even allowing any positive slope.
+
 [T-5521 · PM01 and PM02 starts](../theories/failed/pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
 [T-5522 · Channel Islands clocks](../theories/failed/channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.

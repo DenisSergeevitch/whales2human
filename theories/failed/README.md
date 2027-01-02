@@ -127,6 +127,8 @@
 
 [T-2648 · Fitting the constant at 0.45](local-constant.md) · [#5336](https://github.com/DenisSergeevitch/whales2human/pull/5336) · @ivanbaluta. The 14.859% constant trained at 0.45 reduced RMSE by 0.0353% relative to the frozen switch at the same shift. Fit both branches on the same training histories and retest against 14.859%.
 
+[T-5958 · Uniform stretch restores half-millisecond agreement in only 6 of 113 missed pairs](uniform-stretch.md) · [#5958](https://github.com/DenisSergeevitch/whales2human/pull/5958) · A constant shift fits all click positions in 318 of 431 pairs. A uniform stretch raises that to 324, even allowing any positive slope. Have two readers mark direct arrivals independently and check whether the remaining failures cluster at particular pulse components.
+
 [T-2648 · Testing the midpoint at a shift of 0.50](half-transfer.md) · [#5460](https://github.com/DenisSergeevitch/whales2human/pull/5460) · @ivanbaluta. The midpoint retained 34.95% of the full gain at 0.50. Both rules beat the constant, but the midpoint missed the 90% target in all 30 exclusions. Test changing only the lower weight at both shifts.
 
 [T-4956 · Matching the first two peaks by order](lake-depth.md) · [#4956](https://github.com/DenisSergeevitch/whales2human/pull/4956). No stop recovered both speaker settings on both windows. Keep the [span bound](../../experiments/lake-depth/bounds.md).
