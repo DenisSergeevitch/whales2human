@@ -50,6 +50,8 @@
 
 [T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
 
+[T-5962 · At a 50% threshold the six Norwegian probability updates add one false alert](../theories/current/entry-thresholds.md) · [#5962](https://github.com/DenisSergeevitch/whales2human/pull/5962) · [Plan](entry-thresholds/plan.md) · [Code](entry-thresholds/analysis.py) · [Output](entry-thresholds/result.txt) · At 0.5 the update costs 0.015625 in equal-block loss. Two threshold intervals improve in all four fixed-fit omissions after checking total loss.
+
 [T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
 
 [T-5761 · One clock per tag](../experiments/hunt-clocks/README.md) · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [Plan](hunt-clocks/plan.md) · Run `python3 -I experiments/hunt-clocks/audit.py` with NumPy. The median on 27 directions ranges from −.1582 to +.1486.

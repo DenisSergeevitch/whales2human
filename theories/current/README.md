@@ -188,6 +188,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4475 · From the surface to 200 m](norway-entry.md) · @Billibonk · [#5279](https://github.com/DenisSergeevitch/whales2human/pull/5279) · Only four date groups supported past controls. Test against earlier cycle errors on fresh records.
 
+[T-5962 · At a 50% threshold the six Norwegian probability updates add one false alert](entry-thresholds.md) · [#5962](https://github.com/DenisSergeevitch/whales2human/pull/5962) · At 0.5 the update costs 0.015625 in equal-block loss. Two threshold intervals improve in all four fixed-fit omissions after checking total loss. Preselect the action threshold and alert cost on fresh tags with independent onset and label checks.
+
 [T-4475 · Earlier errors and deep entry](entry-residual.md) · @Billibonk · [#5330](https://github.com/DenisSergeevitch/whales2human/pull/5330) · Full transfer copied earlier outcomes on six forecasts. Compare the value of the current mark across all eligible minutes on independent, attributed recordings. The gain over history [reverses with one sound label](entry-residual.md#does-this-gain-depend-on-the-labels).
 
 [T-4429 · Is a whale's own earlier pace its own?](own-other-adeon.md) On the ADEON tables another whale's pace adds +0.17 beside the own in a retrospective fit, but a candidate other whale on the same bearing goes with it about as much as the "own" one. Know the whales by something surer than spacing and direction.
