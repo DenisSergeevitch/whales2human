@@ -5809,6 +5809,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-21 in [#1013](https://github.com/DenisSergeevitch/whales2human/pull/1013). No discovery changed. The [coverage audit](experiments/age-spectrum.md) found most preceding callers could not be checked. Even perfect attribution would leave at most four disjoint pairs and one date per class.*
 
+*Reviewed 2027-01-02 in [#5738](https://github.com/DenisSergeevitch/whales2human/pull/5738) by @Tenischev. Codas added to a catalogue, no discovery about whales changed, the progress bar unchanged. [331 codas from eight other places](discoveries/coda-new-places.md): 968 public recordings, every new row looked at without knowing its source, 116 left open. 565 of 2,242 unsure Gulf codas of T-5722 have a rhythm that clear ones have on three other dates or more, 170 to 370 would anyway. The slow end at Blake Escarpment is credited to T-1524 and T-3213. Exploratory, one judge, species and caller not shown. The stage table of the README links it beside the catalogue.*
+
 *Reviewed 2026-12-22 in [#1600](https://github.com/DenisSergeevitch/whales2human/pull/1600). No discovery changed. [T-1600](theories/current/id-twoarrays.md) Both arrays are at BLE. Clock screening reused all six dates and species labels are inferred.*
 
 *Reviewed 2026-12-22 in [#1017](https://github.com/DenisSergeevitch/whales2human/pull/1017). No discovery changed. [T-1017](theories/current/spectral-imitation.md) is inconclusive under the two-date rule. One exchange cannot resolve imitation across dates or change the paired-start finding.*
@@ -9222,6 +9224,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2026-12-30 · @ivanbaluta · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · No discovery changed. [T-2648 · Repeating the 90% test](theories/current/borrow-repeat.md) supported the 90% target at 0.7 for a stable synthetic mean. No field data, downstream sensor prediction or listener test.
 
 2027-01-01 · @ivanbaluta · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · No discovery changed. [T-5527 · Mistimed links with a stationary fit](theories/current/shifted-point.md) shows that 42 deliberately mistimed windows passed the joint test. This limits a proposed timing check on one reused recording. No assignment of a caller or listener.
+
+2027-01-02 · @ivanbaluta · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · No discovery changed. [T-5744 · Shape and pulse order on seven trains](theories/current/wave-match.md) found six original-train preferences but only two gains from pulse order at 24 ms. Sensitivity to duration on a reused recording leaves source identities open.
 
 2026-12-31 · @ivanbaluta · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · No discovery changed. [T-2648 · Changing the direction of a noise shift](theories/failed/shift-direction.md) rejects transfer of a window rule on simulated noise. No field or listener test.
 

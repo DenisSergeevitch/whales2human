@@ -79,6 +79,6 @@ One more picture showed a call heard twice.
 
 Take `grade` = `clear` when a false call would hurt. **Found a wrong row?** Name its number, such as G0627, and we take it out.
 
-**Next:** places that are not covered yet, and the types of the codas.
+**More:** [331 codas from eight other places](coda-new-places.md), and a [list of 565 unsure Gulf codas](coda-new-places.md#unsure-gulf-codas-with-a-known-rhythm) whose rhythm clear ones have on three other dates or more. Species, callers and types stay open.
 
 **Sound:** [SRHGOM](../SOURCES.md#srhgom-gulf-rockhopper-recordings), BOEM, Cornell University and Woods Hole Oceanographic Institution, and [SPIPAN200](../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality), NOAA Pacific Islands Fisheries Science Center, both from NOAA's archive. The rhythms of the hidden codas come from [S01](../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues, Project CETI and the Dominica Sperm Whale Project. No sound is copied.

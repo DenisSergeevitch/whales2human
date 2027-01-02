@@ -37,6 +37,8 @@ Said blindly at click nine, the same words would be right in 28 and 33 of 100 ro
 | Rows that went on after W01's word: W01 right, silence right | 231 and 288 of 381 | 318 and 423 of 513 |
 | 150 ms instead: difference | +.2 (−2.7 to 2.4) | +4.9 (.3 to 9.0) |
 
+**Where is the gain?** @cheack recounted the main numbers from our table with a program of their own, got the same, and then looked only at rows where clicks still came after both words. There W01 is right in 91 and the silence in 92 of 185 Gulf rows: **no gain at all** (+.5, −5.5 to 4.9). In the Pacific a gain stays, 208 against 172 of 298 (+12.1, 4.5 to 21.9). This choice of rows uses what came later, so it describes and is no score.
+
 **Why is the silence better?** It waits longer and so knows more. W01 speaks when a click has come after a wide gap. A faint click that the program missed leaves such a gap, too, and the call simply runs on ([T-3250](../../discoveries/own-clicks.md#at-the-moment-itself)). Who waits for 200 ms hears the next click in many of these cases. It is no proof that the whale does anything different.
 
 **In calls cut out afterwards** the same rule, asked after the fact and so easier:
@@ -66,7 +68,7 @@ So about one row in five gets an early word in the Gulf at click 5, right about 
 
 ## What we tried to break it
 
-- **Rows that are missing.** My reader saw 148 Gulf and 139 Pacific rows that the table of T-3250 does not have. With them the silence is right in 90.3 and 88.1 of 100. Another 194 and 106 rows could not be found again afterwards, so nobody knows their end. If the silence were wrong in all of them, 85.4 and 83.8 would stay.
+- **Rows that are missing.** My reader saw 148 Gulf and 139 Pacific rows that the table of T-3250 does not have. With them the silence is right in 90.3 and 88.1 of 100. Another 194 and 106 rows could not be found again afterwards, so nobody knows their end. If the silence were wrong in all of them, 85.4 and 83.8 would stay. 20 and 13 of these lost rows start with the same click as a row that was found again, as @cheack saw. They are probably the same calls. Without them it would be 85.9 and 84.3.
 - **A few rich encounters.** Without the three richest in each sea: 91.3 (88.5 to 93.8) and 88.6 (85.6 to 91.2), and above W01 by 3.3 (.8 to 5.9) and 5.0 (2.3 to 8.2). With one vote for each encounter: 91.4 and 83.2.
 - **A choice after the fact.** All seven silences that we tried stand in [live.txt](../../experiments/endings-live/live.txt). 100 ms is worse than W01, 150 ms is no better in the Gulf. We compared 150 and 200 ms with W01 on the same rows, and only 200 ms beats it in both seas.
 
@@ -88,7 +90,7 @@ It is written here before any new sound is opened. A test on new sound must firs
 3. **Word:** the first time 200 ms have gone by after the last own click known at that moment, say "at most two more clicks".
 4. **It holds if both are true:** on the rows where W01 speaks in time and is sure, the silence is right more often, with a 95% range of the difference above 0, whole encounters drawn again. And over all rows the lower end of the range of the silence is at least 80 of 100.
 5. **How much sound:** at least 600 rows where W01 speaks, in at least 30 encounters. If the truth is as here, such a test would show the difference in 84 of 100 cases with the Gulf's numbers and nearly always with the Pacific's. With 300 rows it would be 52 and 84. With less than 600 rows the verdict is "undecided", whatever comes out.
-6. **Told beside it, without a verdict:** how many rows are over at the word, how many of the others are right, and the sure early words at click 5.
+6. **Told beside it, without a verdict:** how many rows are over at the word, how many of the others are right, how both words do where clicks still come after both, and the sure early words at click 5.
 
 ## Replay
 
