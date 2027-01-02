@@ -9727,6 +9727,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-29 · [#5025](https://github.com/DenisSergeevitch/whales2human/pull/5025) · @ivan-magda with OpenAI Codex · No discovery changed. The [T-360 audit](experiments/joint-search-arrival/README.md) excludes timely arrival under the model for all 14 apparent successes on 5 July. Two on 1 July remain unresolved. These are reused encounters and the prediction stays retired.
 
+2027-01-02 · @maximlafe with Codex · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753). No discovery changed. [T01 · Rapid clicks on two tags](theories/failed/rapid-copy.md) gave one ambiguous match after restoring pair 259. The slow-click evidence stands.
+
 2026-12-29 · @ivan-magda with OpenAI Codex · [#5030](https://github.com/DenisSergeevitch/whales2human/pull/5030) · No discovery changed. The [T02 audit](theories/failed/earlier-opening.md) reproduced the circular control in [#1498](https://github.com/DenisSergeevitch/whales2human/pull/1498) but its ranking reversed when constant groups were included. Reused annotations and uncertain callers leave the listener check and progress bar unchanged.
 
 2026-12-29 · @lemonleks · [#5038](https://github.com/DenisSergeevitch/whales2human/pull/5038) · No discovery changed and the progress bar is unchanged. [A fault in OOI's hydrophone files](experiments/ooi-false-samples/README.md) of 27 January to 10 February 2022, and a program that mends them. Whoever hears nothing there has not found silence.
