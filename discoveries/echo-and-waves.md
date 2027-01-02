@@ -55,6 +55,8 @@ If something else than the sea surface made these echoes, the tail would not kno
 
 **The echo feels the sea, not the wind.** We had expected a weaker tie with the height of the waves, and it is the stronger one. On days of the same wind, higher waves still go with a longer tail (+0.59). On days with waves of the same height, the wind adds little (+0.25). Waves need hours to grow, and so the wind that fits best is the one of six hours before (+0.71). All this was seen after the test ([output](../experiments/echo-and-waves/afterwards.txt)).
 
+**[When wind and wave height disagree](../theories/failed/wind-or-waves.md)** on two days of the same recorder, the longer echo picks the higher waves in 42 of 85 Pacific comparisons and 40 of 146 Atlantic comparisons. The longer direct click does better in both. In the Gulf the small difference reverses with the [corrected weather](https://github.com/DenisSergeevitch/whales2human/pull/5709), from 35 against 36 of 59 to 37 against 35 of 60. The advantage disappears when one recorder is removed.
+
 **The length itself fits too, nearly.** The equation of the plan is good for an echo that comes back steeply. For a whale kilometres away we have to sum over the whole surface around the mirror point ([program](../experiments/echo-and-waves/length.py)). With the measured slopes of the sea and nothing fitted, an echo 200 ms after its click should have a tail of 4.4 ms if the whale is 300 m deep, up to 7.0 ms if it is 900 m deep. We measure 4.7 ms in the middle. This too came after the test ([output](../experiments/echo-and-waves/length.txt)).
 
 ## What else could explain it

@@ -1,0 +1,135 @@
+study,kind,where,name,published,op,limit,type,draws,width,turns
+bout-rhythm-warmup-fatigue,word,verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+bout-rhythm-warmup-fatigue,word,corrected_t3340.verdict,verdict without listed copies,HETEROGENEOUS_OR_NULL,,,,,,
+bout-rhythm-warmup-fatigue,number,S19A_primary.perm_p_pooled,p of the Dominica slope,0.0145,<,0.05,p,4000,,no
+clan-acoustic-packing,word,decision.verdict,verdict,EXPANSION,,,,,,
+clan-acoustic-packing,number,primary_n500_min5.correlations.mean_Spread.p_two_sided,exact p of the spread correlation (on random subsamples),0.04802,<=,0.05,other,200,,yes
+clan-acoustic-packing,number,primary_n500_min5.correlations.mean_Spread.rho,spread correlation,0.7857,>=,0.75,other,200,,yes
+clan-repertoire-evenness,word,verdict,verdict,MIXED_OR_DATE_DEPENDENT,,,,,,
+clan-repertoire-evenness,word,corrected_t3340.verdict,verdict without listed copies,MIXED_OR_DATE_DEPENDENT,,,,,,
+clan-repertoire-evenness,number,primary_500.heterogeneity_s02.J.ratio_vs_boot,evenness ratio within the Pacific,1.916,>=,2,other,1000,,no
+clan-repertoire-evenness,number,sensitivities.date_balanced.full_dates_per_cohort.heterogeneity_all.J.ratio_vs_raref,"evenness ratio, one call per date",1.766,>=,2,other,200,,no
+coda-click-count-transitions,word,verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+coda-click-count-transitions,number,primary.S19A.delta_step_ci95.1,upper end of the Dominica step interval,0.01169,<,0,ci,2000,1.006,yes
+coda-duration-allometry,word,verdict.verdict,verdict,SUBLINEAR_COMPRESSION,,,,,,
+coda-duration-allometry,word,corrected_t3340.verdict.verdict,verdict without listed copies,SUBLINEAR_COMPRESSION,,,,,,
+coda-duration-allometry,number,meta_12.ci95_delta.1,upper end of the pooled slope interval,-0.2626,<,0,ci,2000,0.463,yes
+coda-profile-transfer-cross-ocean,word,subsets.S782M_CLEAN_CONF80.verdict,Mediterranean verdict,SUPPORTED,,,,,,
+coda-profile-transfer-cross-ocean,word,subsets.S01_ALL.verdict,Dominica verdict,SUPPORTED,,,,,,
+coda-profile-transfer-cross-ocean,word,overall_verdict,verdict,SUPPORTED,,,,,,
+coda-profile-transfer-cross-ocean,number,subsets.S782M_CLEAN_CONF80.permutation_null.p_null,"shuffle p, Mediterranean",0.005,<=,0.05,p,199,,yes
+coda-profile-transfer-cross-ocean,number,subsets.S01_ALL.permutation_null.p_null,"shuffle p, Dominica",0.005,<=,0.05,p,199,,yes
+coda-transition-irreversibility,word,verdict.verdict,verdict,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,,,
+coda-transition-irreversibility,number,cohorts.S19A_FOCAL_DEDUP.excess_mi_run_boot_ci95.0,lower end of the Dominica excess information,0.06886,>,0,ci,1000,0.4835,yes
+coda-transition-irreversibility,number,cohorts.S19A_FOCAL_DEDUP.mi_null_run.p_mi,p of the Dominica information,0.000999,<,0.05,p,1000,,yes
+coda-transition-irreversibility,number,cohorts.S19A_FOCAL_DEDUP.rev_null.p_rev_chi2,p of the Dominica direction (chi2),0.05395,<,0.05,p,1000,,no
+coda-type-novelty-timing,word,decision.verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+coda-type-novelty-timing,number,results.S782M_CODAMAX80.A1_switch_in_within.rhythm_dev.cmh.ci95.0,"lower end, Mediterranean rhythm on sure labels",0.0001849,>,0,ci,2000,0.00776,no
+file-tempo-contamination-audit,word,verdict,verdict,PARTIAL_DIALECT_OR_WEIGHT,,,,,,
+file-tempo-contamination-audit,number,subsets.CLEAN_AND_CONF80.perm_pooled_p,pooled shuffle p,0.01598,<,0.05,p,1000,,yes
+first-gap-duration-predictability,word,verdict,verdict,STRONG_CROSS_OCEAN,,,,,,
+first-gap-duration-predictability,word,corrected_t3340.verdict,verdict without listed copies,STRONG_CROSS_OCEAN,,,,,,
+first-gap-duration-predictability,number,meta_12.by_type_re.r_ci95.0,lower end of the within-type correlation,0.4436,>,0,ci,2000,0.26,yes
+frequency-precision-law,word,verdicts.tempo_mad,tempo verdict,NULL_OR_MIXED,,,,,,
+frequency-precision-law,word,verdicts.rhythm_l2,rhythm verdict,NULL_OR_MIXED,,,,,,
+frequency-precision-law,word,verdicts.overall,verdict,NULL_OR_MIXED,,,,,,
+frequency-precision-law,number,cross_cohort.ln_count_vs_tempo_mad.n_negative,groups with a negative tempo relation,9,>=,10,count,11,,no
+gap-entropy-scaling,word,verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+gap-entropy-scaling,number,cross_cohort_12.primary_Delta_E.n_negative_slope,groups with a negative slope,8,>=,9,count,12,,yes
+gap-entropy-scaling,number,cross_cohort_12.primary_Delta_E.n_sig_negative,groups called NEGATIVE,6,>=,6,count,12,,no
+ipi-anatomical-invariance,word,decision.verdict,verdict as planned,INVARIANT_WITHIN_WHALE,,,,,,
+ipi-anatomical-invariance,number,primary_focal1_mean_ipi.test2_lndur_given_nclicks.boot_ci95.1,upper end of the tempo slope interval,0.0075,<,0,ci,1999,0.116,yes
+ipi-anatomical-invariance,number,primary_focal1_mean_ipi.test2_lndur_given_nclicks.p_perm_two_sided,p of the tempo slope,0.0145,<,0.01,p,1999,,no
+ipi-anatomical-invariance:repaired,word,all_repairs.verdict,"verdict, all repairs",MIXED_OR_OVERLAP_ARTIFACT,,,,,,
+ipi-anatomical-invariance:repaired,word,tag_off_one_wearer.verdict,"verdict, two repairs",MIXED_OR_OVERLAP_ARTIFACT,,,,,,
+ipi-anatomical-invariance:repaired,number,all_repairs.mean_ipi.test1_nclicks.p_perm_two_sided,"click count p, all repairs",0.048,<,0.05,p,1999,,yes
+ipi-anatomical-invariance:repaired,number,all_repairs.mean_ipi.test1_nclicks.boot_ci95.0,"lower end of the click count slope, all repairs",0.0009253,>,0,ci,1999,0.0204,yes
+ipi-anatomical-invariance:repaired,number,tag_off_one_wearer.mean_ipi.test1_nclicks.p_perm_two_sided,"click count p, two repairs",0.038,<,0.05,p,1999,,yes
+min-ici-refractory-floor,word,verdict,verdict,COMPRESSES_BEYOND_IID,,,,,,
+min-ici-refractory-floor,number,meta_primary_delta.p_re,p of the pooled slope,0.004072,<,0.01,other,2000,,yes
+near-collision-cross-ocean,word,verdict_summary.verdict,verdict,REPLICATED_WITH_RESIDUAL,,,,,,
+near-collision-cross-ocean,number,specs.S782M_BASE.p_one_sided,"p, Mediterranean base",0.001,<=,0.01,p,999,,yes
+near-collision-cross-ocean,number,specs.S01_BASE.p_one_sided,"p, Dominica base",0.001,<=,0.01,p,999,,yes
+near-collision-cross-ocean,number,specs.S01_PLUS_UNIT_IDN.p_one_sided,"p, Dominica within named whales",0.001,<=,0.01,p,999,,no
+one-whale-gaps,word,re:VERDICT by the plan: (\w+),verdict,UNDECIDED,,,,,,
+one-whale-gaps,number,"re:pooled minus one whale [-+\d.]+ \[[-+\d.]+, ([-+\d.]+)\]",upper end of the matched difference,+0.0198,<,0,ci,10000,0.5173,no
+opening-gap-all-starts,word,verdict.word,verdict,holds,,,,,,
+opening-gap-all-starts,number,pooled.squared.skill_95.0,lower end of the pooled skill,0.1599,>,0,ci,2000,0.067,yes
+opening-tempo-cross-ocean,word,verdict,verdict,REPLICATED_BOTH,,,,,,
+opening-tempo-cross-ocean,number,subsets.S782M_BY_TYPE.p_null,"shuffle p, Mediterranean",0.005,<=,0.05,p,199,,yes
+opening-tempo-cross-ocean,number,subsets.S03_BY_NC.p_null,"shuffle p, Galapagos",0.005,<=,0.05,p,199,,yes
+opening-tempo-within-whale,word,verdict.verdict,verdict,REPLICATED_BOTH,,,,,,
+opening-tempo-within-whale,number,subsets.S19A_FOCAL_BY_IDN_TYPE.shuffle_null.p_null,"shuffle p, S19A",0.005,<=,0.025,p,199,,yes
+opening-tempo-within-whale,number,subsets.S01_NAMED_BY_IDN_TYPE.shuffle_null.p_null,"shuffle p, S01",0.005,<=,0.025,p,199,,yes
+pacific-character-displacement,word,verdict.verdict,verdict,NULL_OR_MIXED,,,,,,
+pacific-character-displacement,number,primary.permutation.rhythm.p_two_sided,p of rhythm,0.108,<,0.01,p,999,,yes
+raw-final-gap-within-type,word,re:VERDICT: (\w+ \w+),verdict,RETIRE M1,,,,,,
+raw-final-gap-within-type,number,re:upper_tail=([\d.]+),shuffle p of the fitted slope,0.0020,<,0.05,p,499,,no
+rhythm-ratio-quantization,word,summary.overall_verdict,verdict,ISOCHRONY_ONLY,,,,,,
+rhythm-ratio-quantization,number,datasets.S782M.h2_noniso_4.cross_coda_null.p_value,"p of the four ratios, Mediterranean",0.06,<=,0.05,p,199,,yes
+rhythm-ratio-quantization,number,datasets.S02.h1_all_5.cross_coda_null.p_value,"p of the five ratios, Pacific",0.005,<=,0.05,p,199,,yes
+rhythm-ratio-quantization,number,datasets.S782M.h1_all_5.cross_coda_null.p_value,"p of the five ratios, Mediterranean",0.005,<=,0.05,p,199,,yes
+s03-vowel-switch-gaps,word,verdict.gap_duration,gap verdict,NULL,,,,,,
+s03-vowel-switch-gaps,word,verdict.edge_localization,edge verdict,NULL,,,,,,
+s03-vowel-switch-gaps,number,metrics.equal_date_lnici_full.p_perm,p of the gap length,0.02,<,0.01,p,999,,yes
+s03-vowel-switch-gaps,number,metrics.equal_date_lnici_nolast.p_perm,p without the last gap,0.059,<,0.05,p,999,,no
+s03-vowel-switch-gaps,number,date_bootstrap.lnici_nolast.adj_boot_ci95.1,upper end without the last gap,0.006625,<,0,ci,999,0.302,no
+tempo-decades-confounds,word,"re:S02: \(clan, loc, type\).*?mean=([+-])",sign of the Pacific slope,+,,,,,,
+tempo-decades-confounds,word,"re:S01: \(Unit, CodaType\).*?mean=([+-])",sign of the Dominica slope,+,,,,,,
+tempo-decades-confounds,number,"re:S01: \(Unit, CodaType\).*?\(p=([\d.]+)\)",p of the Dominica slope,0.005,<,0.05,p,999,,no
+terminal-gap-ratio-scaling,word,verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+terminal-gap-ratio-scaling,word,corrected_t3340.verdict,verdict without listed copies,HETEROGENEOUS_OR_NULL,,,,,,
+terminal-gap-ratio-scaling,number,sensitivities.s02_fine_grid.rollup_12.loco.S02_SI.re_ci_low,"lower end, fine grid without one group",0.0005821,>,0,ci,1000,0.505,no
+watkins-opening-gap-test,word,T-5076.verdict,first claim,PASS,,,,,,
+watkins-opening-gap-test,word,T-5002.verdict,second claim,FAIL,,,,,,
+weber-4click-audit,word,verdict,verdict,REPLICATES_FIXED_MS_4CLICK,,,,,,
+weber-4click-audit,number,subsets.S02_NC4_NON_REG.ci95.0,"lower end, other Pacific clans",0.1274,>,0,ci,1000,0.2229,yes
+weber-all-clans,number,"re:NON_REG_6_CLANS\s+\|.*?delta=[-+\d.]+ \[([-+\d.]+),","lower end, six clans",-0.09302,>,0,ci,999,0.1992,no
+weber-galapagos,word,verdict,verdict,MIXED_OR_TIE,,,,,,
+weber-galapagos,number,subsets.ALL_4_10_CLUSTER.boot_ci95.1,upper end of the score difference,0.09537,<,0,ci,1000,0.628,yes
+weber-mediterranean,word,verdict,verdict,FIXED_MS,,,,,,
+weber-mediterranean,number,subsets.ALL_4_10_CLEAN.ci95.0,lower end of the score difference,0.1265,>,0,ci,1000,0.2516,yes
+within-coda-ipi-drift,word,verdicts.test1_focal1_drift,test 1,MIXED,,,,,,
+within-coda-ipi-drift,word,verdicts.test2a_speed_stability_mad,test 2a,NULL,,,,,,
+within-coda-ipi-drift,word,verdicts.test2b_focal_precision_mad,test 2b,SUPPORTED,,,,,,
+within-coda-ipi-drift,word,verdicts.test2c_overlap_precision_mad,test 2c,NULL,,,,,,
+within-coda-ipi-drift,number,test2b_focal_precision.mad_all.p_perm_weighted,p of test 2b,0.001,<,0.01,p,999,,yes
+within-coda-ipi-drift,number,test2c_overlap_precision.primary_overlap_vs_non_overlap_mad.boot_ci95_equal_date.0,lower end of test 2c,-0.004388,>,0,ci,999,0.0091,yes
+within-coda-ipi-drift,number,test1_drift.focal_1_primary.p_perm_date,date p of test 1,0.026,<,0.01,p,999,,no
+within-type-tempo-bimodality,word,verdict,verdict,UNIMODAL_RUBATO,,,,,,
+within-type-tempo-bimodality,number,overall.n_bimodal_single_date,single-date groups called two-peaked (of 179),17,<,17.9,count,179,,yes
+bout-menzerath-compression,word,verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+bout-menzerath-compression,number,S19A_primary_duration.perm_p_pooled,p of the Dominica slope,0.02624,<,0.05,p,4000,,no
+opening-tempo-closing,word,re:VERDICT: (\w+),verdict,RETIRE,,,,,,
+opening-tempo-closing,number,re:SH +\d+ +\d+ +\d+ +\S+ +\S+ +\S+ +\S+ +\S+ +\S+ +([-+\d.]+),"shuffle limit of the gain, clan SH",+0.01837,<,0.03368,other,499,,no
+paired-starts-copies,word,re:gives the published output: (\w+),reproduces,yes,,,,,,
+partner-bout-termination,word,verdict,verdict,NULL_OR_NO_ANSWER_ARTIFACT,,,,,,
+partner-bout-termination,number,null_calibration.turned.false_alarms.type_match,"false alarms of type, turned worlds",1,<=,2,count,20,,no
+partner-bout-termination,number,null_calibration.turned.false_alarms.ln_dur_partner,"false alarms of duration, turned worlds",0,<=,2,count,20,,no
+partner-bout-termination,number,null_calibration.family.false_alarms.type_match,"false alarms of type, family worlds",0,<=,2,count,20,,no
+partner-click-count-convergence,word,verdict,verdict,NULL_OR_NO_ANSWER_ARTIFACT,,,,,,
+partner-click-count-convergence,number,calibration.families.turned.fa_primary_gate,"false alarms, turned worlds",2,<=,2,count,20,,no
+partner-click-count-convergence,number,calibration.families.family.fa_primary_gate,"false alarms, family worlds",0,<=,2,count,20,,no
+post-overlap-perturbation,word,decision.verdict,verdict,NULL_OR_NO_ANSWER_ARTIFACT,,,,,,
+post-overlap-perturbation,number,decision.per_estimand.P1_Delta_tempo.turned_abs_ge_real,turned worlds at or above the real P1,1,<=,1,count,20,,no
+post-overlap-perturbation,number,decision.per_estimand.P1_Delta_tempo.family_abs_ge_real,family worlds at or above the real P1,1,<=,1,count,20,,no
+post-overlap-perturbation,number,null_calibration.turned.summary.P2_Delta_abs_tempo.false_alarms,"false alarms of P2, turned worlds",1,<=,2,count,20,,no
+pre-post-pause-asymmetry,word,verdict.verdict,verdict,SYMMETRIC_OR_NULL,,,,,,
+pre-post-pause-asymmetry,number,analyses.S19A_PRIMARY.bootstrap_95ci.delta_asym.1,upper end of the difference,0.01965,<,0,ci,2000,0.187,no
+tempo-memory-decay,word,verdict,verdict,HETEROGENEOUS_OR_NULL,,,,,,
+tempo-memory-decay,number,specs.S782M_primary.ci95.lag_1.0,"lower end of lag 1, Mediterranean",-0.1908,>,0,ci,2000,0.497,no
+match-response-latency,word,verdict,verdict,NULL_OR_NO_ANSWER_ARTIFACT,,,,,,
+match-response-latency,number,null_calibration.family.false_alarms,"false alarms, family worlds",2,<=,2,count,20,,no
+match-response-latency,number,null_calibration.family.real_more_negative_than,family worlds below the real value,18,>=,19,count,20,,no
+match-response-latency,number,null_calibration.turned.real_more_negative_than,turned worlds below the real value,20,>=,18,count,20,,no
+tempo-agreement-windows,word,verdict,verdict,BROAD_15S_LOCAL,,,,,,
+tempo-agreement-windows,number,S19A.contrasts.W_5_15.ci95.0,"lower end, 5 to 15 s, S19A",0.0027,>,0,ci,1000,0.064,yes
+tempo-agreement-windows,number,S19A.contrasts.W_0_5.ci95.0,"lower end, 0 to 5 s, S19A",0.01314,>,0,ci,1000,0.069,yes
+tempo-agreement-windows,number,S01.contrasts.W_5_15.ci95.0,"lower end, 5 to 15 s, S01",0.01523,>,0,ci,1000,0.057,yes
+tempo-agreement-scale,number,"re:S01:kind_centered.*\n +step_moment=[-+\d.]+ \[([-+\d.]+),","lower end of the step within 5 s, S01",+0.01579,>,0,ci,999,0.067,yes
+tempo-agreement-scale,number,re:S01:kind_centered.*\n +step_moment=.*?p_perm=([\d.]+),"p of the step within 5 s, S01",0.001,<,0.05,p,999,,yes
+tempo-class,word,re:listed_type: ([A-Z0-9_]+),"verdict, listed types",BROAD_15S_LOCAL,,,,,,
+tempo-class,word,re:listed_5R_as_one: ([A-Z0-9_]+),"verdict, listed types with 5R as one",INCONCLUSIVE,,,,,,
+tempo-class,number,"re:listed_type: [A-Z]\w+\n(?:  .*\n)*?  S19A +W_0_5 +\+?[-+\d.]+ \[([-+\d.]+),","lower end, listed types, 0 to 5 s, S19A",+0.00754,>,0,ci,1000,0.0341,yes
+tempo-class,number,"re:listed_type: [A-Z]\w+\n(?:  .*\n)*?  S19A +W_5_15 +\+?[-+\d.]+ \[([-+\d.]+),","lower end, listed types, 5 to 15 s, S19A",+0.00837,>,0,ci,1000,0.03,yes
+tempo-class,number,"re:listed_type: [A-Z]\w+\n(?:  .*\n)*?  S01 +W_5_15 +\+?[-+\d.]+ \[([-+\d.]+),","lower end, listed types, 5 to 15 s, S01",+0.00911,>,0,ci,1000,0.0322,yes

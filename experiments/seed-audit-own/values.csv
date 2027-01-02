@@ -1,0 +1,1458 @@
+study,seeds,name,value,op,limit,rule,turns
+bout-rhythm-warmup-fatigue,0,word,HETEROGENEOUS_OR_NULL | HETEROGENEOUS_OR_NULL,,,,
+bout-rhythm-warmup-fatigue,0,p of the Dominica slope,0.014496,<,0.05,met,no
+bout-rhythm-warmup-fatigue,1,word,HETEROGENEOUS_OR_NULL | HETEROGENEOUS_OR_NULL,,,,
+bout-rhythm-warmup-fatigue,1,p of the Dominica slope,0.011247,<,0.05,met,no
+bout-rhythm-warmup-fatigue,2,word,HETEROGENEOUS_OR_NULL | HETEROGENEOUS_OR_NULL,,,,
+bout-rhythm-warmup-fatigue,2,p of the Dominica slope,0.011997,<,0.05,met,no
+clan-acoustic-packing,0,word,EXPANSION,,,,
+clan-acoustic-packing,0,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,0,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,1,word,EXPANSION,,,,
+clan-acoustic-packing,1,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,1,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,2,word,EXPANSION,,,,
+clan-acoustic-packing,2,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,2,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,3,word,EXPANSION,,,,
+clan-acoustic-packing,3,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,3,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,4,word,EXPANSION,,,,
+clan-acoustic-packing,4,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,4,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,5,word,NULL_OR_UNDERPOWERED,,,,
+clan-acoustic-packing,5,exact p of the spread correlation (on random subsamples),0.0880952381,<=,0.05,not met,yes
+clan-acoustic-packing,5,spread correlation,0.7142857143,>=,0.75,not met,yes
+clan-acoustic-packing,6,word,EXPANSION,,,,
+clan-acoustic-packing,6,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,6,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,7,word,EXPANSION,,,,
+clan-acoustic-packing,7,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,7,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,8,word,NULL_OR_UNDERPOWERED,,,,
+clan-acoustic-packing,8,exact p of the spread correlation (on random subsamples),0.0880952381,<=,0.05,not met,yes
+clan-acoustic-packing,8,spread correlation,0.7142857143,>=,0.75,not met,yes
+clan-acoustic-packing,9,word,EXPANSION,,,,
+clan-acoustic-packing,9,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,9,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,10,word,EXPANSION,,,,
+clan-acoustic-packing,10,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,10,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,11,word,EXPANSION,,,,
+clan-acoustic-packing,11,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,11,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,12,word,EXPANSION,,,,
+clan-acoustic-packing,12,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,12,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,13,word,EXPANSION,,,,
+clan-acoustic-packing,13,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,13,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,14,word,EXPANSION,,,,
+clan-acoustic-packing,14,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,14,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,15,word,EXPANSION,,,,
+clan-acoustic-packing,15,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,15,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,16,word,EXPANSION,,,,
+clan-acoustic-packing,16,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,16,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,17,word,EXPANSION,,,,
+clan-acoustic-packing,17,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,17,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,18,word,NULL_OR_UNDERPOWERED,,,,
+clan-acoustic-packing,18,exact p of the spread correlation (on random subsamples),0.0880952381,<=,0.05,not met,yes
+clan-acoustic-packing,18,spread correlation,0.7142857143,>=,0.75,not met,yes
+clan-acoustic-packing,19,word,EXPANSION,,,,
+clan-acoustic-packing,19,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,19,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,20,word,EXPANSION,,,,
+clan-acoustic-packing,20,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,20,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,21,word,EXPANSION,,,,
+clan-acoustic-packing,21,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,21,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,22,word,EXPANSION,,,,
+clan-acoustic-packing,22,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,22,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,23,word,EXPANSION,,,,
+clan-acoustic-packing,23,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,23,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,24,word,NULL_OR_UNDERPOWERED,,,,
+clan-acoustic-packing,24,exact p of the spread correlation (on random subsamples),0.0880952381,<=,0.05,not met,yes
+clan-acoustic-packing,24,spread correlation,0.7142857143,>=,0.75,not met,yes
+clan-acoustic-packing,25,word,EXPANSION,,,,
+clan-acoustic-packing,25,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,25,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,26,word,EXPANSION,,,,
+clan-acoustic-packing,26,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,26,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-acoustic-packing,more,word,EXPANSION,,,,
+clan-acoustic-packing,more,exact p of the spread correlation (on random subsamples),0.04801587302,<=,0.05,met,yes
+clan-acoustic-packing,more,spread correlation,0.7857142857,>=,0.75,met,yes
+clan-repertoire-evenness,0,word,MIXED_OR_DATE_DEPENDENT | MIXED_OR_DATE_DEPENDENT,,,,
+clan-repertoire-evenness,0,evenness ratio within the Pacific,1.916377969,>=,2,not met,no
+clan-repertoire-evenness,0,"evenness ratio, one call per date",1.765517205,>=,2,not met,no
+clan-repertoire-evenness,1,word,MIXED_OR_DATE_DEPENDENT | MIXED_OR_DATE_DEPENDENT,,,,
+clan-repertoire-evenness,1,evenness ratio within the Pacific,1.884520805,>=,2,not met,no
+clan-repertoire-evenness,1,"evenness ratio, one call per date",1.826584066,>=,2,not met,no
+clan-repertoire-evenness,2,word,MIXED_OR_DATE_DEPENDENT | MIXED_OR_DATE_DEPENDENT,,,,
+clan-repertoire-evenness,2,evenness ratio within the Pacific,1.881082569,>=,2,not met,no
+clan-repertoire-evenness,2,"evenness ratio, one call per date",1.901416441,>=,2,not met,no
+coda-click-count-transitions,0,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,0,upper end of the Dominica step interval,0.01169498821,<,0,not met,yes
+coda-click-count-transitions,1,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,1,upper end of the Dominica step interval,0.01821929377,<,0,not met,yes
+coda-click-count-transitions,2,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,2,upper end of the Dominica step interval,0.02047711101,<,0,not met,yes
+coda-click-count-transitions,3,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,3,upper end of the Dominica step interval,0.01524499091,<,0,not met,yes
+coda-click-count-transitions,4,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,4,upper end of the Dominica step interval,0.02009183725,<,0,not met,yes
+coda-click-count-transitions,5,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,5,upper end of the Dominica step interval,0.01170144231,<,0,not met,yes
+coda-click-count-transitions,6,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,6,upper end of the Dominica step interval,0.01630692857,<,0,not met,yes
+coda-click-count-transitions,7,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,7,upper end of the Dominica step interval,0.02109931818,<,0,not met,yes
+coda-click-count-transitions,8,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,8,upper end of the Dominica step interval,0.02007553213,<,0,not met,yes
+coda-click-count-transitions,9,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,9,upper end of the Dominica step interval,0.02196152427,<,0,not met,yes
+coda-click-count-transitions,10,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,10,upper end of the Dominica step interval,0.02855595573,<,0,not met,yes
+coda-click-count-transitions,11,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,11,upper end of the Dominica step interval,0.01547712619,<,0,not met,yes
+coda-click-count-transitions,12,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,12,upper end of the Dominica step interval,0.01811434161,<,0,not met,yes
+coda-click-count-transitions,13,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,13,upper end of the Dominica step interval,0.007491240472,<,0,not met,yes
+coda-click-count-transitions,14,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,14,upper end of the Dominica step interval,0.02523243344,<,0,not met,yes
+coda-click-count-transitions,15,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,15,upper end of the Dominica step interval,0.02140382353,<,0,not met,yes
+coda-click-count-transitions,16,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,16,upper end of the Dominica step interval,0.006158359375,<,0,not met,yes
+coda-click-count-transitions,17,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,17,upper end of the Dominica step interval,0.03208071414,<,0,not met,yes
+coda-click-count-transitions,18,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,18,upper end of the Dominica step interval,0.01683438697,<,0,not met,yes
+coda-click-count-transitions,19,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,19,upper end of the Dominica step interval,0.01856029998,<,0,not met,yes
+coda-click-count-transitions,20,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,20,upper end of the Dominica step interval,0.03203934314,<,0,not met,yes
+coda-click-count-transitions,21,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,21,upper end of the Dominica step interval,0.01929668981,<,0,not met,yes
+coda-click-count-transitions,22,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,22,upper end of the Dominica step interval,0.01512340909,<,0,not met,yes
+coda-click-count-transitions,23,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,23,upper end of the Dominica step interval,0.01225641206,<,0,not met,yes
+coda-click-count-transitions,24,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,24,upper end of the Dominica step interval,0.03128108762,<,0,not met,yes
+coda-click-count-transitions,25,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,25,upper end of the Dominica step interval,0.04151909331,<,0,not met,yes
+coda-click-count-transitions,26,word,HETEROGENEOUS_OR_NULL,,,,
+coda-click-count-transitions,26,upper end of the Dominica step interval,0.01026206946,<,0,not met,yes
+coda-duration-allometry,0,word,SUBLINEAR_COMPRESSION | SUBLINEAR_COMPRESSION,,,,
+coda-duration-allometry,0,upper end of the pooled slope interval,-0.2625680902,<,0,met,yes
+coda-duration-allometry,1,word,SUBLINEAR_COMPRESSION | SUBLINEAR_COMPRESSION,,,,
+coda-duration-allometry,1,upper end of the pooled slope interval,-0.2641027435,<,0,met,yes
+coda-duration-allometry,2,word,SUBLINEAR_COMPRESSION | SUBLINEAR_COMPRESSION,,,,
+coda-duration-allometry,2,upper end of the pooled slope interval,-0.2636708421,<,0,met,yes
+coda-profile-transfer-cross-ocean,0,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,0,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,0,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,1,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,1,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,1,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,2,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,2,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,2,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,3,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,3,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,3,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,4,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,4,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,4,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,5,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,5,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,5,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,6,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,6,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,6,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,7,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,7,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,7,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,8,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,8,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,8,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,9,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,9,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,9,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,10,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,10,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,10,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,11,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,11,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,11,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,12,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,12,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,12,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,13,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,13,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,13,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,14,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,14,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,14,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,15,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,15,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,15,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,16,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,16,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,16,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,17,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,17,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,17,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,18,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,18,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,18,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,19,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,19,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,19,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,20,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,20,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,20,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,21,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,21,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,21,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,22,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,22,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,22,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,23,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,23,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,23,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,24,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,24,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,24,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,25,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,25,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,25,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,26,word,SUPPORTED | SUPPORTED | SUPPORTED,,,,
+coda-profile-transfer-cross-ocean,26,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+coda-profile-transfer-cross-ocean,26,"shuffle p, Dominica",0.005,<=,0.05,met,yes
+coda-transition-irreversibility,0,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,0,lower end of the Dominica excess information,0.06885763028,>,0,met,yes
+coda-transition-irreversibility,0,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,0,p of the Dominica direction (chi2),0.05394605395,<,0.05,not met,no
+coda-transition-irreversibility,1,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,1,lower end of the Dominica excess information,0.052743349,>,0,met,yes
+coda-transition-irreversibility,1,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,1,p of the Dominica direction (chi2),0.04395604396,<,0.05,met,no
+coda-transition-irreversibility,2,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,2,lower end of the Dominica excess information,0.06455450402,>,0,met,yes
+coda-transition-irreversibility,2,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,2,p of the Dominica direction (chi2),0.05194805195,<,0.05,not met,no
+coda-transition-irreversibility,3,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,3,lower end of the Dominica excess information,0.08285702031,>,0,met,yes
+coda-transition-irreversibility,3,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,3,p of the Dominica direction (chi2),0.04395604396,<,0.05,met,no
+coda-transition-irreversibility,4,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,4,lower end of the Dominica excess information,0.06609682173,>,0,met,yes
+coda-transition-irreversibility,4,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,4,p of the Dominica direction (chi2),0.04895104895,<,0.05,met,no
+coda-transition-irreversibility,5,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,5,lower end of the Dominica excess information,0.08576546315,>,0,met,yes
+coda-transition-irreversibility,5,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,5,p of the Dominica direction (chi2),0.04495504496,<,0.05,met,no
+coda-transition-irreversibility,6,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,6,lower end of the Dominica excess information,0.08452475838,>,0,met,yes
+coda-transition-irreversibility,6,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,6,p of the Dominica direction (chi2),0.05494505495,<,0.05,not met,no
+coda-transition-irreversibility,7,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,7,lower end of the Dominica excess information,0.08457883085,>,0,met,yes
+coda-transition-irreversibility,7,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,7,p of the Dominica direction (chi2),0.05294705295,<,0.05,not met,no
+coda-transition-irreversibility,8,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,8,lower end of the Dominica excess information,0.08694906507,>,0,met,yes
+coda-transition-irreversibility,8,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,8,p of the Dominica direction (chi2),0.03996003996,<,0.05,met,no
+coda-transition-irreversibility,9,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,9,lower end of the Dominica excess information,0.09203489371,>,0,met,yes
+coda-transition-irreversibility,9,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,9,p of the Dominica direction (chi2),0.02997002997,<,0.05,met,no
+coda-transition-irreversibility,10,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,10,lower end of the Dominica excess information,0.08750143335,>,0,met,yes
+coda-transition-irreversibility,10,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,10,p of the Dominica direction (chi2),0.04595404595,<,0.05,met,no
+coda-transition-irreversibility,11,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,11,lower end of the Dominica excess information,0.07532653355,>,0,met,yes
+coda-transition-irreversibility,11,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,11,p of the Dominica direction (chi2),0.04495504496,<,0.05,met,no
+coda-transition-irreversibility,12,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,12,lower end of the Dominica excess information,0.06953424805,>,0,met,yes
+coda-transition-irreversibility,12,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,12,p of the Dominica direction (chi2),0.05094905095,<,0.05,not met,no
+coda-transition-irreversibility,13,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,13,lower end of the Dominica excess information,0.07819303154,>,0,met,yes
+coda-transition-irreversibility,13,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,13,p of the Dominica direction (chi2),0.04695304695,<,0.05,met,no
+coda-transition-irreversibility,14,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,14,lower end of the Dominica excess information,0.06557561626,>,0,met,yes
+coda-transition-irreversibility,14,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,14,p of the Dominica direction (chi2),0.05194805195,<,0.05,not met,no
+coda-transition-irreversibility,15,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,15,lower end of the Dominica excess information,0.06139360924,>,0,met,yes
+coda-transition-irreversibility,15,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,15,p of the Dominica direction (chi2),0.04795204795,<,0.05,met,no
+coda-transition-irreversibility,16,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,16,lower end of the Dominica excess information,0.06338743325,>,0,met,yes
+coda-transition-irreversibility,16,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,16,p of the Dominica direction (chi2),0.03796203796,<,0.05,met,no
+coda-transition-irreversibility,17,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,17,lower end of the Dominica excess information,0.05919666978,>,0,met,yes
+coda-transition-irreversibility,17,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,17,p of the Dominica direction (chi2),0.04695304695,<,0.05,met,no
+coda-transition-irreversibility,18,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,18,lower end of the Dominica excess information,0.08254952875,>,0,met,yes
+coda-transition-irreversibility,18,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,18,p of the Dominica direction (chi2),0.04595404595,<,0.05,met,no
+coda-transition-irreversibility,19,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,19,lower end of the Dominica excess information,0.07107559757,>,0,met,yes
+coda-transition-irreversibility,19,p of the Dominica information,0.002997002997,<,0.05,met,yes
+coda-transition-irreversibility,19,p of the Dominica direction (chi2),0.02997002997,<,0.05,met,no
+coda-transition-irreversibility,20,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,20,lower end of the Dominica excess information,0.07787011009,>,0,met,yes
+coda-transition-irreversibility,20,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,20,p of the Dominica direction (chi2),0.05294705295,<,0.05,not met,no
+coda-transition-irreversibility,21,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,21,lower end of the Dominica excess information,0.07418653407,>,0,met,yes
+coda-transition-irreversibility,21,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,21,p of the Dominica direction (chi2),0.05394605395,<,0.05,not met,no
+coda-transition-irreversibility,22,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,22,lower end of the Dominica excess information,0.06335960328,>,0,met,yes
+coda-transition-irreversibility,22,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,22,p of the Dominica direction (chi2),0.05394605395,<,0.05,not met,no
+coda-transition-irreversibility,23,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,23,lower end of the Dominica excess information,0.07870240205,>,0,met,yes
+coda-transition-irreversibility,23,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,23,p of the Dominica direction (chi2),0.04595404595,<,0.05,met,no
+coda-transition-irreversibility,24,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,24,lower end of the Dominica excess information,0.07405523584,>,0,met,yes
+coda-transition-irreversibility,24,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,24,p of the Dominica direction (chi2),0.04995004995,<,0.05,met,no
+coda-transition-irreversibility,25,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,25,lower end of the Dominica excess information,0.06512698091,>,0,met,yes
+coda-transition-irreversibility,25,p of the Dominica information,0.000999000999,<,0.05,met,yes
+coda-transition-irreversibility,25,p of the Dominica direction (chi2),0.04895104895,<,0.05,met,no
+coda-transition-irreversibility,26,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,26,lower end of the Dominica excess information,0.06227985378,>,0,met,yes
+coda-transition-irreversibility,26,p of the Dominica information,0.001998001998,<,0.05,met,yes
+coda-transition-irreversibility,26,p of the Dominica direction (chi2),0.04395604396,<,0.05,met,no
+coda-transition-irreversibility,more,word,PARTIAL_SINGLE_OCEAN_OR_SYMMETRIC_MARKOV,,,,
+coda-transition-irreversibility,more,lower end of the Dominica excess information,0.07391319441,>,0,met,yes
+coda-transition-irreversibility,more,p of the Dominica information,0.0002,<,0.05,met,yes
+coda-transition-irreversibility,more,p of the Dominica direction (chi2),0.0499,<,0.05,met,no
+coda-type-novelty-timing,0,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,0,"lower end, Mediterranean rhythm on sure labels",0.0001848537415,>,0,met,no
+coda-type-novelty-timing,1,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,1,"lower end, Mediterranean rhythm on sure labels",-0.0001870169159,>,0,not met,no
+coda-type-novelty-timing,2,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,2,"lower end, Mediterranean rhythm on sure labels",1.601669798e-05,>,0,met,no
+coda-type-novelty-timing,3,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,3,"lower end, Mediterranean rhythm on sure labels",-6.909477864e-05,>,0,not met,no
+coda-type-novelty-timing,4,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,4,"lower end, Mediterranean rhythm on sure labels",-0.0001347216569,>,0,not met,no
+coda-type-novelty-timing,5,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,5,"lower end, Mediterranean rhythm on sure labels",8.450600549e-05,>,0,met,no
+coda-type-novelty-timing,6,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,6,"lower end, Mediterranean rhythm on sure labels",1.394027976e-05,>,0,met,no
+coda-type-novelty-timing,7,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,7,"lower end, Mediterranean rhythm on sure labels",0.0001991576014,>,0,met,no
+coda-type-novelty-timing,8,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,8,"lower end, Mediterranean rhythm on sure labels",6.566298119e-05,>,0,met,no
+coda-type-novelty-timing,9,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,9,"lower end, Mediterranean rhythm on sure labels",0.0001859430028,>,0,met,no
+coda-type-novelty-timing,10,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,10,"lower end, Mediterranean rhythm on sure labels",0.0001805857697,>,0,met,no
+coda-type-novelty-timing,11,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,11,"lower end, Mediterranean rhythm on sure labels",-0.0002290782595,>,0,not met,no
+coda-type-novelty-timing,12,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,12,"lower end, Mediterranean rhythm on sure labels",1.925968101e-05,>,0,met,no
+coda-type-novelty-timing,13,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,13,"lower end, Mediterranean rhythm on sure labels",5.55865853e-05,>,0,met,no
+coda-type-novelty-timing,14,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,14,"lower end, Mediterranean rhythm on sure labels",0.0001562864583,>,0,met,no
+coda-type-novelty-timing,15,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,15,"lower end, Mediterranean rhythm on sure labels",0.0001181923542,>,0,met,no
+coda-type-novelty-timing,16,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,16,"lower end, Mediterranean rhythm on sure labels",0.0001062165692,>,0,met,no
+coda-type-novelty-timing,17,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,17,"lower end, Mediterranean rhythm on sure labels",-0.0001414558039,>,0,not met,no
+coda-type-novelty-timing,18,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,18,"lower end, Mediterranean rhythm on sure labels",0.0002491220107,>,0,met,no
+coda-type-novelty-timing,19,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,19,"lower end, Mediterranean rhythm on sure labels",3.666024526e-06,>,0,met,no
+coda-type-novelty-timing,20,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,20,"lower end, Mediterranean rhythm on sure labels",0.0001361641818,>,0,met,no
+coda-type-novelty-timing,21,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,21,"lower end, Mediterranean rhythm on sure labels",-8.497714437e-05,>,0,not met,no
+coda-type-novelty-timing,22,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,22,"lower end, Mediterranean rhythm on sure labels",4.25625346e-05,>,0,met,no
+coda-type-novelty-timing,23,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,23,"lower end, Mediterranean rhythm on sure labels",8.175821392e-05,>,0,met,no
+coda-type-novelty-timing,24,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,24,"lower end, Mediterranean rhythm on sure labels",9.072707374e-05,>,0,met,no
+coda-type-novelty-timing,25,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,25,"lower end, Mediterranean rhythm on sure labels",-0.0001414036987,>,0,not met,no
+coda-type-novelty-timing,26,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,26,"lower end, Mediterranean rhythm on sure labels",0.0001507686465,>,0,met,no
+coda-type-novelty-timing,more,word,HETEROGENEOUS_OR_NULL,,,,
+coda-type-novelty-timing,more,"lower end, Mediterranean rhythm on sure labels",0.0001420708705,>,0,met,no
+file-tempo-contamination-audit,0,word,PARTIAL_DIALECT_OR_WEIGHT,,,,
+file-tempo-contamination-audit,0,pooled shuffle p,0.01598401598,<,0.05,met,yes
+file-tempo-contamination-audit,1,word,PARTIAL_DIALECT_OR_WEIGHT,,,,
+file-tempo-contamination-audit,1,pooled shuffle p,0.02397602398,<,0.05,met,yes
+file-tempo-contamination-audit,2,word,PARTIAL_DIALECT_OR_WEIGHT,,,,
+file-tempo-contamination-audit,2,pooled shuffle p,0.02097902098,<,0.05,met,yes
+first-gap-duration-predictability,0,word,STRONG_CROSS_OCEAN | STRONG_CROSS_OCEAN,,,,
+first-gap-duration-predictability,0,lower end of the within-type correlation,0.4435743735,>,0,met,yes
+first-gap-duration-predictability,1,word,STRONG_CROSS_OCEAN | STRONG_CROSS_OCEAN,,,,
+first-gap-duration-predictability,1,lower end of the within-type correlation,0.4423252436,>,0,met,yes
+first-gap-duration-predictability,2,word,STRONG_CROSS_OCEAN | STRONG_CROSS_OCEAN,,,,
+first-gap-duration-predictability,2,lower end of the within-type correlation,0.4458953231,>,0,met,yes
+frequency-precision-law,0,word,NULL_OR_MIXED | NULL_OR_MIXED | NULL_OR_MIXED,,,,
+frequency-precision-law,0,groups with a negative tempo relation,9,>=,10,not met,no
+frequency-precision-law,1,word,NULL_OR_MIXED | NULL_OR_MIXED | NULL_OR_MIXED,,,,
+frequency-precision-law,1,groups with a negative tempo relation,9,>=,10,not met,no
+frequency-precision-law,2,word,NULL_OR_MIXED | NULL_OR_MIXED | NULL_OR_MIXED,,,,
+frequency-precision-law,2,groups with a negative tempo relation,8,>=,10,not met,no
+gap-entropy-scaling,0,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,0,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,0,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,1,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,1,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,1,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,2,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,2,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,2,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,3,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,3,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,3,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,4,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,4,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,4,groups called NEGATIVE,7,>=,6,met,no
+gap-entropy-scaling,5,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,5,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,5,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,6,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,6,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,6,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,7,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,7,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,7,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,8,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,8,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,8,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,9,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,9,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,9,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,10,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,10,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,10,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,11,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,11,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,11,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,12,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,12,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,12,groups called NEGATIVE,7,>=,6,met,no
+gap-entropy-scaling,13,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,13,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,13,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,14,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,14,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,14,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,15,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,15,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,15,groups called NEGATIVE,7,>=,6,met,no
+gap-entropy-scaling,16,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,16,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,16,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,17,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,17,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,17,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,18,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,18,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,18,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,19,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,19,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,19,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,20,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,20,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,20,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,21,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,21,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,21,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,22,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,22,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,22,groups called NEGATIVE,7,>=,6,met,no
+gap-entropy-scaling,23,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,23,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,23,groups called NEGATIVE,7,>=,6,met,no
+gap-entropy-scaling,24,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,24,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,24,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,25,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,25,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,25,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,26,word,CONSISTENT_NEGATIVE,,,,
+gap-entropy-scaling,26,groups with a negative slope,9,>=,9,met,yes
+gap-entropy-scaling,26,groups called NEGATIVE,6,>=,6,met,no
+gap-entropy-scaling,more,word,HETEROGENEOUS_OR_NULL,,,,
+gap-entropy-scaling,more,groups with a negative slope,8,>=,9,not met,yes
+gap-entropy-scaling,more,groups called NEGATIVE,6,>=,6,met,no
+ipi-anatomical-invariance,0,word,INVARIANT_WITHIN_WHALE,,,,
+ipi-anatomical-invariance,0,upper end of the tempo slope interval,0.007499902354,<,0,not met,yes
+ipi-anatomical-invariance,0,p of the tempo slope,0.0145,<,0.01,not met,no
+ipi-anatomical-invariance,1,word,INVARIANT_WITHIN_WHALE,,,,
+ipi-anatomical-invariance,1,upper end of the tempo slope interval,0.008009204608,<,0,not met,yes
+ipi-anatomical-invariance,1,p of the tempo slope,0.018,<,0.01,not met,no
+ipi-anatomical-invariance,2,word,INVARIANT_WITHIN_WHALE,,,,
+ipi-anatomical-invariance,2,upper end of the tempo slope interval,0.007253780975,<,0,not met,yes
+ipi-anatomical-invariance,2,p of the tempo slope,0.0125,<,0.01,not met,no
+ipi-anatomical-invariance:repaired,0,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,0,"click count p, all repairs",0.048,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,0,"lower end of the click count slope, all repairs",0.0009252986554,>,0,met,yes
+ipi-anatomical-invariance:repaired,0,"click count p, two repairs",0.038,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,1,word,INVARIANT_WITHIN_WHALE | INVARIANT_WITHIN_WHALE,,,,
+ipi-anatomical-invariance:repaired,1,"click count p, all repairs",0.0415,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,1,"lower end of the click count slope, all repairs",-6.357615059e-05,>,0,not met,yes
+ipi-anatomical-invariance:repaired,1,"click count p, two repairs",0.033,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,2,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,2,"click count p, all repairs",0.042,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,2,"lower end of the click count slope, all repairs",0.0003343537383,>,0,met,yes
+ipi-anatomical-invariance:repaired,2,"click count p, two repairs",0.038,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,3,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,3,"click count p, all repairs",0.041,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,3,"lower end of the click count slope, all repairs",0.0005305179186,>,0,met,yes
+ipi-anatomical-invariance:repaired,3,"click count p, two repairs",0.0285,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,4,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,4,"click count p, all repairs",0.0405,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,4,"lower end of the click count slope, all repairs",5.766684222e-06,>,0,met,yes
+ipi-anatomical-invariance:repaired,4,"click count p, two repairs",0.036,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,5,word,MIXED_OR_OVERLAP_ARTIFACT | INVARIANT_WITHIN_WHALE,,,,
+ipi-anatomical-invariance:repaired,5,"click count p, all repairs",0.0395,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,5,"lower end of the click count slope, all repairs",5.109283441e-05,>,0,met,yes
+ipi-anatomical-invariance:repaired,5,"click count p, two repairs",0.0455,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,6,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,6,"click count p, all repairs",0.0445,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,6,"lower end of the click count slope, all repairs",0.0005333054554,>,0,met,yes
+ipi-anatomical-invariance:repaired,6,"click count p, two repairs",0.039,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,7,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,7,"click count p, all repairs",0.0425,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,7,"lower end of the click count slope, all repairs",0.0007585789879,>,0,met,yes
+ipi-anatomical-invariance:repaired,7,"click count p, two repairs",0.0395,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,8,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,8,"click count p, all repairs",0.042,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,8,"lower end of the click count slope, all repairs",0.0004247917709,>,0,met,yes
+ipi-anatomical-invariance:repaired,8,"click count p, two repairs",0.049,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,9,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,9,"click count p, all repairs",0.0335,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,9,"lower end of the click count slope, all repairs",0.0003679323036,>,0,met,yes
+ipi-anatomical-invariance:repaired,9,"click count p, two repairs",0.033,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,10,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,10,"click count p, all repairs",0.0365,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,10,"lower end of the click count slope, all repairs",7.314801656e-05,>,0,met,yes
+ipi-anatomical-invariance:repaired,10,"click count p, two repairs",0.032,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,11,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,11,"click count p, all repairs",0.0435,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,11,"lower end of the click count slope, all repairs",0.0007338906056,>,0,met,yes
+ipi-anatomical-invariance:repaired,11,"click count p, two repairs",0.0365,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,12,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,12,"click count p, all repairs",0.04,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,12,"lower end of the click count slope, all repairs",0.0005051515753,>,0,met,yes
+ipi-anatomical-invariance:repaired,12,"click count p, two repairs",0.0335,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,13,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,13,"click count p, all repairs",0.0365,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,13,"lower end of the click count slope, all repairs",0.0008786188987,>,0,met,yes
+ipi-anatomical-invariance:repaired,13,"click count p, two repairs",0.038,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,14,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,14,"click count p, all repairs",0.035,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,14,"lower end of the click count slope, all repairs",0.000631963975,>,0,met,yes
+ipi-anatomical-invariance:repaired,14,"click count p, two repairs",0.0395,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,15,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,15,"click count p, all repairs",0.0395,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,15,"lower end of the click count slope, all repairs",0.0006654986967,>,0,met,yes
+ipi-anatomical-invariance:repaired,15,"click count p, two repairs",0.0375,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,16,word,INVARIANT_WITHIN_WHALE | INVARIANT_WITHIN_WHALE,,,,
+ipi-anatomical-invariance:repaired,16,"click count p, all repairs",0.0385,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,16,"lower end of the click count slope, all repairs",-0.0004072471424,>,0,not met,yes
+ipi-anatomical-invariance:repaired,16,"click count p, two repairs",0.038,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,17,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,17,"click count p, all repairs",0.035,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,17,"lower end of the click count slope, all repairs",0.0001031709594,>,0,met,yes
+ipi-anatomical-invariance:repaired,17,"click count p, two repairs",0.0395,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,18,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,18,"click count p, all repairs",0.046,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,18,"lower end of the click count slope, all repairs",0.0003166345209,>,0,met,yes
+ipi-anatomical-invariance:repaired,18,"click count p, two repairs",0.0355,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,19,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,19,"click count p, all repairs",0.03,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,19,"lower end of the click count slope, all repairs",0.0005479132269,>,0,met,yes
+ipi-anatomical-invariance:repaired,19,"click count p, two repairs",0.0415,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,20,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,20,"click count p, all repairs",0.041,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,20,"lower end of the click count slope, all repairs",0.0009490660332,>,0,met,yes
+ipi-anatomical-invariance:repaired,20,"click count p, two repairs",0.036,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,21,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,21,"click count p, all repairs",0.041,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,21,"lower end of the click count slope, all repairs",0.0004538030599,>,0,met,yes
+ipi-anatomical-invariance:repaired,21,"click count p, two repairs",0.0425,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,22,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,22,"click count p, all repairs",0.0435,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,22,"lower end of the click count slope, all repairs",0.0005403638505,>,0,met,yes
+ipi-anatomical-invariance:repaired,22,"click count p, two repairs",0.0415,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,23,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,23,"click count p, all repairs",0.045,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,23,"lower end of the click count slope, all repairs",0.0007312340527,>,0,met,yes
+ipi-anatomical-invariance:repaired,23,"click count p, two repairs",0.04,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,24,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,24,"click count p, all repairs",0.0425,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,24,"lower end of the click count slope, all repairs",0.0009783875089,>,0,met,yes
+ipi-anatomical-invariance:repaired,24,"click count p, two repairs",0.049,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,25,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,25,"click count p, all repairs",0.0355,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,25,"lower end of the click count slope, all repairs",4.898154051e-05,>,0,met,yes
+ipi-anatomical-invariance:repaired,25,"click count p, two repairs",0.038,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,26,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,26,"click count p, all repairs",0.031,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,26,"lower end of the click count slope, all repairs",0.001070344897,>,0,met,yes
+ipi-anatomical-invariance:repaired,26,"click count p, two repairs",0.037,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,more,word,MIXED_OR_OVERLAP_ARTIFACT | MIXED_OR_OVERLAP_ARTIFACT,,,,
+ipi-anatomical-invariance:repaired,more,"click count p, all repairs",0.0393,<,0.05,met,yes
+ipi-anatomical-invariance:repaired,more,"lower end of the click count slope, all repairs",0.000459120432,>,0,met,yes
+ipi-anatomical-invariance:repaired,more,"click count p, two repairs",0.0355,<,0.05,met,yes
+min-ici-refractory-floor,0,word,COMPRESSES_BEYOND_IID,,,,
+min-ici-refractory-floor,0,p of the pooled slope,0.004072225175,<,0.01,met,yes
+min-ici-refractory-floor,1,word,COMPRESSES_BEYOND_IID,,,,
+min-ici-refractory-floor,1,p of the pooled slope,0.004361948999,<,0.01,met,yes
+min-ici-refractory-floor,2,word,COMPRESSES_BEYOND_IID,,,,
+min-ici-refractory-floor,2,p of the pooled slope,0.004021205246,<,0.01,met,yes
+near-collision-cross-ocean,0,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,0,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,0,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,0,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,1,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,1,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,1,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,1,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,2,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,2,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,2,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,2,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,3,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,3,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,3,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,3,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,4,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,4,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,4,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,4,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,5,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,5,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,5,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,5,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,6,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,6,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,6,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,6,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,7,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,7,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,7,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,7,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,8,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,8,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,8,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,8,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,9,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,9,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,9,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,9,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,10,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,10,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,10,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,10,"p, Dominica within named whales",0.002,<=,0.01,met,no
+near-collision-cross-ocean,11,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,11,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,11,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,11,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,12,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,12,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,12,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,12,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,13,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,13,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,13,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,13,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,14,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,14,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,14,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,14,"p, Dominica within named whales",0.002,<=,0.01,met,no
+near-collision-cross-ocean,15,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,15,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,15,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,15,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,16,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,16,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,16,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,16,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,17,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,17,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,17,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,17,"p, Dominica within named whales",0.002,<=,0.01,met,no
+near-collision-cross-ocean,18,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,18,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,18,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,18,"p, Dominica within named whales",0.002,<=,0.01,met,no
+near-collision-cross-ocean,19,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,19,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,19,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,19,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,20,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,20,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,20,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,20,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,21,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,21,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,21,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,21,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,22,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,22,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,22,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,22,"p, Dominica within named whales",0.002,<=,0.01,met,no
+near-collision-cross-ocean,23,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,23,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,23,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,23,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,24,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,24,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,24,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,24,"p, Dominica within named whales",0.002,<=,0.01,met,no
+near-collision-cross-ocean,25,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,25,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,25,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,25,"p, Dominica within named whales",0.001,<=,0.01,met,no
+near-collision-cross-ocean,26,word,REPLICATED_WITH_RESIDUAL,,,,
+near-collision-cross-ocean,26,"p, Mediterranean base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,26,"p, Dominica base",0.001,<=,0.01,met,yes
+near-collision-cross-ocean,26,"p, Dominica within named whales",0.001,<=,0.01,met,no
+one-whale-gaps,0,word,UNDECIDED,,,,
+one-whale-gaps,0,upper end of the matched difference,0.0198,<,0,not met,no
+one-whale-gaps,1,word,UNDECIDED,,,,
+one-whale-gaps,1,upper end of the matched difference,0.0161,<,0,not met,no
+one-whale-gaps,2,word,UNDECIDED,,,,
+one-whale-gaps,2,upper end of the matched difference,0.0196,<,0,not met,no
+opening-gap-all-starts,0,word,holds,,,,
+opening-gap-all-starts,0,lower end of the pooled skill,0.159928661,>,0,met,yes
+opening-gap-all-starts,1,word,holds,,,,
+opening-gap-all-starts,1,lower end of the pooled skill,0.1574449235,>,0,met,yes
+opening-gap-all-starts,2,word,holds,,,,
+opening-gap-all-starts,2,lower end of the pooled skill,0.1558913192,>,0,met,yes
+opening-tempo-cross-ocean,0,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,0,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,0,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,1,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,1,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,1,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,2,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,2,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,2,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,3,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,3,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,3,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,4,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,4,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,4,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,5,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,5,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,5,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,6,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,6,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,6,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,7,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,7,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,7,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,8,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,8,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,8,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,9,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,9,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,9,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,10,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,10,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,10,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,11,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,11,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,11,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,12,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,12,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,12,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,13,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,13,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,13,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,14,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,14,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,14,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,15,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,15,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,15,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,16,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,16,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,16,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,17,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,17,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,17,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,18,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,18,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,18,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,19,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,19,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,19,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,20,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,20,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,20,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,21,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,21,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,21,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,22,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,22,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,22,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,23,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,23,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,23,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,24,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,24,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,24,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,25,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,25,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,25,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,26,word,REPLICATED_BOTH,,,,
+opening-tempo-cross-ocean,26,"shuffle p, Mediterranean",0.005,<=,0.05,met,yes
+opening-tempo-cross-ocean,26,"shuffle p, Galapagos",0.005,<=,0.05,met,yes
+opening-tempo-within-whale,0,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,0,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,0,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,1,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,1,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,1,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,2,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,2,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,2,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,3,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,3,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,3,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,4,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,4,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,4,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,5,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,5,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,5,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,6,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,6,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,6,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,7,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,7,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,7,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,8,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,8,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,8,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,9,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,9,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,9,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,10,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,10,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,10,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,11,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,11,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,11,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,12,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,12,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,12,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,13,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,13,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,13,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,14,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,14,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,14,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,15,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,15,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,15,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,16,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,16,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,16,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,17,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,17,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,17,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,18,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,18,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,18,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,19,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,19,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,19,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,20,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,20,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,20,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,21,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,21,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,21,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,22,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,22,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,22,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,23,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,23,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,23,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,24,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,24,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,24,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,25,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,25,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,25,"shuffle p, S01",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,26,word,REPLICATED_BOTH,,,,
+opening-tempo-within-whale,26,"shuffle p, S19A",0.005,<=,0.025,met,yes
+opening-tempo-within-whale,26,"shuffle p, S01",0.005,<=,0.025,met,yes
+pacific-character-displacement,0,word,NULL_OR_MIXED,,,,
+pacific-character-displacement,0,p of rhythm,0.108,<,0.01,not met,yes
+pacific-character-displacement,1,word,NULL_OR_MIXED,,,,
+pacific-character-displacement,1,p of rhythm,0.145,<,0.01,not met,yes
+pacific-character-displacement,2,word,NULL_OR_MIXED,,,,
+pacific-character-displacement,2,p of rhythm,0.12,<,0.01,not met,yes
+raw-final-gap-within-type,0,word,RETIRE M1,,,,
+raw-final-gap-within-type,0,shuffle p of the fitted slope,0.002,<,0.05,met,no
+raw-final-gap-within-type,1,word,RETIRE M1,,,,
+raw-final-gap-within-type,1,shuffle p of the fitted slope,0.002,<,0.05,met,no
+raw-final-gap-within-type,2,word,RETIRE M1,,,,
+raw-final-gap-within-type,2,shuffle p of the fitted slope,0.002,<,0.05,met,no
+rhythm-ratio-quantization,0,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,0,"p of the four ratios, Mediterranean",0.06,<=,0.05,not met,yes
+rhythm-ratio-quantization,0,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,0,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,1,word,MIXED,,,,
+rhythm-ratio-quantization,1,"p of the four ratios, Mediterranean",0.015,<=,0.05,met,yes
+rhythm-ratio-quantization,1,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,1,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,2,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,2,"p of the four ratios, Mediterranean",0.06,<=,0.05,not met,yes
+rhythm-ratio-quantization,2,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,2,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,3,word,MIXED,,,,
+rhythm-ratio-quantization,3,"p of the four ratios, Mediterranean",0.045,<=,0.05,met,yes
+rhythm-ratio-quantization,3,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,3,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,4,word,MIXED,,,,
+rhythm-ratio-quantization,4,"p of the four ratios, Mediterranean",0.035,<=,0.05,met,yes
+rhythm-ratio-quantization,4,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,4,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,5,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,5,"p of the four ratios, Mediterranean",0.06,<=,0.05,not met,yes
+rhythm-ratio-quantization,5,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,5,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,6,word,MIXED,,,,
+rhythm-ratio-quantization,6,"p of the four ratios, Mediterranean",0.03,<=,0.05,met,yes
+rhythm-ratio-quantization,6,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,6,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,7,word,MIXED,,,,
+rhythm-ratio-quantization,7,"p of the four ratios, Mediterranean",0.045,<=,0.05,met,yes
+rhythm-ratio-quantization,7,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,7,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,8,word,MIXED,,,,
+rhythm-ratio-quantization,8,"p of the four ratios, Mediterranean",0.045,<=,0.05,met,yes
+rhythm-ratio-quantization,8,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,8,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,9,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,9,"p of the four ratios, Mediterranean",0.06,<=,0.05,not met,yes
+rhythm-ratio-quantization,9,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,9,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,10,word,MIXED,,,,
+rhythm-ratio-quantization,10,"p of the four ratios, Mediterranean",0.03,<=,0.05,met,yes
+rhythm-ratio-quantization,10,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,10,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,11,word,MIXED,,,,
+rhythm-ratio-quantization,11,"p of the four ratios, Mediterranean",0.025,<=,0.05,met,yes
+rhythm-ratio-quantization,11,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,11,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,12,word,MIXED,,,,
+rhythm-ratio-quantization,12,"p of the four ratios, Mediterranean",0.045,<=,0.05,met,yes
+rhythm-ratio-quantization,12,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,12,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,13,word,MIXED,,,,
+rhythm-ratio-quantization,13,"p of the four ratios, Mediterranean",0.05,<=,0.05,met,yes
+rhythm-ratio-quantization,13,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,13,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,14,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,14,"p of the four ratios, Mediterranean",0.06,<=,0.05,not met,yes
+rhythm-ratio-quantization,14,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,14,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,15,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,15,"p of the four ratios, Mediterranean",0.055,<=,0.05,not met,yes
+rhythm-ratio-quantization,15,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,15,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,16,word,MIXED,,,,
+rhythm-ratio-quantization,16,"p of the four ratios, Mediterranean",0.025,<=,0.05,met,yes
+rhythm-ratio-quantization,16,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,16,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,17,word,MIXED,,,,
+rhythm-ratio-quantization,17,"p of the four ratios, Mediterranean",0.045,<=,0.05,met,yes
+rhythm-ratio-quantization,17,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,17,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,18,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,18,"p of the four ratios, Mediterranean",0.055,<=,0.05,not met,yes
+rhythm-ratio-quantization,18,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,18,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,19,word,MIXED,,,,
+rhythm-ratio-quantization,19,"p of the four ratios, Mediterranean",0.03,<=,0.05,met,yes
+rhythm-ratio-quantization,19,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,19,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,20,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,20,"p of the four ratios, Mediterranean",0.06,<=,0.05,not met,yes
+rhythm-ratio-quantization,20,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,20,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,21,word,MIXED,,,,
+rhythm-ratio-quantization,21,"p of the four ratios, Mediterranean",0.02,<=,0.05,met,yes
+rhythm-ratio-quantization,21,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,21,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,22,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,22,"p of the four ratios, Mediterranean",0.07,<=,0.05,not met,yes
+rhythm-ratio-quantization,22,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,22,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,23,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,23,"p of the four ratios, Mediterranean",0.07,<=,0.05,not met,yes
+rhythm-ratio-quantization,23,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,23,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,24,word,MIXED,,,,
+rhythm-ratio-quantization,24,"p of the four ratios, Mediterranean",0.035,<=,0.05,met,yes
+rhythm-ratio-quantization,24,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,24,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,25,word,ISOCHRONY_ONLY,,,,
+rhythm-ratio-quantization,25,"p of the four ratios, Mediterranean",0.055,<=,0.05,not met,yes
+rhythm-ratio-quantization,25,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,25,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,26,word,MIXED,,,,
+rhythm-ratio-quantization,26,"p of the four ratios, Mediterranean",0.045,<=,0.05,met,yes
+rhythm-ratio-quantization,26,"p of the five ratios, Pacific",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,26,"p of the five ratios, Mediterranean",0.005,<=,0.05,met,yes
+rhythm-ratio-quantization,more,word,MIXED,,,,
+rhythm-ratio-quantization,more,"p of the four ratios, Mediterranean",0.0452,<=,0.05,met,yes
+rhythm-ratio-quantization,more,"p of the five ratios, Pacific",0.0001,<=,0.05,met,yes
+rhythm-ratio-quantization,more,"p of the five ratios, Mediterranean",0.0001,<=,0.05,met,yes
+s03-vowel-switch-gaps,0,word,NULL | NULL,,,,
+s03-vowel-switch-gaps,0,p of the gap length,0.02,<,0.01,not met,yes
+s03-vowel-switch-gaps,0,p without the last gap,0.059,<,0.05,not met,no
+s03-vowel-switch-gaps,0,upper end without the last gap,0.006624544453,<,0,not met,no
+s03-vowel-switch-gaps,1,word,NULL | NULL,,,,
+s03-vowel-switch-gaps,1,p of the gap length,0.026,<,0.01,not met,yes
+s03-vowel-switch-gaps,1,p without the last gap,0.062,<,0.05,not met,no
+s03-vowel-switch-gaps,1,upper end without the last gap,0.009715854325,<,0,not met,no
+s03-vowel-switch-gaps,2,word,NULL | NULL,,,,
+s03-vowel-switch-gaps,2,p of the gap length,0.024,<,0.01,not met,yes
+s03-vowel-switch-gaps,2,p without the last gap,0.062,<,0.05,not met,no
+s03-vowel-switch-gaps,2,upper end without the last gap,0.007762690135,<,0,not met,no
+tempo-decades-confounds,0,word,+ | +,,,,
+tempo-decades-confounds,0,p of the Dominica slope,0.005,<,0.05,met,no
+tempo-decades-confounds,1,word,+ | +,,,,
+tempo-decades-confounds,1,p of the Dominica slope,0.009,<,0.05,met,no
+tempo-decades-confounds,2,word,+ | +,,,,
+tempo-decades-confounds,2,p of the Dominica slope,0.014,<,0.05,met,no
+terminal-gap-ratio-scaling,0,word,HETEROGENEOUS_OR_NULL | HETEROGENEOUS_OR_NULL,,,,
+terminal-gap-ratio-scaling,0,"lower end, fine grid without one group",0.0005820931586,>,0,met,no
+terminal-gap-ratio-scaling,1,word,HETEROGENEOUS_OR_NULL | HETEROGENEOUS_OR_NULL,,,,
+terminal-gap-ratio-scaling,1,"lower end, fine grid without one group",0.003443155384,>,0,met,no
+terminal-gap-ratio-scaling,2,word,HETEROGENEOUS_OR_NULL | HETEROGENEOUS_OR_NULL,,,,
+terminal-gap-ratio-scaling,2,"lower end, fine grid without one group",0.00369630691,>,0,met,no
+watkins-opening-gap-test,0,word,PASS | FAIL,,,,
+weber-4click-audit,0,word,REPLICATES_FIXED_MS_4CLICK,,,,
+weber-4click-audit,0,"lower end, other Pacific clans",0.1274,>,0,met,yes
+weber-4click-audit,1,word,REPLICATES_FIXED_MS_4CLICK,,,,
+weber-4click-audit,1,"lower end, other Pacific clans",0.12818,>,0,met,yes
+weber-4click-audit,2,word,REPLICATES_FIXED_MS_4CLICK,,,,
+weber-4click-audit,2,"lower end, other Pacific clans",0.12666,>,0,met,yes
+weber-all-clans,0,word,,,,,
+weber-all-clans,0,"lower end, six clans",-0.09302,>,0,not met,no
+weber-all-clans,1,word,,,,,
+weber-all-clans,1,"lower end, six clans",-0.10071,>,0,not met,no
+weber-all-clans,2,word,,,,,
+weber-all-clans,2,"lower end, six clans",-0.09143,>,0,not met,no
+weber-galapagos,0,word,MIXED_OR_TIE,,,,
+weber-galapagos,0,upper end of the score difference,0.09537,<,0,not met,yes
+weber-galapagos,1,word,MIXED_OR_TIE,,,,
+weber-galapagos,1,upper end of the score difference,0.09503,<,0,not met,yes
+weber-galapagos,2,word,MIXED_OR_TIE,,,,
+weber-galapagos,2,upper end of the score difference,0.0885,<,0,not met,yes
+weber-mediterranean,0,word,FIXED_MS,,,,
+weber-mediterranean,0,lower end of the score difference,0.1265,>,0,met,yes
+weber-mediterranean,1,word,FIXED_MS,,,,
+weber-mediterranean,1,lower end of the score difference,0.13279,>,0,met,yes
+weber-mediterranean,2,word,FIXED_MS,,,,
+weber-mediterranean,2,lower end of the score difference,0.13132,>,0,met,yes
+within-coda-ipi-drift,0,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,0,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,0,lower end of test 2c,-0.004388,>,0,not met,yes
+within-coda-ipi-drift,0,date p of test 1,0.026,<,0.01,not met,no
+within-coda-ipi-drift,1,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,1,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,1,lower end of test 2c,-0.004499,>,0,not met,yes
+within-coda-ipi-drift,1,date p of test 1,0.025,<,0.01,not met,no
+within-coda-ipi-drift,2,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,2,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,2,lower end of test 2c,-0.004519,>,0,not met,yes
+within-coda-ipi-drift,2,date p of test 1,0.023,<,0.01,not met,no
+within-coda-ipi-drift,3,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,3,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,3,lower end of test 2c,-0.004697,>,0,not met,yes
+within-coda-ipi-drift,3,date p of test 1,0.022,<,0.01,not met,no
+within-coda-ipi-drift,4,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,4,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,4,lower end of test 2c,-0.004829,>,0,not met,yes
+within-coda-ipi-drift,4,date p of test 1,0.021,<,0.01,not met,no
+within-coda-ipi-drift,5,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,5,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,5,lower end of test 2c,-0.004463,>,0,not met,yes
+within-coda-ipi-drift,5,date p of test 1,0.03,<,0.01,not met,no
+within-coda-ipi-drift,6,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,6,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,6,lower end of test 2c,-0.004917,>,0,not met,yes
+within-coda-ipi-drift,6,date p of test 1,0.024,<,0.01,not met,no
+within-coda-ipi-drift,7,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,7,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,7,lower end of test 2c,-0.004675,>,0,not met,yes
+within-coda-ipi-drift,7,date p of test 1,0.027,<,0.01,not met,no
+within-coda-ipi-drift,8,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,8,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,8,lower end of test 2c,-0.004668,>,0,not met,yes
+within-coda-ipi-drift,8,date p of test 1,0.024,<,0.01,not met,no
+within-coda-ipi-drift,9,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,9,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,9,lower end of test 2c,-0.004739,>,0,not met,yes
+within-coda-ipi-drift,9,date p of test 1,0.029,<,0.01,not met,no
+within-coda-ipi-drift,10,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,10,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,10,lower end of test 2c,-0.004549,>,0,not met,yes
+within-coda-ipi-drift,10,date p of test 1,0.026,<,0.01,not met,no
+within-coda-ipi-drift,11,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,11,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,11,lower end of test 2c,-0.004766,>,0,not met,yes
+within-coda-ipi-drift,11,date p of test 1,0.017,<,0.01,not met,no
+within-coda-ipi-drift,12,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,12,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,12,lower end of test 2c,-0.004628,>,0,not met,yes
+within-coda-ipi-drift,12,date p of test 1,0.025,<,0.01,not met,no
+within-coda-ipi-drift,13,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,13,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,13,lower end of test 2c,-0.004866,>,0,not met,yes
+within-coda-ipi-drift,13,date p of test 1,0.018,<,0.01,not met,no
+within-coda-ipi-drift,14,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,14,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,14,lower end of test 2c,-0.004573,>,0,not met,yes
+within-coda-ipi-drift,14,date p of test 1,0.02,<,0.01,not met,no
+within-coda-ipi-drift,15,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,15,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,15,lower end of test 2c,-0.004607,>,0,not met,yes
+within-coda-ipi-drift,15,date p of test 1,0.021,<,0.01,not met,no
+within-coda-ipi-drift,16,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,16,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,16,lower end of test 2c,-0.004511,>,0,not met,yes
+within-coda-ipi-drift,16,date p of test 1,0.03,<,0.01,not met,no
+within-coda-ipi-drift,17,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,17,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,17,lower end of test 2c,-0.004797,>,0,not met,yes
+within-coda-ipi-drift,17,date p of test 1,0.029,<,0.01,not met,no
+within-coda-ipi-drift,18,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,18,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,18,lower end of test 2c,-0.004513,>,0,not met,yes
+within-coda-ipi-drift,18,date p of test 1,0.019,<,0.01,not met,no
+within-coda-ipi-drift,19,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,19,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,19,lower end of test 2c,-0.004518,>,0,not met,yes
+within-coda-ipi-drift,19,date p of test 1,0.02,<,0.01,not met,no
+within-coda-ipi-drift,20,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,20,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,20,lower end of test 2c,-0.004765,>,0,not met,yes
+within-coda-ipi-drift,20,date p of test 1,0.029,<,0.01,not met,no
+within-coda-ipi-drift,21,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,21,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,21,lower end of test 2c,-0.00484,>,0,not met,yes
+within-coda-ipi-drift,21,date p of test 1,0.022,<,0.01,not met,no
+within-coda-ipi-drift,22,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,22,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,22,lower end of test 2c,-0.004418,>,0,not met,yes
+within-coda-ipi-drift,22,date p of test 1,0.024,<,0.01,not met,no
+within-coda-ipi-drift,23,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,23,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,23,lower end of test 2c,-0.004706,>,0,not met,yes
+within-coda-ipi-drift,23,date p of test 1,0.025,<,0.01,not met,no
+within-coda-ipi-drift,24,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,24,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,24,lower end of test 2c,-0.004724,>,0,not met,yes
+within-coda-ipi-drift,24,date p of test 1,0.017,<,0.01,not met,no
+within-coda-ipi-drift,25,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,25,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,25,lower end of test 2c,-0.005069,>,0,not met,yes
+within-coda-ipi-drift,25,date p of test 1,0.026,<,0.01,not met,no
+within-coda-ipi-drift,26,word,MIXED | NULL | SUPPORTED | NULL,,,,
+within-coda-ipi-drift,26,p of test 2b,0.001,<,0.01,met,yes
+within-coda-ipi-drift,26,lower end of test 2c,-0.004999,>,0,not met,yes
+within-coda-ipi-drift,26,date p of test 1,0.025,<,0.01,not met,no
+within-type-tempo-bimodality,0,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,0,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,1,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,1,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,2,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,2,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,3,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,3,single-date groups called two-peaked (of 179),15,<,17.9,met,yes
+within-type-tempo-bimodality,4,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,4,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,5,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,5,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,6,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,6,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,7,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,7,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,8,word,HETEROGENEOUS_OR_DATE_ARTIFACT,,,,
+within-type-tempo-bimodality,8,single-date groups called two-peaked (of 179),18,<,17.9,not met,yes
+within-type-tempo-bimodality,9,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,9,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,10,word,HETEROGENEOUS_OR_DATE_ARTIFACT,,,,
+within-type-tempo-bimodality,10,single-date groups called two-peaked (of 179),18,<,17.9,not met,yes
+within-type-tempo-bimodality,11,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,11,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,12,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,12,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,13,word,HETEROGENEOUS_OR_DATE_ARTIFACT,,,,
+within-type-tempo-bimodality,13,single-date groups called two-peaked (of 179),18,<,17.9,not met,yes
+within-type-tempo-bimodality,14,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,14,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,15,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,15,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,16,word,HETEROGENEOUS_OR_DATE_ARTIFACT,,,,
+within-type-tempo-bimodality,16,single-date groups called two-peaked (of 179),18,<,17.9,not met,yes
+within-type-tempo-bimodality,17,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,17,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,18,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,18,single-date groups called two-peaked (of 179),15,<,17.9,met,yes
+within-type-tempo-bimodality,19,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,19,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,20,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,20,single-date groups called two-peaked (of 179),15,<,17.9,met,yes
+within-type-tempo-bimodality,21,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,21,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,22,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,22,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,23,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,23,single-date groups called two-peaked (of 179),17,<,17.9,met,yes
+within-type-tempo-bimodality,24,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,24,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,25,word,UNIMODAL_RUBATO,,,,
+within-type-tempo-bimodality,25,single-date groups called two-peaked (of 179),16,<,17.9,met,yes
+within-type-tempo-bimodality,26,word,HETEROGENEOUS_OR_DATE_ARTIFACT,,,,
+within-type-tempo-bimodality,26,single-date groups called two-peaked (of 179),18,<,17.9,not met,yes
+bout-menzerath-compression,0,word,HETEROGENEOUS_OR_NULL,,,,
+bout-menzerath-compression,0,p of the Dominica slope,0.026243,<,0.05,met,no
+bout-menzerath-compression,1,word,HETEROGENEOUS_OR_NULL,,,,
+bout-menzerath-compression,1,p of the Dominica slope,0.026993,<,0.05,met,no
+bout-menzerath-compression,2,word,HETEROGENEOUS_OR_NULL,,,,
+bout-menzerath-compression,2,p of the Dominica slope,0.025744,<,0.05,met,no
+opening-tempo-closing,0,word,RETIRE,,,,
+opening-tempo-closing,0,"shuffle limit of the gain, clan SH",0.01837,<,0.03368,met,no
+opening-tempo-closing,1,word,RETIRE,,,,
+opening-tempo-closing,1,"shuffle limit of the gain, clan SH",0.01869,<,0.03368,met,no
+opening-tempo-closing,2,word,RETIRE,,,,
+opening-tempo-closing,2,"shuffle limit of the gain, clan SH",0.01849,<,0.03368,met,no
+paired-starts-copies,0,word,yes,,,,
+partner-bout-termination,0,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+partner-bout-termination,0,"false alarms of type, turned worlds",1,<=,2,met,no
+partner-bout-termination,0,"false alarms of duration, turned worlds",0,<=,2,met,no
+partner-bout-termination,0,"false alarms of type, family worlds",0,<=,2,met,no
+partner-bout-termination,1,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+partner-bout-termination,1,"false alarms of type, turned worlds",0,<=,2,met,no
+partner-bout-termination,1,"false alarms of duration, turned worlds",0,<=,2,met,no
+partner-bout-termination,1,"false alarms of type, family worlds",0,<=,2,met,no
+partner-bout-termination,2,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+partner-bout-termination,2,"false alarms of type, turned worlds",0,<=,2,met,no
+partner-bout-termination,2,"false alarms of duration, turned worlds",0,<=,2,met,no
+partner-bout-termination,2,"false alarms of type, family worlds",0,<=,2,met,no
+partner-click-count-convergence,0,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+partner-click-count-convergence,0,"false alarms, turned worlds",2,<=,2,met,no
+partner-click-count-convergence,0,"false alarms, family worlds",0,<=,2,met,no
+partner-click-count-convergence,1,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+partner-click-count-convergence,1,"false alarms, turned worlds",1,<=,2,met,no
+partner-click-count-convergence,1,"false alarms, family worlds",0,<=,2,met,no
+partner-click-count-convergence,2,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+partner-click-count-convergence,2,"false alarms, turned worlds",2,<=,2,met,no
+partner-click-count-convergence,2,"false alarms, family worlds",0,<=,2,met,no
+post-overlap-perturbation,0,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+post-overlap-perturbation,0,turned worlds at or above the real P1,1,<=,1,met,no
+post-overlap-perturbation,0,family worlds at or above the real P1,1,<=,1,met,no
+post-overlap-perturbation,0,"false alarms of P2, turned worlds",1,<=,2,met,no
+post-overlap-perturbation,1,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+post-overlap-perturbation,1,turned worlds at or above the real P1,1,<=,1,met,no
+post-overlap-perturbation,1,family worlds at or above the real P1,1,<=,1,met,no
+post-overlap-perturbation,1,"false alarms of P2, turned worlds",1,<=,2,met,no
+post-overlap-perturbation,2,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+post-overlap-perturbation,2,turned worlds at or above the real P1,1,<=,1,met,no
+post-overlap-perturbation,2,family worlds at or above the real P1,1,<=,1,met,no
+post-overlap-perturbation,2,"false alarms of P2, turned worlds",1,<=,2,met,no
+pre-post-pause-asymmetry,0,word,SYMMETRIC_OR_NULL,,,,
+pre-post-pause-asymmetry,0,upper end of the difference,0.01965206716,<,0,not met,no
+pre-post-pause-asymmetry,1,word,SYMMETRIC_OR_NULL,,,,
+pre-post-pause-asymmetry,1,upper end of the difference,0.02117070245,<,0,not met,no
+pre-post-pause-asymmetry,2,word,SYMMETRIC_OR_NULL,,,,
+pre-post-pause-asymmetry,2,upper end of the difference,0.01607306291,<,0,not met,no
+tempo-memory-decay,0,word,HETEROGENEOUS_OR_NULL,,,,
+tempo-memory-decay,0,"lower end of lag 1, Mediterranean",-0.1908219625,>,0,not met,no
+tempo-memory-decay,1,word,HETEROGENEOUS_OR_NULL,,,,
+tempo-memory-decay,1,"lower end of lag 1, Mediterranean",-0.173288694,>,0,not met,no
+tempo-memory-decay,2,word,HETEROGENEOUS_OR_NULL,,,,
+tempo-memory-decay,2,"lower end of lag 1, Mediterranean",-0.19846674,>,0,not met,no
+match-response-latency,0,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+match-response-latency,0,"false alarms, family worlds",2,<=,2,met,no
+match-response-latency,0,family worlds below the real value,18,>=,19,not met,no
+match-response-latency,0,turned worlds below the real value,20,>=,18,met,no
+match-response-latency,1,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+match-response-latency,1,"false alarms, family worlds",2,<=,2,met,no
+match-response-latency,1,family worlds below the real value,18,>=,19,not met,no
+match-response-latency,1,turned worlds below the real value,20,>=,18,met,no
+match-response-latency,2,word,NULL_OR_NO_ANSWER_ARTIFACT,,,,
+match-response-latency,2,"false alarms, family worlds",2,<=,2,met,no
+match-response-latency,2,family worlds below the real value,18,>=,19,not met,no
+match-response-latency,2,turned worlds below the real value,20,>=,18,met,no
+tempo-agreement-windows,0,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,0,"lower end, 5 to 15 s, S19A",0.0027,>,0,met,yes
+tempo-agreement-windows,0,"lower end, 0 to 5 s, S19A",0.01314,>,0,met,yes
+tempo-agreement-windows,0,"lower end, 5 to 15 s, S01",0.01523,>,0,met,yes
+tempo-agreement-windows,1,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,1,"lower end, 5 to 15 s, S19A",0.00374,>,0,met,yes
+tempo-agreement-windows,1,"lower end, 0 to 5 s, S19A",0.01533,>,0,met,yes
+tempo-agreement-windows,1,"lower end, 5 to 15 s, S01",0.01269,>,0,met,yes
+tempo-agreement-windows,2,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,2,"lower end, 5 to 15 s, S19A",0.00239,>,0,met,yes
+tempo-agreement-windows,2,"lower end, 0 to 5 s, S19A",0.01618,>,0,met,yes
+tempo-agreement-windows,2,"lower end, 5 to 15 s, S01",0.01073,>,0,met,yes
+tempo-agreement-windows,3,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,3,"lower end, 5 to 15 s, S19A",0.00216,>,0,met,yes
+tempo-agreement-windows,3,"lower end, 0 to 5 s, S19A",0.01463,>,0,met,yes
+tempo-agreement-windows,3,"lower end, 5 to 15 s, S01",0.0113,>,0,met,yes
+tempo-agreement-windows,4,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,4,"lower end, 5 to 15 s, S19A",0.00066,>,0,met,yes
+tempo-agreement-windows,4,"lower end, 0 to 5 s, S19A",0.01579,>,0,met,yes
+tempo-agreement-windows,4,"lower end, 5 to 15 s, S01",0.01229,>,0,met,yes
+tempo-agreement-windows,5,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,5,"lower end, 5 to 15 s, S19A",0.00199,>,0,met,yes
+tempo-agreement-windows,5,"lower end, 0 to 5 s, S19A",0.0135,>,0,met,yes
+tempo-agreement-windows,5,"lower end, 5 to 15 s, S01",0.01118,>,0,met,yes
+tempo-agreement-windows,6,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,6,"lower end, 5 to 15 s, S19A",0.00265,>,0,met,yes
+tempo-agreement-windows,6,"lower end, 0 to 5 s, S19A",0.01561,>,0,met,yes
+tempo-agreement-windows,6,"lower end, 5 to 15 s, S01",0.01107,>,0,met,yes
+tempo-agreement-windows,7,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,7,"lower end, 5 to 15 s, S19A",0.0023,>,0,met,yes
+tempo-agreement-windows,7,"lower end, 0 to 5 s, S19A",0.01363,>,0,met,yes
+tempo-agreement-windows,7,"lower end, 5 to 15 s, S01",0.01239,>,0,met,yes
+tempo-agreement-windows,8,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,8,"lower end, 5 to 15 s, S19A",0.00096,>,0,met,yes
+tempo-agreement-windows,8,"lower end, 0 to 5 s, S19A",0.0146,>,0,met,yes
+tempo-agreement-windows,8,"lower end, 5 to 15 s, S01",0.01155,>,0,met,yes
+tempo-agreement-windows,9,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,9,"lower end, 5 to 15 s, S19A",0.00347,>,0,met,yes
+tempo-agreement-windows,9,"lower end, 0 to 5 s, S19A",0.01259,>,0,met,yes
+tempo-agreement-windows,9,"lower end, 5 to 15 s, S01",0.00983,>,0,met,yes
+tempo-agreement-windows,10,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,10,"lower end, 5 to 15 s, S19A",0.00332,>,0,met,yes
+tempo-agreement-windows,10,"lower end, 0 to 5 s, S19A",0.01321,>,0,met,yes
+tempo-agreement-windows,10,"lower end, 5 to 15 s, S01",0.01186,>,0,met,yes
+tempo-agreement-windows,11,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,11,"lower end, 5 to 15 s, S19A",0.00243,>,0,met,yes
+tempo-agreement-windows,11,"lower end, 0 to 5 s, S19A",0.01282,>,0,met,yes
+tempo-agreement-windows,11,"lower end, 5 to 15 s, S01",0.0108,>,0,met,yes
+tempo-agreement-windows,12,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,12,"lower end, 5 to 15 s, S19A",0.00309,>,0,met,yes
+tempo-agreement-windows,12,"lower end, 0 to 5 s, S19A",0.01541,>,0,met,yes
+tempo-agreement-windows,12,"lower end, 5 to 15 s, S01",0.01194,>,0,met,yes
+tempo-agreement-windows,13,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,13,"lower end, 5 to 15 s, S19A",0.0028,>,0,met,yes
+tempo-agreement-windows,13,"lower end, 0 to 5 s, S19A",0.01347,>,0,met,yes
+tempo-agreement-windows,13,"lower end, 5 to 15 s, S01",0.01184,>,0,met,yes
+tempo-agreement-windows,14,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,14,"lower end, 5 to 15 s, S19A",0.00136,>,0,met,yes
+tempo-agreement-windows,14,"lower end, 0 to 5 s, S19A",0.0139,>,0,met,yes
+tempo-agreement-windows,14,"lower end, 5 to 15 s, S01",0.0113,>,0,met,yes
+tempo-agreement-windows,15,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,15,"lower end, 5 to 15 s, S19A",0.0009,>,0,met,yes
+tempo-agreement-windows,15,"lower end, 0 to 5 s, S19A",0.01493,>,0,met,yes
+tempo-agreement-windows,15,"lower end, 5 to 15 s, S01",0.01093,>,0,met,yes
+tempo-agreement-windows,16,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,16,"lower end, 5 to 15 s, S19A",0.00324,>,0,met,yes
+tempo-agreement-windows,16,"lower end, 0 to 5 s, S19A",0.01361,>,0,met,yes
+tempo-agreement-windows,16,"lower end, 5 to 15 s, S01",0.01172,>,0,met,yes
+tempo-agreement-windows,17,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,17,"lower end, 5 to 15 s, S19A",0.0034,>,0,met,yes
+tempo-agreement-windows,17,"lower end, 0 to 5 s, S19A",0.01402,>,0,met,yes
+tempo-agreement-windows,17,"lower end, 5 to 15 s, S01",0.01294,>,0,met,yes
+tempo-agreement-windows,18,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,18,"lower end, 5 to 15 s, S19A",0.00249,>,0,met,yes
+tempo-agreement-windows,18,"lower end, 0 to 5 s, S19A",0.01458,>,0,met,yes
+tempo-agreement-windows,18,"lower end, 5 to 15 s, S01",0.01384,>,0,met,yes
+tempo-agreement-windows,19,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,19,"lower end, 5 to 15 s, S19A",0.00303,>,0,met,yes
+tempo-agreement-windows,19,"lower end, 0 to 5 s, S19A",0.01518,>,0,met,yes
+tempo-agreement-windows,19,"lower end, 5 to 15 s, S01",0.01316,>,0,met,yes
+tempo-agreement-windows,20,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,20,"lower end, 5 to 15 s, S19A",0.00306,>,0,met,yes
+tempo-agreement-windows,20,"lower end, 0 to 5 s, S19A",0.0133,>,0,met,yes
+tempo-agreement-windows,20,"lower end, 5 to 15 s, S01",0.01299,>,0,met,yes
+tempo-agreement-windows,21,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,21,"lower end, 5 to 15 s, S19A",0.00245,>,0,met,yes
+tempo-agreement-windows,21,"lower end, 0 to 5 s, S19A",0.01399,>,0,met,yes
+tempo-agreement-windows,21,"lower end, 5 to 15 s, S01",0.01413,>,0,met,yes
+tempo-agreement-windows,22,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,22,"lower end, 5 to 15 s, S19A",0.00325,>,0,met,yes
+tempo-agreement-windows,22,"lower end, 0 to 5 s, S19A",0.01383,>,0,met,yes
+tempo-agreement-windows,22,"lower end, 5 to 15 s, S01",0.01225,>,0,met,yes
+tempo-agreement-windows,23,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,23,"lower end, 5 to 15 s, S19A",0.00235,>,0,met,yes
+tempo-agreement-windows,23,"lower end, 0 to 5 s, S19A",0.01503,>,0,met,yes
+tempo-agreement-windows,23,"lower end, 5 to 15 s, S01",0.01149,>,0,met,yes
+tempo-agreement-windows,24,word,INCONCLUSIVE,,,,
+tempo-agreement-windows,24,"lower end, 5 to 15 s, S19A",-0.00042,>,0,not met,yes
+tempo-agreement-windows,24,"lower end, 0 to 5 s, S19A",0.01532,>,0,met,yes
+tempo-agreement-windows,24,"lower end, 5 to 15 s, S01",0.01034,>,0,met,yes
+tempo-agreement-windows,25,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,25,"lower end, 5 to 15 s, S19A",0.00506,>,0,met,yes
+tempo-agreement-windows,25,"lower end, 0 to 5 s, S19A",0.01365,>,0,met,yes
+tempo-agreement-windows,25,"lower end, 5 to 15 s, S01",0.01343,>,0,met,yes
+tempo-agreement-windows,26,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,26,"lower end, 5 to 15 s, S19A",0.00259,>,0,met,yes
+tempo-agreement-windows,26,"lower end, 0 to 5 s, S19A",0.01231,>,0,met,yes
+tempo-agreement-windows,26,"lower end, 5 to 15 s, S01",0.01103,>,0,met,yes
+tempo-agreement-windows,more,word,BROAD_15S_LOCAL,,,,
+tempo-agreement-windows,more,"lower end, 5 to 15 s, S19A",0.00296,>,0,met,yes
+tempo-agreement-windows,more,"lower end, 0 to 5 s, S19A",0.01378,>,0,met,yes
+tempo-agreement-windows,more,"lower end, 5 to 15 s, S01",0.01184,>,0,met,yes
+tempo-agreement-scale,0,word,,,,,
+tempo-agreement-scale,0,"lower end of the step within 5 s, S01",0.01579,>,0,met,yes
+tempo-agreement-scale,0,"p of the step within 5 s, S01",0.001,<,0.05,met,yes
+tempo-agreement-scale,1,word,,,,,
+tempo-agreement-scale,1,"lower end of the step within 5 s, S01",0.0152,>,0,met,yes
+tempo-agreement-scale,1,"p of the step within 5 s, S01",0.001,<,0.05,met,yes
+tempo-agreement-scale,2,word,,,,,
+tempo-agreement-scale,2,"lower end of the step within 5 s, S01",0.0162,>,0,met,yes
+tempo-agreement-scale,2,"p of the step within 5 s, S01",0.001,<,0.05,met,yes
+tempo-class,0,word,BROAD_15S_LOCAL | INCONCLUSIVE,,,,
+tempo-class,0,"lower end, listed types, 0 to 5 s, S19A",0.00754,>,0,met,yes
+tempo-class,0,"lower end, listed types, 5 to 15 s, S19A",0.00837,>,0,met,yes
+tempo-class,0,"lower end, listed types, 5 to 15 s, S01",0.00911,>,0,met,yes
+tempo-class,1,word,BROAD_15S_LOCAL | INCONCLUSIVE,,,,
+tempo-class,1,"lower end, listed types, 0 to 5 s, S19A",0.00707,>,0,met,yes
+tempo-class,1,"lower end, listed types, 5 to 15 s, S19A",0.00726,>,0,met,yes
+tempo-class,1,"lower end, listed types, 5 to 15 s, S01",0.00902,>,0,met,yes
+tempo-class,2,word,BROAD_15S_LOCAL | INCONCLUSIVE,,,,
+tempo-class,2,"lower end, listed types, 0 to 5 s, S19A",0.00669,>,0,met,yes
+tempo-class,2,"lower end, listed types, 5 to 15 s, S19A",0.00702,>,0,met,yes
+tempo-class,2,"lower end, listed types, 5 to 15 s, S01",0.00797,>,0,met,yes
