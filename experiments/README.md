@@ -1,5 +1,9 @@
 # Reproduce the findings
 
+[T-5759 · Intervening starts on two peak lists](../theories/current/paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [Plan](paired-openings/plan.md) · [Script](paired-openings/check.py). Run `python3 -IB experiments/paired-openings/check.py DATA` on eight S04 originals. Expect 29/34 openings and 2/3 complete interruptions against none at 20 displaced clocks.
+
+[T-1762 follow-up · Four geometries of a five-click mirror decoder](coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758) · Frozen log direction decoder 98.01% on later Dominica versus 53.59% on a separately recorded historical Pacific subset; all four fixed scales fail the absolute transport gate. Retrospective method-only check. [Plan](coda-mirror-scale/protocol/SCALE-TRANSFER.md) · [Replay](coda-mirror-scale/replay.py).
+
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
@@ -8,6 +12,8 @@
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
+
+[T-5735 · A tenth of the real change](next-minute-ruler/README.md) · [#5735](https://github.com/DenisSergeevitch/whales2human/pull/5735) · [Plan](next-minute-ruler/plan.md) · An audit of five next-minute tests with a second recorder. `python3 -I experiments/next-minute-ruler/check.py` needs the standard library alone and ends with `falls 1 stands 4 cannot tell 0`.
 
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
@@ -840,6 +846,8 @@ python3 -IB experiments/one-channel-split/check.py
 
 
 [T-4303 · Search after a feeding mark](../theories/failed/search-layer.md) · [Plan](search-layer/plan.md) · [Replay](../theories/failed/search-layer.md#replay) · [Independent count](search-layer/check.txt). Using S148M, reproduce 135 and 169 forecasts and the effect of adding both tags’ earlier feeding depths.
+
+[T01 · The next 20 seconds of search](../theories/failed/prompt-search.md#replay) · [#5756](https://github.com/DenisSergeevitch/whales2human/pull/5756) · [Method](prompt-search/PLAN.md) · [Results](prompt-search/results.txt) · [Order](prompt-search/order.txt). Run sh experiments/prompt-search/replay.sh with the absolute input folder. Adding the buzz improved one of seven pairs overall. [Alert timing](prompt-search/prefix.txt) checks first click against completion.
 
 [T-3590 · A common prey layer improves prediction between independent simulated hunters](prey-layer-control/README.md) · [Plan](prey-layer-control/plan.md) · [Output](prey-layer-control/result.txt). With no response planted, the common layer gave 1.484 s and 2.228 m gains. Exact layer adjustment gave −0.002 s and −0.002 m. Noisy adjustment left 0.563 s and 0.843 m.
 
@@ -12448,6 +12456,8 @@ Expect `primary 714 0.03755979 0.03910743 0.03933636 0.03926387` for B alone, co
 
 [T-5527 · Mistimed links with a stationary fit](../theories/current/shifted-point.md) · [Plan](shifted-point/plan.md) · [Replay](../theories/current/shifted-point.md#replay) · [Results](shifted-point/results.txt) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527)
 
+[T-5744 · Shape and pulse order on seven trains](../theories/current/wave-match.md) · [Plan](wave-match/plan.md) · [Replay](../theories/current/wave-match.md#replay) · [Results](wave-match/results.txt) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744)
+
 ## Changing the older mean while holding recent noise fixed
 
 [T-2648 · Shifting only the oldest thirty seconds](../theories/current/stale-mean.md) · [#5211](https://github.com/DenisSergeevitch/whales2human/pull/5211) · @ivanbaluta. At both 0.3 and 0.5, ten seconds beat forty at every tested shift from 0.25 to 0.50 SD per axis. At 0.20 the direct comparisons were unresolved. [Plan](noise-borrow/stale-plan.md), [replay and table checksum](../theories/current/stale-mean.md#replay) and [summary](noise-borrow/stale.txt).
@@ -22440,6 +22450,35 @@ mark comparisons and explicit peer rotations. It recovered the
 293 assignments and forecasts. A second enumeration generated
 breakpoints separately for each margin and reproduced both bounds.
 
+## Codas at other places
+
+[Page](../discoveries/coda-new-places.md) · [Tables, columns and programs](coda-new-places/README.md) · [Every count](coda-new-places/count.txt)
+
+**The counts need no sound,** only Python 3.12 and NumPy, and Matplotlib for the picture (about two minutes):
+
+```sh
+cd experiments/coda-new-places; D=$(mktemp -d)
+python3 count.py > "$D/count.txt"; cmp "$D/count.txt" count.txt && echo "count.txt is the same"
+python3 surer.py
+python3 surer.py chance > "$D/chance.txt"; cmp "$D/chance.txt" chance.txt && echo "chance.txt is the same"
+python3 surer.py pace > "$D/pace.txt"; cmp "$D/pace.txt" pace.txt && echo "pace.txt is the same"
+curl -sSfL -o "$D/DominicaCodas.csv" https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv
+echo "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45  $D/DominicaCodas.csv" | sha256sum -c -
+python3 rhythms.py "$D/DominicaCodas.csv" > "$D/rhythms.txt"; cmp "$D/rhythms.txt" rhythms.txt && echo "rhythms.txt is the same"
+python3 draw_rhythms.py "$D/rhythms.png" "$D/DominicaCodas.csv"
+```
+
+Expected: "count.txt is the same", "surer-gulf.csv 565 rows is the same", "chance.txt is the same", "pace.txt is the same", "OK", "rhythms.txt is the same".
+
+**From the sound,** with SciPy, soundfile and Numba, too. Without names it reads all 968 recordings:
+
+```sh
+python3 find.py "$D/found.csv" Ladd_D_03_090730_032115 Saipan_A_07_160812_165245     # about a minute
+python3 find.py compare "$D/found.csv"
+```
+
+The look at the pictures was made by hand and cannot be replayed.
+
 ## T-387 Third gap transfer
 
 [Plan](gap-transfer-plan.md) · [Results](../theories/current/gap-transfer.md)
@@ -22943,6 +22982,33 @@ Expect **319** calls in **41** recordings and **526** qualifying pairs, with **3
 - `--pairs FILE` writes every qualifying pair as tags, recordings, row on A and B of the earlier and the later call, contrast in units of 0.1 ms, and `different`, `same` or `mixed`. Keep that file outside the checkout. An independent implementation matched all 526 lines.
 - The shuffle uses a fixed seed, so p values repeat exactly. With labels rotated instead of shuffled expect p = 0.0145 by draws and **2024 of 135240** alignments by exact count, p = 0.0150.
 - The last three blocks were added after the planned count. The final one, added after the maintainer's review, lists the arrival difference by label where there is contrast. For `sw091a003_15145` expect 8 calls at −196.2 ms within 0.6 ms and 7 at −201.0 ms, six of them within 0.6 ms. With a 0.5 ms contrast expect 57/134 against 36/219. With the [tag motion allowance](../theories/current/role-arrival.md#the-rule-had-no-allowance-for-tag-motion) of 2 ms plus 6 ms per second expect **1/162** against 0/344, rows 2720/2790 and 2721/2791.
+
+## A coda catalogue for the Gulf and the Pacific Islands
+
+[Page](../discoveries/coda-catalogue.md) · [Tables, columns and programs](coda-catalogue/README.md) · [Every count](coda-catalogue/count.txt)
+
+**The counts need no sound,** only Python 3.12 and NumPy, and Matplotlib for the picture (under a minute):
+
+```sh
+cd experiments/coda-catalogue; D=$(mktemp -d)
+python3 count.py > "$D/count.txt"; cmp "$D/count.txt" count.txt && echo "count.txt is the same"
+for f in codas-gulf codas-pacific left-out-gulf left-out-pacific; do python3 grade.py $f.csv; done
+python3 unite.py paths
+python3 figure.py "$D/catalogue.png"
+python3 finder-test/recount.py        # both rounds of the finder's test from their single records
+```
+
+Expected: "count.txt is the same", the grade the same in all rows but the 154 and 116 that are second paths, and 11,905 of 11,908 second paths the same, and for the finder's test "the same in 24 of 24 lines" three times.
+
+**From the sound,** with SciPy, soundfile and Numba, too:
+
+```sh
+cut -d, -f1,2 recordings.csv > "$D/hours.csv"
+python3 finder.py "$D/hours.csv" "$D/found" 14000 4     # about two hours on four processor cores; add a number to read only the first ones
+python3 finder.py "$D/found" "$D/finds.csv"
+python3 unite.py found "$D/finds.csv" "$D/all.csv"
+python3 grade.py codas-gulf.csv sound 20                # measures the marks of 20 rows drawn by lot again
+```
 
 ## Approaching the other opening
 
@@ -35563,6 +35629,7 @@ python3 wide_weights.py pace-stations.csv gulf-known-pace.csv gulf-pace.csv
 python3 reach.py range-fix/test-whales.csv
 python3 gulf_wide.py gulf-known-pace.csv --new gulf-pace.csv
 python3 certain.py ../adeon gulf-known-pace.csv gulf-pace.csv
+python3 ../blake-pace-seasons/split.py        # each season by itself, added by T-5755
 ```
 
 The first command is the planned test with the ranges as first scored. Expect for whales 3 km apart or more **+0.96 (+0.24 to +1.76)** in course and **+0.41 (+0.15 to +0.92)** in pace, near less far -0.50 and **-0.05 (-0.46 to +0.25)** ([output](moves-together/reach-test.txt), [2018-2019](moves-together/reach-development.txt), [planted once](moves-together/reach-planted.txt), [planted 200 times](moves-together/reach-plants.txt), [checks](moves-together/reach-after.txt)). `place.py` puts whales of other days at the same places in the stead of each pair of the shared depth ([output](moves-together/place.txt)). The tables come from `hour.py` [above](#an-hour-not-a-moment). `range-fix/` holds the same tables and outputs with the [right range](https://github.com/DenisSergeevitch/whales2human/pull/2272), +0.91 and +0.41. `limits.py` takes the course apart ([output](moves-together/limits.txt)). **To make the tables again from tracks or audio,** #2272 is needed for the right range. It is still open. `pace.py`, its five pace tables and the recorders of the Gulf of Maine are on `main`. `weights.py` and `wide_weights.py` weigh days in other ways ([output](moves-together/weights.txt), [second](moves-together/wide-weights.txt)). `stations.py` makes `pace-stations.csv` (SHA-256 `fc359c6adad9881a9011642e61a40017d6b66448109eb98c381f703259458c4f`) from the pace tables of [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978).

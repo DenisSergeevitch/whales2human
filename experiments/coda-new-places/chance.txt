@@ -1,0 +1,6 @@
+gulf, clear: 1097 of 2740 = 40.0 of 100, gaps in another order 10.4
+gulf, likely and doubtful: 565 of 2242 = 25.2 of 100, gaps in another order 7.7
+gulf, pieces of rows: 40 of 460 = 8.7 of 100, gaps in another order 4.0
+pacific, clear: 42 of 2052 = 2.0 of 100, gaps in another order 0.8
+pacific, likely and doubtful: 38 of 1883 = 2.0 of 100, gaps in another order 1.0
+pacific, pieces of rows: 31 of 482 = 6.4 of 100, gaps in another order 4.3
