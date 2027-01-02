@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5789 · Two pairs of gaps](two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · In 3,312 1+1+3 calls on 56 dates, independently shuffling each pair retains 85.74% of the mean rank association (−.28182 versus −.32869). Each date omission retains at least 82.54%.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
