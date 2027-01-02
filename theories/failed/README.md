@@ -115,6 +115,8 @@
 
 [T-4956 · Matching the first two peaks by order](lake-depth.md) · [#4956](https://github.com/DenisSergeevitch/whales2human/pull/4956). No stop recovered both speaker settings on both windows. Keep the [span bound](../../experiments/lake-depth/bounds.md).
 
+[T-5875 · Five earlier dates at click three](opening-donors.md) · [#5875](https://github.com/DenisSergeevitch/whales2human/pull/5875) · EC1 error 12.01 vs 54.14 and 115.70 ms. Gains over the second gap in the Gulf and Pacific were 3.95% and 4.51%. The common 5% target fails.
+
 [T-2648 · Matching the RMS gap to the earlier false switch rate](rms-window.md) · [#5222](https://github.com/DenisSergeevitch/whales2human/pull/5222) · @ivanbaluta. The RMS gap lowered RMSE by 2.08% against the signed mean gap but lost by 0.134% to ten seconds. The paired stable switch difference met the planned one percentage point margin.
 
 [T-2648 · The 90% target at 0.3 and 0.5](mean-retention.md) · [#5158](https://github.com/DenisSergeevitch/whales2human/pull/5158) · @ivanbaluta. On 4,096 new synthetic records with a stable mean, using the previous ten seconds retained 59.81% of the known-mean gain at 0.3 and 91.74% at 0.5. Both estimates improved on local centering. The 90% target failed at 0.3 and remains open at 0.5. Compare ten and forty preceding seconds on new records.

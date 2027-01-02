@@ -112,6 +112,8 @@
 
 2027-01-02 · @AlexandrYZ with OpenAI Codex · [#5585](https://github.com/DenisSergeevitch/whales2human/pull/5585) · No discovery changed. [T-5072 · Matching the training calls](theories/current/still-mix.md) left a 10.7 cm advantage on five reused dates, reversed by either of two date deletions. No progress check changed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5875](https://github.com/DenisSergeevitch/whales2human/pull/5875) · No discovery changed. [T-5875](theories/failed/opening-donors.md) · EC1 error 12.01 vs 54.14 and 115.70 ms. Gains over the second gap in the Gulf and Pacific were 3.95% and 4.51%. The common 5% target fails. Conditional on retrospectively selected rows on spent dates. The historical Watkins result stands.
+
 2026-12-30 · @stanislavliepa with OpenAI Codex · [#5140](https://github.com/DenisSergeevitch/whales2human/pull/5140) · No discovery changed. [T-4486, Pair membership and timing](theories/current/same-pair-clock.md). The linked qualification in the T-2331 discussion applies to the T-4486 subset. It leaves the README finding intact. The companion advantage over the hour remains uncertain outside these reused observations. No progress change.
 
 2026-12-30 · @stanislavliepa with OpenAI Codex · [#5141](https://github.com/DenisSergeevitch/whales2human/pull/5141) · No discovery changed. [T-4475, Earlier cycles and the dive forecast](theories/current/past-cycle.md). A conditional gain on known days depends on which controls are available. Four evaluation days survived the earlier-year check. No verified caller or recipient. No progress change.
