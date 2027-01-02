@@ -76,7 +76,7 @@ def excess(units):
 
 for title, inside in ("development dates", lambda d: d < "2015-04-01"), ("dates scored before", lambda d: d >= "2015-04-01"):
     chosen = [p for p in pairs if inside(p["day"])]
-    print(title)
+    print(title + ", both calls with the split-five rhythm")
     print(f"  {'':<16}{'both have it':>14}{'both changed':>14}{'one changed':>13}{'both had it':>13}")
     for label, near in ("close", True), ("farther", False):
         group = [p for p in chosen if (p["lag"] <= 0.25 + EPS) == near]
@@ -92,4 +92,4 @@ for title, inside in ("development dates", lambda d: d < "2015-04-01"), ("dates 
         draws = sorted(excess(rng.choices(units, k=len(units))) for _ in range(DRAWS))
         print(f"  {label}: {excess(units):+.1f} points, 95% {draws[DRAWS // 40]:+.1f} to {draws[-DRAWS // 40 - 1]:+.1f}, {len(units)} exchanges drawn")
     changed = [f"{p['lines'][0]}/{p['lines'][1]} ({p['day']}, {1000 * p['lag']:.0f} ms)" for p in chosen if p["had"] == 0]
-    print("  both changed, lines: " + ", ".join(changed) + "\n")
+    print("  both changed, lines: " + ", ".join(changed))
