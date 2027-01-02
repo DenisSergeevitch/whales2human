@@ -131,6 +131,8 @@
 
 [T-5610 · The listener's side of W02](listener-side/README.md) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · [Plan](listener-side/plan.md) · Expect 818 cases, +0.3370 bits, p .0703, `VERDICT: not shown`.
 
+[T-5883 · Dropping entire click tracks](../theories/current/beat-track-loss.md) · [#5883](https://github.com/DenisSergeevitch/whales2human/pull/5883) · [Plan](beat-track-loss/plan.md) · [Program](beat-track-loss/analysis.py) · [Output](beat-track-loss/result.txt). Across 1,088,514 allowed two-track deletions the maximum was +.173 ms². Reaching 4.9 took 15 tracks, or 17 restricted to 11 January.
+
 [T-5503 · Why are the Norway side delays missing?](../theories/current/side-loss.md) · [Plan](side-loss/plan.md) · [Replay](../theories/current/side-loss.md#replay) · [Results](side-loss/results.txt) · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503)
 
 [T-5541 · Recover both interleaved click trains](interleaved-tracks/README.md) · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · Reconstruct groups with supplied times and with a detector, then check on single rows, collisions and echoes.
