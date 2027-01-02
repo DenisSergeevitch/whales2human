@@ -28,6 +28,8 @@ After that every step had a [plan](../experiments/twilight/README.md#the-plans) 
 | S9 over 1,526 m, -20% to +5% foretold | -13% (-22 to -2), 331 days | none planned |
 | Are GPS-tagged whales at the surface more often before sunrise? | +4% (-9 to +18), 128 whale-days | failed |
 
+One recorder of the fourth line, the third S1, stood 98 km farther east than the archive lists ([how we know](../experiments/gulf-recorder/README.md)), where the sun rises 4 minutes earlier. Counted again, without the files that were stored twice, the line reads -3% (-16 to +10) and still fails. Only this place was changed. One sheet of the crew has the four recorders from November 2019 on [17 to 30 km away](../experiments/gulf-recorder/README.md#why-the-four-fourth-places-stay). We do not follow it, and with it the line would read -4%.
+
 The guess about depth came from the failed fourth line. S3 was moved from 712 m to 1,375 m in May 2019, and its drop did not come along. The raw sound that then tested the guess is of the same mornings as that table, heard by another program in other minutes. It checks the ear and the measure, not new whales. The same holds for S9, where that table gave an unsure -23% (-52 to +9). S6 was new in place, years and instrument, and there the hole is missing. It lies only 42 km from S3 and in the same canyon area as MC, so depth alone does not decide.
 
 ## What else could make it
