@@ -1,0 +1,55 @@
+confirmed 69 rows 33 18 with earlier step
+scaled contrast from case file alone 589/20
+per case paired days 4
+  clean all cases 33 beginnings 17 outcomes 31
+  clean paired cases 9 beginnings 5 outcomes 9
+  faint all cases 18 beginnings 9 outcomes 18
+  faint paired cases 17 beginnings 8 outcomes 17
+   old_excess prior_abs scaled_excess continuation_error equal_spans
+   20181129 clean 1 faint 1 +122.000000 +9.000000 +113.000000 -117.000000 NA
+   20181218 clean 1 faint 3 -2.466667 -15.266667 +12.800000 -12.666667 NA
+   20191003 clean 1 faint 2 +36.000000 +28.000000 +8.000000 -32.000000 NA
+   20191004 clean 2 faint 2 +5.333333 +21.333333 -16.000000 -42.666667 NA
+   mean +40.216667 +10.766667 +29.450000 -51.083333 NA
+   omit 20181129 +12.955556 +11.355556 +1.600000 -29.111111 NA
+   omit 20181218 +54.444444 +19.444444 +35.000000 -63.888889 NA
+   omit 20191003 +41.622222 +5.022222 +36.600000 -57.444444 NA
+   omit 20191004 +51.844444 +7.244444 +44.600000 -53.888889 NA
+per beginning paired days 4
+  clean all cases 33 beginnings 17 outcomes 31
+  clean paired cases 9 beginnings 5 outcomes 9
+  faint all cases 18 beginnings 9 outcomes 18
+  faint paired cases 17 beginnings 8 outcomes 17
+   old_excess prior_abs scaled_excess continuation_error equal_spans
+   20181129 clean 1 faint 1 +122.000000 +9.000000 +113.000000 -117.000000 NA
+   20181218 clean 1 faint 3 +2.288889 -16.933333 +19.222222 -25.755556 NA
+   20191003 clean 1 faint 2 +36.000000 +28.000000 +8.000000 -32.000000 NA
+   20191004 clean 2 faint 2 +18.000000 +14.000000 +4.000000 -34.000000 NA
+   mean +44.572222 +8.516667 +36.055556 -52.188889 NA
+   omit 20181129 +18.762963 +8.355556 +10.407407 -30.585185 NA
+   omit 20181218 +58.666667 +17.000000 +41.666667 -61.000000 NA
+   omit 20191003 +47.429630 +2.022222 +45.407407 -58.918519 NA
+   omit 20191004 +53.429630 +6.688889 +46.740741 -58.251852 NA
+per case paired days 2
+  clean all cases 20 beginnings 11 outcomes 18
+  clean paired cases 5 beginnings 2 outcomes 5
+  faint all cases 11 beginnings 7 outcomes 11
+  faint paired cases 7 beginnings 3 outcomes 7
+   old_excess prior_abs scaled_excess continuation_error equal_spans
+   20181218 clean 1 faint 2 +10.533333 -19.066667 +29.600000 -49.066667 +22.133333
+   20191004 clean 1 faint 1 -20.000000 +36.000000 -56.000000 -60.000000 -86.000000
+   mean -4.733333 +8.466667 -13.200000 -54.533333 -31.933333
+   omit 20181218 -20.000000 +36.000000 -56.000000 -60.000000 -86.000000
+   omit 20191004 +10.533333 -19.066667 +29.600000 -49.066667 +22.133333
+per beginning paired days 2
+  clean all cases 20 beginnings 11 outcomes 18
+  clean paired cases 5 beginnings 2 outcomes 5
+  faint all cases 11 beginnings 7 outcomes 11
+  faint paired cases 7 beginnings 3 outcomes 7
+   old_excess prior_abs scaled_excess continuation_error equal_spans
+   20181218 clean 1 faint 2 +11.166667 -19.666667 +30.833333 -50.500000 +24.666667
+   20191004 clean 1 faint 1 -20.000000 +36.000000 -56.000000 -60.000000 -86.000000
+   mean -4.416667 +8.166667 -12.583333 -55.250000 -30.666667
+   omit 20181218 -20.000000 +36.000000 -56.000000 -60.000000 -86.000000
+   omit 20191004 +11.166667 -19.666667 +30.833333 -50.500000 +24.666667
+support, span, total change -44.950000 -27.200000 -72.150000

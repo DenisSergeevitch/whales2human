@@ -27,6 +27,8 @@
 
 [T-5626 · FK01 background](fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions.
 
+[T-5897 · Equal time spans around a clean beginning](equal-depth-spans.md) · [#5897](https://github.com/DenisSergeevitch/whales2human/pull/5897) · Doubling the earlier step leaves +29.45 m or +1.60 m without 29 November. Actual two-step histories leave two dates, +22.13 and −86.00 m.
+
 [T-5618 · CI01 card change](ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s.
 
 [T-5627 · OC02 spectral step](oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.

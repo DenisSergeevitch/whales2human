@@ -171,6 +171,8 @@
 
 [T-4992 · A second channel pair at locked times](joint-rescue/held-result.md) · [#5470](https://github.com/DenisSergeevitch/whales2human/pull/5470) · At 131 alarms each, H missed 15,918 weak views versus 15,916 for B. The sole extra weak hit on an unchanged background at frozen cuts persisted without the target. [Sensitivity check](../experiments/joint-rescue/held-transfer.md). At a K cutoff selected on development backgrounds, check alarms fell from 131 to 102 and weak hits from 84 to 64. Every transferred decision matched E alone on 64,000 synthetic check views, leaving no extra hits for target removal.
 
+[T-5897 · Equal time spans around a clean beginning](../theories/failed/equal-depth-spans.md) · [#5897](https://github.com/DenisSergeevitch/whales2human/pull/5897) · [Plan](equal-depth-spans/plan.md) · [Program](equal-depth-spans/analysis.py) · [Output](equal-depth-spans/result.txt). Doubling the earlier step leaves +29.45 m or +1.60 m without 29 November. Actual two-step histories leave two dates, +22.13 and −86.00 m.
+
 [T-5072 · First sustained change of depth](still-exit/README.md) checks first crossings and every smaller weight on gap order.
 
 [T-5278 · Cross Seamount timing](cross-offset/README.md) · [#5340](https://github.com/DenisSergeevitch/whales2human/pull/5340) · [Plan](cross-offset/plan.md) · [Scores](cross-offset/output.txt)
