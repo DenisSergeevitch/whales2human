@@ -1,0 +1,222 @@
+CELL world=W0 size=7 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=220000-220999 cues=1231.4
+Tn null 123/2000   6.15% Wilson z=1.96  5.1788- 7.2893 too-generous nominal05 193/1000  19.30% Wilson z=1.96 16.9733-21.8617 nominal10 291/1000  29.10% honest 169/1000  16.90% cut=0.039801
+In null 120/2000   6.00% Wilson z=1.96  5.0411- 7.1276 too-generous nominal05 195/1000  19.50% Wilson z=1.96 17.1630-22.0705 nominal10 308/1000  30.80% honest 179/1000  17.90% cut=0.039801
+Zt null 81/2000   4.05% Wilson z=1.96  3.2705- 5.0057 holds nominal05 110/1000  11.00% Wilson z=1.96  9.2079-13.0906 nominal10 236/1000  23.60% honest 140/1000  14.00% cut=0.062202
+Mp null 167/2000   8.35% Wilson z=1.96  7.2160- 9.6437 too-generous nominal05 258/1000  25.80% Wilson z=1.96 23.1844-28.6009 nominal10 363/1000  36.30% honest 179/1000  17.90% cut=0.019900
+Rf null 109/2000   5.45% Wilson z=1.96  4.5378- 6.5330 holds nominal05 141/1000  14.10% Wilson z=1.96 12.0801-16.3947 nominal10 225/1000  22.50% honest 120/1000  12.00% cut=0.039801
+CELL world=W0 size=10 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=221000-221999 cues=1733.9
+Tn null 96/2000   4.80% Wilson z=1.96  3.9467- 5.8266 holds nominal05 243/1000  24.30% Wilson z=1.96 21.7433-27.0534 nominal10 361/1000  36.10% honest 243/1000  24.30% cut=0.049751
+In null 110/2000   5.50% Wilson z=1.96  4.5835- 6.5872 holds nominal05 251/1000  25.10% Wilson z=1.96 22.5113-27.8792 nominal10 362/1000  36.20% honest 226/1000  22.60% cut=0.039801
+Zt null 84/2000   4.20% Wilson z=1.96  3.4051- 5.1705 holds nominal05 189/1000  18.90% Wilson z=1.96 16.5941-21.4439 nominal10 324/1000  32.40% honest 214/1000  21.40% cut=0.058288
+Mp null 156/2000   7.80% Wilson z=1.96  6.7039- 9.0579 too-generous nominal05 337/1000  33.70% Wilson z=1.96 30.8376-36.6872 nominal10 426/1000  42.60% honest 268/1000  26.80% cut=0.029851
+Rf null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 195/1000  19.50% Wilson z=1.96 17.1630-22.0705 nominal10 296/1000  29.60% honest 195/1000  19.50% cut=0.049751
+CELL world=W0 size=14 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=222000-222999 cues=2450.4
+Tn null 113/2000   5.65% Wilson z=1.96  4.7205- 6.7495 holds nominal05 326/1000  32.60% Wilson z=1.96 29.7661-35.5671 nominal10 444/1000  44.40% honest 294/1000  29.40% cut=0.039801
+In null 107/2000   5.35% Wilson z=1.96  4.4466- 6.4246 holds nominal05 356/1000  35.60% Wilson z=1.96 32.6926-38.6177 nominal10 453/1000  45.30% honest 314/1000  31.40% cut=0.039801
+Zt null 85/2000   4.25% Wilson z=1.96  3.4501- 5.2253 holds nominal05 273/1000  27.30% Wilson z=1.96 24.6295-30.1442 nominal10 438/1000  43.80% honest 300/1000  30.00% cut=0.056271
+Mp null 159/2000   7.95% Wilson z=1.96  6.8434- 9.2178 too-generous nominal05 439/1000  43.90% Wilson z=1.96 40.8533-46.9934 nominal10 540/1000  54.00% honest 325/1000  32.50% cut=0.019900
+Rf null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 248/1000  24.80% Wilson z=1.96 22.2232-27.5697 nominal10 380/1000  38.00% honest 248/1000  24.80% cut=0.049751
+CELL world=W0 size=20 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=223000-223999 cues=3471.2
+Tn null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 422/1000  42.20% Wilson z=1.96 39.1745-45.2852 nominal10 544/1000  54.40% honest 422/1000  42.20% cut=0.049751
+In null 100/2000   5.00% Wilson z=1.96  4.1281- 6.0444 holds nominal05 433/1000  43.30% Wilson z=1.96 40.2603-46.3909 nominal10 563/1000  56.30% honest 433/1000  43.30% cut=0.049751
+Zt null 91/2000   4.55% Wilson z=1.96  3.7205- 5.5538 holds nominal05 381/1000  38.10% Wilson z=1.96 35.1410-41.1501 nominal10 522/1000  52.20% honest 400/1000  40.00% cut=0.054645
+Mp null 170/2000   8.50% Wilson z=1.96  7.3559- 9.8032 too-generous nominal05 569/1000  56.90% Wilson z=1.96 53.8100-59.9372 nominal10 679/1000  67.90% honest 422/1000  42.20% cut=0.019900
+Rf null 107/2000   5.35% Wilson z=1.96  4.4466- 6.4246 holds nominal05 344/1000  34.40% Wilson z=1.96 31.5204-37.3990 nominal10 480/1000  48.00% honest 313/1000  31.30% cut=0.039801
+CELL world=W0 size=29 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=224000-224999 cues=5064.3
+Tn null 117/2000   5.85% Wilson z=1.96  4.9036- 6.9657 holds nominal05 531/1000  53.10% Wilson z=1.96 50.0010-56.1753 nominal10 657/1000  65.70% honest 469/1000  46.90% cut=0.039801
+In null 114/2000   5.70% Wilson z=1.96  4.7663- 6.8036 holds nominal05 542/1000  54.20% Wilson z=1.96 51.1017-57.2661 nominal10 681/1000  68.10% honest 510/1000  51.00% cut=0.039801
+Zt null 86/2000   4.30% Wilson z=1.96  3.4951- 5.2801 holds nominal05 522/1000  52.20% Wilson z=1.96 49.1015-55.2817 nominal10 663/1000  66.30% honest 543/1000  54.30% cut=0.056208
+Mp null 171/2000   8.55% Wilson z=1.96  7.4026- 9.8564 too-generous nominal05 734/1000  73.40% Wilson z=1.96 70.5755-76.0454 nominal10 829/1000  82.90% honest 577/1000  57.70% cut=0.019900
+Rf null 105/2000   5.25% Wilson z=1.96  4.3555- 6.3161 holds nominal05 452/1000  45.20% Wilson z=1.96 42.1395-48.2972 nominal10 606/1000  60.60% honest 412/1000  41.20% cut=0.039801
+CELL world=W0 size=29r gap=none how=silence share=0.1 studies=1000 sets=200 seeds=225000-225999 cues=5059.8
+Tn null 111/2000   5.55% Wilson z=1.96  4.6291- 6.6413 holds nominal05 531/1000  53.10% Wilson z=1.96 50.0010-56.1753 nominal10 650/1000  65.00% honest 489/1000  48.90% cut=0.039801
+In null 105/2000   5.25% Wilson z=1.96  4.3555- 6.3161 holds nominal05 534/1000  53.40% Wilson z=1.96 50.3010-56.4730 nominal10 666/1000  66.60% honest 496/1000  49.60% cut=0.039801
+Zt null 91/2000   4.55% Wilson z=1.96  3.7205- 5.5538 holds nominal05 500/1000  50.00% Wilson z=1.96 46.9069-53.0931 nominal10 625/1000  62.50% honest 510/1000  51.00% cut=0.054057
+Mp null 165/2000   8.25% Wilson z=1.96  7.1228- 9.5373 too-generous nominal05 701/1000  70.10% Wilson z=1.96 67.1899-72.8563 nominal10 792/1000  79.20% honest 567/1000  56.70% cut=0.019900
+Rf null 103/2000   5.15% Wilson z=1.96  4.2645- 6.2075 holds nominal05 466/1000  46.60% Wilson z=1.96 43.5270-49.6990 nominal10 593/1000  59.30% honest 409/1000  40.90% cut=0.039801
+CELL world=W1 size=7 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=226000-226999 cues=1415.3
+Tn null 184/2000   9.20% Wilson z=1.96  8.0103-10.5461 too-generous nominal05 395/1000  39.50% Wilson z=1.96 36.5158-42.5646 nominal10 500/1000  50.00% honest 288/1000  28.80% cut=0.019900
+In null 170/2000   8.50% Wilson z=1.96  7.3559- 9.8032 too-generous nominal05 506/1000  50.60% Wilson z=1.96 47.5048-53.6906 nominal10 633/1000  63.30% honest 372/1000  37.20% cut=0.019900
+Zt null 75/2000   3.75% Wilson z=1.96  3.0021- 4.6752 too-strict nominal05 196/1000  19.60% Wilson z=1.96 17.2579-22.1748 nominal10 348/1000  34.80% honest 227/1000  22.70% cut=0.059812
+Mp null 247/2000  12.35% Wilson z=1.96 10.9798-13.8646 too-generous nominal05 522/1000  52.20% Wilson z=1.96 49.1015-55.2817 nominal10 620/1000  62.00% honest 308/1000  30.80% cut=0.009950
+Rf null 83/2000   4.15% Wilson z=1.96  3.3602- 5.1156 holds nominal05 291/1000  29.10% Wilson z=1.96 26.3689-31.9910 nominal10 394/1000  39.40% honest 291/1000  29.10% cut=0.049751
+CELL world=W1 size=10 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=227000-227999 cues=2041.1
+Tn null 189/2000   9.45% Wilson z=1.96  8.2446-10.8109 too-generous nominal05 529/1000  52.90% Wilson z=1.96 49.8010-55.9768 nominal10 633/1000  63.30% honest 400/1000  40.00% cut=0.019900
+In null 188/2000   9.40% Wilson z=1.96  8.1977-10.7580 too-generous nominal05 688/1000  68.80% Wilson z=1.96 65.8610-71.5951 nominal10 779/1000  77.90% honest 545/1000  54.50% cut=0.019900
+Zt null 82/2000   4.10% Wilson z=1.96  3.3153- 5.0607 holds nominal05 296/1000  29.60% Wilson z=1.96 26.8530-32.5031 nominal10 479/1000  47.90% honest 358/1000  35.80% cut=0.061229
+Mp null 225/2000  11.25% Wilson z=1.96  9.9388-12.7098 too-generous nominal05 684/1000  68.40% Wilson z=1.96 65.4527-71.2065 nominal10 765/1000  76.50% honest 447/1000  44.70% cut=0.009950
+Rf null 93/2000   4.65% Wilson z=1.96  3.8109- 5.6630 holds nominal05 408/1000  40.80% Wilson z=1.96 37.7947-43.8757 nominal10 550/1000  55.00% honest 408/1000  40.80% cut=0.049751
+CELL world=W1 size=14 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=228000-228999 cues=2837.8
+Tn null 182/2000   9.10% Wilson z=1.96  7.9167-10.4401 too-generous nominal05 635/1000  63.50% Wilson z=1.96 60.4697-66.4270 nominal10 740/1000  74.00% honest 496/1000  49.60% cut=0.019900
+In null 215/2000  10.75% Wilson z=1.96  9.4669-12.1836 too-generous nominal05 809/1000  80.90% Wilson z=1.96 78.3472-83.2163 nominal10 883/1000  88.30% honest 553/1000  55.30% cut=0.009950
+Zt null 81/2000   4.05% Wilson z=1.96  3.2705- 5.0057 holds nominal05 455/1000  45.50% Wilson z=1.96 42.4366-48.5978 nominal10 628/1000  62.80% honest 492/1000  49.20% cut=0.060669
+Mp null 233/2000  11.65% Wilson z=1.96 10.3169-13.1302 too-generous nominal05 777/1000  77.70% Wilson z=1.96 75.0168-80.1712 nominal10 857/1000  85.70% honest 578/1000  57.80% cut=0.009950
+Rf null 78/2000   3.90% Wilson z=1.96  3.1361- 4.8406 too-strict nominal05 540/1000  54.00% Wilson z=1.96 50.9015-57.0679 nominal10 676/1000  67.60% honest 540/1000  54.00% cut=0.049751
+CELL world=W1 size=20 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=229000-229999 cues=4045.1
+Tn null 179/2000   8.95% Wilson z=1.96  7.7763-10.2811 too-generous nominal05 761/1000  76.10% Wilson z=1.96 73.3600-78.6403 nominal10 843/1000  84.30% honest 628/1000  62.80% cut=0.019900
+In null 242/2000  12.10% Wilson z=1.96 10.7429-13.6025 too-generous nominal05 906/1000  90.60% Wilson z=1.96 88.6326-92.2566 nominal10 949/1000  94.90% honest 756/1000  75.60% cut=0.009950
+Zt null 78/2000   3.90% Wilson z=1.96  3.1361- 4.8406 too-strict nominal05 618/1000  61.80% Wilson z=1.96 58.7488-64.7609 nominal10 745/1000  74.50% honest 664/1000  66.40% cut=0.064279
+Mp null 213/2000  10.65% Wilson z=1.96  9.3727-12.0782 too-generous nominal05 893/1000  89.30% Wilson z=1.96 87.2315-91.0677 nominal10 930/1000  93.00% honest 745/1000  74.50% cut=0.009950
+Rf null 83/2000   4.15% Wilson z=1.96  3.3602- 5.1156 holds nominal05 686/1000  68.60% Wilson z=1.96 65.6568-71.4008 nominal10 794/1000  79.40% honest 686/1000  68.60% cut=0.049751
+CELL world=W1 size=29 gap=none how=silence share=0.1 studies=1000 sets=200 seeds=230000-230999 cues=5854.7
+Tn null 163/2000   8.15% Wilson z=1.96  7.0296- 9.4309 too-generous nominal05 886/1000  88.60% Wilson z=1.96 86.4807-90.4239 nominal10 936/1000  93.60% honest 802/1000  80.20% cut=0.019900
+In null 335/2000  16.75% Wilson z=1.96 15.1775-18.4500 too-generous nominal05 981/1000  98.10% Wilson z=1.96 97.0515-98.7803 nominal10 993/1000  99.30% honest=missing
+Zt null 77/2000   3.85% Wilson z=1.96  3.0914- 4.7855 too-strict nominal05 800/1000  80.00% Wilson z=1.96 77.4081-82.3623 nominal10 881/1000  88.10% honest 817/1000  81.70% cut=0.060819
+Mp null 236/2000  11.80% Wilson z=1.96 10.4588-13.2877 too-generous nominal05 964/1000  96.40% Wilson z=1.96 95.0564-97.3885 nominal10 980/1000  98.00% honest 881/1000  88.10% cut=0.009950
+Rf null 90/2000   4.50% Wilson z=1.96  3.6754- 5.4991 holds nominal05 815/1000  81.50% Wilson z=1.96 78.9743-83.7846 nominal10 900/1000  90.00% honest 815/1000  81.50% cut=0.049751
+CELL world=W1 size=29r gap=none how=silence share=0.1 studies=1000 sets=200 seeds=231000-231999 cues=5856.8
+Tn null 166/2000   8.30% Wilson z=1.96  7.1694- 9.5905 too-generous nominal05 866/1000  86.60% Wilson z=1.96 84.3479-88.5719 nominal10 910/1000  91.00% honest 790/1000  79.00% cut=0.019900
+In null 322/2000  16.10% Wilson z=1.96 14.5544-17.7755 too-generous nominal05 967/1000  96.70% Wilson z=1.96 95.4018-97.6407 nominal10 983/1000  98.30% honest 878/1000  87.80% cut=0.009950
+Zt null 86/2000   4.30% Wilson z=1.96  3.4951- 5.2801 holds nominal05 789/1000  78.90% Wilson z=1.96 76.2629-81.3159 nominal10 868/1000  86.80% honest 801/1000  80.10% cut=0.056555
+Mp null 247/2000  12.35% Wilson z=1.96 10.9798-13.8646 too-generous nominal05 947/1000  94.70% Wilson z=1.96 93.1325-95.9254 nominal10 977/1000  97.70% honest 858/1000  85.80% cut=0.009950
+Rf null 92/2000   4.60% Wilson z=1.96  3.7657- 5.6084 holds nominal05 819/1000  81.90% Wilson z=1.96 79.3930-84.1628 nominal10 898/1000  89.80% honest 819/1000  81.90% cut=0.049751
+CELL world=W0 size=7 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=100000-100999 cues=1233.7
+Tn null 123/2000   6.15% Wilson z=1.96  5.1788- 7.2893 too-generous nominal05 465/1000  46.50% Wilson z=1.96 43.4279-49.5989 nominal10 603/1000  60.30% honest 435/1000  43.50% cut=0.039801
+In null 120/2000   6.00% Wilson z=1.96  5.0411- 7.1276 too-generous nominal05 513/1000  51.30% Wilson z=1.96 48.2030-54.3871 nominal10 638/1000  63.80% honest 477/1000  47.70% cut=0.039801
+Zt null 81/2000   4.05% Wilson z=1.96  3.2705- 5.0057 holds nominal05 318/1000  31.80% Wilson z=1.96 28.9879-34.7514 nominal10 492/1000  49.20% honest 360/1000  36.00% cut=0.062202
+Mp null 167/2000   8.35% Wilson z=1.96  7.2160- 9.6437 too-generous nominal05 661/1000  66.10% Wilson z=1.96 63.1094-68.9674 nominal10 765/1000  76.50% honest 506/1000  50.60% cut=0.019900
+Rf null 109/2000   5.45% Wilson z=1.96  4.5378- 6.5330 holds nominal05 384/1000  38.40% Wilson z=1.96 35.4354-41.4534 nominal10 522/1000  52.20% honest 345/1000  34.50% cut=0.039801
+CELL world=W0 size=10 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=233000-233999 cues=1750.0
+Tn null 96/2000   4.80% Wilson z=1.96  3.9467- 5.8266 holds nominal05 567/1000  56.70% Wilson z=1.96 53.6091-59.7397 nominal10 674/1000  67.40% honest 567/1000  56.70% cut=0.049751
+In null 110/2000   5.50% Wilson z=1.96  4.5835- 6.5872 holds nominal05 589/1000  58.90% Wilson z=1.96 55.8220-61.9098 nominal10 688/1000  68.80% honest 552/1000  55.20% cut=0.039801
+Zt null 84/2000   4.20% Wilson z=1.96  3.4051- 5.1705 holds nominal05 463/1000  46.30% Wilson z=1.96 43.2295-49.3988 nominal10 635/1000  63.50% honest 505/1000  50.50% cut=0.058288
+Mp null 156/2000   7.80% Wilson z=1.96  6.7039- 9.0579 too-generous nominal05 754/1000  75.40% Wilson z=1.96 72.6368-77.9688 nominal10 837/1000  83.70% honest 688/1000  68.80% cut=0.029851
+Rf null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 479/1000  47.90% Wilson z=1.96 44.8177-50.9984 nominal10 615/1000  61.50% honest 479/1000  47.90% cut=0.049751
+CELL world=W0 size=14 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=234000-234999 cues=2468.1
+Tn null 113/2000   5.65% Wilson z=1.96  4.7205- 6.7495 holds nominal05 736/1000  73.60% Wilson z=1.96 70.7813-76.2380 nominal10 841/1000  84.10% honest 708/1000  70.80% cut=0.039801
+In null 107/2000   5.35% Wilson z=1.96  4.4466- 6.4246 holds nominal05 764/1000  76.40% Wilson z=1.96 73.6702-78.9277 nominal10 845/1000  84.50% honest 732/1000  73.20% cut=0.039801
+Zt null 85/2000   4.25% Wilson z=1.96  3.4501- 5.2253 holds nominal05 682/1000  68.20% Wilson z=1.96 65.2486-71.0121 nominal10 808/1000  80.80% honest 704/1000  70.40% cut=0.056271
+Mp null 159/2000   7.95% Wilson z=1.96  6.8434- 9.2178 too-generous nominal05 904/1000  90.40% Wilson z=1.96 88.4164-92.0743 nominal10 950/1000  95.00% honest 828/1000  82.80% cut=0.019900
+Rf null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 662/1000  66.20% Wilson z=1.96 63.2111-69.0649 nominal10 787/1000  78.70% honest 662/1000  66.20% cut=0.049751
+CELL world=W0 size=20 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=235000-235999 cues=3484.7
+Tn null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 863/1000  86.30% Wilson z=1.96 84.0294-88.2927 nominal10 913/1000  91.30% honest 863/1000  86.30% cut=0.049751
+In null 100/2000   5.00% Wilson z=1.96  4.1281- 6.0444 holds nominal05 872/1000  87.20% Wilson z=1.96 84.9860-89.1293 nominal10 923/1000  92.30% honest 872/1000  87.20% cut=0.049751
+Zt null 91/2000   4.55% Wilson z=1.96  3.7205- 5.5538 holds nominal05 813/1000  81.30% Wilson z=1.96 78.7652-83.5953 nominal10 897/1000  89.70% honest 824/1000  82.40% cut=0.054645
+Mp null 170/2000   8.50% Wilson z=1.96  7.3559- 9.8032 too-generous nominal05 964/1000  96.40% Wilson z=1.96 95.0564-97.3885 nominal10 986/1000  98.60% honest 927/1000  92.70% cut=0.019900
+Rf null 107/2000   5.35% Wilson z=1.96  4.4466- 6.4246 holds nominal05 822/1000  82.20% Wilson z=1.96 79.7073-84.4463 nominal10 892/1000  89.20% honest 791/1000  79.10% cut=0.039801
+CELL world=W0 size=29 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=102000-102999 cues=5066.8
+Tn null 117/2000   5.85% Wilson z=1.96  4.9036- 6.9657 holds nominal05 954/1000  95.40% Wilson z=1.96 93.9187-96.5338 nominal10 977/1000  97.70% honest 940/1000  94.00% cut=0.039801
+In null 114/2000   5.70% Wilson z=1.96  4.7663- 6.8036 holds nominal05 951/1000  95.10% Wilson z=1.96 93.5809-96.2739 nominal10 976/1000  97.60% honest 945/1000  94.50% cut=0.039801
+Zt null 86/2000   4.30% Wilson z=1.96  3.4951- 5.2801 holds nominal05 936/1000  93.60% Wilson z=1.96 91.9099-94.9564 nominal10 966/1000  96.60% honest 943/1000  94.30% cut=0.056208
+Mp null 171/2000   8.55% Wilson z=1.96  7.4026- 9.8564 too-generous nominal05 996/1000  99.60% Wilson z=1.96 98.9760-99.8443 nominal10 998/1000  99.80% honest 989/1000  98.90% cut=0.019900
+Rf null 105/2000   5.25% Wilson z=1.96  4.3555- 6.3161 holds nominal05 944/1000  94.40% Wilson z=1.96 92.7976-95.6625 nominal10 973/1000  97.30% honest 931/1000  93.10% cut=0.039801
+CELL world=W0 size=29r gap=none how=silence share=0.2 studies=1000 sets=200 seeds=237000-237999 cues=5104.7
+Tn null 111/2000   5.55% Wilson z=1.96  4.6291- 6.6413 holds nominal05 941/1000  94.10% Wilson z=1.96 92.4639-95.3986 nominal10 969/1000  96.90% honest 927/1000  92.70% cut=0.039801
+In null 105/2000   5.25% Wilson z=1.96  4.3555- 6.3161 holds nominal05 939/1000  93.90% Wilson z=1.96 92.2420-95.2220 nominal10 968/1000  96.80% honest 926/1000  92.60% cut=0.039801
+Zt null 91/2000   4.55% Wilson z=1.96  3.7205- 5.5538 holds nominal05 915/1000  91.50% Wilson z=1.96 89.6087-93.0737 nominal10 956/1000  95.60% honest 921/1000  92.10% cut=0.054057
+Mp null 165/2000   8.25% Wilson z=1.96  7.1228- 9.5373 too-generous nominal05 995/1000  99.50% Wilson z=1.96 98.8349-99.7862 nominal10 998/1000  99.80% honest 987/1000  98.70% cut=0.019900
+Rf null 103/2000   5.15% Wilson z=1.96  4.2645- 6.2075 holds nominal05 920/1000  92.00% Wilson z=1.96 90.1533-93.5252 nominal10 962/1000  96.20% honest 905/1000  90.50% cut=0.039801
+CELL world=W1 size=7 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=104000-104999 cues=1412.6
+Tn null 184/2000   9.20% Wilson z=1.96  8.0103-10.5461 too-generous nominal05 791/1000  79.10% Wilson z=1.96 76.4709-81.5064 nominal10 861/1000  86.10% honest 675/1000  67.50% cut=0.019900
+In null 170/2000   8.50% Wilson z=1.96  7.3559- 9.8032 too-generous nominal05 866/1000  86.60% Wilson z=1.96 84.3479-88.5719 nominal10 930/1000  93.00% honest 767/1000  76.70% cut=0.019900
+Zt null 75/2000   3.75% Wilson z=1.96  3.0021- 4.6752 too-strict nominal05 478/1000  47.80% Wilson z=1.96 44.7183-50.8985 nominal10 677/1000  67.70% honest 530/1000  53.00% cut=0.059812
+Mp null 247/2000  12.35% Wilson z=1.96 10.9798-13.8646 too-generous nominal05 903/1000  90.30% Wilson z=1.96 88.3084-91.9831 nominal10 934/1000  93.40% honest 770/1000  77.00% cut=0.009950
+Rf null 83/2000   4.15% Wilson z=1.96  3.3602- 5.1156 holds nominal05 683/1000  68.30% Wilson z=1.96 65.3506-71.1093 nominal10 796/1000  79.60% honest 683/1000  68.30% cut=0.049751
+CELL world=W1 size=10 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=239000-239999 cues=2007.3
+Tn null 189/2000   9.45% Wilson z=1.96  8.2446-10.8109 too-generous nominal05 886/1000  88.60% Wilson z=1.96 86.4807-90.4239 nominal10 933/1000  93.30% honest 805/1000  80.50% cut=0.019900
+In null 188/2000   9.40% Wilson z=1.96  8.1977-10.7580 too-generous nominal05 942/1000  94.20% Wilson z=1.96 92.5750-95.4867 nominal10 973/1000  97.30% honest 872/1000  87.20% cut=0.019900
+Zt null 82/2000   4.10% Wilson z=1.96  3.3153- 5.0607 holds nominal05 705/1000  70.50% Wilson z=1.96 67.5993-73.2438 nominal10 847/1000  84.70% honest 748/1000  74.80% cut=0.061229
+Mp null 225/2000  11.25% Wilson z=1.96  9.9388-12.7098 too-generous nominal05 965/1000  96.50% Wilson z=1.96 95.1713-97.4728 nominal10 977/1000  97.70% honest 877/1000  87.70% cut=0.009950
+Rf null 93/2000   4.65% Wilson z=1.96  3.8109- 5.6630 holds nominal05 830/1000  83.00% Wilson z=1.96 80.5465-85.2009 nominal10 896/1000  89.60% honest 830/1000  83.00% cut=0.049751
+CELL world=W1 size=14 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=240000-240999 cues=2834.1
+Tn null 182/2000   9.10% Wilson z=1.96  7.9167-10.4401 too-generous nominal05 965/1000  96.50% Wilson z=1.96 95.1713-97.4728 nominal10 982/1000  98.20% honest 926/1000  92.60% cut=0.019900
+In null 215/2000  10.75% Wilson z=1.96  9.4669-12.1836 too-generous nominal05 981/1000  98.10% Wilson z=1.96 97.0515-98.7803 nominal10 993/1000  99.30% honest 924/1000  92.40% cut=0.009950
+Zt null 81/2000   4.05% Wilson z=1.96  3.2705- 5.0057 holds nominal05 900/1000  90.00% Wilson z=1.96 87.9848-91.7091 nominal10 952/1000  95.20% honest 921/1000  92.10% cut=0.060669
+Mp null 233/2000  11.65% Wilson z=1.96 10.3169-13.1302 too-generous nominal05 992/1000  99.20% Wilson z=1.96 98.4293-99.5941 nominal10 998/1000  99.80% honest 959/1000  95.90% cut=0.009950
+Rf null 78/2000   3.90% Wilson z=1.96  3.1361- 4.8406 too-strict nominal05 940/1000  94.00% Wilson z=1.96 92.3529-95.3104 nominal10 968/1000  96.80% honest 940/1000  94.00% cut=0.049751
+CELL world=W1 size=20 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=241000-241999 cues=4062.7
+Tn null 179/2000   8.95% Wilson z=1.96  7.7763-10.2811 too-generous nominal05 996/1000  99.60% Wilson z=1.96 98.9760-99.8443 nominal10 999/1000  99.90% honest 981/1000  98.10% cut=0.019900
+In null 242/2000  12.10% Wilson z=1.96 10.7429-13.6025 too-generous nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 999/1000  99.90% honest 986/1000  98.60% cut=0.009950
+Zt null 78/2000   3.90% Wilson z=1.96  3.1361- 4.8406 too-strict nominal05 974/1000  97.40% Wilson z=1.96 96.2176-98.2196 nominal10 988/1000  98.80% honest 977/1000  97.70% cut=0.064279
+Mp null 213/2000  10.65% Wilson z=1.96  9.3727-12.0782 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 991/1000  99.10% cut=0.009950
+Rf null 83/2000   4.15% Wilson z=1.96  3.3602- 5.1156 holds nominal05 980/1000  98.00% Wilson z=1.96 96.9310-98.7016 nominal10 996/1000  99.60% honest 980/1000  98.00% cut=0.049751
+CELL world=W1 size=29 gap=none how=silence share=0.2 studies=1000 sets=200 seeds=106000-106999 cues=5864.0
+Tn null 163/2000   8.15% Wilson z=1.96  7.0296- 9.4309 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+In null 335/2000  16.75% Wilson z=1.96 15.1775-18.4500 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest=missing
+Zt null 77/2000   3.85% Wilson z=1.96  3.0914- 4.7855 too-strict nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.060819
+Mp null 236/2000  11.80% Wilson z=1.96 10.4588-13.2877 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Rf null 90/2000   4.50% Wilson z=1.96  3.6754- 5.4991 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+CELL world=W1 size=29r gap=none how=silence share=0.2 studies=1000 sets=200 seeds=243000-243999 cues=5903.8
+Tn null 166/2000   8.30% Wilson z=1.96  7.1694- 9.5905 too-generous nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 1000/1000 100.00% honest 998/1000  99.80% cut=0.019900
+In null 322/2000  16.10% Wilson z=1.96 14.5544-17.7755 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 998/1000  99.80% cut=0.009950
+Zt null 86/2000   4.30% Wilson z=1.96  3.4951- 5.2801 holds nominal05 995/1000  99.50% Wilson z=1.96 98.8349-99.7862 nominal10 997/1000  99.70% honest 995/1000  99.50% cut=0.056555
+Mp null 247/2000  12.35% Wilson z=1.96 10.9798-13.8646 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 999/1000  99.90% cut=0.009950
+Rf null 92/2000   4.60% Wilson z=1.96  3.7657- 5.6084 holds nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 999/1000  99.90% honest 999/1000  99.90% cut=0.049751
+CELL world=W0 size=7 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=108000-108999 cues=1224.4
+Tn null 123/2000   6.15% Wilson z=1.96  5.1788- 7.2893 too-generous nominal05 891/1000  89.10% Wilson z=1.96 87.0167-90.8840 nominal10 936/1000  93.60% honest 873/1000  87.30% cut=0.039801
+In null 120/2000   6.00% Wilson z=1.96  5.0411- 7.1276 too-generous nominal05 907/1000  90.70% Wilson z=1.96 88.7408-92.3477 nominal10 938/1000  93.80% honest 891/1000  89.10% cut=0.039801
+Zt null 81/2000   4.05% Wilson z=1.96  3.2705- 5.0057 holds nominal05 665/1000  66.50% Wilson z=1.96 63.5163-69.3574 nominal10 869/1000  86.90% honest 740/1000  74.00% cut=0.062202
+Mp null 167/2000   8.35% Wilson z=1.96  7.2160- 9.6437 too-generous nominal05 985/1000  98.50% Wilson z=1.96 97.5399-99.0889 nominal10 991/1000  99.10% honest 969/1000  96.90% cut=0.019900
+Rf null 109/2000   5.45% Wilson z=1.96  4.5378- 6.5330 holds nominal05 839/1000  83.90% Wilson z=1.96 81.4930-86.0476 nominal10 910/1000  91.00% honest 818/1000  81.80% cut=0.039801
+CELL world=W0 size=10 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=245000-245999 cues=1752.9
+Tn null 96/2000   4.80% Wilson z=1.96  3.9467- 5.8266 holds nominal05 971/1000  97.10% Wilson z=1.96 95.8661-97.9734 nominal10 989/1000  98.90% honest 971/1000  97.10% cut=0.049751
+In null 110/2000   5.50% Wilson z=1.96  4.5835- 6.5872 holds nominal05 971/1000  97.10% Wilson z=1.96 95.8661-97.9734 nominal10 988/1000  98.80% honest 966/1000  96.60% cut=0.039801
+Zt null 84/2000   4.20% Wilson z=1.96  3.4051- 5.1705 holds nominal05 905/1000  90.50% Wilson z=1.96 88.5245-92.1655 nominal10 970/1000  97.00% honest 921/1000  92.10% cut=0.058288
+Mp null 156/2000   7.80% Wilson z=1.96  6.7039- 9.0579 too-generous nominal05 998/1000  99.80% Wilson z=1.96 99.2737-99.9451 nominal10 999/1000  99.90% honest 997/1000  99.70% cut=0.029851
+Rf null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 956/1000  95.60% Wilson z=1.96 94.1448-96.7062 nominal10 980/1000  98.00% honest 956/1000  95.60% cut=0.049751
+CELL world=W0 size=14 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=246000-246999 cues=2453.9
+Tn null 113/2000   5.65% Wilson z=1.96  4.7205- 6.7495 holds nominal05 988/1000  98.80% Wilson z=1.96 97.9143-99.3122 nominal10 997/1000  99.70% honest 988/1000  98.80% cut=0.039801
+In null 107/2000   5.35% Wilson z=1.96  4.4466- 6.4246 holds nominal05 992/1000  99.20% Wilson z=1.96 98.4293-99.5941 nominal10 995/1000  99.50% honest 988/1000  98.80% cut=0.039801
+Zt null 85/2000   4.25% Wilson z=1.96  3.4501- 5.2253 holds nominal05 988/1000  98.80% Wilson z=1.96 97.9143-99.3122 nominal10 997/1000  99.70% honest 991/1000  99.10% cut=0.056271
+Mp null 159/2000   7.95% Wilson z=1.96  6.8434- 9.2178 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+Rf null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 991/1000  99.10% Wilson z=1.96 98.2984-99.5258 nominal10 996/1000  99.60% honest 991/1000  99.10% cut=0.049751
+CELL world=W0 size=20 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=247000-247999 cues=3500.6
+Tn null 99/2000   4.95% Wilson z=1.96  4.0827- 5.9900 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+In null 100/2000   5.00% Wilson z=1.96  4.1281- 6.0444 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+Zt null 91/2000   4.55% Wilson z=1.96  3.7205- 5.5538 holds nominal05 997/1000  99.70% Wilson z=1.96 99.1217-99.8979 nominal10 1000/1000 100.00% honest 997/1000  99.70% cut=0.054645
+Mp null 170/2000   8.50% Wilson z=1.96  7.3559- 9.8032 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+Rf null 107/2000   5.35% Wilson z=1.96  4.4466- 6.4246 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+CELL world=W0 size=29 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=110000-110999 cues=5076.4
+Tn null 117/2000   5.85% Wilson z=1.96  4.9036- 6.9657 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+In null 114/2000   5.70% Wilson z=1.96  4.7663- 6.8036 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+Zt null 86/2000   4.30% Wilson z=1.96  3.4951- 5.2801 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.056208
+Mp null 171/2000   8.55% Wilson z=1.96  7.4026- 9.8564 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+Rf null 105/2000   5.25% Wilson z=1.96  4.3555- 6.3161 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+CELL world=W0 size=29r gap=none how=silence share=0.5 studies=1000 sets=200 seeds=249000-249999 cues=5102.9
+Tn null 111/2000   5.55% Wilson z=1.96  4.6291- 6.6413 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+In null 105/2000   5.25% Wilson z=1.96  4.3555- 6.3161 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+Zt null 91/2000   4.55% Wilson z=1.96  3.7205- 5.5538 holds nominal05 998/1000  99.80% Wilson z=1.96 99.2737-99.9451 nominal10 1000/1000 100.00% honest 998/1000  99.80% cut=0.054057
+Mp null 165/2000   8.25% Wilson z=1.96  7.1228- 9.5373 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+Rf null 103/2000   5.15% Wilson z=1.96  4.2645- 6.2075 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.039801
+CELL world=W1 size=7 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=112000-112999 cues=1413.1
+Tn null 184/2000   9.20% Wilson z=1.96  8.0103-10.5461 too-generous nominal05 995/1000  99.50% Wilson z=1.96 98.8349-99.7862 nominal10 1000/1000 100.00% honest 987/1000  98.70% cut=0.019900
+In null 170/2000   8.50% Wilson z=1.96  7.3559- 9.8032 too-generous nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 1000/1000 100.00% honest 995/1000  99.50% cut=0.019900
+Zt null 75/2000   3.75% Wilson z=1.96  3.0021- 4.6752 too-strict nominal05 800/1000  80.00% Wilson z=1.96 77.4081-82.3623 nominal10 948/1000  94.80% honest 844/1000  84.40% cut=0.059812
+Mp null 247/2000  12.35% Wilson z=1.96 10.9798-13.8646 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 998/1000  99.80% cut=0.009950
+Rf null 83/2000   4.15% Wilson z=1.96  3.3602- 5.1156 holds nominal05 994/1000  99.40% Wilson z=1.96 98.6972-99.7247 nominal10 998/1000  99.80% honest 994/1000  99.40% cut=0.049751
+CELL world=W1 size=10 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=251000-251999 cues=2013.2
+Tn null 189/2000   9.45% Wilson z=1.96  8.2446-10.8109 too-generous nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 1000/1000 100.00% honest 997/1000  99.70% cut=0.019900
+In null 188/2000   9.40% Wilson z=1.96  8.1977-10.7580 too-generous nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 999/1000  99.90% honest 998/1000  99.80% cut=0.019900
+Zt null 82/2000   4.10% Wilson z=1.96  3.3153- 5.0607 holds nominal05 978/1000  97.80% Wilson z=1.96 96.6914-98.5427 nominal10 997/1000  99.70% honest 993/1000  99.30% cut=0.061229
+Mp null 225/2000  11.25% Wilson z=1.96  9.9388-12.7098 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Rf null 93/2000   4.65% Wilson z=1.96  3.8109- 5.6630 holds nominal05 999/1000  99.90% Wilson z=1.96 99.4357-99.9823 nominal10 1000/1000 100.00% honest 999/1000  99.90% cut=0.049751
+CELL world=W1 size=14 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=252000-252999 cues=2842.4
+Tn null 182/2000   9.10% Wilson z=1.96  7.9167-10.4401 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+In null 215/2000  10.75% Wilson z=1.96  9.4669-12.1836 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Zt null 81/2000   4.05% Wilson z=1.96  3.2705- 5.0057 holds nominal05 998/1000  99.80% Wilson z=1.96 99.2737-99.9451 nominal10 1000/1000 100.00% honest 998/1000  99.80% cut=0.060669
+Mp null 233/2000  11.65% Wilson z=1.96 10.3169-13.1302 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Rf null 78/2000   3.90% Wilson z=1.96  3.1361- 4.8406 too-strict nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+CELL world=W1 size=20 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=253000-253999 cues=4034.8
+Tn null 179/2000   8.95% Wilson z=1.96  7.7763-10.2811 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+In null 242/2000  12.10% Wilson z=1.96 10.7429-13.6025 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Zt null 78/2000   3.90% Wilson z=1.96  3.1361- 4.8406 too-strict nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.064279
+Mp null 213/2000  10.65% Wilson z=1.96  9.3727-12.0782 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Rf null 83/2000   4.15% Wilson z=1.96  3.3602- 5.1156 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+CELL world=W1 size=29 gap=none how=silence share=0.5 studies=1000 sets=200 seeds=114000-114999 cues=5914.7
+Tn null 163/2000   8.15% Wilson z=1.96  7.0296- 9.4309 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+In null 335/2000  16.75% Wilson z=1.96 15.1775-18.4500 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest=missing
+Zt null 77/2000   3.85% Wilson z=1.96  3.0914- 4.7855 too-strict nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.060819
+Mp null 236/2000  11.80% Wilson z=1.96 10.4588-13.2877 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Rf null 90/2000   4.50% Wilson z=1.96  3.6754- 5.4991 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+CELL world=W1 size=29r gap=none how=silence share=0.5 studies=1000 sets=200 seeds=255000-255999 cues=5856.4
+Tn null 166/2000   8.30% Wilson z=1.96  7.1694- 9.5905 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.019900
+In null 322/2000  16.10% Wilson z=1.96 14.5544-17.7755 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Zt null 86/2000   4.30% Wilson z=1.96  3.4951- 5.2801 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.056555
+Mp null 247/2000  12.35% Wilson z=1.96 10.9798-13.8646 too-generous nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.009950
+Rf null 92/2000   4.60% Wilson z=1.96  3.7657- 5.6084 holds nominal05 1000/1000 100.00% Wilson z=1.96 99.6173-100.0000 nominal10 1000/1000 100.00% honest 1000/1000 100.00% cut=0.049751
+LADDER world=W0 share=0.1 Rf 7=141/1000 usable not-enough 10=195/1000 usable not-enough 14=248/1000 usable not-enough 20=344/1000 usable not-enough 29=452/1000 usable not-enough order=in smallest=not-by-29
+LADDER world=W1 share=0.1 Rf 7=291/1000 usable not-enough 10=408/1000 usable not-enough 14=540/1000 usable not-enough 20=686/1000 usable not-enough 29=815/1000 usable enough order=in smallest=29
+LADDER world=W0 share=0.2 Rf 7=384/1000 usable not-enough 10=479/1000 usable not-enough 14=662/1000 usable not-enough 20=822/1000 usable enough 29=944/1000 usable enough order=in smallest=20
+LADDER world=W1 share=0.2 Rf 7=683/1000 usable not-enough 10=830/1000 usable enough 14=940/1000 usable enough 20=980/1000 usable enough 29=1000/1000 usable enough order=in smallest=10
+LADDER world=W0 share=0.5 Rf 7=839/1000 usable enough 10=956/1000 usable enough 14=991/1000 usable enough 20=1000/1000 usable enough 29=1000/1000 usable enough order=in smallest=7
+LADDER world=W1 share=0.5 Rf 7=994/1000 usable enough 10=999/1000 usable enough 14=1000/1000 usable enough 20=1000/1000 usable enough 29=1000/1000 usable enough order=in smallest=7

@@ -1,0 +1,61 @@
+tag-bench-sizes checks
+CHECK A world=W0 size=7 Tn null 123/2000 published=123/2000 PASS
+CHECK A world=W0 size=7 In null 120/2000 published=120/2000 PASS
+CHECK A world=W0 size=7 Zt null 81/2000 published=81/2000 PASS
+CHECK A world=W0 size=7 Mp null 167/2000 published=167/2000 PASS
+CHECK A world=W0 size=7 Rf null 109/2000 published=109/2000 PASS
+CHECK A world=W0 size=29 Tn null 117/2000 published=117/2000 PASS
+CHECK A world=W0 size=29 In null 114/2000 published=114/2000 PASS
+CHECK A world=W0 size=29 Zt null 86/2000 published=86/2000 PASS
+CHECK A world=W0 size=29 Mp null 171/2000 published=171/2000 PASS
+CHECK A world=W0 size=29 Rf null 105/2000 published=105/2000 PASS
+CHECK A world=W1 size=7 Tn null 184/2000 published=184/2000 PASS
+CHECK A world=W1 size=7 In null 170/2000 published=170/2000 PASS
+CHECK A world=W1 size=7 Zt null 75/2000 published=75/2000 PASS
+CHECK A world=W1 size=7 Mp null 247/2000 published=247/2000 PASS
+CHECK A world=W1 size=7 Rf null 83/2000 published=83/2000 PASS
+CHECK A world=W1 size=29 Tn null 163/2000 published=163/2000 PASS
+CHECK A world=W1 size=29 In null 335/2000 published=335/2000 PASS
+CHECK A world=W1 size=29 Zt null 77/2000 published=77/2000 PASS
+CHECK A world=W1 size=29 Mp null 236/2000 published=236/2000 PASS
+CHECK A world=W1 size=29 Rf null 90/2000 published=90/2000 PASS
+CHECK B world=W0 size=7 share=0.2 Tn at05 465/465 at10 603/603 honest=435/435 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.2 In at05 513/513 at10 638/638 honest=477/477 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.2 Zt at05 318/318 at10 492/492 honest=360/360 cut=0.062202/0.062202 PASS
+CHECK B world=W0 size=7 share=0.2 Mp at05 661/661 at10 765/765 honest=506/506 cut=0.019900/0.019900 PASS
+CHECK B world=W0 size=7 share=0.2 Rf at05 384/384 at10 522/522 honest=345/345 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 Tn at05 954/954 at10 977/977 honest=940/940 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 In at05 951/951 at10 976/976 honest=945/945 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 Zt at05 936/936 at10 966/966 honest=943/943 cut=0.056208/0.056208 PASS
+CHECK B world=W0 size=29 share=0.2 Mp at05 996/996 at10 998/998 honest=989/989 cut=0.019900/0.019900 PASS
+CHECK B world=W0 size=29 share=0.2 Rf at05 944/944 at10 973/973 honest=931/931 cut=0.039801/0.039801 PASS
+CHECK B world=W1 size=7 share=0.2 Tn at05 791/791 at10 861/861 honest=675/675 cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.2 In at05 866/866 at10 930/930 honest=767/767 cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.2 Zt at05 478/478 at10 677/677 honest=530/530 cut=0.059812/0.059812 PASS
+CHECK B world=W1 size=7 share=0.2 Mp at05 903/903 at10 934/934 honest=770/770 cut=0.009950/0.009950 PASS
+CHECK B world=W1 size=7 share=0.2 Rf at05 683/683 at10 796/796 honest=683/683 cut=0.049751/0.049751 PASS
+CHECK B world=W1 size=29 share=0.2 Tn at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=29 share=0.2 In at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 Zt at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.060819/0.060819 PASS
+CHECK B world=W1 size=29 share=0.2 Mp at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.009950/0.009950 PASS
+CHECK B world=W1 size=29 share=0.2 Rf at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.5 Tn at05 891/891 at10 936/936 honest=873/873 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.5 In at05 907/907 at10 938/938 honest=891/891 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.5 Zt at05 665/665 at10 869/869 honest=740/740 cut=0.062202/0.062202 PASS
+CHECK B world=W0 size=7 share=0.5 Mp at05 985/985 at10 991/991 honest=969/969 cut=0.019900/0.019900 PASS
+CHECK B world=W0 size=7 share=0.5 Rf at05 839/839 at10 910/910 honest=818/818 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 Tn at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 In at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 Zt at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.056208/0.056208 PASS
+CHECK B world=W0 size=29 share=0.5 Mp at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.019900/0.019900 PASS
+CHECK B world=W0 size=29 share=0.5 Rf at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.039801/0.039801 PASS
+CHECK B world=W1 size=7 share=0.5 Tn at05 995/995 at10 1000/1000 honest=987/987 cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.5 In at05 999/999 at10 1000/1000 honest=995/995 cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.5 Zt at05 800/800 at10 948/948 honest=844/844 cut=0.059812/0.059812 PASS
+CHECK B world=W1 size=7 share=0.5 Mp at05 1000/1000 at10 1000/1000 honest=998/998 cut=0.009950/0.009950 PASS
+CHECK B world=W1 size=7 share=0.5 Rf at05 994/994 at10 998/998 honest=994/994 cut=0.049751/0.049751 PASS
+CHECK B world=W1 size=29 share=0.5 Tn at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=29 share=0.5 In at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 Zt at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.060819/0.060819 PASS
+CHECK B world=W1 size=29 share=0.5 Mp at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.009950/0.009950 PASS
+CHECK B world=W1 size=29 share=0.5 Rf at05 1000/1000 at10 1000/1000 honest=1000/1000 cut=0.049751/0.049751 PASS
