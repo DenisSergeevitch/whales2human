@@ -169,6 +169,8 @@
 
 [T-5278 · Cross A02 pause](cross-pause/README.md) · [#5413](https://github.com/DenisSergeevitch/whales2human/pull/5413) · Four +100 µs matches around a 20-minute recorder gap.
 
+[T-5896 · Last gaps by the Pacific clock](../theories/current/last-by-clock.md) · [#5896](https://github.com/DenisSergeevitch/whales2human/pull/5896) · [Plan](last-by-clock/plan.md) · [Program](last-by-clock/analysis.py) · [Output](last-by-clock/result.txt). All orders on 7,334 links give +0.0149 to +0.1039 excess standardized rank product. The date interval of the minimum runs from −0.0055 to +0.0350.
+
 [T-4992 · A second channel pair at locked times](joint-rescue/held-result.md) · [#5470](https://github.com/DenisSergeevitch/whales2human/pull/5470) · At 131 alarms each, H missed 15,918 weak views versus 15,916 for B. The sole extra weak hit on an unchanged background at frozen cuts persisted without the target. [Sensitivity check](../experiments/joint-rescue/held-transfer.md). At a K cutoff selected on development backgrounds, check alarms fell from 131 to 102 and weak hits from 84 to 64. Every transferred decision matched E alone on 64,000 synthetic check views, leaving no extra hits for target removal.
 
 [T-5072 · First sustained change of depth](still-exit/README.md) checks first crossings and every smaller weight on gap order.
