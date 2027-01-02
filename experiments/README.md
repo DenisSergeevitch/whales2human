@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5798 · Pursuit spacing and the next start](../theories/failed/pursuit-order.md) · [#5798](https://github.com/DenisSergeevitch/whales2human/pull/5798) · [Plan](pursuit-order/plan.md) · Run `python3 -I experiments/pursuit-order/wait.py`, `check.py` and `size.py` with NumPy. The second reader agrees on 541 forward opportunities and the five errors per group.
+
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.

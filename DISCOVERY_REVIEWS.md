@@ -10179,3 +10179,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5798](https://github.com/DenisSergeevitch/whales2human/pull/5798) · [T-5798 · Pursuit spacing and the next start](theories/failed/pursuit-order.md). No discovery changed. The pursuit interval update saved 0.24% against 1% required and helped three of seven groups. No new evidence of hearing or progress change.

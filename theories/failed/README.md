@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5798 · Pursuit spacing and the next start](pursuit-order.md) · [#5798](https://github.com/DenisSergeevitch/whales2human/pull/5798) · 215 starts before 30 s in 541 windows. Error 81.084 to 80.889 s², 3/7 group wins. Pair 241 reversed with a one-second clock move. Even the best common step saved 0.45%.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
