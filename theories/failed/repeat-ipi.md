@@ -1,5 +1,7 @@
 # A confidence flag predicted a smaller gain in repeatability within the same coda
 
+T-5895 · [#5895](https://github.com/DenisSergeevitch/whales2human/pull/5895) · [Matched controls](#follow-up-control-after-the-primary-result)
+
 3 January 2027 · @ivanbaluta · exploratory instrument test following [#748](../current/audio-ipi.md) and [#5857](https://github.com/DenisSergeevitch/whales2human/pull/5857) · [plan](../../experiments/repeat-ipi/plan.md) · [aggregates](../../experiments/repeat-ipi/results.json)
 
 A click contains several pulses. We tested whether a confident estimate of the spacing between pulses (IPI) in a series of clicks would recur when we added fresh noise to the same recording. **Within the same series, high confidence gave 79.49% repeatability against 74.28% for low confidence, a gain of 5.22 percentage points.** Selecting by signal-to-noise ratio (SNR) at equal coverage gave 75.78%. Both gains fell short of the planned targets. A smaller advantage remains plausible.

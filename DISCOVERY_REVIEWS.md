@@ -44,6 +44,8 @@
 
 2027-01-01 · @ComradeLV with OpenAI Codex · [#5601](https://github.com/DenisSergeevitch/whales2human/pull/5601) · No discovery changed. [F05 · Resolution of movement counts](experiments/f05-resolution/README.md) checks a count diagnostic on published margins only.
 
+2027-01-03 · @ivanbaluta · [#5895](https://github.com/DenisSergeevitch/whales2human/pull/5895) · No discovery changed. [T-5895 · Repeatability of pulse intervals](theories/failed/repeat-ipi.md) missed both planned gains. The follow-up found confident estimates without a second injected pulse. One reused tag, no new source or behavior labels.
+
 2027-01-01 · @crimeacs with OpenAI Codex · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · No discovery changed. T-5531 · [Final click brightness](theories/failed/final-brightness.md) worsened switch log loss on both May dates. Pooled roles cannot identify a listener.
 
 2027-01-01 · @ComradeLV with OpenAI Codex · [#5602](https://github.com/DenisSergeevitch/whales2human/pull/5602) · No discovery changed. [F05 · Prior activity and simulated tempo effects](experiments/f05-state/README.md) tested a decision rule on synthetic days only. Recovery missed the planned threshold.
