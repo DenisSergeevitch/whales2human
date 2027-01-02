@@ -16,6 +16,8 @@
 
 [T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
 
+[T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](../theories/current/echo-speed-floor.md) · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · [Plan](echo-speed-floor/plan.md) · [Code](echo-speed-floor/analysis.py) · [Output](echo-speed-floor/result.txt) · At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s.
+
 [T-5783 · Missing next depths](../theories/current/missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · [Plan](missing-minute/plan.md) · [Bounds](missing-minute/bounds.py) · [Recount](missing-minute/check.py). Two independent constructions give −4.87 to +9.50 m for the corrected point coefficient at a 30 m cap.
 
 [T-5782 · Higher waves in lighter wind](../theories/failed/wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · [Plan](wind-or-waves/plan.md) · [Code](wind-or-waves/check.py). Run `python3 -IB experiments/wind-or-waves/check.py`. On 59 Gulf, 85 Pacific and 146 Atlantic disagreements the longer echo had no consistent advantage. With #5709 the Gulf pooled order flips, still dependent on one recorder.

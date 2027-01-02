@@ -1,0 +1,50 @@
+listed, earlier than rival, steady 184 100 95
+zero-range vertical witness, maximum absolute speed 0.21412499999999998
+speed cap 2, incompatible, undecided, sign only, at least 0.3
+all 0 26 69 0
+growing 0 14 31 0
+shrinking 0 12 38 0
+20180825 0 0 3 0
+20180908 0 0 2 0
+20180916 0 1 2 0
+20180924 0 0 1 0
+20181105 0 0 1 0
+20181106 0 2 0 0
+20181107 0 0 1 0
+20181108 0 0 2 0
+20181119 0 1 1 0
+20181120 0 1 0 0
+20181128 0 4 1 0
+20190122 0 0 2 0
+20190206 0 0 2 0
+20190207 0 0 1 0
+20190412 0 0 2 0
+20190429 0 0 1 0
+20190517 0 1 0 0
+20190618 0 1 2 0
+20190619 0 0 2 0
+20190711 0 3 7 0
+20190822 0 3 6 0
+20190904 0 0 2 0
+20190905 0 1 0 0
+20190918 0 0 1 0
+20190919 0 0 3 0
+20190929 0 0 4 0
+20191007 0 3 3 0
+20191031 0 1 0 0
+20191101 0 0 4 0
+20191106 0 0 1 0
+20191108 0 0 1 0
+20191117 0 0 1 0
+20191119 0 0 1 0
+20200322 0 0 4 0
+20200407 0 0 2 0
+20200519 0 4 3 0
+omit one date, fraction at least 0.3 0.0 0.0
+largest floor 0.175686 m/s, day recorder start delay drift H 20191101 dep03_s9 0.26 60.042 0.2737 1516.0
+speed cap 3.5, incompatible, undecided, sign only, at least 0.3
+all 0 43 52 0
+growing 0 18 27 0
+shrinking 0 25 25 0
+omit one date, fraction at least 0.3 0.0 0.0
+largest floor 0.153343 m/s, day recorder start delay drift H 20191101 dep03_s9 0.26 60.042 0.2737 1516.0
