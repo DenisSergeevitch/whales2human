@@ -99,6 +99,14 @@ three profiles. These assignments may use later evidence.
   going a to b and −0.857 to +0.714 in reverse. Four deletions reverse
   the latter comparison. In the second the ranges are +0.025 to +1.400
   and +1.438 to +6.975. Removing 2185 alone gives both lower limits.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  the first range of the second bout is −0.05 to +1.30 and takes in
+  zero. Cutting the joined codas apart changes nothing more. Removing
+  2185 alone still gives both lower limits.
+
 * Use odd aligned clicks for one tag and even for the other, then
   swap. This avoids scoring on the same clicks at the cost of allowing
   two measurements per half and changing the eligible series. In the

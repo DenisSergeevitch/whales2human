@@ -26,6 +26,8 @@ These tests copy only the class of A’s clicks visible strictly before B starts
 
 [A comparison with the same donors given the visible count alone](../../experiments/recheck-count-before-wait/README.md) isolated the elapsed wait. It further improved A’s ending estimate but cost 0.00275 bits per cued return for B across the seven reused dates. Both estimates lost to five.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) that cost is 0.00003 bits, and with the joined codas cut apart too the wait gains 0.00021 bits. Against the waits of other cases the actual one then loses 0.0002 bits per movable return, where it had gained 0.0004. Over all returns the wait still costs 0.002 to 0.003 bits, and both estimates lose to five as before.
+
 [Learning the weights separately](../failed/count-blend.md) for history and common counts, then allowing three predictions from A’s visible clicks, raised loss from 0.91691 to 0.92101 bits per return. Even fitting one blend to the answers could add at most 0.00317 bits over the best simpler blend. One 19 March section accounted for the small lead over displaced calls.
 
 [Row repair sensitivity](../../experiments/count-repair/README.md) · On the same seven dates, the proposed S19A repairs leave the best constant copying weight at zero and reduce the context loss to .00229 bits with S01 starts.
@@ -50,7 +52,7 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 
 ## Which prediction are you testing?
 
-At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues after click five. Adding whether A reached six to B’s prefix and history reduced mean squared error by .000165 on seven reused dates, below the .005 target. When [only marks visible on one recorder](sixth-selection.md) were used, adding A raised error by .002517. The sign depends on disputed credit and an incomplete interval series.
+At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues after click five. Adding whether A reached six to B’s prefix and history reduced mean squared error by .000165 on seven reused dates, below the .005 target. With the rows of S19A repaired it raised it by .000566 ([T-4592](../../experiments/s19a-rows/README.md)). When [only marks visible on one recorder](sixth-selection.md) were used, adding A raised error by .002517. The sign depends on disputed credit and an incomplete interval series.
 
 [Conditioning on recording and previous count](sixth-context.md) leaves only five groups in which the number of joint sixths can change.
 After the [row repairs](../../experiments/count-repair/README.md), four groups can change and all eight primary opening-matched pairs tie.

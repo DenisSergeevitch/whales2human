@@ -1,4 +1,5 @@
-"""Prints the counts of README.md from the tables of this folder: rows.csv, programs.csv, commands.csv and sentences.csv.
+"""Prints the counts of README.md from the tables of this folder: rows.csv, programs.csv, commands.csv, commands-late.csv, sentences.csv
+and not-read.csv.
 
   python3 -I experiments/s19a-rows/check.py"""
 import collections, csv, sys
@@ -28,6 +29,17 @@ def main():
     entries = rows("sentences.csv")
     print(f"sentences.csv: {len(entries)} places on {len({r['page'] for r in entries})} pages,", ", ".join(f"{n} {k}" for k, n in count(r["kind"] for r in entries).most_common()))
     print("rows without a column on the table without the changed rows:", sum(not r["without"] for r in entries))
+    new = [r for r in entries if r["found"] != "December"]
+    print(f"  added in January: {len(new)} on {len({r['page'] for r in new})} pages, found by", ", ".join(f"{k} {n}" for k, n in count(r["found"] for r in new).most_common()) + "; our output of December:", ", ".join(f"{k} {n}" for k, n in count(r["december"] for r in new).most_common()))
+    late, known = rows("commands-late.csv"), {r["program"] for r in opened}
+    words = collections.defaultdict(set)
+    for c in late:
+        words[c["program"]] |= {c[t].rstrip("*") for t in ("clicks", "both")}
+    state = {p: next((s for w, s in (("other", "another output"), ("same", "the same output"), ("stops", "stops")) if w in v), "does not run here") for p, v in words.items() if p not in known}
+    listed = {r["program"] for r in programs}
+    print(f"commands-late.csv: {len(late)} commands, {len(state)} programs without a result before, {len(set(state) & listed)} of them in programs.csv:", ", ".join(f"{k} {n}" for k, n in count(state.values()).most_common()))
+    unread = rows("not-read.csv")
+    print(f"not-read.csv: {len(unread)} numbers on {len({r['page'] for r in unread})} pages")
 
 
 if __name__ == "__main__":

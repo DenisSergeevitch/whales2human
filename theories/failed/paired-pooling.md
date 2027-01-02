@@ -8,6 +8,16 @@ four-second depth prediction error from 231.13 to 180.25 mm. Using
 the current call alone gave 178.80 mm. Even moving the averaged
 timing to the next call on the same tag gave 174.46 mm.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+three seconds lead: forecast 4178 saves 20.01% (175.12 to 140.08 mm),
+and this one saves 19.39%. The current call alone (139.54 mm) and the
+next call (136.43 mm) still do better. Seven forecasts pass everything
+except the joint rotations, and none of them beats both single calls on
+every date. In the table of preselected comparisons the average of 6529
+gains 1.08 mm and is retired as before.
+
 ## A steady cue or a change?
 
 If two calls reflect the same underlying cue with some noise, averaging

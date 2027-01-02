@@ -180,6 +180,12 @@ gain). The first pitch convention failed on all three panels.
 agreed on every exported row. These are nested selections on the same
 dates. Only #454 compares caller and recipient at the same event.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+cutting the simpler forecast gives a small gain on all cases, +0.00038,
+and +0.00033 with the joined codas cut apart too.
+
 ## Could uncertain caller credits carry the gain?
 
 **Removing every close pulse match reduced the gain by 53% but left

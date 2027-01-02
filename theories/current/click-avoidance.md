@@ -167,6 +167,14 @@ click 3. It clicked 11.0 ms early on sw100b 2998 click 3. The scorer's
   found none. Without the 13: 110 near collisions, coefficient −0.481,
   negative in 14 of 14 folds, avoidance p = 0.955. After also dropping
   2015-03-02, the gain is −0.083 and the coefficient −0.367.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  this last gain is above zero, +0.293 with a coefficient of −0.701.
+  With the joined codas cut apart too it is +0.203 and −0.606. The next
+  point shows how few cases decide its sign.
+
 - **That last gain is unstable: one wearer coda flips its sign.** (Added
   at review, post hoc, after a leverage check by
   [@vezmenov](https://github.com/vezmenov) on #451; recomputed here by

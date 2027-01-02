@@ -2,6 +2,8 @@
 
 **The prediction failed on the recorded exchanges.** In the top two metres the second tag's table lacked a match for 88 of 102 marks when pressure had risen in the preceding 30 seconds, against 152 of 161 otherwise. Within the same exchanges the difference was −6.05 percentage points. Comparing similar depths reduced it to +0.69 points. Only two encounter groups supported either comparison.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) the two differences are −6.75 and −0.35 points, and −7.44 and −1.39 with the joined codas cut apart too. So at similar depths no difference in the predicted direction is left. The prediction fails as before.
+
 **A missing mark did not mean missing follow-up.** Of 308 opportunities that passed the dive study's movement rules, 83 lacked a matching mark. Pressure was available through 330 seconds for all 83. No sustained dive started within two minutes in either set (0/83 and 0/225). The 308 observations cover only **11 ascents**. One call absent from both tables could still matter a great deal.
 
 27 December 2026 · @ormeilu with Codex · [#3737](https://github.com/DenisSergeevitch/whales2human/pull/3737) · exploratory measurement audit · [movement guide](../current/listener-summary.md) · [plan before scoring](https://github.com/ormeilu/whales2human/blob/52b0624882f89405ac5ce942100f10e1ce8a87d0/experiments/listing-motion/plan.md) · [coverage clarification before scoring](https://github.com/ormeilu/whales2human/blob/ee2297eed342627cb1d0ba95cb0a6342fc5fabf9/experiments/listing-motion/plan.md) · [scores](../../experiments/listing-motion/output.txt)

@@ -44,6 +44,14 @@ scored 58.49%. The 1.86 percentage point gain missed the required
 two points and did not beat the current ending. The descriptive date
 sign fraction was 1/4, the smallest possible here.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the gain is 2.02 points (70.56% to 72.58%), which reaches the required
+two. The current ending (73.19%) still does better, leaving out the call
+of line 2743 still turns the gain into a loss (−.68), and so does a
+start half a second earlier (−.23). So it stays inconclusive.
+
 ## How much rests on one call?
 
 On B CSV line 2743 versus 2706, movement put 2743 behind by 9.32 cm.

@@ -112,6 +112,13 @@ including all losses.
    Refitting without 16 April left a **0.043%** gain on 321 cases
    (0.155849 to 0.155782). Giving all original cases equal weight instead
    increased error by 0.25% (0.128458 to 0.128784).
+
+   *Added 2 January 2027 by @sergey-nechaev
+   ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+   with [every click listed once](../../experiments/s19a-rows/README.md)
+   equal weight for every case lowers the error, by 0.13%, and by 0.15%
+   with the joined codas cut apart too.
+
 2. [Look before click one](https://github.com/SeiOkami/whales2human/commit/39bf3aa3d552f2f8de2be3ace2763c38a22a44ad).
    At row 3228 the first prior step was only −0.24° when evaluated before
    the call. Restricting the same predictions to turns also meeting both

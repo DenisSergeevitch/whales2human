@@ -68,6 +68,8 @@ Added 24 December 2026, chosen after the score. [Program](../../experiments/temp
 
 With least time to react the estimate stays positive, but its interval includes zero. With one common share and a separate level and history for the two start groups it is +0.138, so part of +0.201 is a difference between the groups.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) it does not stay positive: −0.188 (−0.926 to +0.072) on 129 pairs, and −0.067 (−0.911 to +0.259) on 131 with the joined codas cut apart too. With one common share it is +0.084 and +0.123. Whether whales follow each other stays undetermined.
+
 **The result depends on how a kind is drawn.** The planned kind "five clicks, no long gap" mixes 1,846 codas labelled 1+1+3 (mean ln gap −1.31) with 701 labelled 5R (−2.25). Their tempo news partly says which type was called.
 
 | Centring | Heard | Deaf | Heard minus deaf | Rule |

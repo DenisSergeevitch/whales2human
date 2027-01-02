@@ -165,6 +165,14 @@ the joined rule by 10.57 log units. That descriptive comparison
 has no one-pass interpretation.
 [All recalibration scores](../../experiments/mark-odds/profile.txt)
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+dropping both influential dates gives −2.07 and +0.64, and with the
+joined codas cut apart too −4.69 and −0.52. So the second no longer
+favors the joined rule. The ratio against free date corrections is 0.381
+and 0.003, below 20 as before.
+
 ### The second follow-up also failed
 
 By construction the initial clock learns on starts with no other
@@ -176,6 +184,13 @@ the number of joined opportunities with zero W rate fell from 57
 to 30. The 2016 subset still lost. Against the best per-date
 corrections the combined result changed sign under this training
 choice, to +1.165 log units (ratio 3.21, still below 20).
+
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with every click listed once this is +1.187 (ratio 3.28). With the
+joined codas cut apart too it is −2.196 (ratio 0.11), so there the sign
+does not change. Without the 77 changed rows it is +3.263, a ratio of
+26.
 
 The proposed alternative also tried learning a date correction as
 marks arrived, with a fixed five-point prior reset each date. Its

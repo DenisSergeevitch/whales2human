@@ -107,6 +107,13 @@ It beat the better single call by 15.12 mm overall. The joint fraction
 was .992. Neither this rule nor 8940 or 14120 beat both single calls
 on every date.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+four pass: 4779, 5380, 8940 and 11519. The best of them is 4779 with
+16.66% (38.15 mm), and 5380 has 16.32%. No forecast passes the joint
+rotations, as before.
+
 ## Preselected forecasts from #3539
 
 Gains in mm over speed with equal date weights. Margin compares the

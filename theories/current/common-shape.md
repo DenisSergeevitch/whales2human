@@ -12,6 +12,13 @@ catalogue the joint rule requires 58 extra changes at a tolerance of
 2% of duration. The number is small beside 4,116 neighbouring pairs.
 At 5% the analogous difference disappears in Dominica.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) it does not quite
+disappear: the joint rule needs two extra changes at 5%, on two of the
+13 units.
+
 The [type-order result](../failed/coda-transition-irreversibility.md)
 left wrong counts open. They still are. In the Mediterranean table
 allowing an edge loss as well as a middle one reduces the number of

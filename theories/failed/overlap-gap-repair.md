@@ -72,6 +72,14 @@ joining nonconsecutive rows. The remaining 64 lose against both
 baselines. The history adjustment loses on every date omission
 (−1.553 to −0.108 ms).
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) one case more is left, and
+the adjustment no longer loses on every omission: −1.408 to +0.037 ms,
+the gain without 31 March. Listing every click once changes nothing
+here.
+
 The marks used for the cue occur by the end of C, but the complete
 A series checks are retrospective. In 34 of 66 cases A continued
 beyond C. Requiring A to finish by C as well as screening for

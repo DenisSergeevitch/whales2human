@@ -91,6 +91,14 @@ on within-train opening pace and a second annotation.
   +2.29% of their baseline. Shared training, repeated animals and few
   dates limit these descriptive ranges. They do not bound a biological
   effect or include estimation uncertainty from refitting.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [the joined codas of S19A cut
+  apart](../../experiments/s19a-rows/README.md) the mean is a loss of
+  .000195 (standard error .000710). Listing every click once changes
+  nothing here.
+
 - March 2 2015 supplied 176/378 histories. Refitting without it gave
   8/11 wins with change .075830 vs history .076156, shift .076464
   and no change .114918. The minimum remaining deletion gain was
@@ -120,6 +128,12 @@ and 1.80 points in May. The stronger direction still failed its S19A
 loss gate. Weighting blocks equally across S19A dates gave absolute
 gains −.000235 vs −.000102, reversing the ranking. A pooled stream and
 a tag wearer have different observation processes.
+
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with the joined codas cut apart the advantage of the wearer is 1.07
+points on the S19A dates, but −0.06 to 1.55 when a date is dropped. In
+May it is gone, −0.70 points. The May table itself is unchanged.
 
 | Date | Cases | Step 1 gain | Step 2 | Step 3 | Reciprocal difference (pp) |
 |---|---:|---:|---:|---:|---:|

@@ -75,6 +75,12 @@ against both baselines. On lines 3536→3538, tick 16, a warning on A
 line 3631 hurt by .213 nats. The other two warned hits were also
 losses. All gains came on ticks without a marked return.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md) B
+alone forecasts better, by .000237, and by .001689 with the joined codas
+cut apart too. The planned .001 is missed as before.
+
 ## Where the independent warning went
 
 Separate the 966 warned ticks. The local rule also warned on 414,

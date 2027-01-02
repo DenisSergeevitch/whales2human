@@ -192,6 +192,8 @@ raised log RMSE 10.71% on 161 marked returns. Screening sub-ms openings
 after scoring gave a 1.36% gain. An older opening still beat the current
 one on the comparable cases. Verify very short intervals against audio.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) adding the first two gaps lowers the error by 1.36% without any screening, and by 1.35% with the joined codas cut apart too.
+
 At A's third click, @maximlafe ([#4009](https://github.com/DenisSergeevitch/whales2human/pull/4009))
 [forecast B's opening pace](../failed/return-opening-pace.md) conditional
 on a start within one second. Adding A's direction reduced mean absolute

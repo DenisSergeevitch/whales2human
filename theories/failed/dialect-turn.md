@@ -102,6 +102,13 @@ Leaving out each date and refitting gave savings from −.001970
 (without the busiest day, March 2) to +.000069 (without April 24,
 when every opening scored the same). A small benefit remains possible.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) every omission gives a
+loss, −.00197 to −.00001. With every click listed once alone the range
+still takes in zero, −.00197 to +.00019.
+
 Two isolated **34** examples both passed the pulse and low-motion
 checks below. In [S01](../../SOURCES.md#s01-dominica-dialogues) row
 3558 on 119b, order lowered the forecast from 13.97° to 11.82° and B

@@ -171,6 +171,13 @@ changes the sample. Neither sensitivity rescues the main forecasts.
 [Full results](../../experiments/pitch-clock/calibration.txt) ·
 [Code](../../experiments/pitch-clock/calibration.py).
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the worst deletion is a gain too, +0.16% among 616 gaps, and +0.20% with
+the joined codas cut apart as well. The gain over A is 3.91% and 4.15%.
+Neither rescues the main forecasts.
+
 ## What to carry forward
 
 Report the point at which the selection rule becomes knowable.

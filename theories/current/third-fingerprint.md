@@ -9,6 +9,16 @@ One passed the separation test alone. In controls made from just
 two overlapping events recorded twice, the same test found three
 profiles in 12 of 74 groups, assuming the event matches are right.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+the one overlap that passed the separation test, lines 859 to 861, is
+gone. Lines 859 and 860 hold [two codas
+each](../../experiments/s19a-rows/rows.csv). Cut apart, their first
+halves and line 861 no longer share any moment, and the second halves
+have too few readings to score. So on the repaired table none of the
+four passes it. The headline, the controls and the lead at lines 363–365
+stay the same.
+
 There is one lead elsewhere. On March 2, 2015, lines **363–365** have
 three recurring, well-separated profiles even when using only interior
 clicks. But those interiors no longer overlap three ways. One profile

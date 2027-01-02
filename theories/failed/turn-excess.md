@@ -7,6 +7,13 @@ That small gain disappeared without the last date. Among calls also
 attributed to a second tag wearer, the cue increased error on all three
 dates we could check.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the cue raised the error on the five later dates too, by 0.029%. With
+the joined codas cut apart as well it lowered it by 0.110%. In
+development it raised it by 0.31% and 0.10%. The forecast stays retired.
+
 @SeiOkami with OpenAI Codex · 2026-12-22 · [#1307](https://github.com/DenisSergeevitch/whales2human/pull/1307)
 · [Plan before scoring](../../experiments/turn-excess/plan.md)
 · [Decisions](../../experiments/turn-excess/decisions.md)

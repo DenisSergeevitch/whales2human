@@ -84,6 +84,15 @@ is therefore D / (U + D) = 4.979%, attained when every repeat
 matches the cue forecast. With these histories, weights and other
 outcomes fixed, the planned 5% threshold was unreachable.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md) D
+is .01505492 and U .28175891, so the largest gain is 5.072%. The planned
+5% could then just have been reached, if nearly every close repeat had
+matched the cue forecast. No program here prints this bound. We computed
+it with the functions of the scorer, which give 4.979% on the published
+table. The cue raises the error as before.
+
 In the reviewer's simulations across eight studies, only #2658
 retired a planted effect in fewer than one in five trials under both
 noise models. These checks were exploratory and leave the planned

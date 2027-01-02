@@ -104,6 +104,12 @@ Making EC2 the local reference by reversing the transfer signs gave
 .70587 m, a saving of just .00051 m. Both checks used hindsight.
 The reversal would need a new test with a prior clan assignment.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+taking EC2 as the local reference costs .0023 m, and .0022 m with the
+joined codas cut apart too. So this check gives no saving.
+
 ## Could the cue still help?
 
 - Refitting without each development day left losses of .00182–.01199 m

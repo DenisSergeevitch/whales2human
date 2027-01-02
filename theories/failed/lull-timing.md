@@ -112,6 +112,14 @@ exact mean saving under shifts was .000642 in development and
 minus shifted stayed negative after removing any one later date
 (−.004055 to −.000022). This comparison gives no population bound.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md) it
+no longer stays negative. The omissions give −.00328 to +.00077, and
+−.00335 to +.00071 with the joined codas cut apart too, and two of the
+six lie above zero. With all dates it is −.00117 and −.00124, so the
+average shift still does better.
+
 <details>
 <summary>Why the result holds for unequal steps too</summary>
 

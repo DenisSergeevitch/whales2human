@@ -70,6 +70,14 @@ omitting intervals at most 1 ms from the other five S19A rows exactly
 reproduces their S01 vectors. We used both sources as published for
 scoring. This check cannot determine the physical click count.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md) in
+S19A the other cues no longer help: with them the excess rises by 23.7%.
+We left S01 as published. With the joined codas cut apart too the
+program stops, because it reads the table side by side with a list that
+has one line for each published row.
+
 | S19A cue / S01 cue | Affected S19A targets | Positions of short gaps in the full S19A vector |
 | --- | --- | --- |
 | 166 / 166 | 167, 169 | 3 |

@@ -46,6 +46,13 @@ speed difference between tags. Its scale is the absolute difference
 between the tags' speed changes. The slope was nonzero on each fold.
 Mean absolute error in mm with equal date weights follows.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+forecast 11315, also five seconds of total travel, leads with 16.11%
+(45.51 mm), and 10375 has 15.62% (44.12 mm). In the joint rotations the
+fraction of 11315 is .885. No forecast passes, as before.
+
 | Speed | Original | Half | Smaller slope | Larger slope | Shifted timing |
 |---:|---:|---:|---:|---:|---:|
 | 286.34 | 239.53 | 249.06 | 239.76 | 375.82 | 286.82 |

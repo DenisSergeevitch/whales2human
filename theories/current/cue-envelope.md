@@ -190,6 +190,14 @@ possible May 20 gains over M stay negative in every refit for
 Isolate (−.067982 to −.003668), Double (−.109711 to −.009608)
 and Pulse (−.053678 to −.000661).
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the May 20 range for Isolate is −.0840 to +.0306. Only the refit without
+2 March lies above zero. With the joined codas cut apart too it is
+−.0837 to +.0293, and for Pulse −.0537 to +.0021. Double stays negative
+in every refit.
+
 [Beguš S03](../../SOURCES.md#s03-galapagos-codas) is a separate
 collection from Galápagos. Of 687 codas, 178 have five automatic
 a/i labels and four positive gaps on 23 dates in 2023. There are

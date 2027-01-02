@@ -1,4 +1,4 @@
-"""Runs a command of commands.csv on S19A as published and on the repaired tables, and prints the lines that differ.
+"""Runs a command of commands.csv or commands-late.csv on S19A as published and on the repaired tables, and prints the lines that differ.
 
   python3 experiments/s19a-rows/replay.py ORIGINALS WORK experiments/masked.py             all listed commands of a program
   python3 experiments/s19a-rows/replay.py ORIGINALS WORK --page theories/failed/masked.md  the programs behind the listed sentences of a page
@@ -7,15 +7,15 @@
 ORIGINALS holds the published input files under any names. names.csv knows them by SHA-256 and says which source they belong to.
 WORK is a new folder outside the checkout. It takes about 4 GB for two copies of the repository and its history, links the inputs, is kept
 and can be used again. Options: --tables clicks,both,exact,without,linked   --most 20 (lines to print for each table)   --limit 60 (seconds for each
-run, or five times what the run took us if that is more, and 300 where we have no time)
+run, or five times what the run took us if that is more, and 300 where we have no time)   --late (with --lot: draw from commands-late.csv)
 
 The tables come from mend.py: clicks = every click once. both = the joined codas cut apart too. exact = both, with every cut-off part
 at its time in S01 (--s01). without = no row that the repair changes. linked = both in the order of time, with the columns that point
-from one coda to others worked out again by links.py. commands.csv has no results for linked, README.md says what came of it. A program that
-reads a list by line, such as tools/coda-pairs.csv, finds other rows there.
+from one coda to others worked out again by links.py. commands.csv has no results for linked, README.md says what came of it, and
+commands-late.csv has none for without. A program that reads a list by line, such as tools/coda-pairs.csv, finds other rows in linked.
 The words: other = another output or another exit code, also where the program gives up with a message of its own. stops = it breaks off with
 an error of Python or a signal. slow = out of time. same = none of these.
-A star in commands.csv: the program stops because a count is no longer the published one, so its own checks are left out. Such a run
+A star in the lists: the program stops because a count is no longer the published one, so its own checks are left out. Such a run
 counts only if the program then gives some text, and the published output, in print and in files, on the published table. Else the result is
 left out.
 A command is compared only if it ends with exit code 0 on the published table, for a star also without its own checks, and so does every
@@ -162,7 +162,11 @@ def files(commit):
 
 @functools.cache
 def shown(source):
-    return subprocess.run(["git", "show", source], cwd=HERE.parents[2], capture_output=True, check=True).stdout
+    """A file of an earlier commit. A clone made with --filter does not hold every old file, and git would fetch it without a word."""
+    r = subprocess.run(["git", "show", source], cwd=HERE.parents[2], capture_output=True, env={**os.environ, "GIT_NO_LAZY_FETCH": "1"})
+    if r.returncode:
+        sys.exit(f"this clone lacks {source}. Fetch its commit, or the file with git show {source}, and start again")
+    return r.stdout
 
 
 def earlier(source, work, also=b""):
@@ -256,18 +260,19 @@ def result(tool, a, b, c, second, repaired):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("originals", type=Path); p.add_argument("work", type=Path); p.add_argument("program", nargs="?")
-    p.add_argument("--page"); p.add_argument("--lot", type=int); p.add_argument("--seed", type=int, default=1)
+    p.add_argument("--page"); p.add_argument("--lot", type=int); p.add_argument("--seed", type=int, default=1); p.add_argument("--late", action="store_true")
     p.add_argument("--tables", default="clicks,both"); p.add_argument("--most", type=int, default=20); p.add_argument("--limit", type=int, default=60)
     a = p.parse_args()
     tool, work, all_rows = load(HERE.parents[2] / "tools/rerun.py"), a.work.resolve(), rows("commands.csv")
+    late = rows("commands-late.csv")
     originals = a.originals.resolve()
     os.chdir(HERE.parents[2])                                      # there the tool asks git which folders of the reader it has to close
     repaired = prepare(tool, originals, work)
-    commands, named = {c["id"]: c for c in all_rows}, a.tables.split(",")
+    commands, named = {c["id"]: c for c in all_rows + late}, a.tables.split(",")
     programs = {r["program"].split()[0] for r in rows("sentences.csv") if r["page"] == a.page} if a.page else {a.program}
-    todo = random.Random(a.seed).sample([c for c in all_rows if any(c.get(t) for t in named)], a.lot) if a.lot else [c for c in all_rows if c["program"] in programs]
+    todo = random.Random(a.seed).sample([c for c in (late if a.late else all_rows) if any(c.get(t) for t in named)], a.lot) if a.lot else [c for c in all_rows + late if c["program"] in programs]
     if not todo:
-        sys.exit("no such command in commands.csv")
+        sys.exit("no such command in commands.csv or commands-late.csv")
     count, idle = collections.Counter(), set()                     # results of the list: given again, not given again, and without a run to compare with
     for c in todo:
         @functools.cache
@@ -323,7 +328,7 @@ def main():
                 if len(pairs) > a.most:
                     print(f"    … {len(pairs) - a.most} more")
     if a.lot:
-        print(f"\n{len(todo)} commands, {sum(count.values())} results in commands.csv: {count['right']} given again, {count['wrong']} not, {count['none']} without a run to compare with"
+        print(f"\n{len(todo)} commands, {sum(count.values())} results in {'commands-late.csv' if a.late else 'commands.csv'}: {count['right']} given again, {count['wrong']} not, {count['none']} without a run to compare with"
               + f". {len(idle)} commands do not run here" * bool(idle))
 
 

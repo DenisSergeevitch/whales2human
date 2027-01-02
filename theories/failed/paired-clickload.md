@@ -65,6 +65,12 @@ best relative gain matched or exceeded 27.71% (adjusted fraction
 This check covers this panel only. Selection over previous studies
 and reuse of dates preclude confirmation.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+these are 120 and 7380. Forecast 3355 loses .01 mm on April 1 and drops
+out. No forecast passes, as before.
+
 Best by relative gain within each batch, including unsupported rows.
 Signs give positive counts on the three dates in order. All remaining
 signs were negative. Local cycle 58 predicts net depth change over

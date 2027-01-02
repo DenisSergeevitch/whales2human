@@ -1,8 +1,10 @@
-"""Checks on a small made-up repository that replay.py compares only what ends well on the published table. Run from anywhere with Python 3.11 or
+"""Checks on a small made-up repository that replay.py compares only what ends well on the published table, with the same
+commands in the first list and in the one of January. Run from anywhere with Python 3.11 or
 later: python3 experiments/s19a-rows/test_replay.py"""
 import csv
 import importlib.util
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -91,10 +93,11 @@ with tempfile.TemporaryDirectory() as t:
     (repo / "experiments/s19a-rows/replay.py").write_text(text.replace("\nINTENDED = {}", f"\nINTENDED = {INTENDED}"))
     for name, (body, *_) in ROWS.items():
         (repo / f"experiments/{name}.py").write_text(OWN.get(name, READ + body + "\n"))
-    with open(repo / "experiments/s19a-rows/commands.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, ("id", "program", "arguments", "how", "seconds", "clicks", "both", "exact", "without", "needs", "prints_to", "reads"), restval="")
-        w.writeheader()
-        w.writerows(map(row, ROWS))
+    for name, more, names in (("commands.csv", ("without",), ROWS), ("commands-late.csv", ("linked", "page", "note"), ())):
+        with open(repo / "experiments/s19a-rows" / name, "w", newline="") as f:
+            w = csv.DictWriter(f, ("id", "program", "arguments", "how", "seconds", "clicks", "both", "exact", "needs", "prints_to", "reads", *more), restval="")
+            w.writeheader()
+            w.writerows(map(row, names))
     git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false"]
     for c in (["init", "-q"], ["add", "-A"], ["commit", "-qm", "x"]):
         subprocess.run(git + c, cwd=repo, check=True)
@@ -111,14 +114,27 @@ with tempfile.TemporaryDirectory() as t:
     (work / "made-by-replay").write_text("")
 
     listed = sum(bool(word) for _, word, _ in ROWS.values())
-    r = subprocess.run([sys.executable, repo / "experiments/s19a-rows/replay.py", originals, work, "--lot", str(listed), "--limit", "3"], cwd=t, capture_output=True, text=True)
-    assert r.returncode == 0, r.stdout + r.stderr
-    said = {m[1]: "\n".join(l.strip() for l in m[2].splitlines()) for m in re.finditer(r"(?m)^\d+  experiments/(\w+)\.py .*\n((?:  .*\n)+)", r.stdout)}
-    for name, (_, word, expected) in ROWS.items():
-        expected = expected.format(**ID)
-        assert not word or said[name] == (expected if expected.startswith("does not") else f"clicks: {expected}\nboth: {expected}"), (name, said.get(name))
-    away = sum(x[2].startswith("does not run here") for x in ROWS.values())
-    none = 2 * sum(x[2].startswith(("does not", NOT)) for x in ROWS.values())       # each of the two tables
-    assert r.stdout.endswith(f"\n{listed} commands, {2 * listed} results in commands.csv: {2 * listed - none} given again, 0 not, {none} without a run to compare with. "
-                             f"{away} commands do not run here\n"), r.stdout[-300:]
+    def check(listname, *options):
+        shutil.rmtree(work / "w/home", ignore_errors=True)              # what the programs left behind in the pass before
+        (work / "w/home").mkdir()
+        r = subprocess.run([sys.executable, repo / "experiments/s19a-rows/replay.py", originals, work, "--lot", str(listed), "--limit", "3", *options], cwd=t, capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout + r.stderr
+        said = {m[1]: "\n".join(l.strip() for l in m[2].splitlines()) for m in re.finditer(r"(?m)^\d+  experiments/(\w+)\.py .*\n((?:  .*\n)+)", r.stdout)}
+        for name, (_, word, expected) in ROWS.items():
+            expected = expected.format(**ID)
+            assert not word or said[name] == (expected if expected.startswith("does not") else f"clicks: {expected}\nboth: {expected}"), (name, said.get(name))
+        away = sum(x[2].startswith("does not run here") for x in ROWS.values())
+        none = 2 * sum(x[2].startswith(("does not", NOT)) for x in ROWS.values())       # each of the two tables
+        assert r.stdout.endswith(f"\n{listed} commands, {2 * listed} results in {listname}: {2 * listed - none} given again, 0 not, {none} without a run to compare with. "
+                                 f"{away} commands do not run here\n"), r.stdout[-300:]
+    check("commands.csv")
+    first, second = (repo / "experiments/s19a-rows" / n for n in ("commands.csv", "commands-late.csv"))
+    with open(first, newline="") as f:
+        listed_rows = list(csv.DictReader(f))
+    for path, keep, more in ((first, (), ("without",)), (second, listed_rows, ("linked", "page", "note"))):          # the same commands in the other list
+        with open(path, "w", newline="") as f:
+            w = csv.DictWriter(f, ("id", "program", "arguments", "how", "seconds", "clicks", "both", "exact", "needs", "prints_to", "reads", *more), restval="", extrasaction="ignore")
+            w.writeheader()
+            w.writerows(keep)
+    check("commands-late.csv", "--late")
 print("ok")

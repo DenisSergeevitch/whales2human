@@ -333,6 +333,13 @@ beat all three together by .002706, with the latter's gain interval
 .044872 to .045034. Rows 1876–1878 had no maximum, costing .022611
 versus .002403 without the cue.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) the added term loses
+.000191 (−.000891 to +.000593) and helps on two dates. With every click
+listed once alone it gains .000013 on four.
+
 Resampling the 11 fixed date scores cannot supply missing events.
 The median still has only one event per May day. Maxima miss the
 eight-per-class floor. More independently assigned positive returns

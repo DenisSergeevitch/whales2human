@@ -9,6 +9,14 @@ direction of travel. Mean absolute error fell from 200.69 to 197.90 mm
 After shifting the timing measurements within each tag and refitting,
 408 of 499 trials gave a best result at least as good as ours.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+another forecast leads: cycle 5 saves 2.68 mm (1.35%), and cycle 10
+saves 2.39 mm (1.20%). Cycle 5 loses 2.62 mm on March 31 and 5.83 mm
+when everything starts half a second earlier. 13 are retired, seven
+inconclusive and none qualifies, as before.
+
 ## What changed since the failed recovery check?
 
 In [#3492](https://github.com/DenisSergeevitch/whales2human/pull/3492)

@@ -270,7 +270,7 @@ id,program,arguments,how,seconds,clicks,both,exact,without,needs,prints_to,reads
 269,experiments/click-imprint/illustration.py,$D/S429C/clall.txt $D/S06 $D/S19A.csv $D/S01/sperm-whale-dialogues.csv,page,4,other*,other*,,other*,,,
 270,experiments/click-imprint/phase_free.py,$D/S19A.csv $D/S06,page,2,other,other,,,,,
 271,experiments/click-restart/check.py,$D,page,5,other*,other*,,other*,,,
-272,experiments/click-restart/score.py,$D,page,13,other*,slow*,slow*,other*,,,
+272,experiments/click-restart/score.py,$D,page,13,other*,other*,other*,other*,,,
 273,experiments/click-source-clocks/challenge.py,$D,page,5,other,other,other,,,,
 274,experiments/click-source-clocks/overlap.py,$D,page,3,other,other,,,,,
 275,experiments/click-source-clocks/score.py,$D,page,4,other,other,,,,,

@@ -9,6 +9,16 @@ decimal places. Always raising the forecast by 10 cm worked slightly
 better. A single disagreement between tags reversed the sign of the
 difference from history. The data cannot resolve a benefit that small.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the warning beats history by .000403 m (.283874 against .284277 on 106
+calls), and by .001445 m with the marks on B, so the disagreement
+between the tags no longer turns the sign. Always raising the forecast
+(.282895) and raising it on the opposite class (.283298) still do
+better. That is the second of the two retirement conditions below. It is
+enough, and the warning stays retired.
+
 ## How far will B depart from its recent pace?
 
 A change of plan might make steady travel a poor prediction without

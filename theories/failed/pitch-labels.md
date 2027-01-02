@@ -73,6 +73,13 @@ test coverage gives +0.350 from training, −8.022 from testing and
 −7.335 from relabelling. The small net training term hides large,
 similar losses from restricting each method's training set.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the same split gives +0.895 from training, −8.441 from testing and
+−7.563 from relabelling. With the joined codas cut apart too the
+training set costs as well, −0.719, beside −8.156 and −5.631.
+
 We checked leverage after seeing this. Adding just row 1338 to common
 hand training flips the saving to +1.079 on the common test. None of
 the other 33 single additions did that. Yet removing 1338 alone from
@@ -89,6 +96,12 @@ we extended that check to all 2¹⁷ assignments with the other 155 fixed.
 Only five gave positive averages, at best +0.216. None won three dates.
 Even dates with no disputes can change because the training labels
 change. The ranges above are conditional bounds, not probabilities.
+
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with every click listed once none gives a positive average, at best
+−0.317. With the joined codas cut apart too 520 do, at best +1.088. None
+wins three dates on either table.
 
 ## What could fool this comparison?
 
