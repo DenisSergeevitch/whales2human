@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5967 · At Blake the evenness screen gains 25.31 points in re-detection at matched levels, with only three low-score candidates at Jordan](../theories/failed/fade-screen.md) · [#5967](https://github.com/DenisSergeevitch/whales2human/pull/5967) · [Plan](fade-screen/plan.md) · [Code](fade-screen/analysis.py) · [Output](fade-screen/result.txt) · At matched printed dB, high-evenness candidates were found again 25.31 percentage points more often at Blake and 4.72 points more often at Jordan. One Jordan date omission reverses the sign.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
