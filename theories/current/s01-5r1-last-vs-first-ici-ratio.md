@@ -14,16 +14,19 @@ Within regular `5R1` 5-click codas (`nClicks == 5`, 4 intervals) in reused `S01`
 
 | Spec | Units | Codas | `mean_stat` | `p_val` | Pos units | 95% boot CI |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| **`P1`** (All `5R1` codas with 4 positive ICIs (`>= 6` codas/date).) | 58 | 1459 | `-0.3066` | `0.0001` | `1/58` | `[-0.3363, -0.2762]` |
-| **`G1`** (High-sample dates only (`>= 10` codas/date).) | 46 | 1369 | `-0.3037` | `0.0001` | `0/46` | `[-0.3307, -0.2748]` |
-| **`G2`** (Clustered by social `Unit` (excluding empty/`UNK`).) | 10 | 1510 | `-0.3141` | `0.0019` | `0/10` | `[-0.3573, -0.2703]` |
-| **`G3`** (Trimmed duration `0.3 <= Duration <= 1.5` s (`>= 6` codas/date).) | 57 | 1399 | `-0.3234` | `0.0001` | `0/57` | `[-0.3495, -0.2977]` |
-| **`G4`** (Known social units only (`Unit` non-empty and `!= 'UNK'`, by date).) | 58 | 1459 | `-0.3066` | `0.0001` | `1/58` | `[-0.3362, -0.2756]` |
+| **`P1`** | 55 | 1459 | `-0.3036` | `0.0001` | `1/55` | `[-0.3359, -0.2722]` |
+| **`G1`** | 43 | 1369 | `-0.2997` | `0.0001` | `0/43` | `[-0.3273, -0.2701]` |
+| **`G2`** | 10 | 1510 | `-0.3141` | `0.0019` | `0/10` | `[-0.3573, -0.2703]` |
+| **`G3`** | 54 | 1399 | `-0.3214` | `0.0001` | `0/54` | `[-0.3487, -0.2933]` |
+| **`G4`** | 55 | 1459 | `-0.3036` | `0.0001` | `1/55` | `[-0.3345, -0.2717]` |
 
 ## Strongest competing explanation & next decisive test
 
 - **Strongest competing explanation:** Social-unit dialects (`G2`) or borderline asymmetric codas included in `5R1`.
 - **Next decisive test:** Compare `ln(ICI4 / ICI1)` in regular 5-click codas across independent populations.
+
+
+**Date-normalization & one-copy sensitivity:** Normalized `/` and `-` separators in `Date` to `DD/MM/YYYY` before filtering and resampling (collapsing 2 March 2015, 31 March 2015, and 12 May 2016 from `58` raw labels to `55` calendar dates). Corrected `P1`: `-0.3036` (`55` calendar dates, `1459` rows, `p = 0.0001`, `CHECK_PASS max_diff=5.551e-17`). One-copy sensitivity (`experiments/s01-5r1-last-vs-first-ici-ratio/one_copy_check.py`, dropping later-listed `tools/coda-pairs.csv` views): `-0.3034` (`55` dates, `1358` rows, `p = 0.0001`). Original unnormalized run (preserved for transparency): `P1 = -0.3066` across `58` raw date strings.
 
 ## Reproduction
 

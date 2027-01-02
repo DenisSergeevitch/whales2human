@@ -41,6 +41,14 @@ def pfloat(s: str | None) -> float | None:
         return None
 
 
+def norm_s01_date(raw: str) -> str:
+    s = (raw or "").strip().replace("-", "/")
+    parts = s.split("/")
+    if len(parts) == 3 and all(p.isdigit() for p in parts):
+        return f"{int(parts[0]):02d}/{int(parts[1]):02d}/{int(parts[2]):04d}"
+    return s
+
+
 def load_s01(data_dir: Path) -> list[dict]:
     p = data_dir / "DominicaCodas.csv"
     if sha256_file(p) != EXPECTED_SHA:
@@ -60,7 +68,7 @@ def load_s01(data_dir: Path) -> list[dict]:
             if dur is None or dur <= 0:
                 continue
             rows.append({
-                "date": (r.get("Date") or "").strip(),
+                "date": norm_s01_date(r.get("Date") or ""),
                 "unit": (r.get("Unit") or "").strip(),
                 "dur": dur,
                 "icis": icis,

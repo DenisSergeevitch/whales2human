@@ -49,6 +49,14 @@ def spearman_py(x, y):
     return num / den if den > 1e-12 else None
 
 
+def norm_s01_date(raw: str) -> str:
+    s = (raw or "").strip().replace("-", "/")
+    parts = s.split("/")
+    if len(parts) == 3 and all(p.isdigit() for p in parts):
+        return f"{int(parts[0]):02d}/{int(parts[1]):02d}/{int(parts[2]):04d}"
+    return s
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", type=Path, required=True)
@@ -65,7 +73,7 @@ def main():
             nc, dur = pfloat(r.get("nClicks")), pfloat(r.get("Duration"))
             if nc is None or int(round(nc)) != 5 or dur is None or dur <= 0:
                 continue
-            rows.append({"date": (r.get("Date") or "").strip(), "unit": (r.get("Unit") or "").strip(), "dur": dur, "icis": icis})
+            rows.append({"date": norm_s01_date(r.get("Date") or ""), "unit": (r.get("Unit") or "").strip(), "dur": dur, "icis": icis})
     scored = json.loads(args.score_json.read_text(encoding="utf-8"))["results"]
     max_diff = 0.0
     for spec in ("P1", "G1", "G2", "G3", "G4"):
