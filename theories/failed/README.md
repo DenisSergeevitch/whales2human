@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5977 · A 5% reference error budget per receiver need not reverse the Bahamas result on 25 March](reference-switches.md) · [#5977](https://github.com/DenisSergeevitch/whales2human/pull/5977) · The smallest common receiver cap needed for a strict vote lead ranges from 3.92% to 5.88% on 25 March. It is 16.95% on 30 March. Independently label the disputed arrivals at each receiver, retaining the number of changed reference choices per physical echo line.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -116,6 +114,8 @@
 [T-5516 · Four-buoy windows without B annotations](automatic-windows.md) · [#5516](https://github.com/DenisSergeevitch/whales2human/pull/5516) · @ivanbaluta · The automatic search matched 13 of 99 original windows. Shifting C by four seconds produced more windows than the unshifted search.
 
 [T-2648 · One fixed weight below the cutoff](fixed-weight.md) · [#5227](https://github.com/DenisSergeevitch/whales2human/pull/5227) · @ivanbaluta. The linear taper lost to a fixed weight of 0.24691 despite almost identical mean weights. The last quarter below the cutoff accounted for 98% of the net difference in squared error. Compare that weight with zero on either side of the cutoff.
+
+[T-5977 · A 5% reference error budget per receiver need not reverse the Bahamas result on 25 March](reference-switches.md) · [#5977](https://github.com/DenisSergeevitch/whales2human/pull/5977) · The smallest common receiver cap needed for a strict vote lead ranges from 3.92% to 5.88% on 25 March. It is 16.95% on 30 March. Independently label the disputed arrivals at each receiver, retaining the number of changed reference choices per physical echo line.
 
 [T-2648 · Dropping older noise when directions disagree](drop-test.md) · [#5244](https://github.com/DenisSergeevitch/whales2human/pull/5244) · @ivanbaluta. For gaps of at least 0.475 and angles over 60 degrees, the fixed weight of 24.691% gave lower error than zero. The sign reversed descriptively at the largest imposed shift.
 

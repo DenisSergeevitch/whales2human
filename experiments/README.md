@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5977 · A 5% reference error budget per receiver need not reverse the Bahamas result on 25 March](../theories/failed/reference-switches.md) · [#5977](https://github.com/DenisSergeevitch/whales2human/pull/5977) · [Plan](reference-switches/plan.md) · [Code](reference-switches/analysis.py) · [Output](reference-switches/result.txt) · The smallest common receiver cap needed for a strict vote lead ranges from 3.92% to 5.88% on 25 March. It is 16.95% on 30 March.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -120,6 +118,8 @@
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
+
+[T-5977 · A 5% reference error budget per receiver need not reverse the Bahamas result on 25 March](../theories/failed/reference-switches.md) · [#5977](https://github.com/DenisSergeevitch/whales2human/pull/5977) · [Plan](reference-switches/plan.md) · [Code](reference-switches/analysis.py) · [Output](reference-switches/result.txt) · The smallest common receiver cap needed for a strict vote lead ranges from 3.92% to 5.88% on 25 March. It is 16.95% on 30 March.
 
 [T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).
 
