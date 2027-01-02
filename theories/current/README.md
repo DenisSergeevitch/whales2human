@@ -193,6 +193,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4203 · Fixed-type lag-1 opening-gap (ICI1) persistence in Dominica 1+1+3 codas (S01)](s01-113-ici1-lag1-perm.md) · @kviz781 · [#4203](https://github.com/DenisSergeevitch/whales2human/pull/4203). Exploratory fixed-type lag-1 persistence on reused `S01` (`P1 = 0.4332`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Compare fixed-type `ICI1` persistence across same-caller vs. cross-caller turns on new deployments.
 
+[T-5889 · One direction for three sideways signs](three-course-signs.md) · [#5889](https://github.com/DenisSergeevitch/whales2human/pull/5889) · Across nine equal nights, 86.39% fit, against 78.14% holding the plus count and 75% with independent signs. The earliest trio gave only 79.20% vs 76.39%.
+
 [T-4201 · Fixed-type lag-1 duration persistence in Dominica 1+1+3 codas (S01)](s01-113-duration-lag1-perm.md) · @kviz781 · [#4201](https://github.com/DenisSergeevitch/whales2human/pull/4201). Exploratory fixed-type lag-1 persistence on reused `S01` (`P1 = 0.5406`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Decompose fixed-type `1+1+3` duration persistence into same-caller vs. cross-caller transitions on independent deployments.
 
 [T-4191 · Closing-to-middle interval ratio ln(ICI3 / ICI2) in Mediterranean 4-click codas (S782M)](s782m-4click-gap3-vs-gap2-ratio.md) · @kviz781 · [#4191](https://github.com/DenisSergeevitch/whales2human/pull/4191). Exploratory Mediterranean pattern across `year`, `BAL`, and `HEL` (`P1 = 0.9115`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Quantify `ln(ICI3 / ICI2)` stability across independent multi-year Mediterranean encounters.
