@@ -1,0 +1,28 @@
+# Replay: does the call tell more than the moment?
+
+[Page](../../discoveries/call-or-moment.md) · [Plan](plan.md) · Output: [blind gates](blind.txt), [trials](trial.txt), [made-up whales](gate1.txt), [first count](count.txt), [fresh calls](fresh.txt), [attempts to break it](attack.txt), [what the independent check asked for](extra.txt)
+
+**Without sound**, in a few seconds, by a program written apart from [score.py](score.py) from the tables on. The tables themselves come from score.py:
+
+```sh
+python3 experiments/call-or-moment/replay.py
+```
+
+Expect +.100 for the first count, +.098 for the fresh calls and +.079 for all. It starts from two tables: [pool-moments.csv.gz](pool-moments.csv.gz), 17,671 moments of 431 blocks, and [call-moments.csv.gz](call-moments.csv.gz), 160 old and 66 fresh calls. Columns: net way after the moment (`after`), number of ridges (`lines`), a heard ascent, a mark of a call near (`marked`) and the eight numbers from before.
+
+**From the sound**, about 1,830 hourly recordings, 1.6 TB, some six hours on four cores. Nothing of it is kept. Needs NumPy, SciPy, Numba, SoundFile and Matplotlib. DATA is a folder outside the repository.
+
+```sh
+cd experiments/call-or-moment
+python3 inventory.py DATA/all.csv              # the archive's list
+python3 cases.py DATA && python3 draw.py DATA  # pool.csv, as here
+python3 front.py DATA/case-files.csv DATA/env && python3 front.py DATA/pool-files.csv DATA/env
+python3 tables.py case DATA && python3 tables.py pool DATA
+python3 score.py blind DATA && python3 score.py trial DATA && python3 score.py open DATA
+python3 cards.py DATA                          # pictures for the look, answers in words_A.csv and words_B.csv
+python3 fresh.py open DATA words_A.csv words_B.csv && python3 attack.py DATA words_A.csv words_B.csv && python3 extra.py DATA words_A.csv words_B.csv
+```
+
+**One fault of score.py, found after the counts and left in:** a like moment had to have another date, not another day's distance, so across midnight UTC a few lie within hours of the call. With a day between them the counts give +.095 and +.096 ([extra.txt](extra.txt)).
+
+The recordings are read from NOAA's public bucket by its file names. [cards-key.csv](cards-key.csv) says which mark is on which card.

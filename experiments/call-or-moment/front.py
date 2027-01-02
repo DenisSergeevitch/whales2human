@@ -15,7 +15,7 @@ import multiprocessing as mp
 import numpy as np, soundfile as sf
 from scipy.ndimage import median_filter
 from scipy.signal import butter, firwin, sosfilt
-REPO = pathlib.Path("/home/user/whales2human") if not (pathlib.Path(__file__).resolve().parents[1] / "gulf-mended").exists() else pathlib.Path(__file__).resolve().parents[2]
+REPO = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(REPO / "experiments/gulf-mended"), str(REPO / "experiments/gulf-fast-start")]
 import mended, whale as w
 w._energy = mended.right

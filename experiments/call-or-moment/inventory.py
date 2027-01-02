@@ -1,4 +1,4 @@
-"""Archive listing -> /home/user/work/data/all.csv: deployment, file, size, md5, start clock"""
+"""Archive listing -> deployment, file, size, md5, start clock"""
 import csv,sys
 from front import w
 W=csv.writer(open(sys.argv[1],"w"));W.writerow("deployment file size md5 clock".split())

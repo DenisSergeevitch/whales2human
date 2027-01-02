@@ -1,0 +1,12 @@
+call: 15 cards, first reader takes 12, second 11, both 11, neither 3
+not: 15 cards, first reader takes 8, second 10, both 8, neither 5
+fresh: 194 cards, first reader takes 136, second 140, both 129, neither 47
+{'both': 66, 'all': 95, 'struck': 37, 'either': 72} cases
+FRESH CALLS, taken by both readers: 57 cases on 49 dates, +0.136 and +0.038 after like moments, difference +0.098 (+0.035 to +0.164), standard error 0.032; without the correction +0.100
+   VERDICT: held | with the null of +.016 taken off +0.082 (+0.019 to +0.148)
+  after a heard ascent: 31 cases on 28 dates, +0.172 and +0.059 after like moments, difference +0.113 (+0.021 to +0.215), standard error 0.050; without the correction +0.115
+  without one: 26 cases on 24 dates, +0.092 and +0.013 after like moments, difference +0.080 (+0.013 to +0.157), standard error 0.036; without the correction +0.081
+   still unlike before: way before, 15 min -0.00, way before, 15 to 36 min +0.01, lines, last 6 min +0.09, lines, 6 to 12 min before -0.00, low rising lines, 15 min +0.02, loud clicks, last 3 min +0.19, clicks, 3 to 15 min before +0.23, noise, last 3 min +0.07
+all marks, no look: 80 cases on 64 dates, +0.117 and +0.038 after like moments, difference +0.079 (+0.030 to +0.131), standard error 0.026; without the correction +0.081
+marks struck out by both: 27 cases on 22 dates, +0.132 and +0.035 after like moments, difference +0.097 (+0.030 to +0.170), standard error 0.036; without the correction +0.096
+taken by one or both: 63 cases on 54 dates, +0.124 and +0.039 after like moments, difference +0.086 (+0.028 to +0.145), standard error 0.030; without the correction +0.088
