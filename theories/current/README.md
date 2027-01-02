@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5981 · Seven of eight fully supported Norwegian exclusions can keep one channel pair throughout](side-cable.md) · [#5981](https://github.com/DenisSergeevitch/whales2human/pull/5981) · One common channel pair per candidate covers seven of the eight original candidates with complete support. A globally fixed pair covers at most five. Preselect channel names on a new deployment and retain independent arrival and clock checks for each pulse.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -9,6 +7,8 @@
 [T-5760 · Which type orders fit the duration?](type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · 65 of 107 pairs can still move, 19 if each role reuses its own profiles once. On 463 stricter pairs, none under the latter rule.
 
 [T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
+
+[T-5981 · Seven of eight fully supported Norwegian exclusions can keep one channel pair throughout](side-cable.md) · [#5981](https://github.com/DenisSergeevitch/whales2human/pull/5981) · One common channel pair per candidate covers seven of the eight original candidates with complete support. A globally fixed pair covers at most five. Preselect channel names on a new deployment and retain independent arrival and clock checks for each pulse.
 
 [T-5768 · One clock origin at a time](clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · 458/471 grid hits, seven of eight distinct resolved pairs. A common offset gives 80–100%, below 95% over 12.48% of origins.
 

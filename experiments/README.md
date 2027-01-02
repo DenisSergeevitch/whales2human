@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5981 · Seven of eight fully supported Norwegian exclusions can keep one channel pair throughout](../theories/current/side-cable.md) · [#5981](https://github.com/DenisSergeevitch/whales2human/pull/5981) · [Plan](side-cable/plan.md) · [Code](side-cable/analysis.py) · [Output](side-cable/result.txt) · One common channel pair per candidate covers seven of the eight original candidates with complete support. A globally fixed pair covers at most five.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -39,6 +37,8 @@
 [T-5769 · Choosing a later pulse](../theories/current/pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [Plan](pulse-choice/plan.md) · [Replay](pulse-choice/check.py). Run `python3 -IB experiments/pulse-choice/check.py S19A.csv --details`. Of 59 original timing conflicts, 21 fit after one printed shift vs 23 fixed, 22.39 under rotation.
 
 [T-5768 · One clock origin at a time](../theories/current/clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [Plan](clock-origin/plan.md) · [Exact sweep and replay](clock-origin/README.md). Separation reaches 80% at one clock origin despite 97.24% pooled.
+
+[T-5981 · Seven of eight fully supported Norwegian exclusions can keep one channel pair throughout](../theories/current/side-cable.md) · [#5981](https://github.com/DenisSergeevitch/whales2human/pull/5981) · [Plan](side-cable/plan.md) · [Code](side-cable/analysis.py) · [Output](side-cable/result.txt) · One common channel pair per candidate covers seven of the eight original candidates with complete support. A globally fixed pair covers at most five.
 
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
 
