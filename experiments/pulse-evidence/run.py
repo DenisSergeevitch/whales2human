@@ -9,7 +9,7 @@ import numpy as np
 from scipy.signal import butter, sosfiltfilt
 import detector as model
 
-BATCH = ('white', 'colour', 'stress', 'fixed', 'vary', 'drift')
+BATCH = ('white', 'colour', 'stress', 'fixed', 'vary', 'drift', 'fixed2', 'vary2', 'drift2')
 FILES = {'echo-blind-pilot/synthetic.py': '49e1d197395ea27bf6e1e394cff015f837bbb16dc2a4866aa365f8be31534bf6',
          'joint-blind/inject.py': 'cb07337a1ffa6b2739d321056013439772e8e149ab7f2954388b0e8d70164988',
          'joint-blind/recount.py': '57e6bdfd416c8837a7384618047fa1f546951b8df1f3af2cbd513ed76a04b3cc'}
@@ -72,9 +72,9 @@ def block(job):
         for t in truth['late']:
             sl = slice(t-128, t+160)
             gain[:, sl] = .6*base[:, sl]
-    elif batch >= 4:
+    elif batch in (4, 5, 7, 8):
         draws = np.random.default_rng(1070000+batch*1000+i)
-        factors = draws.uniform(.5, 1.9, (1 if batch == 4 else 8, 2))
+        factors = draws.uniform(.5, 1.9, (1 if batch in (4, 7) else 8, 2))
         for t, (near, far) in zip(truth['late'], np.broadcast_to(factors, (8, 2)), strict=True):
             sl = slice(t-128, t+160)
             gain[:3, sl] = (near-1)*base[:3, sl]
@@ -115,11 +115,12 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser()
     cli.add_argument('folder', type=Path)
     cli.add_argument('--jobs', type=int, default=1)
-    cli.add_argument('--mode', choices=('original', 'baseline', 'adaptive'), default='original')
+    cli.add_argument('--mode', choices=('original', 'baseline', 'adaptive', 'common', 'slot'), default='original')
     args = cli.parse_args()
     pilot(args.folder)
-    jobs = product([args.folder], range(3) if args.mode == 'original' else range(3, 6),
-                   range(36), [args.mode == 'adaptive'])
+    start = dict(original=0, baseline=3, adaptive=3, common=6, slot=6)[args.mode]
+    fit = 'slot' if args.mode == 'slot' else args.mode in ('adaptive', 'common')
+    jobs = product([args.folder], range(start, start+3), range(36), [fit])
     writer = None
     with ProcessPoolExecutor(max_workers=args.jobs) as pool:
         for data in pool.map(block, jobs):

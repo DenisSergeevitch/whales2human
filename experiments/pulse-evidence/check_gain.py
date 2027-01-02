@@ -73,3 +73,4 @@ if __name__ == '__main__':
     if not __debug__:
         sys.exit('verification requires assertions')
     main(Path(sys.argv[1]), 'gain', ('adaptive', 'baseline'), ('fixed', 'vary', 'drift'))
+    main(Path(sys.argv[1]), 'local', ('slot', 'common'), ('fixed2', 'vary2', 'drift2'))

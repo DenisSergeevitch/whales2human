@@ -109,13 +109,14 @@ def first(channels, adaptive=False):
             q = np.linalg.qr(basis(T-offset)+.8*basis(T-offset-D[:, None]))[0]
             coeff = np.einsum('ijt,jtk->ijk', est, q)
             orth = est-np.einsum('ijk,jtk->ijt', coeff, q)
-            num = (residual*orth).sum(axis=(1, 2))
-            den = (orth*orth).sum(axis=(1, 2))
+            axes = -1 if adaptive == "slot" else (1, 2)
+            num = (residual*orth).sum(axis=axes)
+            den = (orth*orth).sum(axis=axes)
             gain = np.clip(np.divide(num, den, out=np.zeros_like(num), where=den>0), 0, 2.5)
         else:
             gain = np.ones(len(rows))
         gains.append(gain)
-        fitted = est*gain[:, None, None]
+        fitted = est*gain.reshape(len(rows), -1, 1)
         cost = 2*(residual*fitted).sum(axis=-1)
         cost -= (fitted**2).sum(axis=-1) if adaptive else B*B
         shifted = np.roll(fitted, -offset, axis=-1)
@@ -127,7 +128,7 @@ def first(channels, adaptive=False):
     side, k = np.unravel_index(np.argmax(total), (2, len(rows)))
     target = late[k]+(-8, 8)[side]
     e, es = search(x[0], centres[k, 0], range(-4, 5), QE)
-    l, ls = search(x[0], target, range(-4, 5), QL, (late[k], gains[side][k]*est[k]))
+    l, ls = search(x[0], target, range(-4, 5), QL, (late[k], np.reshape(gains[side][k], (-1, 1))*est[k]))
     raw, rs = search(x[0], target, range(-4, 5), QL)
     return Reference(int(starts[k]), int(rows[k]), values(e), values(l),
                      values(es >= A/2), values(ls >= B/2), values(rs >= B/2), values(raw))
@@ -154,7 +155,8 @@ def witness(ref, channel, adaptive=False):
         den = (prediction**2).sum(axis=1)
         num = (prediction*x[centre[:, None]+T]).sum(axis=1)
         ratios = np.divide(num, den, out=np.zeros_like(num), where=den>0)
-        prediction *= np.clip(np.median(ratios), 0, 2.5)
+        gain = ratios[:, None] if adaptive == "slot" else np.median(ratios)
+        prediction *= np.clip(gain, 0, 2.5)
     peak, strength = search(x, np.asarray(ref.late), range(6, 80), QL,
                             (centre, prediction))
     # A missing early observation cannot supply an echo model.
