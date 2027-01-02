@@ -1,0 +1,17 @@
+Calls by clicks and place code
+  all DOM: 11697 of 3 to 9 clicks, 26 of 10 to 12
+  all CAR: 0 of 3 to 9 clicks, 112 of 10 to 12
+  58 recordings have both codes, with 110 of the CAR calls
+  calls of 10 to 12 clicks by year: 1984 DOM 2, 1990 DOM 20, 2005 CAR 4, 2008 CAR 10, 2009 CAR 1, 2010 CAR 23, 2011 CAR 2, 2012 CAR 13, 2014 CAR 9, 2015 CAR 38, 2016 CAR 9, 2018 DOM 4, 2019 CAR 3
+As published, place code DOM
+  calls on the ten dates: 705
+  distance 0.231232, mean of all pairings 0.370207, reduction 37.54%
+  as close or closer: 26/120, same calendar gap 10/36
+  groups closest to themselves: none (V to U 0.092500, V to V 0.092565)
+  the plan: does not pass
+With CAR calls of the same recordings
+  calls on the ten dates: 717
+  distance 0.231833, mean of all pairings 0.361821, reduction 35.93%
+  as close or closer: 28/120, same calendar gap 12/36
+  groups closest to themselves: V (V to U 0.092500, V to V 0.091454)
+  the plan: does not pass
