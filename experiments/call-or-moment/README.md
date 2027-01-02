@@ -41,6 +41,6 @@ python3 cards.py DATA                          # pictures for the look, answers 
 python3 fresh.py open DATA words_A.csv words_B.csv && python3 attack.py DATA words_A.csv words_B.csv && python3 extra.py DATA words_A.csv words_B.csv
 ```
 
-**One fault of score.py, found after the counts and left in:** a like moment had to have another date, not another day's distance, so across midnight UTC a few lie within hours of the call. With a day between them the counts give +.095 and +.096 ([extra.txt](extra.txt)).
+**One fault of score.py, found after the counts and left in:** a like moment had to have another date, not another day's distance, so across midnight UTC a few lie within hours of the call. With a day between them the counts give +.083 (+.019 to +.150) and +.100 (+.025 to +.175) ([mended/extra.txt](mended/extra.txt)). The first outputs gave +.095 and +.096 ([extra.txt](extra.txt)).
 
 The recordings are read from NOAA's public bucket by its file names. [cards-key.csv](cards-key.csv) says which mark is on which card.
