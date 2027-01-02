@@ -4,6 +4,9 @@ from collections import Counter, defaultdict
 from hashlib import sha256
 from math import exp, sqrt
 from pathlib import Path
+from fractions import Fraction
+from itertools import permutations, product
+from math import log, fsum
 from sys import argv
 
 TYPES = ("1+1+3", "2+3", "5R1", "5R2")
@@ -212,7 +215,7 @@ def merit(counts):
     return result
 
 
-def audit(cases, types, locks):
+def audit(cases, types, locks, detail=False):
     groups = defaultdict(list)
     fixed = []
     for key, a, b, _, _ in cases:
@@ -235,8 +238,103 @@ def audit(cases, types, locks):
         dist = updated
     observed = table((types[a], types[b]) for _, a, b, _, _ in cases)
     threshold = merit(observed)
-    high = sum(n for t, n in dist.items() if merit(t) >= threshold)
+    scores = Counter()
+    for t, n in dist.items():
+        scores[merit(t)] += n
+    high = sum(n for x, n in scores.items() if x >= threshold)
+    if detail:
+        total = sum(scores.values())
+        return total, Fraction(scores[max(scores)], total), Fraction(high, total)
     return len(cases)-len(fixed), high, sum(dist.values()), len(dist)
+
+
+def deletions(sample, labels):
+    locks = Counter(i for _, a, _, h, _ in sample for i in (a, h))
+    result = []
+    for i, (_, a, b, h, _) in enumerate(sample):
+        keep = sample[:i]+sample[i+1:]
+        before = audit(keep, labels, locks, True)
+        free = {j for j in (a, h) if locks[j] == 1}
+        after = audit(keep, labels, locks.keys()-free, True) if free else before
+        result.append((b, before, after))
+    for label, column in zip(("fixed", "released"), (1, 2)):
+        ways, floors, tails = zip(*(r[column] for r in result))
+        print(label, "denominators", sorted(Counter(ways).items()))
+        for title, values in (("minimum", floors), ("observed", tails)):
+            print(title, min(values), max(values), "at .05 and .01",
+                  sum(v <= Fraction(1,20) for v in values),
+                  sum(v <= Fraction(1,100) for v in values))
+    better = defaultdict(list)
+    for b, before, after in result:
+        if after[1] < before[1]:
+            better[before, after].append(b)
+    for pair, lines in better.items():
+        print("improved", len(lines), "example", min(lines), pair)
+    return result
+
+
+def verify(sample, labels, result):
+    # Independent counting on the same roster. Rebuild predictor sets from
+    # scratch and walk actual type assignments, without combining tables.
+    # Cache identical residual permutation problems across deletions.
+    cache = {}
+    def direct(rows, protected):
+        groups = defaultdict(list)
+        counts = [0]*16
+        for key, a, b, _, _ in rows:
+            x, y = labels[a], labels[b]
+            counts[4*x+y] += 1
+            if b not in protected:
+                groups[key].append((x, y))
+        varying = []
+        for g in groups.values():
+            if all(len(set(col)) > 1 for col in zip(*g)):
+                varying.append(tuple(sorted(g)))
+        key = tuple(counts), tuple(sorted(varying))
+        if key in cache:
+            return cache[key]
+        options = []
+        for g in varying:
+            x, y = zip(*g)
+            assert len(g) <= 8
+            options.append([list(zip(x, order)) for order in set(permutations(y))])
+            for a, b in g:
+                counts[4*a+b] -= 1
+
+        def measure(t):
+            return fsum(v*log(v) for v in t if v)
+        seen = measure(key[0])
+        scores = []
+        for placement in product(*options):
+            table = counts.copy()
+            for group in placement:
+                for a, b in group:
+                    table[4*a+b] += 1
+            scores.append(measure(table))
+        def tail(x):
+            return Fraction(sum(s >= x-1e-10 for s in scores), len(scores))
+        cache[key] = len(scores), tail(max(scores)), tail(seen)
+        return cache[key]
+
+    def required(rows):
+        return {r[k] for r in rows for k in (1, 3)}
+
+    full = required(sample)
+    assert direct(sample, full) == (18, Fraction(1,18), Fraction(1,18))
+    answers = {r[2] for r in sample}
+    changed = ties = 0
+    for i, (line, fixed, released) in enumerate(result):
+        assert sample[i][2] == line
+        rows = sample[:i]+sample[i+1:]
+        remaining = required(rows)
+        assert direct(rows, full) == fixed
+        assert direct(rows, remaining) == released
+        ties += released[1] != released[2]
+        if fixed != released:
+            changed += 1
+            print("omitted answer", line, "cue", sample[i][1], "prior", sample[i][3],
+                  "freed", sorted((full-remaining) & answers), "before", fixed, "after", released)
+    print("verified", len(result), "changed", changed, "observed below maximum", ties)
 
 
 def run(data, labels, expected):
@@ -253,6 +351,7 @@ def run(data, labels, expected):
                              ("both", cues | history)]:
             active, high, ways, tables = audit(sample, labels, frozen)
             print(name, active, high, ways, tables, high/ways)
+        verify(sample, labels, deletions(sample, labels))
 
 
 if __name__ == "__main__":

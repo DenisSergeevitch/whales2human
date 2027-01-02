@@ -46,6 +46,10 @@ Ten checks were [chosen after the score](../../experiments/own-last-type/plan.md
 - We had read the preprint with its results before the plan, and our own score before the check of the review.
 ## Checks
 A [second program](../../experiments/own-last-type/check.py), by the same agent from the text of the plan, shares no code and solves the regression itself ([output](../../experiments/own-last-type/check.txt)). It gets 0.193 against 0.120 for the preprint's count, .0012 for the planned shuffle and .054 for the check after the review. It has one pair less (1,223 and 1,094). Two calls lie at the limit of 0.95 for a sure type (lines 1909 and 2862, 0.9498 to 0.9509), and the usual solver stops a little before the exact answer.
+## Losing a comparison
+
+[One type per coda](../../experiments/coherent-dialogues/README.md) found a minimum tail of 1/18 when each answer must keep its type wherever it serves as a predictor. [Omitting one pair at a time](../../experiments/one-row-one-type/README.md) makes .05 attainable in two cases out of 1,095 because another answer can then move. None permits .01. These are limits of the comparison. The verdict above stands.
+
 ## Next test
 Two whales with tags and known callers, at moments when one of them changes type while the stage of the dive stays the same. Does the other follow more often than it had changed just before? These pairs hold 26 changes in all, and the stage is known for one whale only. An illustration: if 65 in 100 changes go towards the other whale, about 70 independent ones would show it in 80% of tries.
 
