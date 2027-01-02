@@ -118,6 +118,8 @@
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5524](https://github.com/DenisSergeevitch/whales2human/pull/5524) · No discovery changed. T-5524 · [Consistent rounding at audio boundaries](tools/audio-overlap.md). Previously 2 false overlaps and 2 gaps in 16 touching cases. All 16 now touch after one ties-to-even conversion. Software correction.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5878](https://github.com/DenisSergeevitch/whales2human/pull/5878) · No discovery changed. [T-5878](theories/current/exit-selection.md) · 120 of 324 planted multi-pulse sources recovered. Even assigning all 87 missing labels to near, recovery is 91/209 near vs 29/115 far. Within-host lower-tail probability at most 0.00589. Most of the gap is present before the agreement cutoff. A whole encounter omission allows 0.056. This is a simulation result only.
+
 2026-12-31 · @Billibonk with OpenAI Codex · [#5279](https://github.com/DenisSergeevitch/whales2human/pull/5279) · No discovery changed. [T-4475](theories/current/norway-entry.md) has only four date blocks with past controls and six or seven supplying each offset. The reused records identify no listener. No progress check changed.
 
 2026-12-31 · @Billibonk with OpenAI Codex · [#5330](https://github.com/DenisSergeevitch/whales2human/pull/5330) · No discovery changed. [Earlier errors and deep entry](theories/current/entry-residual.md) identifies a failure of a forecast on six reused minutes in four blocks. No evidence of a listener response or change to a progress check.
