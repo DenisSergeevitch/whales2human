@@ -209,6 +209,18 @@ def summary(rows, field=0):
                 rates=[round(float(v), 9) for v in (free, fixed, free-fixed)])
 
 
+def magnitude(rows):
+    # Post hoc description only. Both signs share the same original mark.
+    def largest(part, arm, field):
+        return round(max(abs(r[arm][field] - r["base"][field]) for r in part), 10) if part else None
+
+    return {label: dict(target_ms=largest(part, arm, 0), median_ms=largest(part, arm, 1))
+            for label, arm, part in (
+                ("all_free", "normal", rows), ("all_fixed", "held", rows),
+                ("peak_changed", "normal", [r for r in rows if r["changed"]]),
+                ("peak_same", "normal", [r for r in rows if not r["changed"]]))}
+
+
 def analyze(folder, table):
     views = verify(folder, table)
     kept, reasons = screen(views)
@@ -234,6 +246,7 @@ def analyze(folder, table):
     deleted = [summary([r for r in good if r["rec"] != k])["rates"][2] for k in chunks]
     passed = primary["rates"][0] >= .05 and primary["rates"][2] >= .05 and min(deleted) > 0
     return dict(out, primary=primary, coda_median=summary(good, 1),
+                posthoc_maximum=magnitude(good),
                 subgroups={name: summary([r for r in good if test(r)]) for name, test in subsets.items()},
                 omit_chunk=[min(deleted), max(deleted)],
                 verdict="descriptive support" if passed else "failed")
