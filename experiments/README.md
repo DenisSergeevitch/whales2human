@@ -4,6 +4,7 @@
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
+[T-5595 · The form of a coda and who calls next](#t-5595-the-form-of-a-coda-and-who-calls-next) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · [Plan](next-caller-form/plan.md) · [Result](../theories/current/next-caller-form.md)
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
@@ -68547,6 +68548,33 @@ python3 -I experiments/chance-summary/count.py | diff - experiments/chance-summa
 
 In the table `scope` and `kinds` are the judgement of agents, one per page. Readers 1 to 5 marked from the first 40 lines and were to read the pages marked yes or partly in full. Readers 6 to 10 read every page in full before marking it. The lookup is `python3 -I tools/check_guide_numbers.py theories/current/chance-summary.md --all --chance`, with [the tool](../tools/guide-numbers.md) of [#2796](https://github.com/DenisSergeevitch/whales2human/pull/2796). The attack reports are kept as written. The line numbers of the first two are those of the first draft, and those of the third and fourth are those of the drafts of their updates before the corrections.
 
+## T-5595 The form of a coda and who calls next
+
+[Result](../theories/current/next-caller-form.md) · [plan](next-caller-form/plan.md) · [score](next-caller-form/score.py) · [second program](next-caller-form/check.py) · [power](next-caller-form/power.py)
+
+Python 3.11 or later with NumPy, SciPy and scikit-learn 1.9.1 (another version can deal the recordings to other folds). Two label files are pickles. The programs read their numbers from the opcodes and unpickle nothing.
+
+```bash
+D=$(mktemp -d); N=$PWD/experiments/next-caller-form
+S=https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data
+for f in sperm-whale-dialogues.csv rhythms.p ornaments.p; do curl -fsSL "$S/$f" -o "$D/$f"; done
+curl -fsSL https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/retag.csv"
+python3 -I "$N/score.py" "$D"                                  # counts only
+(cd "$D" && python3 -I "$N/score.py" "$D" --score)             # as score.txt, a few seconds
+(cd "$D" && python3 -I "$N/score.py" "$D" --strict)            # attack 1, as strict.txt
+python3 -I tools/no_answer.py "$D/turned" "$D/retag.csv" "$D/sperm-whale-dialogues.csv" --world turned --tables 100
+python3 -I "$N/check.py" "$D" "$D/turned"                      # second program and attack 2, as check.txt, about a minute
+python3 -I "$N/score.py" "$D" --turned "$D/turned"             # the numbers of the 100 tables, as turned.txt
+python3 -I "$N/more.py" "$D"                                   # attack 3, as more.txt
+python3 -I "$N/length.py" "$D" "$D/turned"                     # as length.txt
+python3 -I "$N/folds.py" "$D" "$D/turned"                      # as folds.txt, 10 to 20 minutes
+python3 -I "$N/review.py" "$D"                                 # checks A to C after the review, as review.txt, half a minute
+python3 -I "$N/review.py" "$D" "$D/turned"                     # check C on the turned tables, as review-turned.txt, 10 minutes
+python3 -I "$N/power.py" "$D" 300                              # as power.txt, 3 to 5 minutes, no real answer is read
+```
+
+Expect for "timing without R" AUC 0.6003 against 0.607 printed, and 0.5422 (0.5197 to 0.5647) for the same caller and recording. Long codas 0.5709 against 0.3843, and +0.0302 (−0.2313 to +0.2917) inside. Of the 100 turned tables 12 reach the 0.5422, and 1 on the mean of 20 orders of the folds. In the line on the long codas 67 of 100 tables reach the real one at full precision, as `check.txt` prints. The four decimals of `turned.txt` would give 68, only because of rounding: table 89 has 163/282 − 110/281 = .186555, just below the real 161/282 − 108/281 = .186580, and both round to .1866 (found by @DenisSergeevitch).
+
 ## T-3587 Tests that still say yes when the partner's calls are moved
 
 [Result](no-answer/README.md) · [plan](no-answer/plan.md) · [moved tables](../tools/no_answer.py) · [runner](no-answer/again.py) · [which p and ranges count](no-answer/values.py) · [decision](no-answer/sort.py) · [what was read](no-answer/read.csv) · [every value](no-answer/decided.csv) · [windows](no-answer/windows.csv) · [your own program](no-answer/own.py)
@@ -69367,6 +69395,12 @@ Case lines give shift, B, local second, baseline probability, current
 and stale cue flags, braking, turn underway, reversal, four prior
 depths (−60, −30, −5, 0 s) and next travel in the prior direction.
 Fixed sample suppresses the extra risk during ongoing turns.
+
+## T-3329 Earlier coda matches and reversal timing
+
+[Report, inputs and commands](../theories/failed/reversal-past-clocks.md#reproduce) · [Plan](reversal-past-clocks/PLAN.md) · [Replay](reversal-past-clocks/replay.py)
+
+Python 3.12 standard library, S19A, S429C and eight S06 pressure files. At 100 ms and 20 ppm expect 775 forecasts and upper gain −0.000261.
 
 ## T-3329 Before the eleventh click
 
