@@ -214,6 +214,16 @@ class Overlap(unittest.TestCase):
         self.assertEqual((code, out), (2, ""))
         self.assertIn("alias.csv: repeated column stream", err)
 
+    def test_clock_header_cannot_silently_discard_uncertainty(self):
+        used, windows = ["A,2,3,search,read,,u,5"], ["A,0,10,x,d,b,target"]
+        args = ("--summary", "target:search")
+        out = self.text(used, windows, *args, head=USED+",clock_s")
+        self.assertIn("unresolved (including missing target): 1/1", out)
+        for column in ("clock_s ", " Clock_s", "CLOCK_S"):
+            code, out, err = self.run_it(used, windows, *args, head=USED+","+column)
+            self.assertEqual((code, out), (2, ""))
+            self.assertIn("used.csv: use 'clock_s'", err)
+
     def test_window_keys_cannot_be_blank(self):
         for key in ("encounter", "date", "block", "role"):
             row = ["A", "0", "10", "x", "d", "b", "target"]

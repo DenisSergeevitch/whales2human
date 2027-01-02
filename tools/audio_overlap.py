@@ -92,9 +92,19 @@ def table(path: Path, need: tuple[str, ...]) -> list[dict]:
         reader = csv.DictReader(f)
         header = reader.fieldnames or []
         # DictReader otherwise silently keeps the last value for a repeated key.
-        for field in (*need, "clock_s"):
-            if header.count(field) > 1:
+        recognized = set(need)
+        if "start" in need:
+            recognized.add("clock_s")
+        seen = set()
+        for field in header:
+            key = field.strip().lower()
+            if key not in recognized:
+                continue
+            if key != field:
+                raise Fault(f"{path.name}: use {key!r} instead of {field!r}")
+            if field in seen:
                 raise Fault(f"{path.name}: repeated column {field}")
+            seen.add(field)
         missing = [c for c in need if c not in header]
         if missing:
             raise Fault(f"{path.name}: no column {', '.join(missing)}")
