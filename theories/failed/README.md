@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5969 · A rising run-up gives 107 advance wins against 44 losses in the Pacific but ties 27 to 27 in the Gulf](gap-recovery.md) · [#5969](https://github.com/DenisSergeevitch/whales2human/pull/5969) · Matching first-reader alerts by encounter, trigger position and gap band gives 63 extra advance hits in 315 Pacific pairs and zero in 136 Gulf pairs. Freeze actual alert timestamps and compare histories on independent paths at matched positions in fresh Gulf and Pacific encounters.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -15,6 +13,8 @@
 [T-5782 · Higher waves in lighter wind](wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · Echo vs direct click, Gulf 35 vs 36 of 59 and 37 vs 35 of 60 after [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709), Pacific 42 vs 50 of 85, Atlantic 40 vs 74 of 146.
 
 [T-5785 · Five-click share at matched pressure](pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · 10/44 supported on sw106a, 50/62 on sw106b. Allowing any unmatched reference gives −52.27 to +25.00 and −37.87 to −18.51 points.
+
+[T-5969 · A rising run-up gives 107 advance wins against 44 losses in the Pacific but ties 27 to 27 in the Gulf](gap-recovery.md) · [#5969](https://github.com/DenisSergeevitch/whales2human/pull/5969) · Matching first-reader alerts by encounter, trigger position and gap band gives 63 extra advance hits in 315 Pacific pairs and zero in 136 Gulf pairs. Freeze actual alert timestamps and compare histories on independent paths at matched positions in fresh Gulf and Pacific encounters.
 
 [T-5790 · How much do the other five marks add?](weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · Among 1,944 comparisons with one survivor, 982 wins, 170 ties and 792 losses. Equal mixtures 54.9% against 50%, 53.3–59.6% after omitting one mixture.
 
