@@ -23,6 +23,8 @@ and roll ([#31](https://github.com/DenisSergeevitch/whales2human/pull/31),
 This test measures signed pitch change at five seconds. The development
 dates overlap across analyses. No fresh replication is claimed.
 
+**Tried on planted answers, 25 December 2026:** this test [mostly rejects the idea even when every whale answers with a move of ordinary size, so the rejection reads as "not shown"](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## What did the wearer do?
 
 One second after the first click reached the tag, predict how far the
@@ -88,6 +90,14 @@ remain alternatives.
   loses row 2218, leaving one March 31 case with a quarter of the score's
   weight. Even then 973/1,800 shifts did as well. No alignment was picked
   on this evidence.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  the gain with the last available instrument is gone, −0.065° instead of
+  +0.165°. The forecast stays retired: with the planned tags it gains
+  0.17° where 0.25° are asked.
 
 | Test | Events | History MAE | With tempo | Gain |
 | --- | ---: | ---: | ---: | ---: |

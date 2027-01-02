@@ -1,0 +1,2 @@
+pairs 98 median arrival offset range 50.07828 52.66842
+before end (nominal, measured), short of 10 s 70 66 98

@@ -1,0 +1,40 @@
+Training codas 469 (S01 dev 115, S02 354); S05 eligible 96, scored 90
+1. Recordings, codas and recording gain R2-W (checker fit)
+   CETI23-277   4 +0.17602
+   CETI23-279  15 -0.01681
+   CETI23-280   4 -0.05141
+   CETI23-281   4 +0.11025
+   CETI23-282   2 -0.00039
+   CETI23-283  15 -0.01734
+   CETI23-285   5 +0.02334
+   CETI23-287   3 -0.25204
+   CETI23-289   2 -0.35974
+   CETI23-292  28 -0.05108
+   CETI23-293   5 +0.05046
+   CETI23-294   3 +0.00640
+   all 12 recordings: -0.03186
+   95% recording bootstrap -0.11760 to +0.04129, half-width 0.07945; 1% of R2's loss (condition 3) 0.03851
+   two smallest by codas: CETI23-282 (2) and CETI23-289 (2); next CETI23-287 (3) and CETI23-294 (3)
+   omit the two smallest: -0.00222
+   omit the two with the lowest recording gain (CETI23-287, CETI23-289): +0.02294
+   omit-two pairs with a positive gain: 3 of 66
+     without CETI23-287 (3) and CETI23-289 (2): +0.02294
+     without CETI23-280 (4) and CETI23-289 (2): +0.00288
+     without CETI23-289 (2) and CETI23-292 (28): +0.00285
+   recordings with >= 3 codas (10, 86 codas): -0.00222
+   recordings with >= 4 codas (8, 80 codas): +0.02793
+   recordings with >= 5 codas (5, 68 codas): -0.00229
+2. Recording-equal and coda-weighted gain by planned sensitivity (combinations post hoc)
+   primary (ridge 1): recordings equal -0.03186, coda-weighted -0.02324
+   ridge 0.1: recordings equal -0.00575, coda-weighted -0.00472
+   ridge 10: recordings equal -0.01183, coda-weighted +0.01278
+   log-ratio form: recordings equal -0.00273, coda-weighted -0.00231
+3. Coda lengths and training dates
+   S01 development codas by date: [('2014-04-16', 17), ('2015-03-02', 57), ('2015-03-19', 7), ('2015-03-26', 15), ('2015-03-31', 19)]
+   dates with eligible codas: 5 of 7 development dates
+   S05 scored codas: 90; with >= 12 clicks 81, >= 13 clicks 79
+   W01 forecasts 79, within two 74; in codas >= 12 clicks 78, >= 13 clicks 77
+4. The scorer's design() and fit() against T-1177's
+   R2: max feature difference 0.0e+00; max coefficient difference 0.0e+00; max held-out coda loss difference 0.0e+00 bits
+   W: max feature difference 0.0e+00; max coefficient difference 0.0e+00; max held-out coda loss difference 0.0e+00 bits
+   C: max feature difference 0.0e+00; max coefficient difference 0.0e+00; max held-out coda loss difference 0.0e+00 bits

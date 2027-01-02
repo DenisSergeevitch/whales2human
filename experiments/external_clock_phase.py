@@ -13,7 +13,7 @@ from types import SimpleNamespace
 path = Path(__file__).with_name("external_clock.py")
 if (not __debug__ or path.is_symlink() or path.stat().st_size > 100_000 or
         sha256(path.read_bytes()).hexdigest() !=
-        "4c3bb23ac0563945b56c6561f967e76f977663d38cea92fb6f809ba1c26ab894"):
+        "d63e883df69eea321b63c6fe1ddd5506f1a3c5c793ce3af8ef611b741e313ea5"):
     raise ValueError("Check assertions and external_clock.py")
 lib = SimpleNamespace(**runpy.run_path(str(path)))
 sweep = lib.sweep

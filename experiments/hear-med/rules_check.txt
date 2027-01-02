@@ -1,0 +1,36 @@
+duplicate key with file: 19 extra copies, 38 rows in the repeated groups
+duplicate key without file: 19 extra copies, 38 rows in the repeated groups
+rows kept 5271
+
+1. Later visits: 1755 codas, 1734 with a library label
+mean, pooled SD  1284 (0.7316, lower 0.6940) rhythm 794 count 300 lower gains 0.4786 0.2260 dates low 13/20 four-click 980 library 1284 P1-P4 fail pass pass fail
+mean, own SD     1372 (0.7818, lower 0.7593) rhythm 872 count 300 lower gains 0.5269 0.2147 dates low 13/20 four-click 1052 library 1372 P1-P4 fail pass pass fail
+pooled cov       1285 (0.7322, lower 0.6883) rhythm 833 count 300 lower gains 0.4928 0.2146 dates low 11/20 four-click 969 library 1285 P1-P4 fail pass pass fail
+own cov          1635 (0.9316, lower 0.9135) rhythm 968 count 300 lower gains 0.6633 0.3012 dates low 0/20 four-click 1287 library 1635 P1-P4 pass pass pass pass
+1-NN             1621 (0.9236, lower 0.9097) rhythm 896 count 300 lower gains 0.6645 0.3488 dates low 0/20 four-click 1285 library 1621 P1-P4 pass pass pass pass
+5-NN             1625 (0.9259, lower 0.9140) rhythm 952 count 300 lower gains 0.6677 0.3231 dates low 0/20 four-click 1286 library 1625 P1-P4 pass pass pass pass
+
+2. Leave one area-date out, 2003-2009
+mean, pooled SD  2649/3516
+mean, own SD     2785/3516
+pooled cov       2751/3516
+own cov          3184/3516
+1-NN             3158/3516
+5-NN             3150/3516
+
+3. Planned rule, figures the first recount skipped
+tempo only 757
+by area: BAL 1029/1427, HEL 255/328
+by clicks (rule / count only / n): 3: 154/96/176, 4: 980/108/1371, 5: 68/29/97, 6: 37/31/43, 7: 23/14/25, 8: 19/19/22, 9: 3/3/10, 10: 0/0/11
+largest confusions: 43->46 107, 43->42 63, 46->43 45, 46->48 27, 43->47 25
+rhythm-close pairs, time split: 41/43 43/46 45/48
+rhythm-close pairs, BAL -> HEL: 41/43 43/46
+rhythm-close pairs, HEL -> BAL: 45/48
+
+4. Absolute intervals on later visits; one area to the other on library labels
+mean, pooled SD  seconds 1181/1755; BAL -> HEL 510/592; HEL -> BAL 1273/1708
+mean, own SD     seconds 1338/1755; BAL -> HEL 520/592; HEL -> BAL 1414/1708
+pooled cov       seconds 1275/1755; BAL -> HEL 520/592; HEL -> BAL 1310/1708
+own cov          seconds 1658/1755; BAL -> HEL 543/592; HEL -> BAL 1526/1708
+1-NN             seconds 1616/1755; BAL -> HEL 574/592; HEL -> BAL 1410/1708
+5-NN             seconds 1627/1755; BAL -> HEL 571/592; HEL -> BAL 1369/1708

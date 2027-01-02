@@ -1,0 +1,9 @@
+axes from the marks of the scales: PDO 0 at x 661.0, one unit 103.7 pixels; presence 0 at y 501.6, one unit 373.8 pixels. No mark is off by more than 0.2 pixels
+53 points. A dot is 11 pixels wide. 41 stand free of the line, the others are seen beside it by 8% or more
+the seen part of the dot that fits worst is dark to 100%
+dark pixels of the panel beside dots, line and text: 8. A free dot has about 90
+Gulf of Alaska, s007: 61 bars, one unit 68.8 pixels. The PDO of the months found is off by 0.009 in the mean, at most 0.023
+   70 months with a recording. No bar for 2011-11 (718 h), 2012-11 (1440 h), 2013-02 (1153 h), 2013-03 (744 h), 2013-04 (720 h), 2013-10 (2232 h), 2013-11 (2157 h), 2014-03 (1969 h), 2014-04 (1113 h)
+All seven places, s008: 75 bars, one unit 64.1 pixels. The PDO of the months found is off by 0.008 in the mean, at most 0.072
+   85 months with a recording. No bar for 2010-09 (720 h), 2011-11 (1438 h), 2012-11 (1440 h), 2013-02 (1153 h), 2013-03 (744 h), 2013-04 (720 h), 2013-10 (2232 h), 2013-11 (2157 h), 2014-03 (1969 h), 2014-04 (1113 h)
+the same ten months as in lag.R: True

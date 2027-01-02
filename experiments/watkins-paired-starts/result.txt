@@ -1,0 +1,23 @@
+anchors 70 used 60 range us 20215270 1379899060 minutes [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 15, 16, 17, 22]
+radius ms 50
+12 candidates 512 unmatched 484 hits 28 shifted [1, 4, 2, 3, 6, 10] adjusted % 39.444
+34 candidates 1371 unmatched 1332 hits 39 shifted [6, 10, 5, 6, 6, 7] adjusted % 53.889
+union candidates 1883 unmatched 1839 hits 44 shifted [7, 12, 6, 8, 11, 12] adjusted % 57.778
+supported candidates 1289 unmatched 1250 hits 39 shifted [4, 8, 3, 5, 10, 10] adjusted % 53.889
+gain pp, extra control pp, adjusted gain pp, pass 0.0 0.0 0.0 False
+drop minute ranges [(-1.852, 3.636), (-1.235, 1.543), (-3.395, 2.727)] passes 0 of 14
+radius ms 25
+12 candidates 512 unmatched 487 hits 25 shifted [1, 3, 1, 0, 4, 4] adjusted % 38.056
+34 candidates 1371 unmatched 1334 hits 37 shifted [2, 6, 3, 2, 2, 5] adjusted % 56.111
+union candidates 1883 unmatched 1840 hits 43 shifted [3, 9, 4, 2, 6, 8] adjusted % 62.778
+supported candidates 1137 unmatched 1100 hits 37 shifted [2, 4, 1, 0, 5, 7] adjusted % 56.389
+gain pp, extra control pp, adjusted gain pp, pass 0.0 -0.278 0.278 False
+drop minute ranges [(-1.852, 3.636), (-2.0, 0.926), (-2.778, 3.333)] passes 0 of 14
+radius ms 100
+12 candidates 512 unmatched 481 hits 31 shifted [6, 8, 4, 6, 9, 10] adjusted % 39.722
+34 candidates 1371 unmatched 1327 hits 44 shifted [11, 18, 8, 14, 12, 9] adjusted % 53.333
+union candidates 1883 unmatched 1836 hits 47 shifted [14, 22, 9, 18, 18, 13] adjusted % 52.222
+supported candidates 1410 unmatched 1368 hits 42 shifted [10, 17, 5, 17, 14, 12] adjusted % 49.167
+gain pp, extra control pp, adjusted gain pp, pass -3.333 0.833 -4.167 False
+drop minute ranges [(-5.556, 0.0), (-1.0, 2.469), (-6.845, -2.121)] passes 0 of 14
+placed overlap 39 [((0, 0), 14), ((0, 1), 10), ((1, 0), 6), ((1, 1), 9)]

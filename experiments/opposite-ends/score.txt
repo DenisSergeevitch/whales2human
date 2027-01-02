@@ -1,0 +1,69 @@
+table site anchors speed-factor finite-course bearing-only speed-checked
+dev ble 191 0.7423360 788 319 270
+dev sav 17 0.8583078 86 31 21
+dev wil 5 nan 33 9 0
+test ble 267 0.7136678 991 445 312
+test chb 0 nan 0 0 0
+test sav 8 nan 52 12 0
+test wil 14 0.7948631 105 24 2
+links 605 including unique by angle 318
+eligible 31685 sure dev 2302 test 1437
+old test 512 far 51 without heavy (published assignment) 10 estimate 1.367226
+corrected pairs lost under folded cosine 1
+corrected company crossing midnight 65
+   all  977 pairs 51 dates 53 station-days +0.53719 [+0.31813,+0.77382] omit-one [+0.45297,+0.57354]
+  omit  692 pairs 49 dates 50 station-days +0.43739 [+0.25764,+0.65343] omit-one [+0.37607,+0.47283]
+old far rule on corrected company crossing midnight 1
+   all   99 pairs 16 dates 16 station-days +0.80941 [+0.12127,+1.48282] omit-one [+0.49594,+0.91491]
+  omit   55 pairs 14 dates 14 station-days +0.43139 [-0.11807,+1.10250] omit-one [+0.19784,+0.56198]
+same file on corrected company crossing midnight 0
+   all   92 pairs 23 dates 23 station-days +0.67026 [+0.29243,+1.02615] omit-one [+0.54488,+0.71685]
+  omit   60 pairs 21 dates 21 station-days +0.42951 [+0.16322,+0.75470] omit-one [+0.34271,+0.47249]
+pair flow: name, pairs, also old far, also same file, retained after omission
+missing 810 71 61 611
+other gap 94 11 31 43
+eligible gap 73 17 0 38
+sure 13 11 0 5
+unique angle 5 4 0 3
+bearing 5 3 0 1
+sure crossing midnight 0
+   all   13 pairs  7 dates  7 station-days +1.45857 [+0.22284,+2.43676] omit-one [+0.86913,+1.62981]
+  omit    5 pairs  5 dates  5 station-days +0.27652 [+0.13501,+0.48566] omit-one [+0.17738,+0.32349]
+     ble20180910 4 +3.521596
+     ble20180911 4 +2.350653
+     ble20181004 1 +0.145361
+     ble20191004 1 +0.211779
+     ble20191030 1 +0.263760
+     ble20191031 1 +0.088639
+     ble20200703 1 +0.673065
+unique angle crossing midnight 0
+   all    5 pairs  4 dates  4 station-days +0.85659 [+0.23777,+1.55675] omit-one [+0.38287,+1.04545]
+  omit    3 pairs  3 dates  3 station-days +0.38287 [+0.21178,+0.67306] omit-one [+0.23777,+0.46841]
+bearing crossing midnight 0
+   all    5 pairs  3 dates  3 station-days +2.40547 [+0.14536,+4.54755] omit-one [+1.15066,+3.20453]
+  omit    1 pairs  1 dates  1 station-days +0.14536 [+nan,+nan] omit-one [+nan,+nan]
+intersection with old far crossing midnight 0
+   all   11 pairs  6 dates  6 station-days +1.70670 [+0.26494,+2.76717] omit-one [+1.07345,+1.94705]
+  omit    4 pairs  4 dates  4 station-days +0.30931 [+0.13242,+0.55774] omit-one [+0.18806,+0.38287]
+T-3834 native roster crossing midnight 1
+   all   91 pairs 16 dates 16 station-days +0.54032 [+0.21297,+0.91719] omit-one [+0.39598,+0.58668]
+  omit   50 pairs 14 dates 14 station-days +0.46837 [+0.12881,+0.96836] omit-one [+0.26026,+0.52479]
+     ble20180910 26 +1.013914
+     ble20180911 15 +0.382502
+     ble20181004 1 -0.216581
+     ble20181126 2 +1.532243
+     ble20181218 4 +0.320288
+     ble20191003 2 +0.119493
+     ble20191004 7 +0.070510
+     ble20191030 5 +0.027355
+     ble20191031 7 +0.043035
+     ble20191101 2 +0.262867
+     ble20191102 2 +0.295304
+     ble20191105 5 +2.593171
+     ble20200608 4 +0.386196
+     ble20200703 1 +1.042183
+     ble20200706 7 -0.009759
+     wil20180830 1 +0.242160
+native omit 10-11 Sep 2018 and 5 Nov 2019: 45 pairs 13 dates 13 station-days +0.26026 [+0.09551,+0.50395]
+native that are linked company opposite pairs 13
+footnote only True

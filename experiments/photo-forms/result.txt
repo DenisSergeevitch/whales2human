@@ -1,0 +1,24 @@
+max asymmetry 0
+full test abstains, empty groups 2
+identical positive pairs 2
+group sum min max 0.00000 1.00000
+S02 codes, shared integers, 1..N control 251 64 64
+fold train test initial_ref 0 39 38 0.18421
+rows mass top1 top5 zeros ref 3 0.08401 0.73684 0.83158 1 0.23684
+control possible used min_n max_n mean_rel_error max_rel_error avg p5 p95
+mass 395 395 2 7 0.00514 0.00999 0.84750 0.73684 0.94737
+count 26 26 1 1 0.58065 0.98441 0.94939 0.87500 1.00000
+rows mass top1 top5 zeros ref 3,9,8 0.24401 0.57895 0.78421 1 0.23684
+control possible used min_n max_n mean_rel_error max_rel_error avg p5 p95
+mass 127906 512 6 12 0.00516 0.01000 0.63826 0.50000 0.76316
+count 2024 512 3 3 0.61938 0.91791 0.86822 0.76316 0.97368
+fold train test initial_ref 1 38 39 0.25641
+rows mass top1 top5 zeros ref 3 0.11877 0.84615 0.89231 1 0.25641
+control possible used min_n max_n mean_rel_error max_rel_error avg p5 p95
+mass 2625 512 2 8 0.00476 0.00999 0.75731 0.64103 0.87179
+count 26 26 1 1 0.71464 0.99351 0.92998 0.84615 1.00000
+rows mass top1 top5 zeros ref 3,6,16 0.27952 0.66667 0.73333 2 0.20513
+control possible used min_n max_n mean_rel_error max_rel_error avg p5 p95
+mass 283363 512 7 12 0.00498 0.01000 0.51973 0.38462 0.66667
+count 2024 512 3 3 0.68313 0.89124 0.81085 0.69231 0.92308
+secondary 77 group gate False

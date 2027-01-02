@@ -1,0 +1,11 @@
+g = 171207/625000 s
+>=g base (175, 410, 173, 150) row types {'either': 4, 'loss': 27, 'swap': 26, 'up': 58}
+>=g maximum 88 (175, 436, 85, 212) 40/181467 +0.02204258 pp
+>=g minimum_edits 88 (175, 436, 85, 212) 40/181467 +0.02204258 pp
+>=g best_below_minimum 87 (175, 435, 86, 212) -31/18178 -0.17053581 pp
+>g base (175, 410, 173, 150) row types {'either': 4, 'loss': 27, 'swap': 26, 'up': 57}
+>g maximum 87 (175, 436, 86, 211) -571/181467 -0.31465776 pp
+unrestricted base (175, 410, 173, 150) row types {'either': 61, 'loss': 75, 'loss2': 1, 'swap': 25, 'up': 83}
+unrestricted maximum 169 (175, 435, 4, 294) 4971/18178 +27.34624271 pp
+unrestricted minimum_edits 77 (175, 410, 96, 227) 73/37791 +0.19316769 pp
+unrestricted best_below_minimum 76 (175, 410, 97, 226) -44/37791 -0.11642984 pp

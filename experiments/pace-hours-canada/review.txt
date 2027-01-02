@@ -1,0 +1,28 @@
+B with the conditions of C taken out
+  by weeks of a deployment                                       +0.11 (+0.08 to +0.13), 44857 pairs, 17192 trains, 566 weeks
+Drawing whole 8 stations
+  A                                                              +0.23 (+0.17 to +0.28), 44857 pairs, 17192 trains, 8 weeks
+  B                                                              +0.15 (+0.10 to +0.19), 44857 pairs, 17192 trains, 8 weeks
+  C                                                              +0.14 (+0.10 to +0.19), 44857 pairs, 17192 trains, 8 weeks
+  B with the conditions of C taken out                           +0.11 (+0.07 to +0.14), 44857 pairs, 17192 trains, 8 weeks
+Drawing whole 16 deployments
+  A                                                              +0.23 (+0.18 to +0.27), 44857 pairs, 17192 trains, 16 weeks
+  B                                                              +0.15 (+0.11 to +0.18), 44857 pairs, 17192 trains, 16 weeks
+  C                                                              +0.14 (+0.11 to +0.18), 44857 pairs, 17192 trains, 16 weeks
+  B with the conditions of C taken out                           +0.11 (+0.07 to +0.14), 44857 pairs, 17192 trains, 16 weeks
+Paces shuffled within deployment and day, 400 times
+  A +0.174 (+0.165 to +0.183)
+  B +0.096 (+0.087 to +0.105)
+Spacings below 7.0 ms only, as in the Gulf
+  A                                                              +0.22 (+0.19 to +0.25), 35808 pairs, 15501 trains, 552 weeks
+  B                                                              +0.14 (+0.12 to +0.17), 35808 pairs, 15501 trains, 552 weeks
+Other stations, any size, by hours apart
+  0 to 0.5 h                                                     +0.04 (+0.02 to +0.05), 72446 pairs, 29680 trains, 627 weeks
+  0.5 to 3.1 h                                                   +0.03 (+0.02 to +0.04), 372448 pairs, 39386 trains, 651 weeks
+  3.1 to 24 h                                                    +0.03 (+0.02 to +0.03), 2959073 pairs, 44263 trains, 694 weeks
+  24 to 240 h                                                    +0.03 (+0.02 to +0.03), 28880417 pairs, 44398 trains, 696 weeks
+Trains of one recording
+  1647 pairs that do not overlap, 43% read 0.15 ms apart or more
+  their likeness                                                 +0.47 (+0.38 to +0.54), 701 pairs, 1345 trains, 258 weeks
+  83 pairs share the recording and the start
+  A without the second of each                                   +0.23 (+0.20 to +0.26), 44328 pairs, 17110 trains, 565 weeks

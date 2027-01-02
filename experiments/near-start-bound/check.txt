@@ -1,0 +1,49 @@
+review overlaps, near, marked 965 262 130
+clusters, rows, observed, expected 65 2559 116 48.351624775
+paired, marked in target, marked in both 116 46 46
+116 70 min after 70 1.0362320739614146 reach 1.33 56 releases 0
+removed, retained observed, expected, ratio 0 116 48.351624775 2.3990920789072905
+removed, retained observed, expected, ratio 55 61 45.61361900625 1.3373198910536293
+last removed: tag, other row, wearer row, mass 061b 774 775 0.075
+removed, retained observed, expected, ratio 56 60 45.53861900625 1.317563011556526
+last removed: tag, other row, wearer row, mass 061b 782 783 0.075
+removed, retained observed, expected, ratio 70 46 44.39160025625 1.0362320739614146
+last removed: tag, other row, wearer row, mass 085a 1885 1884 0.09375
+min exact 7360000000/7102656041
+tied at crossing 20
+certificate: other row numbers, header = 1 [20, 31, 33, 94, 112, 117, 142, 172, 237, 242, 247, 328, 345, 358, 383, 420, 514, 515, 521, 565, 587, 593, 596, 723, 749, 772, 774, 782, 854, 863, 1185, 1193, 1850, 1889, 1927, 1941, 2045, 2246, 2251, 2279, 2585, 2840, 3084, 3089, 3112, 3124, 3126, 3130, 3131, 3199, 3217, 3298, 3301, 3464, 3516, 3715]
+merge all 70 moved 35 clusters/rows 65 2486 retained 46 44.19785650625 1.0407744546049458 other lost/gained 3 0
+merge wearer first 35 moved 0 clusters/rows 65 2523 retained 81 46.24288150625 1.7516209492492887 other lost/gained 1 0
+local subsets and nonviable 770 0
+before rescreen: merges, observed, expected, ratio, earlier starts 55 61 45.61675025625 1.3372280940079093 29
+before rescreen: merges, observed, expected, ratio, earlier starts 56 60 45.54175025625 1.3174724217316571 30
+before rescreen: merges, observed, expected, ratio, earlier starts 70 46 44.39473150625 1.0361589864221614 35
+added protections best choice 14 before, after 1.3190517954082013 1.3402849369072474
+added protections any choice 15 before, after 1.317563011556526 1.3373198910536293
+without 061b 65 33 min after 33 1.460454556577027 reach 1.33 None releases 3
+without 078a 112 67 min after 67 1.0840919526125683 reach 1.33 56 releases 0
+without 085a 100 61 min after 61 1.0144573656813005 reach 1.33 48 releases 0
+without 090a 105 65 min after 65 0.9783799498871252 reach 1.33 49 releases 0
+without 091a 112 69 min after 69 1.00974906247445 reach 1.33 54 releases 0
+without 097a 114 69 min after 69 1.022995221767917 reach 1.33 54 releases 0
+without 100b 109 68 min after 68 0.9566489230812545 reach 1.33 51 releases 0
+without 103a 108 63 min after 63 1.0453111240894972 reach 1.33 50 releases 0
+without 106a 114 68 min after 68 1.0659473775806003 reach 1.33 56 releases 0
+without 114b 116 70 min after 70 1.0567794927159808 reach 1.33 57 releases 0
+without 115b 115 69 min after 69 1.0453108091305423 reach 1.33 55 releases 0
+without 119a 114 69 min after 69 1.0291636056345264 reach 1.33 55 releases 0
+without 133a 109 69 min after 69 0.9149842340331885 reach 1.33 49 releases 0
+without 134a 115 70 min after 70 1.0290036040581119 reach 1.33 56 releases 0
+without 090a 091a 101 64 min after 64 0.946844901802321 reach 1.33 48 releases 0
+review overlaps, near, marked 965 262 130
+clusters, rows, observed, expected 65 2559 116 48.351624875
+paired, marked in target, marked in both 116 46 46
+116 70 min after 70 1.0362320726483722 reach 1.33 56 releases 0
+removed, retained observed, expected, ratio 0 116 48.351624875 2.3990920739455293
+removed, retained observed, expected, ratio 55 61 45.6136190625 1.3373198894044673
+last removed: tag, other row, wearer row, mass 061b 774 775 0.075
+removed, retained observed, expected, ratio 56 60 45.5386190625 1.3175630099290518
+last removed: tag, other row, wearer row, mass 061b 782 783 0.075
+removed, retained observed, expected, ratio 70 46 44.3916003125 1.0362320726483722
+last removed: tag, other row, wearer row, mass 085a 1885 1884 0.09375
+min exact 147200000/142053121

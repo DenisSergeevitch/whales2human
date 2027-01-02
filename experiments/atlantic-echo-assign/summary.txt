@@ -1,0 +1,166 @@
+[PROVENANCE]
+PLAN_SHA256=e8fe8491c4d34bbae4fcc860974b8ce08a5840ea4d56da846528fc802560417a
+INPUT_SHA256_VERIFIED=13/13 PASS
+SELF_TEST=PASS
+BOOTSTRAP_SEED=4607 DRAWS=10000
+
+[COHORT_AND_INTEGRITY]
+MANIFEST_ERRORS recordings=0 lines=0 minutes=0
+MIDNIGHT_LINKS=20190425/20190426,20200707/20200708
+PROPELLER_EXCLUSIONS recordings=6 lines=745 minutes=3
+PROPELLER_KEYS=BLE2019-705_20191215T135956Z,BLE2019-705_20200727T173958Z,SAV2018-509_20190821T080141Z,VAC2019-510_20200222T230101Z,VAC2019-510_20200223T000101Z,WIL2018-504_20190622T123454Z
+KNOWN_MISSED_PROPELLERS_IN_SCOPE=0
+MINUTES_BELOW_26MS_DROPPED=72
+ECHO_INTEGRITY missing=0 pair_mismatch=0 median_mismatch=0 status=PASS
+SCREENED_COHORT dates=108 dates_with_minutes=49 active_recordings=115 abstentions=0 rows=736
+WINDOW_CENTERS total=429 single=298 multi=131 single_rows=298 multi_rows=438
+MULTIPLICITY_BUCKETS k1=(298w,298r) k2=(54w,108r) k3=(28w,84r) k4plus=(49w,246r)
+ISSUED_LINES v4_issued=2178 v4_labelled=1410 v4_backed=1003 v4_unadj=768 v3_issued=1078 v3_labelled=791 v3_backed=561 v3_unadj=287
+
+[BASELINE_REPRODUCTION_5251]
+OLD_MANY_HITS v4=333/736 (45.245%) v3=236/736 (32.065%) gain=+13.179pp date_ci=[+6.194, +22.240] (inv=0)
+OLD_MANY_VENN both=196 v4_only=137 v3_only=40 neither=363
+BACKING_RATE v4=1003/1410 (71.135%) v3=561/791 (70.923%) delta=+0.212pp date_ci=[-4.024, +4.365] (inv=0) rec_ci=[-3.970, +4.083] (inv=0)
+DOMINANT_DATE_REFIT_5251 date=20190616 rows=649 v4=290/649 v3=194/649 gain=+14.792pp back_v4=956/1344 back_v3=520/734 back_delta=+0.286pp
+BASELINE_REPRODUCTION_GATE=PASS
+
+[PRIMARY_2X2_SCREENED]
+CELL old_many v4=333/736 (45.245%) v3=236/736 (32.065%) gain=+13.179pp date_ci=[+6.194, +22.240] (inv=0) rec_ci=[+6.277, +22.034] (inv=0) win_naive_ci=[+9.494, +17.030] (inv=0) width_ratio_rec_vs_date=0.982 width_ratio_win_vs_date=0.470
+CELL_VENN old_many both=196 v4_only=137 v3_only=40 neither=363
+CELL old_1to1 v4=327/736 (44.429%) v3=234/736 (31.793%) gain=+12.636pp date_ci=[+5.807, +21.430] (inv=0) rec_ci=[+5.913, +21.172] (inv=0) win_naive_ci=[+9.079, +16.327] (inv=0) width_ratio_rec_vs_date=0.977 width_ratio_win_vs_date=0.464
+CELL_VENN old_1to1 both=193 v4_only=134 v3_only=41 neither=368
+CELL right_many v4=423/736 (57.473%) v3=287/736 (38.995%) gain=+18.478pp date_ci=[+11.243, +27.027] (inv=0) rec_ci=[+11.007, +26.999] (inv=0) win_naive_ci=[+14.752, +22.318] (inv=0) width_ratio_rec_vs_date=1.013 width_ratio_win_vs_date=0.479
+CELL_VENN right_many both=251 v4_only=172 v3_only=36 neither=277
+CELL right_1to1 v4=413/736 (56.114%) v3=284/736 (38.587%) gain=+17.527pp date_ci=[+10.497, +26.024] (inv=0) rec_ci=[+10.414, +25.953] (inv=0) win_naive_ci=[+13.932, +21.330] (inv=0) width_ratio_rec_vs_date=1.001 width_ratio_win_vs_date=0.476
+CELL_VENN right_1to1 both=244 v4_only=169 v3_only=40 neither=283
+
+[FACTOR_DECOMPOSITION]
+DECOMP geom_under_many (right_many-old_many) dv4_rows=+90 dv3_rows=+51 dgain=+5.299pp date_ci=[+1.940, +8.255] (inv=0)
+DECOMP geom_under_1to1 (right_1to1-old_1to1) dv4_rows=+86 dv3_rows=+50 dgain=+4.891pp date_ci=[+1.848, +7.747] (inv=0)
+DECOMP assign_under_old (old_1to1-old_many) dv4_rows=-6 dv3_rows=-2 dgain=-0.543pp date_ci=[-1.284, +0.000] (inv=0)
+DECOMP assign_under_right (right_1to1-right_many) dv4_rows=-10 dv3_rows=-3 dgain=-0.951pp date_ci=[-1.680, -0.184] (inv=0)
+DECOMP combined (right_1to1-old_many) dv4_rows=+80 dv3_rows=+48 dgain=+4.348pp date_ci=[+1.189, +7.293] (inv=0)
+
+[AMBIGUITY_AND_ASSIGNMENT]
+AMBIG stratum=all geom=old finder=v4 windows=429 hit_windows=264 loss_windows=6 loss_rows=6 shared_line_windows=7 ambig_matching_windows=11 ambig_target_set_windows=6 min_res_tied_windows=0 rows_forced_hit=321 rows_ambig_target=12 rows_forced_miss=403
+AMBIG stratum=all geom=old finder=v3 windows=429 hit_windows=184 loss_windows=2 loss_rows=2 shared_line_windows=5 ambig_matching_windows=56 ambig_target_set_windows=2 min_res_tied_windows=4 rows_forced_hit=232 rows_ambig_target=4 rows_forced_miss=500
+AMBIG stratum=all geom=right finder=v4 windows=429 hit_windows=306 loss_windows=10 loss_rows=10 shared_line_windows=11 ambig_matching_windows=20 ambig_target_set_windows=10 min_res_tied_windows=0 rows_forced_hit=403 rows_ambig_target=20 rows_forced_miss=313
+AMBIG stratum=all geom=right finder=v3 windows=429 hit_windows=219 loss_windows=3 loss_rows=3 shared_line_windows=6 ambig_matching_windows=87 ambig_target_set_windows=3 min_res_tied_windows=4 rows_forced_hit=281 rows_ambig_target=6 rows_forced_miss=449
+AMBIG stratum=single geom=old finder=v4 windows=298 hit_windows=189 loss_windows=0 loss_rows=0 shared_line_windows=0 ambig_matching_windows=4 ambig_target_set_windows=0 min_res_tied_windows=0 rows_forced_hit=189 rows_ambig_target=0 rows_forced_miss=109
+AMBIG stratum=single geom=old finder=v3 windows=298 hit_windows=113 loss_windows=0 loss_rows=0 shared_line_windows=0 ambig_matching_windows=25 ambig_target_set_windows=0 min_res_tied_windows=4 rows_forced_hit=113 rows_ambig_target=0 rows_forced_miss=185
+AMBIG stratum=single geom=right finder=v4 windows=298 hit_windows=212 loss_windows=0 loss_rows=0 shared_line_windows=0 ambig_matching_windows=8 ambig_target_set_windows=0 min_res_tied_windows=0 rows_forced_hit=212 rows_ambig_target=0 rows_forced_miss=86
+AMBIG stratum=single geom=right finder=v3 windows=298 hit_windows=126 loss_windows=0 loss_rows=0 shared_line_windows=0 ambig_matching_windows=34 ambig_target_set_windows=0 min_res_tied_windows=4 rows_forced_hit=126 rows_ambig_target=0 rows_forced_miss=172
+AMBIG stratum=multi geom=old finder=v4 windows=131 hit_windows=75 loss_windows=6 loss_rows=6 shared_line_windows=7 ambig_matching_windows=7 ambig_target_set_windows=6 min_res_tied_windows=0 rows_forced_hit=132 rows_ambig_target=12 rows_forced_miss=294
+AMBIG stratum=multi geom=old finder=v3 windows=131 hit_windows=71 loss_windows=2 loss_rows=2 shared_line_windows=5 ambig_matching_windows=31 ambig_target_set_windows=2 min_res_tied_windows=0 rows_forced_hit=119 rows_ambig_target=4 rows_forced_miss=315
+AMBIG stratum=multi geom=right finder=v4 windows=131 hit_windows=94 loss_windows=10 loss_rows=10 shared_line_windows=11 ambig_matching_windows=12 ambig_target_set_windows=10 min_res_tied_windows=0 rows_forced_hit=191 rows_ambig_target=20 rows_forced_miss=227
+AMBIG stratum=multi geom=right finder=v3 windows=131 hit_windows=93 loss_windows=3 loss_rows=3 shared_line_windows=6 ambig_matching_windows=53 ambig_target_set_windows=3 min_res_tied_windows=0 rows_forced_hit=155 rows_ambig_target=6 rows_forced_miss=277
+
+[STRATA_MULTIPLICITY]
+STRATUM single old_many windows=298 v4=189/298 (63.423%) v3=113/298 (37.919%) gain=+25.503pp date_ci=[+15.068, +35.838] (inv=0) rec_ci=[+14.870, +35.688] (inv=0) win_naive_ci=[+19.463, +31.544] (inv=0)
+STRATUM single old_1to1 windows=298 v4=189/298 (63.423%) v3=113/298 (37.919%) gain=+25.503pp date_ci=[+15.068, +35.838] (inv=0) rec_ci=[+14.870, +35.688] (inv=0) win_naive_ci=[+19.463, +31.544] (inv=0)
+STRATUM single right_many windows=298 v4=212/298 (71.141%) v3=126/298 (42.282%) gain=+28.859pp date_ci=[+18.771, +39.483] (inv=0) rec_ci=[+18.586, +39.358] (inv=0) win_naive_ci=[+22.819, +34.899] (inv=0)
+STRATUM single right_1to1 windows=298 v4=212/298 (71.141%) v3=126/298 (42.282%) gain=+28.859pp date_ci=[+18.771, +39.483] (inv=0) rec_ci=[+18.586, +39.358] (inv=0) win_naive_ci=[+22.819, +34.899] (inv=0)
+STRATUM multi old_many windows=131 v4=144/438 (32.877%) v3=123/438 (28.082%) gain=+4.795pp date_ci=[-2.575, +13.713] (inv=0) rec_ci=[-2.660, +13.409] (inv=0) win_naive_ci=[+0.477, +9.246] (inv=0)
+STRATUM multi old_1to1 windows=131 v4=138/438 (31.507%) v3=121/438 (27.626%) gain=+3.881pp date_ci=[-3.140, +12.131] (inv=0) rec_ci=[-3.295, +11.861] (inv=0) win_naive_ci=[+0.000, +8.009] (inv=0)
+STRATUM multi right_many windows=131 v4=211/438 (48.174%) v3=161/438 (36.758%) gain=+11.416pp date_ci=[+1.587, +20.818] (inv=0) rec_ci=[+1.273, +20.617] (inv=0) win_naive_ci=[+7.073, +15.862] (inv=0)
+STRATUM multi right_1to1 windows=131 v4=201/438 (45.890%) v3=158/438 (36.073%) gain=+9.817pp date_ci=[+0.790, +18.571] (inv=0) rec_ci=[+0.515, +18.303] (inv=0) win_naive_ci=[+5.721, +14.027] (inv=0)
+MULT k1 old_many windows=298 v4=189/298 (63.423%) v3=113/298 (37.919%) gain=+25.503pp
+MULT k1 old_1to1 windows=298 v4=189/298 (63.423%) v3=113/298 (37.919%) gain=+25.503pp
+MULT k1 right_many windows=298 v4=212/298 (71.141%) v3=126/298 (42.282%) gain=+28.859pp
+MULT k1 right_1to1 windows=298 v4=212/298 (71.141%) v3=126/298 (42.282%) gain=+28.859pp
+MULT k2 old_many windows=54 v4=45/108 (41.667%) v3=27/108 (25.000%) gain=+16.667pp
+MULT k2 old_1to1 windows=54 v4=42/108 (38.889%) v3=27/108 (25.000%) gain=+13.889pp
+MULT k2 right_many windows=54 v4=62/108 (57.407%) v3=39/108 (36.111%) gain=+21.296pp
+MULT k2 right_1to1 windows=54 v4=59/108 (54.630%) v3=38/108 (35.185%) gain=+19.444pp
+MULT k3 old_many windows=28 v4=11/84 (13.095%) v3=18/84 (21.429%) gain=-8.333pp
+MULT k3 old_1to1 windows=28 v4=11/84 (13.095%) v3=18/84 (21.429%) gain=-8.333pp
+MULT k3 right_many windows=28 v4=27/84 (32.143%) v3=29/84 (34.524%) gain=-2.381pp
+MULT k3 right_1to1 windows=28 v4=25/84 (29.762%) v3=28/84 (33.333%) gain=-3.571pp
+MULT k4plus old_many windows=49 v4=88/246 (35.772%) v3=78/246 (31.707%) gain=+4.065pp
+MULT k4plus old_1to1 windows=49 v4=85/246 (34.553%) v3=76/246 (30.894%) gain=+3.659pp
+MULT k4plus right_many windows=49 v4=122/246 (49.593%) v3=93/246 (37.805%) gain=+11.789pp
+MULT k4plus right_1to1 windows=49 v4=117/246 (47.561%) v3=92/246 (37.398%) gain=+10.163pp
+
+[SHIFT_CONTROLS_40MS]
+SHIFT all old_many n=736 up40_v4=35 up40_v3=28 up40_diff=+0.951pp dn40_v4=20 dn40_v3=14 dn40_diff=+0.815pp net_up=+12.228pp net_up_date_ci=[+5.384, +21.482] (inv=0) net_up_rec_ci=[+5.378, +21.309] (inv=0) net_sym=+12.296pp net_sym_date_ci=[+5.373, +21.461] (inv=0)
+SHIFT all old_1to1 n=736 up40_v4=35 up40_v3=28 up40_diff=+0.951pp dn40_v4=20 dn40_v3=14 dn40_diff=+0.815pp net_up=+11.685pp net_up_date_ci=[+4.950, +20.638] (inv=0) net_up_rec_ci=[+4.992, +20.361] (inv=0) net_sym=+11.753pp net_sym_date_ci=[+4.963, +20.699] (inv=0)
+SHIFT all right_many n=736 up40_v4=22 up40_v3=19 up40_diff=+0.408pp dn40_v4=15 dn40_v3=8 dn40_diff=+0.951pp net_up=+18.071pp net_up_date_ci=[+10.751, +26.841] (inv=0) net_up_rec_ci=[+10.553, +26.824] (inv=0) net_sym=+17.799pp net_sym_date_ci=[+10.596, +26.441] (inv=0)
+SHIFT all right_1to1 n=736 up40_v4=22 up40_v3=19 up40_diff=+0.408pp dn40_v4=15 dn40_v3=8 dn40_diff=+0.951pp net_up=+17.120pp net_up_date_ci=[+10.000, +25.793] (inv=0) net_up_rec_ci=[+9.907, +25.659] (inv=0) net_sym=+16.848pp net_sym_date_ci=[+9.852, +25.317] (inv=0)
+SHIFT single old_many n=298 up40_v4=6 up40_v3=6 up40_diff=+0.000pp dn40_v4=3 dn40_v3=2 dn40_diff=+0.336pp net_up=+25.503pp net_up_date_ci=[+15.111, +35.807] (inv=0) net_up_rec_ci=[+14.865, +35.623] (inv=0) net_sym=+25.336pp net_sym_date_ci=[+14.932, +35.686] (inv=0)
+SHIFT single old_1to1 n=298 up40_v4=6 up40_v3=6 up40_diff=+0.000pp dn40_v4=3 dn40_v3=2 dn40_diff=+0.336pp net_up=+25.503pp net_up_date_ci=[+15.111, +35.807] (inv=0) net_up_rec_ci=[+14.865, +35.623] (inv=0) net_sym=+25.336pp net_sym_date_ci=[+14.932, +35.686] (inv=0)
+SHIFT single right_many n=298 up40_v4=5 up40_v3=6 up40_diff=-0.336pp dn40_v4=4 dn40_v3=3 dn40_diff=+0.336pp net_up=+29.195pp net_up_date_ci=[+19.173, +39.837] (inv=0) net_up_rec_ci=[+19.047, +39.575] (inv=0) net_sym=+28.859pp net_sym_date_ci=[+18.922, +39.511] (inv=0)
+SHIFT single right_1to1 n=298 up40_v4=5 up40_v3=6 up40_diff=-0.336pp dn40_v4=4 dn40_v3=3 dn40_diff=+0.336pp net_up=+29.195pp net_up_date_ci=[+19.173, +39.837] (inv=0) net_up_rec_ci=[+19.047, +39.575] (inv=0) net_sym=+28.859pp net_sym_date_ci=[+18.922, +39.511] (inv=0)
+SHIFT multi old_many n=438 up40_v4=29 up40_v3=22 up40_diff=+1.598pp dn40_v4=17 dn40_v3=12 dn40_diff=+1.142pp net_up=+3.196pp net_up_date_ci=[-3.838, +11.689] (inv=0) net_up_rec_ci=[-3.837, +11.494] (inv=0) net_sym=+3.425pp net_sym_date_ci=[-3.610, +12.054] (inv=0)
+SHIFT multi old_1to1 n=438 up40_v4=29 up40_v3=22 up40_diff=+1.598pp dn40_v4=17 dn40_v3=12 dn40_diff=+1.142pp net_up=+2.283pp net_up_date_ci=[-4.363, +10.021] (inv=0) net_up_rec_ci=[-4.482, +9.898] (inv=0) net_sym=+2.511pp net_sym_date_ci=[-4.197, +10.451] (inv=0)
+SHIFT multi right_many n=438 up40_v4=17 up40_v3=13 up40_diff=+0.913pp dn40_v4=11 dn40_v3=5 dn40_diff=+1.370pp net_up=+10.502pp net_up_date_ci=[+0.426, +20.176] (inv=0) net_up_rec_ci=[+0.231, +20.000] (inv=0) net_sym=+10.274pp net_sym_date_ci=[+0.675, +19.424] (inv=0)
+SHIFT multi right_1to1 n=438 up40_v4=17 up40_v3=13 up40_diff=+0.913pp dn40_v4=11 dn40_v3=5 dn40_diff=+1.370pp net_up=+8.904pp net_up_date_ci=[-0.388, +17.849] (inv=0) net_up_rec_ci=[-0.629, +17.677] (inv=0) net_sym=+8.676pp net_sym_date_ci=[-0.136, +17.119] (inv=0)
+
+[DOMINANT_DATE_REMOVED_REFIT]
+NO_DOM_COHORT removed_date=20190616 removed_rows=87 dates=107 dates_with_minutes=48 active_recordings=114 abstentions=0 windows=413 single_w=298 multi_w=115 rows=649
+NO_DOM_BACKING v4=956/1344 v3=520/734 delta=+0.286pp date_ci=[-4.158, +4.526] (inv=0) rec_ci=[-4.204, +4.401] (inv=0)
+NO_DOM all old_many v4=290/649 (44.684%) v3=194/649 (29.892%) gain=+14.792pp date_ci=[+7.066, +24.165] (inv=0) rec_ci=[+7.064, +24.279] (inv=0) win_naive_ci=[+10.836, +18.968] (inv=0) up40_v4=26 up40_v3=20 dn40_v4=11 dn40_v3=8 net_up=+13.867pp net_up_date_ci=[+6.140, +23.512] (inv=0)
+NO_DOM all old_1to1 v4=286/649 (44.068%) v3=193/649 (29.738%) gain=+14.330pp date_ci=[+6.814, +23.256] (inv=0) rec_ci=[+6.910, +23.368] (inv=0) win_naive_ci=[+10.509, +18.285] (inv=0) up40_v4=26 up40_v3=20 dn40_v4=11 dn40_v3=8 net_up=+13.405pp net_up_date_ci=[+5.852, +22.581] (inv=0)
+NO_DOM all right_many v4=365/649 (56.240%) v3=238/649 (36.672%) gain=+19.569pp date_ci=[+11.392, +28.853] (inv=0) rec_ci=[+11.298, +28.770] (inv=0) win_naive_ci=[+15.440, +23.859] (inv=0) up40_v4=20 up40_v3=18 dn40_v4=12 dn40_v3=6 net_up=+19.260pp net_up_date_ci=[+10.932, +28.666] (inv=0)
+NO_DOM all right_1to1 v4=358/649 (55.162%) v3=236/649 (36.364%) gain=+18.798pp date_ci=[+10.897, +27.954] (inv=0) rec_ci=[+10.811, +27.788] (inv=0) win_naive_ci=[+14.793, +22.969] (inv=0) up40_v4=20 up40_v3=18 dn40_v4=12 dn40_v3=6 net_up=+18.490pp net_up_date_ci=[+10.460, +27.663] (inv=0)
+NO_DOM single old_many v4=189/298 (63.423%) v3=113/298 (37.919%) gain=+25.503pp date_ci=[+14.887, +35.691] (inv=0) rec_ci=[+15.064, +35.952] (inv=0) win_naive_ci=[+19.463, +31.544] (inv=0) up40_v4=6 up40_v3=6 dn40_v4=3 dn40_v3=2 net_up=+25.503pp net_up_date_ci=[+14.912, +35.648] (inv=0)
+NO_DOM single old_1to1 v4=189/298 (63.423%) v3=113/298 (37.919%) gain=+25.503pp date_ci=[+14.887, +35.691] (inv=0) rec_ci=[+15.064, +35.952] (inv=0) win_naive_ci=[+19.463, +31.544] (inv=0) up40_v4=6 up40_v3=6 dn40_v4=3 dn40_v3=2 net_up=+25.503pp net_up_date_ci=[+14.912, +35.648] (inv=0)
+NO_DOM single right_many v4=212/298 (71.141%) v3=126/298 (42.282%) gain=+28.859pp date_ci=[+18.519, +39.452] (inv=0) rec_ci=[+18.919, +39.216] (inv=0) win_naive_ci=[+22.819, +34.899] (inv=0) up40_v4=5 up40_v3=6 dn40_v4=4 dn40_v3=3 net_up=+29.195pp net_up_date_ci=[+18.919, +39.701] (inv=0)
+NO_DOM single right_1to1 v4=212/298 (71.141%) v3=126/298 (42.282%) gain=+28.859pp date_ci=[+18.519, +39.452] (inv=0) rec_ci=[+18.919, +39.216] (inv=0) win_naive_ci=[+22.819, +34.899] (inv=0) up40_v4=5 up40_v3=6 dn40_v4=4 dn40_v3=3 net_up=+29.195pp net_up_date_ci=[+18.919, +39.701] (inv=0)
+NO_DOM multi old_many v4=101/351 (28.775%) v3=81/351 (23.077%) gain=+5.698pp date_ci=[-3.402, +15.640] (inv=0) rec_ci=[-3.593, +15.681] (inv=0) win_naive_ci=[+0.870, +10.620] (inv=0) up40_v4=20 up40_v3=14 dn40_v4=8 dn40_v3=6 net_up=+3.989pp net_up_date_ci=[-4.740, +13.575] (inv=0)
+NO_DOM multi old_1to1 v4=97/351 (27.635%) v3=80/351 (22.792%) gain=+4.843pp date_ci=[-3.859, +13.793] (inv=0) rec_ci=[-4.113, +13.960] (inv=0) win_naive_ci=[+0.554, +9.270] (inv=0) up40_v4=20 up40_v3=14 dn40_v4=8 dn40_v3=6 net_up=+3.134pp net_up_date_ci=[-5.116, +11.613] (inv=0)
+NO_DOM multi right_many v4=153/351 (43.590%) v3=112/351 (31.909%) gain=+11.681pp date_ci=[+0.000, +22.338] (inv=0) rec_ci=[+0.000, +22.350] (inv=0) win_naive_ci=[+6.490, +17.117] (inv=0) up40_v4=15 up40_v3=12 dn40_v4=8 dn40_v3=3 net_up=+10.826pp net_up_date_ci=[-1.114, +21.795] (inv=0)
+NO_DOM multi right_1to1 v4=146/351 (41.595%) v3=110/351 (31.339%) gain=+10.256pp date_ci=[-0.429, +19.933] (inv=0) rec_ci=[-0.705, +19.947] (inv=0) win_naive_ci=[+5.337, +15.291] (inv=0) up40_v4=15 up40_v3=12 dn40_v4=8 dn40_v3=3 net_up=+9.402pp net_up_date_ci=[-1.639, +19.444] (inv=0)
+NO_DOM_AMBIG geom=old finder=v4 loss_windows=4 loss_rows=4 ambig_matching_windows=9 ambig_target_set_windows=4
+NO_DOM_AMBIG geom=old finder=v3 loss_windows=1 loss_rows=1 ambig_matching_windows=48 ambig_target_set_windows=1
+NO_DOM_AMBIG geom=right finder=v4 loss_windows=7 loss_rows=7 ambig_matching_windows=17 ambig_target_set_windows=7
+NO_DOM_AMBIG geom=right finder=v3 loss_windows=2 loss_rows=2 ambig_matching_windows=77 ambig_target_set_windows=2
+
+[OVERLAP_AND_PARITY_SUBGRIDS]
+CROSS_WINDOW_REUSE geom=old mode=many finder=v4 lines_hitting_ge1_win=332 lines_hitting_ge2_win=0 share=0.000%
+CROSS_WINDOW_REUSE geom=old mode=many finder=v3 lines_hitting_ge1_win=253 lines_hitting_ge2_win=55 share=21.739%
+CROSS_WINDOW_REUSE geom=old mode=1to1 finder=v4 lines_hitting_ge1_win=327 lines_hitting_ge2_win=0 share=0.000%
+CROSS_WINDOW_REUSE geom=old mode=1to1 finder=v3 lines_hitting_ge1_win=203 lines_hitting_ge2_win=31 share=15.271%
+CROSS_WINDOW_REUSE geom=right mode=many finder=v4 lines_hitting_ge1_win=423 lines_hitting_ge2_win=0 share=0.000%
+CROSS_WINDOW_REUSE geom=right mode=many finder=v3 lines_hitting_ge1_win=305 lines_hitting_ge2_win=104 share=34.098%
+CROSS_WINDOW_REUSE geom=right mode=1to1 finder=v4 lines_hitting_ge1_win=413 lines_hitting_ge2_win=0 share=0.000%
+CROSS_WINDOW_REUSE geom=right mode=1to1 finder=v3 lines_hitting_ge1_win=231 lines_hitting_ge2_win=53 share=22.944%
+PARITY_SUBGRID_MAX_CROSS_WINDOW_REUSE=0
+PARITY odd old_many windows=218 v4=171/370 (46.216%) v3=116/370 (31.351%) gain=+14.865pp date_ci=[+7.533, +24.313] (inv=0) rec_ci=[+7.555, +24.308] (inv=0)
+PARITY odd old_1to1 windows=218 v4=169/370 (45.676%) v3=115/370 (31.081%) gain=+14.595pp date_ci=[+7.632, +23.377] (inv=0) rec_ci=[+7.614, +23.344] (inv=0)
+PARITY odd right_many windows=218 v4=216/370 (58.378%) v3=141/370 (38.108%) gain=+20.270pp date_ci=[+11.899, +30.220] (inv=0) rec_ci=[+11.748, +30.352] (inv=0)
+PARITY odd right_1to1 windows=218 v4=212/370 (57.297%) v3=140/370 (37.838%) gain=+19.459pp date_ci=[+11.444, +29.083] (inv=0) rec_ci=[+11.175, +29.242] (inv=0)
+PARITY even old_many windows=211 v4=162/366 (44.262%) v3=120/366 (32.787%) gain=+11.475pp date_ci=[+4.337, +20.834] (inv=0) rec_ci=[+4.401, +20.328] (inv=0)
+PARITY even old_1to1 windows=211 v4=158/366 (43.169%) v3=119/366 (32.514%) gain=+10.656pp date_ci=[+3.403, +20.065] (inv=0) rec_ci=[+3.371, +19.702] (inv=0)
+PARITY even right_many windows=211 v4=207/366 (56.557%) v3=146/366 (39.891%) gain=+16.667pp date_ci=[+9.743, +24.615] (inv=0) rec_ci=[+9.638, +24.390] (inv=0)
+PARITY even right_1to1 windows=211 v4=201/366 (54.918%) v3=144/366 (39.344%) gain=+15.574pp date_ci=[+8.851, +23.644] (inv=0) rec_ci=[+8.685, +23.368] (inv=0)
+
+[SECONDARY_CONTEXT]
+UNSCREENED_COHORT dates=113 dates_with_minutes=50 active_recordings=120 abstentions=0 rows=739 back_v4=1147/1697 back_v3=771/1141 back_delta=+0.018pp date_ci=[-5.836, +7.090] (inv=0)
+UNSCREENED old_many v4=330/739 (44.655%) v3=239/739 (32.341%) gain=+12.314pp date_ci=[+5.391, +21.659] (inv=0)
+UNSCREENED old_1to1 v4=324/739 (43.843%) v3=237/739 (32.070%) gain=+11.773pp date_ci=[+4.952, +20.891] (inv=0)
+UNSCREENED right_many v4=416/739 (56.292%) v3=290/739 (39.242%) gain=+17.050pp date_ci=[+9.553, +26.049] (inv=0)
+UNSCREENED right_1to1 v4=406/739 (54.939%) v3=287/739 (38.836%) gain=+16.103pp date_ci=[+8.834, +25.038] (inv=0)
+POOLED_COHORT rows=736 abstentions=0 back_v4=1004/1414 back_v3=561/791 back_delta=+0.081pp
+POOLED old_many v4=333/736 (45.245%) v3=236/736 (32.065%) gain=+13.179pp
+POOLED old_1to1 v4=327/736 (44.429%) v3=234/736 (31.793%) gain=+12.636pp
+POOLED right_many v4=424/736 (57.609%) v3=287/736 (38.995%) gain=+18.614pp
+POOLED right_1to1 v4=414/736 (56.250%) v3=284/736 (38.587%) gain=+17.663pp
+DEPLOYMENT BLE2018-384 windows=242 multi_w=89 rows=459 old_many_v4=191 old_many_v3=140 old_many_gain=+11.111pp right_1to1_v4=238 right_1to1_v3=169 right_1to1_gain=+15.033pp right_1to1_loss_v4=8 right_1to1_loss_v3=2
+DEPLOYMENT BLE2019-705 windows=60 multi_w=9 rows=74 old_many_v4=51 old_many_v3=27 old_many_gain=+32.432pp right_1to1_v4=65 right_1to1_v3=35 right_1to1_gain=+40.541pp right_1to1_loss_v4=0 right_1to1_loss_v3=0
+DEPLOYMENT HAT2018-501 windows=9 multi_w=0 rows=9 old_many_v4=6 old_many_v3=3 old_many_gain=+33.333pp right_1to1_v4=6 right_1to1_v3=4 right_1to1_gain=+22.222pp right_1to1_loss_v4=0 right_1to1_loss_v3=0
+DEPLOYMENT HAT2019-378 windows=5 multi_w=0 rows=5 old_many_v4=5 old_many_v3=0 old_many_gain=+100.000pp right_1to1_v4=5 right_1to1_v3=0 right_1to1_gain=+100.000pp right_1to1_loss_v4=0 right_1to1_loss_v3=0
+DEPLOYMENT SAV2018-509 windows=27 multi_w=14 rows=66 old_many_v4=5 old_many_v3=14 old_many_gain=-13.636pp right_1to1_v4=15 right_1to1_v3=21 right_1to1_gain=-9.091pp right_1to1_loss_v4=0 right_1to1_loss_v3=0
+DEPLOYMENT VAC2018-510 windows=29 multi_w=5 rows=35 old_many_v4=30 old_many_v3=23 old_many_gain=+20.000pp right_1to1_v4=28 right_1to1_v3=22 right_1to1_gain=+17.143pp right_1to1_loss_v4=0 right_1to1_loss_v3=0
+DEPLOYMENT VAC2019-510 windows=13 multi_w=0 rows=13 old_many_v4=12 old_many_v3=9 old_many_gain=+23.077pp right_1to1_v4=13 right_1to1_v3=8 right_1to1_gain=+38.462pp right_1to1_loss_v4=0 right_1to1_loss_v3=0
+DEPLOYMENT WIL2018-504 windows=44 multi_w=14 rows=75 old_many_v4=33 old_many_v3=20 old_many_gain=+17.333pp right_1to1_v4=43 right_1to1_v3=25 right_1to1_gain=+24.000pp right_1to1_loss_v4=2 right_1to1_loss_v3=1
+
+[VERDICTS]
+GATE_ADEQUACY=PASS
+GATE_RIGHT_1TO1_RAW_DATE_CI_GT_0=PASS
+GATE_RIGHT_1TO1_NET_UP40_DATE_CI_GT_0=PASS
+GATE_RIGHT_1TO1_RAW_REC_CI_GT_0=PASS
+GATE_RIGHT_1TO1_NO_DOMINANT_REFIT_GT_0=PASS
+GATE_BACKING_DATE_CI_GT_MINUS3=FAIL
+GATE_BACKING_NO_DOMINANT_GT_MINUS3=PASS
+MATCH_VERDICT=MATCH_GAIN_SURVIVES
+JOINT_VERDICT=INCONCLUSIVE

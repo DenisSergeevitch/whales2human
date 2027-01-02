@@ -1,0 +1,4 @@
+selection rows local joint varied varied_joint
+primary 815 125 0 101 0
+original 779 119 0 94 0
+omit_fault_windows 715 105 0 80 0

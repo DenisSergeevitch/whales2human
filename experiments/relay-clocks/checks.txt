@@ -1,0 +1,3 @@
+full linear programs 720
+LP agreement by test and outcome [(('merge', False), 215), (('merge', True), 145), (('relay', False), 100), (('relay', True), 260)]
+moving direct examples with a relay and arbitrary marks per row 120

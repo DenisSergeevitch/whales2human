@@ -1,0 +1,12 @@
+2022 pairs 197 excluded extent/windows/rounding/link 11 161 1 0
+  witnesses/tracks/files/weeks 24 23 22 16
+  positive/negative 11 13 three each side 14 omit busiest week 21
+  min margin deg/min, max step bound deg 0.000333 2.863273
+2024 pairs 159 excluded extent/windows/rounding/link 7 119 1 0
+  witnesses/tracks/files/weeks 32 29 27 11
+  positive/negative 18 14 three each side 20 omit busiest week 26
+  min margin deg/min, max step bound deg 0.000905 2.910000
+pooled pairs 356 excluded extent/windows/rounding/link 18 280 2 0
+  witnesses/tracks/files/weeks 56 52 49 27
+  positive/negative 29 27 three each side 34 omit busiest week 50
+  min margin deg/min, max step bound deg 0.000333 2.910000

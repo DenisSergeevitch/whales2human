@@ -1,0 +1,46 @@
+249 whales in 97 recordings of 14 recorders at 8 places; noise of every whale -36 dB or less, at most 5 of 100 clicks cut off
+
+place        recorders  recordings  whales   what comes back, dB       stretch                   first return, dB    angle   (middle, and the middle half of the recordings)
+S1                   2          12      32    -21.1 (-24.9 to -13.0)     0.52 (0.33 to 0.73)      -24.8 (-30.4 to -20.0)    27
+S1 moved             1          14      28    -26.8 (-27.3 to -22.6)     0.48 (0.39 to 0.60)      -29.0 (-32.6 to -25.1)    38
+S3                   2           6       8    -25.9 (-30.1 to -20.2)     0.79 (0.35 to 0.94)      -30.5 (-35.1 to -28.1)    20
+S3 moved             2          18      47    -17.8 (-18.6 to -16.3)     0.84 (0.81 to 0.89)      -25.8 (-27.4 to -23.2)    26
+S6                   2           5      11    -22.6 (-24.3 to -22.3)     0.38 (0.33 to 0.64)      -26.6 (-27.6 to -25.6)    23
+S7                   2           4       8    -24.6 (-26.1 to -22.7)     0.62 (0.40 to 0.83)      -27.9 (-30.4 to -26.5)    30
+S9                   1          16      38    -15.6 (-18.6 to -14.6)     0.83 (0.77 to 0.87)      -23.2 (-29.4 to -20.8)    25
+S9 moved             2          22      77    -25.0 (-25.7 to -24.0)     0.60 (0.46 to 0.66)      -28.6 (-29.5 to -27.1)    39
+
+MAIN RULES: one place, other days. A yes: the smaller chance is .025 or less, the other .05 or less
+what comes back: chance 0.00005; two recordings of one place differ by 2.90, of two places by 5.02; guess for a new recording off by 2.68 if the place is known, 3.43 if not (97 recordings)
+the stretch: chance 0.00005; two recordings of one place differ by 0.14, of two places by 0.24; guess for a new recording off by 0.13 if the place is known, 0.20 if not (97 recordings)
+beside it, late energy alone: chance 0.00005; two recordings of one place differ by 3.42, of two places by 5.98; guess for a new recording off by 2.62 if the place is known, 4.68 if not (97 recordings)
+beside it, first return alone: chance 0.05010; two recordings of one place differ by 3.85, of two places by 4.58; guess for a new recording off by 2.84 if the place is known, 3.08 if not (97 recordings)
+VERDICT: both numbers
+
+ANOTHER RECORDER at the same place. Unit: the recorder, middle of its recordings (three or more)
+what comes back: 11 recorders at 8 places, chance 0.2977
+the stretch: 11 recorders at 8 places, chance 0.0368
+late energy alone: 11 recorders at 8 places, chance 0.1899
+first return alone: 11 recorders at 8 places, chance 0.0381
+
+THE EARLIER RECORDINGS FORETELL: rank correlation of the places, earlier against new
+what comes back: +0.75, chance 0.0331 (7 places)
+the stretch: +0.57, chance 0.1000 (7 places)
+late energy alone: +0.96, chance 0.0014 (7 places)
+first return alone: +0.86, chance 0.0119 (7 places)
+
+CONTROLS: chance that the places differ
+stretch of a perfect copy (should not differ): 0.05265, middle 0.03
+stretch beyond that of a perfect copy: 0.00005, middle 0.65
+what 'comes back' where nothing can: 0.1492, middle -35.5 dB
+taken out: nothing: what comes back 0.00005, the stretch 0.00005
+taken out: angle, noise_db: what comes back 0.00025, the stretch 0.00015
+taken out: angle, noise_db, loud: what comes back 0.00030, the stretch 0.00015
+without S1: what comes back 0.0002, the stretch 0.0002
+without S1 moved: what comes back 0.0002, the stretch 0.0002
+without S3: what comes back 0.0005, the stretch 0.0002
+without S3 moved: what comes back 0.0022, the stretch 0.0167
+without S6: what comes back 0.0002, the stretch 0.0002
+without S7: what comes back 0.0002, the stretch 0.0002
+without S9: what comes back 0.0005, the stretch 0.0002
+without S9 moved: what comes back 0.0005, the stretch 0.0002

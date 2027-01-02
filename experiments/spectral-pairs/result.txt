@@ -1,0 +1,28 @@
+day candidates after_timing_and_wear after_pose
+119 37 37 32
+090 8 3 1
+091 6 6 6
+spectra 406 shared links 39 of 461 flagged 0 one endpoint removed per link
+
+strict False columns at 10%, 50%, ungated each balance/detail/count in %
+119 {'count': 117, 'depth': 62, 'kept': 17, 'orientation': 2, 'pace': 298} events 23 choices 34 two disjoint True
+119 0.0000 35.2941 5.0000 32.3529 52.9412 25.0000 58.8235 85.2941 50.0000
+090 {} events 0 choices 0 two disjoint False
+091 {'depth': 8, 'kept': 3, 'orientation': 4} events 4 choices 6 two disjoint True
+091 0.0000 16.6667 5.0000 33.3333 33.3333 25.0000 33.3333 50.0000 50.0000
+omit None 0.0000 25.9804 5.0000 32.8431 43.1373 25.0000 46.0784 67.6471 50.0000
+omit 119 0.0000 16.6667 5.0000 33.3333 33.3333 25.0000 33.3333 50.0000 50.0000
+omit 090 0.0000 25.9804 5.0000 32.8431 43.1373 25.0000 46.0784 67.6471 50.0000
+omit 091 0.0000 35.2941 5.0000 32.3529 52.9412 25.0000 58.8235 85.2941 50.0000
+qualified dates 2 verdict pass
+
+strict True columns at 10%, 50%, ungated each balance/detail/count in %
+119 {'count': 117, 'depth': 73, 'kept': 5, 'orientation': 3, 'pace': 298} events 9 choices 10 two disjoint True
+119 0.0000 20.0000 5.0000 10.0000 80.0000 25.0000 40.0000 90.0000 50.0000
+090 {} events 0 choices 0 two disjoint False
+091 {'depth': 12, 'orientation': 3} events 0 choices 0 two disjoint False
+omit None 0.0000 20.0000 5.0000 10.0000 80.0000 25.0000 40.0000 90.0000 50.0000
+omit 119 no support
+omit 090 0.0000 20.0000 5.0000 10.0000 80.0000 25.0000 40.0000 90.0000 50.0000
+omit 091 0.0000 20.0000 5.0000 10.0000 80.0000 25.0000 40.0000 90.0000 50.0000
+qualified dates 1 verdict insufficient

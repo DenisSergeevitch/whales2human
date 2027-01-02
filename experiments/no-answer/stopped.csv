@@ -1,0 +1,41 @@
+id,program,world,tables,stopped,at,line,conditions,asks
+228,experiments/caller-depth/score.py,family,20,20,experiments/caller-depth/score.py,37,d['tag'] == r['Tag'],input
+228,experiments/caller-depth/score.py,turned,20,0,,,,
+278,experiments/catch_up_forecast_check.py,family,20,20,experiments/catch_up_forecast_check.py,118,"all((dates[tag].startswith('2016-') for tag in ('sw115b', 'sw133b', 'sw134a')))",input
+278,experiments/catch_up_forecast_check.py,turned,20,20,experiments/catch_up_forecast_check.py,494,"(len(members), sum((iv.event for iv in members)), len(dates)) == expected",result
+390,experiments/co_onset.py,family,10,10,experiments/co_onset.py,80,len(result) == 39 and len(rows) == 153,result
+390,experiments/co_onset.py,turned,10,1,experiments/co_onset.py,81,"[fails[k] for k in ('single', 'few', 'short')] == [60, 49, 5]",result
+390,experiments/co_onset.py,turned,10,9,experiments/co_onset.py,80,len(result) == 39 and len(rows) == 153,result
+406,experiments/coda-contour-contagion/check.py,family,20,4,experiments/coda-contour-contagion/check.py,256,len(clean) == ref['n'],program
+406,experiments/coda-contour-contagion/check.py,turned,20,0,,,,
+416,experiments/coda-delay/posthoc.py,family,20,19,experiments/coda-delay/score.py,43,len(d) == 3776,result
+416,experiments/coda-delay/posthoc.py,turned,20,0,,,,
+419,experiments/coda-delay/score.py,family,20,19,experiments/coda-delay/score.py,43,len(d) == 3776,result
+419,experiments/coda-delay/score.py,turned,20,0,,,,
+420,experiments/coda-delay/score.py,family,20,19,experiments/coda-delay/score.py,43,len(d) == 3776,result
+420,experiments/coda-delay/score.py,turned,20,0,,,,
+634,experiments/date-weights/check.py,family,20,20,experiments/same-call/check.py,42,len(table) == 3933 - 17,result
+634,experiments/date-weights/check.py,turned,20,20,experiments/same-call/check.py,42,len(table) == 3933 - 17,result
+650,experiments/deferral/check.py,family,20,20,experiments/deferral/check.py,64,len(pairs) == 40 and abs(avg(pairs) + 226.3225) < 1e-08,result
+650,experiments/deferral/check.py,turned,20,20,experiments/deferral/check.py,64,len(pairs) == 40 and abs(avg(pairs) + 226.3225) < 1e-08,result
+898,experiments/final-gap-latency/check.py,family,20,20,experiments/final-gap-latency/check.py,256,len(dev) == EXPECTED_COUNTS['dev'],result
+898,experiments/final-gap-latency/check.py,turned,20,20,experiments/final-gap-latency/check.py,256,len(dev) == EXPECTED_COUNTS['dev'],result
+1204,experiments/identity_coda_turn.py,family,20,20,experiments/identity_coda_turn.py,206,abs(est - pub) <= 1.0,input
+1204,experiments/identity_coda_turn.py,turned,20,1,experiments/identity_coda_turn.py,206,abs(est - pub) <= 1.0,input
+1206,experiments/identity_coda_turn_review.py,family,20,19,experiments/identity_coda_turn_review.py,150,len(rows) == len(used) == 138,result
+1206,experiments/identity_coda_turn_review.py,turned,20,1,experiments/identity_coda_turn_review.py,150,len(rows) == len(used) == 138,result
+1424,experiments/listener-power.py,family,20,20,experiments/third_gap.py,47,focal == (float(r['Focal']) == 1),input
+1424,experiments/listener-power.py,turned,20,0,,,,
+1823,experiments/ornament_choices.py,family,20,20,experiments/ornament_time.py,39,len(blocks) == 254,result
+1823,experiments/ornament_choices.py,turned,20,4,experiments/ornament_time.py,41,"len(data) == 234 and sum(map(len, data)) == 3820",result
+1823,experiments/ornament_choices.py,turned,20,16,experiments/ornament_time.py,39,len(blocks) == 254,result
+1870,experiments/overlap-suite/iter04/check.py,family,20,4,experiments/overlap-suite/iter04/check.py,664,len(disputed) == 102,result
+1870,experiments/overlap-suite/iter04/check.py,family,20,16,experiments/overlap-suite/iter04/check.py,728,gv == ev,result
+1870,experiments/overlap-suite/iter04/check.py,turned,20,1,experiments/overlap-suite/iter04/check.py,664,len(disputed) == 102,result
+1870,experiments/overlap-suite/iter04/check.py,turned,20,19,experiments/overlap-suite/iter04/check.py,728,gv == ev,result
+2268,experiments/prefix-order/analyze.py,family,20,20,experiments/prefix-order/cohort.py,82,"(t['Tag'], t['REC'], t['nClicks']) == (m.tag, v['REC'], m.n)",input
+2268,experiments/prefix-order/analyze.py,turned,20,20,experiments/prefix-order/cohort.py,83,abs(s.ns(t['TsTo']) - m.t) <= 1000,input
+2847,experiments/rubato-consistency/history.py,family,20,20,experiments/rubato-consistency/history.py,39,len(rows) == 546,result
+2847,experiments/rubato-consistency/history.py,turned,20,20,experiments/rubato-consistency/history.py,39,len(rows) == 546,result
+3758,experiments/w02_whale_shared.py,family,20,20,experiments/w02_whale_shared.py,48,line[i_rec].startswith(t['tag']),input
+3758,experiments/w02_whale_shared.py,turned,20,0,,,,

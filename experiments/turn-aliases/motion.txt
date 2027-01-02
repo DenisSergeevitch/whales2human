@@ -1,0 +1,4 @@
+Ideal net rates (deg/s) 4.782210 1.817790 vs 3.700000
+Continuous bounds speed_low=1.493629 speed_high=1.508494 axis_gap_deg=7.848090 accel=0.200006 jerk=0.821436 rate_deg_s=11.271913
+Equal ideal readings and speeds at 6001 samples. End states agree.
+The forward gyro separates the motions and recovers every increment.

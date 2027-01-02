@@ -1,0 +1,8 @@
+autumn: 61 files, 32 with 16 clean clicks in a train. Large with two hydrophones: 11 trains in 6 files on 4 days. With one: 6 trains, 4 of them the same train and time, in 3 files on 2 days. In files with none by two: 2
+spring: 61 files, 47 with 16 clean clicks in a train. Large with two hydrophones: 24 trains in 22 files on 16 days. With one: 13 trains, 12 of them the same train and time, in 12 files on 10 days. In files with none by two: 0
+third: 172 files, 142 with 16 clean clicks in a train. Large with two hydrophones: 142 trains in 87 files on 25 days. With one: 43 trains, 42 of them the same train and time, in 37 files on 18 days. In files with none by two: 1
+large trains 62, three of four quarters say the same in 59
+control: 30 recordings, 20 with a whale by the rule, 20 with 16 clean clicks in a train, 0 called large: []
+fresh: 32 recordings, 21 with a whale by the rule, 21 with 16 clean clicks in a train, 0 called large: []
+asked for before it was run, for a stricter plan: none of the 30 controls large, the same large train on 20 of the 25 summer days or more, and in 44 of the 87 files or more: no
+at most one of the 32 fresh ones large: yes

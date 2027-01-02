@@ -1,0 +1,9 @@
+862 stretches of four minutes: the noise is read more than 1 dB too low in 1.1% of the time and too high in 1.5%, in 54 of the stretches
+of 2631 calls 29 fall out with the right sum and 37 come in
+
+The count of the page with these calls out and in:
+27 encounters with both kinds of pairs, 285 next calls after 0.6 to 2.5 s, 524 after 2.5 to 10.0 s
+   likeness in parts of what two halves of one call have: 0.63 and 0.54, one whale alone 0.83 and 0.79, calls 1 to 5 minutes apart 0.28
+   the same whale calls next after a short pause in 65% (51% to 80%), after a long one in 51% (41% to 61%)
+   step -13 points (-32 to +3), if a whale stayed as like itself over a long pause as over a short one -17 points (-35 to -2), off Dominica +36
+   NO STEP LIKE THE ONE OFF DOMINICA

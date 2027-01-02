@@ -1,0 +1,10 @@
+DISTANCE, new: distance by the echo against the tones, and against how loud the clicks arrive
+   0 to .. km: 157 whales in 61 recordings, middle 2.6 km, tones -0.60 (-0.74 to -0.41), arriving -0.12 (-0.34 to +0.08), middle -39.0 dB
+   0 to 3 km:  94 whales in 46 recordings, middle 1.7 km, tones -0.65 (-0.80 to -0.48), arriving -0.18 (-0.40 to +0.06), middle -38.6 dB
+   3 to .. km:  63 whales in 35 recordings, middle 5.3 km, tones -0.08 (-0.44 to +0.39), arriving +0.18 (-0.12 to +0.46), middle -39.4 dB
+   3 to 8 km:  40 whales in 27 recordings, middle 4.3 km, tones -0.34 (-0.66 to +0.04), arriving +0.07 (-0.27 to +0.44), middle -39.5 dB
+   8 to .. km:  23 whales in 15 recordings, middle 10.8 km, tones -0.02 (-0.54 to +0.54), arriving +0.11 (-0.53 to +0.60), middle -37.8 dB
+
+WAVES: 86 recordings of 16 recorders, their days in order and turned round
+   wind: +0.33, chance 0.00272
+   height: +0.45, chance 0.00004

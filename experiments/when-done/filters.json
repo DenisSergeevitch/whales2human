@@ -1,0 +1,65 @@
+{
+  "birth": {
+    "rows": 5723,
+    "prefixes": 19745,
+    "count": 38.070753028649904,
+    "oracle": 117.63149807790856,
+    "reduction": 0.6763557920223437
+  },
+  "birth_without_shared": {
+    "rows": 5717,
+    "prefixes": 19636,
+    "count": 37.916916692538344,
+    "oracle": 117.5598328551112,
+    "reduction": 0.677467075516603
+  },
+  "rapid_from_nine": {
+    "rows": 90,
+    "prefixes": 814,
+    "count": 134.6266091140839,
+    "oracle": 129.63940384290657,
+    "reduction": -0.03846982571148416
+  },
+  "Caribbean": {
+    "rows": 6178,
+    "prefixes": 22351,
+    "count": 115.61750382893428,
+    "oracle": 172.61803710243075,
+    "reduction": 0.3302119189298429
+  },
+  "Caribbean_without_tiny": {
+    "rows": 6175,
+    "prefixes": 22338,
+    "count": 115.59826879187807,
+    "oracle": 172.6114837170977,
+    "reduction": 0.3302979251291396
+  },
+  "Caribbean_3_10": {
+    "rows": 6086,
+    "prefixes": 21502,
+    "count": 111.90196706101959,
+    "oracle": 172.02601782894186,
+    "reduction": 0.3495055662318943
+  },
+  "Caribbean_3_10_without_tiny": {
+    "rows": 6083,
+    "prefixes": 21489,
+    "count": 111.88060869111561,
+    "oracle": 172.0189505339883,
+    "reduction": 0.34960300394920885
+  },
+  "Med_with_repeats": {
+    "rows": 4878,
+    "prefixes": 11734,
+    "count": 171.64586352580736,
+    "oracle": 168.19423368643407,
+    "reduction": -0.020521689499820805
+  },
+  "Med": {
+    "rows": 4848,
+    "prefixes": 11667,
+    "count": 171.7733351803314,
+    "oracle": 168.19859444019835,
+    "reduction": -0.021253095199936567
+  }
+}

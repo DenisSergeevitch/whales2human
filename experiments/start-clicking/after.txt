@@ -1,0 +1,19 @@
+dives whose start differs between the lists: 14, silent 14, begun together with the companion 14
+dives begun together: 24, all silent: True, in 12 departures; so the silent dives are 39 departures
+departures together in which the lists differ, with the tags whose start changes. The times are withheld: the click table has no licence
+  14_119a and 14_119b: 14_119a, 14_119b
+  15_061c and 15_061b: 15_061c
+  15_061c and 15_061b: 15_061c, 15_061b
+  15_090b and 15_090a: 15_090b, 15_090a
+  15_090a and 15_090b: 15_090a
+  15_090a and 15_090b: 15_090a, 15_090b
+  15_091a and 15_091b: 15_091a, 15_091b
+  15_091a and 15_091b: 15_091a, 15_091b
+silent dives in which a companion begins steady clicking more than 5 s before this whale: 4 of 51
+whole days as the unit: each day left out by turns, by the list as it is and without shared clicks: +5% to +14%; -15% to -6%
+change of the delay by the hour of the day, inside a whale: -5%, -8%
+made-up studies with the split between the lists that we saw
+  planted +0%: YES 0%, NO 0%, OPEN 100%
+  planted -18%: YES 16%, NO 0%, OPEN 84%
+  planted -26%: YES 58%, NO 0%, OPEN 42%
+  planted -33%: YES 92%, NO 0%, OPEN 8%

@@ -1,0 +1,23 @@
+Prediction, assignment, wraparound and tie controls passed
+20191111 files windows missing queried seen seed tracks ref 5 10 0 7 15 13 8 12
+rule correct wrong miss fraction precision substitutions uncertain-calls/n shared-correct/n
+moving3 10 2 0 0.8333 0.8333 6 1/1 10/12
+fixed3 10 2 0 0.8333 0.8333 5 1/1 10/12
+fixed9 10 2 0 0.8333 0.8333 10 1/1 -
+sham 0 4 8 0.0000 0.0000 4 0/1 -
+passes False
+20191112 files windows missing queried seen seed tracks ref 3 6 0 0 0 0 0 0
+rule correct wrong miss fraction precision substitutions uncertain-calls/n shared-correct/n
+moving3 0 0 0 NA NA 0 0/0 0/0
+fixed3 0 0 0 NA NA 0 0/0 0/0
+fixed9 0 0 0 NA NA 0 0/0 -
+sham 0 0 0 NA NA 0 0/0 -
+passes False
+pooled files windows missing queried seen seed tracks ref 8 16 0 7 15 13 8 12
+rule correct wrong miss fraction precision substitutions uncertain-calls/n shared-correct/n
+moving3 10 2 0 0.8333 0.8333 6 1/1 10/12
+fixed3 10 2 0 0.8333 0.8333 5 1/1 10/12
+fixed9 10 2 0 0.8333 0.8333 10 1/1 -
+sham 0 4 8 0.0000 0.0000 4 0/1 -
+passes False
+Stable improvement False

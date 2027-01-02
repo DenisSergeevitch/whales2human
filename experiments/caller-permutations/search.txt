@@ -1,0 +1,95 @@
+S01 fixed type counts True
+start ('y', True) 0.037654867
+proposals, accepted 30000 682 score 0.018812215
+changed, rows, dates, common 559 1979 49 1924
+slope +0.551866904 +0.488342991
+gain +0.043421599 +0.018812215
+on common rows +0.041465283 +0.019764436
+largest date removed +0.042705689 +0.018087838
+renamed, scored, dates, beta, gain 559 1979 49 0.488342991 0.018812215
+S01 fixed type counts False
+start ('difference', False) 0.041520021
+proposals, accepted 7745 1047 score -0.00100162
+after pruning 895
+changed, rows, dates, common 1080 1885 50 1775
+slope +0.551866904 +0.518743732
+gain +0.043421599 -0.001009739
+on common rows +0.039757097 +0.003595705
+largest date removed +0.042705689 -0.001500487
+renamed, scored, dates, beta, gain 1080 1885 50 0.518743732 -0.001009739
+from the original names
+start ('original', False) 0.043421599
+proposals, accepted 7217 976 score -0.001020218
+after pruning 836
+changed, rows, dates, common 790 1919 50 1813
+slope +0.551866904 +0.507893360
+gain +0.043421599 -0.001003833
+on common rows +0.043402256 +0.004996726
+largest date removed +0.042705689 -0.001673468
+renamed, scored, dates, beta, gain 790 1919 50 0.507893360 -0.001003833
+S01 minimum scored fraction in percent 90
+start ('original', False) 0.043421599
+proposals, accepted 8131 1091 score -0.00104018
+after pruning 959
+changed, rows, dates, common 855 1882 50 1784
+slope +0.551866904 +0.536513847
+gain +0.043421599 +0.006037711
+on common rows +0.036220394 -0.001004738
+largest date removed +0.042705689 +0.004885339
+renamed, scored, dates, beta, gain 855 1882 50 0.536513847 0.006037711
+S01 minimum scored fraction in percent 100
+start ('original', False) 0.043421599
+proposals, accepted 30000 823 score 0.017882717
+changed, rows, dates, common 575 2018 50 1979
+slope +0.551866904 +0.497811788
+gain +0.043421599 +0.017102579
+on common rows +0.043421599 +0.017882717
+largest date removed +0.042705689 +0.015937996
+renamed, scored, dates, beta, gain 575 2018 50 0.497811788 0.017102579
+S19A fixed type counts True
+start ('difference', True) 0.037428023
+proposals, accepted 21481 174 score 0.012649667
+changed, rows, dates, common 194 455 10 380
+slope +0.605656865 +0.597519642
+gain +0.073754676 +0.012649667
+on common rows +0.041223190 +0.017364042
+largest date removed +0.079538161 -0.006107649
+renamed, scored, dates, beta, gain 194 455 10 0.597519642 0.012649667
+S19A fixed type counts False
+start ('difference', True) 0.048366179
+proposals, accepted 803 109 score -0.001630252
+after pruning 73
+changed, rows, dates, common 267 405 10 321
+slope +0.605656865 +0.608457286
+gain +0.073754676 -0.001196733
+on common rows +0.044220632 +0.017526002
+largest date removed +0.079538161 -0.018726821
+renamed, scored, dates, beta, gain 267 405 10 0.608457286 -0.001196733
+from the original names
+start ('original', False) 0.073754676
+proposals, accepted 1223 246 score -0.00102773
+after pruning 217
+changed, rows, dates, common 215 439 10 355
+slope +0.605656865 +0.608250931
+gain +0.073754676 -0.001005708
+on common rows +0.036503899 +0.012351446
+largest date removed +0.079538161 -0.013656949
+renamed, scored, dates, beta, gain 215 439 10 0.608250931 -0.001005708
+S19A minimum scored fraction in percent 90
+start ('original', False) 0.073754676
+proposals, accepted 30000 304 score 0.038092235
+changed, rows, dates, common 140 454 10 410
+slope +0.605656865 +0.614795827
+gain +0.073754676 +0.039709569
+on common rows +0.057002294 +0.038092235
+largest date removed +0.079538161 +0.049915772
+renamed, scored, dates, beta, gain 140 454 10 0.614795827 0.039709569
+S19A minimum scored fraction in percent 100
+start ('original', False) 0.073754676
+proposals, accepted 30000 70 score 0.071806615
+changed, rows, dates, common 38 458 10 455
+slope +0.605656865 +0.592386892
+gain +0.073754676 +0.071422553
+on common rows +0.073754676 +0.071806615
+largest date removed +0.079538161 +0.075833996
+renamed, scored, dates, beta, gain 38 458 10 0.592386892 0.071422553

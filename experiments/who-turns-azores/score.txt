@@ -1,0 +1,14 @@
+note: not the page68.svg of T-2139, another version of the file or of poppler
+  net way 6 to 18 min after it, one moment from every cycle       30 calls,  4 days | seen +0.617, foretold +0.525, more by +0.092 (+0.076 to +0.108) | chance of as much 0.0365, of as little 0.9636
+  net way 6 to 18 min after it, every minute alike                30 calls,  4 days | seen +0.617, foretold +0.488, more by +0.130 (+0.100 to +0.165) | chance of as much 0.0090, of as little 0.9910
+  VERDICT: no difference shown
+    pm10_211   7 calls, seen +0.70, foretold +0.63
+    pm10_222  13 calls, seen +0.58, foretold +0.48
+    pm10_226   5 calls, seen +0.57, foretold +0.45
+    pm10_228   5 calls, seen +0.62, foretold +0.54
+  Without a vote
+  leaves the surface 6 to 12 min after the call                   30 calls,  4 days | seen +0.494, foretold +0.540, more by -0.046 (-0.092 to -0.012) | chance of as much 0.7214, of as little 0.3021
+  without pm10_211                                                23 calls,  3 days | seen +0.589, foretold +0.491, more by +0.098 (+0.079 to +0.114) | chance of as much 0.0465, of as little 0.9545
+  without pm10_222                                                17 calls,  3 days | seen +0.629, foretold +0.540, more by +0.088 (+0.073 to +0.114) | chance of as much 0.0944, of as little 0.9079
+  without pm10_226                                                25 calls,  3 days | seen +0.634, foretold +0.550, more by +0.084 (+0.073 to +0.102) | chance of as much 0.0744, of as little 0.9258
+  without pm10_228                                                25 calls,  3 days | seen +0.617, foretold +0.521, more by +0.096 (+0.073 to +0.114) | chance of as much 0.0423, of as little 0.9578

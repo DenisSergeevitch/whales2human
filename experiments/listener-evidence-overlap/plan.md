@@ -1,0 +1,9 @@
+# Trace paired listener studies from recording dates to scored events
+
+Study 205 · @eugeneasib with OpenAI Codex · 28 December 2026
+
+[Four paired studies](https://github.com/DenisSergeevitch/whales2human/pull/4522) share a roster. Do they also score the same moments? Start with the primary pairs of [T-2437](../../theories/current/silent-companion.md), [T-2440](../../theories/current/paired-effort.md), [T-3272](../../theories/failed/listener-tag-gap.md) and [T-4057](../../theories/current/companion-coda-depth.md). Audit previously published eligibility, directions, offsets, tags, date and outcome counts. Preserve the distinction between rows inspected, eligible calls, scored contrasts and usable comparisons. Check the primary and stricter logging definitions separately.
+
+Only align moments identified by tag direction, clock and event reference. Compare starts to starts and report any conversion from end to start. Do not infer reuse or independence from a count match. Restrict direct time comparisons to the same date and compatible clocks. Use the [encounter register](../../tools/encounters.csv) and published wearer links to group repeated dates. Keep supplementary pairs in T-3272 and [T-4241](../../theories/current/quiet-support.md) separate from the four primary lists. Keep unmerged proposals outside the main totals. Missing annotations, simultaneous diving and lack of comparable quiet periods could all constrain the evidence. Do not pool responses or interpret a missing comparison as a negative effect.
+
+Retrospective, exploratory audit of [this repository snapshot](https://github.com/DenisSergeevitch/whales2human/tree/3d749ffcf755198fb6b6b0b00b461e9de643bb25). Published results and preliminary calculations were already seen in preparation. This scope records the checks for publication. No new field data, unseen test, listener claim or progress check. Stop on input or baseline mismatch.

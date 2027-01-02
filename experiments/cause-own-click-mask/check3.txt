@@ -1,0 +1,62 @@
+POST HOC AFTER THE SECOND REVIEW: recount of posthoc2.py (own draws, so intervals differ a little)
+
+A and B
+all dates: n planned +1.0226, dates resampled +0.5715 to +1.5133; inside single dates +0.8002, +0.3859 to +1.6451; centre +0.3410, p about it 0.0015
+all dates: prior planned -0.1265, dates resampled -0.2258 to +0.0148; inside single dates -0.1048, -0.1753 to +0.0548; centre -0.0375, p about it 0.0068
+development dates: n planned +1.0089, dates resampled +0.2975 to +1.9548; inside single dates +0.8509, +0.3842 to +2.0175; centre +0.2131, p about it 0.0004
+development dates: prior planned -0.1400, dates resampled -0.2017 to +0.0047; inside single dates -0.0955, -0.1652 to +0.1305; centre -0.0507, p about it 0.0216
+later dates: n planned +1.2156, dates resampled +0.1595 to +1.7350; inside single dates +0.5263, -0.1613 to +1.4521; centre +0.8425, p about it 0.5090
+later dates: prior planned -0.0036, dates resampled -0.2467 to +0.2343; inside single dates -0.1552, -0.3267 to +0.1214; centre +0.1055, p about it 0.1865
+without 2015-03-02: n planned +1.0642, dates resampled +0.4822 to +1.7123; inside single dates +1.1013, +0.3049 to +1.8382; centre +0.1897, p about it 0.0100
+without 2015-03-02: prior planned -0.1199, dates resampled -0.2514 to +0.0918; inside single dates -0.0675, -0.2008 to +0.1036; centre -0.0666, p about it 0.1918
+all dates: outcome n=281 planned +0.0485, inside single dates +0.0419, centre +0.0178, p about it 0.4357
+later dates: outcome n=72 planned -0.0037, inside single dates -0.1181, centre +0.0635, p about it 0.5462
+without 2015-03-02: outcome n=168 planned +0.0277, inside single dates -0.0064, centre +0.0315, p about it 1.0000
+
+C
+copy excess all: n=281 +0.02519, +0.0096 to +0.0577
+copy excess after a collision: n=166 +0.03124, +0.0044 to +0.0714
+copy excess after a clean overlap: n=115 +0.01646, -0.0199 to +0.0660
+
+D
+marks within 20 ms 550 against 538.1
+made-up table: A1 ratio 1.000, only 1 to 20 ms 0.789, mark under 1 ms dropped 0.793
+
+E
+wearer rows credited twice 109 cases with one as W or next 11 cases reaching into time off the whale 7
+
+== one tag per date ==
+cases 585 C=1 264 sum_p 279.86 R 0.943 CI 0.841 1.150 A1 True
+A2 n n=585 diff +1.1436 p 0.0020
+A2 dur n=585 diff -0.0474 p 0.2138
+A2 prior n=585 diff -0.1168 p 0.0040
+A2 ofirst n=585 diff -0.0026 p 0.9770
+A2 ltp n=551 diff -0.0352 p 0.5325
+A2 later n=585 diff +0.0552 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1168 CI -0.1986 +0.0499
+eligible 227 RD +0.0561 CI -0.1384 +0.1230 p1 0.8651 | E +0.0232 CI +0.0064 +0.0621 | MDE 0.1663 too weak | placebo -0.1408 CI -0.2598 +0.1203
+found passes: False
+
+== without disputed wearer credits ==
+cases 662 C=1 321 sum_p 330.09 R 0.972 CI 0.862 1.161 A1 True
+A2 n n=662 diff +1.0483 p 0.0010
+A2 dur n=662 diff -0.0746 p 0.1429
+A2 prior n=662 diff -0.1341 p 0.0020
+A2 ofirst n=662 diff +0.0147 p 0.7822
+A2 ltp n=619 diff -0.0369 p 0.5175
+A2 later n=662 diff +0.1286 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1341 CI -0.2335 +0.0081
+eligible 276 RD +0.0520 CI -0.1008 +0.1221 p1 0.8142 | E +0.0257 CI +0.0096 +0.0604 | MDE 0.1551 too weak | placebo -0.1506 CI -0.2680 +0.0702
+found passes: False
+
+== without disputed credits or time off the whale ==
+cases 655 C=1 317 sum_p 325.65 R 0.973 CI 0.862 1.164 A1 True
+A2 n n=655 diff +0.9232 p 0.0010
+A2 dur n=655 diff -0.0778 p 0.1219
+A2 prior n=655 diff -0.1392 p 0.0020
+A2 ofirst n=655 diff +0.0172 p 0.7992
+A2 ltp n=612 diff -0.0358 p 0.5305
+A2 later n=655 diff +0.1312 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1392 CI -0.2419 -0.0044
+eligible 270 RD +0.0514 CI -0.1035 +0.1240 p1 0.8911 | E +0.0274 CI +0.0117 +0.0616 | MDE 0.1576 too weak | placebo -0.1526 CI -0.2709 +0.0673
+found passes: False

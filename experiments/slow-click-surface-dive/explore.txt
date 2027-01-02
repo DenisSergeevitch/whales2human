@@ -1,0 +1,15 @@
+development tags read: 28 (sw16_126a, sw16_130a, sw16_134a, sw16_134b, sw16_135a, sw16_136a, sw17_179a, sw17_180a, sw17_182a, sw17_182b, sw17_184a, sw17_186a, sw17_186b, sw17_188a, sw17_191a, sw19_241a, sw19_241b, sw19_243a, sw19_244a, sw19_245a, sw19_248b, sw19_250b, sw19_253b, sw19_253c, sw19_254a, sw19_255b, sw19_255c, sw19_259b)
+score = expected minus seen minutes left in the dive, summed over cases; chance from 20,000 rolls
+                                                    cases whales    seen  expected   chance    whales   signs
+deep >= 50 m, full match                               59     18    2403    2337.4   0.9572    7 to 11  0.7145
+deep >= 100 m, full match                              57     18    2314    2245.4   0.9650    6 to 12  0.7201
+deep >= 200 m, full match                              11      9     298     331.6   0.0504    6 to 3  0.0762
+deep >= 100 m, without 'into' in the match             58     18    2319    2255.0   0.8646    6 to 12  0.6933
+deep >= 100 m, without 'clicking' in the match         58     18    2349    2276.2   0.9719    6 to 12  0.7060
+deep >= 100 m, without 'ago' in the match              60     18    2414    2333.3   0.9782    7 to 11  0.7584
+deep >= 100 m, without 'rise' in the match             59     18    2371    2180.9   1.0000    7 to 11  0.9158
+deep >= 100 m, depth and rise only                     62     18    2454    2350.7   0.9319    6 to 12  0.8081
+deep >= 100 m, full match, 2016-2017 only              16      7     569     518.2   0.9939    3 to 4  0.6328
+deep >= 100 m, full match, 2019 only                   41     11    1745    1727.2   0.7202    3 to 8  0.6577
+
+whale, cases, minutes seen, expected: sw16_130a 1 4 6.3, sw16_136a 2 49 38.8, sw17_180a 1 47 35.0, sw17_182a 1 31 28.0, sw17_186b 6 302 305.5, sw17_188a 4 124 73.6, sw17_191a 1 12 31.0, sw19_241a 2 79 75.4, sw19_241b 2 40 36.8, sw19_243a 2 85 78.0, sw19_244a 6 258 276.7, sw19_245a 3 75 93.0, sw19_248b 6 307 305.4, sw19_250b 2 99 71.6, sw19_253b 5 221 216.9, sw19_255b 8 365 352.5, sw19_255c 4 179 178.3, sw19_259b 1 37 42.6

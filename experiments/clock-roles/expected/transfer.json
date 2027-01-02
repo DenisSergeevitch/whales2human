@@ -1,0 +1,163 @@
+{
+  "brier_main_100": {
+    "disjoint_arcs": 9,
+    "dual": 1305033345,
+    "gross": 14433071129,
+    "separate_bound": 0.00524492120815022,
+    "separate_net": 13128037784,
+    "shared_bound": 0.00524492120815022,
+    "shared_net": 13128037784
+  },
+  "brier_main_50": {
+    "disjoint_arcs": 14,
+    "dual": 2032935841,
+    "gross": 14433071129,
+    "separate_bound": 0.004954109184178985,
+    "separate_net": 12400135288,
+    "shared_bound": 0.004879704940071914,
+    "shared_net": 12213901465
+  },
+  "brier_parent_100": {
+    "disjoint_arcs": 10,
+    "dual": 1441658965,
+    "gross": 14433071129,
+    "separate_bound": 0.005190336461845785,
+    "separate_net": 12991412164,
+    "shared_bound": 0.005190336461845785,
+    "shared_net": 12991412164
+  },
+  "brier_parent_50": {
+    "disjoint_arcs": 14,
+    "dual": 2032935841,
+    "gross": 14433071129,
+    "separate_bound": 0.004954109184178985,
+    "separate_net": 12400135288,
+    "shared_bound": 0.004879704940071914,
+    "shared_net": 12213901465
+  },
+  "depth_26_100": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -4.396569044666422,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_26_50": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -2.1868486691555638,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_50_100": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -4.396569044666422,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_50_50": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -1.4176178999247946,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_twelve_100": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -4.396569044666422,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_twelve_50": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -1.4176178999247946,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_whole_100": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -4.396569044666422,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "depth_whole_50": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -1.4176178999247946,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "parent": {
+    "assignments": 2372,
+    "at_least_2m": 53,
+    "conflicts": 136,
+    "disjoint_upper": 3.3601754090769234,
+    "joint_upper": 3.3601754090769234,
+    "n": 26,
+    "original_and_bounds": [
+      19.982872480771846,
+      20.5615358544036,
+      3.3601754089947096,
+      1.3444135494451654
+    ],
+    "require_b_33": true
+  },
+  "wide_100": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -4.396569044666422,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  },
+  "wide_50": {
+    "constructed": [
+      true,
+      true
+    ],
+    "depth_gain_range": [
+      -3.627338275435653,
+      0.5751827802143962
+    ],
+    "role_33": "a"
+  }
+}

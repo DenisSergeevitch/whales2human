@@ -1,0 +1,9 @@
+panel,method,pairs,scored,ties,margin,credit,credit_gain,credit_loss,hit,hit_gain,hit_loss,false,false_gain,false_loss,credit_min_delta,credit_max_delta,hit_min_delta,hit_max_delta,false_min_delta,false_max_delta
+fixed,intact,200,200,0,0.107973,200,0,0,158,0,0,0,0,0,0,0,0,0,0,0
+fixed,weights,200,200,0,0.067446,181,0,19,158,38,38,100,100,0,-19,-17,-4,4,96,100
+fixed,input,200,200,0,0.099725,200,0,0,158,29,29,16,16,0,0,0,-3,4,13,16
+fixed,both,200,200,0,0.065403,172,0,28,157,38,39,105,105,0,-28,-25,-5,3,101,105
+drift,intact,200,200,0,0.107654,200,0,0,159,0,0,0,0,0,0,0,0,0,0,0
+drift,weights,200,200,0,0.066983,180,0,20,158,36,37,100,100,0,-20,-18,-5,3,96,100
+drift,input,200,200,0,0.099336,200,0,0,157,27,29,17,17,0,0,0,-5,2,14,17
+drift,both,200,200,0,0.065226,172,0,28,157,36,38,105,105,0,-28,-25,-6,2,101,105

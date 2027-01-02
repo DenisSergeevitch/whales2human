@@ -1,0 +1,16 @@
+Impossible courses in the real outcomes: False
+--power, nothing, sinking 0: 371 of 500 rounds hold one
+--power, nothing, sinking 1.5: 484 of 500 rounds hold one
+--power, half of W02, sinking 0: 495 of 500 rounds hold one
+--power, half of W02, sinking 1.5: 497 of 500 rounds hold one
+--power, W02 as published for deep first calls, sinking 0: 500 of 500 rounds hold one
+--power, W02 as published for deep first calls, sinking 1.5: 500 of 500 rounds hold one
+planted openings, nothing: P(fast | gone) 0.500, P(fast | not gone) 0.500, odds ratio 1.0
+  gone after fast 31668/121568 (26.0%), after slower 33132/123832 (26.8%), all rounds together. In the source: any equal shares
+  three requirements met in 6 of 300, all four in 4
+planted openings, odds ratio of 75% against 40%: P(fast | gone) 0.652, P(fast | not gone) 0.294, odds ratio 4.5
+  gone after fast 41931/93636 (44.8%), after slower 22869/151764 (15.1%), all rounds together. In the source: 75% and 40%
+  three requirements met in 57 of 300, all four in 55
+planted openings, odds ratio of W02, 19 of 20 against 2 of 25: P(fast | gone) 0.905, P(fast | not gone) 0.042, odds ratio 218.5
+  gone after fast 57979/66054 (87.8%), after slower 6821/179346 (3.8%), all rounds together. In the source: 95% and 8%
+  three requirements met in 280 of 300, all four in 280

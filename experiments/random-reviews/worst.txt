@@ -1,0 +1,8 @@
+depth, paths and one-coordinate flips 10 1024 5120
+q 9/8 variance through 64 in millionths 1015389 1015390
+worst variance in millionths, depth 180 1015979 1015980
+worst cost in millionths, depth 48 2317100 2317102
+depth, paths and one-coordinate flips 10 1024 5120
+q 6/5 variance through 64 in millionths 2390764 2390765
+worst variance in millionths, depth 390 2523964 2523966
+worst cost in millionths, depth 48 2117760 2117761

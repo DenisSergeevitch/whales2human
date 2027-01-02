@@ -22,7 +22,7 @@ def verify(path, expected):
             raise ValueError(f"SHA-256 mismatch for {path.name}")
 
 
-verify(LANDER, "05c8b96bbc307f11a2cdb5f7b092a93283eb67accde51f1aeabd9d45162df556")
+verify(LANDER, "0fef9cd4561e12d8aa492e74a53f5a68be614b195b7105654a00ece6f8cc5643")
 sys.path.insert(0, str(LANDER.parent))
 import lander
 

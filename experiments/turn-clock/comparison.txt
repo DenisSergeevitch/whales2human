@@ -1,0 +1,86 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+verified one- and two-candidate opportunities and outcomes 193
+S19A recent alternatives, N, first, before X3, before 500 ms, same three allowing interveners
+sw078a 1 36 21 8 8 21 8 8
+sw078a 2 13 4 4 4 9 4 4
+sw085a 1 120 67 20 15 68 20 15
+sw085a 2 5 1 1 1 1 1 1
+sw090b 1 19 8 5 5 8 5 5
+sw090b 2 0 0 0 0 0 0 0
+sw078a+sw085a 1 156 88 28 23 89 28 23
+sw078a+sw085a 2 18 5 5 5 10 5 5
+matching: same block, full, matched N, first among these, uses, unique, day contrast
+1 0 8 1 14 10 -0.111111
+1 1 3 1 3 3 +0.000000
+0 0 17 5 75 51 -0.057778
+0 1 9 2 20 19 +0.059524
+1 first distinct, all credits, all distinct 88 89 88
+  cue first-wearer lag via 1351 1353 3.2095 [1352]
+  cue first-wearer lag via 1352 1353 0.4202 []
+  cue first-wearer lag via 1354 1356 3.6088 [1355]
+  cue first-wearer lag via 1355 1356 0.0126 []
+  cue first-wearer lag via 1357 1358 0.2537 []
+  cue first-wearer lag via 1359 1361 3.2544 [1360]
+  cue first-wearer lag via 1370 1373 2.6656 [1371, 1372]
+  cue first-wearer lag via 1385 1387 3.4245 [1386]
+  cue first-wearer lag via 1396 1397 0.423 []
+  cue first-wearer lag via 1792 1793 0.2548 []
+2 first distinct, all credits, all distinct 5 10 8
+same returns in both groups 0
+S19A seen before recent alternatives, N, first, before X3, before 500 ms, same three allowing interveners
+sw078a 1 31 19 7 7 19 7 7
+sw078a 2 9 3 3 3 7 3 3
+sw085a 1 111 60 17 12 61 17 12
+sw085a 2 4 1 1 1 1 1 1
+sw090b 1 18 8 5 5 8 5 5
+sw090b 2 0 0 0 0 0 0 0
+sw078a+sw085a 1 142 79 24 19 80 24 19
+sw078a+sw085a 2 13 4 4 4 8 4 4
+matching: same block, full, matched N, first among these, uses, unique, day contrast
+1 0 5 1 9 7 -0.166667
+1 1 1 1 1 1 +0.000000
+0 0 13 4 45 33 -0.018056
+0 1 5 2 7 7 +0.250000
+verified one- and two-candidate opportunities and outcomes 196
+S01 recent alternatives, N, first, before X3, before 500 ms, same three allowing interveners
+sw078a 1 37 21 8 8 22 8 8
+sw078a 2 13 4 4 4 9 4 4
+sw085a 1 121 67 20 16 69 20 16
+sw085a 2 5 1 1 1 1 1 1
+sw090b 1 20 8 5 5 8 5 5
+sw090b 2 0 0 0 0 0 0 0
+sw078a+sw085a 1 158 88 28 24 91 28 24
+sw078a+sw085a 2 18 5 5 5 10 5 5
+matching: same block, full, matched N, first among these, uses, unique, day contrast
+1 0 7 1 13 9 +0.083333
+1 1 3 1 3 3 +0.000000
+0 0 17 5 74 50 -0.052778
+0 1 9 2 20 19 +0.059524
+1 first distinct, all credits, all distinct 88 91 89
+  cue first-wearer lag via 1367 1369 3.2095 [1368]
+  cue first-wearer lag via 1368 1369 0.4202 []
+  cue first-wearer lag via 1370 1372 3.6088 [1371]
+  cue first-wearer lag via 1371 1372 0.0126 []
+  cue first-wearer lag via 1373 1374 0.2537 []
+  cue first-wearer lag via 1375 1377 3.2544 [1376]
+  cue first-wearer lag via 1386 1389 2.6656 [1387, 1388]
+  cue first-wearer lag via 1402 1404 3.4245 [1403]
+  cue first-wearer lag via 1413 1414 0.423 []
+  cue first-wearer lag via 1822 1823 0.2548 []
+2 first distinct, all credits, all distinct 5 10 8
+same returns in both groups 0
+S01 seen before recent alternatives, N, first, before X3, before 500 ms, same three allowing interveners
+sw078a 1 32 19 7 7 20 7 7
+sw078a 2 9 3 3 3 7 3 3
+sw085a 1 112 60 17 13 62 17 13
+sw085a 2 4 1 1 1 1 1 1
+sw090b 1 19 8 5 5 8 5 5
+sw090b 2 0 0 0 0 0 0 0
+sw078a+sw085a 1 144 79 24 20 82 24 20
+sw078a+sw085a 2 13 4 4 4 8 4 4
+matching: same block, full, matched N, first among these, uses, unique, day contrast
+1 0 4 1 8 6 +0.166667
+1 1 1 1 1 1 +0.000000
+0 0 13 4 44 32 -0.007639
+0 1 5 2 7 7 +0.250000

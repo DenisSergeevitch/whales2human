@@ -1,0 +1,4 @@
+Opposite zero rates and one-sided support checked
+256 rate pairs, 30720 conditional points and mixtures, both axes
+256 varying-rate sets, 3072 intermediate polygons
+120 products with point and box targets, 240 LP agreements

@@ -1,0 +1,11 @@
+Made-up second counts, 4,000 each: 161 calls in 71 encounters, 15% of the listeners without a change; changes drawn as in rehearse.txt, all three tests, the clicks struck as rule 8a says
+71% of the calls have a listener, as in the first count
+  no effect: chance of A .05 or less in 5.5%, held in 2.5%; ruled out: 1.5% in 64%, 3% in 99%
+  1% slower: chance of A .05 or less in 41.3%, held in 18.8%; ruled out: 1.5% in 15%, 3% in 84%
+  1.5% slower: chance of A .05 or less in 76.5%, held in 40.0%; ruled out: 1.5% in 2%, 3% in 51%
+  3% slower: chance of A .05 or less in 99.7%, held in 82.8%; ruled out: 1.5% in 0%, 3% in 3%
+50% of the calls have a listener
+  no effect: chance of A .05 or less in 5.1%, held in 2.3%; ruled out: 1.5% in 50%, 3% in 96%
+  1% slower: chance of A .05 or less in 33.7%, held in 17.1%; ruled out: 1.5% in 13%, 3% in 69%
+  1.5% slower: chance of A .05 or less in 63.0%, held in 34.8%; ruled out: 1.5% in 3%, 3% in 40%
+  3% slower: chance of A .05 or less in 98.0%, held in 77.4%; ruled out: 1.5% in 0%, 3% in 3%

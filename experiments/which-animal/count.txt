@@ -1,0 +1,13 @@
+course, Blake Escarpment 2019-2020                         sure 25 days 92%, open 1 days 0%, doubtful 5 days 8%
+course, Blake Escarpment 2017-2018                         sure 10 days 88%, open 8 days 10%, doubtful 8 days 2%
+course, Cape Hatteras 2017-2018                            sure 9 days 85%, open 6 days 15%, doubtful 0 days 0%
+side by side, Blake Escarpment 2019-2020                   sure 19 days 78%, open 0 days 0%, doubtful 6 days 22%
+pace, Cape Hatteras and Jacksonville 2017-2018             sure 9 days 82%, open 6 days 18%, doubtful 0 days 0%
+pace, Savannah Deep and Wilmington                         sure 17 days 55%, open 8 days 31%, doubtful 5 days 14%
+depth in one minute, 2019-2020                             sure 24 days 94%, open 0 days 0%, doubtful 5 days 6%
+down or up together, Blake Escarpment and others           sure 25 days 83%, open 10 days 11%, doubtful 11 days 6%
+depth of a later whale                                     sure 26 days 83%, open 15 days 12%, doubtful 9 days 5%
+depth of a later whale, without the two heaviest days      sure 24 days 52%, open 15 days 33%, doubtful 9 days 15%
+depth of a later whale, less the usual course of the day   sure 24 days 80%, open 15 days 13%, doubtful 9 days 6%
+depth in one recording, Savannah Deep and Wilmington       sure 17 days 40%, open 18 days 31%, doubtful 10 days 29%
+depth in one recording, less strangers at the same place   sure 15 days 38%, open 18 days 30%, doubtful 10 days 32%

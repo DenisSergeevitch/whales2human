@@ -1,0 +1,14 @@
+# Does motion make a click easier to miss?
+
+27 December 2026 · @EugenDeSavoyen with OpenAI Codex · exploratory measurement audit
+
+A narrow beam, a turning animal or a change in how a tag sits could make a regular train look broken. Another possibility is that the animal changes pace as it manoeuvres. A recorder may also pick up other animals, surface noise or reflected paths. To separate **detector loss at a known event** from **a gap with unknown cause**, keep two different observations apart.
+
+* [Mauritius](audio-plan.md) has continuous multichannel sound, manually tracked clicks and synchronous positions marked on selected video frames. If movement relative to the recorder makes detection harder, a stricter detector should miss more known marks during faster apparent motion. The camera can move too. This tests a detector on social clicks.
+* [Dominica](tag-plan.md) has on-animal sensors, attributed dive orientations and lists of search-like clicks. Look for an unusually large change in vertical speed near a two-beat gap compared with a gap made by hiding a known entry. Separately test whether the frequency of these gaps changes across dives with a sustained reorientation of the tag relative to the animal. This tests list irregularities. There is no matching continuous audio or independent caller label here.
+
+The first includes no animal-borne tag. The second cannot establish that an absent mark was emitted. We will not pool them or let one rescue a failed prediction in the other. The decisive data would pair continuous sound including absences on one channel with both continuous motion and an independently audited record of emissions, e.g. a second calibrated array, linked to the animal throughout and read blind to the tag detections. Check the [data search](search.md) for what is available.
+
+All tests are retrospective once the flanks, entire recordings or successive dives are available. No recipient, response horizon, listening claim or advance of the translation bar. All dates already studied, no fitting, reserved tests or confirmatory spending. See the [movement](../../theories/current/listener-summary.md), [chance](../../theories/current/chance-summary.md) and [detection](../../theories/current/start-detection-guide.md) guides. The question follows [#3845](https://github.com/DenisSergeevitch/whales2human/pull/3845) on isolated acceleration peaks. None of the new motion comparisons has been scored. Earlier results and input schemas are known. Any later choice affecting a score gets a dated note before it is run.
+
+Use Python 3.11+, NumPy and SciPy. Verify all corresponding SHA-256 pins before scoring each arm. Give selection counts and exclusions, comparisons by scene or date, omitted-group ranges, counterexamples by ordinal and independent recounts from source files. Keep third-party content, including per-event labels, coordinates and waveforms, outside this repository.

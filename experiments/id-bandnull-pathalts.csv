@@ -1,0 +1,7 @@
+date,left,right,left_clean_A,left_clean_B,left_original,left_best,left_maxima,left_includes_original,left_first_changed,right_clean_A,right_clean_B,right_original,right_best,right_maxima,right_includes_original,right_first_changed,invalid,compatible,conflicting,unavoidable
+01-04-2015,2633-2724,2634-2725,5,5,4,4,1,1,0,5,5,5,5,1,1,0,0,0,1,1
+19-03-2015,1368-1483,1369-1484,4,5,4,4,1,1,0,4,5,4,4,1,1,0,0,0,1,1
+29-04-2014,3544-3638,3545-3639,5,5,3,5,1,0,0,5,5,5,5,1,1,0,0,0,1,1
+31-03-2015,2100-2385,2101-2386,3,5,3,3,1,1,0,3,5,3,3,1,1,0,0,0,1,1
+31-03-2015,2168-2455,2169-2456,14,14,14,14,1,1,0,8,8,8,8,1,1,0,0,0,1,1
+31-03-2015,2180-2467,2181-2468,5,5,5,5,1,1,0,5,5,5,5,1,1,0,0,0,1,1

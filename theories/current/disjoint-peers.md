@@ -65,6 +65,23 @@ score cannot isolate a bias from reuse. This exploratory sensitivity
 leaves W01 unchanged. Repeat with independent continuous recordings,
 blinded ending labels and separately localized calls.
 
+The same bound on [Pacific pairs](../../discoveries/closing-disjoint.md) was
+[checked again](../../experiments/recheck-closing-disjoint/README.md) and run
+on the July 2023 birth encounter (+4 to +12 in 27 pairs, @aklto). Peers that
+also match the gap before the trigger were too few in the Pacific to decide
+whether recent tempo explains the difference. What they show leans that way.
+
+## Counting a call once across recorders
+
+The [T-3827 view audit](../../experiments/w01-single-use/results.md) replaces
+the 2 ms screen with [T-3074](../../tools/coda-pairs.md) and rebuilds the
+nearest peers. On 31 March 2015 the old maximum could include S01 lines
+2206 and 2494 in different pairs even though they record the same coda.
+The S01 maximum falls from 28 to 27 pairs, with +3 to +11 extra hits.
+Requiring the same candidate pairs and trigger positions in both S01 and
+S19A leaves 26 disjoint pairs, +3 to +11, with a minimum of at least +2
+after any date deletion. Both tables describe the same recordings.
+
 ## Reproduce
 
 [Commands and versions](../../experiments/README.md#disjoint-ending-comparisons).

@@ -1,0 +1,83 @@
+rows 15301
+incomplete 1786
+snapshots 273
+groups 10
+covered 13137
+candidates 7043
+tested rows 9525
+direct rows 9195
+skipped triples 191
+eligible 6360
+eligible 6360 dates 6 55 211 665 1401 1627 2401 omit one 3959 6305 disjoint 2642 6
+--- primary
+three required 36 dates 2 0 0 0 0 18 18 omit one 18 36 disjoint 28 2
+first fits 6171 dates 6 54 211 665 1395 1471 2375 omit one 3796 6117 disjoint 2609 6
+second fits 6176 dates 6 53 211 665 1396 1477 2374 omit one 3802 6123 disjoint 2608 6
+both separately 5987 dates 6 52 211 665 1321 1390 2348 omit one 3639 5935 disjoint 2534 6
+both jointly 5981 dates 6 52 211 665 1317 1388 2348 omit one 3633 5929 disjoint 2532 6
+separately only 6 dates 2 0 0 0 0 2 4 omit one 2 6 disjoint 6 2
+three, both separately 28 dates 2 0 0 0 0 12 16 omit one 12 28 disjoint 22 2
+three, both jointly 28 dates 2 0 0 0 0 12 16 omit one 12 28 disjoint 22 2
+three, separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+of these, common omissions 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+of these, alternative order 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+--- all marks
+three required 534 dates 5 0 7 21 42 79 385 omit one 149 534 disjoint 304 5
+first fits 5597 dates 6 39 211 653 1221 1280 2193 omit one 3404 5558 disjoint 2515 6
+second fits 5589 dates 6 39 211 655 1224 1276 2184 omit one 3405 5550 disjoint 2498 6
+both separately 4860 dates 6 24 211 643 832 1165 1985 omit one 2875 4836 disjoint 2215 6
+both jointly 4860 dates 6 24 211 643 832 1165 1985 omit one 2875 4836 disjoint 2215 6
+separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+three, both separately 235 dates 4 0 0 17 18 39 161 omit one 74 235 disjoint 178 4
+three, both jointly 235 dates 4 0 0 17 18 39 161 omit one 74 235 disjoint 178 4
+three, separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+--- direct only
+three required 285 dates 5 0 1 6 10 35 233 omit one 52 285 disjoint 168 5
+first fits 6143 dates 6 54 211 661 1394 1455 2368 omit one 3775 6089 disjoint 2603 6
+second fits 6146 dates 6 53 211 662 1396 1458 2366 omit one 3780 6093 disjoint 2607 6
+both separately 5929 dates 6 52 211 658 1286 1389 2333 omit one 3596 5877 disjoint 2520 6
+both jointly 5926 dates 6 52 211 658 1285 1387 2333 omit one 3593 5874 disjoint 2519 6
+separately only 3 dates 2 0 0 0 0 1 2 omit one 1 3 disjoint 3 2
+three, both separately 215 dates 4 0 0 5 7 31 172 omit one 43 215 disjoint 137 4
+three, both jointly 214 dates 4 0 0 5 7 31 171 omit one 43 214 disjoint 136 4
+three, separately only 1 dates 1 0 0 0 0 0 1 omit one 0 1 disjoint 1 1
+--- zero offsets
+three required 36 dates 2 0 0 0 0 18 18 omit one 18 36 disjoint 28 2
+first fits 6166 dates 6 54 211 665 1390 1471 2375 omit one 3791 6112 disjoint 2609 6
+second fits 6169 dates 6 53 211 665 1390 1476 2374 omit one 3795 6116 disjoint 2607 6
+both separately 5975 dates 6 52 211 665 1320 1379 2348 omit one 3627 5923 disjoint 2531 6
+both jointly 5970 dates 6 52 211 665 1316 1378 2348 omit one 3622 5918 disjoint 2529 6
+separately only 5 dates 2 0 0 0 0 1 4 omit one 1 5 disjoint 5 2
+three, both separately 28 dates 2 0 0 0 0 12 16 omit one 12 28 disjoint 22 2
+three, both jointly 28 dates 2 0 0 0 0 12 16 omit one 12 28 disjoint 22 2
+three, separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+--- two arbitrary per row
+three required 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+first fits 6360 dates 6 55 211 665 1401 1627 2401 omit one 3959 6305 disjoint 2642 6
+second fits 6360 dates 6 55 211 665 1401 1627 2401 omit one 3959 6305 disjoint 2642 6
+both separately 6360 dates 6 55 211 665 1401 1627 2401 omit one 3959 6305 disjoint 2642 6
+both jointly 6360 dates 6 55 211 665 1401 1627 2401 omit one 3959 6305 disjoint 2642 6
+separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+three, both separately 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+three, both jointly 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+three, separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+--- reaction 10 ms
+three required 36 dates 2 0 0 0 0 18 18 omit one 18 36 disjoint 28 2
+first fits 6157 dates 6 54 211 664 1394 1465 2369 omit one 3788 6103 disjoint 2607 6
+second fits 6160 dates 6 53 211 664 1396 1469 2367 omit one 3793 6107 disjoint 2607 6
+both separately 5957 dates 6 52 211 663 1307 1389 2335 omit one 3622 5905 disjoint 2530 6
+both jointly 5951 dates 6 52 211 663 1303 1387 2335 omit one 3616 5899 disjoint 2528 6
+separately only 6 dates 2 0 0 0 0 2 4 omit one 2 6 disjoint 6 2
+three, both separately 27 dates 2 0 0 0 0 12 15 omit one 12 27 disjoint 21 2
+three, both jointly 27 dates 2 0 0 0 0 12 15 omit one 12 27 disjoint 21 2
+three, separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+--- combined stress
+three required 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+first fits 6184 dates 6 54 211 665 1396 1481 2377 omit one 3807 6130 disjoint 2611 6
+second fits 6188 dates 6 53 211 665 1397 1486 2376 omit one 3812 6135 disjoint 2612 6
+both separately 6012 dates 6 52 211 665 1340 1392 2352 omit one 3660 5960 disjoint 2541 6
+both jointly 6008 dates 6 52 211 665 1338 1390 2352 omit one 3656 5956 disjoint 2541 6
+separately only 4 dates 2 0 0 0 0 2 2 omit one 2 4 disjoint 4 2
+three, both separately 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+three, both jointly 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0
+three, separately only 0 dates 0 0 0 0 0 0 0 omit one 0 0 disjoint 0 0

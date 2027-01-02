@@ -1,0 +1,25 @@
+two callers or more: 63 recordings, 51 days; cases: 56, 47 days, 33 weeks, 4 with three; callers to draw from 882
+18 of 56, 15.5 by chance; no-answer test with 75% of close pairs listed: as many by chance p 0.263 (0.410 without best week); as few if a third answered 0.036 (0.077); at most 32% (35% without the week that helps most)
+18 of 56, 15.5 by chance; no-answer test with 86% of close pairs listed: as many by chance p 0.263 (0.410 without best week); as few if a third answered 0.011 (0.028); at most 27% (30% without the week that helps most)
+18 of 56, 15.5 by chance; no-answer test with 100% of close pairs listed: as many by chance p 0.263 (0.410 without best week); as few if a third answered 0.002 (0.007); at most 22% (26% without the week that helps most)
+The same loss put into BOTH tests (chance pairs are lost too):
+  listed 100% as often: 15.5 by chance, as many by chance p 0.263 (0.410 without best week)
+  listed 86% as often: 13.9 by chance, as many by chance p 0.130 (0.239 without best week)
+  listed 75% as often: 12.6 by chance, as many by chance p 0.058 (0.128 without best week)
+  no-answer test at 79%: 0.024 (0.054 without the week that helps most, .05 allowed)
+  no-answer test at 80%: 0.021 (0.049 without the week that helps most, .05 allowed)
+  no-answer test at 81%: 0.019 (0.045 without the week that helps most, .05 allowed)
+pairs of callers in the 56 recordings: 64, of which 18 begin at most 60 s apart
+more than 40 degrees apart, close pairs listed 100%: 18 of 45, 11.6 by chance, p 0.0246 (0.0586 without best week)
+more than 40 degrees apart, close pairs listed 86%: 18 of 45, 10.4 by chance, p 0.0077 (0.0224 without best week)
+more than 40 degrees apart, close pairs listed 75%: 18 of 45, 9.4 by chance, p 0.0024 (0.0083 without best week)
+another slow clicker in recordings 15 to 45 minutes away: 0.146
+another slow clicker in recordings 3 to 10 days away: 0.092
+30 s: 11 of 56, 8.2 by chance, p 0.184
+120 s: 30 of 56, 27.7 by chance, p 0.303
+one case a day, the first: 16 of 47, 12.9 by chance, p 0.192
+detector table, 36 pairs; 'apart' rows that begin at most 60 s from the first caller: 20 of 62
+  mean of pairs 0.86;  as in the plan: near against not overlapping, all pairs (36): 71 of 172, 28 of 62, ratio 0.91 (95% 0.71 to 1.13)
+  mean of pairs 0.86;  as in the plan: near against not overlapping, pairs that have both kinds (36): 71 of 172, 28 of 62, ratio 0.91 (95% 0.71 to 1.13)
+  mean of pairs 0.80;  as the rule counts: begins at most 60 s apart against more, all pairs (36): 78 of 192, 21 of 42, ratio 0.81 (95% 0.59 to 1.11)
+  mean of pairs 0.80;  as the rule counts: begins at most 60 s apart against more, pairs that have both kinds (31): 66 of 159, 21 of 42, ratio 0.83 (95% 0.62 to 1.11)

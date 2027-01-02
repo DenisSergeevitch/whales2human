@@ -1,0 +1,14 @@
+invalid rows: [4382]
+duplicates dropped: 19 kept: 5271
+primary <=2009 -> >=2013: n=1755 full=1284 (0.7316, lo 0.6938) rhythm=794 count=300 P2lo=0.4779 P3lo=0.2256 P4 low 13/20 -> BROKEN
+area BAL -> HEL: n=2538 full=510 (0.2009, lo 0.1562) rhythm=315 count=208 P2lo=0.0818 P3lo=0.0527 P4 low 36/36 -> BROKEN
+area HEL -> BAL: n=2733 full=1273 (0.4658, lo 0.3845) rhythm=876 count=38 P2lo=0.3656 P3lo=0.1099 P4 low 22/23 -> BROKEN
+
+POST HOC after review
+S1 clean only: n=1648 full=1232 (0.7476, lo 0.7063) rhythm=734 count=276 P2lo=0.5013 P3lo=0.2383 P4 low 11/20 -> BROKEN
+S2 test codamax>=0.90: n=972 full=821 (0.8447, lo 0.7716) rhythm=529 count=226 P2lo=0.4996 P3lo=0.2298 P4 low 2/10 -> QUALIFIED
+P3 rhythm-close pairs: [('41', '43'), ('43', '46'), ('45', '48')]
+test codas with label outside library: 21; abstained: 11; abstained AND outside library: 11
+library-label codas only: 1284/1734 = 0.7405
+test visits spanning >1 date: {('BAL', 52): 2}
+test dates holding >1 visit: {}

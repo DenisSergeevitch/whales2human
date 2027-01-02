@@ -1,0 +1,21 @@
+quota 601
+-10 alerts 601 all / limited / limited whole 10 10 2
+-20 alerts 609 all / limited / limited whole 15 15 3
+-5 alerts 612 all / limited / limited whole 15 15 3
+0 alerts 1249 all / limited / limited whole 24 11 3
+19840080 19840084 19840086 19840098 19840121 19840126 19840129 19840137 19840140 19840149 19840152
+10 alerts 613 all / limited / limited whole 15 15 5
+20 alerts 630 all / limited / limited whole 12 12 3
+5 alerts 641 all / limited / limited whole 15 15 2
+single alerts 1320 all / limited / limited whole 20 10 3
+19840084 19840086 19840098 19840121 19840126 19840137 19840149 19840152 19840160 19840165
+union alerts 1817 all / limited / limited whole 28 8 3
+-10 [(1, 7), (2, 3)] expected 10.0
+-20 [(1, 15)] expected 14.803
+-5 [(1, 14), (2, 1)] expected 14.7481
+0 [(1, 19), (2, 5)] expected 12.7977
+10 [(1, 14), (2, 1)] expected 14.7256
+20 [(1, 11), (2, 1)] expected 11.4916
+5 [(1, 14), (2, 1)] expected 14.1226
+single [(1, 20)] expected 9.1061
+union [(1, 23), (2, 5)] expected 10.3688

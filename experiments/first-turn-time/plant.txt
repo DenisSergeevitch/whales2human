@@ -1,0 +1,10 @@
+H-L 1 prompt onset H+2 marked at L-6 last sample H+3
+H-L 2 prompt onset H+2 marked at L-5 last sample H+3
+H-L 3 prompt onset H+2 marked at L-4 last sample H+3
+H-L 4 prompt onset H+2 marked at L-3 last sample H+3
+schedule measure mean-after mean-before upper<2 covers-2 lower>1 / 10000
+prompt onset 28.5019 14.2586 342 9444 4612
+prompt detector 0.0000 38.1684 10000 0 0
+prompt turns beginning after the coda, counted before 285019 285019
+diffuse onset 28.5019 14.2586 342 9444 4612
+diffuse detector 19.3454 16.6890 3174 6822 602

@@ -1,0 +1,19 @@
+12 pairs and dates, 182 matches, 10 whales and dates, 226 hunts
+agreement at the same time +0.5697
+1 to 4 tides later                             36 pairs  699 matches  -0.0745 | at the same time +0.5697, share -0.131
+half a tide off                                46 pairs  810 matches  -0.0798
+1 tide later                                   27 pairs  281 matches  -0.1624
+2 tides later                                  15 pairs  198 matches  -0.1479
+3 tides later                                  15 pairs  132 matches  +0.1966
+4 tides later                                   9 pairs   86 matches  +0.1791
+odd tides                                      36 pairs  413 matches  -0.0741
+even tides                                     24 pairs  286 matches  -0.0759
+the same clock hour, 24 and 48 h later         24 pairs  316 matches  -0.1247
+1 to 4 tides later, without 2007-03-27         18 pairs  400 matches  -0.1509 | at the same time +0.5636, share -0.268
+1 to 4 tides later, without 2007-03-28         15 pairs  214 matches  +0.0104 | at the same time +0.5184, share +0.020
+1 to 4 tides later, without 2007-03-29         15 pairs  222 matches  -0.2266 | at the same time +0.6370, share -0.356
+1 to 4 tides later, without whale 4400837      14 pairs  293 matches  -0.0725 | at the same time +0.5653, share -0.128
+1 to 4 tides later, without whale 4405841      14 pairs  263 matches  -0.0269 | at the same time +0.5063, share -0.053
+1 to 4 tides later, without whale 4405843      30 pairs  597 matches  -0.0923 | at the same time +0.5657, share -0.163
+1 to 4 tides later, without whale 4405963      14 pairs  245 matches  -0.0810 | at the same time +0.6783, share -0.119
+a whale and itself, 1 to 4 tides later         15 pairs  292 matches  -0.1572

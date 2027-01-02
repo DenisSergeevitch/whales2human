@@ -1,0 +1,929 @@
+{
+  "last": {
+    "28+29+30+31+32": {
+      "both": {
+        "bound": [
+          -6,
+          22
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          -6,
+          22
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 45,
+      "n": 39,
+      "score_only": [
+        2,
+        22
+      ]
+    },
+    "30": {
+      "both": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 49,
+      "n": 43,
+      "score_only": [
+        6,
+        26
+      ]
+    },
+    "30+31": {
+      "both": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 48,
+      "n": 42,
+      "score_only": [
+        4,
+        24
+      ]
+    },
+    "31": {
+      "both": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 49,
+      "n": 43,
+      "score_only": [
+        4,
+        24
+      ]
+    },
+    "named_fit": true,
+    "none": {
+      "both": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 50,
+      "n": 44,
+      "score_only": [
+        6,
+        26
+      ]
+    },
+    "rate100": {
+      "bound": [
+        -6,
+        30
+      ],
+      "examples": [
+        {
+          "changes_inside": 0,
+          "track": true
+        },
+        {
+          "changes_inside": 0,
+          "track": true
+        }
+      ]
+    }
+  },
+  "twelve": {
+    "28+29+30+31+32": {
+      "both": {
+        "bound": [
+          -6,
+          22
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          -6,
+          22
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 540,
+      "n": 39,
+      "score_only": [
+        2,
+        22
+      ]
+    },
+    "30": {
+      "both": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 588,
+      "n": 43,
+      "score_only": [
+        6,
+        26
+      ]
+    },
+    "30+31": {
+      "both": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 576,
+      "n": 42,
+      "score_only": [
+        4,
+        24
+      ]
+    },
+    "31": {
+      "both": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 588,
+      "n": 43,
+      "score_only": [
+        4,
+        24
+      ]
+    },
+    "named_fit": true,
+    "none": {
+      "both": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 600,
+      "n": 44,
+      "score_only": [
+        6,
+        26
+      ]
+    },
+    "online": {
+      "100": {
+        "all": [
+          {
+            "agreed": 8,
+            "both": 32,
+            "empty": 0,
+            "forced": 12,
+            "n": 44,
+            "opposed": 0,
+            "ordinal": [
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40
+            ],
+            "score": {
+              "R": 2,
+              "R-S": 6,
+              "S": -4,
+              "change_R": 10,
+              "difference_in_differences": 18,
+              "pre_R": -8,
+              "pre_R-S": -12,
+              "pre_S": 4
+            },
+            "without_vote": 4
+          },
+          {
+            "agreed": 7,
+            "both": 35,
+            "empty": 0,
+            "forced": 9,
+            "n": 44,
+            "opposed": 0,
+            "ordinal": [
+              31,
+              32,
+              33,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40
+            ],
+            "score": {
+              "R": 3,
+              "R-S": 6,
+              "S": -3,
+              "change_R": 10,
+              "difference_in_differences": 16,
+              "pre_R": -7,
+              "pre_R-S": -10,
+              "pre_S": 3
+            },
+            "without_vote": 2
+          }
+        ],
+        "initial": [
+          {
+            "agreed": 8,
+            "both": 18,
+            "empty": 0,
+            "forced": 8,
+            "n": 26,
+            "opposed": 0,
+            "ordinal": [
+              30,
+              31,
+              32,
+              33,
+              35,
+              37,
+              38,
+              39
+            ],
+            "score": {
+              "R": 4,
+              "R-S": 4,
+              "S": 0,
+              "change_R": 10,
+              "difference_in_differences": 10,
+              "pre_R": -6,
+              "pre_R-S": -6,
+              "pre_S": 0
+            },
+            "without_vote": 0
+          },
+          {
+            "agreed": 7,
+            "both": 19,
+            "empty": 0,
+            "forced": 7,
+            "n": 26,
+            "opposed": 0,
+            "ordinal": [
+              31,
+              32,
+              33,
+              35,
+              37,
+              38,
+              39
+            ],
+            "score": {
+              "R": 3,
+              "R-S": 4,
+              "S": -1,
+              "change_R": 8,
+              "difference_in_differences": 10,
+              "pre_R": -5,
+              "pre_R-S": -6,
+              "pre_S": 1
+            },
+            "without_vote": 0
+          }
+        ]
+      },
+      "50": {
+        "all": [
+          {
+            "agreed": 12,
+            "both": 28,
+            "empty": 0,
+            "forced": 16,
+            "n": 44,
+            "opposed": 0,
+            "ordinal": [
+              15,
+              21,
+              25,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              42
+            ],
+            "score": {
+              "R": 4,
+              "R-S": 6,
+              "S": -2,
+              "change_R": 14,
+              "difference_in_differences": 20,
+              "pre_R": -10,
+              "pre_R-S": -14,
+              "pre_S": 4
+            },
+            "without_vote": 4
+          },
+          {
+            "agreed": 11,
+            "both": 31,
+            "empty": 0,
+            "forced": 13,
+            "n": 44,
+            "opposed": 0,
+            "ordinal": [
+              15,
+              21,
+              25,
+              31,
+              32,
+              33,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              42
+            ],
+            "score": {
+              "R": 5,
+              "R-S": 6,
+              "S": -1,
+              "change_R": 14,
+              "difference_in_differences": 18,
+              "pre_R": -9,
+              "pre_R-S": -12,
+              "pre_S": 3
+            },
+            "without_vote": 2
+          }
+        ],
+        "initial": [
+          {
+            "agreed": 12,
+            "both": 14,
+            "empty": 0,
+            "forced": 12,
+            "n": 26,
+            "opposed": 0,
+            "ordinal": [
+              15,
+              21,
+              25,
+              30,
+              31,
+              32,
+              33,
+              35,
+              37,
+              38,
+              39,
+              42
+            ],
+            "score": {
+              "R": 6,
+              "R-S": 4,
+              "S": 2,
+              "change_R": 14,
+              "difference_in_differences": 12,
+              "pre_R": -8,
+              "pre_R-S": -8,
+              "pre_S": 0
+            },
+            "without_vote": 0
+          },
+          {
+            "agreed": 11,
+            "both": 15,
+            "empty": 0,
+            "forced": 11,
+            "n": 26,
+            "opposed": 0,
+            "ordinal": [
+              15,
+              21,
+              25,
+              31,
+              32,
+              33,
+              35,
+              37,
+              38,
+              39,
+              42
+            ],
+            "score": {
+              "R": 5,
+              "R-S": 4,
+              "S": 1,
+              "change_R": 12,
+              "difference_in_differences": 12,
+              "pre_R": -7,
+              "pre_R-S": -8,
+              "pre_S": 1
+            },
+            "without_vote": 0
+          }
+        ]
+      }
+    },
+    "rate100": {
+      "bound": [
+        -6,
+        30
+      ],
+      "examples": [
+        {
+          "changes_inside": 0,
+          "track": true
+        },
+        {
+          "changes_inside": 0,
+          "track": true
+        }
+      ]
+    }
+  },
+  "whole": {
+    "28+29+30+31+32": {
+      "both": {
+        "bound": [
+          -6,
+          22
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": false
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          -6,
+          22
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": false
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 1821,
+      "n": 39,
+      "score_only": [
+        2,
+        22
+      ]
+    },
+    "30": {
+      "both": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 2038,
+      "n": 43,
+      "score_only": [
+        6,
+        26
+      ]
+    },
+    "30+31": {
+      "both": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 1977,
+      "n": 42,
+      "score_only": [
+        4,
+        24
+      ]
+    },
+    "31": {
+      "both": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          4,
+          24
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 1989,
+      "n": 43,
+      "score_only": [
+        4,
+        24
+      ]
+    },
+    "named_fit": true,
+    "none": {
+      "both": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 1,
+            "track": true
+          }
+        ]
+      },
+      "constant_name": {
+        "bound": [
+          6,
+          26
+        ],
+        "examples": [
+          {
+            "changes_inside": 0,
+            "track": true
+          },
+          {
+            "changes_inside": 0,
+            "track": true
+          }
+        ]
+      },
+      "marks": 2050,
+      "n": 44,
+      "score_only": [
+        6,
+        26
+      ]
+    },
+    "rate100": {
+      "bound": [
+        -6,
+        30
+      ],
+      "examples": [
+        {
+          "changes_inside": 0,
+          "track": false
+        },
+        {
+          "changes_inside": 0,
+          "track": true
+        }
+      ]
+    }
+  }
+}

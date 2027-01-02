@@ -1,0 +1,48 @@
+intervals up to 6 s; chance: within 70 min, days with trains
+   slow      364 trains 76 days: same direction 0.56, chance 0.35, stay +0.21 (+0.14 to +0.27)
+   slowvote  175 trains 46 days: same direction 0.50, chance 0.32, stay +0.19 (+0.10 to +0.27)
+   usual     2332 trains 162 days: same direction 0.37, chance 0.19, stay +0.18 (+0.14 to +0.21)
+   slow less usual +0.03 (-0.05 to +0.10): moves like the whales
+   slowvote less usual +0.01 (-0.09 to +0.10): moves like the whales
+intervals up to 6 s; chance: within 70 min, days all
+   slow      375 trains 77 days: same direction 0.55, chance 0.20, stay +0.35 (+0.29 to +0.41)
+   slowvote  182 trains 46 days: same direction 0.50, chance 0.17, stay +0.33 (+0.25 to +0.41)
+   usual     2354 trains 166 days: same direction 0.37, chance 0.08, stay +0.29 (+0.26 to +0.33)
+   slow less usual +0.06 (-0.02 to +0.12): open
+   slowvote less usual +0.04 (-0.05 to +0.13): open
+intervals up to 6 s; chance: same, days with trains
+   slow      362 trains 75 days: same direction 0.56, chance 0.31, stay +0.26 (+0.19 to +0.32)
+   slowvote  172 trains 45 days: same direction 0.51, chance 0.27, stay +0.24 (+0.14 to +0.33)
+   usual     2270 trains 160 days: same direction 0.37, chance 0.14, stay +0.24 (+0.20 to +0.27)
+   slow less usual +0.02 (-0.06 to +0.09): open
+   slowvote less usual +0.00 (-0.10 to +0.10): moves like the whales
+intervals up to 6 s; chance: same, days all
+   slow      375 trains 77 days: same direction 0.55, chance 0.11, stay +0.44 (+0.37 to +0.50)
+   slowvote  182 trains 46 days: same direction 0.50, chance 0.08, stay +0.42 (+0.33 to +0.50)
+   usual     2354 trains 166 days: same direction 0.37, chance 0.04, stay +0.33 (+0.30 to +0.36)
+   slow less usual +0.11 (+0.03 to +0.18): sits still
+   slowvote less usual +0.09 (-0.01 to +0.18): open
+intervals up to 3 s; chance: within 70 min, days with trains
+   slow      419 trains 88 days: same direction 0.53, chance 0.33, stay +0.19 (+0.13 to +0.25)
+   slowvote  231 trains 60 days: same direction 0.46, chance 0.29, stay +0.18 (+0.11 to +0.24)
+   usual     2581 trains 164 days: same direction 0.39, chance 0.20, stay +0.19 (+0.15 to +0.22)
+   slow less usual +0.00 (-0.07 to +0.07): moves like the whales
+   slowvote less usual -0.01 (-0.09 to +0.07): moves like the whales
+intervals up to 3 s; chance: within 70 min, days all
+   slow      431 trains 89 days: same direction 0.52, chance 0.20, stay +0.33 (+0.27 to +0.38)
+   slowvote  240 trains 60 days: same direction 0.46, chance 0.15, stay +0.31 (+0.24 to +0.37)
+   usual     2600 trains 168 days: same direction 0.38, chance 0.08, stay +0.30 (+0.27 to +0.33)
+   slow less usual +0.02 (-0.05 to +0.09): open
+   slowvote less usual +0.00 (-0.07 to +0.08): open
+intervals up to 3 s; chance: same, days with trains
+   slow      418 trains 88 days: same direction 0.53, chance 0.28, stay +0.25 (+0.19 to +0.30)
+   slowvote  229 trains 60 days: same direction 0.46, chance 0.23, stay +0.23 (+0.15 to +0.30)
+   usual     2519 trains 161 days: same direction 0.39, chance 0.14, stay +0.25 (+0.21 to +0.28)
+   slow less usual -0.00 (-0.07 to +0.07): moves like the whales
+   slowvote less usual -0.02 (-0.10 to +0.06): moves like the whales
+intervals up to 3 s; chance: same, days all
+   slow      431 trains 89 days: same direction 0.52, chance 0.11, stay +0.41 (+0.35 to +0.47)
+   slowvote  240 trains 60 days: same direction 0.46, chance 0.08, stay +0.38 (+0.31 to +0.45)
+   usual     2600 trains 168 days: same direction 0.38, chance 0.04, stay +0.34 (+0.31 to +0.37)
+   slow less usual +0.07 (-0.00 to +0.14): open
+   slowvote less usual +0.04 (-0.04 to +0.12): open

@@ -1,0 +1,5 @@
+high distance between noise and track (deg): share of tracks per 20 degrees [0.14 0.01 0.02 0.03 0.03 0.08 0.18 0.24 0.28] 148
+low distance between noise and track (deg): share of tracks per 20 degrees [0.28 0.18 0.09 0.07 0.07 0.07 0.06 0.11 0.08] 101
+mid distance between noise and track (deg): share of tracks per 20 degrees [0.14 0.04 0.03 0.04 0.04 0.09 0.15 0.23 0.24] 138
+noise within 15 degrees of the track 30 tracks; slope of noise on track 0.8 [0.55 0.95] 25 recordings; 17 days; in their table 0.73
+noise 30 degrees or more away 183 tracks; slope of noise on track 0.25 [0.15 0.5 ] 106 recordings; 31 days; in their table 0.73

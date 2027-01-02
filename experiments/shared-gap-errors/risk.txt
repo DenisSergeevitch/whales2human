@@ -1,0 +1,20 @@
+K r delta 2 2 1/200 B 3
+all yes difference 3/16000000 max TV 3/4000000
+K r delta 3 2 1/200 B 6
+matched histories by length 1 2 8 40 240 1664
+all yes difference 2187/16000000000 max TV 2187/500000000
+states 268 fixed optimal? True True True
+max chi squared 7.20859673e-10 7.209984441e-10
+windows TV lower bound 205762
+windows chi squared lower bound 1387232547
+K r delta 3 2 1/400 B 6
+matched histories by length 1 2 8 40 240 1664
+all yes difference 2187/128000000000 max TV 2187/4000000000
+states 268 fixed optimal? True True True
+max chi squared 1.222498672e-11 1.222532445e-11
+windows TV lower bound 1646091
+windows chi squared lower bound 81799679828
+K r delta 3 3 1/400 B 10
+all yes difference 4259571/13107200000000000000 max TV 4259571/25600000000000000
+K r delta 4 2 1/100000 B 9
+all yes difference 17515230173/31104000000000000000000000 max TV 17515230173/121500000000000000000000

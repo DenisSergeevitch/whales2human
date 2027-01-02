@@ -1,0 +1,85 @@
+max |projected - released distance| 0.06497 km
+projection fits checked by linear programming
+300 trees, both anchor tests equal exhaustive cuts
+conflict / survives one ignored label in 1000 paths 0 0, walks 988 928 alternating 0 0
+common-forward
+fit -10907.474 starts within .05 9 links 268.1509
+imputed links in expectation 268.15091
+common-forward mean, p05, p95, MCSE, % mean links
+links                 268.413  246.0  291.0  0.3023 100.000
+anchor                 28.126   21.0   36.0  0.1033  10.479
+two labels             49.424   40.0   59.6  0.1330  18.413
+motion                 23.724   17.0   30.0  0.0898   8.839
+motion ignore one       6.833    3.0   11.0  0.0487   2.546
+emission               23.725   17.0   30.0  0.0898   8.839
+emission ignore one     6.833    3.0   11.0  0.0487   2.546
+relaxed                19.939   14.0   27.0  0.0845   7.429
+relaxed ignore one      5.024    2.0    8.0  0.0424   1.872
+inside                 44.305   36.0   53.0  0.1110  16.506
+inside ignore one      10.685    7.0   15.0  0.0587   3.981
+upper mean + 2 SE 1.4696 lower mean - 2 SE -3.2795
+checked by exhaustive subsets 178 of 178
+refined common-forward mean, p05, p95, MCSE, % mean links 27.9336 21.0 36.0 0.103 10.407
+refined mean contrast - 2 SE 0.908
+finite reach witnesses 20 of 20 initial anchor sets
+finite reach cuts 28.126 10.4786 %
+checked by exhaustive subsets 178 of 178
+refined relaxed mean, p05, p95, MCSE, % mean links 22.7231 16.0 30.0 0.0957 8.4658
+refined mean contrast - 2 SE -4.2919
+common-reverse
+fit -10914.4524 starts within .05 9 links 193.9531
+imputed links in expectation 193.95306
+common-reverse mean, p05, p95, MCSE, % mean links
+links                 194.085  174.0  214.0  0.2672 100.000
+anchor                 16.155   10.0   22.0  0.0808   8.324
+two labels             28.538   21.0   37.0  0.1063  14.704
+motion                 14.161    9.0   20.0  0.0705   7.296
+motion ignore one       4.014    1.0    7.0  0.0389   2.068
+emission               14.161    9.0   20.0  0.0705   7.296
+emission ignore one     4.014    1.0    7.0  0.0389   2.068
+relaxed                11.561    7.0   16.0  0.0660   5.957
+relaxed ignore one      2.882    1.0    6.0  0.0344   1.485
+inside                 30.019   23.0   37.0  0.0969  15.467
+inside ignore one       6.151    3.0   10.0  0.0455   3.169
+upper mean + 2 SE -3.1058 lower mean - 2 SE -5.3764
+checked by exhaustive subsets 140 of 140
+refined common-reverse mean, p05, p95, MCSE, % mean links 15.9585 10.0 22.0 0.0804 8.2224
+refined mean contrast - 2 SE -3.5967
+group-forward
+fit -10899.9821 starts within .05 9 links 256.8517
+imputed links in expectation 256.85161
+group-forward mean, p05, p95, MCSE, % mean links
+links                 257.459  237.0  278.0  0.2725 100.000
+anchor                 27.068   20.0   35.0  0.1000  10.514
+two labels             48.243   39.0   58.0  0.1259  18.738
+motion                 22.590   16.0   29.0  0.0850   8.774
+motion ignore one       6.621    3.0   10.0  0.0465   2.572
+emission               22.590   16.0   29.0  0.0850   8.774
+emission ignore one     6.621    3.0   10.0  0.0465   2.572
+relaxed                19.214   13.0   25.0  0.0794   7.463
+relaxed ignore one      4.973    2.0    8.0  0.0413   1.931
+inside                 42.322   35.0   51.0  0.1069  16.438
+inside ignore one      10.207    6.0   15.0  0.0556   3.965
+upper mean + 2 SE 1.5039 lower mean - 2 SE -3.3107
+checked by exhaustive subsets 173 of 173
+refined group-forward mean, p05, p95, MCSE, % mean links 26.9434 20.0 34.0 0.0998 10.4651
+refined mean contrast - 2 SE 1.0164
+group-reverse
+fit -10904.3084 starts within .05 9 links 258.6092
+imputed links in expectation 258.60917
+group-reverse mean, p05, p95, MCSE, % mean links
+links                 258.634  236.0  280.0  0.2996 100.000
+anchor                 27.421   20.0   35.0  0.1040  10.602
+two labels             38.256   29.0   47.0  0.1219  14.792
+motion                 23.414   17.0   30.0  0.0891   9.053
+motion ignore one       6.689    3.0   10.0  0.0477   2.586
+emission               23.414   17.0   30.0  0.0891   9.053
+emission ignore one     6.690    3.0   10.0  0.0477   2.587
+relaxed                19.760   14.0   26.0  0.0823   7.640
+relaxed ignore one      5.113    2.0    8.0  0.0423   1.977
+inside                 35.485   28.0   44.0  0.1061  13.720
+inside ignore one       8.486    5.0   12.0  0.0528   3.281
+upper mean + 2 SE 1.7445 lower mean - 2 SE -2.6106
+checked by exhaustive subsets 190 of 190
+refined group-reverse mean, p05, p95, MCSE, % mean links 27.2358 20.0 35.0 0.1036 10.5306
+refined mean contrast - 2 SE 1.1863

@@ -1,0 +1,83 @@
+Enumerated slot comparisons 4084
+Enumerated concentration lower bounds 4616
+S19A 3933 rows 23 views 14 dates
+First views {'rows': 2896, 'tied': 8, 'nonbinary': 0, 'dropped': 8} largest date rank 4
+Screening flags {'invalid': 48, 'shared': 298, 'copy': 4, 'both': 51, 'part': 4, 'late': 119}
+Original days runs rows budget 14 150 2888 195
+Screened runs rows 281 2393
+Other-date lower decile range in ms 332.847300 364.250800
+free Unlimited failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 119 at budget -0.856965
+screened-free Unlimited failure 158 before at 0.065759 -1.000907 joins mandatory ends 9 11 132 at budget -39.333805
+edges InfiniteInside failure 203 before at 0.318382 -0.649685 joins mandatory ends 22 23 0 at budget 7.120250
+30ms Inside failure 203 before at 0.318382 -0.649685 joins mandatory ends 22 23 0 at budget 7.120250
+Rank / blocks / listed / S / baseline S-U / additions in witness / new S-U / threshold omitting date
+1 9 105 35 -1.807692 5 -9.420362 208
+2 1 1 0 0.000000 0 0.000000 203
+3 8 95 18 2.380952 18 -17.128414 203
+4 71 1266 561 117.851441 106 -26.444386 126
+5 14 182 91 18.939286 6 12.059113 184
+6 30 427 226 58.426999 25 24.827102 153
+7 29 329 130 15.624352 18 -6.363769 191
+8 13 119 68 21.543717 0 21.543717 181
+9 3 44 23 4.745342 3 1.494505 198
+10 6 47 28 10.335840 1 8.669173 193
+11 21 134 46 3.332334 10 -7.574881 201
+12 2 45 14 4.666667 11 -8.419048 201
+13 9 52 18 1.809524 0 1.809524 201
+14 5 42 20 4.298039 0 4.298039 198
+30ms Ends failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 119 at budget -0.856965
+30ms Inside+ failure 203 before at 0.318382 -0.649685 joins mandatory ends 22 23 0 at budget 7.120250
+30ms Ends+ failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 119 at budget -0.856965
+screened-30ms Inside failure 174 before at 0.142677 -0.805710 joins mandatory ends 18 22 0 at budget -20.471922
+30ms InnerEnds failure 202 before at 0.299738 -0.673415 joins mandatory ends 22 22 28 at budget 6.149153
+30ms OuterEnds failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 113 at budget -0.856965
+30ms outer limit 13 at budget 0.143035 longest opposite prefix or suffix 10
+30ms outer limit 14 at budget -0.047129 longest opposite prefix or suffix 14
+decile Inside failure 203 before at 0.520993 -0.441640 joins mandatory ends 22 23 0 at budget 7.289833
+decile Ends failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 119 at budget -0.856965
+decile Inside+ failure 203 before at 0.318382 -0.649685 joins mandatory ends 22 23 0 at budget 7.120250
+decile Ends+ failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 119 at budget -0.856965
+screened-decile Inside failure 174 before at 0.360919 -0.580258 joins mandatory ends 18 22 0 at budget -20.208209
+decile InnerEnds failure 202 before at 0.478368 -0.489700 joins mandatory ends 22 22 28 at budget 6.319369
+decile OuterEnds failure 195 before at 0.150340 -0.856965 joins mandatory ends 20 21 113 at budget -0.856965
+decile outer limit 13 at budget 0.143035 longest opposite prefix or suffix 10
+decile outer limit 14 at budget -0.047129 longest opposite prefix or suffix 14
+Lower at budget minus one without concentration limits 0.150340158
+Cap on opposite run 13 lower bounds 0.143034687 0.143034551
+Cap on opposite run 14 lower bounds -0.047129364 -0.047129500
+Grid Inside fails at 30 ms 7.120250
+Grid Ends ms 664 -0.219404 665 0.006008
+Grid Inside+ fails at 30 ms 7.120250
+Grid Ends+ ms 712 -0.047129 713 0.143035
+Original days runs rows budget 13 127 1622 115
+Screened runs rows 178 1290
+Other-date lower decile range in ms 325.133400 356.175000
+free Unlimited failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+screened-free Unlimited failure 76 before at 0.389968 -0.681460 joins mandatory ends 3 3 69 at budget -40.299662
+edges InfiniteInside failure 126 before at 0.118636 -0.764859 joins mandatory ends 11 11 0 at budget 9.005297
+30ms Inside failure 126 before at 0.118636 -0.764859 joins mandatory ends 11 11 0 at budget 9.005297
+30ms Ends failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+30ms Inside+ failure 126 before at 0.118636 -0.764859 joins mandatory ends 11 11 0 at budget 9.005297
+30ms Ends+ failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+screened-30ms Inside failure 86 before at 0.032558 -0.900776 joins mandatory ends 5 5 0 at budget -27.347726
+30ms InnerEnds failure 125 before at 0.125931 -0.763231 joins mandatory ends 9 9 10 at budget 8.161142
+30ms OuterEnds failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+30ms outer limit 19 at budget 0.047973 longest opposite prefix or suffix 19
+30ms outer limit 20 at budget -0.009929 longest opposite prefix or suffix 20
+decile Inside failure 126 before at 0.607017 -0.257847 joins mandatory ends 12 12 0 at budget 9.441491
+decile Ends failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+decile Inside+ failure 126 before at 0.170472 -0.718690 joins mandatory ends 11 11 0 at budget 9.046892
+decile Ends+ failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+screened-decile Inside failure 86 before at 0.219277 -0.714749 joins mandatory ends 5 5 0 at budget -27.017032
+decile InnerEnds failure 125 before at 0.708467 -0.156398 joins mandatory ends 11 11 7 at budget 8.653709
+decile OuterEnds failure 115 before at 0.960041 -0.039960 joins mandatory ends 6 6 106 at budget -0.039959
+decile outer limit 19 at budget 0.047973 longest opposite prefix or suffix 19
+decile outer limit 20 at budget -0.009929 longest opposite prefix or suffix 20
+Lower at budget minus one without concentration limits 0.960040446
+Cap on opposite run 19 lower bounds 0.047973449 0.047973356
+Cap on opposite run 20 lower bounds -0.009929524 -0.009929617
+Grid Inside fails at 30 ms 9.005297
+Grid Ends ms 498 -0.009929 499 0.047974
+Grid Inside+ fails at 30 ms 9.005297
+Grid Ends+ ms 498 -0.009929 499 0.047974
+All witness, interval, partition and lower-bound checks passed.

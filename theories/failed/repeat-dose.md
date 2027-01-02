@@ -31,6 +31,8 @@ Source: Assayag et al., [S19A](../../SOURCES.md#s19a-retagged-deployment). The r
 
 ## What this cannot exclude
 
+[Order audit, #3155](../../experiments/repeat-order/README.md) · In 54 of 690 development and 8 of 203 later comparisons, B's previous coda ended before both calls from A. Neither subset reached 60 repeats and 60 switches. The interval below concerns the original mixed orders.
+
 - **An effect of up to about 3 percentage points** on these dates.
 - **Longer runs.** We compared two in a row with a fresh change, not five or ten in a row.
 - **Slow adoption** that shows only after the listener's next coda.

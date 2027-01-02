@@ -1,0 +1,74 @@
+BLE2018-384 kept 318
+BLE2018-384 recordings 319
+BLE2019-705 kept 346
+BLE2019-705 recordings 363
+all marks 531698
+cue incomplete links 61
+cue linked 46
+full minutes 2136
+issues 2850
+minutes 2019-10-28 30
+minutes 2019-10-29 63
+minutes 2019-10-30 57
+minutes 2019-10-31 54
+minutes 2019-11-01 42
+minutes 2019-11-02 114
+minutes 2019-11-03 9
+minutes 2019-11-04 57
+minutes 2019-11-05 57
+minutes 2019-11-06 39
+minutes 2019-11-08 3
+minutes 2019-11-09 3
+minutes 2019-11-10 18
+minutes 2019-11-11 15
+minutes 2019-11-12 9
+no cue incomplete links 123
+no cue linked 89
+no steady pair 2531
+screened marks 143818
+order: gap third second both
+all cue 0 89 prior ongoing blank blank-no-return blank-veto 1 76 0 0 0 natural 0 0 0 0
+all cue 1 46 prior ongoing blank blank-no-return blank-veto 0 37 0 0 0 natural 0 0 0 0
+matched cue 0 1 prior ongoing blank blank-no-return blank-veto 0 1 0 0 0 natural 0 0 0 0
+matched cue 1 1 prior ongoing blank blank-no-return blank-veto 0 0 0 0 0 natural 0 0 0 0
+day linked matched-pairs paired-excess(gap second prior) plants pause selective
+2019-10-28 4 0 0 0 0 4 3 0 3 0 3 0 0 0
+2019-10-30 31 1 0 0 0 30 25 16 20 13 25 16 0 0
+2019-10-31 13 0 0 0 0 13 11 4 11 4 11 4 0 0
+2019-11-01 11 0 0 0 0 10 8 6 7 5 8 6 0 0
+2019-11-02 40 0 0 0 0 40 35 17 32 16 35 17 0 0
+2019-11-04 3 0 0 0 0 3 3 3 1 1 3 3 0 0
+2019-11-05 22 0 0 0 0 22 20 5 17 3 20 5 0 0
+2019-11-06 6 0 0 0 0 6 5 0 5 0 5 0 0 0
+2019-11-11 5 0 0 0 0 5 4 0 4 0 4 0 0 0
+positive controls 133 both back 114 W flanks 106 W veto 133
+planted minutes / file pairs 79 46
+post hoc cue 0 plants 88 pause 69 10 64 9 selective 69 10 0 0
+post hoc cue 1 plants 45 pause 45 41 36 33 selective 45 41 0 0
+pause 114 51 100 42 first per day 7 4 5 2
+blackout 114 0 0 0 first per day 7 0 0 0
+selective 114 51 0 0 first per day 7 4 0 0
+correlated 114 0 100 0 first per day 7 0 5 0
+late 114 51 34 14 first per day 7 4 3 2
+separation gain / recovery / false credit
+block days 1 9 groups
+mean range 0.7224682724682725 0.3333333333333333 0.8461538461538461
+omit range 0.7070075757575758 0.7711101398601399
+mean range 0.7224682724682725 0.3333333333333333 0.8461538461538461
+omit range 0.7070075757575758 0.7711101398601399
+mean range 0.0 0.0 0.0
+omit range 0.0 0.0
+block days 3 5 groups
+mean range 0.7646909430438842 0.6764705882352942 0.8333333333333334
+omit range 0.747530345471522 0.7867460317460317
+mean range 0.7646909430438842 0.6764705882352942 0.8333333333333334
+omit range 0.747530345471522 0.7867460317460317
+mean range 0.0 0.0 0.0
+omit range 0.0 0.0
+sign 9 9 0.001953125
+daily chance 1 0 0.0
+daily chance 1 0.2 0.7557951755636364
+daily chance 1 1 0.999996114996115
+daily chance 2 0 0.0
+daily chance 2 0.2 0.0
+daily chance 2 1 0.0

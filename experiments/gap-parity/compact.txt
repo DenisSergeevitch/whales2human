@@ -1,0 +1,14 @@
+laws 85 covariance signs [(-1, 27), (0, 32), (1, 26)]
+eigenvalue signs [(-1, 29), (0, 28), (1, 28)]
+only third score 26
+checks 4590 nonzero 1371
+n 3 j 0 marks 8 11 distinct gap sets 192 score bound for three choices 3072
+n 3 j 1 marks 8 12 distinct gap sets 320 score bound for three choices 10752
+n 3 j 2 marks 8 13 distinct gap sets 495 score bound for three choices 37632
+n 3 j 3 marks 8 14 distinct gap sets 579 score bound for three choices 131712
+n 5 j 0 marks 12 15 distinct gap sets 3072 score bound for three choices 49152
+n 5 j 1 marks 12 16 distinct gap sets 5120 score bound for three choices 172032
+n 5 j 2 marks 12 17 distinct gap sets 7968 score bound for three choices 602112
+n 5 j 3 marks 12 18 distinct gap sets 12348 score bound for three choices 2107392
+n 5 j 4 marks 12 19 distinct gap sets 18960 score bound for three choices 7375872
+n 5 j 5 marks 12 20 distinct gap sets 22376 score bound for three choices 25815552

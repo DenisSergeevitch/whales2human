@@ -1,0 +1,22 @@
+dep02_s3/audio/80670GOMEX02_197K_S03_RH409_20190117_041506Z.flac
+847 clicks within 45 s of the call, own echo 154.2 ms after a click. Score of the best line, by its speed in ms a second (6 is needed):
+   -0.6: 0.3  -0.5: -0.5  -0.4: -0.7  -0.3: -1.7  -0.2: -1.5  -0.1: -0.9  -0.0: -0.0  +0.1: 2.7  +0.2: 7.7  +0.3: 13.6  +0.4: 12.4  +0.5: 9.6  +0.6: 5.9
+Where the echo stands, in steps of 5 s (loudest delay from 132 to 176 ms, and how far it stands out):
+    -45 s   47 clicks   140.1 ms  2.7
+    -40 s   42 clicks   142.0 ms  2.7
+    -35 s   43 clicks   143.0 ms  3.0
+    -30 s   45 clicks   143.0 ms  2.1
+    -25 s   42 clicks   144.9 ms  2.6
+    -20 s   49 clicks   132.3 ms  2.7
+    -15 s   57 clicks   137.2 ms  2.0
+    -10 s   62 clicks   132.3 ms  1.9
+     -5 s   54 clicks   155.6 ms  2.2
+     +0 s   44 clicks   162.5 ms  2.1
+     +5 s   41 clicks   161.5 ms  2.8
+    +10 s   38 clicks   162.5 ms  2.5
+    +15 s   42 clicks   162.5 ms  2.3
+    +20 s   51 clicks   170.2 ms  2.3
+    +25 s   60 clicks   168.3 ms  2.0
+    +30 s   53 clicks   164.4 ms  2.5
+    +35 s   49 clicks   163.4 ms  2.9
+    +40 s   28 clicks   169.3 ms  2.4

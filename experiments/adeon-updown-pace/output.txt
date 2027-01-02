@@ -1,0 +1,31 @@
+SCORE
+tracks 1622 (down 625, up 169, level 828) on 128 station-days
+ln pace, up less down, same day and depth: +0.0022 (-0.0315 to +0.0438), that is +0.2% (-3.1% to +4.5%); K* 0.1
+decoys: 2000 rotations, mean +0.0012, sd 0.0149, -0.0503 to +0.0483; 1763 as far from 0; p 0.8816
+each day left out: -0.0120 to +0.0079, below 0 in 4 of 128; without ble20180910 and ble20180911: +0.0032 (-0.0363 to +0.0506)
+days with both kinds, raw means: up faster on 28, slower on 21 of 49
+  2017-2018: +0.0388 (-0.0082 to +0.1193), 450 tracks
+  2018-2019: -0.0455 (-0.0763 to -0.0172), 682 tracks
+  2019-2020: +0.0666 (-0.0393 to +0.1643), 490 tracks
+  each recorder left out: AMAR384 +0.0417, AMAR501 -0.0059, AMAR508 +0.0002, AMAR705 -0.0131
+  above 600 m: -0.0052 (-0.0509 to +0.0508), 100 tracks going up
+  600 m and deeper: +0.0143 (-0.0176 to +0.0499), 69 tracks going up
+  raw difference of means, moving tracks: -0.0272
+  depth only, no day: +0.0189
+  day only, no depth: -0.0486
+  without level tracks: +0.0363
+  with vertical speed: +0.0140
+  with ln range: +0.0027
+  with ln whales in the recording: +0.0025
+  tracks with a clear pulse spacing: +0.0288
+  the same with ln pulse spacing: +0.0266
+  within one recording: +0.0013
+  within day and 50 m band: +0.0105
+  three minutes of depth or more: -0.0032
+  recordings where every echo fits: -0.0193
+  150 m and deeper: +0.0104
+  moving from 0.2 m/s: -0.0007
+  moving from 0.5 m/s: -0.0171
+  whole weeks drawn (76): -0.0303 to +0.0511
+forecast of left-out days: squared error 26.3467 without direction, 26.4326 with; gain -0.33% (-0.49% to -0.14%); better on 43 days, worse on 58
+verdict: REFUTED (slower on the way up; robust False); above 600 m: REFUTED

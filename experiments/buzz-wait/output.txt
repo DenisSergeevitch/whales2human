@@ -1,0 +1,65 @@
+182a 1208 272 {'RC': 506, 'BUZZ': 142}
+182b 752 281 {'RC': 349, 'BUZZ': 88}
+186a 1004 811 {'RC': 841, 'BUZZ': 192}
+186b 828 269 {'RC': 621, 'BUZZ': 279}
+199a 1055 0 {'RC': 498, 'BUZZ': 150}
+199b 799 0 {'RC': 414, 'BUZZ': 201}
+199c 772 0 {'RC': 385, 'BUZZ': 245}
+244a 1890 93 {'RC': 1398, 'BUZZ': 637}
+245a 748 196 {'RC': 538, 'BUZZ': 194}
+255b 1036 0 {'RC': 740, 'BUZZ': 358}
+255c 491 421 {'RC': 473, 'BUZZ': 296}
+259a 346 346 {'RC': 405, 'BUZZ': 169}
+259b 1298 734 {'RC': 1017, 'BUZZ': 422}
+mode group grid risk exposed matched lost_exp lost_ctl scored
+recent 199 5252 0 0 0 0 0 0 -
+recent 182 3920 208 26 14 0 0 14 hits 1/1 wait 29.850/28.321 gain -1.529
+recent 186 3664 212 55 18 0 0 18 hits 1/0 wait 29.856/30.000 gain +0.144
+recent 244 5276 0 0 0 0 0 0 -
+recent 255 3054 0 0 0 0 0 0 -
+recent 259 3288 305 99 50 0 0 50 hits 25/16 wait 22.323/23.368 gain +1.044
+recent {'grid': 24454, 'risk': 725, 'cue': 180, 'matched': 82, 'lost_exp': 0, 'lost_ctl': 0} scored 82 mean -0.1132
+one missed per group -1.5831 1.3566
+without 182 0.5944
+without 186 -0.2421
+without 259 -0.6921
+stale 199 5252 0 0 0 0 0 0 -
+stale 182 3920 208 28 14 0 0 14 hits 2/1 wait 27.107/28.664 gain +1.557
+stale 186 3664 212 59 13 0 0 13 hits 1/1 wait 29.800/29.908 gain +0.108
+stale 244 5276 0 0 0 0 0 0 -
+stale 255 3054 0 0 0 0 0 0 -
+stale 259 3288 305 96 42 0 0 42 hits 20/15 wait 21.780/24.040 gain +2.260
+stale {'grid': 24454, 'risk': 725, 'cue': 183, 'matched': 69, 'lost_exp': 0, 'lost_ctl': 0} scored 69 mean +1.3082
+early 199 5252 0 0 0 0 0 0 -
+early 182 3920 215 27 13 0 0 13 hits 1/1 wait 29.838/28.192 gain -1.646
+early 186 3664 216 55 22 0 0 22 hits 1/1 wait 29.945/29.518 gain -0.427
+early 244 5276 0 0 0 0 0 0 -
+early 255 3054 0 0 0 0 0 0 -
+early 259 3288 320 98 46 0 0 46 hits 23/18 wait 23.132/22.719 gain -0.413
+early {'grid': 24454, 'risk': 751, 'cue': 180, 'matched': 81, 'lost_exp': 0, 'lost_ctl': 0} scored 81 mean -0.8289
+late 199 5252 0 0 0 0 0 0 -
+late 182 3920 216 26 13 0 0 13 hits 0/1 wait 30.000/29.831 gain -0.169
+late 186 3664 215 53 21 0 0 21 hits 3/1 wait 29.124/29.495 gain +0.371
+late 244 5276 0 0 0 0 0 0 -
+late 255 3054 0 0 0 0 0 0 -
+late 259 3288 327 109 60 0 0 60 hits 26/21 wait 22.419/23.340 gain +0.921
+late {'grid': 24454, 'risk': 758, 'cue': 188, 'matched': 94, 'lost_exp': 0, 'lost_ctl': 0} scored 94 mean +0.3744
+possible 199 5252 0 0 0 0 0 0 -
+possible 182 3920 208 26 14 0 0 14 hits 1/1 wait 29.850/28.321 gain -1.529
+possible 186 3664 212 55 18 0 0 18 hits 1/0 wait 29.856/30.000 gain +0.144
+possible 244 5276 0 0 0 0 0 0 -
+possible 255 3054 0 0 0 0 0 0 -
+possible 259 3288 305 99 50 0 0 50 hits 25/16 wait 22.323/23.368 gain +1.044
+possible {'grid': 24454, 'risk': 725, 'cue': 180, 'matched': 82, 'lost_exp': 0, 'lost_ctl': 0} scored 82 mean -0.1132
+thin 199 5252 0 0 0 0 0 0 -
+thin 182 3920 208 20 11 0 0 11 hits 0/0 wait 30.000/30.000 gain +0.000
+thin 186 3664 222 49 17 0 0 17 hits 2/1 wait 28.988/29.376 gain +0.388
+thin 244 5276 0 0 0 0 0 0 -
+thin 255 3054 0 0 0 0 0 0 -
+thin 259 3288 313 83 42 0 0 42 hits 15/14 wait 24.569/22.864 gain -1.705
+thin {'grid': 24454, 'risk': 743, 'cue': 152, 'matched': 70, 'lost_exp': 0, 'lost_ctl': 0} scored 70 mean -0.4390
+common ['182', '186', '259']
+recent stale -0.1132 1.3082
+common without 182 0.5944
+common without 186 -0.2421
+common without 259 -0.6921

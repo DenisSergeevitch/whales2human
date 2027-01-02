@@ -1,0 +1,9 @@
+large trains: both say one sperm whale of 21 of 30, the first of 21, the second of 29
+recordings without a whale: both say one sperm whale of 3 of 30, the first of 3, the second of 7
+reader a: a distance for 27 of 30 large trains, 1.25 ms beside the program's in the mean. One and the same number for all would be 0.47 beside it, the reader's own numbers mixed up 1.56, and as near as here in 0.01% of the mixtures
+reader b: a distance for 26 of 30 large trains, 1.07 ms beside the program's in the mean. One and the same number for all would be 0.47 beside it, the reader's own numbers mixed up 1.40, and as near as here in 0.01% of the mixtures
+half of the readers' distances lie within {'a': 0.48, 'b': 0.31} ms of the program's. Within 1 ms: {'a': 20, 'b': 19} both: 17
+both read the same other distance: [('2022-08-03', '22:40', 8.18, 2.7, 2.7), ('2022-08-07', '13:20', 8.31, 4.1, 4.3), ('2023-07-06', '23:00', 8.48, 6.8, 6.8), ('2023-07-13', '17:30', 8.92, 2.7, 2.7)]
+large trains: 30, days in each summer {'2016': 1, '2017': 9, '2022': 7, '2023': 7}
+both call it one sperm whale: 21, days in each summer {'2017': 5, '2022': 6, '2023': 6}
+and both read the program's distance within 1 ms: 15, days in each summer {'2017': 4, '2022': 4, '2023': 4}

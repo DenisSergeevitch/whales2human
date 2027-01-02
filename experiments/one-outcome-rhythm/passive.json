@@ -1,0 +1,62 @@
+[
+  {
+    "world": "train",
+    "n": 8192,
+    "events": 5026,
+    "sha256": "bd06a8cb7fa0efae6d08209b94cea2bc0f913ec853d5d8756d50b40b6c11ddf3"
+  },
+  {
+    "world": "form",
+    "n": 8192,
+    "events": 3775,
+    "sha256": "885521ce2ecbabb400ce1d2ad0df8c409c53dc40bfbb75f72bfef781ef50ed89"
+  },
+  {
+    "world": "sound",
+    "n": 8192,
+    "events": 5096,
+    "sha256": "f8ab790571d850d0110f52e84f5dc249c2f02b64c8ed7d77e37b29f3afdf9585"
+  },
+  {
+    "world": "food",
+    "n": 8192,
+    "events": 3775,
+    "sha256": "885521ce2ecbabb400ce1d2ad0df8c409c53dc40bfbb75f72bfef781ef50ed89"
+  },
+  {
+    "world": "danger",
+    "n": 8192,
+    "events": 3707,
+    "sha256": "05a06fb983b38d35e20d39f8896ae880a3f36d9f5761aa7779e24fce0212443f"
+  },
+  {
+    "world": "phase",
+    "n": 8192,
+    "events": 3761,
+    "sha256": "cce6ae35459bc3f9e8ea83bb8bb15a1c2612c5bdcbb876cacbe235c7a1f52251"
+  },
+  {
+    "world": "movement",
+    "n": 8192,
+    "events": 3748,
+    "sha256": "41f9685c18e9c583130c34bf5b4d03114e1b69e35a9e0bb530d543945248e772"
+  },
+  {
+    "world": "third",
+    "n": 8192,
+    "events": 3827,
+    "sha256": "1144421b47c3b13da8532e084ecc416878affd32fd2af94891f3a8f3a3a420b0"
+  },
+  {
+    "world": "chance",
+    "n": 8192,
+    "events": 3782,
+    "sha256": "d26cc1a4b1d24fa40f138c2fccfb20f736d34e5635804f81e88fd61fec19b3cc"
+  },
+  {
+    "world": "mix",
+    "n": 8192,
+    "events": 3767,
+    "sha256": "227f135ff2cc26dc1f5dfae5477b808d3546e13beb9dbf2026e4754be026fc98"
+  }
+]

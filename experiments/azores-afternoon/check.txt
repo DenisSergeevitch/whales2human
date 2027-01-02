@@ -1,0 +1,106 @@
+1. COUNTS
+MONICET left 7821 {'no number': 28, 'twice': 99, 'night clock': 1} four or more 0.146
+second table left 2616 {'no time or place': 38, 'no number': 131, 'twice': 13, 'in first table': 239}
+
+2. MAIN ROWS
+MONICET, four or more, odds                                        1.09 (0.85 to 1.39) |  756 pairs 211 blocks drawn | 240/1694 and 270/1683
+   the same as a ratio of shares                                   1.06 (0.90 to 1.23) |  756 pairs 211 blocks drawn | 240/1694 and 270/1683
+second table, odds                                                 1.29 (0.85 to 2.01) |  345 pairs 186 blocks drawn | 77/754 and 85/679
+control, MONICET                                                   0.72 (0.55 to 0.95) |  817 pairs 247 blocks drawn | 196/1150 and 151/1085
+control, second table                                              0.85 (0.59 to 1.21) |  549 pairs 262 blocks drawn | 107/896 and 85/771
+days with one half only                                            0.93 (0.68 to 1.27) |  195 pairs  82 blocks drawn | 235/1865 and 145/960
+afternoon against the next morning                                 0.96 (0.72 to 1.29) |  597 pairs 184 blocks drawn | 202/1316 and 205/1347
+12 to 15 h against 9 to 12 h                                       0.98 (0.67 to 1.44) |  444 pairs 187 blocks drawn | 147/914 and 123/714
+15 to 18 h against 9 to 12 h                                       1.20 (0.91 to 1.60) |  534 pairs 177 blocks drawn | 177/1279 and 192/1214
+four or more adults, odds                                          1.61 (1.04 to 2.61) |  320 pairs 129 blocks drawn | 45/772 and 70/760
+
+3. HOW FIRM IS THE UPPER END 1.39 (a NO needs it below 1.5)
+   without firm no. 1                                              1.11 (0.84 to 1.45) |  591 pairs 192 blocks drawn | 198/1394 and 221/1430
+   without firm no. 2                                              0.90 (0.66 to 1.21) |  599 pairs 187 blocks drawn | 196/1113 and 200/1071
+   without firm no. 3                                              1.04 (0.81 to 1.36) |  611 pairs 207 blocks drawn | 205/1384 and 224/1358
+   without firm no. 4                                              1.17 (0.89 to 1.54) |  657 pairs 200 blocks drawn | 204/1522 and 240/1501
+   without firm no. 5                                              1.17 (0.90 to 1.51) |  663 pairs 192 blocks drawn | 204/1551 and 243/1553
+   without firm no. 6                                              1.09 (0.85 to 1.42) |  723 pairs 210 blocks drawn | 217/1649 and 241/1631
+   without firm no. 7                                              1.13 (0.88 to 1.45) |  724 pairs 202 blocks drawn | 228/1605 and 264/1601
+   without Sao Miguel                                              1.30 (0.93 to 1.83) |  288 pairs 118 blocks drawn | 92/807 and 113/841
+   without Pico and Faial                                          0.95 (0.66 to 1.36) |  473 pairs 173 blocks drawn | 152/896 and 162/848
+   without month 5                                                 1.06 (0.81 to 1.37) |  702 pairs 192 blocks drawn | 227/1580 and 255/1568
+   without month 6                                                 1.07 (0.82 to 1.41) |  624 pairs 179 blocks drawn | 209/1388 and 234/1417
+   without month 7                                                 1.13 (0.83 to 1.55) |  507 pairs 168 blocks drawn | 152/1091 and 175/1086
+   without month 8                                                 1.22 (0.91 to 1.64) |  562 pairs 172 blocks drawn | 171/1328 and 193/1258
+   without month 9                                                 1.06 (0.80 to 1.37) |  666 pairs 176 blocks drawn | 207/1472 and 234/1482
+   without 2009                                                    1.07 (0.84 to 1.37) |  728 pairs 198 blocks drawn | 229/1650 and 259/1649
+   without 2010                                                    1.12 (0.87 to 1.43) |  712 pairs 193 blocks drawn | 226/1580 and 261/1585
+   without 2011                                                    1.05 (0.82 to 1.34) |  723 pairs 193 blocks drawn | 233/1608 and 258/1620
+   without 2012                                                    1.10 (0.86 to 1.42) |  717 pairs 194 blocks drawn | 233/1591 and 262/1589
+   without 2013                                                    1.08 (0.84 to 1.40) |  729 pairs 196 blocks drawn | 230/1633 and 257/1608
+   without 2014                                                    1.05 (0.83 to 1.34) |  735 pairs 200 blocks drawn | 236/1632 and 262/1633
+   without 2015                                                    1.02 (0.80 to 1.32) |  702 pairs 193 blocks drawn | 229/1581 and 250/1578
+   without 2016                                                    1.12 (0.87 to 1.46) |  708 pairs 194 blocks drawn | 220/1584 and 251/1558
+   without 2017                                                    1.13 (0.86 to 1.49) |  642 pairs 190 blocks drawn | 205/1457 and 233/1443
+   without 2018                                                    1.02 (0.75 to 1.38) |  599 pairs 187 blocks drawn | 171/1322 and 185/1295
+   without 2019                                                    1.16 (0.88 to 1.54) |  607 pairs 186 blocks drawn | 197/1395 and 225/1364
+   without 2020                                                    1.13 (0.89 to 1.45) |  714 pairs 197 blocks drawn | 231/1601 and 267/1591
+   leave-one-out rows whose upper end is 1.5 or more: 6 of 26
+whole dates drawn instead of weeks                                 1.09 (0.85 to 1.40) |  756 pairs 537 blocks drawn | 240/1694 and 270/1683
+whole months drawn                                                 1.09 (0.87 to 1.38) |  756 pairs  75 blocks drawn | 240/1694 and 270/1683
+whole firms drawn                                                  1.09 (0.72 to 1.45) |  756 pairs  10 blocks drawn | 240/1694 and 270/1683
+if afternoon crews had written down only a part f of the whales, 60 tries each
+   f 0.98: 1.14, upper end 1.46, tries with upper end 1.5 or more 3 of 60
+   f 0.97: 1.17, upper end 1.50, tries with upper end 1.5 or more 26 of 60
+   f 0.96: 1.20, upper end 1.54, tries with upper end 1.5 or more 53 of 60
+   f 0.95: 1.24, upper end 1.58, tries with upper end 1.5 or more 60 of 60
+   f 0.94: 1.26, upper end 1.61, tries with upper end 1.5 or more 60 of 60
+   f 0.93: 1.30, upper end 1.66, tries with upper end 1.5 or more 60 of 60
+
+4. ARE PLACE AND TRIP THE SAME ON BOTH SIDES?
+distance between the mean place of the morning and of the afternoon, km: quarter 5.7, median 10.4, three quarters 16.4
+pairs in which one trip has meetings in both halves: 6 of 756
+
+5. CLOCK AND SUN. The sun is highest at which legal time?
+Azores, meetings of the main pairs: median 13.81 h legal
+   before 12:00 legal is, by the sun, 5% to 95%: 7.7 to 9.8 h, median 8.7
+   after 14:00 legal is, by the sun, 5% to 95%: 12.4 to 16.0 h, median 14.0
+   of 1683 meetings after 14:00 legal, 1369 lie before 15 h by the sun, 314 at 15 h or later, 83 at 16 h or later
+MONICET, before 12 against 14 and later BY THE SUN                 1.16 (0.84 to 1.61) |  409 pairs 148 blocks drawn | 132/1056 and 124/886
+MONICET, before against after the highest sun                      1.08 (0.85 to 1.36) |  834 pairs 220 blocks drawn | 269/1944 and 286/1857
+   9 to 12 h against 6 to 9 h, by the sun                          1.07 (0.73 to 1.60) |  560 pairs 223 blocks drawn | 101/1183 and 80/887
+   12 to 15 h against 6 to 9 h, by the sun                         0.94 (0.69 to 1.28) |  588 pairs 194 blocks drawn | 177/1124 and 185/1182
+   15 to 18 h against 6 to 9 h, by the sun                         1.36 (0.85 to 2.23) |  160 pairs  85 blocks drawn | 42/344 and 45/256
+   15 to 18 h against 9 to 12 h, by the sun                        1.23 (0.57 to 2.81) |  111 pairs  70 blocks drawn | 24/191 and 25/185
+second table, before 12 against 14 and later by the sun            1.04 (0.48 to 2.42) |   94 pairs  80 blocks drawn | 29/215 and 26/156
+
+6. DOMINICA, WHAT THE LEAD WOULD LOOK LIKE: all rows, and with hours matched by the sun
+sun highest at 12.27 h legal (median)
+matched halves by the sun: 7.5 to 10.0 h against 12.4 to 16.6 h
+largest cluster, as in the plan, same date                         2.23 (1.07 to 5.88) |  200 pairs  78 blocks drawn | 38/761 and 75/850
+largest cluster, the same, whole years                             1.67 (0.91 to 2.92) |   11 pairs  11 blocks drawn | 52/959 and 91/1150
+largest cluster, matched by the sun, same date                     7.46 (2.88 to 54.86) |  160 pairs  63 blocks drawn | 11/445 and 81/778
+largest cluster, matched by the sun, whole years                   4.98 (3.29 to 14.76) |   11 pairs  11 blocks drawn | 14/548 and 125/1327
+all adults around the boat, as in the plan, same date              1.49 (0.84 to 2.68) |  200 pairs  78 blocks drawn | 75/761 and 102/850
+all adults around the boat, the same, whole years                  1.19 (0.87 to 1.54) |   11 pairs  11 blocks drawn | 96/959 and 127/1150
+all adults around the boat, matched by the sun, same date          2.09 (1.09 to 4.26) |  160 pairs  63 blocks drawn | 36/445 and 111/778
+all adults around the boat, matched by the sun, whole years        2.09 (1.57 to 3.16) |   11 pairs  11 blocks drawn | 41/548 and 171/1327
+
+7. THE WORDS. Odds and shares are not the same
+MONICET, Pm, odds                                                  1.48 (1.18 to 1.88) |  704 pairs 205 blocks drawn | 309/1554 and 358/1547
+   ratio of shares                                                 1.25 (1.10 to 1.44) |  704 pairs 205 blocks drawn | 309/1554 and 358/1547
+MONICET, Dd, odds                                                  1.40 (1.10 to 1.84) |  614 pairs 218 blocks drawn | 231/888 and 244/822
+   ratio of shares                                                 1.17 (1.04 to 1.33) |  614 pairs 218 blocks drawn | 231/888 and 244/822
+MONICET, Gg, odds                                                  1.73 (0.97 to 3.46) |  150 pairs  78 blocks drawn | 57/176 and 75/182
+   ratio of shares                                                 1.22 (0.99 to 1.56) |  150 pairs  78 blocks drawn | 57/176 and 75/182
+MONICET, Tt, odds                                                  0.99 (0.67 to 1.50) |  237 pairs 141 blocks drawn | 117/271 and 114/264
+   ratio of shares                                                 1.00 (0.83 to 1.20) |  237 pairs 141 blocks drawn | 117/271 and 114/264
+MONICET, Sf, odds                                                  1.13 (0.80 to 1.60) |  330 pairs 120 blocks drawn | 126/432 and 137/460
+   ratio of shares                                                 1.06 (0.89 to 1.26) |  330 pairs 120 blocks drawn | 126/432 and 137/460
+second table, Pm, odds                                             2.00 (1.33 to 3.09) |  296 pairs 168 blocks drawn | 58/650 and 79/590
+   ratio of shares                                                 1.66 (1.23 to 2.29) |  296 pairs 168 blocks drawn | 58/650 and 79/590
+second table, Dd, odds                                             1.91 (1.34 to 2.80) |  494 pairs 247 blocks drawn | 105/756 and 139/672
+   ratio of shares                                                 1.49 (1.18 to 1.89) |  494 pairs 247 blocks drawn | 105/756 and 139/672
+MONICET, Pm, resting alone, odds                                   1.25 (0.95 to 1.65) |  704 pairs 205 blocks drawn | 198/1554 and 212/1547
+MONICET, Pm, socialising alone, odds                               1.52 (1.14 to 2.08) |  704 pairs 205 blocks drawn | 111/1554 and 146/1547
+second table, Pm, resting named, odds                              2.05 (0.74 to 8.90) |  296 pairs 168 blocks drawn | 12/650 and 14/590
+second table, Pm, socialising named, odds                          1.84 (1.19 to 2.97) |  296 pairs 168 blocks drawn | 47/650 and 65/590
+second table, Pm, logging named, odds                              0.70 (0.52 to 0.93) |  296 pairs 168 blocks drawn | 432/650 and 347/590
+second table, Pm, resting, socialising or logging, odds            0.82 (0.60 to 1.11) |  296 pairs 168 blocks drawn | 473/650 and 394/590
+MONICET, four or more adults, ratio of shares                      1.47 (1.04 to 2.19) |  320 pairs 129 blocks drawn | 45/772 and 70/760

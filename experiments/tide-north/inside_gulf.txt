@@ -1,0 +1,4 @@
+at the channel the tide explains 2.5% of the drifts beyond chance, so 1.6% is expected inside
+aeon2-ecsAMAR507: 572 whales, the tide explains 0.9%, by chance 1.0%. With as much of the current as at the channel 2.1% (0.7% to 4.2%), so little or less in 7.5% of tries, so much or more in 92.5%
+aeon2-ecsAMAR705: 230 whales, the tide explains 11.3%, by chance 3.3%. With as much of the current as at the channel 3.0% (0.7% to 6.6%), so little or less in 99.8% of tries, so much or more in 0.2%
+aeon2AMAR507: 405 whales, the tide explains 0.6%, by chance 1.8%. With as much of the current as at the channel 2.4% (0.7% to 5.2%), so little or less in 3.3% of tries, so much or more in 96.7%

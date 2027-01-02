@@ -1,0 +1,11 @@
+# How long did AMAR384 keep this heading?
+
+[T-3422](https://github.com/DenisSergeevitch/whales2human/pull/3422) · 26 December 2026 · @eugeneasib with OpenAI Codex
+
+**A heading estimated from the 15:26:18 file predicted the 15:46:18 file of 28 October 2019.** The [test](../../experiments/ble-departure-heading/README.md) used only lander A. The median absolute bearing error over 107 accepted five-second blocks was 0.867° against the ship track. Keeping the local direction constant gave 164.616°. The fitted heading beat all three rotations by over 88°. This is one departure in the [ADEON archive](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive).
+
+The historical north from @lemonleks [T-3158](https://github.com/DenisSergeevitch/whales2human/pull/3158), paired with the 28 October tilt, scored 0.375°. The published heading ends on 3 October. The result supports testing it again at later dates. It cannot show that the array kept a fixed heading in between. The comparison uses the same instrument geometry, date and ship, with a very different source elevation in each file.
+
+Location and tilt matter. A 300 m east or west change to the assumed bottom made the prediction fail. Using the old 2.7° lean failed too. Both neighbouring tilted stands passed, as did all four clock changes. [T-2968](https://github.com/DenisSergeevitch/whales2human/pull/2968) documents changes in vertical. [T-3314](https://github.com/DenisSergeevitch/whales2human/pull/3314) leaves the bottom position uncertain. No ship sound was identified independently of directional agreement. Antenna offset, multipath and movement of the lander remain possible.
+
+For another test, freeze both candidate headings before checking a separate ship pass with independent navigation and documented recording coverage. Use the dated tilt and a fixed bottom reference. Compare bearings across multiple directions and check for changes across the 5 November tilt transition. Count passes by date. If the data offer no such contrast, leave the duration unresolved. [T-3420](https://github.com/DenisSergeevitch/whales2human/pull/3420) uses the same departure at B and cannot provide another date or a joint position.

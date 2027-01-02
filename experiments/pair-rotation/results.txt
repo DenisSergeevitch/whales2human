@@ -1,0 +1,27 @@
+delta -1/1000 p_A 991/9991 F diagonals 277/6250 63369/350000
+  determinants P Q G 81/28000 16/303 4335952/1039908625
+  min component 277/6250
+  BC quiet 255225967623015/538498471727566 0.473958574
+  true excess n=3..6 -0.000961494 -0.002165447 -0.003466389 -0.004815825
+delta 0 p_A 1/10 F diagonals 1/25 9/50
+  determinants P Q G 0 16/303 4335952/1039908625
+  min component 1/25
+  BC quiet 392349435/827111614 0.474360931
+  true excess n=3..6 +0.000000000 +0.000000000 +0.000000000 +0.000000000
+delta 1/1000 p_A 1009/10009 F diagonals 223/6250 62631/350000
+  determinants P Q G -81/28000 16/303 4335952/1039908625
+  min component 223/6250
+  BC quiet 608429723146545/1281294988503698 0.474855305
+  true excess n=3..6 +0.000967073 +0.002173816 +0.003476431 +0.004826983
+AB or AC, words identical at each gap length 32 512 8192
+primary recoveries with pairwise tables 12 degree 6, gcd degree 2, withheld tables reproduced
+double recoveries with pairwise tables 12 degree 6, gcd degree 2, withheld tables reproduced
+boundary delta -1/1000 recovered, gcd degree 2, signs match
+boundary delta 0 recovered, gcd degree 2, signs match
+boundary delta 1/1000 recovered, gcd degree 2, signs match
+constant sensitivities, sufficient test failed
+three-way interaction, withheld silence multiplier 541/540
+delta, lower included, upper excluded -1/9 1/558
+det P, lower excluded, upper included -9/1736 9/28
+BC silence difference 0.000896731714
+windows at 5% per side, rounded up 2059847 7450887

@@ -1,0 +1,15 @@
+Any nested lag, published lags 512, published nested, rotated nested. Focal omits rotation.
+81356 assigned, other assigned, other retained, moved, >1 ms 381 379 370 165 143
+primary 0.05 356 311 259 204
+primary 0.1 368 336 298 247
+focal 9707902 0.05 then 0.10 1 1 1 1 1 1
+focal 9709834 0.05 then 0.10 1 1 1 1 1 1
+wider 0.05 351 345 289 201
+wider 0.1 368 354 322 240
+focal 9708255 0.05 then 0.10 1 1 1 1 1 1
+focal 9709834 0.05 then 0.10 1 1 1 1 1 1
+85452 assigned, other assigned, other retained, moved, >1 ms 256 256 249 167 113
+primary 0.05 234 182 142 111
+primary 0.1 245 194 168 138
+wider 0.05 230 185 132 87
+wider 0.1 245 194 149 110

@@ -1,0 +1,43 @@
+20220825T220110Z released peaks after screens 1004
+published / sound / identical direction and full bin row 4 4 4
+usable, directed, outside caller exclusion 1081 1042 1014
+original detector reproduces printed begins and bearings True
+published listener and eligible start, one-based 3 1
+release
+widths in microdegrees (-, zero, +, missing) 804547 30220 165233 0 always matched True
+same index possible True selected before/after 2 1 vs 2 3 peaks shared/union 18 20 open cell left edges 168806 8940
+sound
+widths in microdegrees (-, zero, +, missing) 705306 113089 181605 0 always matched True
+same index possible True selected before/after 2 1 vs 2 3 peaks shared/union 17 19 open cell left edges 664036 387614
+unrounded phase 0.6642970 same in-window peaks True active 2 1
+unrounded phase 0.3882700 same in-window peaks True active 2 3
+both negative / both positive widths 509853 0 survives False
+20220927T160110Z released peaks after screens 1204
+published / sound / identical direction and full bin row 2 2 2
+usable, directed, outside caller exclusion 1411 1355 1308
+original detector reproduces printed begins and bearings True
+published listener and eligible start, one-based 1 1
+release
+widths in microdegrees (-, zero, +, missing) 222773 624462 152765 0 always matched True
+same index possible False selected before/after 11 10 vs 9 10 peaks shared/union 180 200 open cell left edges 49661 386701
+sound
+widths in microdegrees (-, zero, +, missing) 0 0 1000000 0 always matched True
+both negative / both positive widths 0 152765 survives False
+published listener and eligible start, one-based 2 1
+release
+widths in microdegrees (-, zero, +, missing) 456177 249713 294110 0 always matched True
+same index possible True selected before/after 6 5 vs 4 5 peaks shared/union 78 92 open cell left edges 709446 978324
+sound
+widths in microdegrees (-, zero, +, missing) 1000000 0 0 0 always matched True
+both negative / both positive widths 456177 0 survives False
+20221011T200110Z released peaks after screens 1497
+published / sound / identical direction and full bin row 3 3 3
+usable, directed, outside caller exclusion 1598 1536 1524
+original detector reproduces printed begins and bearings True
+published listener and eligible start, one-based 2 1
+release
+widths in microdegrees (-, zero, +, missing) 647504 315876 36620 0 always matched True
+same index possible True selected before/after 2 1 vs 0 1 peaks shared/union 6 8 open cell left edges 0 154412
+sound
+widths in microdegrees (-, zero, +, missing) 756734 243266 0 0 always matched True
+both negative / both positive widths 404238 0 survives False

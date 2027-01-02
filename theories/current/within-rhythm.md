@@ -142,6 +142,10 @@ beat Copy 4.315 and Local 6.863. On 103 with an earlier accepted A
 in the same recording within 60 s, Copy did better than substituting
 that earlier example, 5.619 vs 6.296. The earlier source may differ.
 
+*Note of 25 December 2026 from [T-2793](../../experiments/one-day-two-names/README.md), [#2793](https://github.com/DenisSergeevitch/whales2human/pull/2793).* The program finds March 2015 by the ending
+`03/2015` and misses 762 rows written `03-2015`. With all dates read, 117 early triples have both labels:
+Repeat 3.166, Copy 3.581, Local 6.116. The order and the verdict stay. The numbers above are left to the owner.
+
 On all 138 early cases add recent activity, both spans, lags, P's
 positions and the wearer's depth, pitch and their two-second changes
 before A ([Jacobs et al., S06](../../SOURCES.md#s06-depth-and-posture)).
@@ -241,3 +245,16 @@ Repeat and the blend using the 25 nearest P spans. Keep the same
 0.25 saving and 5% rotation limits against both in each clan, with
 positive gains after dropping each date. Include cases where forecasts
 disagree and retain every unexpected change.
+
+## Same-event annotation-boundary audit
+
+The [T-338 S01/S19A reanalysis](../../experiments/within-rhythm-boundary-s25/checks.md)
+originally matched 64 triads with identical recording labels. A 24 December
+correction found 13 fused S01 openings after restoring full S19A marks.
+None entered a scored triad. The unique onset-and-interval credit screen
+excludes these changed boundaries by design. Pairing the original cohorts
+by tag, role, onset and intervals recovered 96 of 97 S01 trials. Copy lost
+to Repeat (5.739922 vs 5.620372). With full marks the native cohorts had
+97 and 98 trials, and 97 pairs yielded 5.667738 vs 5.684847. The sign
+changes with the eligibility of one 31 March trial. The effect of changed
+boundaries remains unresolved, and the T-338 result remains exploratory.

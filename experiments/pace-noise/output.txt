@@ -1,0 +1,59 @@
+2017-07-16 join {'missing': 0, 'ambiguous': 0, 'strong': 41357, 'tracks_ticks': 43652}
+2017-07-16 faster True 994 {'past': 112, 'kept': 855, 'followup': 24, 'jump': 3}
+2017-07-16 faster False 784 {'kept': 645, 'past': 119, 'followup': 20}
+all -0.80495907 lost 278 gain -0.08499883
+2017-07-16 1500 B times 689 D changes A B both [246 222] 42 worse 832 worst (5120, 617, 618) y/base/both [ 0.2894693 -0.0144929 -0.0220348]
+G00 G10 G01 G11 [-0.90577539 -0.92355258 -0.91164373 -0.92774908] shift -0.02197369 J 0.00167184
+2017-09-18 join {'missing': 0, 'ambiguous': 0, 'strong': 44853, 'tracks_ticks': 47143}
+2017-09-18 faster True 876 {'kept': 777, 'past': 74, 'followup': 23, 'jump': 2}
+2017-09-18 faster False 655 {'kept': 581, 'past': 55, 'followup': 16, 'jump': 3}
+all 0.03567843 lost 173 gain 0.16466401
+2017-09-18 1358 B times 613 D changes A B both [206 200] 33 worse 652 worst (9710, 418, 409) y/base/both [-0.1559778 -0.0095097 -0.0049105]
+G00 G10 G01 G11 [0.01028162 0.00945445 0.01243496 0.01277357] shift 0.00249195 J 0.00116577
+2017-10-28 join {'missing': 0, 'ambiguous': 0, 'strong': 105655, 'tracks_ticks': 116625}
+2017-10-28 faster True 1976 {'kept': 1611, 'past': 308, 'followup': 51, 'jump': 6}
+2017-10-28 faster False 1473 {'kept': 1170, 'past': 263, 'followup': 36, 'jump': 4}
+all 0.08545467 lost 668 gain 0.20327722
+2017-10-28 2781 B times 1157 D changes A B both [631 540] 177 worse 1309 worst (11960, 1476, 1454) y/base/both [-0.2482227 -0.0215912 -0.0175568]
+G00 G10 G01 G11 [-0.00574466  0.02666625  0.00861866  0.04187689] shift 0.04762155 J 0.00084733
+real shift and J mean [0.00937994 0.00122831] omit in date order [[0.02505675, 0.00100655], [0.01282393, 0.00125958], [-0.00974087, 0.0014188]]
+2017-07-16 RMS [1365.1 1022.2 3093.7  256.1  418.   218.4] rails [0, 0, 0, 0, 0, 0]
+2017-07-16 noise dB min median max [34.14 36.08 42.  ]
+2017-07-16 stress False planted/full/strong/accidental [[1267, 1285, 1285, 1287, 1288, 1271], [986, 946, 916, 930, 846, 986], [863, 690, 698, 743, 648, 861], [0, 0, 0, 0, 0, 0]]
+planted/full/strong [{'kept': 1440}, {'kept': 916, 'followup': 89, 'past': 428, 'jump': 7}, {'past': 1276, 'kept': 109, 'followup': 53, 'jump': 2}]
+('2017-07-16', False) 109 B times 59 D changes A B both [104 107] 102 worse 63 worst (0, 30, 2, 1) y/base/both [0.1003396 0.0020068 0.0001313]
+G00 G10 G01 G11 [-0.66626917 -0.44241528 -0.90663627 -0.88531037] shift -0.21904121 J -0.20252799
+planted -1.07154651 full-minus-planted 0.18623614 matched 20 sync 0.46330292 moved -0.54053920 excess 1.00384212
+cross-trial rows 12 same/swapped excess [ 3.50936818 -0.39742274]
+2017-07-16 stress True planted/full/strong/accidental [[1267, 1285, 1285, 1287, 1288, 1271], [985, 504, 914, 568, 841, 643], [856, 205, 685, 265, 646, 349], [0, 0, 0, 0, 0, 0]]
+planted/full/strong [{'kept': 1440}, {'past': 1368, 'kept': 49, 'followup': 23}, {'past': 1440}]
+2017-07-16 stress True no common rows
+2017-09-18 RMS [1587.8 5846.5 3516.6  331.8  789.6  349.2] rails [0, 0, 0, 0, 0, 0]
+2017-09-18 noise dB min median max [36.37 37.63 39.84]
+2017-09-18 stress False planted/full/strong/accidental [[1261, 1289, 1292, 1287, 1287, 1264], [899, 995, 994, 948, 904, 859], [703, 869, 877, 819, 771, 676], [0, 0, 0, 0, 0, 0]]
+planted/full/strong [{'kept': 1440}, {'kept': 953, 'jump': 28, 'followup': 95, 'past': 364}, {'past': 1012, 'kept': 256, 'followup': 150, 'jump': 22}]
+('2017-09-18', False) 255 B times 92 D changes A B both [235 233] 214 worse 115 worst (7, 30, 1, 2) y/base/both [0.077926  0.0019593 0.0016114]
+G00 G10 G01 G11 [0.31436104 0.37985851 0.45128005 0.40557369] shift 0.09121265 J -0.11120383
+planted 0.11583491 full-minus-planted 0.28973878 matched 42 sync 0.02065460 moved 0.00674403 excess 0.01391058
+cross-trial rows 42 same/swapped excess [0.01391058 0.00712348]
+2017-09-18 stress True planted/full/strong/accidental [[1261, 1289, 1292, 1287, 1287, 1264], [898, 530, 992, 516, 903, 376], [697, 296, 871, 278, 767, 175], [0, 0, 0, 0, 0, 0]]
+planted/full/strong [{'kept': 1440}, {'past': 1422, 'kept': 4, 'followup': 14}, {'past': 1440}]
+2017-09-18 stress True no common rows
+2017-10-28 RMS [ 726.5 1296.3  729.7  267.5  367.2  674. ] rails [0, 0, 0, 0, 0, 0]
+2017-10-28 noise dB min median max [33.58 35.8  40.22]
+2017-10-28 stress False planted/full/strong/accidental [[1272, 1285, 1293, 1285, 1277, 1273], [1134, 1096, 1033, 1067, 987, 887], [1026, 948, 866, 867, 744, 610], [0, 0, 0, 0, 0, 0]]
+planted/full/strong [{'kept': 1440}, {'kept': 1332, 'followup': 49, 'past': 50, 'jump': 9}, {'past': 596, 'followup': 195, 'kept': 628, 'jump': 21}]
+('2017-10-28', False) 628 B times 158 D changes A B both [584 572] 534 worse 308 worst (7, 50, 1, 2) y/base/both [ 0.0772451 -0.0029869 -0.0038077]
+G00 G10 G01 G11 [0.27865994 0.0434306  0.21256654 0.01067223] shift -0.26798771 J 0.03333503
+planted 0.00940057 full-minus-planted 0.00127166 matched 230 sync 0.14283278 moved -0.08514185 excess 0.22797463
+cross-trial rows 230 same/swapped excess [ 0.22797463 -0.0408063 ]
+2017-10-28 stress True planted/full/strong/accidental [[1272, 1285, 1293, 1285, 1277, 1273], [1130, 740, 1032, 650, 985, 422], [1024, 384, 856, 218, 733, 126], [0, 0, 0, 0, 0, 0]]
+planted/full/strong [{'kept': 1440}, {'past': 1004, 'followup': 193, 'kept': 234, 'jump': 9}, {'past': 1436, 'kept': 2, 'followup': 2}]
+('2017-10-28', True) 2 B times 2 D changes A B both [2 2] 2 worse 1 worst (10, 20, 2, 3) y/base/both [ 0.0282876 -0.0136692 -0.014465 ]
+G00 G10 G01 G11 [-4.61282205 -3.48122382 -3.45425342 -2.52336058] shift 2.08946147 J -0.20070539
+planted -3.44057729 full-minus-planted 0.91721672 matched 0
+stress=False full-planted and sync excess mean [0.15908219 0.41524244] omit in date order [[0.14550522, 0.1209426], [0.0937539, 0.61590837], [0.23798746, 0.50887635]]
+stress=True full-planted and sync excess mean [nan nan] omit in date order [[nan, nan], [nan, nan], [nan, nan]]
+2017-07-16 1778 1500 J 0.00167184
+2017-09-18 1531 1358 J 0.00116577
+2017-10-28 3449 2781 J 0.00084733

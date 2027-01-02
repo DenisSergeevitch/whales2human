@@ -1,0 +1,16 @@
+noise 0 to 181 degrees from the nearest whale of a pair: 17 recordings, 9 days, slope +0.45 (-0.65 to +1.25); surely less than half as fast in 3 of 7 on 1 days
+0 15 4 recordings: too few
+noise 15 to 181 degrees from the nearest whale of a pair: 14 recordings, 9 days, slope +0.45 (-0.65 to +1.60); surely less than half as fast in 3 of 6 on 1 days
+noise 30 to 181 degrees from the nearest whale of a pair: 12 recordings, 7 days, slope +0.70 (-0.95 to +2.51); surely less than half as fast in 3 of 5 on 1 days
+40 to 400 Hz: 80 of 388 tracks with a noise direction lie within 15 degrees of it (8% by chance)
+  ours, without them                          +0.353 (-0.044 to +0.735) 51 pairs, 11 days, 8 above 0, worth 4.8; signs p 0.1348; widened x1.92 (-0.410 to +1.088)
+  ours, with one of them                      +0.723 (+0.348 to +0.861) 29 pairs, 8 days, 6 above 0, worth 3.7; signs p 0.0469
+  the page's, without them                    +0.543 (+0.063 to +0.960) 47 pairs, 11 days, 9 above 0, worth 5.3; signs p 0.0811; widened x1.83 (-0.336 to +1.307)
+  the page's, with one of them                +0.701 (+0.457 to +0.996) 24 pairs, 8 days, 8 above 0, worth 5.0; signs p 0.0078
+  common pairs, our bearings, without them    +0.602 (+0.121 to +0.867) 31 pairs, 11 days, 9 above 0, worth 5.8; signs p 0.0654; widened x1.83 (-0.279 to +1.089)
+40 to 900 Hz: 80 of 397 tracks with a noise direction lie within 15 degrees of it (8% by chance)
+  ours, without them                          +0.353 (-0.044 to +0.735) 51 pairs, 11 days, 8 above 0, worth 4.8; signs p 0.1348; widened x1.92 (-0.410 to +1.088)
+  ours, with one of them                      +0.723 (+0.348 to +0.861) 29 pairs, 8 days, 6 above 0, worth 3.7; signs p 0.0469
+  the page's, without them                    +0.543 (+0.063 to +0.960) 47 pairs, 11 days, 9 above 0, worth 5.3; signs p 0.0811; widened x1.83 (-0.336 to +1.307)
+  the page's, with one of them                +0.701 (+0.457 to +0.996) 24 pairs, 8 days, 8 above 0, worth 5.0; signs p 0.0078
+  common pairs, our bearings, without them    +0.602 (+0.121 to +0.867) 31 pairs, 11 days, 9 above 0, worth 5.8; signs p 0.0654; widened x1.83 (-0.279 to +1.089)

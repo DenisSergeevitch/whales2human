@@ -1,0 +1,5 @@
+# 26 December 2026 · Missing minute tables
+
+This secondary comparison was proposed after the primary abstention and committed locally before scoring either 241a/b or 248a/b. The first result stands. In the pinned S2648R file, 241b and 248a have a dtab entry but no mtab_all rows. The primary analysis found zero matching bins among seven with opportunities in separated 255b/c minutes. Unknown-range 259a/b had one reversed hit. These outcomes are already known.
+
+For **only** 241b and 248a use the median difference Startcue_UTC minus Startcue in S2648R dtab as the recording origin. Create a three-column minute view from S160W mtab instead. In order, datetime minus that origin, depth_first, datetime. Require the same dive, UTC and pressure tests as in the original protocol, including 100 depth matches within one second. For 241b additionally require origin within 1 s of 1567071796.0406263 UTC seconds as reported in [T-2648](../click-imprint/intervals.py). Keep every other rule, comparator and deletion unchanged. If this fails, retain the abstention. Even if it passes the substitution uses a related recording product and cannot certify independent clock accuracy.

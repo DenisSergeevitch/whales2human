@@ -1,0 +1,8 @@
+no link              forward 0.040 s (95% below 0.076; cos +0.010, sin +0.002) | backward 0.040 (cos +0.012, sin -0.003) | forward less backward -0.000 (90% of worlds -0.050 to +0.045)
+measured loss        forward 0.056 s (95% below 0.105; cos +0.035, sin -0.021) | backward 0.059 (cos +0.038, sin -0.023) | forward less backward -0.003 (90% of worlds -0.058 to +0.062)
+twice                forward 0.101 s (95% below 0.183; cos +0.055, sin -0.058) | backward 0.090 (cos +0.039, sin -0.057) | forward less backward +0.012 (90% of worlds -0.109 to +0.104)
+3 times              forward 0.155 s (95% below 0.254; cos +0.094, sin -0.103) | backward 0.136 (cos +0.085, sin -0.087) | forward less backward +0.019 (90% of worlds -0.107 to +0.187)
+4 times              forward 0.188 s (95% below 0.299; cos +0.124, sin -0.115) | backward 0.190 (cos +0.118, sin -0.134) | forward less backward -0.002 (90% of worlds -0.158 to +0.120)
+reaction up to 0.1   forward 0.073 s (95% below 0.128; cos +0.017, sin -0.060) | backward 0.038 (cos +0.004, sin -0.014) | forward less backward +0.035 (90% of worlds -0.019 to +0.091)
+reaction up to 0.2   forward 0.123 s (95% below 0.177; cos +0.018, sin -0.117) | backward 0.043 (cos +0.005, sin -0.027) | forward less backward +0.080 (90% of worlds +0.023 to +0.141)
+reaction up to 0.3   forward 0.186 s (95% below 0.221; cos +0.022, sin -0.181) | backward 0.056 (cos +0.014, sin -0.047) | forward less backward +0.130 (90% of worlds +0.071 to +0.190)

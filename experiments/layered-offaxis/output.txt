@@ -1,0 +1,16 @@
+offset_m layered_lower_ms constant_ms
+0 0.000000 0.000000
+25 4.627204 5.665741
+50 9.204894 11.320312
+100 18.180952 22.551890
+150 26.872760 33.609304
+200 35.235345 44.413463
+250 43.234516 54.894145
+300 50.846552 64.991851
+layered +/-1 ms: 5/8 first=100 m cutoff=10.676341 ms offsets=100,150,200,250,300
+constant +/-1 ms: 6/8 first=50 m cutoff=10.496721 ms offsets=50,100,150,200,250,300
+layered +/-5 ms: 2/8 first=250 m cutoff=42.791449 ms offsets=250,300
+constant +/-5 ms: 3/8 first=200 m cutoff=42.604104 ms offsets=200,250,300
+layered +/-10 ms: 0/8 first=none m cutoff=82.935334 ms offsets=none
+constant +/-10 ms: 0/8 first=none m cutoff=82.738332 ms offsets=none
+mirror control: equal ranges at every receiver

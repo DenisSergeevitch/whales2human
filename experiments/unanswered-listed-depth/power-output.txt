@@ -1,0 +1,10 @@
+listed pairs 987; sd of the effect by chance 0.0219
+planted +0.00  same again 0.015  another form 0.016  not told from shared phases 0.012  no 0.957  undecided 0.000  found 0.043
+planted +0.05  same again 0.318  another form 0.000  not told from shared phases 0.184  no 0.497  undecided 0.002  found 0.501
+planted +0.08  same again 0.657  another form 0.000  not told from shared phases 0.216  no 0.114  undecided 0.013  found 0.873
+planted +0.10  same again 0.836  another form 0.000  not told from shared phases 0.133  no 0.026  undecided 0.005  found 0.969
+planted +0.15  same again 0.993  another form 0.000  not told from shared phases 0.007  no 0.001  undecided 0.000  found 1.000
+planted -0.05  same again 0.000  another form 0.330  not told from shared phases 0.175  no 0.491  undecided 0.004  found 0.505
+planted -0.08  same again 0.000  another form 0.670  not told from shared phases 0.224  no 0.101  undecided 0.005  found 0.894
+planted -0.10  same again 0.000  another form 0.844  not told from shared phases 0.124  no 0.026  undecided 0.006  found 0.968
+planted -0.15  same again 0.000  another form 0.994  not told from shared phases 0.006  no 0.000  undecided 0.000  found 1.000

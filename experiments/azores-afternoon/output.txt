@@ -1,0 +1,74 @@
+
+== MONICET
+MAIN odds of 4 or more, after 14:00 against before noon, same date and firm: 1.09 (0.84 to 1.39)
+control, Risso's and common dolphins, sizes {'risso': 24, 'common': 70}: 0.72 (0.55 to 0.94); sperm whales / control, 5% point 1.09
+lowest without one firm, month, year or island group: 0.90
+ANSWER: NO
+days with one half only: 0.93 (0.67 to 1.26)
+
+main                                                            1.09 (0.84 to 1.40) |  756 strata  537 dates | 240/1694 14.2% before noon, 270/1683 16.0% after 14:00
+control                                                         0.72 (0.55 to 0.94) |  817 strata  610 dates | 196/1150 17.0% before noon, 151/1085 13.9% after 14:00
+without one: lowest [('firm no. 2', 0.9), ('Pico and Faial', 0.95), ('year 2018', 1.02), ('year 2015', 1.02)] highest [('firm no. 4', 1.17), ('month 8', 1.22), ('Sao Miguel', 1.3)]
+
+planned side rows, no part in the answer
+date and island group, all firms                                1.20 (0.97 to 1.49) |  691 strata  591 dates | 330/2364 14.0% before noon, 326/1996 16.3% after 14:00
+date only                                                       1.08 (0.89 to 1.31) |  663 strata  663 dates | 424/2981 14.2% before noon, 373/2382 15.7% after 14:00
+MIRROR afternoon against the NEXT morning, same firm            0.96 (0.72 to 1.26) |  597 strata  435 dates | 202/1316 15.3% before noon, 205/1347 15.2% after 14:00
+2 or more whales                                                1.12 (0.93 to 1.33) |  756 strata  537 dates | 734/1694 43.3% before noon, 775/1683 46.0% after 14:00
+3 or more whales                                                1.15 (0.91 to 1.44) |  756 strata  537 dates | 370/1694 21.8% before noon, 415/1683 24.7% after 14:00
+5 or more whales                                                1.13 (0.83 to 1.53) |  756 strata  537 dates | 153/1694 9.0% before noon, 174/1683 10.3% after 14:00
+6 or more whales                                                1.10 (0.77 to 1.52) |  756 strata  537 dates | 100/1694 5.9% before noon, 116/1683 6.9% after 14:00
+8 or more whales                                                1.21 (0.75 to 1.88) |  756 strata  537 dates | 49/1694 2.9% before noon, 58/1683 3.4% after 14:00
+4 or more ADULTS, where adults were counted                     1.61 (1.04 to 2.61) |  320 strata  271 dates | 45/772 5.8% before noon, 70/760 9.2% after 14:00
+4 or more against 2 and 3, lone whales left out                 1.02 (0.77 to 1.35) |  394 strata  321 dates | 202/576 35.1% before noon, 219/588 37.2% after 14:00
+largest meeting of each trip                                    1.04 (0.79 to 1.36) |  755 strata  536 dates | 213/761 28.0% before noon, 234/807 29.0% after 14:00
+first meeting of each trip                                      0.96 (0.71 to 1.27) |  692 strata  498 dates | 169/698 24.2% before noon, 176/735 23.9% after 14:00
+one group could have made both meetings                         1.07 (0.83 to 1.38) |  729 strata  518 dates | 233/1640 14.2% before noon, 259/1616 16.0% after 14:00
+no group could have made both                                   1.66 (0.52 to 7.17) |   27 strata   26 dates | 7/54 13.0% before noon, 11/67 16.4% after 14:00
+nearest two meetings under 5 km                                 1.25 (0.81 to 2.01) |  206 strata  181 dates | 64/511 12.5% before noon, 75/483 15.5% after 14:00
+nearest two meetings 5 km or more                               1.04 (0.81 to 1.37) |  550 strata  428 dates | 176/1183 14.9% before noon, 195/1200 16.2% after 14:00
+different firms only                                            1.34 (0.69 to 2.87) |   85 strata   83 dates | 25/204 12.3% before noon, 31/172 18.0% after 14:00
+same sea (Beaufort 0-1, 2, 3, 4+)                               1.02 (0.71 to 1.48) |  317 strata  270 dates | 91/666 13.7% before noon, 104/671 15.5% after 14:00
+same visibility class                                           0.93 (0.69 to 1.27) |  504 strata  399 dates | 165/1130 14.6% before noon, 161/1099 14.6% after 14:00
+meetings of 10 minutes or more                                  1.03 (0.72 to 1.51) |  270 strata  235 dates | 104/325 32.0% before noon, 120/358 33.5% after 14:00
+no calf noted                                                   1.09 (0.78 to 1.50) |  610 strata  467 dates | 138/1324 10.4% before noon, 154/1307 11.8% after 14:00
+2009 to 2016                                                    1.36 (0.85 to 2.24) |  294 strata  247 dates | 84/693 12.1% before noon, 100/644 15.5% after 14:00
+2017 to 2020                                                    0.96 (0.71 to 1.27) |  462 strata  290 dates | 156/1001 15.6% before noon, 170/1039 16.4% after 14:00
+Sao Miguel                                                      0.92 (0.64 to 1.33) |  468 strata  358 dates | 148/887 16.7% before noon, 157/842 18.6% after 14:00
+Pico and Faial                                                  1.26 (0.91 to 1.76) |  283 strata  259 dates | 88/798 11.0% before noon, 108/831 13.0% after 14:00
+Terceira                                                         nan (nan to nan) |    5 strata    5 dates | 4/9 44.4% before noon, 5/6 83.3% after 14:00
+July and August                                                 0.92 (0.67 to 1.26) |  443 strata  295 dates | 157/969 16.2% before noon, 172/1022 16.8% after 14:00
+other months                                                    1.45 (0.98 to 2.19) |  313 strata  242 dates | 83/725 11.4% before noon, 98/661 14.8% after 14:00
+three-hour blocks, same date and firm
+  6 to 9 h (second number) against 9 to 12 h                   no data
+  12 to 15 h (second number) against 9 to 12 h                  0.98 (0.67 to 1.43) |  444 strata  380 dates | 147/914 16.1% before noon, 123/714 17.2% after 14:00
+  15 to 18 h (second number) against 9 to 12 h                  1.20 (0.91 to 1.59) |  534 strata  405 dates | 177/1279 13.8% before noon, 192/1214 15.8% after 14:00
+  18 to 22 h (second number) against 9 to 12 h                  0.45 (0.09 to 1.82) |   42 strata   41 dates | 11/97 11.3% before noon, 7/75 9.3% after 14:00
+words: resting or socialising                                   1.48 (1.17 to 1.87) |  704 strata  512 dates | 309/1554 19.9% before noon, 358/1547 23.1% after 14:00
+risso dolphins, 24 or more                                      0.52 (0.19 to 1.09) |  159 strata  150 dates | 27/186 14.5% before noon, 18/193 9.3% after 14:00
+common dolphins, 70 or more                                     0.75 (0.55 to 1.03) |  658 strata  526 dates | 169/964 17.5% before noon, 133/892 14.9% after 14:00
+bottlenose dolphins, 55 or more                                 0.50 (0.32 to 0.79) |  295 strata  265 dates | 62/352 17.6% before noon, 37/339 10.9% after 14:00
+spotted dolphins, 140 or more                                   0.83 (0.55 to 1.24) |  370 strata  291 dates | 75/484 15.5% before noon, 72/524 13.7% after 14:00
+  sperm: mean size after 14:00 / before noon                    1.04 (0.99 to 1.09) |  756 strata
+  risso and common: mean size after 14:00 / before noon         1.00 (0.93 to 1.08) |  817 strata
+minutes of a meeting, median: 9 before noon (1011), 10 after 14:00 (1003)
+meetings a trip: 2.22 before noon, 2.08 after 14:00
+
+== SECOND TABLE, one firm off Sao Miguel, 2008 to 2018
+MAIN odds of 4 or more, after 14:00 against before noon, same date and firm: 1.29 (0.84 to 2.00)
+control, Risso's and common dolphins, sizes {'risso': 30, 'common': 80}: 0.85 (0.57 to 1.21); sperm whales / control, 5% point 1.00
+lowest without one firm, month, year or island group: 1.15
+ANSWER: CANNOT TELL
+days with one half only: 1.43 (0.89 to 2.39)
+
+main                                                            1.29 (0.85 to 2.02) |  345 strata  345 dates | 77/754 10.2% before noon, 85/679 12.5% after 14:00
+control                                                         0.85 (0.58 to 1.21) |  549 strata  543 dates | 107/896 11.9% before noon, 85/771 11.0% after 14:00
+afternoon against the next morning                              1.05 (0.67 to 1.64) |  240 strata  240 dates | 54/519 10.4% before noon, 53/457 11.6% after 14:00
+  6 to 9 h (second number) against 9 to 12 h                   no data
+  12 to 15 h (second number) against 9 to 12 h                  1.19 (0.67 to 2.16) |  223 strata  223 dates | 49/475 10.3% before noon, 43/350 12.3% after 14:00
+  15 to 18 h (second number) against 9 to 12 h                  1.30 (0.76 to 2.34) |  215 strata  215 dates | 48/500 9.6% before noon, 49/377 13.0% after 14:00
+  18 to 22 h (second number) against 9 to 12 h                  1.33 (nan to nan) |    5 strata    5 dates | 1/9 11.1% before noon, 2/6 33.3% after 14:00
+
+== SHIP SURVEYS, no answer planned
+4 or more, same survey and date                                 1.19 (0.64 to 2.41) |   77 strata   75 dates | 21/198 10.6% before noon, 29/226 12.8% after 14:00
+surveys 30

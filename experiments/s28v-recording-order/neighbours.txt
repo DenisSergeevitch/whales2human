@@ -1,0 +1,12 @@
+
+2005 to 2010, known to be sorted by click count (T-1459) - rows 4017 days 72
+  all neighbours, shuffled inside the day: days 50, mean excess 0.737 (days drawn again: 0.683 to 0.786), days above zero 50
+  neighbours in one recording, shuffled inside the recording: days 50, mean excess 0.685 (days drawn again: 0.618 to 0.753), days above zero 50
+
+2014 to 2016, known to be sorted by whale (#4681) - rows 3943 days 26
+  all neighbours, shuffled inside the day: days 15, mean excess 0.456 (days drawn again: 0.358 to 0.547), days above zero 15
+  neighbours in one recording, shuffled inside the recording: days 15, mean excess 0.323 (days drawn again: 0.239 to 0.404), days above zero 14
+
+2018 to 2020, order unknown - rows 7398 days 71
+  all neighbours, shuffled inside the day: days 63, mean excess 0.384 (days drawn again: 0.322 to 0.442), days above zero 57
+  neighbours in one recording, shuffled inside the recording: days 62, mean excess 0.249 (days drawn again: 0.198 to 0.296), days above zero 55

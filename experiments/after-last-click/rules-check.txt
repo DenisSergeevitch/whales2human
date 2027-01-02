@@ -1,0 +1,44 @@
+dive cycles laid on 118 tags. Summed difference in the numbers of clicks: 0.6% of all in the middle, 5.7% at most
+118 listed tags, {'Azores': (30, '24 blocks'), 'Delaware': (7, '3 blocks'), 'Dominica': (32, '17 blocks'), 'GoM': (26, '11 blocks'), 'Kaikoura': (6, '3 blocks'), 'Mediterranean': (8, '4 blocks'), 'Norway': (9, '8 blocks')}
+holes: 25 on 19 tags. Silences left out for them: 19 of 892
+Norway with depth: 40 tags in 23 blocks. For the forecast 18 in 14, 105 h before any sonar: sw08_152a, sw09_141a, sw09_142a, sw09_160a, sw16_126a, sw17_179a, sw17_180a, sw17_182b, sw17_184a, sw17_186a, sw17_186b, sw17_188a, sw17_191a, sw19_241a, sw19_241b, sw19_245a, sw19_248b, sw19_250a
+  sw05_196a: depths 4.42 m apart, 2 minutes of clicking added, 218 minutes unknown, 1 holes of the click table, 24.5 of 24.5 h before any sonar
+  sw05_199a: depths 0.22 m apart, 797 minutes of clicking added, 484 minutes unknown, 0 holes of the click table, 0.0 of 25.6 h before any sonar
+  sw05_199b: depths 0.15 m apart, 276 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 0.0 of 13.3 h before any sonar
+  sw05_199c: depths 7.94 m apart, 49 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 0.0 of 12.9 h before any sonar
+  sw08_152a: depths 0.04 m apart, 19 minutes of clicking added, 1 minutes unknown, 0 holes of the click table, 1.8 of 5.8 h before any sonar
+  sw09_141a: depths 0.05 m apart, 36 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 3.0 of 14.1 h before any sonar
+  sw09_142a: depths 0.08 m apart, 26 minutes of clicking added, 22 minutes unknown, 0 holes of the click table, 2.7 of 14.9 h before any sonar
+  sw09_153a: depths 0.06 m apart, 3 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 8.4 of 8.4 h before any sonar
+  sw09_160a: depths 0.10 m apart, 35 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 3.2 of 14.4 h before any sonar
+  sw10_147a: depths 0.16 m apart, 32 minutes of clicking added, 19 minutes unknown, 1 holes of the click table, 14.9 of 14.9 h before any sonar
+  sw10_149a: depths 0.09 m apart, 9 minutes of clicking added, 2 minutes unknown, 0 holes of the click table, 10.0 of 15.8 h before any sonar
+  sw10_150a: depths 0.13 m apart, 5 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 8.8 of 14.2 h before any sonar
+  sw16_126a: depths 0.16 m apart, 0 minutes of clicking added, 1 minutes unknown, 0 holes of the click table, 6.5 of 35.3 h before any sonar
+  sw16_130a: depths 0.10 m apart, 0 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.8 of 13.0 h before any sonar
+  sw16_131a: depths 0.23 m apart, 14 minutes of clicking added, 0 minutes unknown, 1 holes of the click table, 3.5 of 11.6 h before any sonar
+  sw16_134a: depths 0.20 m apart, 0 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.9 of 5.3 h before any sonar
+  sw16_134b: depths 0.13 m apart, 4 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.2 of 15.7 h before any sonar
+  sw16_135a: depths 0.20 m apart, 7 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.5 of 15.0 h before any sonar
+  sw16_136a: depths 0.11 m apart, 3 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.9 of 15.8 h before any sonar
+  sw17_179a: depths nan m apart, 666 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 9.0 of 17.9 h before any sonar
+  sw17_180a: depths 1.01 m apart, 1 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.4 of 16.5 h before any sonar
+  sw17_182a: depths 1.90 m apart, 0 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 0.0 of 20.1 h before any sonar
+  sw17_182b: depths 0.31 m apart, 6 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.7 of 12.4 h before any sonar
+  sw17_184a: depths 1.79 m apart, 3 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 4.7 of 15.6 h before any sonar
+  sw17_186a: depths 0.49 m apart, 0 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 13.5 of 16.7 h before any sonar
+  sw17_186b: depths 0.52 m apart, 19 minutes of clicking added, 2 minutes unknown, 0 holes of the click table, 4.5 of 13.8 h before any sonar
+  sw17_188a: depths 0.40 m apart, 1 minutes of clicking added, 2 minutes unknown, 0 holes of the click table, 4.2 of 16.9 h before any sonar
+  sw17_191a: depths 0.31 m apart, 0 minutes of clicking added, 10 minutes unknown, 0 holes of the click table, 7.2 of 15.7 h before any sonar
+  sw19_241a: depths 0.13 m apart, 3 minutes of clicking added, 5 minutes unknown, 0 holes of the click table, 8.2 of 23.4 h before any sonar
+  sw19_241b: depths 0.13 m apart, 0 minutes of clicking added, 1 minutes unknown, 0 holes of the click table, 7.0 of 20.9 h before any sonar
+  sw19_245a: depths 0.10 m apart, 0 minutes of clicking added, 2 minutes unknown, 0 holes of the click table, 3.6 of 12.9 h before any sonar
+  sw19_248b: depths 0.11 m apart, 0 minutes of clicking added, 3 minutes unknown, 0 holes of the click table, 4.3 of 24.4 h before any sonar
+  sw19_250a: depths 0.13 m apart, 0 minutes of clicking added, 5 minutes unknown, 0 holes of the click table, 12.4 of 19.2 h before any sonar
+  sw19_253b: depths 0.21 m apart, 0 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 8.9 of 9.3 h before any sonar
+  sw19_253c: depths 0.13 m apart, 0 minutes of clicking added, 1 minutes unknown, 0 holes of the click table, 0.6 of 18.2 h before any sonar
+  sw19_254a: depths 0.11 m apart, 0 minutes of clicking added, 3 minutes unknown, 0 holes of the click table, 6.6 of 23.1 h before any sonar
+  sw19_255b: depths 0.15 m apart, 0 minutes of clicking added, 1 minutes unknown, 0 holes of the click table, 0.0 of 17.6 h before any sonar
+  sw19_255c: depths 0.12 m apart, 0 minutes of clicking added, 0 minutes unknown, 0 holes of the click table, 0.0 of 8.2 h before any sonar
+  sw19_259a: depths 0.14 m apart, 0 minutes of clicking added, 6 minutes unknown, 0 holes of the click table, 6.0 of 6.0 h before any sonar
+  sw19_259b: depths 0.08 m apart, 1 minutes of clicking added, 1 minutes unknown, 0 holes of the click table, 13.0 of 22.5 h before any sonar

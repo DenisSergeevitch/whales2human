@@ -1,0 +1,13 @@
+63 whale-days (42 boat, 21 tag), 189 dives, 22 whales, 27 dates, groups A 2016 8, F&U 2015 5, F&U 2016 7, J 2015 5, J 2016 10, R 2015 7, tag 21
+pairs of one whale on two dates: 106 (51 boat with boat, 46 boat with tag, 9 tag with tag) of 12 whales; pairs of two whales: 1788
+main: score -0.070, p 0.7089, own share 0.00 (0.00 to 0.55); made-up studies with share 0.75 that score as low: 0.9%
+VERDICT NO
+side lines, no vote
+  boat with boat: score -0.079, p 0.571, 51 pairs of one whale
+  boat with tag: score -0.085, p 0.764, 46 pairs of one whale
+  tag with tag: score -0.017, p 0.491, 9 pairs of one whale
+  dates more than 7 days apart: score -0.171, p 0.947, 75 pairs of one whale
+  dates in two years: score -0.257, p 0.986, 59 pairs of one whale
+  ranks in place of paces: score -0.056, p 0.635
+  names of tags dealt only inside a family: score -0.070, p 0.845, tag families of [1, 2, 3, 4, 5, 6] whale-days
+  one whale left out: score -0.127 to -0.035

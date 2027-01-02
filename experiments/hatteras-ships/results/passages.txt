@@ -1,0 +1,4 @@
+HAT2018-381: 14 known passages, 20 stretches, left over 0.36. One passage gives 43% of the sum of squares, without it 0.28
+ 30 new passages | chance that the upper end is below 0.32: 22%, 0.35: 30%, 0.38: 38%, 0.41: 46%
+ 75 new passages | chance that the upper end is below 0.32: 25%, 0.35: 35%, 0.38: 45%, 0.41: 56%
+150 new passages | chance that the upper end is below 0.32: 27%, 0.35: 38%, 0.38: 50%, 0.41: 62%

@@ -1,0 +1,16 @@
+rows 2888 blocks 221 time gaps 71
+fixed failure 211 before and at 0.582340480 -0.422787725 joins 0 mandatory 0 unanchored budget 0
+actual failure 195 before and at 0.150340197 -0.856965274 joins 20 mandatory 21 unanchored budget 0
+simple guarantee 28 bad rows 92 omissions
+one failure 208 before and at 0.869369138 -0.132524802 joins 1 mandatory 1 unanchored budget 0
+cheap failure 190 before and at 0.684217840 -0.342520128 joins 26 mandatory 26 unanchored budget 0
+single failure 195 before and at 0.150795882 -0.856509589 joins 19 mandatory 19 unanchored budget 0
+relax failure 178 before and at 0.648396945 -0.410426584 joins 43 mandatory 48 unanchored budget 0
+rows 1622 blocks 150 time gaps 23
+fixed failure 120 before and at 0.488443259 -0.511556741 joins 0 mandatory 0 unanchored budget 0
+actual failure 115 before and at 0.960040472 -0.039959528 joins 6 mandatory 6 unanchored budget 0
+simple guarantee 16 bad rows 55 omissions
+one failure 119 before and at 0.288443259 -0.711556741 joins 1 mandatory 1 unanchored budget 0
+cheap failure 115 before and at 0.960040472 -0.039959528 joins 6 mandatory 6 unanchored budget 0
+single failure 115 before and at 0.960040472 -0.039959528 joins 6 mandatory 6 unanchored budget 0
+relax failure 113 before and at 0.256339597 -0.743660403 joins 13 mandatory 13 unanchored budget 0

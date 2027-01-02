@@ -1,0 +1,6 @@
+independent directed, issued, scored: {'directed': 208, 'issued': 31, 'scored': 23}
+independent encounters: {'2014-04-29': 2, '2015-03-31/04-01': 21}
+H1 all row locators, targets and four forecasts agree; equal encounter MSE: {'base': 5.496996627, 'source': 1.414883248, 'receiver': 1.412064177, 'simple': 0.244327972, 'simple_source': 0.418697539, 'simple_receiver': 0.458223992}
+H2 all row locators, targets and four forecasts agree; equal encounter MSE: {'base': 0.153604233, 'source': 0.148026761, 'receiver': 0.148942603, 'simple': 0.001066378, 'simple_source': 0.001066494, 'simple_receiver': 0.00106817}
+H3 all row locators, targets and four forecasts agree; equal encounter MSE: {'base': 0.01674314, 'source': 0.020543083, 'receiver': 0.021555441, 'simple': 0.000392285, 'simple_source': 0.002392881, 'simple_receiver': 0.002376867}
+RECOUNT PASS

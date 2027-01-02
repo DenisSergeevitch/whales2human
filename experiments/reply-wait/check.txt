@@ -1,0 +1,5 @@
+margin 0.5 library 1043 median spacing 4.447 s
+blocks 40 rows 2560 identical pair and turn counts on all ten dates
+1000 draws each, original [0.55239531 0.52598513] independent [0.55166529 0.52551676]
+blocks 40 rows 1815 identical pair and turn counts on all ten dates
+1000 draws each, original [1.20160214 1.11472087] independent [1.19924411 1.1113026 ]

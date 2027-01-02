@@ -1,0 +1,8 @@
+BLE2018-384  forwards  161, reversed   7, days  34  enters
+BLE (tested): 24 encounters, more forwards in 21, more reversed in 1, sign test p = 1.1e-05; without the largest 120 forwards
+enter the listener test: BLE2018-384 
+101 of 161 codas there have another within 30 s
+BLE2018-384  forwards   21, reversed   5, days  14  enters
+BLE (tested): 14 encounters, more forwards in 11, more reversed in 1, sign test p = 0.0063; without the largest 15 forwards
+enter the listener test: BLE2018-384 
+4 of 21 codas there have another within 30 s

@@ -1,0 +1,29 @@
+The judge: whale 0: 8 places from 15 to 295 s, 754 m deep, whale 1: 7 places from 75 to 275 s, 710 m deep
+
+5 whales heard by single microphones, 3 of them are one of the judge's whales, 2 count. They are 2 of the 8 pairs of a whale and a microphone
+
+microphone, whale: minutes, clicks | the judge's whale (support, next) | distance m, true, wrong by | guess wrong by | depth m, true | clicks the judge knows, of this whale
+  G  0:  5,  390 | whale 1 (1.87, 0.25) | 1216, 1098, 11% | 15% | 682, 717 | 290, 275   no distance counted, score 3.19
+  G  1:  5,  414 | whale 0 (1.49, 0.23) | 1000, 1040, 4% | 8% | 659, 756 | 255, 223
+  H  0:  5,  251 | whale 1 (1.84, 0.7) | 4021, 4535, 12% | 24% | 509, 708 | 211, 178
+  I  0:  6,  337 | not sure, 1 (1.34, 0.68) | - | - | - | 266, 173   no distance counted
+  J  0:  6,  509 | not sure, 0 (0.91, 0.49) | - | - | - | 274, 168   no distance counted
+
+RULE 1  distance wrong by 8 (4 to 12) in 100, asked for: 20 or less, upper limit 30 or less, 20 or less without any one: TOO FEW
+        without microphone G: 12, microphone H: 4, whale 0: 12, whale 1: 4
+RULE 2  both echoes less the guess of 700 m by the surface echo alone: -8 (-12 to -4) in 100, asked for: below 0, also without any one: TOO FEW   [guess wrong by 16, with 430 m by 16]
+        without microphone G: -12, microphone H: -4, whale 0: -12, whale 1: -4
+RULE 3  depth wrong by 150 m, the guess of 700 m by 32 m, difference +118 (+41 to +195) m, asked for: below 0, also without any one: TOO FEW
+        without microphone G: +195, microphone H: +41, whale 0: +195, whale 1: +41
+
+SHAM  the copy of another whale of the same microphone, or of any if it has no other, 1,000 times by lot:
+   distance wrong by 74 in 100, as good as the real ones in 0 of 1000
+
+HEIGHT of the microphone over the ground: distance wrong by, in 100
+   4.0 m: 15, 4.5 m: 8, 5.0 m: 4, 5.5 m: 5, 6.0 m: 11, 6.5 m: 17
+
+RULE 4  1017 of 1296 clicks are of the right whale, 78 (67 to 90) in 100, asked for: 80 or more, lower limit 70 or more, 80 or more without any one: TOO FEW   [all clicks of the same minutes, not sorted: 52; only whales that the judge is sure of: 89]
+        without microphone G: 69, microphone H: 77, microphone I: 82, microphone J: 83, whale 0: 82, whale 1: 74
+        the limits draw 5 pairs of a whale and a microphone. With their 5 pieces drawn one by one: 67 to 90
+
+SIZE  the whale's own later pulse at two microphones, within .15 ms: the same whale 0 of 0, two whales 1 of 1

@@ -1,0 +1,7 @@
+inside,south: 4673 whales, 24 recorders, 673 pairs. 523 pairs on 103 days in 60 weeks have a stranger, in the middle 20. The weeks count like 20 equal ones, arms 1.28 times as long
+  nothing  size 0.00: pairs -0.00, strangers -0.00   more than the hour 0.7%, the hour is enough 0.0%, undecided 99.3%
+  place    size 1.63: pairs +0.29, strangers +0.27   more than the hour 1.8%, the hour is enough 35.9%, undecided 62.3%
+  clock    size 1.56: pairs +0.28, strangers +0.25   more than the hour 1.1%, the hour is enough 41.1%, undecided 57.8%
+  clock15  size 1.58: pairs +0.28, strangers +0.14   more than the hour 29.5%, the hour is enough 1.4%, undecided 69.1%
+  clock5   size 1.56: pairs +0.27, strangers +0.05   more than the hour 66.0%, the hour is enough 0.0%, undecided 34.0%
+  hours    size 1.56: pairs +0.28, strangers +0.00   more than the hour 86.2%, the hour is enough 0.0%, undecided 13.8%

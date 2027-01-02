@@ -1,0 +1,28 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+tag IDN B mapped disagree origins named_in_bounds mapped_in_bounds history X both
+sw061b 5586 407 371 0 402 402 368 304 131 117
+sw078a 5151 70 69 0 45 45 45 33 10 8
+sw078b 5133 9 8 0 9 9 8 0 0 0
+sw078c 6070 22 22 0 14 14 14 2 2 0
+sw085a 5151 199 196 0 198 198 195 122 33 22
+sw090a 5560 142 141 0 50 50 49 20 6 5
+sw090b 5151 40 40 0 13 13 13 10 3 1
+sw091a 5759 56 49 0 20 20 13 17 13 10
+sw091b 5726 54 54 0 5 5 5 4 1 0
+sw097a 5759 15 15 0 15 15 15 10 4 4
+sw100a 5981 25 25 0 23 23 23 9 1 0
+sw100b 5979 55 52 0 50 50 47 37 15 10
+sw103a 9999 47 47 0 47 0 0 0 0 0
+sw106a 5720 50 49 0 50 23 23 8 2 1
+sw106b 5719 35 34 0 33 33 32 17 6 4
+sw114a 5979 1 1 0 1 1 1 0 0 0
+sw114b 5987 28 28 0 28 28 28 12 0 0
+sw115b 5712 7 7 0 7 7 7 6 1 0
+sw119a 6052 59 59 0 4 4 4 0 0 0
+sw119b 5759 54 54 0 0 0 0 0 0 0
+sw133a 5987 31 31 0 21 21 21 13 6 5
+sw134a 5981 17 17 0 17 17 17 10 4 2
+named wearers by number of dates [(1, 9), (2, 3), (3, 2)]
+support [('A', 2353), ('A_known', 0), ('B', 1423), ('X', 238), ('both', 189), ('bounds_lost', 27), ('disagree', 0), ('history', 634), ('mapped', 1369), ('mapped_in_bounds', 928), ('named_in_bounds', 978), ('origins', 1052), ('unnamed', 47)]
+earlier A and witness A pairs with multiplicity [('different_ipi_gt4pct', 58), ('different_slot', 74), ('known_distinct', 0), ('pairs', 264), ('same_ipi_gt4pct', 79), ('same_slot', 190)]

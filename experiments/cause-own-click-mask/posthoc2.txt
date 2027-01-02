@@ -1,0 +1,156 @@
+POST HOC AFTER THE SECOND REVIEW (26 December 2026), chosen after the score
+
+A. gap (collided minus clean) with whole dates resampled, 2,000 draws, 95% interval
+all dates: o_n    planned statistic +1.0226 (+0.5436 to +1.5395)
+all dates: prior  planned statistic -0.1265 (-0.2390 to +0.0249)
+all dates: o_dur  planned statistic -0.0685 (-0.1380 to -0.0118)
+all dates: ofirst planned statistic +0.0151 (-0.0469 to +0.1092)
+all dates: ltprev planned statistic -0.0335 (-0.0725 to +0.0363)
+all dates: later  planned statistic +0.1228 (-0.0547 to +0.2521)
+all dates: o_n    inside single dates +0.8002 (+0.3768 to +1.6648)
+all dates: o_n    regression on p_hat, p_hat^2 and date +0.5255 (-0.0186 to +1.0664)
+all dates: prior  inside single dates -0.1048 (-0.1818 to +0.0633)
+all dates: prior  regression on p_hat, p_hat^2 and date -0.1326 (-0.2153 to -0.0164)
+development dates: o_n    planned statistic +1.0089 (+0.2974 to +1.8284)
+development dates: prior  planned statistic -0.1400 (-0.2024 to +0.0061)
+development dates: o_n    inside single dates +0.8509 (+0.3848 to +1.9459)
+development dates: o_n    regression on p_hat, p_hat^2 and date +0.5097 (-0.2255 to +0.9789)
+development dates: prior  inside single dates -0.0955 (-0.1681 to +0.1486)
+development dates: prior  regression on p_hat, p_hat^2 and date -0.1286 (-0.1876 to -0.0102)
+later dates: o_n    planned statistic +1.2156 (+0.1640 to +1.7038)
+later dates: prior  planned statistic -0.0036 (-0.2452 to +0.2407)
+later dates: o_n    inside single dates +0.5263 (-0.1599 to +1.4293)
+later dates: o_n    regression on p_hat, p_hat^2 and date +0.3959 (-0.9517 to +1.3415)
+later dates: prior  inside single dates -0.1552 (-0.3267 to +0.1266)
+later dates: prior  regression on p_hat, p_hat^2 and date -0.1228 (-0.3035 to +0.1697)
+without 2015-03-02: o_n    planned statistic +1.0642 (+0.4736 to +1.6779)
+without 2015-03-02: prior  planned statistic -0.1199 (-0.2640 to +0.0705)
+without 2015-03-02: o_n    inside single dates +1.1013 (+0.2909 to +1.7966)
+without 2015-03-02: o_n    regression on p_hat, p_hat^2 and date +0.5345 (-0.1998 to +1.2175)
+without 2015-03-02: prior  inside single dates -0.0675 (-0.2017 to +0.1013)
+without 2015-03-02: prior  regression on p_hat, p_hat^2 and date -0.1330 (-0.2346 to +0.0065)
+all dates, 10 bands: o_n    +0.9190 (+0.5116 to +1.3261)
+all dates, 10 bands: prior  -0.1257 (-0.2413 to +0.0122)
+all dates, 20 bands: o_n    +0.7173 (+0.3735 to +1.0398)
+all dates, 20 bands: prior  -0.1186 (-0.2242 to +0.0134)
+dates joined when they share a wearer IDN: 8 groups from 14 dates: 2014-04-24 + 2016-05-12; 2014-04-29 + 2015-04-01 + 2015-04-07; 2015-03-19 + 2015-03-26 + 2015-03-31; 2015-04-10 + 2016-05-13
+joined groups resampled: o_n    planned statistic +1.0226 (+0.6356 to +1.3612)
+joined groups resampled: prior  planned statistic -0.1265 (-0.2123 to +0.0423)
+
+B. centre of the shuffled values of the planned permutation (5,000 shuffles, seed 2)
+all dates: o_n    n=673 observed +1.0226 centre +0.3423 spread 0.2106 two-sided p about zero 0.0002, about the centre 0.0010; inside single dates +0.8002
+all dates: prior  n=673 observed -0.1265 centre -0.0374 spread 0.0325 two-sided p about zero 0.0050, about the centre 0.0066; inside single dates -0.1048
+all dates: o_dur  n=673 observed -0.0685 centre -0.0474 spread 0.0207 two-sided p about zero 0.1514, about the centre 0.3097; inside single dates -0.0249
+all dates: ofirst n=673 observed +0.0151 centre +0.0285 spread 0.0371 two-sided p about zero 0.7936, about the centre 0.7832; inside single dates -0.0157
+all dates: ltprev n=628 observed -0.0335 centre -0.0245 spread 0.0453 two-sided p about zero 0.5191, about the centre 0.8468; inside single dates -0.0105
+all dates: later  n=673 observed +0.1228 centre +0.1228 spread 0.0000 two-sided p about zero 1.0000, about the centre 1.0000; inside single dates +0.0000
+all dates: Y      n=281 observed +0.0485 centre +0.0173 spread 0.0322 two-sided p about zero 0.2669, about the centre 0.4401; inside single dates +0.0419
+development dates: o_n    n=538 observed +1.0089 centre +0.2140 spread 0.2483 two-sided p about zero 0.0002, about the centre 0.0012; inside single dates +0.8509
+development dates: prior  n=538 observed -0.1400 centre -0.0509 spread 0.0392 two-sided p about zero 0.0158, about the centre 0.0236; inside single dates -0.0955
+development dates: o_dur  n=538 observed -0.0376 centre -0.0271 spread 0.0250 two-sided p about zero 0.3503, about the centre 0.6725; inside single dates -0.0113
+development dates: ofirst n=538 observed -0.0282 centre +0.0011 spread 0.0453 two-sided p about zero 0.5531, about the centre 0.5531; inside single dates -0.0314
+development dates: ltprev n=508 observed -0.0419 centre -0.0234 spread 0.0574 two-sided p about zero 0.5155, about the centre 0.7588; inside single dates -0.0197
+development dates: Y      n=209 observed +0.0791 centre +0.0130 spread 0.0411 two-sided p about zero 0.1034, about the centre 0.1456; inside single dates +0.0755
+later dates: o_n    n=135 observed +1.2156 centre +0.8444 spread 0.5171 two-sided p about zero 0.2567, about the centre 0.5083; inside single dates +0.5263
+later dates: prior  n=135 observed -0.0036 centre +0.1058 spread 0.0697 two-sided p about zero 1.0000, about the centre 0.1268; inside single dates -0.1552
+later dates: o_dur  n=135 observed -0.0888 centre -0.0194 spread 0.0446 two-sided p about zero 0.0702, about the centre 0.1210; inside single dates -0.0984
+later dates: ofirst n=135 observed +0.1088 centre +0.0603 spread 0.0765 two-sided p about zero 0.3537, about the centre 0.6303; inside single dates +0.0688
+later dates: ltprev n=120 observed -0.0450 centre -0.0731 spread 0.0562 two-sided p about zero 0.7391, about the centre 0.5951; inside single dates +0.0410
+later dates: Y      n=72 observed -0.0037 centre +0.0644 spread 0.0600 two-sided p about zero 1.0000, about the centre 0.5379; inside single dates -0.1181
+without 2015-03-02: o_n    n=410 observed +1.0642 centre +0.1894 spread 0.3379 two-sided p about zero 0.0034, about the centre 0.0110; inside single dates +1.1013
+without 2015-03-02: prior  n=410 observed -0.1199 centre -0.0662 spread 0.0362 two-sided p about zero 0.0920, about the centre 0.1360; inside single dates -0.0675
+without 2015-03-02: o_dur  n=410 observed -0.0903 centre -0.0587 spread 0.0271 two-sided p about zero 0.1194, about the centre 0.2422; inside single dates -0.0398
+without 2015-03-02: ofirst n=410 observed +0.0367 centre +0.0536 spread 0.0479 two-sided p about zero 0.7079, about the centre 0.8102; inside single dates -0.0212
+without 2015-03-02: ltprev n=370 observed -0.0195 centre -0.0231 spread 0.0364 two-sided p about zero 0.6663, about the centre 0.9240; inside single dates +0.0046
+without 2015-03-02: later  n=410 observed +0.1082 centre +0.1082 spread 0.0000 two-sided p about zero 1.0000, about the centre 1.0000; inside single dates +0.0000
+without 2015-03-02: Y      n=168 observed +0.0277 centre +0.0317 spread 0.0399 two-sided p about zero 0.7974, about the centre 1.0000; inside single dates -0.0064
+outcome inside single dates, all dates: n=281 +0.0419 (-0.1412 to +0.0867)
+outcome inside single dates, later dates: n=72 -0.1181 (-0.4849 to +0.0870)
+outcome inside single dates, without 2015-03-02: n=168 -0.0064 (-0.1971 to +0.0916)
+
+C. room for an effect
+copy excess all: n=281 +0.0252 (+0.0087 to +0.0610)
+copy excess after a collision: n=166 +0.0312 (+0.0027 to +0.0750)
+copy excess after a clean overlap: n=115 +0.0165 (-0.0187 to +0.0679)
+clean share of eligible cases 0.409; smallest detectable effect 0.1533
+overall excess at its estimate +0.0252: cases needed 10406; if a collision removed all copying the clean excess would be +0.0616, cases needed 1743
+overall excess at its lower end +0.0087: cases needed 86872; if a collision removed all copying the clean excess would be +0.0213, cases needed 14550
+overall excess at its upper end +0.0610: cases needed 1776; if a collision removed all copying the clean excess would be +0.1490, cases needed 297
+
+D. made-up table: phase from the 152 shifts, near pairs entered at one time at the rates that give the observed bins
+marks within 20 ms: observed 550 expected 538.0; under 1 ms 192 against 26.9; 1 to 20 ms 358 against 511.0
+mean marks per bin in the made-up table: [179.7, 42.1, 83.3, 232.9, 491.1] observed [192, 42, 83, 233, 479]
+A1 ratio: real table 0.985, made-up table mean 1.000 (95% of 152 shifts 0.929 to 1.051)
+only 1 to 20 ms counted: real table 0.709, made-up table mean 0.789 (95% of 152 shifts 0.721 to 0.863)
+overlaps with a mark under 1 ms dropped: real table 0.676, made-up table mean 0.794 (95% of 152 shifts 0.707 to 0.876)
+no fault at all, overlaps with a mark under 1 ms dropped: 0.975
+
+E. credits, attachment and tags per date
+wearer rows credited to two wearers on one date: 109 of 1423; cases using one as W 10, as next coda 10, either 11
+cases reaching into time off the whale: 7 {'2014-04-16': 7}
+cases whose overlap is also a case on another tag: same roles 6, roles swapped 10
+one tag per date: 585 cases, most tags on one date 1; dates in the table 14, dates with Focal 14, dates with a case 14
+
+=== planned gates without disputed wearer credits ===
+cases 662 dates 14 tags 20 C=1 321 sum p_hat 330.09
+A1 R = 0.972  95% date CI 0.858 to 1.157  pass=True
+A2 o_n     n=662 diff=+1.0483 SMD=+0.296 perm p=0.0020
+A2 o_dur   n=662 diff=-0.0746 SMD=-0.223 perm p=0.1648
+A2 prior   n=662 diff=-0.1341 SMD=-0.273 perm p=0.0030
+A2 ofirst  n=662 diff=+0.0147 SMD=+0.029 perm p=0.7692
+A2 ltprev  n=619 diff=-0.0369 SMD=-0.067 perm p=0.5215
+A2 later   n=662 diff=+0.1286 SMD=+0.326 perm p=1.0000
+A2 pass=False (min p 0.0020)
+eligible (W type != O type): 314 with next wearer coda: 276 abstain (no next coda in 10 s): 38
+Y rate C=1: 0.130 (n=162) C=0: 0.079 (n=114)
+OUTCOME MH risk difference +0.0520  95% date CI -0.1162 to +0.1226  SE 0.0561  one-sided perm p=0.7872
+F copy excess E = +0.0257 (Y 0.1087 vs decoy 0.0830, n=276)  95% date CI +0.0089 to +0.0636
+F MDE = 0.1572  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=342 RD -0.1506  95% date CI -0.2741 to +0.0851
+STAGE 5 found passes: False
+o_n gap with whole dates resampled +1.0483 (+0.5789 to +1.5653)
+prior gap with whole dates resampled -0.1341 (-0.2461 to +0.0164)
+
+=== planned gates without time off the whale ===
+cases 666 dates 14 tags 20 C=1 327 sum p_hat 331.5
+A1 R = 0.986  95% date CI 0.863 to 1.174  pass=True
+A2 o_n     n=666 diff=+0.9022 SMD=+0.278 perm p=0.0020
+A2 o_dur   n=666 diff=-0.0716 SMD=-0.214 perm p=0.1499
+A2 prior   n=666 diff=-0.1317 SMD=-0.268 perm p=0.0060
+A2 ofirst  n=666 diff=+0.0175 SMD=+0.035 perm p=0.7672
+A2 ltprev  n=621 diff=-0.0321 SMD=-0.058 perm p=0.5495
+A2 later   n=666 diff=+0.1253 SMD=+0.316 perm p=1.0000
+A2 pass=False (min p 0.0020)
+eligible (W type != O type): 312 with next wearer coda: 275 abstain (no next coda in 10 s): 37
+Y rate C=1: 0.129 (n=163) C=0: 0.080 (n=112)
+OUTCOME MH risk difference +0.0477  95% date CI -0.1170 to +0.1186  SE 0.0557  one-sided perm p=0.9011
+F copy excess E = +0.0269 (Y 0.1091 vs decoy 0.0822, n=275)  95% date CI +0.0105 to +0.0632
+F MDE = 0.1559  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=344 RD -0.1476  95% date CI -0.2707 to +0.0937
+STAGE 5 found passes: False
+o_n gap with whole dates resampled +0.9022 (+0.4323 to +1.4251)
+prior gap with whole dates resampled -0.1317 (-0.2430 to +0.0152)
+
+=== planned gates without either ===
+cases 655 dates 14 tags 20 C=1 317 sum p_hat 325.65
+A1 R = 0.973  95% date CI 0.857 to 1.160  pass=True
+A2 o_n     n=655 diff=+0.9232 SMD=+0.281 perm p=0.0010
+A2 o_dur   n=655 diff=-0.0778 SMD=-0.233 perm p=0.1399
+A2 prior   n=655 diff=-0.1392 SMD=-0.284 perm p=0.0030
+A2 ofirst  n=655 diff=+0.0172 SMD=+0.034 perm p=0.7632
+A2 ltprev  n=612 diff=-0.0358 SMD=-0.065 perm p=0.5075
+A2 later   n=655 diff=+0.1312 SMD=+0.332 perm p=1.0000
+A2 pass=False (min p 0.0010)
+eligible (W type != O type): 307 with next wearer coda: 270 abstain (no next coda in 10 s): 37
+Y rate C=1: 0.132 (n=159) C=0: 0.081 (n=111)
+OUTCOME MH risk difference +0.0514  95% date CI -0.1205 to +0.1242  SE 0.0572  one-sided perm p=0.8771
+F copy excess E = +0.0274 (Y 0.1111 vs decoy 0.0837, n=270)  95% date CI +0.0106 to +0.0649
+F MDE = 0.1601  verdict = too weak
+PLACEBO (W starts first, W type == O type) n=338 RD -0.1526  95% date CI -0.2760 to +0.0826
+STAGE 5 found passes: False
+o_n gap with whole dates resampled +0.9232 (+0.4585 to +1.4423)
+prior gap with whole dates resampled -0.1392 (-0.2501 to +0.0085)
+
+F. the 10 ms window in the two programs
+one case with 91 of 152 shifts colliding in score.py and 92 in check2.py; band 2 against 3 (limit 0.6 = 91.2 shifts)
+cases in different bands: 1; cases with p_hat exactly 0.4: 0

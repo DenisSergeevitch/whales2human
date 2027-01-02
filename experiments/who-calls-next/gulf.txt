@@ -1,0 +1,19 @@
+4002 calls in 118 encounters, 75 echoes left out, 5954 runs of a whale that clicks alone
+
+60 encounters with both kinds of pairs, 620 next calls after 0.6 to 2.5 s, 1095 after 2.5 to 10.0 s
+   likeness in parts of what two halves of one call have: 0.59 and 0.49, one whale alone 0.83 and 0.78, calls 1 to 5 minutes apart 0.25
+   the same whale calls next after a short pause in 58% (50% to 66%), after a long one in 45% (39% to 51%)
+   step -13 points (-20 to -6), if a whale stayed as like itself over a long pause as over a short one -17 points (-24 to -10), off Dominica +36
+   NO STEP LIKE THE ONE OFF DOMINICA
+
+Without the biggest encounter: step -14 points (-20 to -6), flat reading -18 (-24 to -10)
+
+Without a vote, all pairs alike. Of what two halves have: other days 0.07, 1 to 5 minutes apart 0.22, two calls at once 0.26 (42 pairs)
+One half of a call finds its other half against a call at the same time in 95%, one 1 to 5 minutes apart in 96%, one of another day in 97%
+   pause, s   pairs encounters  alike  one whale alone  the same whale
+    0.6 to 1.5    232     49      0.57   0.84             57% (47% to 67%)
+    1.5 to 2.5    388     55      0.56   0.82             57% (50% to 65%)
+    2.5 to   4    418     67      0.53   0.81             54% (47% to 60%)
+    4.0 to   6    297     60      0.48   0.78             47% (37% to 55%)
+    6.0 to  10    380     67      0.43   0.75             41% (33% to 47%)
+   10.0 to  30    703     78      0.39   0.72             35% (26% to 43%)

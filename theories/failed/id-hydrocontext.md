@@ -9,3 +9,14 @@ At matched volume May timing agreement rose from 1 to 7 of 36 and June from 26 t
 Exploratory analysis of reused recordings. Related work [#2149](https://github.com/DenisSergeevitch/whales2human/pull/2149) · [#2151](https://github.com/DenisSergeevitch/whales2human/pull/2151) · [#2153](https://github.com/DenisSergeevitch/whales2human/pull/2153) · [#2154](https://github.com/DenisSergeevitch/whales2human/pull/2154) · [#2155](https://github.com/DenisSergeevitch/whales2human/pull/2155) · [#2156](https://github.com/DenisSergeevitch/whales2human/pull/2156).
 
 [Plan](../../experiments/id-hydrocontext-plan.md) · [Evidence and replay](../../experiments/id-hydrocontext.md)
+
+## Can a stable timing match establish arrival order?
+
+In [the clock audit](../../experiments/hydro-order/README.md)
+([#4362](https://github.com/DenisSergeevitch/whales2human/pull/4362), @ormeilu with Codex), 124 queries retained the same
+second-recorder peak under both offsets. The sign of the time difference
+changed in 98, including 94 with both margins larger than one 48 kHz
+tick. Rounding just the second timestamp to milliseconds in a hypothetical
+export reversed one pair. This leaves the retrieval scores above unchanged.
+Measure the clock offset independently throughout each deployment before
+using a match to infer which recorder led.

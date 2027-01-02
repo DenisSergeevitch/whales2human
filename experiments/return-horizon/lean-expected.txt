@@ -1,0 +1,22 @@
+Horizon.brier (p q y a : Rat) :
+  (p - y) * (p - y) - (p + a * (q - p) - y) * (p + a * (q - p) - y) =
+    move a ((p - y) * (p - y) - (q - y) * (q - y)) ((p - q) * (p - q))
+Horizon.flip (p q : Rat) : (p - 1) * (p - 1) - (q - 1) * (q - 1) - (p * p - q * q) = 2 * (q - p)
+Horizon.square (x : Rat) : 0 ≤ x * x
+Horizon.point (a g d u : Rat) (ha : 0 ≤ a) (hb : a ≤ 1) (hd : 0 ≤ d) (h₀ : d ≤ 4 * u) (h₁ : 4 * g + d ≤ 4 * u) :
+  move a g d ≤ u
+Horizon.rowBound (s : Row) (u : Rat) (v : Valid u s) : s.weight * first s + s.weight * second s ≤ 2 * u * s.weight
+Horizon.summed (xs : List Row) (u : Rat) (v : ∀ (s : Row), s ∈ xs → Valid u s) :
+  total first xs + total second xs ≤ 2 * u * total (fun x => 1) xs
+Horizon.ceiling (xs : List Row) (u : Rat) (v : ∀ (s : Row), s ∈ xs → Valid u s) (mass : total (fun x => 1) xs = 1) :
+  total first xs ≤ u ∨ total second xs ≤ u
+Horizon.safeFactor (p q t f₀ f₁ : Rat) (h₀ : (1 - p) * f₀ = 1 - q) (h₁ : p * f₁ = q) (side : (t - p) * (f₁ - f₀) ≤ 0) :
+  (1 - t) * f₀ + t * f₁ ≤ 1
+'Horizon.brier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.rowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.summed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.safeFactor' depends on axioms: [propext, Classical.choice, Quot.sound]

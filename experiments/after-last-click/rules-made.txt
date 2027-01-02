@@ -1,0 +1,4 @@
+single cases: as they should be
+watches to an hour, put in [12.3  9.4  7.4  6.1] read [12.4  9.4  7.5  6.2]
+longer watches,     put in [9.4 6.1 3.7 1.3 0. ] read [9.4 6.2 3.8 1.4 0. ]
+delays,             put in [29.  11.9  6.1  5.2  5.   5. ] read [29.  12.   6.   5.2  5.   5. ]

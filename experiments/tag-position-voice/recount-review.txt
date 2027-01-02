@@ -1,0 +1,28 @@
+01-04-2015 ('sw091a', 'sw091b') links 60
+29-04-2014 ('sw119a', 'sw119b') links 75
+31-03-2015 ('sw090a', 'sw090b') links 176
+same<=2.0 other>=6.0: cases 0 on 0 pairs; spacing 0, R1 0; other later 0 (spacing 0); P1 False
+same<=0.5 other>=1.5: cases 20 on 3 pairs; spacing 16, R1 19; other later 1 (spacing 1); P1 False
+-- post hoc after review --
+  all pairs: 01-04-2015 sw091a-sw091b links 60
+  all pairs: 10-04-2015 sw100a-sw100b links 1
+  all pairs: 12-05-2016 sw133a-sw133b links 9
+  all pairs: 16-04-2014 sw106a-sw106b links 0
+  all pairs: 19-03-2015 sw078a-sw078b links 0
+  all pairs: 19-03-2015 sw078a-sw078c links 9
+  all pairs: 19-03-2015 sw078b-sw078c links 4
+  all pairs: 24-04-2014 sw114a-sw114b links 0
+  all pairs: 29-04-2014 sw119a-sw119b links 75
+  all pairs: 31-03-2015 sw090a-sw090b links 176
+  label ('--', 'A first') 20
+  label ('--', 'B first') 23
+  label ('--', 'middle') 63
+  label ('-B', 'A first') 7
+  label ('-B', 'B first') 20
+  label ('-B', 'middle') 28
+  label ('A-', 'A first') 44
+  label ('A-', 'B first') 4
+  label ('A-', 'middle') 51
+  label ('AB', 'A first') 1
+  label ('AB', 'B first') 21
+  label ('AB', 'middle') 29

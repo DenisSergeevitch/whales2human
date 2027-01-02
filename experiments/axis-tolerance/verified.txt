@@ -1,0 +1,14 @@
+vertical sign -1
+pieces depth leaves 460 5 495
+min depth, min/max spacing, speed and accel ceilings 0.465129000 4.901438047 19.366452492 1.924071493 1.999710556
+max depth error 0.805985236
+min emission separation ms 11.068924591
+min timing, triangle margins m 0.027553762 0.171621304
+max proxy discrepancy m 0.167408296
+vertical sign 1
+pieces depth leaves 460 3 503
+min depth, min/max spacing, speed and accel ceilings 0.446697000 6.069291213 19.553252156 2.053402315 1.999461410
+max depth error 0.671684281
+min emission separation ms 11.069908602
+min timing, triangle margins m 0.081622477 0.269284549
+max proxy discrepancy m 0.174308980

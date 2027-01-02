@@ -1,0 +1,71 @@
+matched shared_hits shared_bins scored_hits link_bins 651 590 26 588 51
+lag_ms 537 median p95 0.08000 1.42800
+angle_deg 537 median p95 0.80609 2.40629
+scenario A_file units empty abstain lag extra fixed open direction gradient
+primary 1446 22 0 0 0 0 22 0 0 0
+file minute bin link hits status [i,j:lag,direction,gradient excess_m]
+1446 1 0 1 17 fixed
+1446 1 0 2 8 fixed
+1446 1 2 1 9 fixed
+1446 1 2 2 12 fixed
+1446 1 3 1 15 fixed
+1446 1 3 2 18 fixed
+1446 1 4 1 5 fixed
+1446 1 4 2 12 fixed
+1446 1 5 1 11 fixed
+1446 1 5 2 11 fixed
+1446 2 0 1 16 fixed
+1446 2 0 2 9 fixed
+1446 2 1 1 11 fixed
+1446 2 1 2 18 fixed
+1446 2 2 1 3 fixed
+1446 2 2 2 18 fixed
+1446 2 3 1 12 fixed
+1446 2 3 2 19 fixed
+1446 2 4 1 22 fixed
+1446 2 4 2 10 fixed
+1446 2 5 1 23 fixed
+1446 2 5 2 9 fixed
+primary 1506 29 0 0 0 0 17 12 0 0
+file minute bin link hits status [i,j:lag,direction,gradient excess_m]
+1506 0 0 1 3 fixed
+1506 0 0 2 4 fixed
+1506 0 1 1 14 fixed
+1506 0 1 2 10 fixed
+1506 0 2 1 16 open
+1506 0 2 2 6 open
+1506 0 4 1 15 open
+1506 0 4 2 12 fixed
+1506 0 5 1 19 fixed
+1506 0 5 2 7 fixed
+1506 1 0 1 14 open
+1506 1 0 2 7 open
+1506 1 1 1 10 open
+1506 1 1 2 3 open
+1506 1 2 1 9 fixed
+1506 1 2 2 7 open
+1506 1 3 1 9 fixed
+1506 1 4 1 12 fixed
+1506 1 4 2 9 fixed
+1506 1 5 1 17 open
+1506 1 5 2 6 open
+1506 2 0 1 15 fixed
+1506 2 0 2 3 fixed
+1506 2 1 1 16 open
+1506 2 1 2 14 fixed
+1506 2 2 1 17 fixed
+1506 2 2 2 15 open
+1506 2 3 1 7 fixed
+1506 2 3 2 4 fixed
+near 1446 22 0 0 0 0 22 0 0 0
+near 1506 29 0 0 0 0 17 12 0 0
+far 1446 22 0 0 0 0 22 0 0 0
+far 1506 29 0 0 0 2 17 10 0 2
+fast 1446 22 0 0 0 0 22 0 0 0
+fast 1506 29 0 0 0 0 17 12 0 0
+wide 1446 22 0 0 0 0 22 0 0 0
+wide 1506 29 0 0 0 0 29 0 0 0
+reverse 1446 22 0 0 0 0 22 0 0 0
+reverse 1506 29 0 0 0 0 17 12 0 0
+rotate 1446 22 0 0 0 0 22 0 0 0
+rotate 1506 29 0 0 0 2 17 10 0 2

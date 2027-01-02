@@ -1,0 +1,13 @@
+461 links. First exclusions {'outside': 20, 'partial or multiple': 7, 'count or incomplete': 34, 'shared click': 20, 'neither focal': 170, 'pulse': 18, 'gaps': 19, 'both focal': 51, 'coverage': 8, 'overlap': 44}
+119 10 eligible, 6 kept, 2 stricter credit, 5 isolated
+090 61 eligible, 39 kept, 26 stricter credit, 27 isolated
+091 40 eligible, 24 kept, 19 stricter credit, 18 isolated
+078 3 eligible, 1 kept, 0 stricter credit, 1 isolated
+Opening statistic distinguishes 63 of 63 middle swaps.
+shift=+0.0 backward=False prefix checks 69, missing (day,C<-.4,reason) {}
+Post hoc. Neither model receives endpoints or opening asymmetry.
+comparison       n    persist     B_only      joint      order       free      gain     W/T/L
+pooled          69 0.02185679 0.02259060 0.02268905 0.02290750 0.02360745   -0.963%  11/45/13
+119              6 0.02618414 0.01642928 0.02030075 0.02030075 0.02136160   +0.000%     0/6/0
+090             39 0.02733083 0.03045256 0.03021385 0.03021385 0.03125286   +0.000%    0/39/0
+091             24 0.01205540 0.02088994 0.01755256 0.01820789 0.01820789   -3.734%   11/0/13

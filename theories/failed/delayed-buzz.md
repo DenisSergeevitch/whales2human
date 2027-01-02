@@ -6,6 +6,13 @@ using a partner's earlier clicks helped two pairs and hurt two.
 Removing one pair reversed the overall sign. The small gain came
 entirely from minutes with **no** marked buzz start in the donor window.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots, or the affected dives left out, the forecast
+helps one pair and hurts three. The delay still fails.
+
 A feeding buzz is a rapid burst of echolocation clicks. It can mark a
 prey capture attempt. In [the original three-tag study](shared-foraging.md)
 a recent buzz failed to improve prediction. A control ten minutes
@@ -14,6 +21,8 @@ earlier saved .000171 Brier on one day. Its rotation tail rose from
 window in advance for [new recordings](../../SOURCES.md#s160w-norway-2019-paired-tags).
 A favorable result could reflect the same prey layer or a shared
 disturbance without either whale responding to the other.
+
+**Tried on planted answers, 25 December 2026:** this test [was given whales that answer. How often it notices them, and what its number still says, is in the tables](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
 
 ## A distinct source of paired observations
 

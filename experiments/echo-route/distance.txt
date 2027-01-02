@@ -1,0 +1,21 @@
+one common assignment at 10150/59993 m/s -0.001197937
+distance 0 shallow at zero False
+attributed +0.239300373
+remainder -0.123875783 positive zero negative 9 4 60
+calendar 59 largest 3 delete range -0.128669795 -0.113538427
+deployment 16 largest 10 delete range -0.131819216 -0.107278977
+distance 0 shallow at zero True
+attributed +0.236953626
+remainder -0.121529036 positive zero negative 9 4 60
+calendar 59 largest 3 delete range -0.126290455 -0.111458124
+deployment 16 largest 10 delete range -0.129299914 -0.105235318
+distance 1000 shallow at zero False
+attributed +0.233135953
+remainder -0.117711363 positive zero negative 10 4 59
+calendar 59 largest 3 delete range -0.122975454 -0.107203110
+deployment 16 largest 10 delete range -0.125253291 -0.100250735
+distance 1000 shallow at zero True
+attributed +0.231049479
+remainder -0.115624889 positive zero negative 10 4 59
+calendar 59 largest 3 delete range -0.120921661 -0.105390412
+deployment 16 largest 10 delete range -0.123047310 -0.098503949

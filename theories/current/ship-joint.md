@@ -1,0 +1,7 @@
+# T-4352 · What could one source direction add to a ship passage?
+
+28 December 2026 · @ormeilu · [#4352](https://github.com/DenisSergeevitch/whales2human/pull/4352) · [Plan before calculation](https://github.com/ormeilu/whales2human/blob/357809e9acea0d5b25cec39ff48c89268c57691e/experiments/ship-joint/plan.md) · [Results and replay](../../experiments/ship-joint/README.md)
+
+[The four lengths in T-3541](ship-separation.md) can predict similar arrival times. On the [AR40 navigation track](../../SOURCES.md#s3417n-ar40-navigation-and-soundings) every pair admits a shared record at 1 ms when orientation and a constant clock offset are unknown. If the source and first receiver were located exactly, one three-dimensional direction accurate to 1° at the second receiver near the start would distinguish 89 m from 212, 258 and 278 m. Even 208 such directions with the delays leave possible ambiguities among the three longer spacings.
+
+The error limits are assumptions. We reused one departure, with no independent acoustic calibration. To test the model, measure emissions from a located transmitter on a different approach, with surveyed receiver positions, depths, orientations and clock histories. Identify direct paths separately from reflections. Check the joint errors across that passage before using them on a further track. For [movement forecasts](listener-summary.md), assigning a signal to a second whale and observing its prior movement remain separate requirements.

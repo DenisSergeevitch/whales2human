@@ -1,0 +1,112 @@
+Stage B. The same clicks with the corrected directions. Exploratory. Not a new test. 2023 decides nothing.
+
+Stage A score, same clicks, directions turned back
+2022+2024
+6349 recordings, 755 bouts in 629 recordings on 207 days
+  1. listeners, clicking after minus before      -0.011  95% [-0.028, +0.003]  1078 listeners at 528 beginnings, 54 weeks. Before: 0.275 of the time
+     random moments of the same recordings       +0.001, 95% of them between -0.014 and +0.015
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording -0.015  95% [-0.051, +0.020]  0.130 against 0.145, 755 bouts, 62 weeks
+    -> NOT ANSWERED, at most half as often again
+Without a vote
+  the caller's own usual clicks, after minus before -0.042  95% [-0.057, -0.028]  a whale that does change
+  30 s before and after                          -0.018  95% [-0.038, -0.000]  1234 listeners
+  120 s before and after                         +0.002  95% [-0.014, +0.017]  721 listeners
+  listeners that clicked a quarter of the time   -0.147  95% [-0.169, -0.124]  503. Random moments -0.123
+  the louder half of the callers                 -0.012  95% [-0.032, +0.007]  535 listeners
+  pace of the listeners, change of its logarithm -0.014  95% [-0.040, +0.014]  156 listeners
+  hunting whales 1 to 2 hours after a bout       +0.101  95% [-0.014, +0.217]  1.12 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.081  95% [-0.022, +0.189]  0.89 whales on average
+  hunting whales 8 to 24 hours after a bout      +0.008  95% [-0.058, +0.080]  0.72 whales on average
+
+2023
+3030 recordings, 344 bouts in 282 recordings on 84 days
+  1. listeners, clicking after minus before      -0.015  95% [-0.035, +0.009]  574 listeners at 235 beginnings, 25 weeks. Before: 0.286 of the time
+     random moments of the same recordings       -0.004, 95% of them between -0.024 and +0.017
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording +0.017  95% [-0.051, +0.085]  0.169 against 0.151, 344 bouts, 30 weeks
+    -> open
+Without a vote
+  the caller's own usual clicks, after minus before -0.026  95% [-0.048, -0.008]  a whale that does change
+  30 s before and after                          -0.008  95% [-0.026, +0.015]  654 listeners
+  120 s before and after                         -0.019  95% [-0.035, +0.001]  384 listeners
+  listeners that clicked a quarter of the time   -0.117  95% [-0.151, -0.076]  293. Random moments -0.124
+  the louder half of the callers                 -0.019  95% [-0.049, +0.014]  278 listeners
+  pace of the listeners, change of its logarithm -0.002  95% [-0.024, +0.018]  95 listeners
+  hunting whales 1 to 2 hours after a bout       +0.150  95% [-0.055, +0.338]  1.49 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.197  95% [-0.055, +0.462]  1.24 whales on average
+  hunting whales 8 to 24 hours after a bout      +0.111  95% [-0.075, +0.340]  1.05 whales on average
+
+2022 recordings 3654, admitted clicks 2117486, admitted with echo true 4275, bouts 434, listeners 676, caller rows left out 0
+2023 recordings 3030, admitted clicks 2061060, admitted with echo true 4835, bouts 356, listeners 703, caller rows left out 0
+2024 recordings 2695, admitted clicks 1514301, admitted with echo true 6001, bouts 316, listeners 604, caller rows left out 0
+
+score stage B, corrected directions
+2022+2024
+6349 recordings, 750 bouts in 622 recordings on 206 days
+  1. listeners, clicking after minus before      -0.015  95% [-0.033, -0.001]  1065 listeners at 523 beginnings, 54 weeks. Before: 0.278 of the time
+     random moments of the same recordings       -0.001, 95% of them between -0.018 and +0.014
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording -0.010  95% [-0.045, +0.022]  0.129 against 0.140, 750 bouts, 60 weeks
+    -> NOT ANSWERED, at most half as often again
+Without a vote
+  the caller's own usual clicks, after minus before -0.040  95% [-0.055, -0.027]  a whale that does change
+  30 s before and after                          -0.020  95% [-0.039, -0.002]  1220 listeners
+  120 s before and after                         +0.001  95% [-0.016, +0.015]  727 listeners
+  listeners that clicked a quarter of the time   -0.144  95% [-0.168, -0.121]  517. Random moments -0.121
+  the louder half of the callers                 -0.012  95% [-0.032, +0.006]  524 listeners
+  pace of the listeners, change of its logarithm -0.013  95% [-0.042, +0.015]  158 listeners
+  hunting whales 1 to 2 hours after a bout       +0.105  95% [-0.010, +0.218]  1.11 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.110  95% [-0.001, +0.233]  0.89 whales on average
+  hunting whales 8 to 24 hours after a bout      +0.020  95% [-0.050, +0.098]  0.71 whales on average
+
+2023
+3030 recordings, 356 bouts in 295 recordings on 89 days
+  1. listeners, clicking after minus before      -0.023  95% [-0.035, -0.007]  580 listeners at 237 beginnings, 25 weeks. Before: 0.281 of the time
+     random moments of the same recordings       -0.002, 95% of them between -0.021 and +0.016
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording +0.029  95% [-0.032, +0.089]  0.166 against 0.137, 356 bouts, 30 weeks
+    -> open
+Without a vote
+  the caller's own usual clicks, after minus before -0.031  95% [-0.057, -0.013]  a whale that does change
+  30 s before and after                          -0.015  95% [-0.029, +0.001]  677 listeners
+  120 s before and after                         -0.022  95% [-0.041, -0.003]  378 listeners
+  listeners that clicked a quarter of the time   -0.142  95% [-0.170, -0.106]  286. Random moments -0.123
+  the louder half of the callers                 -0.020  95% [-0.046, +0.009]  277 listeners
+  pace of the listeners, change of its logarithm +0.007  95% [-0.021, +0.030]  85 listeners
+  hunting whales 1 to 2 hours after a bout       +0.067  95% [-0.130, +0.269]  1.49 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.116  95% [-0.128, +0.389]  1.24 whales on average
+  hunting whales 8 to 24 hours after a bout      +0.079  95% [-0.097, +0.282]  1.05 whales on average
+
+Verdicts
+2022+2024 stage A: THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+2023 stage A: THEY GO ON HUNTING, no change of more than 0.04 | open
+Published verdicts: THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+The reading stands: yes
+2022 with 2024 stage B: THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+2023 stage B: THEY GO ON HUNTING, no change of more than 0.04 | open. 2023 decides nothing.
+
+Cases
+common, earlier bins: 1355 cases, mean -0.016913, 95% [-0.030446, -0.003288], 78 weeks
+common, corrected bins: 1355 cases, mean -0.017405, 95% [-0.030678, -0.003667], 78 weeks
+earlier only: 297 cases, mean 0.008698, 95% [-0.016889, +0.034685], 49 weeks
+corrected only: 290 cases, mean -0.020402, 95% [-0.051007, +0.007024], 46 weeks
+
+Caller direction, matched on recording and begin within 0.5 s
+matched bouts: 942
+with a direction: 942
+angle over 15 degrees: 4
+median angle: 0.195
+without a direction: 0
+bouts only under the earlier array: 157
+bouts only under the corrected array: 164
+
+Listeners crossing 15 degrees
+earlier listeners that cross when mapped onto the corrected callers: 31 of 1784 with both separations
+corrected listeners that cross when mapped onto the earlier callers: 29 of 1779 with both separations
+earlier listeners with no counterpart within 6 degrees: 227 of 1974, of which no direction 0
+corrected listeners with no counterpart within 6 degrees: 232 of 1983, of which no direction 0
+
+Trust: corrected
+Stage A passed. On 2022 with 2024 both criteria keep the published verdict. The median caller angle is not over 15 degrees.
+A later page should trust the corrected directions.

@@ -1,0 +1,51 @@
+$ rise.py GOC --plan
+423 ascents of 8 whales with a companion within 5 km, 232 of them with a companion ahead; an ascent takes 5.3 min, spread beyond the own forecast 37.5%
+  ascent 0% shorter with a companion ahead: found in 6% of 120 seas
+  ascent 3% shorter with a companion ahead: found in 13% of 120 seas
+  ascent 5% shorter with a companion ahead: found in 32% of 120 seas
+  ascent 10% shorter with a companion ahead: found in 78% of 120 seas
+
+$ rise.py GOC --extra
+423 ascents of 8 whales with a companion within 5 km, 232 of them with a companion ahead; an ascent takes 5.3 min, spread beyond the own forecast 37.5%
+  a companion ahead: ascent -4.1% with the cue, by chance +0.2% (from -5.5%), p 0.1086, 232 of 423 ascents
+  -> not shown
+  only: left the bottom in the last ten minutes: ascent -4.1% with the cue, by chance +0.4% (from -5.7%), p 0.1050, 166 of 423 ascents
+  only: arrived at the surface in the last ten minutes: ascent -0.6% with the cue, by chance +0.1% (from -6.1%), p 0.4340, 153 of 423 ascents
+  within 3 minutes: ascent -1.1% with the cue, by chance +0.4% (from -6.9%), p 0.3730, 111 of 423 ascents
+  within 5 minutes: ascent -4.7% with the cue, by chance +0.2% (from -5.8%), p 0.1010, 148 of 423 ascents
+  within 20 minutes: ascent -9.6% with the cue, by chance -0.1% (from -6.9%), p 0.0120, 325 of 423 ascents
+  companion 0 to 1 km away: ascent -2.8% with the cue, by chance +1.7% (from -8.4%), p 0.2560, 100 of 187 ascents
+  companion 1 to 5 km away: ascent +2.8% with the cue, by chance +1.2% (from -5.8%), p 0.6610, 154 of 302 ascents
+  companion 5 to 20 km away: ascent -3.0% with the cue, by chance +2.1% (from -5.0%), p 0.1430, 120 of 278 ascents
+  without ascents of 4400829: ascent -3.6% with the cue, by chance +0.4% (from -4.9%), p 0.1070, 229 of 409 ascents
+  without ascents of 4400837: ascent -4.0% with the cue, by chance -0.8% (from -7.4%), p 0.2030, 190 of 342 ascents
+  without ascents of 4405841: ascent -2.6% with the cue, by chance +0.9% (from -5.4%), p 0.1770, 180 of 354 ascents
+  without ascents of 4405843: ascent -3.1% with the cue, by chance +0.6% (from -5.2%), p 0.1630, 218 of 407 ascents
+  without ascents of 4405883: ascent -6.6% with the cue, by chance +0.9% (from -5.6%), p 0.0250, 197 of 335 ascents
+  without ascents of 4405910: ascent -5.6% with the cue, by chance +0.5% (from -6.6%), p 0.0860, 193 of 335 ascents
+  without ascents of 4405922: ascent -4.1% with the cue, by chance +0.2% (from -5.5%), p 0.1150, 231 of 421 ascents
+  without ascents of 4405963: ascent -3.7% with the cue, by chance -0.1% (from -6.4%), p 0.1550, 186 of 358 ascents
+  dives below 200 m, bottom from 0.6: ascent -2.0% with the cue, by chance +1.2% (from -3.4%), p 0.1410, 215 of 425 ascents
+  dives below 300 m, bottom from 0.8: ascent -7.6% with the cue, by chance -0.7% (from -6.3%), p 0.0180, 175 of 358 ascents
+
+$ recount.py GOC S06
+Gulf of California: 611 ascents; place of the ascent among the whale's own (0 fastest, 1 slowest) with a companion ahead, less without: -0.014, by chance +0.004 (from -0.040 to +0.044), p for faster 0.256
+Dominica: 62 ascents; place of the ascent among the whale's own (0 fastest, 1 slowest) with a companion ahead, less without: -0.023, by chance -0.018 (from -0.180 to +0.145), p for faster 0.475
+
+$ review.py   (after an internal review)
+rise planted 0%: mean estimate +0.2% sd 3.5% found 0.04 of 200
+rise planted 5%: mean estimate -4.8% sd 3.8% found 0.31 of 200
+rise planted 10%: mean estimate -9.4% sd 3.5% found 0.78 of 200
+rise planted 15%: mean estimate -14.9% sd 3.1% found 0.99 of 200
+companion on the way up now: -4.6% chance +0.6 (from -6.2) p 0.105 n 107
+12 ascents 30% shorter: found 0.08
+
+$ review_second.py   (after an internal review)
+Gulf of California second program planted 0 mean 0.002 found 0.06
+Gulf of California second program planted 0.1 mean -0.092 found 0.99
+Gulf of California second program planted 0.2 mean -0.191 found 1.00
+Gulf of California second program planted 0.3 mean -0.277 found 1.00
+Dominica second program planted 0 mean -0.013 found 0.03
+Dominica second program planted 0.1 mean -0.132 found 0.31
+Dominica second program planted 0.2 mean -0.243 found 0.73
+Dominica second program planted 0.3 mean -0.313 found 0.93

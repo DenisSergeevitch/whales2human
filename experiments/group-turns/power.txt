@@ -1,0 +1,24 @@
+first question, counts 1 and 2: of 100 tries so many say 'held' (1000 tries each)
+encounters     100% of the calls    75% of the calls    50% of the calls    35% of the calls     0% of the calls
+        60                    99                  83                  42                  19                   0
+        80                   100                  92                  53                  26                   0
+       100                   100                  97                  63                  31                   0
+       120                   100                  98                  74                  38                   0
+       150                   100                 100                  84                  44                   0
+       180                   100                 100                  88                  49                   0
+counts 1, 2 and 3 (more than one whale): of 100 tries so many say 'held' (1000 tries each)
+encounters     100% of the calls    75% of the calls    50% of the calls    35% of the calls     0% of the calls
+        60                    93                  65                  22                   9                   0
+        80                    98                  79                  32                  12                   0
+       100                   100                  88                  39                  13                   0
+       120                   100                  92                  50                  17                   0
+       150                   100                  98                  59                  20                   0
+       180                   100                  99                  68                  28                   0
+second question, both counts: of 100 tries so many say 'held' (1000 tries each)
+encounters     100% of the calls    75% of the calls    50% of the calls    35% of the calls     0% of the calls
+        60                    68                  48                  22                  13                   1
+        80                    80                  59                  33                  19                   0
+       100                    88                  71                  38                  24                   0
+       120                    92                  75                  47                  26                   0
+       150                    98                  85                  58                  32                   1
+       180                    99                  91                  66                  40                   1

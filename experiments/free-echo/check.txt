@@ -1,0 +1,4 @@
+Equality cases and one-tick departure pass
+600 four-state problems match exhaustive assignments
+300 matching problems including loops match exhaustive subsets
+500 known moving geometries, pairs copies mixed marks order reversals 19907 1172 2376 2502

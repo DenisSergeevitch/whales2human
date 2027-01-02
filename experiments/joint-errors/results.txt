@@ -1,0 +1,23 @@
+Constructed example. All differences in percentage points
+Each answered 1052/1315
+A-B error  [3.041825, 3.041825]
+A-B shared error  [3.835091, 3.835091]
+B-A false alarms  [-83.333333, -3.073911]
+B-A misses  [0.000000, 50.000000]
+  shared signals    0, excess misses 0.000000
+  shared signals 1003, excess misses 0.789726
+  shared signals    3, excess misses 50.000000
+
+Published T-3386 totals. Same marks, different comparisons
+14 dB original/shifted both A-only B-only neither 252 3 13 188
+  missed by B after A miss 188/201 = 93.532% vs 191/456 = 41.886% overall
+  either minus better 3/456 = 0.658 pp
+equal unmatched original/combined both A-only B-only neither 255 2 7 192
+  missed by B after A miss 192/199 = 96.482% vs 194/456 = 42.544% overall
+  either minus better 2/456 = 0.439 pp
+Product reference within surveys 91.666 joint misses
+From survey totals alone: possible PASCAL losses | joint misses CCES PASCAL | conditional miss %
+0  163  29  96.450  96.667
+1  164  28  97.041  93.333
+2  165  27  97.633  90.000
+With date evidence (CCES losses 2, PASCAL losses 0): 163/169 and 29/30

@@ -57,6 +57,17 @@ the audit's too-low errors sit. That makes a half-interval reading on
 sw119b the most likely explanation. No audio exists for 29 April 2014
 to confirm it, and neither row is the wearer's own view.
 
+[Replaying the audit](../experiments/pulse-repair/README.md) clarifies
+the 5.6 %. Of 99 paired views labelled as other whales, 29 had large
+disagreements. A reader using the first channel decided 26 of these
+cases and found five halves. Weighting 5/26 by 29/99 gives 5.63 %.
+This assumes the decisions
+represent the unresolved cases and treats agreements as correct.
+With the proposed row repairs, the same five decisions give 6.09 %
+by extrapolation. Three new large disagreements still need readings.
+The first channel also supplied the plots used to judge the intervals.
+The true pulse spacing in the disputed 2014 pair remains unknown.
+
 ## How often did that matter?
 
 We linked calls without using pulse spacing, role or movement. A change

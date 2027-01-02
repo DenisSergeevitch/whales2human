@@ -1,0 +1,57 @@
+484 whales, 378 recordings, 81 encounters; without water: 0
+  HAT2017-509: 28 whales
+  HAT2018-381: 177 whales
+  HAT2018-501: 91 whales
+  HAT2019-378: 188 whales
+planned score -0.271, widened -0.497 to +0.031 (raw -0.449 to -0.034, factor 1.27); worth 17.8 equal encounters, heaviest 16%
+water of other times: middle -0.148, 95% point -0.043, 5% point -0.239, beaten 0.5%; least share of whales with water 96%
+verdict: UNDECIDED
+
+checks of unclear words in the plan
+  hour in which the middle lies, not nearest  -0.272  widened -0.497 to +0.031
+  each recording counts once (1/n)            -0.286  widened -0.504 to +0.019
+  each whale counts once                      -0.254  widened -0.491 to +0.037
+  ten other seeds: lower end -0.510 to -0.495, upper end +0.012 to +0.030
+
+look 1: bearings turned or mirrored
+  north wrong by -20                          -0.304  widened -0.516 to -0.007
+  north wrong by -10                          -0.288  widened -0.509 to +0.015
+  north wrong by -5                           -0.280  widened -0.501 to +0.021
+  north wrong by +5                           -0.262  widened -0.492 to +0.041
+  north wrong by +10                          -0.253  widened -0.483 to +0.045
+  north wrong by +20                          -0.233  widened -0.472 to +0.065
+  all turns: -0.347 at 310, +0.347 at 130
+  mirrored, north kept                        +0.092  widened -0.150 to +0.327
+  mirrored, all turns: -0.343 at 130, +0.343 at 310
+  only HAT2017-509 mirrored, north kept       -0.275  widened -0.505 to +0.030
+  only HAT2018-381 mirrored, north kept       -0.304  widened -0.510 to -0.019
+  only HAT2018-501 mirrored, north kept       -0.179  widened -0.435 to +0.131
+  only HAT2019-378 mirrored, north kept       -0.061  widened -0.350 to +0.240
+
+look 2: other measures of the drift
+  only its side                               -0.242  widened -0.436 to +0.014
+  degrees a minute, not cut                   -0.290  widened -0.551 to +0.064
+  last less first bearing, a minute           -0.291  widened -0.547 to +0.054
+  only drifts of 2 errors or more             -0.322  widened -0.595 to +0.001
+
+look 3: other intervals
+  one encounter out at a time: standard error 0.118, 95% with t of 17 degrees -0.521 to -0.022
+  sides of whole encounters drawn: as far from 0 in 4.2%
+  each encounter with water of its own other time: middle -0.143, 95% -0.258 to -0.025; as low as the score 1.7%
+
+look 4: what carries it
+  HAT2017-509 alone                           +0.046  widened -0.831 to +1.003
+  without HAT2017-509                         -0.296  widened -0.545 to +0.009
+  HAT2018-381 alone                           +0.068  widened -0.635 to +0.441
+  without HAT2018-381                         -0.353  widened -0.572 to -0.026
+  HAT2018-501 alone                           -0.503  widened -0.891 to +0.254
+  without HAT2018-501                         -0.198  widened -0.482 to +0.146
+  HAT2019-378 alone                           -0.338  widened -0.608 to +0.202
+  without HAT2019-378                         -0.207  widened -0.580 to +0.177
+  encounter 2020-05-12 to 2020-05-19: 37 whales, 16% of the size, own score -0.68, without it -0.192
+  encounter 2018-10-03 to 2018-10-07: 64 whales, 9% of the size, own score +0.23, without it -0.323
+  encounter 2019-07-29 to 2019-07-31: 11 whales, 6% of the size, own score -0.43, without it -0.261
+  encounter 2020-11-20 to 2020-11-20: 16 whales, 6% of the size, own score -0.50, without it -0.258
+  encounter 2019-05-30 to 2019-06-01: 7 whales, 5% of the size, own score -1.00, without it -0.231
+  without any one encounter: -0.323 to -0.192
+  without the heaviest                        -0.192  widened -0.432 to +0.052

@@ -1,0 +1,8 @@
+usual way   0% of the common variance, A. A USUAL WAY 0%, NOT THE MAIN CAUSE 87%, UNDECIDED 13%; score -0.001 +- 0.020
+usual way   0% of the common variance, B. A USUAL WAY 0%, NOT THE MAIN CAUSE 95%, UNDECIDED 5%; score -0.000 +- 0.010
+usual way  25% of the common variance, A. A USUAL WAY 30%, NOT THE MAIN CAUSE 20%, UNDECIDED 50%; score +0.069 +- 0.037
+usual way  25% of the common variance, B. A USUAL WAY 35%, NOT THE MAIN CAUSE 37%, UNDECIDED 28%; score +0.061 +- 0.073
+usual way  50% of the common variance, A. A USUAL WAY 78%, NOT THE MAIN CAUSE 2%, UNDECIDED 20%; score +0.152 +- 0.077
+usual way  50% of the common variance, B. A USUAL WAY 55%, NOT THE MAIN CAUSE 17%, UNDECIDED 28%; score +0.126 +- 0.127
+usual way 100% of the common variance, A. A USUAL WAY 100%, NOT THE MAIN CAUSE 0%, UNDECIDED 0%; score +0.300 +- 0.109
+usual way 100% of the common variance, B. A USUAL WAY 87%, NOT THE MAIN CAUSE 0%, UNDECIDED 13%; score +0.237 +- 0.193

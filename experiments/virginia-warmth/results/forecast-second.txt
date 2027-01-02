@@ -1,0 +1,8 @@
+771 pieces with a row in 62 nights
+step 1: -4.29% per degree (-5.59 to -2.99)
+step 2: -4.04% per degree (-5.49 to -2.59)
+step 3: 0.00% of 70 wrong dates (0), correlation -0.737
+change: the forecast holds
+-4.7% lies in the interval of step 1
+level error 2.10%, root mean square 3.17%, without temperature 5.55%
+level: does not hold

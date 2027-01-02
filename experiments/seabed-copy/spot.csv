@@ -1,0 +1,13 @@
+place,deployment,map,cell_m,cells_within_250_m,mean_there,median_of_like_depth,cells_of_like_depth,strong_is,share_of_like_cells_that_are_weaker,word_of_the_map,word_of_the_whales,depth_on_the_map_m,slope_degrees
+PHR A,phr_a_01,"PIBHMC, EM300 backscatter, ph-em300-100-01.30.00m",30,221,113.4,108,43446,low numbers,.39,soft,soft,772,3.5
+PHR A,phr_a_02,"PIBHMC, EM300 backscatter, ph-em300-100-01.30.00m",30,221,112.7,107,39791,low numbers,.39,soft,soft,747,2.1
+PHR B,phr_b_15,"PIBHMC, EM300 backscatter, ph-em300-100-01.30.00m",30,221,127.4,120,92658,low numbers,.32,soft,rock,1115,16.4
+PHR B,phr_b_16,"PIBHMC, EM300 backscatter, ph-em300-100-01.30.00m",30,221,129.1,120,90514,low numbers,.23,soft,rock,1100,16.6
+Kona,"hawaii_k_17, 22, 28, 29","SOEST, backscatter of the Main Hawaiian Islands",60,54,166.0,110,38115,high numbers,.80,hard,rock,,
+Kona,hawaii_k_27,"SOEST, backscatter of the Main Hawaiian Islands",60,55,170.8,103,36177,high numbers,.84,hard,rock,,
+Kauai,kauai_a_02,"SOEST, backscatter of the Main Hawaiian Islands",60,55,194.7,111,38154,high numbers,.91,hard,soft (two whales),,
+Kauai,kauai_a_05,"SOEST, backscatter of the Main Hawaiian Islands",60,55,179.0,110,38112,high numbers,.85,hard,soft (two whales),,
+Saipan,all,"PIBHMC, EM300 backscatter, Saipan and Tinian",5,0,,,,,,none: the map ends before the recorder,rock,,
+Wake,wake_s_01,"PIBHMC, bathymetry only, wake_60m",60,0,,,,,,none: no strength map so deep,soft,1275,29.5
+Wake,wake_s_04,"PIBHMC, bathymetry only, wake_60m",60,0,,,,,,none: no strength map so deep,soft,932,25.1
+Wake,wake_s_05,"PIBHMC, bathymetry only, wake_60m",60,0,,,,,,none: no strength map so deep,soft,859,13.9

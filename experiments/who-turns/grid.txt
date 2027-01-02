@@ -1,0 +1,15 @@
+Dominica second by second, calls of the wearer only: 23 records on 14 days, 123 cycles, 159 h in which 18 minutes follow
+   38 first calls after half an hour without one, 33 at a known point of the dive, 33 on 10 days with 10 alike moments or more
+   from such moments without a call the net way is +0.353, if every minute alike counts the same +0.320; after any full minute +0.003
+the same on the grid of the drawing: 23 records on 14 days, 123 cycles, 159 h in which 18 minutes follow
+   38 first calls after half an hour without one, 33 at a known point of the dive, 33 on 10 days with 10 alike moments or more
+   from such moments without a call the net way is +0.407, if every minute alike counts the same +0.388; after any full minute +0.008
+   38 of the 38 calls are the same, the point of the dive is the same at 32 of them
+24 artificial pages: the seven longest of these records, drawn as in the thesis, with twelve codas each at random seconds
+   pm10_211b: depth off by 10 m (median), 62 m or less in 95% of the seconds | 12 of 12 codas in a column of their own, the end of the column 2 to 84 s after the coda
+   pm10_222a: depth off by 9 m (median), 67 m or less in 95% of the seconds | 12 of 12 codas in a column of their own, the end of the column 25 to 83 s after the coda
+   pm10_222b: depth off by 7 m (median), 64 m or less in 95% of the seconds | 11 of 12 codas in a column of their own, the end of the column 10 to 78 s after the coda
+   pm10_226a: depth off by 9 m (median), 61 m or less in 95% of the seconds | 12 of 12 codas in a column of their own, the end of the column 22 to 76 s after the coda
+   pm10_228a: depth off by 18 m (median), 64 m or less in 95% of the seconds | 12 of 12 codas in a column of their own, the end of the column 16 to 80 s after the coda
+   pm10_228b: depth off by 9 m (median), 61 m or less in 95% of the seconds | 12 of 12 codas in a column of their own, the end of the column -48 to 84 s after the coda
+   the calls mean nothing, and the test says "more" on 0 of 24 pages and "less" on 3; more by -0.046 on average, -0.051 with every minute alike (always the same seven records)

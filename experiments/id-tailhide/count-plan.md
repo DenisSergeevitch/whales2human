@@ -1,0 +1,5 @@
+# Is a future attachment check supported?
+
+Before any prospective score, audit the [parent prerequisites](plan.md) only. Known #2858 results reuse the same data. Independently count nonzero Focal votes for numeric IDN by deployment suffix on the [second.py](../tag-names/second.py) dates, distinguishing absent votes, multiple distinct IDs, tied modes and unnamed modes. Require a unique nonzero mode. Count both any sighting and a qualifying dive photograph of that proxy. Group qualifying Part codes within ID and date by consecutive gaps ≤20 s on printed seconds, ignoring wear and clock fit. Require at least three groups for the proxy and at least three for another candidate. Also count dates with two qualifying candidates regardless of votes.
+
+Report tags and distinct dates overall and separately on dates with one vs two allowed camera clocks. Clock shifts cannot add a printed bout under this rule. Inspect whether the inputs provide independent named attachment confirmation. Stop without forecasting unless eight independent confirmations on five dates and the required roster are available. No identifying data exported.

@@ -1,0 +1,18 @@
+50 whales count of 56 that were followed, in 27 recordings, 8 hydrophones at 5 places
+
+place        hydrophone  recorders                recordings  whales   what comes back, dB       the stretch            angle
+Kona         730         22                              1       3    -9.33 (-9.33 to -9.33)     0.91 (0.91 to 0.91)    21
+PHR A        487         01                              2       3   -24.35 (-25.38 to -23.33)     0.89 (0.88 to 0.89)    32
+PHR B south  678         15                              8      20   -13.37 (-18.41 to -9.34)     0.39 (0.29 to 0.48)    40
+Saipan       583         03                              4       6   -16.36 (-18.16 to -13.57)     0.56 (0.24 to 0.84)    29
+Saipan       668         06                              2       2   -25.53 (-31.44 to -19.62)     0.15 (0.14 to 0.15)    51
+Saipan       691         07                              3       5   -15.89 (-16.33 to -15.04)     0.58 (0.52 to 0.63)    36
+Saipan       695         05                              2       4   -15.92 (-17.79 to -14.05)     0.18 (0.15 to 0.21)    34
+Wake east    599         04                              5       7   -28.78 (-29.82 to -25.79)     0.41 (0.21 to 0.84)    48
+
+RULE 1: one place, another hydrophone (3 recordings or more each). A yes: the smaller chance is .025 or less, the other .05 or less
+what comes back: chance nan, 2 hydrophones at 1 places. Two of them differ, at one place by 0.66, others at other places by 11.40
+the stretch: chance nan, 2 hydrophones at 1 places. Two of them differ, at one place by 0.06, others at other places by 0.12
+VERDICT 1: undecided, fewer than 10 hydrophones or 4 places
+
+SITES with 5 recordings or more, angle taken out: PHR B +5.9 dB -0.07, Saipan +1.5 dB -0.21, Wake -10.1 dB -0.01

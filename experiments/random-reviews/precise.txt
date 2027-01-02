@@ -1,0 +1,9 @@
+depth, unresolved nodes 1250 6376
+law 3/4
+error in millionths 45346 45347
+mean windows in millionths 31742036 31742037
+mean answers in millionths 127125428 127125429
+law 11/12
+error in millionths 33375 33376
+mean windows in millionths 38252768 38252769
+mean answers in millionths 136130392 136130393

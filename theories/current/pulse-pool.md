@@ -1,0 +1,13 @@
+# How much of matching a pulse comes from being given its neighbors?
+
+**T-4984** · @wargoblin · [#4984](https://github.com/DenisSergeevitch/whales2human/pull/4984) · [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive). The [shared-rhythm guide](shared-rhythm.md#could-one-displaced-click-explain-the-disagreement-between-tags) discusses displaced clicks in a different collection. Here we test whether an individual pulse can be paired at all.
+
+29 December 2026 UTC · @wargoblin and OpenAI Codex. [Grouped comparison](episode-or-pulse.md) · [new search and replay](../../experiments/pulse-pool/README.md) · [first plan](../../experiments/pulse-pool/plan.md).
+
+Visibility of an individual pulse matters if a supposed silence is going to be used in a study of communication. The receiver can pick the wrong pulse even when the relevant impulse is among the candidates. If a necessary observation is absent, any forced complete assignment is wrong by construction.
+
+On selected [ADEON recordings](https://doi.org/10.25921/0ysj-0c90), two earlier-path triples from the same pair of recordings made a six-element candidate pool at the target station. Given a reference triple from the other station, the waveform procedure recovered the entire catalogue assignment in 74/110 searches, down from 96/110 with target membership supplied. Four nearby-pressure displacements yielded at most 6/110. The comparable count on proposed later paths was just 9/110. Different propagation filters, changing source direction, weak arrivals, detector errors and the original selection are live explanations.
+
+When one candidate was withdrawn, the held-date margin screen kept 50 correct assignments in 330 complete attempts. It accepted 12/330 missing cases. Large changes after balancing by file pair and date matter. Even a rule class with a demonstrably feasible two-variable solution on the labelled panel failed its transfer test with the specified learning procedure. [Exact bound](../../experiments/pulse-pool/check/CHECK-LIMIT.md). This places a limit on the tested decisions here. It does not show that learning is impossible.
+
+**Next test.** Use archived calibration or simultaneous records with source labels independently tied to each emission. Freeze detection before matching, include unrelated impulses and non-detections in the denominator, give neither side the episode boundaries and reserve an entire deployment. A safe rule should preserve genuine extra pulses, reject substitutions and state when it lacks information. A correct catalogue association alone does not establish how many animals emitted a sound or who heard it.

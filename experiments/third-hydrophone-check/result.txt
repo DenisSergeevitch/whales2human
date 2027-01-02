@@ -1,0 +1,26 @@
+array block_min fitted abstain late_pairs triples shifted_median shifted_max
+BCE all 10 10 78 9 4.0 11
+BCE 0 3 2 33 1 2.0 4
+BCE 5 4 1 34 5 2.0 7
+BCE 10 3 2 11 3 1.0 2
+BCE 15 0 5 0 0 0.0 0
+BCE blocks above median 2 passes False
+GHI all 25 0 431 38 17.0 29
+GHI 0 5 0 98 9 2.5 7
+GHI 5 5 0 80 13 4.0 10
+GHI 10 5 0 89 7 3.0 8
+GHI 15 5 0 81 3 4.0 7
+GHI 20 5 0 83 6 3.0 8
+GHI blocks above median 4 passes True
+post hoc: supporting minutes, all late anchors and hits without late receiver 2
+BCE 4 336 48
+BCE omit block at 0 observed / best shift 8 9
+BCE omit block at 5 observed / best shift 4 5
+BCE omit block at 10 observed / best shift 6 9
+BCE omit block at 15 observed / best shift 9 11
+GHI 11 1361 93
+GHI omit block at 0 observed / best shift 29 24
+GHI omit block at 5 observed / best shift 25 26
+GHI omit block at 10 observed / best shift 31 23
+GHI omit block at 15 observed / best shift 35 24
+GHI omit block at 20 observed / best shift 32 23

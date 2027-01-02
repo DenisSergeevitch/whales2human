@@ -1,0 +1,7 @@
+665 recordings, 140 days; whales found with time stretched by [0.9 1.  1.1 1.2] : [1391 1324 1248 1215]
+  0.9 to 1.1: 0.54% fewer whales for each 1% of slower clicking (95%: 0.41 to 0.66)
+  1.0 to 1.1: 0.62% fewer whales for each 1% of slower clicking (95%: 0.41 to 0.82)
+  1.0 to 1.2: 0.47% fewer whales for each 1% of slower clicking (95%: 0.30 to 0.66)
+  0.9 to 1.2: 0.47% fewer whales for each 1% of slower clicking (95%: 0.35 to 0.60)
+AMAR384 and AMAR705 at Blake Escarpment: false slope -0.40% for each doubling (95%: -0.59 to -0.25), = 0.75 times the loss; by drawing -0.43% (company alone), -0.14% (company, and slow whales missing as rows too)
+all 22 recorders: false slope -0.54% for each doubling (95%: -0.76 to -0.36), = 1.00 times the loss; by drawing -0.58% (company alone), -0.17% (company, and slow whales missing as rows too)

@@ -1,0 +1,2 @@
+paired lists 16 unique raw times 736072 ties 0
+Exact endpoint sweep and independent raw counts match 19 lines

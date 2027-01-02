@@ -1,0 +1,24 @@
+    # Frozen Plan: Partner coda duration vs. recipient next-turn duration change in S19A
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 coda rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Duplicate-row & overlap safeguards (`SOURCES.md`):** To avoid the 454 dual-tag duplicate rows (`T-3074`, `tools/coda-pairs.csv`) and avoid counting two tags on the same date as independent, we keep **strictly one tag view per `Date`** (the `Tag` with the largest row count on that `Date`, tie-broken lexicographically by `Tag`). We require strict causal non-overlap (`t_B_start > t_A_end`, i.e., `gap = TsTo_B - (TsTo_A + Duration_A) > 0`) within the same `(REC, Bout)` and distinct local whale roles (`Whale_A != Whale_B`, both non-empty), avoiding overlapping-click contamination (`T-2524`). `IPI` columns exclude `65535` filler codes by restricting to `[2.0, 9.0] ms`.
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3388, T-3549, T-3572, T-3597, T-3635, T-4077, T-4078. Because `S19A` has been examined repeatedly in this repository, any positive result is strictly **exploratory on reused data** (not a confirmation) and requires independent encounters to confirm.
+    - **Stage & scope:** Stage 4 (Listener / cross-whale turn-taking on reused `S19A` exchanges); does not establish causation or translation.
+    - **Question:** In one-view-per-date `S19A` non-overlapping turns (`0 < t_B_start - t_A_end <= 5.0 s`, same `REC` & `Bout`, `Whale_A != Whale_B`), does partner `A`'s duration relative to recipient `B`'s prior coda (`ln(dur_A / dur_B_prev)`) predict `B`'s next duration change (`ln(dur_B_next / dur_B_prev)`)?
+    - **Closest prior result & distinction:** Closest prior results are `T-3388` (`pause-prefix.md`), `T-3549` / `T-3572` / `T-3597` (paired timing on `S19A`), and `T-4078` (IPI autocorrelation). Here we test a specific non-overlapping cross-whale turn-taking coupling on the same 18 `S19A` dates with `B`'s prior coda and partner-shuffle controls.
+    - **Strongest competing explanation:** Shared bout-level tempo drift, regression to the mean via `dur_B_prev` appearing in both numerator/denominator (explicitly checked against a within-date partner-shuffle null in `G4`), or misassigned local whale roles.
+    - **Unit of comparison & inclusion rule:** Recording date (`Date`), using strictly one tag view per date (the tag with the most rows on that date, tie-broken lexicographically) to avoid the 454 dual-tag duplicates (`T-3074`). A date qualifies if it has `>= 6` qualifying turns.
+    - **Statistic:** Within-date tie-averaged Spearman `rho(ln(dur_A / dur_B_prev), ln(dur_B_next / dur_B_prev))` (in `G4`: observed `rho` minus mean of 200 within-date permutations of `dur_A`, removing the mechanical `dur_B_prev` ratio coupling).
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All non-overlapping turns (`0 < gap <= 5.0 s`) with `B` having a prior coda in the same `REC` & `Bout` (`>= 6` turns/date).
+- **`G1`**: Tighter response window `0 < gap <= 2.0 s` (`>= 6` turns/date).
+- **`G2`**: Exclude recording `sw061b00` (`T-2524` ambiguous label 2) (`>= 6` turns/date).
+- **`G3`**: Restricted to focal tag wearer as recipient (`Focal_B == 1`) (`>= 6` turns/date).
+- **`G4`**: Partner-permutation baseline: within each date, subtract the mean `rho` across 200 deterministic shuffles of `dur_A` (removes mechanical `1/dur_B_prev` shared-denominator coupling) (`>= 6` turns/date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically by `Date`; compute per-date statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` independent random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% confidence interval: `N_BOOT = 5000` percentile bootstrap draws with replacement over the `U` dates (`[2.5, 97.5]` percentiles).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612311` and `idx = 0, 1, 2, 3, 4` for `P1, G1, G2, G3, G4` respectively. For `G4` partner-permutation baselines (when applicable), 200 deterministic within-date shuffles use `numpy.random.default_rng(SEED + 999 + date_idx)`.
+      - Abstain / fail rule: if any of `P1, G1, G2, G3, G4` has `U < 6` qualifying dates, `p_val >= 0.01`, or opposite sign to `P1`, the hypothesis fails (`NOT_SUPPORTED`). If all five pass (`U >= 6`, `p_val < 0.01`, same sign), record as `EXPLORATORY_SIGNAL` (exploratory on reused `S19A` data).

@@ -1,0 +1,9 @@
+# Do extra weak peaks buy more separate six-click sequences?
+
+2026-12-27 · @alitsvin with Codex · T-3645 · [Parent result](../../theories/failed/weaker-arrivals.md)
+
+Known before scoring: the guarded direction rule gained 16 clean sliding histories across 749 windows in six digital mixtures. An inserted peak can affect up to six overlapping histories. Does the gain survive if no isolated mark can count twice within a clip?
+
+Reuse exactly the [12 later clips, pair order, calibrated mixtures, 120 ms exclusion and equal-count level rule](../weaker-arrivals/held-plan.md), [detector, matching and clean history definitions](../weaker-arrivals/plan.md) and [input hashes](../weaker-arrivals/README.md). Replay held.py with guards. Require reproduction of each pair's histories, base clean, restored and spoiled counts for recent_past and loud_past before interpretation. Otherwise document discrepancy. No fitting. All four deployments overlap the parent evaluation.
+
+Within each isolated clip separately, form the set of clean qualifying starts under each method. Take the earliest start and skip starts less than six original indices later, repeating to exhaustion. This maximizes the number of mark-disjoint six-click windows because lengths are equal. Compute the same maximum for all eligible starts as denominator. Sum across sides per pair. Primary score is the equal-pair mean percentage-point change in packed count divided by eligible capacity versus standard and versus equal-count level. Require at least one point above both, positive against each after omitting any one site, and no pair falling below standard. Report every pair, totals and omissions. Otherwise fail. Four sites do not support precision claims. Dynamic programming, weaker-side capacity, fixed phases and reproduction checks are diagnostics. This measures track continuity on known isolated tracks, without independent caller labels.

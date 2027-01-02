@@ -1,0 +1,14 @@
+1898 trains of 1.1 to 2.4 s on 305 days, 1341 of them on 169 days in summer
+meet the screen for missed clicks: 4 trains halfway, 6 at both thirds, 4 of them in summer. In the others at most 44% of the gaps hold such a sound
+      date    begin  pace  half  thirds
+2023-02-01 34377.04  2.29  0.00    0.80
+2023-06-07 30466.66  1.39  0.95    0.00
+2023-06-07 55808.55  1.29  0.62    0.48
+2024-01-09 31213.59  2.03  0.05    0.84
+2025-09-28 70574.90  2.23  0.27    0.59
+2025-11-16 65340.76  1.20  0.76    0.00
+2025-11-20  7942.05  2.08  0.14    0.86
+2026-02-04 83203.38  2.13  0.00    0.79
+2026-03-26 80401.89  1.86  0.00    0.96
+2026-10-17 43803.23  1.42  0.61    0.00
+visits slower than 1.2 s among these days: 6, 6 of them with 202 of these trains, 2 of which meet the screen

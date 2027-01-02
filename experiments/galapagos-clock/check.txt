@@ -1,0 +1,30 @@
+Shared-day rows 1143 record audit {'records': 528, 'earlier': 615, 'last_contains_end': 528, 'last': 350, 'last_positive': 81, 'single': 178, 'single_positive': 123, 'earlier_positive': 98}
+day       supply  disjoint    cap   ID-disjoint    cap
+20230215      5         2      2             2      2
+20230216      2         2      2             1      1
+20230217      1         2      1             1      1
+20230220      3         0      0             0      0
+20230221      1         1      1             0      0
+20230222      4         2      2             2      2
+20230223      1         0      0             0      0
+20230322      0         1      0             1      0
+20230323      0         0      0             0      0
+20230324      4         2      2             0      0
+20230405      0         0      0             0      0
+20230408      7         3      3             3      3
+20230409      6         1      1             1      1
+20230410      4         0      0             0      0
+20230411      4         2      2             2      2
+20230412      1         0      0             0      0
+20230413      4         1      1             0      0
+20230429      5         3      3             1      1
+20230430      4         2      2             1      1
+20230501      2         1      1             1      1
+20230502      3         1      1             1      1
+20230503     10         4      4             2      2
+20230504      6         0      0             0      0
+Window audit {'positive': 109, 'positive_shared': 93, 'positive_shared_positive': 87, 'positive_guard': 10, 'zero': 325, 'zero_shared': 292, 'zero_shared_positive': 0, 'zero_guard': 9, 'pairs': 76, 'pairs_unique': 36}
+Totals: supply, disjoint, cap, ID cap 77 30 28 18
+0.6 needs 153, power at 28 = 0.277169, at 18 = 0.213138
+0.65 needs 67, power at 28 = 0.481137, at 18 = 0.360133
+0.75 needs 23, power at 28 = 0.870813, at 18 = 0.721250

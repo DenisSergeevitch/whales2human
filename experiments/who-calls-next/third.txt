@@ -1,0 +1,4 @@
+Two calls .6 to 2.5 s apart, from neighbouring directions: 40 pairs. No clear call within 10 s after 14, overlapped 3, direction of no use 0
+   the third call after the other 23: nearer the first 12, nearer the second 11, as near to both 0. Forecast from the two voices right: 10
+Two calls 2.5 to 10 s apart, from neighbouring directions: 147 pairs. No clear call within 10 s after 61, overlapped 6, direction of no use 2
+   the third call after the other 78: nearer the first 24, nearer the second 54, as near to both 0. Forecast from the two voices right: 32

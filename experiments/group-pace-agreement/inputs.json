@@ -1,0 +1,374 @@
+{
+  "repository": "DenisSergeevitch/whales2human",
+  "ref": "daba796b52be127cec3c4bf828cc6f364b9f493f",
+  "files": [
+    {
+      "path": "experiments/whale-minutes/minutes/2022.csv.gz",
+      "sha": "d6237b1a5540837189fd60d40158f9f56b1a85d4",
+      "size": 105949
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/2023.csv.gz",
+      "sha": "2ec92e0391875b8d898359b46464f4f8124f7fec",
+      "size": 98787
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/2024.csv.gz",
+      "sha": "8de8d486d5b65339a6c5336de3133b0ae8758956",
+      "size": 65627
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/AE22023-705.csv.gz",
+      "sha": "ffe543f2dccb49e730aa95cb1dddb31232efe6b1",
+      "size": 11506
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/CHB2017-507.csv.gz",
+      "sha": "e364df426d8c50c5cb41b65a064e451ec5f01b55",
+      "size": 401
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/CHB2018-493.csv.gz",
+      "sha": "0761b9b5517d17267d6b0ba04d6ba62580c8f1f0",
+      "size": 637
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/CHB2018-507.csv.gz",
+      "sha": "a69d78d952d8ef8196883031f86e36810116a301",
+      "size": 803
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/CHB2019-706.csv.gz",
+      "sha": "137d632ee3be763d7f90a6669759de23f5896de9",
+      "size": 1540
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/HAT2017-509.csv.gz",
+      "sha": "62bf2d8fc9d0946fb1eb6c3a927060e25ae4505f",
+      "size": 2302
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/HAT2018-381.csv.gz",
+      "sha": "dd1aed69733d8dcfa53455d73e605052116e4458",
+      "size": 14312
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/HAT2018-501.csv.gz",
+      "sha": "8bb899eba7acdec2fd2f7232d1c2012df690d3bb",
+      "size": 8080
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/HAT2019-378.csv.gz",
+      "sha": "b11df8f2839bc724b556417f5c5a8de029fa4b44",
+      "size": 14408
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/JAX2017-504.csv.gz",
+      "sha": "3a91d19f2a2f8952e376d3b86d97e8e867614376",
+      "size": 1742
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/JAX2018-494.csv.gz",
+      "sha": "e587109764a978df6fd851d2bacdc253c8d3e4af",
+      "size": 1920
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/JAX2018-511.csv.gz",
+      "sha": "befbc21c75f5f0879aaf2ebf734208a330906644",
+      "size": 4573
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/JAX2020-495.csv.gz",
+      "sha": "08a35931020e86d0eb78564f899e6d1d302e54a5",
+      "size": 10672
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/VAC2018-506.csv.gz",
+      "sha": "891f3bf4dd1a2fbb657366e334fc3e4eef85f2c7",
+      "size": 472
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/VAC2018-510.csv.gz",
+      "sha": "a03a99bbcb672be634c159b392c7a6fe145b7891",
+      "size": 39489
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/VAC2019-510.csv.gz",
+      "sha": "9ccf2207b0a6bb48d8bb798aae37de7306291af3",
+      "size": 21606
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/WIL2017-511.csv.gz",
+      "sha": "e4e71c2dc66910e6070fadad89b1a1d5daf03502",
+      "size": 4963
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/WIL2018-379.csv.gz",
+      "sha": "4c1048088da83f50ca4e128397df595a74842f82",
+      "size": 15614
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/WIL2018-504.csv.gz",
+      "sha": "f56987fd5b0953bbc7900fe3eb7dd1f8b85a570a",
+      "size": 10096
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/WIL2019-532.csv.gz",
+      "sha": "8aa4f678896e1df245e86467afbcb9a669601275",
+      "size": 3775
+    },
+    {
+      "path": "experiments/whale-minutes/minutes/WIL2020-371.csv.gz",
+      "sha": "a3aba747d2c8e41391804b80372db79db67092b4",
+      "size": 4442
+    },
+    {
+      "path": "experiments/whale-minutes/whales/2022.csv.gz",
+      "sha": "3b6665cb781867d62c15a92eece97236a2239ade",
+      "size": 47014
+    },
+    {
+      "path": "experiments/whale-minutes/whales/2023.csv.gz",
+      "sha": "29e78627229001ce33a197ac66a38db96562888c",
+      "size": 44608
+    },
+    {
+      "path": "experiments/whale-minutes/whales/2024.csv.gz",
+      "sha": "ea935bfdf01d10acb35515061462522d88fc5320",
+      "size": 30131
+    },
+    {
+      "path": "experiments/whale-minutes/whales/AE22023-705.csv.gz",
+      "sha": "a3e4c6f3141a4a814cc89c2842836f881bc2d019",
+      "size": 5359
+    },
+    {
+      "path": "experiments/whale-minutes/whales/CHB2017-507.csv.gz",
+      "sha": "930aeae38ccc0fe4e3cf8ac24da8cd7119c2a780",
+      "size": 296
+    },
+    {
+      "path": "experiments/whale-minutes/whales/CHB2018-493.csv.gz",
+      "sha": "6f74d05ea65014312b29224783a5c007df2be1a6",
+      "size": 363
+    },
+    {
+      "path": "experiments/whale-minutes/whales/CHB2018-507.csv.gz",
+      "sha": "6df208320b392ac7dcc729200d87881780a528e1",
+      "size": 466
+    },
+    {
+      "path": "experiments/whale-minutes/whales/CHB2019-706.csv.gz",
+      "sha": "0a693df99401f308f4b5edce5922fb3ab7fc8058",
+      "size": 796
+    },
+    {
+      "path": "experiments/whale-minutes/whales/HAT2017-509.csv.gz",
+      "sha": "67e39313a1e3fd2ba3f8c0c7c1c05c6de1d29749",
+      "size": 1127
+    },
+    {
+      "path": "experiments/whale-minutes/whales/HAT2018-381.csv.gz",
+      "sha": "c71461c8f37cc19b496938b928d2c03ceafb7be4",
+      "size": 4991
+    },
+    {
+      "path": "experiments/whale-minutes/whales/HAT2018-501.csv.gz",
+      "sha": "938bb8904fe8ffe72943c95e1c078c070ff49168",
+      "size": 3841
+    },
+    {
+      "path": "experiments/whale-minutes/whales/HAT2019-378.csv.gz",
+      "sha": "70e15fa5ad92b2bf7fc9903568d4dde59a41a732",
+      "size": 6595
+    },
+    {
+      "path": "experiments/whale-minutes/whales/JAX2017-504.csv.gz",
+      "sha": "2d05d420ff5d756c98a39d9f0d684f5c3016b5a3",
+      "size": 819
+    },
+    {
+      "path": "experiments/whale-minutes/whales/JAX2018-494.csv.gz",
+      "sha": "c47e6d66ccf91f93b5ecec456c19a07cb0f80160",
+      "size": 735
+    },
+    {
+      "path": "experiments/whale-minutes/whales/JAX2018-511.csv.gz",
+      "sha": "f536f34019704b05f06e3c36e87b47bebe0f7f13",
+      "size": 2063
+    },
+    {
+      "path": "experiments/whale-minutes/whales/JAX2020-495.csv.gz",
+      "sha": "ecaf0cbada17d2133aa4fc80ccff6aa85cb2a082",
+      "size": 4595
+    },
+    {
+      "path": "experiments/whale-minutes/whales/VAC2018-506.csv.gz",
+      "sha": "4489ae754b80ce53dd634063898706b7ca4885c3",
+      "size": 300
+    },
+    {
+      "path": "experiments/whale-minutes/whales/VAC2018-510.csv.gz",
+      "sha": "5b31332af0bfce081d82081e62cea0df92dc2a10",
+      "size": 18191
+    },
+    {
+      "path": "experiments/whale-minutes/whales/VAC2019-510.csv.gz",
+      "sha": "5b2a2d52a472bbb114ced8b7bbef0fe066fae813",
+      "size": 10324
+    },
+    {
+      "path": "experiments/whale-minutes/whales/WIL2017-511.csv.gz",
+      "sha": "c74aa0c3ff4dcedb932247c0fa0dc9ea19429c94",
+      "size": 2132
+    },
+    {
+      "path": "experiments/whale-minutes/whales/WIL2018-379.csv.gz",
+      "sha": "ed614d504576609bfafd8e4fd07703c91878620f",
+      "size": 4637
+    },
+    {
+      "path": "experiments/whale-minutes/whales/WIL2018-504.csv.gz",
+      "sha": "0d95f08d2e0468f45eb9c418fdde4b79e275e25f",
+      "size": 4102
+    },
+    {
+      "path": "experiments/whale-minutes/whales/WIL2019-532.csv.gz",
+      "sha": "f0390841f511f4f79fa55ec58f265317336c0a1c",
+      "size": 1794
+    },
+    {
+      "path": "experiments/whale-minutes/whales/WIL2020-371.csv.gz",
+      "sha": "c15f08c57627a75881872e0d9d5c8777f988d2dd",
+      "size": 2156
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/2022.csv.gz",
+      "sha": "dbbba4df5c3a69b4c8e7ce3e7dd20889a639aa86",
+      "size": 54749
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/2023.csv.gz",
+      "sha": "fea1a465c23c7f65984d72922b9df8c572072ded",
+      "size": 46271
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/2024.csv.gz",
+      "sha": "6cda00297b184c8088d247147529c645798a4b83",
+      "size": 41337
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/AE22023-705.csv.gz",
+      "sha": "a4fb30badee1dd989ff2d110b106379732db9e00",
+      "size": 22271
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/CHB2017-507.csv.gz",
+      "sha": "049945afc04bd2607d338446464bd4713610bb37",
+      "size": 2760
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/CHB2018-493.csv.gz",
+      "sha": "cf43ed42ff8b32e0922dca1242ba1a9ba7e63465",
+      "size": 11040
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/CHB2018-507.csv.gz",
+      "sha": "7855f415f49210d12747515c4f4f105ebd6614b2",
+      "size": 18489
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/CHB2019-706.csv.gz",
+      "sha": "4dc30f5c60dd9cf7283a1850174ff7b7cbe4a42e",
+      "size": 16209
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/HAT2017-509.csv.gz",
+      "sha": "7d4f03a0b717e068c5f48b156ffc30a26d8d79da",
+      "size": 24713
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/HAT2018-381.csv.gz",
+      "sha": "532bbd8255b04a649910f0107cfbc7cc78d8ac28",
+      "size": 21844
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/HAT2018-501.csv.gz",
+      "sha": "fddeb39cbdf619b95152147736ff6270a4a67282",
+      "size": 37484
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/HAT2019-378.csv.gz",
+      "sha": "1f4cff9c27e36feecda36e1f0d8fb59fc48a2d8e",
+      "size": 141189
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/JAX2017-504.csv.gz",
+      "sha": "9698677f991c67bc0bcbc3365592395b9ecf237b",
+      "size": 8142
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/JAX2018-494.csv.gz",
+      "sha": "330c95c7b8a52350cf85bb97175cd8cd496488d0",
+      "size": 16078
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/JAX2018-511.csv.gz",
+      "sha": "d01dbb9c6f7a6e102ee16c616d7e091d040738d2",
+      "size": 36141
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/JAX2020-495.csv.gz",
+      "sha": "41e543bb7e6fc747465f1e6bd2f3e4416c690d2b",
+      "size": 22746
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/VAC2018-506.csv.gz",
+      "sha": "2bc11fc4f4a752c041468e73cfd0881ad48234d2",
+      "size": 20157
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/VAC2018-510.csv.gz",
+      "sha": "484b2d7797e2ba4674351d4b59f4196ede007123",
+      "size": 77160
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/VAC2019-510.csv.gz",
+      "sha": "7aafc68001e6836bc93d6200987dc079b502208e",
+      "size": 95736
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/WIL2017-511.csv.gz",
+      "sha": "679dc425a2f23c271d92a476535242e676084a7b",
+      "size": 13047
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/WIL2018-379.csv.gz",
+      "sha": "19f67970050a8107d7735ff9fce7d0731b3c9c25",
+      "size": 16505
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/WIL2018-504.csv.gz",
+      "sha": "00ff1542fc50d36b3f0d8b502811472a4fbb262e",
+      "size": 15633
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/WIL2019-532.csv.gz",
+      "sha": "e86f303f3d6e2ca82802f5942a67deca4bdb531a",
+      "size": 20768
+    },
+    {
+      "path": "experiments/whale-minutes/recordings/WIL2020-371.csv.gz",
+      "sha": "22ac0d5a36d1cac18001232c82b1f97e5ae73670",
+      "size": 21142
+    },
+    {
+      "path": "experiments/whale-minutes/days.csv",
+      "sha": "979bb811468db14a08badaf42c1a185fb8d970ed"
+    },
+    {
+      "path": "experiments/whale-minutes/recorders.csv",
+      "sha": "78bdab48614f40a2277bdffbb958859fdcb62e4d"
+    }
+  ]
+}

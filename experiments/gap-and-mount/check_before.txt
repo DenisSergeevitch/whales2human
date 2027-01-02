@@ -1,0 +1,6 @@
+counts [('L', 3387), ('O', 369855), ('R', 473), ('censored', 5), ('other', 14574)]
+controls regular long clock_disagreements 5181 41 0
+test n dates groups mean drop_min drop_max
+regular 196 11 9 0.455988 0.431786 0.512987
+O 38 7 7 0.607903 0.542554 0.653320
+L 38 7 7 0.608053 0.542728 0.709395

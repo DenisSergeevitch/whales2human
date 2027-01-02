@@ -1,0 +1,52 @@
+marks unique tails off-wear-blocks middle-blocks early late 268425 268425 53145 18 17 2005 2445
+views dates 12 9 decimal segmentation changed views 0
+decimal early late 2005 2445
+original segmentation views 12 dates 9
+click comparisons 1760400 mean absolute shifts in samples 0.3316481 0.1512603
+unchanged 140 160023 nearest changed 875124 0
+shift order listed minus16 plus16 minus1sample plus1sample minus17 plus17
+channel noise
+rule interval observed shifted lift 51.50717 49.65970 1.84747 positive 7 score gate 0
+wins 18606 18291 18185 18654 17738 18496 17868 ties 0 0 0 0 0 0 0 losses 18069 18384 18490 18021 18937 18179 18807
+shift percentages 51.50717 49.98782 49.33159 49.94634 48.16806 51.47161 48.86226
+omit score min max, lift min max 50.98724 51.85652 1.12007 2.25139 merged 51.53393 49.47977 2.05416
+in band 35512 of 36675 blocks 2441 observed shifted lift 51.56313 49.61904 1.94408
+rule nearest observed shifted lift 50.99315 49.66021 1.33294 positive 6 score gate 0
+wins 18483 18267 18610 18173 18053 18561 18488 ties 35 35 35 35 35 35 35 losses 18157 18373 18030 18467 18587 18079 18152
+shift percentages 50.99315 49.04867 50.27174 48.30484 50.20385 51.22437 50.40473
+omit score min max, lift min max 50.60726 51.25243 0.49956 1.85398 merged 51.07806 49.50758 1.57048
+in band 36636 of 36675 blocks 2445 observed shifted lift 50.99461 49.67276 1.32185
+channel left
+rule interval observed shifted lift 48.95216 49.68226 -0.73010 positive 3 score gate 0
+wins 17470 18419 18081 18454 17908 18768 18187 ties 0 0 0 0 0 0 0 losses 19205 18256 18594 18221 18767 17907 18488
+shift percentages 48.95216 50.46303 48.90148 48.96144 47.85636 51.07997 49.42600
+omit score min max, lift min max 47.82118 49.42945 -1.63386 -0.31830 merged 48.98858 49.69588 -0.70730
+in band 35512 of 36675 blocks 2441 observed shifted lift 49.02980 49.61098 -0.58118
+rule nearest observed shifted lift 49.26992 49.79007 -0.52015 positive 3 score gate 0
+wins 17525 18222 18288 19185 18847 18731 18242 ties 35 35 35 35 35 35 35 losses 19115 18418 18352 17455 17793 17909 18398
+shift percentages 49.26992 50.47542 49.10472 49.97536 50.61993 50.25592 48.63251
+omit score min max, lift min max 47.72033 49.84764 -2.03308 -0.06320 merged 49.62350 49.76000 -0.13650
+in band 36636 of 36675 blocks 2445 observed shifted lift 49.28001 49.79086 -0.51085
+channel nearest
+rule interval observed shifted lift 100.00000 50.01572 49.98428 positive 9 score gate 1
+wins 36675 18599 18120 31 34 18516 18235 ties 0 0 0 0 0 0 0 losses 0 18076 18555 36644 36641 18159 18440
+shift percentages 100.00000 50.89017 49.14127 0.07851 0.12232 50.27872 49.91199
+omit score min max, lift min max 100.00000 100.00000 49.61544 50.26357 merged 100.00000 50.03719 49.96281
+in band 35512 of 36675 blocks 2441 observed shifted lift 100.00000 50.07436 49.92564
+rule nearest observed shifted lift 49.78507 50.42136 -0.63628 positive 2 score gate 0
+wins 17931 18755 18028 18551 18184 18557 18160 ties 35 35 35 35 35 35 35 losses 18709 17885 18612 18089 18456 18083 18480
+shift percentages 49.78507 52.56096 48.28175 50.08157 49.33212 50.93545 48.73227
+omit score min max, lift min max 48.36237 50.42638 -1.93457 -0.05891 merged 50.26979 50.39392 -0.12413
+in band 36636 of 36675 blocks 2445 observed shifted lift 49.78338 50.42001 -0.63663
+channel split
+rule interval observed shifted lift 99.88785 50.10306 49.78479 positive 9 score gate 1
+wins 36634 18538 18081 895 1042 18359 18357 ties 0 0 0 0 0 0 0 losses 41 18137 18594 35780 35633 18316 18318
+shift percentages 99.88785 50.82802 49.37810 2.60456 3.66367 49.83856 50.56019
+omit score min max, lift min max 99.87942 99.90471 49.51006 50.12247 merged 99.88360 50.11219 49.77141
+in band 35512 of 36675 blocks 2441 observed shifted lift 99.88639 50.13190 49.75449
+rule nearest observed shifted lift 88.25979 49.65852 38.60127 positive 9 score gate 1
+wins 32346 18562 17849 8884 9244 18545 18229 ties 35 35 35 35 35 35 35 losses 4294 18078 18791 27756 27396 18095 18411
+shift percentages 88.25979 51.57877 47.73827 23.75958 26.45537 50.52994 48.67343
+omit score min max, lift min max 87.93810 88.49155 38.23893 38.95018 merged 88.34138 49.68938 38.65201
+in band 36636 of 36675 blocks 2445 observed shifted lift 88.27947 49.66015 38.61932
+control gates primary stricter 1 1

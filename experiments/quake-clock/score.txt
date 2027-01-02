@@ -1,0 +1,6 @@
+station 13, AMAR386: 214 earthquakes with sound near 0, best at   -1 min, height 14.2, best elsewhere 3.3 -> UTC. Wrong days: clear anywhere 3, near 0 0 of 200
+station 13, AMAR507: 176 earthquakes with sound near 0, best at   -1 min, height 11.8, best elsewhere 4.2 -> UTC. Wrong days: clear anywhere 6, near 0 0 of 200
+station 16, AMAR384: 207 earthquakes with sound near 0, best at   +0 min, height 23.9, best elsewhere 4.5 -> UTC. Wrong days: clear anywhere 6, near 0 0 of 200
+station 16, AMAR510: 173 earthquakes with sound near 0, best at   -2 min, height 13.3, best elsewhere 3.3 -> UTC. Wrong days: clear anywhere 4, near 0 0 of 200
+station 17, AMAR383: 207 earthquakes with sound near 0, best at   -2 min, height 18.3, best elsewhere 3.0 -> UTC. Wrong days: clear anywhere 6, near 0 0 of 200
+station 17, AMAR505: 172 earthquakes with sound near 0, best at   -2 min, height 12.2, best elsewhere 2.8 -> UTC. Wrong days: clear anywhere 8, near 0 0 of 200

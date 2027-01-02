@@ -1,0 +1,29 @@
+errors of hearing alone, likeness of two stretches: 180 s -0.10, 210 s -0.00, 240 s -0.01
+83 new whales: from the middle of the hunters' windows to the middle of its own 232 s, half of them 210 to 255, 95% below 256
+new ships
+  180 s: 264 pairs in 49 passages, alike +0.24, whales reached in  1.1%, drawn again  3.0%
+  210 s: 219 pairs in 46 passages, alike +0.41, whales reached in  2.4%, drawn again  5.0%
+  240 s: 177 pairs in 44 passages, alike +0.47, whales reached in  2.9%, drawn again  6.1%
+  270 s: 136 pairs in 39 passages, alike +0.40, whales reached in  2.3%, drawn again  5.0%
+  300 s: 100 pairs in 36 passages, alike +0.36, whales reached in  1.8%, drawn again  5.1%
+  330 s:  66 pairs in 34 passages, alike +0.28, whales reached in  1.7%, drawn again  4.3%
+  360 s:  33 pairs in 33 passages, alike +0.16, whales reached in  0.9%, drawn again  3.5%
+  each new whale by its own time: reached in 2.4%, drawn again 5.1%
+old ships
+  180 s: 151 pairs in 30 passages, alike +0.07, whales reached in  0.5%, drawn again  2.2%
+  210 s: 123 pairs in 30 passages, alike +0.22, whales reached in  0.5%, drawn again  2.4%
+  240 s:  97 pairs in 24 passages, alike +0.31, whales reached in  0.6%, drawn again  3.4%
+  270 s:  76 pairs in 21 passages, alike +0.40, whales reached in  1.1%, drawn again  6.3%
+  300 s:  58 pairs in 21 passages, alike +0.50, whales reached in  1.9%, drawn again  6.8%
+  330 s:  40 pairs in 21 passages, alike +0.60, whales reached in  4.5%, drawn again 15.5%
+  360 s:  20 pairs in 20 passages, alike +0.71, whales reached in  7.9%, drawn again 25.0%
+  each new whale by its own time: reached in 0.6%, drawn again 3.2%
+new and old
+  180 s: 415 pairs in 79 passages, alike +0.19, whales reached in  0.8%, drawn again  2.2%
+  210 s: 342 pairs in 76 passages, alike +0.35, whales reached in  1.4%, drawn again  3.0%
+  240 s: 274 pairs in 68 passages, alike +0.41, whales reached in  1.7%, drawn again  3.8%
+  270 s: 212 pairs in 60 passages, alike +0.40, whales reached in  1.6%, drawn again  4.7%
+  300 s: 158 pairs in 57 passages, alike +0.41, whales reached in  1.8%, drawn again  4.9%
+  330 s: 106 pairs in 55 passages, alike +0.42, whales reached in  2.5%, drawn again  5.5%
+  360 s:  53 pairs in 53 passages, alike +0.45, whales reached in  2.3%, drawn again  5.4%
+  each new whale by its own time: reached in 1.6%, drawn again 3.8%

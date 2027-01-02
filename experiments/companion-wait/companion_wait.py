@@ -131,15 +131,19 @@ def cue(lists, date, i, when, shift, **how):
     return np.nansum(s, 0) / np.where(clear, clear, np.nan)
 
 
-def share(y, on, hunt=None):
+def share(y, on, hunt=None, *, same_side=False):
     """All pairs of stays by one whale, the first begun with more of its companions clicking than the second: the number in which the first
     is the longer (a tie is half), and the number of pairs, both divided by the whale's stays with a cue. One column per draw.
-    hunt: use only pairs in which the hunts before the two stays differ by less than 5 min."""
+    hunt: use only pairs in which the hunts before the two stays differ by less than 5 min.
+    same_side: hunt holds signed surfacing gaps instead. A companion that surfaced earlier cannot match one that did not."""
     on = np.where(np.isnan(y), np.nan, on)
     longer = (y[:, None] > y) + .5 * (y[:, None] == y)
     more = on[:, None] > on
     if hunt is not None:
         more = more & (np.abs(hunt[:, None] - hunt) < 5)
+        if same_side:
+            earlier = hunt < 0
+            more &= earlier[:, None] == earlier
     return np.array([(longer * more).sum((0, 1)), more.sum((0, 1))]) / np.maximum(np.isfinite(on).sum(0), 1)
 
 
@@ -164,10 +168,10 @@ def cases(lists, whales, shift, turn=None, row=1, after=0, some=False, alike=Fal
         yield date, y, np.where(on > 0, 1, on) if some else on, table[5] if alike else None
 
 
-def sums(rows):
+def sums(rows, *, same_side=False):
     out = {date: np.zeros((2, 1)) for date in CLOCKS}
     for date, *case in rows:
-        out[date] = out[date] + share(*case)
+        out[date] = out[date] + share(*case, same_side=same_side)
     return out
 
 

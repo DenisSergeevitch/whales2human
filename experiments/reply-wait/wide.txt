@@ -1,0 +1,24 @@
+margin 0.5 library 1043 median spacing 4.447 s
+starts before own previous end 115/204888
+mean close share 0.2093
+raw pooled W 0.5499 N 0.5334, scored 200 log 200 A 186/200
+cut pooled W 0.6214 N 0.6070, scored 200 log 200 A 177/200
+close 0.1721 to 0.2444, observed 0.1920 in
+raw W 0.4252 to 0.7018, observed 0.4935 in
+raw N 0.3899 to 0.6973, observed 0.5013 in
+cut W 0.4618 to 0.8115, observed 0.6762 in
+cut N 0.4517 to 0.8053, observed 0.7024 in
+joint squared distance 20.2722, panel 95th 11.3605, panels <= recorded 200/200
+post hoc mean rise, panels 0.0046 to 0.1426, recorded 0.1919, at least as high 0/200
+margin 1.6 library 1026 median spacing 4.463 s
+starts before own previous end 0/204880
+mean close share 0.2105
+raw pooled W 0.5262 N 0.5251, scored 200 log 200 A 174/200
+cut pooled W 0.5956 N 0.5985, scored 200 log 200 A 171/200
+close 0.1777 to 0.2447, observed 0.1920 in
+raw W 0.3681 to 0.6885, observed 0.4935 in
+raw N 0.3978 to 0.6892, observed 0.5013 in
+cut W 0.4113 to 0.7775, observed 0.6762 in
+cut N 0.4314 to 0.8147, observed 0.7024 in
+joint squared distance 18.8702, panel 95th 10.7653, panels <= recorded 200/200
+post hoc mean rise, panels 0.0089 to 0.1427, recorded 0.1919, at least as high 0/200

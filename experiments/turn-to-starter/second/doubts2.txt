@@ -1,0 +1,24 @@
+===== even 841 weeks 23
+table clicks within 6 degrees that the loud train holds, middle share 0.7 mean 0.669
+ceiling -1: last click of the first part is {'table': 7, 'echo_or_other': 20, 'none': 73}
+  all: 841 beginnings, found 0.555 turned 0.102 corrected 0.505 | read 415 score 0.311 another -0.16 same 0.476 share 0.74
+  at most 3 clicks round the mean direction before: 744 beginnings, found 0.540 turned 0.096 corrected 0.492 | read 359 score 0.312 another -0.162 same 0.478 share 0.74
+  none before: 411 beginnings, found 0.431 turned 0.090 corrected 0.374 | read 150 score 0.353 another -0.158 same 0.508 share 0.768
+  no table click in the last 4.5 paces: 649 beginnings, found 0.539 turned 0.099 corrected 0.489 | read 298 score 0.312 another -0.154 same 0.485 share 0.729
+  a table click in the last 4.5 paces: 192 beginnings, found 0.609 turned 0.112 corrected 0.560 | read 117 score 0.308 another -0.176 same 0.444 share 0.78
+  loud < 14.5: 197 beginnings, found 0.736 turned 0.087 corrected 0.711 | read 136 score 0.324 another -0.156 same 0.53 share 0.698
+  loud 14.5+: 644 beginnings, found 0.500 turned 0.106 corrected 0.440 | read 279 score 0.305 another -0.163 same 0.456 share 0.756
+  only beginnings with both scores: 364 score 0.308 another -0.158 same 0.478 share 0.732
+  ceiling from the table clicks alone 0.719 531 share with it 0.536
+===== odd 431 weeks 20
+table clicks within 6 degrees that the loud train holds, middle share 0.765 mean 0.717
+ceiling -1: last click of the first part is {'table': 8, 'echo_or_other': 12, 'none': 51}
+  all: 431 beginnings, found 0.557 turned 0.105 corrected 0.505 | read 233 score 0.296 another -0.169 same 0.365 share 0.872
+  at most 3 clicks round the mean direction before: 408 beginnings, found 0.549 turned 0.105 corrected 0.496 | read 219 score 0.306 another -0.17 same 0.374 share 0.875
+  none before: 216 beginnings, found 0.417 turned 0.091 corrected 0.358 | read 81 score 0.395 another -0.176 same 0.486 share 0.863
+  no table click in the last 4.5 paces: 338 beginnings, found 0.556 turned 0.107 corrected 0.503 | read 169 score 0.337 another -0.154 same 0.413 share 0.867
+  a table click in the last 4.5 paces: 93 beginnings, found 0.559 turned 0.100 corrected 0.510 | read 64 score 0.188 another -0.209 same 0.198 share 0.975
+  loud < 14.5: 134 beginnings, found 0.701 turned 0.102 corrected 0.668 | read 98 score 0.214 another -0.166 same 0.27 share 0.871
+  loud 14.5+: 297 beginnings, found 0.492 turned 0.107 corrected 0.431 | read 135 score 0.356 another -0.171 same 0.412 share 0.902
+  only beginnings with both scores: 204 score 0.27 another -0.165 same 0.289 share 0.957
+  ceiling from the table clicks alone 0.683 252 share with it 0.546

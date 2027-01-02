@@ -1,0 +1,5 @@
+# Does group size explain joint retrieval?
+
+Exploratory sensitivity for [joint retrieval](joint-plan.md), reusing all 232 eligible tracks from [the known one-direction analysis](plan.md). At block completion include every same-file, same-block candidate within 0.15 s of median pace, including the reference. Require at least one rival. Choose the unique candidate satisfying both primary cross-path differences D1 to E2 and E1 to D2 within 0.15 ms each, inclusive decimal, no quality filter. Repeat after hiding the reference.
+
+Report pooled and each ocean, overall and split by one vs multiple original rivals. Compare equal track weights to inverse eligible track count in each block within each stratum. Divide weighted correct by weighted issued for precision, weighted issued and substitutions by total weight for coverage and removal rate. Keep blocks with zero decisions. Omit each ocean-deployment in turn on the overall panel. Check if larger groups explain failure by seeing whether reweighting or any single omission restores 90% precision, 25% coverage and at most 10% substitutions together. No inference of distinct callers or independent trials.

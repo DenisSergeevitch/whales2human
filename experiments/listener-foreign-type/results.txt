@@ -1,0 +1,130 @@
+input sha256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 OK
+rows 3933; tags 23; connected groups 7
+  group sw061b
+  group sw078a+sw078b+sw078c+sw085a+sw090a+sw090b
+  group sw091a+sw091b+sw097a+sw119a+sw119b
+  group sw100a+sw100b+sw114a+sw114b+sw133a+sw133b+sw134a
+  group sw103a
+  group sw106a+sw106b
+  group sw115b
+counts: {'abstain: < 2 earlier wearer codas': 67, 'abstain: cue ended > 10 s before target': 6, 'abstain: cue overlaps target': 316, 'abstain: no earlier coda in excerpt': 101, 'abstain: previous coda not a credited non-wearer coda': 541, 'foreign cue scored': 162, 'informative target': 75, "not scored: cue type in wearer's last 5": 230, 'uninformative: no decoy type': 87, 'wearer codas': 1423}
+uninformative foreign-cue targets: 87, of which adopted the cue type: 3
+PRIMARY: N=75 informative on 11 dates; adoptions M=1; expected E=2.176; M-E=-1.176; exact one-sided p=0.9429
+per connected group: N, M, E, M-E
+  sw061b: 39, 0, 1.533, -1.533
+  sw078a+sw078b+sw078c+sw085a+sw090a+sw090b: 9, 0, 0.143, -0.143
+  sw091a+sw091b+sw097a+sw119a+sw119b: 2, 0, 0.000, +0.000
+  sw100a+sw100b+sw114a+sw114b+sw133a+sw133b+sw134a: 10, 1, 0.500, +0.500
+  sw103a: 1, 0, 0.000, +0.000
+  sw106a+sw106b: 10, 0, 0.000, +0.000
+  sw115b: 4, 0, 0.000, +0.000
+per date: N, M, E
+  2014-04-16 dev: 10, 0, 0.000
+  2014-04-29 dev: 1, 0, 0.000
+  2015-03-02 dev: 39, 0, 1.533
+  2015-03-19 dev: 4, 0, 0.143
+  2015-03-26 dev: 1, 0, 0.000
+  2015-03-31 dev: 4, 0, 0.000
+  2015-04-01 later: 1, 0, 0.000
+  2015-04-10 later: 9, 1, 0.500
+  2016-04-12 later: 1, 0, 0.000
+  2016-04-24 later: 4, 0, 0.000
+  2016-05-13 later: 1, 0, 0.000
+  without sw061b: M-E=+0.357 (N=36)
+  without sw078a+sw078b+sw078c+sw085a+sw090a+sw090b: M-E=-1.033 (N=66)
+  without sw091a+sw091b+sw097a+sw119a+sw119b: M-E=-1.176 (N=73)
+  without sw100a+sw100b+sw114a+sw114b+sw133a+sw133b+sw134a: M-E=-1.676 (N=65)
+  without sw103a: M-E=-1.176 (N=74)
+  without sw106a+sw106b: M-E=-1.176 (N=65)
+  without sw115b: M-E=-1.176 (N=71)
+largest-contribution group: sw100a+sw100b+sw114a+sw114b+sw133a+sw133b+sw134a; M-E without it -1.676
+group bootstrap (M-E)/N: -0.0157, 95% -0.0341 to +0.0294
+S1 echo screen: N=75 informative on 11 dates; adoptions M=1; expected E=2.176; M-E=-1.176; exact one-sided p=0.9429
+  echo-flagged targets removed: 0
+S2 decoy window 20 s: N=47 informative on 10 dates; adoptions M=1; expected E=1.500; M-E=-0.500; exact one-sided p=0.8750
+S3 without 2014-04-29: N=74 informative on 10 dates; adoptions M=1; expected E=2.176; M-E=-1.176; exact one-sided p=0.9429
+S4 one tag per date: N=59 informative on 8 dates; adoptions M=0; expected E=1.676; M-E=-1.676; exact one-sided p=1.0000
+S5 own last coda < 10 s before: N=66 informative on 11 dates; adoptions M=1; expected E=2.033; M-E=-1.033; exact one-sided p=0.9333
+S5 own last coda >= 10 s before: N=9 informative on 5 dates; adoptions M=0; expected E=0.143; M-E=-0.143; exact one-sided p=1.0000
+development dates: N=59 informative on 6 dates; adoptions M=0; expected E=1.676; M-E=-1.676; exact one-sided p=1.0000
+later dates: N=16 informative on 5 dates; adoptions M=1; expected E=0.500; M-E=+0.500; exact one-sided p=0.5000
+placebo counts: {'abstain: < 2 earlier wearer codas': 67, 'abstain: cue ended > 10 s before target': 6, 'abstain: cue overlaps target': 316, 'abstain: no earlier coda in excerpt': 101, 'abstain: previous coda not a credited non-wearer coda': 541, 'foreign cue scored': 110, 'informative target': 53, "not scored: cue type in wearer's last 5": 230, 'placebo: no later foreign coda': 52, 'uninformative: no decoy type': 57, 'wearer codas': 1423}
+P1 placebo (later non-wearer coda takes the wearer's type): N=53 informative on 10 dates; adoptions M=3; expected E=2.976; M-E=+0.024; exact one-sided p=0.6323
+informative targets (date, tag, cue type -> target type, |S|, adopted, echo):
+  2014-04-16 sw106a t=10030.74 4R1 -> 7i |S|=2 x=0 echo=0
+  2014-04-16 sw106a t=10043.09 5R1 -> 4R2 |S|=3 x=0 echo=0
+  2014-04-16 sw106a t=10047.26 6i -> 4R2 |S|=3 x=0 echo=0
+  2014-04-16 sw106a t=30920.94 10i -> 4R2 |S|=2 x=0 echo=0
+  2014-04-16 sw106a t=31393.24 9i -> 5R1 |S|=2 x=0 echo=0
+  2014-04-16 sw106a t=31397.04 8R -> 5R1 |S|=3 x=0 echo=0
+  2014-04-16 sw106b t=26945.67 6i -> 4R2 |S|=2 x=0 echo=0
+  2014-04-16 sw106b t=26961.16 1+1+3 -> 4R2 |S|=3 x=0 echo=0
+  2014-04-16 sw106b t=26986.74 3D -> 1+1+3 |S|=3 x=0 echo=0
+  2014-04-16 sw106b t=27044.52 3D -> 6i |S|=2 x=0 echo=0
+  2014-04-29 sw119b t=1035.32 6R -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=216.12 4R2 -> 10i |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=588.33 4R2 -> 5R1 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=593.39 4R2 -> 5R1 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=597.80 4R2 -> 5R1 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=602.30 4R2 -> 6i |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=3897.06 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=3947.18 4R2 -> 8R |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=7319.23 10R -> 7D2 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=11114.32 3D -> 5R1 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=11118.48 3D -> 5R1 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=11131.06 3D -> 1+1+3 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=11135.64 3D -> 1+1+3 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=11144.25 3D -> 1+1+3 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=11161.06 3D -> 6i |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=13791.81 3D -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14515.32 4R2 -> 10i |S|=4 x=0 echo=0
+  2015-03-02 sw061b t=14518.72 1+1+3 -> 10i |S|=4 x=0 echo=0
+  2015-03-02 sw061b t=14521.92 1+1+3 -> 10i |S|=4 x=0 echo=0
+  2015-03-02 sw061b t=14525.39 4R2 -> 10i |S|=5 x=0 echo=0
+  2015-03-02 sw061b t=14528.51 4R2 -> 10i |S|=5 x=0 echo=0
+  2015-03-02 sw061b t=14531.94 4R2 -> 6i |S|=5 x=0 echo=0
+  2015-03-02 sw061b t=14640.25 4R2 -> 1+1+3 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=14757.95 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14765.92 4R2 -> 10i |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14772.04 4R1 -> 10i |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14787.95 4R2 -> 1+1+3 |S|=3 x=0 echo=0
+  2015-03-02 sw061b t=14791.04 4R2 -> 6R |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14793.78 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14796.36 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14799.75 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14821.13 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14827.11 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=14837.82 5R3 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=15656.25 6R -> 1+1+3 |S|=4 x=0 echo=0
+  2015-03-02 sw061b t=15702.91 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=16994.19 4R2 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=18852.61 5R1 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=18857.57 5R1 -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-02 sw061b t=22218.12 5R2 -> 5R1 |S|=2 x=0 echo=0
+  2015-03-19 sw078a t=3255.84 10i -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-19 sw078a t=3259.62 10i -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-19 sw078a t=3296.64 8R -> 1+1+3 |S|=7 x=0 echo=0
+  2015-03-19 sw078a t=3330.19 10R -> 8R |S|=7 x=0 echo=0
+  2015-03-26 sw085a t=1927.45 10i -> 10R |S|=2 x=0 echo=0
+  2015-03-31 sw090a t=13185.23 8R -> 1+1+3 |S|=2 x=0 echo=0
+  2015-03-31 sw090a t=29113.48 5R2 -> 1+1+3 |S|=4 x=0 echo=0
+  2015-03-31 sw090a t=29125.39 5R2 -> 1+1+3 |S|=4 x=0 echo=0
+  2015-03-31 sw090b t=3323.99 10i -> 1+1+3 |S|=2 x=0 echo=0
+  2015-04-01 sw091b t=27442.00 7D2 -> 2+3 |S|=4 x=0 echo=0
+  2015-04-10 sw100b t=10056.67 1+1+3 -> 1+1+3 |S|=2 x=1 echo=0
+  2015-04-10 sw100b t=10081.63 10R -> 1+1+3 |S|=4 x=0 echo=0
+  2015-04-10 sw100b t=10092.86 8R -> 1+1+3 |S|=5 x=0 echo=0
+  2015-04-10 sw100b t=10108.46 9R -> 1+1+3 |S|=6 x=0 echo=0
+  2015-04-10 sw100b t=10127.23 8R -> 1+1+3 |S|=5 x=0 echo=0
+  2015-04-10 sw100b t=10136.99 7C -> 1+1+3 |S|=5 x=0 echo=0
+  2015-04-10 sw100b t=10142.38 8R -> 1+1+3 |S|=4 x=0 echo=0
+  2015-04-10 sw100b t=10149.69 8R -> 1+1+3 |S|=4 x=0 echo=0
+  2015-04-10 sw100b t=10158.93 8R -> 10i |S|=3 x=0 echo=0
+  2016-04-12 sw103a t=11805.27 3D -> 5R3 |S|=2 x=0 echo=0
+  2016-04-24 sw115b t=76.65 5R1 -> 3D |S|=2 x=0 echo=0
+  2016-04-24 sw115b t=81.04 5R1 -> 3D |S|=2 x=0 echo=0
+  2016-04-24 sw115b t=86.04 5R1 -> 3D |S|=2 x=0 echo=0
+  2016-04-24 sw115b t=96.74 7i -> 3D |S|=3 x=0 echo=0
+  2016-05-13 sw134a t=347.69 9i -> 1+1+3 |S|=2 x=0 echo=0
+conditions: 1 (N>=20 on >=3 dates) True; 2 (M>E, p<0.05) False; 3 (positive without top group) False; 4 (echo screen) False
+FOUND: NOT PASSED

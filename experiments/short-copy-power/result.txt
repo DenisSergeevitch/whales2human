@@ -1,0 +1,27 @@
+n=8 assignments=4096 synchronized=8 sign, shift, minute and assignment checks passed
+n=10 assignments=10000 synchronized=10 sign, shift, minute and assignment checks passed
+n scenario panels rank_only flags fraction Wilson_low Wilson_high median_gain sync_flags
+8 similar 512 32 0 0.0000 0.0000 0.0074 0.0002 0
+8 copy 512 512 512 1.0000 0.9926 1.0000 0.1133 0
+8 half 512 487 325 0.6348 0.5922 0.6753 0.0560 0
+8 noisy 512 155 93 0.1816 0.1507 0.2174 0.0262 0
+8 sweep 512 512 512 1.0000 0.9926 1.0000 0.4069 0
+8 stationary gate True drift gate False
+10 similar 512 19 0 0.0000 0.0000 0.0074 -0.0000 0
+10 copy 512 512 512 1.0000 0.9926 1.0000 0.1165 0
+10 half 512 498 326 0.6367 0.5942 0.6772 0.0564 0
+10 noisy 512 169 94 0.1836 0.1525 0.2194 0.0253 0
+10 sweep 512 512 512 1.0000 0.9926 1.0000 0.4054 0
+10 stationary gate True drift gate False
+omit three-minute block, no model changes
+n scenario assignments panels flags
+8 similar 512 512 0
+8 copy 512 512 512
+8 half 512 512 319
+8 noisy 512 512 98
+8 sweep 512 512 512
+10 similar 1000 512 0
+10 copy 1000 512 512
+10 half 1000 512 311
+10 noisy 1000 512 112
+10 sweep 1000 512 512

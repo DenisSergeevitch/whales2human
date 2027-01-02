@@ -1,0 +1,24 @@
+sound rows 1814 distinct 907 | intervals 258560 dolphins 12
+tags 13 and 14: lengths 56005 56065 identical up to row 55414
+published recipe, all 12: slope -0.420 (-0.448 to -0.392), 117641 intervals in 1433 sequences
+without the copy (tag 14): slope -0.437 (-0.470 to -0.404), 90470 intervals in 1105 sequences
+tag 2 {'listed burst': 14, 'placed burst': 5, 'burst': np.int64(357), 'listed buzz': 91, 'placed buzz': 32, 'buzz': np.int64(5551), 'all': np.int64(13688)}
+tag 4 {'listed burst': 2, 'placed burst': 1, 'burst': np.int64(10), 'all': np.int64(18)}
+tag 5 {'listed buzz': 3, 'placed buzz': 1, 'buzz': np.int64(84), 'listed burst': 5, 'placed burst': 0, 'burst': 0, 'all': np.int64(100)}
+tag 6 {'listed buzz': 2, 'placed buzz': 0, 'buzz': 0, 'listed burst': 1, 'placed burst': 0, 'burst': 0, 'all': np.int64(4)}
+tag 7 {'listed buzz': 23, 'placed buzz': 8, 'buzz': np.int64(1630), 'listed burst': 2, 'placed burst': 0, 'burst': 0, 'all': np.int64(2724)}
+tag 9 {'listed burst': 3, 'placed burst': 0, 'burst': 0, 'listed buzz': 48, 'placed buzz': 2, 'buzz': np.int64(259), 'all': np.int64(555)}
+tag 10 {'listed buzz': 261, 'placed buzz': 108, 'buzz': np.int64(16890), 'all': np.int64(23648)}
+tag 11 {'listed buzz': 61, 'placed buzz': 25, 'buzz': np.int64(5135), 'listed burst': 11, 'placed burst': 1, 'burst': np.int64(39), 'all': np.int64(9008)}
+tag 12 {'listed buzz': 34, 'placed buzz': 10, 'buzz': np.int64(2575), 'listed burst': 88, 'placed burst': 12, 'burst': np.int64(951), 'all': np.int64(7429)}
+tag 13 {'listed buzz': 133, 'placed buzz': 44, 'buzz': np.int64(10644), 'listed burst': 18, 'placed burst': 7, 'burst': np.int64(378), 'all': np.int64(27125)}
+tag 15 {'listed buzz': 17, 'placed buzz': 3, 'buzz': np.int64(616), 'listed burst': 1, 'placed burst': 0, 'burst': 0, 'all': np.int64(6171)}
+TEST 1: undecided. In buzzes 0.480, in bursts 0.019, decoy buzzes 0.142, dolphins mostly buzz 6 of 7
+tag 2: whole run -0.232, first 10 intervals -0.040, runs 50
+tag 7: whole run -0.505, first 10 intervals -0.262, runs 15
+tag 10: whole run -0.202, first 10 intervals +0.022, runs 96
+tag 11: whole run -0.256, first 10 intervals -0.047, runs 35
+tag 12: whole run -0.163, first 10 intervals +0.163, runs 22
+tag 13: whole run -0.370, first 10 intervals -0.112, runs 85
+tag 15: whole run -0.415, first 10 intervals -0.117, runs 17
+TEST 2: undecided. Whole run (np.float64(-0.3059505333177665), np.float64(-0.4222071549110809), np.float64(-0.1896939117244521)), same place (np.float64(-0.05610661224202291), np.float64(-0.1777111122178629), np.float64(0.0654978877338171))

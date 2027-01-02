@@ -1,0 +1,10 @@
+cases 673 C=1 331 sum p_hat 335.94
+R 0.985
+A2 n stratified diff +1.0226 perm p 0.0005
+A2 prior stratified diff -0.1265 perm p 0.0040
+eligible with next 281 abstain 38
+Y C=1 21/166 C=0 9/115
+RD +0.0485
+E +0.0252 n 281
+SE 0.0537 MDE 0.1503 -> too weak
+placebo n 348 RD -0.1455

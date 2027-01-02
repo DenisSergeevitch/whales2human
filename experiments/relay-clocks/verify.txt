@@ -1,0 +1,4 @@
+independent agreement on all five decisions 6360
+independent inversions 9525
+unresolved by station intervals or zero offsets, LPs 520
+arrival graphs 581

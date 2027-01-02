@@ -1,0 +1,28 @@
+2015-03-02 sw15_061b->sw15_061a: Focal 405, double 0, mapped 107, worn 107, deep 70, gap-pass 70, scored 70
+2015-03-02 sw15_061b->sw15_061c: Focal 405, double 0, mapped 356, worn 347, deep 207, gap-pass 138, scored 138
+2015-03-19 sw15_078a->sw15_078b: Focal 70, double 0, mapped 51, worn 51, deep 4, gap-pass 4, scored 4
+2015-03-19 sw15_078c->sw15_078b: Focal 22, double 0, mapped 8, worn 8, deep 3, gap-pass 3, scored 3
+2015-03-31 sw15_090a->sw15_090c: Focal 142, double 8, mapped 84, worn 63, deep 48, gap-pass 25, scored 25
+2015-03-31 sw15_090b->sw15_090c: Focal 40, double 8, mapped 21, worn 15, deep 7, gap-pass 6, scored 6
+total Focal 1084, double 16, mapped 627, worn 591, deep 339, gap-pass 246, scored 246
+date means excess {'2015-03-02': -5.3687, '2015-03-19': 8.7044, '2015-03-31': -40.3889}
+date means towards {'2015-03-02': -2.246, '2015-03-19': 9.8404, '2015-03-31': 25.0511}
+date means placebo {'2015-03-02': 3.1227, '2015-03-19': 1.1359, '2015-03-31': 65.4401}
+primary -12.351068
+VERDICT failed
+posthoc does not change failed primary -12.351067827896202
+scored with gap >= 20 m 229 of 246
+listener sw15_061a: n 70 mean excess 8.891 towards 33.836 placebo 24.946
+listener sw15_061c: n 138 mean excess -12.602 towards -20.549 placebo -7.947
+listener sw15_078b: n 7 mean excess 8.704 towards 9.840 placebo 1.136
+listener sw15_090c: n 31 mean excess -40.389 towards 25.051 placebo 65.440
+date 2015-03-02: n 208
+date 2015-03-19: n 7
+date 2015-03-31: n 31
+2 March sw15_061a: mean towards 33.836 mean excess 8.891
+2 March sw15_061c: mean towards -20.549 mean excess -12.602
+smallest excess [('2015-03-02', 'sw15_061b', 'sw15_061c', 15042.5, -169.95, 34.9), ('2015-03-02', 'sw15_061b', 'sw15_061c', 15028.5, -169.93, 25.8), ('2015-03-02', 'sw15_061b', 'sw15_061c', 15024.4, -169.81, 23.8)]
+largest excess [('2015-03-02', 'sw15_061b', 'sw15_061a', 12224.3, 54.02, 427.2), ('2015-03-31', 'sw15_090b', 'sw15_090c', 16593.3, 60.33, 85.4), ('2015-03-02', 'sw15_061b', 'sw15_061c', 12890.0, 73.05, 714.9)]
+leave out 2015-03-02: -15.842
+leave out 2015-03-19: -22.879
+leave out 2015-03-31: 1.668

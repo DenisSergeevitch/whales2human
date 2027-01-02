@@ -1,0 +1,4 @@
+6510 hours of current between 700 and 1100 m, middle speed 0.115 m/s, one in ten above 0.177
+  carried      : the current is named in 75%. Within 45 degrees 61% of the weight, size 72%
+  one way      : the current is named in 1%. Within 45 degrees 25% of the weight, size 45%
+  each its own : the current is named in 1%. Within 45 degrees 25% of the weight, size 45%

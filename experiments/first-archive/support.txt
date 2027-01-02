@@ -1,0 +1,21 @@
+raw 24237
+year_only 36
+coarse 2276
+untyped_or_size 796
+interval 0
+equal 52
+conflict 0
+missing_clan 597
+retained 20480
+clan block1 block2 no_training short_cal eligible new_location_eligible
+FP 8 34 1 14 12 11
+PALI 10 20 15 7 12 10
+PO 13 16 4 6 15 0
+REG 52 3 0 6 13 7
+RI 28 6 0 28 17 13
+SH 31 12 0 30 10 7
+SI 15 16 1 10 11 1
+total 157 107 21 101 90 49
+eligible_by_year 1987=15 1989=6 1992=2 1993=1 1995=1 1999=13 2000=15 2001=6 2003=4 2007=7 2008=1 2012=1 2013=13 2014=4 2017=1
+panels 164 events 90 years 15 clans 7
+gate pass

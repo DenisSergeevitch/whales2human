@@ -37,8 +37,28 @@ conversion error a reader could introduce. The filename steps alone cannot
 measure drift or prove continuous coverage across files. The instruments
 were set to record continuously and both QA entries cover the interval.
 Lin reports 0.8 ms drift after deployment for Canyon. I found no comparable
-S6 bound in its report or JSON and no common clock anchor. The audit uses
-header rates and filename origins. The search spans are assumptions.
+S6 bound in its report or JSON. The original audit used header rates and
+filename origins without a shared clock reference.
+
+## A later timing check
+
+[@abarsegov’s comparison](../current/ten-km.md#one-whale-at-both-recorders-and-what-it-does-to-the-clocks)
+now supplies a relative clock estimate from ordinary click trains.
+I repeated the [grid fit](../../experiments/ten-km/both.py) on the rounded
+[138 match rows](../../experiments/ten-km/clocks.csv). For slopes from
+−1.50 through +0.49 s/day in steps of .01 and whole-second offsets 0–119,
+maximize the count of absolute residuals below 8 s, breaking ties by the
+smallest mean absolute residual among those matches. The same 114 rows
+fit 45 − 0.64 × days since 22 May 2018 14:40 UTC. At 10:55 UTC on 9 July
+the Canyon timestamp is about **14.38 s later**. Sound travel can account
+for roughly 7 s, so this does not synchronize individual clicks.
+
+The estimate lies inside our original ±60 s search. A [separate check
+of the full hour](../../experiments/ten-km/codas.txt) used 35 accepted
+codas and found at most 12 of 149 clicks within the search around that
+line, matching the median at wrong delays (95th percentile 17).
+That check counts individual coincidences. Our 12-template result below
+requires whole rhythms. Neither establishes a second view.
 
 ## One exploratory encounter
 
@@ -86,8 +106,8 @@ This retires the strong-copy test on this window. One date supplies all
 observations and removing it leaves none. No unseen encounter was tested.
 We cannot assign a source, verify direct arrivals, infer silence or hearing,
 or score a change in a recipient's behaviour. The stations have no independent
-motion record for B. A next test on the same files could estimate a clock
-and path window from independently identified transients outside these
+motion record for B. A next test on the same files could refine the clock
+and path window with independently identified transients outside these
 41 seconds, then compare summed energy at the fixed rhythm with energy for
 permuted gaps. Require a defensible path to the same source region and
 abstain without anchors. Even a match would still need separate caller

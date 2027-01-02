@@ -1,0 +1,64 @@
+sw14_119a
+grid {'wear': 883, 'short': 281, 'irregular': 2780, 'phase': 94} 100
+unchanged, quarter, deleted, inserted, eighth, quarter+deleted, switches
+[[10, 70, 5, 18, 43, 10, 66], [4, 36, 1, 1, 30, 2, 36]]
+new alarms (neither, first only, two only, both) for quarter, deletion, insertion [[34, 30, 0, 36], [95, 4, 1, 0], [92, 7, 0, 1]]
+quarter {'hit': 36, 'second': 34, 'first': 30} any Q, compatible Q 70 58
+sw15_085a
+grid {'wear': 388, 'irregular': 2547, 'short': 666, 'phase': 80} 111
+unchanged, quarter, deleted, inserted, eighth, quarter+deleted, switches
+[[7, 75, 7, 14, 54, 7, 74], [3, 39, 2, 0, 30, 2, 39]]
+new alarms (neither, first only, two only, both) for quarter, deletion, insertion [[37, 35, 0, 39], [104, 5, 0, 2], [104, 7, 0, 0]]
+quarter {'first': 36, 'second': 35, 'hit': 39, 'missing': 1} any Q, compatible Q 74 59
+sw14_119a
+grid {'wear': 883, 'short': 281, 'irregular': 2780, 'phase': 94} 100
+rows, controls 95 99
+offset_s 0.0 {'role': 59, 'irregular': 36} eligible, matched, distinct 0 0 0
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  eligible lines and residuals []
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+offset_s -0.5 {'role': 59, 'irregular': 36} eligible, matched, distinct 0 0 0
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+offset_s 0.5 {'role': 59, 'irregular': 36} eligible, matched, distinct 0 0 0
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+offset_s -20.0 {'role': 59, 'irregular': 36} eligible, matched, distinct 0 0 0
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+sw15_085a
+grid {'wear': 388, 'irregular': 2547, 'short': 666, 'phase': 80} 111
+rows, controls 436 111
+offset_s 0.0 {'role': 203, 'irregular': 166, 'short': 58, 'phase': 4} eligible, matched, distinct 5 0 0
+  n/pending/missing1/missing2 5 0 0 0 median -0.14865 alarms [0, 0]
+  eligible lines and residuals [(1608, (-0.5737704918032787, -0.8360655737704918)), (1671, (-0.14864864864864868, -0.32432432432432434)), (1672, (0.016129032258064502, -0.30645161290322576)), (1775, (-0.3529411764705882, -0.7352941176470589)), (1811, (0.04347826086956519, -0.673913043478261))]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+offset_s -0.5 {'role': 203, 'wear': 1, 'irregular': 164, 'short': 58, 'phase': 6} eligible, matched, distinct 4 0 0
+  n/pending/missing1/missing2 4 0 0 0 median -0.25079 alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+offset_s 0.5 {'role': 203, 'irregular': 165, 'short': 59, 'phase': 4} eligible, matched, distinct 5 0 0
+  n/pending/missing1/missing2 5 0 0 0 median -0.14865 alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+offset_s -20.0 {'role': 203, 'wear': 3, 'irregular': 133, 'short': 77, 'phase': 12} eligible, matched, distinct 8 0 0
+  n/pending/missing1/missing2 8 1 0 0 median -0.14286 alarms [2, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+  n/pending/missing1/missing2 0 0 0 0 median - alarms [0, 0]
+sw14_119a 100 [[10, 70, 5, 18, 43, 10, 66], [4, 36, 1, 1, 30, 2, 36]] 70 58
+new alarms [[34, 30, 0, 36], [95, 4, 1, 0], [92, 7, 0, 1]]
+0.0 [] [] []
+-0.5 [] [] shifted
+0.5 [] [] shifted
+-20.0 [] [] shifted
+sw15_085a 111 [[7, 75, 7, 14, 54, 7, 74], [3, 39, 2, 0, 30, 2, 39]] 74 59
+new alarms [[37, 35, 0, 39], [104, 5, 0, 2], [104, 7, 0, 0]]
+0.0 [1608, 1671, 1672, 1775, 1811] [] [[-0.5737704918032787, -0.8360655737704918], [-0.14864864864864866, -0.32432432432432434], [0.016129032258064516, -0.3064516129032258], [-0.35294117647058826, -0.7352941176470589], [0.043478260869565216, -0.6739130434782609]]
+-0.5 [1608, 1671, 1775, 1810] [] shifted
+0.5 [1608, 1671, 1672, 1775, 1811] [] shifted
+-20.0 [1681, 1784, 1787, 1822, 1888, 1905, 1908, 1910] [] shifted

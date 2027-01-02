@@ -1,0 +1,28 @@
+{
+  "eligible": 29,
+  "eligible_by_label": {
+    "0": 3,
+    "1": 26
+  },
+  "equal_group_n25_fraction": 0.28125,
+  "groups": {
+    "D": {
+      "pairs": 16,
+      "rank_fraction": [
+        0.5625,
+        0.5625
+      ]
+    },
+    "M": {
+      "pairs": 1,
+      "rank_fraction": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "note": "Two camera encounter groups at most, projected overlap rather than contact.",
+  "raw_anchors": 35,
+  "shuffle_p": 0.68,
+  "verdict": "UNDER_SUPPORTED"
+}

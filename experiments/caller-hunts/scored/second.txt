@@ -1,0 +1,6 @@
+1. Does a hunt begin where a call ends?
+  181 asked, with room 138, out of silence 64, a hunt begins after 11, usual 8.29, p 0.0989 | silent after 50, a hunt had ended before 1, usual 2.56, turned round p 0.0415
+  more by +4.2 in 100, without one encounter +3.0 at least, with pulses alone +2.3, in the mirror image -3.1
+2. Can it be foretold after any row?
+  243 asked, with room 203, out of silence 100, a hunt begins after 15, usual 10.97, p 0.0501 | silent after 91, a hunt had ended before 3, usual 6.36, turned round p 0.0021
+  more by +4.0 in 100, without one encounter +3.0 at least, with pulses alone +2.8, in the mirror image -3.7

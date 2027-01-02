@@ -1,0 +1,13 @@
+day side rule n own_in close multi correct other abstain absent_other | close_correct other abstain absent_other
+sw119 A time 86 86 3 0 83 0 3 3 | 0 0 3 3
+sw119 A four 86 76 3 0 76 0 10 0 | 3 0 0 0
+sw119 B time 86 86 3 0 83 0 3 3 | 0 0 3 3
+sw119 B four 86 76 3 0 76 0 10 0 | 2 0 1 0
+sw090 A time 216 216 21 0 195 0 21 21 | 0 0 21 21
+sw090 A four 216 195 21 0 195 0 21 0 | 18 0 3 0
+sw090 B time 216 216 22 0 194 0 22 22 | 0 0 22 22
+sw090 B four 216 195 22 0 195 0 21 0 | 18 0 4 0
+sw091 A time 64 64 9 0 55 0 9 9 | 0 0 9 9
+sw091 A four 64 60 9 0 60 0 4 0 | 6 0 3 0
+sw091 B time 64 64 8 0 56 0 8 8 | 0 0 8 8
+sw091 B four 64 60 8 0 60 0 4 0 | 6 0 2 0

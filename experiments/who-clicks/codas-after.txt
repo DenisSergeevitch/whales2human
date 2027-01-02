@@ -1,0 +1,147 @@
+TEST
+  as scored: 41 of 46 (89%), 22 blocks, p = 0.0000; 1706-41 5 of 6 (83%), 1706-77 9 of 9 (100%), 1706-121 5 of 6 (83%), 1705-97 6 of 6 (100%), 1706-285 12 of 14 (86%), 1705-264 4 of 5 (80%)
+    loudness 25 of 45, tempo 28 of 46, last readable caller 41 of 46, spectrum 35 of 46, last caller, every call 38 of 46
+    95% limits 83% to 96%, minus last readable caller -0.11 to +0.07, last caller, every call -0.05 to +0.17; the spacing where loudness is wrong 17 of 20 (85%), all three upright 28 of 29 (97%), all three with the third pulse 22 of 23 (96%)
+  without row 1006, an echo: 37 of 41 (90%), 21 blocks, p = 0.0002; 1706-41 5 of 6 (83%), 1706-77 9 of 9 (100%), 1706-121 1 of 1 (100%), 1705-97 6 of 6 (100%), 1706-285 12 of 14 (86%), 1705-264 4 of 5 (80%)
+    loudness 22 of 40, tempo 24 of 41, last readable caller 36 of 41, spectrum 32 of 41, last caller, every call 33 of 41
+    95% limits 84% to 97%, minus last readable caller -0.08 to +0.08, last caller, every call +0.03 to +0.20; the spacing where loudness is wrong 15 of 18 (83%), all three upright 25 of 26 (96%), all three with the third pulse 18 of 19 (95%)
+  the other run lies on the path of the coda's own direction: 8 of 10 (80%), 6 blocks, p = 0.1217; 1706-41 0 of 1 (0%), 1706-121 1 of 1 (100%), 1706-285 6 of 6 (100%), 1705-264 1 of 2 (50%)
+    loudness 3 of 9, tempo 9 of 10, last readable caller 10 of 10, spectrum 8 of 10, last caller, every call 10 of 10
+    95% limits 25% to 100%, minus last readable caller -0.75 to +0.00, last caller, every call -0.75 to +0.00; the spacing where loudness is wrong 4 of 6 (67%), all three upright 4 of 4 (100%), all three with the third pulse 4 of 5 (80%)
+  that or the echo: 12 of 15 (80%), 7 blocks, p = 0.0606; 1706-41 0 of 1 (0%), 1706-121 5 of 6 (83%), 1706-285 6 of 6 (100%), 1705-264 1 of 2 (50%)
+    loudness 6 of 14, tempo 13 of 15, last readable caller 15 of 15, spectrum 11 of 15, last caller, every call 15 of 15
+    95% limits 33% to 95%, minus last readable caller -0.67 to -0.05, last caller, every call -0.67 to -0.05; the spacing where loudness is wrong 6 of 8 (75%), all three upright 7 of 7 (100%), all three with the third pulse 8 of 9 (89%)
+  neither: 29 of 31 (94%), 16 blocks, p = 0.0002; 1706-41 5 of 5 (100%), 1706-77 9 of 9 (100%), 1705-97 6 of 6 (100%), 1706-285 6 of 8 (75%), 1705-264 3 of 3 (100%)
+    loudness 19 of 31, tempo 15 of 31, last readable caller 26 of 31, spectrum 24 of 31, last caller, every call 23 of 31
+    95% limits 83% to 100%, minus last readable caller +0.03 to +0.18, last caller, every call +0.07 to +0.41; the spacing where loudness is wrong 11 of 12 (92%), all three upright 21 of 22 (95%), all three with the third pulse 14 of 14 (100%)
+  without runs in minutes in which the line of hydrophones turns, 6 of the scored codas are: 36 of 40 (90%), 19 blocks, p = 0.0003; 1706-41 5 of 6 (83%), 1706-77 9 of 9 (100%), 1706-121 5 of 6 (83%), 1705-97 2 of 2 (100%), 1706-285 12 of 14 (86%), 1705-264 3 of 3 (100%)
+    loudness 21 of 40, tempo 25 of 40, last readable caller 35 of 40, spectrum 29 of 40, last caller, every call 32 of 40
+    95% limits 85% to 97%, minus last readable caller -0.10 to +0.12, last caller, every call -0.02 to +0.24; the spacing where loudness is wrong 17 of 19 (89%), all three upright 25 of 26 (96%), all three with the third pulse 18 of 18 (100%)
+  neither, and without those minutes: 25 of 27 (93%), 14 blocks, p = 0.0014; 1706-41 5 of 5 (100%), 1706-77 9 of 9 (100%), 1705-97 2 of 2 (100%), 1706-285 6 of 8 (75%), 1705-264 3 of 3 (100%)
+    loudness 15 of 27, tempo 13 of 27, last readable caller 22 of 27, spectrum 20 of 27, last caller, every call 19 of 27
+    95% limits 81% to 100%, minus last readable caller +0.04 to +0.20, last caller, every call +0.10 to +0.44; the spacing where loudness is wrong 11 of 12 (92%), all three upright 18 of 19 (95%), all three with the third pulse 10 of 10 (100%)
+  the other run began more than 60 s before the coda, so it is always the older one: 17 of 20 (85%), 10 blocks, p = 0.0221; 1706-41 3 of 3 (100%), 1706-121 5 of 6 (83%), 1705-97 4 of 4 (100%), 1706-285 4 of 6 (67%), 1705-264 1 of 1 (100%)
+    loudness 12 of 20, tempo 13 of 20, last readable caller 20 of 20, spectrum 15 of 20, last caller, every call 18 of 20
+    95% limits 73% to 100%, minus last readable caller -0.27 to +0.00, last caller, every call -0.26 to +0.33; the spacing where loudness is wrong 7 of 8 (88%), all three upright 13 of 14 (93%), all three with the third pulse 11 of 11 (100%)
+  the two directions lie 2 ms or more apart: 20 of 21 (95%), 12 blocks, p = 0.0005; 1706-41 4 of 4 (100%), 1706-77 3 of 3 (100%), 1705-97 3 of 3 (100%), 1706-285 7 of 8 (88%), 1705-264 3 of 3 (100%)
+    loudness 14 of 21, tempo 12 of 21, last readable caller 17 of 21, spectrum 18 of 21, last caller, every call 15 of 21
+    95% limits 90% to 100%, minus last readable caller +0.00 to +0.25, last caller, every call +0.07 to +0.39; the spacing where loudness is wrong 6 of 7 (86%), all three upright 13 of 14 (93%), all three with the third pulse 6 of 6 (100%)
+  it began at most 60 s before: 24 of 26 (92%), 14 blocks, p = 0.0011; 1706-41 2 of 3 (67%), 1706-77 9 of 9 (100%), 1705-97 2 of 2 (100%), 1706-285 8 of 8 (100%), 1705-264 3 of 4 (75%)
+    loudness 13 of 25, tempo 15 of 26, last readable caller 21 of 26, spectrum 20 of 26, last caller, every call 20 of 26
+    95% limits 75% to 100%, minus last readable caller -0.14 to +0.28, last caller, every call +0.00 to +0.29; the spacing where loudness is wrong 10 of 12 (83%), all three upright 15 of 15 (100%), all three with the third pulse 11 of 12 (92%)
+  the other whale always called last (own: the last clear run that began before the other's): 10 of 10 (100%), 5 blocks, p = 0.0315; 1706-77 4 of 4 (100%), 1706-285 4 of 4 (100%), 1705-264 2 of 2 (100%)
+    loudness 7 of 10, tempo 7 of 10, last readable caller 0 of 10, spectrum 7 of 10, last caller, every call 5 of 10
+    95% limits 100% to 100%, minus last readable caller +1.00 to +1.00, last caller, every call +0.25 to +0.75; the spacing where loudness is wrong 3 of 3 (100%), all three upright 5 of 5 (100%), all three with the third pulse 2 of 2 (100%)
+  own whale called last: 36 of 41 (88%), 21 blocks, p = 0.0002; 1706-41 5 of 6 (83%), 1706-77 8 of 8 (100%), 1706-121 5 of 6 (83%), 1705-97 6 of 6 (100%), 1706-285 9 of 11 (82%), 1705-264 3 of 4 (75%)
+    loudness 21 of 40, tempo 25 of 41, last readable caller 41 of 41, spectrum 30 of 41, last caller, every call 38 of 41
+    95% limits 81% to 95%, minus last readable caller -0.19 to -0.05, last caller, every call -0.17 to +0.12; the spacing where loudness is wrong 16 of 19 (84%), all three upright 27 of 28 (96%), all three with the third pulse 20 of 21 (95%)
+  other whale called last: 5 of 5 (100%), 4 blocks, p = 0.0625; 1706-77 1 of 1 (100%), 1706-285 3 of 3 (100%), 1705-264 1 of 1 (100%)
+    loudness 4 of 5, tempo 3 of 5, last readable caller 0 of 5, spectrum 5 of 5, last caller, every call 0 of 5
+    95% limits 100% to 100%, minus last readable caller +1.00 to +1.00, last caller, every call +1.00 to +1.00; the spacing where loudness is wrong 1 of 1 (100%), all three upright 1 of 1 (100%), all three with the third pulse 2 of 2 (100%)
+  own run ended 1 s or more before the coda: 41 of 46 (89%), 22 blocks, p = 0.0000; 1706-41 5 of 6 (83%), 1706-77 9 of 9 (100%), 1706-121 5 of 6 (83%), 1705-97 6 of 6 (100%), 1706-285 12 of 14 (86%), 1705-264 4 of 5 (80%)
+    loudness 25 of 45, tempo 28 of 46, last readable caller 41 of 46, spectrum 35 of 46, last caller, every call 38 of 46
+    95% limits 83% to 96%, minus last readable caller -0.11 to +0.07, last caller, every call -0.05 to +0.17; the spacing where loudness is wrong 17 of 20 (85%), all three upright 28 of 29 (97%), all three with the third pulse 22 of 23 (96%)
+  own run ended 2 s or more before the coda: 39 of 44 (89%), 22 blocks, p = 0.0000; 1706-41 5 of 6 (83%), 1706-77 7 of 7 (100%), 1706-121 5 of 6 (83%), 1705-97 6 of 6 (100%), 1706-285 12 of 14 (86%), 1705-264 4 of 5 (80%)
+    loudness 25 of 43, tempo 28 of 44, last readable caller 39 of 44, spectrum 35 of 44, last caller, every call 36 of 44
+    95% limits 83% to 95%, minus last readable caller -0.11 to +0.08, last caller, every call -0.05 to +0.18; the spacing where loudness is wrong 15 of 18 (83%), all three upright 26 of 27 (96%), all three with the third pulse 20 of 21 (95%)
+  own run ended 5 s or more before the coda: 14 of 18 (78%), 13 blocks, p = 0.0195; 1706-41 1 of 1 (100%), 1706-77 4 of 4 (100%), 1706-121 1 of 2 (50%), 1705-97 2 of 2 (100%), 1706-285 5 of 7 (71%), 1705-264 1 of 2 (50%)
+    loudness 12 of 18, tempo 9 of 18, last readable caller 15 of 18, spectrum 14 of 18, last caller, every call 14 of 18
+    95% limits 62% to 94%, minus last readable caller -0.33 to +0.12, last caller, every call -0.29 to +0.25; the spacing where loudness is wrong 4 of 6 (67%), all three upright 9 of 10 (90%), all three with the third pulse 8 of 9 (89%)
+  own run ended 10 s or more before the coda: 7 of 8 (88%), 7 blocks, p = 0.0543; 1706-77 3 of 3 (100%), 1706-121 0 of 1 (0%), 1705-97 1 of 1 (100%), 1706-285 3 of 3 (100%)
+    loudness 6 of 8, tempo 4 of 8, last readable caller 7 of 8, spectrum 6 of 8, last caller, every call 7 of 8
+    95% limits 50% to 100%, minus last readable caller -0.50 to +0.25, last caller, every call -0.50 to +0.25; the spacing where loudness is wrong 2 of 2 (100%), all three upright 4 of 4 (100%), all three with the third pulse 3 of 3 (100%)
+  one whale a pulse off? The two directions, 1.7 ms apart in the middle case, lie one to four whole spacings apart (within .2 ms) in 3 of 46, 3.4 with the distances mixed; right in the others 38 of 43 (88%)
+  on the path: codas [201, 1244, 1273, 1274, 1275, 1279, 1286, 1306, 2311, 2317], the direction moves by 0.6 to 1.7 ms a minute; with the movement turned round 1 of 46; where the other run lies within 2.2 ms of the coda 10 of 31; too few runs to tell for codas [97, 2617]
+    with runs up to the coda only: 8, turned round 4; without these and the echo 31 of 33 (94%), last readable caller 28
+  spacing and the last caller name the same whale in 36 of 46 cases: right in 36 of 36 (100%)
+  each wrong case: encounter, UTC, spacing of the coda, own run (seconds before), other run (seconds before)
+    1706-41 2017-07-16 05:10:04  3.91  3.77 (3)  3.87 (57)
+    1706-121 2017-07-31 23:49:10  3.91  3.59 (11)  3.94 (95)
+    1706-285 2017-09-18 21:15:16  3.64  6.24 (5)  3.02 (69)
+    1706-285 2017-09-18 21:20:44  2.92  3.30 (5)  2.64 (82)
+    1705-264 2017-10-28 22:02:09  4.49  4.07 (6)  4.49 (50)
+  codas that may give a case 142, with a clear spacing of their own 100
+  the last caller if every call counts, readable or not: right in 38 of 46 (83%); the spacing where he is wrong 8 of 8 (100%); he is right in 112 of 142 (79%) codas that may give a case
+  95% limits if every case stood alone: 76% to 96%; spacing minus loudness +0.17 to +0.50, tempo +0.13 to +0.43, last readable caller -0.13 to +0.13, spectrum -0.04 to +0.28, last caller, every call -0.09 to +0.22
+  spacing minus last caller, every call, whole encounters drawn: -0.05 to +0.17
+  own and other swapped in whole encounters: as good in 1 of 64
+  by chance, the coda with the spacing of a coda of another encounter: 48% (46 cases) of a run of the same encounter five minutes away or more: 49% (37 cases)
+  picked out of all directions with a clear run in the last two minutes: 41 of 46 (89%), with two or more others 8 of 11 (73%); clicks from three or more directions in that minute: 31 cases
+  by T-1539's column `whales`: many 20 of 25 (80%), new encounter 15 of 15 (100%), few 6 of 6 (100%)
+  in the middle case the own run ended 4.4 s before the coda and the other 49.8 s; the own one less than 10 s before in 38, more than 30 s in 1
+  pairs of clear runs, both spacings within .1 ms, by the time between them
+    0 to 5 s: from one direction 66 of 74 (89%), from two 1 of 12 (8%)
+    5 to 10 s: from one direction 40 of 56 (71%), from two 0 of 11 (0%)
+    10 to 20 s: from one direction 43 of 57 (75%), from two 1 of 14 (7%)
+    20 to 40 s: from one direction 28 of 46 (61%), from two 7 of 47 (15%)
+    40 to 60 s: from one direction 20 of 33 (61%), from two 15 of 66 (23%)
+    60 to 120 s: from one direction 2 of 10 (20%), from two 30 of 124 (24%)
+    120 to 300 s: from one direction 1 of 9 (11%), from two 64 of 264 (24%)
+19 JULY
+  as scored: 100 of 122 (82%), 15 blocks, p = 0.0002; 1706-58 100 of 122 (82%)
+    loudness 72 of 120, tempo 70 of 122, last readable caller 68 of 122, spectrum 97 of 122, last caller, every call 48 of 122
+    95% limits 74% to 91%, minus last readable caller +0.08 to +0.40, last caller, every call +0.25 to +0.55; the spacing where loudness is wrong 38 of 48 (79%), all three upright 51 of 61 (84%), all three with the third pulse 59 of 66 (89%)
+  the other run lies on the path of the coda's own direction: 1 of 2 (50%), 1 blocks, p = 1.0000; 1706-58 1 of 2 (50%)
+    loudness 1 of 2, tempo 0 of 2, last readable caller 1 of 2, spectrum 1 of 2, last caller, every call 1 of 2
+    95% limits 50% to 50%, minus last readable caller +0.00 to +0.00, last caller, every call +0.00 to +0.00; the spacing where loudness is wrong 0 of 1 (0%), all three upright 1 of 1 (100%), all three with the third pulse 1 of 1 (100%)
+  that or the echo: 1 of 2 (50%), 1 blocks, p = 1.0000; 1706-58 1 of 2 (50%)
+    loudness 1 of 2, tempo 0 of 2, last readable caller 1 of 2, spectrum 1 of 2, last caller, every call 1 of 2
+    95% limits 50% to 50%, minus last readable caller +0.00 to +0.00, last caller, every call +0.00 to +0.00; the spacing where loudness is wrong 0 of 1 (0%), all three upright 1 of 1 (100%), all three with the third pulse 1 of 1 (100%)
+  neither: 99 of 120 (82%), 15 blocks, p = 0.0002; 1706-58 99 of 120 (82%)
+    loudness 71 of 118, tempo 70 of 120, last readable caller 67 of 120, spectrum 96 of 120, last caller, every call 47 of 120
+    95% limits 75% to 91%, minus last readable caller +0.08 to +0.40, last caller, every call +0.26 to +0.55; the spacing where loudness is wrong 38 of 47 (81%), all three upright 50 of 60 (83%), all three with the third pulse 58 of 65 (89%)
+  without runs in minutes in which the line of hydrophones turns, 11 of the scored codas are: 86 of 105 (82%), 10 blocks, p = 0.0011; 1706-58 86 of 105 (82%)
+    loudness 60 of 103, tempo 61 of 105, last readable caller 54 of 105, spectrum 81 of 105, last caller, every call 37 of 105
+    95% limits 74% to 92%, minus last readable caller +0.13 to +0.45, last caller, every call +0.31 to +0.59; the spacing where loudness is wrong 34 of 43 (79%), all three upright 43 of 52 (83%), all three with the third pulse 49 of 56 (88%)
+  neither, and without those minutes: 86 of 105 (82%), 10 blocks, p = 0.0011; 1706-58 86 of 105 (82%)
+    loudness 60 of 103, tempo 61 of 105, last readable caller 54 of 105, spectrum 81 of 105, last caller, every call 37 of 105
+    95% limits 74% to 92%, minus last readable caller +0.13 to +0.45, last caller, every call +0.31 to +0.59; the spacing where loudness is wrong 34 of 43 (79%), all three upright 43 of 52 (83%), all three with the third pulse 49 of 56 (88%)
+  the other run began more than 60 s before the coda, so it is always the older one: 9 of 10 (90%), 5 blocks, p = 0.1586; 1706-58 9 of 10 (90%)
+    loudness 5 of 9, tempo 4 of 10, last readable caller 10 of 10, spectrum 10 of 10, last caller, every call 5 of 10
+    95% limits 40% to 100%, minus last readable caller -0.60 to +0.00, last caller, every call -0.40 to +0.68; the spacing where loudness is wrong 4 of 4 (100%), all three upright 7 of 8 (88%), all three with the third pulse 4 of 4 (100%)
+  the two directions lie 2 ms or more apart: 89 of 102 (87%), 14 blocks, p = 0.0006; 1706-58 89 of 102 (87%)
+    loudness 65 of 100, tempo 57 of 102, last readable caller 58 of 102, spectrum 82 of 102, last caller, every call 39 of 102
+    95% limits 79% to 93%, minus last readable caller +0.07 to +0.46, last caller, every call +0.26 to +0.62; the spacing where loudness is wrong 30 of 35 (86%), all three upright 46 of 52 (88%), all three with the third pulse 50 of 53 (94%)
+  it began at most 60 s before: 91 of 112 (81%), 14 blocks, p = 0.0001; 1706-58 91 of 112 (81%)
+    loudness 67 of 111, tempo 66 of 112, last readable caller 58 of 112, spectrum 87 of 112, last caller, every call 43 of 112
+    95% limits 74% to 91%, minus last readable caller +0.10 to +0.43, last caller, every call +0.26 to +0.55; the spacing where loudness is wrong 34 of 44 (77%), all three upright 44 of 53 (83%), all three with the third pulse 55 of 62 (89%)
+  the other whale always called last (own: the last clear run that began before the other's): 64 of 86 (74%), 7 blocks, p = 0.0863; 1706-58 64 of 86 (74%)
+    loudness 46 of 85, tempo 53 of 86, last readable caller 0 of 86, spectrum 65 of 86, last caller, every call 24 of 86
+    95% limits 55% to 89%, minus last readable caller +0.55 to +0.89, last caller, every call +0.24 to +0.63; the spacing where loudness is wrong 29 of 39 (74%), all three upright 29 of 40 (72%), all three with the third pulse 41 of 52 (79%)
+  own whale called last: 60 of 68 (88%), 15 blocks, p = 0.0002; 1706-58 60 of 68 (88%)
+    loudness 47 of 67, tempo 38 of 68, last readable caller 68 of 68, spectrum 56 of 68, last caller, every call 45 of 68
+    95% limits 81% to 95%, minus last readable caller -0.19 to -0.05, last caller, every call +0.05 to +0.35; the spacing where loudness is wrong 18 of 20 (90%), all three upright 33 of 36 (92%), all three with the third pulse 32 of 33 (97%)
+  other whale called last: 40 of 54 (74%), 7 blocks, p = 0.0633; 1706-58 40 of 54 (74%)
+    loudness 25 of 53, tempo 32 of 54, last readable caller 0 of 54, spectrum 41 of 54, last caller, every call 3 of 54
+    95% limits 57% to 86%, minus last readable caller +0.57 to +0.86, last caller, every call +0.50 to +0.84; the spacing where loudness is wrong 20 of 28 (71%), all three upright 18 of 25 (72%), all three with the third pulse 27 of 33 (82%)
+  own run ended 1 s or more before the coda: 98 of 118 (83%), 15 blocks, p = 0.0002; 1706-58 98 of 118 (83%)
+    loudness 69 of 116, tempo 66 of 118, last readable caller 64 of 118, spectrum 95 of 118, last caller, every call 44 of 118
+    95% limits 75% to 91%, minus last readable caller +0.08 to +0.44, last caller, every call +0.26 to +0.57; the spacing where loudness is wrong 38 of 47 (81%), all three upright 49 of 58 (84%), all three with the third pulse 57 of 64 (89%)
+  own run ended 2 s or more before the coda: 91 of 111 (82%), 15 blocks, p = 0.0002; 1706-58 91 of 111 (82%)
+    loudness 64 of 109, tempo 63 of 111, last readable caller 59 of 111, spectrum 90 of 111, last caller, every call 41 of 111
+    95% limits 74% to 90%, minus last readable caller +0.07 to +0.46, last caller, every call +0.25 to +0.58; the spacing where loudness is wrong 36 of 45 (80%), all three upright 45 of 54 (83%), all three with the third pulse 53 of 60 (88%)
+  own run ended 5 s or more before the coda: 43 of 59 (73%), 13 blocks, p = 0.0042; 1706-58 43 of 59 (73%)
+    loudness 34 of 59, tempo 34 of 59, last readable caller 23 of 59, spectrum 48 of 59, last caller, every call 17 of 59
+    95% limits 62% to 84%, minus last readable caller +0.11 to +0.48, last caller, every call +0.22 to +0.56; the spacing where loudness is wrong 17 of 25 (68%), all three upright 23 of 30 (77%), all three with the third pulse 24 of 29 (83%)
+  own run ended 10 s or more before the coda: 20 of 30 (67%), 12 blocks, p = 0.0778; 1706-58 20 of 30 (67%)
+    loudness 18 of 30, tempo 14 of 30, last readable caller 13 of 30, spectrum 24 of 30, last caller, every call 10 of 30
+    95% limits 50% to 80%, minus last readable caller +0.00 to +0.41, last caller, every call +0.05 to +0.53; the spacing where loudness is wrong 7 of 12 (58%), all three upright 7 of 12 (58%), all three with the third pulse 9 of 11 (82%)
+  one whale a pulse off? The two directions, 6.5 ms apart in the middle case, lie one to four whole spacings apart (within .2 ms) in 15 of 122, 12.6 with the distances mixed; right in the others 88 of 107 (82%)
+  on the path: codas [272, 275], the direction moves by 0.9 to 1.1 ms a minute; with the movement turned round 0 of 122; where the other run lies within 2.2 ms of the coda 2 of 23; too few runs to tell for codas [885]
+    with runs up to the coda only: 4, turned round 0; without these and the echo 98 of 118 (83%), last readable caller 65
+  spacing and the last caller name the same whale in 74 of 122 cases: right in 60 of 74 (81%)
+  codas that may give a case 208, with a clear spacing of their own 157
+  the last caller if every call counts, readable or not: right in 48 of 122 (39%); the spacing where he is wrong 58 of 74 (78%); he is right in 96 of 208 (46%) codas that may give a case
+  95% limits if every case stood alone: 74% to 88%; spacing minus loudness +0.11 to +0.33, tempo +0.14 to +0.35, last readable caller +0.16 to +0.37, spectrum -0.07 to +0.12, last caller, every call +0.33 to +0.52
+  by chance, the coda with the spacing of a coda of another encounter: 49% (122 cases) of a run of the same encounter five minutes away or more: 51% (122 cases)
+  picked out of all directions with a clear run in the last two minutes: 88 of 122 (72%), with two or more others 80 of 114 (70%); clicks from three or more directions in that minute: 113 cases
+  by T-1539's column `whales`: few 100 of 122 (82%)
+  in the middle case the own run ended 4.8 s before the coda and the other 5.8 s; the own one less than 10 s before in 92, more than 30 s in 10
+  pairs of clear runs, both spacings within .1 ms, by the time between them
+    0 to 5 s: from one direction 92 of 123 (75%), from two 22 of 174 (13%)
+    5 to 10 s: from one direction 89 of 119 (75%), from two 23 of 182 (13%)
+    10 to 20 s: from one direction 111 of 185 (60%), from two 42 of 352 (12%)
+    20 to 40 s: from one direction 101 of 182 (55%), from two 111 of 655 (17%)
+    40 to 60 s: from one direction 35 of 91 (38%), from two 97 of 641 (15%)
+    60 to 120 s: from one direction 77 of 167 (46%), from two 302 of 1681 (18%)
+    120 to 300 s: from one direction 44 of 171 (26%), from two 900 of 4509 (20%)

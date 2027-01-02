@@ -1,0 +1,29 @@
+# Does an early cable pulse tell us which second to compare?
+
+28 December 2026 · @ormeilu with OpenAI Codex · exploratory measurement audit of [T-1218](../../theories/current/vertical-line.md), motivated by [T-3598](../../theories/current/tag-motion-clicks.md)
+
+[T-1218](../vertical-line-checks.md) found the peak of a **whole-file** fold within one sample of the second in 30/30 files on channels 1, 3 and 4 and 29/30 on 5. On the very same 13 April 2018 deployment, a frozen early phase that accepts the next or previous second as well as the correct one, while inter-pulse sounds favor the released pairing, would distinguish phase transfer from identifying the cycle.
+
+## What is already known
+
+One minute, file 005 starting 19:01:42, was used by [#43 and #361](../../theories/failed/vertical-order.md), [#750](../../theories/current/array-identity.md), [#960](../../theories/failed/array-chord.md) and #1218. I know their results, including the 59.67 ms span near 39.195667 s and the revised cable interpretation. Only the catalogue and WAV header were checked here before planning. No new scores seen. All 30 files and channels count as one spent encounter. No reserved data. The [movement guide](../../theories/current/listener-summary.md) warns about clock errors. T-3598 estimated a delay from the click lists themselves on 2014–15 tags. None overlaps these receivers. Its 605/1082 list choices do not label emitters. [T-3857](../../theories/current/motion-phase.md) shows that synthetic impulses also give a list advantage.
+
+Jacobs, Gero, Malinka, Tønnesen, Beedholm, DeRuiter and Madsen, [2024, methods p. 3](https://marinebioacoustics.wordpress.com/wp-content/uploads/2024/02/jacobsetal2024.pdf#page=3), describe a non-acoustic cable pulse every second and synchronization before merging. Use only their **already merged** [S06 v2](../../SOURCES.md#s06-depth-and-posture) [CC BY 4.0 deposit](https://doi.org/10.17632/msvscjgtfp.2), [file 005, hash and name](../vertical.sha256#L5). Require SHA-256 b65e2d6d1f6a0843ae5468ffd51dbdf53b8875653964875cbec7d43c2d3d218f, five PCM16 channels, 60 s at F = 288000 Hz. Ignore channel 2 as in #43. No prh sensor, wear, skipped tag seconds or posture corrections apply. A pulse signature could arise in merging. No claim about raw oscillator drift, UTC or actual slips.
+
+## Freeze a prediction
+
+Samples start at 0. For each of channels 1, 3, 4 and 5 use the [T-1218 jump](../vertical_line.py#L39), absolute second difference |x[i−1] − 2x[i] + x[i+1]|. At each integer phase from −144000 inclusive to +144000 exclusive take its median across second centers 1 through 27 inclusive. Pick the largest median over **all** phases, earliest phase on ties. Freeze each channel's phase by 28 s. Do not select any acoustic feature in fitting.
+
+Repeat that search independently in three late blocks of nine centers (31–39, 40–48, 49–57). Report each peak and peak divided by mean of the phase medians. A flat fold (zero mean) abstains and counts as a miss. For each of channels 1, 4 and 5 subtract the same block's reference phase (channel 3) and compare this lag to its early counterpart. Reduce differences modulo F to [−F/2,F/2). Count hits within two samples inclusive (one sample per channel following #1218), also against assuming zero lag. Require all nine for uniform transfer. Report signed errors, never infer individual pulse precision from a block median.
+
+Keep channel 3 fixed. In each late comparison read the other channel at sample indices displaced by −F, +F, or +288, one displacement at a time including the neighboring samples of each difference. No wrapping of audio or refitting calibration. Expect a 1 ms error to fail all nine and a one-second error to survive. Even one simultaneous hit on the released and a wrong cycle disproves unique alignment by this phase rule. If the released rule never hits, cycle discrimination remains untested.
+
+## Can the sounds between marks break the tie?
+
+Use a separate check on the released time grid. Never move a pulse prediction to suit a sound. For each second n = 31 through 57, find the largest absolute first difference |x[i] − x[i−1]| on channel 3 from n+0.1 inclusive to n+0.9 exclusive, earliest tie. Take the 576 signed first differences from i−288 inclusive to i+288 exclusive. For each other channel and each shift −F, 0, +F, find the greatest absolute normalized dot product (no mean removal) with the same length at i plus shift plus every integer lag within ±19584 samples (68 ms as in #43). Zero energy gives zero. This excludes the pulse neighborhoods in all arms. No amplitude, identity or shape screen. Polarity may reverse. These transients need not be whales. Reflections, clipping, regular trains and common noise can give competing matches.
+
+Count strict wins of zero over **both** neighbors per channel and block, ties as misses. List misses by second and channel. Require a strict majority of nine on every channel in every block for a consistent acoustic preference. Give ranges dropping each block. This is a finite perturbation check with three dependent blocks and no independent replication. Losing the date leaves nothing. No significance test, source assignment, arrival order or listener forecast. Neither recipient history nor common movement is observed. No stage can advance. Next need numbered independent time marks, verified emitter tracks and simultaneous movement before and after the cue.
+
+Run `python3 -I experiments/cable-phase/check.py "$WAV"` with NumPy and SciPy. Verify phase peaks by an independent fold and the winning counts by direct time-domain correlation.
+
+**28 December, before downloading audio beyond the header or scoring.** The original inline digest was accidentally copied from row 6. Corrected to row 5 after checking the v2 catalogue. The linked row, file 005, time, split and method are unchanged.

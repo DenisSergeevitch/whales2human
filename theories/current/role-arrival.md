@@ -233,3 +233,5 @@ Neither conclusive verdict is allowed if more than 10% of shared calls have clic
 8. Pairs where neither call has role 1 on either tag, since a wearer's own call is the easiest to separate.
 
 These checks cannot change the verdict. A changed rule after counting will be labelled as such and the planned count kept.
+
+[Pulse timing in #1293](../../experiments/braided-retiming.md) checks alternative marks in this recording. A 1.14 ms advance fits the April 1 delays while retaining 24/25 separations above 2 ms (23/25 rounded). A 2.75 ms advance removes all 25 but breaks the preceding recording. The original marks are unchanged.

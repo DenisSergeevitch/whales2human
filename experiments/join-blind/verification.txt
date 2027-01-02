@@ -1,0 +1,20 @@
+input {'rows': 3933, 'unlabeled': 157, 'A': 13259, 'B': 8104, 'cross-role ties': 5, 'starts': 1423, 'views': 22}
+panel instant {'no prior': 22, 'events': 1308, 'entries': 128542, 'singletons': 0, 'past final mark': 974, 'over horizon': 93}
+rebuilt 1308 events 128542 entries label delay 0 mutations 0
+models H,HR,HP events 1308 absolute logp difference <1e-7
+input {'rows': 3933, 'unlabeled': 157, 'A': 13259, 'B': 8104, 'cross-role ties': 5, 'starts': 1423, 'views': 22}
+panel late {'no prior': 22, 'events': 1308, 'entries': 188894, 'singletons': 0, 'past final mark': 1033, 'over horizon': 93}
+rebuilt 1308 events 188894 entries label delay 1 mutations 188894
+models K,KP,KD,H,HP,KQ,KI,KIP events 1308 absolute logp difference <1e-7
+bounded cases 1299 -0.00038360 +0.00008930 +0.00040382
+models K,KP,KD events 922 absolute logp difference <1e-7
+bounded cases 914 -0.00156702 -0.00084542 -0.00044276
+models K,KP,KD events 1041 absolute logp difference <1e-7
+bounded cases 1035 -0.00070195 -0.00052246 -0.00035396
+models K,KP events 1304 absolute logp difference <1e-7
+trimmed example validated sw119a 3588 3574 +0.09529404 -0.13281711
+independent bounds 0 0 +0.00311410/+0.00871068 -0.03094301/-0.02530388 +0.00453325/+0.01018409 -0.02956833/-0.02388208
+independent bounds 0 1 +0.00407295/+0.00974809 -0.03086785/-0.02515244 +0.00407295/+0.00974809 -0.03086785/-0.02515244
+independent bounds 1 0 +0.00372466/+0.01049156 -0.03606907/-0.02930979 +0.00471555/+0.01155571 -0.03510517/-0.02828196
+independent bounds 1 1 +0.00350010/+0.01036540 -0.03712990/-0.03027585 +0.00350010/+0.01036540 -0.03712990/-0.03027585
+survivor, add start, add continuation, add both +0.00639626 -0.02663943 +0.00781828 -0.02526283

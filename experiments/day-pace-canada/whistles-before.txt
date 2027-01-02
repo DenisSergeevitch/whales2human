@@ -1,0 +1,35 @@
+$ python3 whistles.py seen REPORT.pdf
+Figure 61, clicks of dolphins, read before this rule was written
+  stn14 both years         world time    middle +0.2 h from noon or midnight (-0.2 to +0.6), chance 0.0002, 78 weeks
+  stn14 first year         world time    middle -0.4 h from noon or midnight (-1.4 to +0.5), chance 0.0002, 35 weeks
+  stn14 second year        world time    middle +0.6 h from noon or midnight (+0.2 to +0.8), chance 0.0002, 43 weeks
+  stn19 both years         world time    middle +0.3 h from noon or midnight (-0.0 to +0.6), chance 0.0002, 95 weeks
+  stn19 first year         world time    middle +0.1 h from noon or midnight (-0.3 to +0.6), chance 0.0002, 45 weeks
+  stn19 second year        world time    middle +0.4 h from noon or midnight (-0.0 to +0.9), chance 0.0002, 50 weeks
+  stn20 both years         world time    middle -0.6 h from noon or midnight (-1.2 to -0.0), chance 0.0002, 52 weeks
+  stn20 first year         world time    middle -0.7 h from noon or midnight (-1.2 to +0.0), chance 0.0002, 22 weeks
+  stn20 second year        world time    middle -0.6 h from noon or midnight (-1.5 to +0.4), chance 0.0002, 30 weeks
+
+$ python3 whistles.py power REPORT.pdf
+Weeks of figure 61 drawn at random, 1,000 made-up stations a line. Loose: this share of weeks gets a random hour
+  loose 0%, 10 weeks. true world time: too few weeks 100%; true local, 2.5 h: too few weeks 100%; true local, 3.5 h: too few weeks 100%
+  loose 0%, 15 weeks. true world time: world time 84%, no answer 12%, no rhythm 5%, local time 0%; true local, 2.5 h: local time 89%, no answer 6%, no rhythm 5%, world time 0%; true local, 3.5 h: local time 95%, no rhythm 4%, no answer 1%
+  loose 0%, 20 weeks. true world time: world time 92%, no answer 6%, no rhythm 2%, local time 0%; true local, 2.5 h: local time 96%, no answer 2%, no rhythm 1%, world time 0%; true local, 3.5 h: local time 98%, no rhythm 1%, no answer 1%
+  loose 0%, 30 weeks. true world time: world time 99%, no answer 1%, no rhythm 0%; true local, 2.5 h: local time 100%, no answer 0%; true local, 3.5 h: local time 100%, no rhythm 0%
+  loose 0%, 50 weeks. true world time: world time 100%; true local, 2.5 h: local time 100%; true local, 3.5 h: local time 100%
+  loose 0%, 80 weeks. true world time: world time 100%; true local, 2.5 h: local time 100%; true local, 3.5 h: local time 100%
+  loose 50%, 10 weeks. true world time: too few weeks 100%; true local, 2.5 h: too few weeks 100%; true local, 3.5 h: too few weeks 100%
+  loose 50%, 15 weeks. true world time: no rhythm 83%, no answer 11%, world time 6%, local time 0%, neither 0%; true local, 2.5 h: no rhythm 80%, local time 12%, no answer 8%, world time 0%; true local, 3.5 h: no rhythm 82%, local time 13%, no answer 4%, neither 0%
+  loose 50%, 20 weeks. true world time: no rhythm 75%, no answer 18%, world time 7%, local time 0%; true local, 2.5 h: no rhythm 72%, local time 16%, no answer 11%, world time 0%; true local, 3.5 h: no rhythm 75%, local time 18%, no answer 6%, neither 0%
+  loose 50%, 30 weeks. true world time: no rhythm 58%, no answer 28%, world time 13%, local time 0%; true local, 2.5 h: no rhythm 61%, local time 24%, no answer 15%, world time 0%; true local, 3.5 h: no rhythm 59%, local time 30%, no answer 12%, neither 0%
+  loose 50%, 50 weeks. true world time: no answer 41%, no rhythm 36%, world time 23%, local time 0%, neither 0%; true local, 2.5 h: local time 42%, no rhythm 32%, no answer 26%, world time 0%; true local, 3.5 h: local time 51%, no rhythm 34%, no answer 15%, neither 1%
+  loose 50%, 80 weeks. true world time: no answer 45%, world time 44%, no rhythm 10%, local time 0%; true local, 2.5 h: local time 63%, no answer 24%, no rhythm 12%, world time 0%; true local, 3.5 h: local time 77%, no answer 12%, no rhythm 11%, neither 0%
+  loose 75%, 10 weeks. true world time: too few weeks 100%; true local, 2.5 h: too few weeks 100%; true local, 3.5 h: too few weeks 100%
+  loose 75%, 15 weeks. true world time: no rhythm 97%, no answer 2%, world time 1%, local time 0%; true local, 2.5 h: no rhythm 96%, local time 2%, no answer 2%; true local, 3.5 h: no rhythm 96%, local time 2%, no answer 2%, neither 0%
+  loose 75%, 20 weeks. true world time: no rhythm 96%, no answer 3%, world time 1%, local time 0%; true local, 2.5 h: no rhythm 95%, no answer 3%, local time 2%, world time 0%; true local, 3.5 h: no rhythm 95%, local time 3%, no answer 2%, neither 0%
+  loose 75%, 30 weeks. true world time: no rhythm 92%, no answer 7%, world time 0%, neither 0%; true local, 2.5 h: no rhythm 93%, no answer 3%, local time 3%, world time 0%; true local, 3.5 h: no rhythm 92%, no answer 4%, local time 4%, neither 0%
+  loose 75%, 50 weeks. true world time: no rhythm 88%, no answer 11%, world time 1%, local time 0%, neither 0%; true local, 2.5 h: no rhythm 89%, no answer 6%, local time 4%, world time 0%; true local, 3.5 h: no rhythm 87%, local time 7%, no answer 5%, neither 1%
+  loose 75%, 80 weeks. true world time: no rhythm 76%, no answer 22%, world time 2%, neither 0%, local time 0%; true local, 2.5 h: no rhythm 76%, no answer 13%, local time 11%; true local, 3.5 h: no rhythm 76%, local time 13%, no answer 11%, neither 0%
+A clear rhythm with an hour of its own, any hour: neither 41%, local time 34%, world time 21%, no answer 5%
+  two such stations both pass as known in 4.3%, three in 0.9%
+

@@ -1,0 +1,135 @@
+296 recordings, 184 hours; 1115 stretches of four minutes with calls
+
+1 FIND. False lines, by turning time round, for each line; a half of a recording counts if the other half is clean
+   all: 201 of 3575 = 5.6 of 100 (3.4 to 8.2), 149 recordings
+   Kauai         13 recordings,   5 clean; 23 of 176 = 13.1 of 100 (1.8 to 29.9), 9 recordings: no
+   PHR A         15 recordings,   7 clean; 0 of 128 = 0.0 of 100 (0.0 to 0.0), 10 recordings: yes
+   PHR B north   31 recordings,  16 clean; 27 of 335 = 8.1 of 100 (0.5 to 17.1), 20 recordings: yes
+   PHR B south   42 recordings,  21 clean; 90 of 805 = 11.2 of 100 (4.5 to 20.2), 23 recordings: no
+   Kona          50 recordings,   7 clean; 1 of 72 = 1.4 of 100 (0.0 to 5.5), 12 recordings: yes
+   Saipan        80 recordings,  21 clean; 29 of 468 = 6.2 of 100 (1.8 to 11.9), 29 recordings: yes
+   Wake east     42 recordings,  20 clean; 18 of 599 = 3.0 of 100 (0.6 to 5.5), 25 recordings: yes
+   Wake west      3 recordings,   3 clean; 0 of 115 = 0.0 of 100 (0.0 to 0.0), 3 recordings: too little
+   Howland        2 recordings,   0 clean; none counts: too little
+   Ladd          18 recordings,  17 clean; 13 of 877 = 1.5 of 100 (0.3 to 3.2), 18 recordings: yes
+   beside: lines of the old reading that are heard again: 94 of 307 = 30.6 of 100 (25.5 to 35.9), 273 recordings; with the delays of other recordings 7
+   every place alike: 5.5 of 100
+   VERDICT 1: the lines are real (asked: at most 10 of 100, upper end at most 15)
+
+2 TAKE OUT
+   a  Echo lines of whales that hunt, gone after the cleaning (clean recordings, the piece with the most lines)
+      each echo cut from its beginning to its end    906 of 1270 = 71.3 of 100 (65.7 to 76.4), 117 recordings
+      13 ms behind each click, once, as T-2975       561 of 1270 = 44.2 of 100 (40.1 to 48.1), 117 recordings
+      13 ms behind each click, three rounds          814 of 1270 = 64.1 of 100 (58.9 to 68.9), 117 recordings
+      the first with every cut 40 ms too late, a control 92 of 1270 = 7.2 of 100 (4.7 to 9.9), 117 recordings
+      new less old: +27.2 (+23.0 to +31.4)
+      new less three: +7.2 (+4.5 to +10.0)
+      new less beside: +64.1 (+58.5 to +69.4)
+   b  Clicks of a stranger that we laid in, still listed after the cleaning
+      into the very echoes that were cut out         5739 of 5779 = 99.3 of 100 (98.7 to 99.8), 110 recordings
+      anywhere                                       6512 of 6516 = 99.9 of 100 (99.8 to 100.0), 110 recordings
+      clicks listed in all: before 100965, new 98812, old 99794, three 99269, beside 101764
+   c  Calls: 203 listed, 2 of them echoes of the call before; 36 calls with a sure echo, 1 with time turned round
+      echo gone, each echo cut from its beginning to its end    36 of 36 = 100.0 of 100 (100.0 to 100.0), 25 recordings
+      echo gone, 13 ms behind each click, once, as T-2975       15 of 36 = 41.7 of 100 (27.3 to 55.9), 25 recordings
+      echo gone, 13 ms behind each click, three rounds          33 of 36 = 91.7 of 100 (83.8 to 100.0), 25 recordings
+      echo gone, the first with every cut 40 ms too late, a control 4 of 36 = 11.1 of 100 (2.6 to 22.6), 25 recordings
+      calls that are no echo, listed the same        38 of 39 = 97.4 of 100 (91.9 to 100.0), 25 recordings; with 13 ms once 38, in three rounds 38, too late 38
+      echoes that were listed as calls, still listed 0 of 1, with 13 ms once 0, in three rounds 0
+      calls of a stranger laid over the echo, listed 15 of 16 = 93.8 of 100 (78.6 to 100.0), 12 recordings
+   echo lines gone: NO, not by cutting anywhere: yes, strangers' clicks stay: yes, echoes of calls gone: yes, calls stay: yes, strangers' calls stay: yes
+   VERDICT 2: not shown in full
+   Kauai        lines gone  34 of  51 in  5 recordings, echoes of calls gone   4 of   4: no
+   PHR A        lines gone  46 of  61 in  7 recordings, echoes of calls gone   2 of   2: no
+   PHR B north  lines gone  98 of 143 in 16 recordings, echoes of calls gone   6 of   6: no
+   PHR B south  lines gone 231 of 288 in 21 recordings, echoes of calls gone   0 of   0: yes
+   Kona         lines gone  21 of  59 in  7 recordings, echoes of calls gone  18 of  18: no
+   Saipan       lines gone  94 of 157 in 21 recordings, echoes of calls gone   6 of   6: no
+   Wake east    lines gone 166 of 242 in 20 recordings, echoes of calls gone   0 of   0: no
+   Wake west    lines gone  40 of  42 in  3 recordings, echoes of calls gone   0 of   0: too little
+   Howland      lines gone   0 of   0 in  0 recordings, echoes of calls gone   0 of   0: too little
+   Ladd         lines gone 176 of 227 in 17 recordings, echoes of calls gone   0 of   0: no
+
+3 DISTANCE by the surface echo against the tones that the water swallows (25 to 40 kHz less 10 to 16 kHz)
+   157 whales in 61 clean recordings, compared within a place: rank -0.60 (99 of 100 on either side: -0.76 to -0.37); up to 2 km 59 whales, -4.6 dB a km (-6.3 to -1.3); the books say -4.8 to -5.4
+   beside: with the loudness of the clicks taken out -0.62
+   VERDICT 3: the distance is real (asked: the upper end below 0)
+   Kauai          5 whales in  3 recordings, 2.5 to 5.7 km, rank +0.60: too little
+   PHR A          3 whales in  2 recordings, 0.5 to 7.6 km, rank +nan: too little
+   PHR B north   11 whales in  6 recordings, 1.1 to 8.5 km, rank -0.83: yes
+   PHR B south   37 whales in 14 recordings, 1.0 to 14.1 km, rank -0.66: yes
+   Kona           0 whales in  0 recordings, 0.0 to 0.0 km, rank +nan: too little
+   Saipan        13 whales in  6 recordings, 1.0 to 8.6 km, rank -0.25: yes
+   Wake east     37 whales in 14 recordings, 0.8 to 14.1 km, rank -0.49: yes
+   Wake west      4 whales in  2 recordings, 1.5 to 2.0 km, rank -0.80: too little
+   Howland        0 whales in  0 recordings, 0.0 to 0.0 km, rank +nan: too little
+   Ladd          47 whales in 14 recordings, 0.8 to 16.5 km, rank -0.55: yes
+
+4 WAVES: the tail of the surface echo against the wind of the same hour (ERA5), compared within a recorder
+   86 recordings of 16 recorders, wind 1.7 to 12.9 m/s: rank +0.33 (+0.10 to +0.54), chance 0.00189
+   beside: height of the waves +0.45; noise in place of the tail +0.64; tail and wind with the noise taken out +0.21; the click itself in place of the echo -0.39
+   VERDICT 4: the echo tells the wind (asked: chance .01 or less)
+   Kauai          5 recordings of 1 recorders, rank +0.60: too little
+   PHR A          5 recordings of 1 recorders, rank -0.10: too little
+   PHR B north   10 recordings of 3 recorders, rank +0.46: yes
+   PHR B south   16 recordings of 3 recorders, rank +0.19: no
+   Kona           0 recordings of 0 recorders, rank +nan: too little
+   Saipan        15 recordings of 4 recorders, rank +0.59: yes
+   Wake east     16 recordings of 2 recorders, rank +0.58: yes
+   Wake west      3 recordings of 1 recorders, rank +nan: too little
+   Howland        0 recordings of 0 recorders, rank +nan: too little
+   Ladd          16 recordings of 1 recorders, rank +0.17: no
+
+5 TWO NUMBERS OF THE GROUND: a hydrophone's numbers in T-3987 against its new ones, 3 recordings or more in both
+   what comes back, dB  2 hydrophones, rank +nan, chance 1.0000; middle difference 3.8
+   stretch              2 hydrophones, rank +nan, chance 1.0000; middle difference 0.15
+      Howland      675  known  1 recordings  -32.5 dB 0.08   new  0 recordings    nan dB nan   (too few)
+      Kauai        564  known  1 recordings  -15.4 dB 0.73   new  0 recordings    nan dB nan   (too few)
+      Kauai        736  known  4 recordings  -35.6 dB 0.05   new  1 recordings  -11.5 dB 0.90   (too few)
+      Kona         453  known  1 recordings  -17.7 dB 0.81   new  0 recordings    nan dB nan   (too few)
+      Kona         651  known  2 recordings  -11.3 dB 0.37   new  0 recordings    nan dB nan   (too few)
+      Kona         691  known  3 recordings  -10.0 dB 0.59   new  0 recordings    nan dB nan   (too few)
+      Ladd         487  known  0 recordings    nan dB nan   new  7 recordings  -23.4 dB 0.66   (too few)
+      PHR A        487  known  2 recordings  -15.0 dB 0.80   new  1 recordings  -10.9 dB 0.86   (too few)
+      PHR A        591  known  7 recordings  -18.0 dB 0.78   new  0 recordings    nan dB nan   (too few)
+      PHR A        593  known  2 recordings  -23.9 dB 0.76   new  0 recordings    nan dB nan   (too few)
+      PHR A        595  known  1 recordings  -16.4 dB 0.49   new  0 recordings    nan dB nan   (too few)
+      PHR B north  675  known 10 recordings  -18.3 dB 0.74   new  1 recordings  -18.2 dB 0.56   (too few)
+      PHR B north  678  known  7 recordings  -22.8 dB 0.48   new  1 recordings  -20.5 dB 0.76   (too few)
+      PHR B north  716  known 10 recordings  -18.1 dB 0.64   new  1 recordings  -22.3 dB 0.75   (too few)
+      PHR B south  668  known  9 recordings  -13.0 dB 0.45   new  3 recordings  -17.9 dB 0.72
+      PHR B south  678  known  6 recordings  -13.7 dB 0.45   new  0 recordings    nan dB nan   (too few)
+      PHR B south  695  known 15 recordings  -18.3 dB 0.28   new  7 recordings  -15.6 dB 0.25
+      PHR B south  993  known  9 recordings   -8.9 dB 0.56   new  0 recordings    nan dB nan   (too few)
+      Saipan       583  known  6 recordings  -14.9 dB 0.31   new  1 recordings   -8.0 dB 0.61   (too few)
+      Saipan       668  known  5 recordings  -27.5 dB 0.34   new  0 recordings    nan dB nan   (too few)
+      Saipan       691  known  5 recordings  -12.7 dB 0.36   new  1 recordings  -12.9 dB 0.72   (too few)
+      Saipan       695  known 11 recordings  -18.6 dB 0.54   new  1 recordings  -22.3 dB 0.15   (too few)
+      Samoa        965  known  1 recordings  -27.1 dB -0.01   new  0 recordings    nan dB nan   (too few)
+      Wake east    599  known 10 recordings  -23.1 dB 0.58   new  2 recordings  -25.3 dB 0.79   (too few)
+      Wake west    593  known  1 recordings  -18.8 dB 0.91   new  0 recordings    nan dB nan   (too few)
+   VERDICT 5: what comes back, dB: undecided, stretch: undecided (asked: chance .025 or less for each)
+   Two hydrophones with nothing in common differ in T-3987 by 5.6 dB and 0.20 (middle of all such pairs)
+   Kauai          1 recordings with numbers, 0 hydrophones in the comparison: too little
+   PHR A          1 recordings with numbers, 0 hydrophones in the comparison: too little
+   PHR B north    3 recordings with numbers, 0 hydrophones in the comparison: too little
+   PHR B south   10 recordings with numbers, 2 hydrophones in the comparison, old and new differ by 3.8 dB and 0.15: yes
+   Kona           0 recordings with numbers, 0 hydrophones in the comparison: too little
+   Saipan         3 recordings with numbers, 0 hydrophones in the comparison: too little
+   Wake east      2 recordings with numbers, 0 hydrophones in the comparison: too little
+   Wake west      0 recordings with numbers, 0 hydrophones in the comparison: too little
+   Howland        0 recordings with numbers, 0 hydrophones in the comparison: too little
+   Ladd           7 recordings with numbers, 0 hydrophones in the comparison: too little
+
+THE TABLE
+             find         take out     distance     waves        two numbers 
+Kauai        no           no           too little   too little   too little  
+PHR A        yes          no           too little   too little   too little  
+PHR B north  yes          no           yes          yes          too little  
+PHR B south  no           yes          yes          no           yes         
+Kona         yes          no           too little   too little   too little  
+Saipan       yes          no           yes          yes          too little  
+Wake east    yes          no           yes          yes          too little  
+Wake west    too little   too little   too little   too little   too little  
+Howland      too little   too little   too little   too little   too little  
+Ladd         yes          no           yes          no           too little  

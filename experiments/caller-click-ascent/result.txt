@@ -1,0 +1,66 @@
+# inputs
+S429C/clall.txt sha256 266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2
+S429C/ListOfTagsUsed.txt sha256 4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6
+S06 prh files checked against expected.sha256: 23 of 23 match
+excluded tag sw16_134a: clall depth does not match S06 (clock_check.txt)
+excluded tag sw16_115b: no posture repair (plan)
+# funnel per tag
+sw14_106a	dives=5	deep=5	noclick=0	grid=1081	shallow=17	nopitch=0
+sw14_106b	dives=9	deep=7	noclick=0	grid=1174	shallow=52	nopitch=0
+sw14_114a	dives=11	deep=6	noclick=0	grid=1125	shallow=8	nopitch=0
+sw14_114b	dives=6	deep=6	noclick=0	grid=1480	shallow=5	nopitch=0
+sw14_119a	dives=12	deep=8	noclick=0	grid=1591	shallow=5	nopitch=0
+sw14_119b	dives=11	deep=7	noclick=2	grid=1114	shallow=4	nopitch=0
+sw15_061a	dives=4	deep=4	noclick=0	grid=715	shallow=0	nopitch=0
+sw15_061b	dives=11	deep=6	noclick=0	grid=1250	shallow=5	nopitch=0
+sw15_061c	dives=7	deep=6	noclick=0	grid=1144	shallow=18	nopitch=0
+sw15_078a	dives=18	deep=7	noclick=0	grid=1480	shallow=1	nopitch=0
+sw15_078b	dives=9	deep=2	noclick=0	grid=473	shallow=0	nopitch=0
+sw15_078c	dives=14	deep=9	noclick=1	grid=1417	shallow=8	nopitch=0
+sw15_085a	dives=22	deep=6	noclick=0	grid=973	shallow=3	nopitch=0
+sw15_090a	dives=21	deep=7	noclick=0	grid=1582	shallow=0	nopitch=0
+sw15_090b	dives=16	deep=6	noclick=0	grid=1331	shallow=0	nopitch=0
+sw15_090c	dives=19	deep=5	noclick=0	grid=1118	shallow=0	nopitch=0
+sw15_091a	dives=11	deep=8	noclick=0	grid=1365	shallow=0	nopitch=0
+sw15_091b	dives=6	deep=6	noclick=0	grid=1334	shallow=1	nopitch=0
+sw15_097a	dives=7	deep=6	noclick=0	grid=1255	shallow=0	nopitch=0
+sw15_100a	dives=13	deep=3	noclick=0	grid=471	shallow=0	nopitch=0
+sw15_100b	dives=27	deep=7	noclick=0	grid=1227	shallow=0	nopitch=0
+sw16_103a	dives=6	deep=6	noclick=0	grid=1399	shallow=16	nopitch=0
+sw16_133a	dives=6	deep=6	noclick=0	grid=1184	shallow=0	nopitch=0
+development: 18922 grid times, 94 dives, 7 dates
+held out: 8218 grid times, 42 dives, 5 dates (no held-out outcome is scored or printed in --dev-only)
+C2 missing (fewer than 3 ICIs in window): dev 253, held 86
+C2 fill value (development median): -0.7115
+development events (y=1 grid times): 564
+# cue choice: leave-one-development-date-out gain (nats, dive-weighted)
+C1_silence	mean -0.00002	folds +0.00007 +0.00005 +0.00006 +0.00004 +0.00002 -0.00036 -0.00004	positive 5/7
+C2_pace	mean +0.00012	folds -0.00005 -0.00065 -0.00072 +0.00070 +0.00000 +0.00076 +0.00078	positive 4/7
+C3_count	mean -0.00017	folds -0.00035 +0.00003 +0.00002 -0.00003 +0.00002 -0.00083 -0.00006	positive 3/7
+chosen cue: C2_pace (dev LODO mean gain +0.00012); standardized coefficient on all 7 dates -0.1236 (expected sign +1)
+  dev full-fit coefficient C1_silence: +0.0278
+  dev full-fit coefficient C2_pace: -0.1236
+  dev full-fit coefficient C3_count: -0.0197
+# held-out score (frozen dev fit)
+held-out events (y=1 grid times): 252
+rival log loss 0.09839  full log loss 0.09730  gain +0.00110 nats over 42 dives
+  date sw15_091: 14 dives, gain +0.00139
+  date sw15_097: 6 dives, gain +0.00028
+  date sw15_100: 10 dives, gain +0.00135
+  date sw16_103: 6 dives, gain +0.00155
+  date sw16_133: 6 dives, gain +0.00036
+two-stage (date, dive) bootstrap 95% interval: +0.00048 to +0.00157
+dive-only bootstrap 95% interval (not deciding): +0.00072 to +0.00147
+criteria: (1) dev LODO gain > 0: True; (2) held gain > 0: True; (3) bootstrap 2.5% > 0: True; (4) gain > 0 on 5 of 5 dates (> half): True
+VERDICT: HELD
+# reported, not deciding
+held-out gain C1_silence: +0.00015
+held-out gain C2_pace: +0.00110
+held-out gain C3_count: +0.00000
+held-out gain of C2_pace without two-tag dates 091 and 100: +0.00073 over 18 dives
+largest counterexamples (dive, gain): sw15_097a:434 -0.0024, sw16_133a:7010 -0.0008, sw16_133a:17093 -0.0006, sw15_100b:28895 -0.0003, sw15_100b:25617 -0.0003
+largest wins (dive, gain): sw15_100a:6826 +0.0050, sw15_091b:24483 +0.0032, sw16_103a:15419 +0.0030, sw15_100a:10157 +0.0026, sw15_097a:14107 +0.0024
+dives where the cue helped: 34 of 42
+# last listed click of the dive relative to the ascent start A (all scored dives)
+development: 94 dives; last click minus A: median +175 s; before A in 6; quartiles +86 / +349 s
+held out: 42 dives; last click minus A: median +103 s; before A in 5; quartiles +57 / +164 s

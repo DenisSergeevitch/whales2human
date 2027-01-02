@@ -1,0 +1,24 @@
+SPRING, LOOKED AT AFTER THE COUNT. March to May as a multiple of the year's mean at the place
+   north  Heezen Canyon         heard, year by year 1.31            map 0.70, within 50 km 0.77, 100 km 0.80   month of most: heard ...A........, map ......J....., month of fewest on the map ...A........
+   north  Oceanographer Canyon  heard, year by year 1.65            map 0.88, within 50 km 0.89, 100 km 0.88   month of most: heard ..M........., map .......A...., month of fewest on the map ..M.........
+   north  Nantucket Canyon      heard, year by year 1.23 1.21       map 0.81, within 50 km 0.83, 100 km 0.86   month of most: heard ...A........, map ......J....., month of fewest on the map ...A........
+   north  Babylon Canyon        heard, year by year 1.06 1.83       map 0.84, within 50 km 0.88, 100 km 0.90   month of most: heard ...A........, map ........S..., month of fewest on the map ..........N.
+   north  Wilmington Canyon     heard, year by year 1.32 2.14 2.26  map 0.85, within 50 km 0.88, 100 km 0.91   month of most: heard ...A........, map ........S..., month of fewest on the map ..........N.
+   north  Norfolk Canyon        heard, year by year 1.99 2.44 2.49  map 0.83, within 50 km 0.87, 100 km 0.89   month of most: heard ..M........., map ........S..., month of fewest on the map ....M.......
+   middle Cape Hatteras         heard, year by year 0.97 1.33       map 0.93, within 50 km 0.95, 100 km 1.00   month of most: heard .......A...., map .....J......, month of fewest on the map ...........D
+   middle Gulf Stream           heard, year by year 0.89 0.76 0.33  map 1.20, within 50 km 1.19, 100 km 1.19   month of most: heard ...........D, map ....M......., month of fewest on the map .........O..
+   south  Blake Plateau         heard, year by year 0.98 1.16 0.99  map 1.26, within 50 km 1.21, 100 km 1.24   month of most: heard J..........., map ....M......., month of fewest on the map .......A....
+   south  Blake Spur            heard, year by year 1.13 1.93 1.00  map 1.32, within 50 km 1.28, 100 km 1.26   month of most: heard ......J....., map ...A........, month of fewest on the map .........O..
+   south  Jacksonville          heard, year by year 0.26            map 1.18, within 50 km 1.15, 100 km 1.10   month of most: heard .........O.., map J..........., month of fewest on the map ..........N.
+   north: 12 of 12 years with more than the mean heard in spring, 6 of 6 places with less than the mean on the map
+   north, spring in one piece, whole years from June to May: Heezen Canyon 2017 1.30, Oceanographer Canyon 2017 1.72, Nantucket Canyon 2017 1.28, Babylon Canyon 2017 1.20, Wilmington Canyon 2017 1.50, Wilmington Canyon 2018 2.09, Norfolk Canyon 2017 2.20, Norfolk Canyon 2018 2.54. More than the mean in 8 of 8
+   north  the map earlier by 0 to 11 months, places with two years or more: +0.02 +0.09 +0.24 +0.30 +0.19 +0.22 +0.01 -0.30 -0.33 -0.25 -0.11 -0.07
+   middle the map earlier by 0 to 11 months, places with two years or more: +0.14 +0.10 +0.06 +0.01 +0.07 +0.20 +0.14 -0.04 -0.10 -0.26 -0.16 -0.17
+   south  the map earlier by 0 to 11 months, places with two years or more: +0.25 +0.08 -0.12 -0.25 -0.22 -0.34 -0.34 -0.13 +0.04 +0.32 +0.38 +0.33
+THE RANGE THAT THE MAP GIVES ITSELF: whales per 100 km2 within 10 km, 5% and 95%, means over the cells
+   Heezen Canyon         winter 1.06 (0.75 to 1.50)   spring 0.83 (0.59 to 1.17)   summer 1.48 (1.08 to 2.02)   autumn 1.35 (0.99 to 1.85)   upper layer of spring over the lower one of summer by +0.09
+   Oceanographer Canyon  winter 1.19 (0.87 to 1.65)   spring 1.21 (0.88 to 1.66)   summer 1.55 (1.17 to 2.06)   autumn 1.55 (1.14 to 2.11)   upper layer of spring over the lower one of summer by +0.50
+   Nantucket Canyon      winter 1.40 (1.07 to 1.85)   spring 1.32 (1.00 to 1.75)   summer 2.10 (1.65 to 2.66)   autumn 1.73 (1.36 to 2.19)   upper layer of spring over the lower one of summer by +0.10
+   Babylon Canyon        winter 1.14 (0.88 to 1.48)   spring 1.06 (0.80 to 1.41)   summer 1.68 (1.31 to 2.15)   autumn 1.17 (0.91 to 1.52)   upper layer of spring over the lower one of summer by +0.09
+   Wilmington Canyon     winter 1.11 (0.85 to 1.43)   spring 1.05 (0.79 to 1.40)   summer 1.69 (1.33 to 2.15)   autumn 1.14 (0.89 to 1.46)   upper layer of spring over the lower one of summer by +0.07
+   Norfolk Canyon        winter 0.86 (0.68 to 1.10)   spring 0.74 (0.56 to 0.96)   summer 1.16 (0.92 to 1.47)   autumn 0.79 (0.61 to 1.02)   upper layer of spring over the lower one of summer by +0.04

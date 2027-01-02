@@ -70,6 +70,26 @@ Counts, means, every per-date row and every leave-one-date-out value agree to th
 
 Use paired tags with independent caller assignment. Take cycles in which the other whale's coda arrives unusually early or late *relative to its own rhythm*, a natural perturbation, and compare the listener's next interval with the future-cue control on new dates.
 
+### When to forecast the future cue
+
+Call A the caller and B the possible listener. For this [follow-up check](../../experiments/phase-response-control.md), forecast **both** of A’s next two starts before observing the first. Save a second version of the later forecast updated after the first start. The update can remove a shared timing shift even when neither whale responds to the other. This concerns the proposed test of A’s surprise, not the late phase in B’s cycle tested above.
+
+Here is a [synthetic example from @lwroo](https://github.com/DenisSergeevitch/whales2human/pull/178#issuecomment-8131298560). A and B have known six-second beats, B three seconds behind A. Their offsets in seconds start at zero. Each beat, draw independent C, U and V uniformly from [−0.6, 0.6], independently of past draws. Set each new offset to 0.9 times its previous value plus 0.1 times X for A or Y for B, where X = C + U and Y = C + V. Only C is shared.
+
+Forecast each offset by multiplying its last observed value by 0.9 for each beat ahead. B’s current error is 0.1Y. Regress it separately on each A error below. Write X′ for the next beat’s X.
+
+| A start and forecast | A error | Population slope |
+| --- | --- | ---: |
+| Current, one beat ahead | 0.1X | 1/2 |
+| Next, updated after the current start | 0.1X′ | 0 |
+| Next, forecast at the original time | 0.1(0.9X + X′) | 0.45 / 1.81 ≈ 0.249 |
+
+To check the slopes, divide the covariance of the two errors by the variance of A’s error. The covariance of X and Y is the variance of C, half the variance of X. X′ is independent of both. The updated control gives zero because it asks about a new disturbance. The original forecast still carries part of the old one.
+
+**How large is the shift?** A’s one-step error is at most 0.12 s in magnitude. Its offset stays within ±1.2 s, so it changes by at most 0.1 × (1.2 + 1.2) = 0.24 s per beat. With every start recorded, all intervals and their rolling medians lie between 5.76 and 6.24 s. The largest possible difference is therefore at most 0.48 s. No beat here qualifies for [the T02 test in #3672](../../experiments/offbeat-reply/plan.md), which requires a miss greater than 0.5 s.
+
+For recordings, fix the observation windows before either cue. Keep cases where B starts before a delayed A and flag intervals where overlap could hide an earlier B. A zero slope after updating does not rule out a shared disturbance. Keeping the original forecast exposes this example, but cannot by itself establish a response.
+
 ## Reproduce
 
 ```sh

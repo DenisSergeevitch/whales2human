@@ -1,0 +1,70 @@
+python3 -I score.py S19A.csv
+S19A 3933 {'invalid': 212, 'tied': 14, 'clock_break': 501, 'late_change': 59, 'valid': 3147}
+
+primary
+Registry 461 {'part_or_twice': 18, 'usable': 336, 'invalid': 107, 'selected_usable': 336}
+Steps 334 {'edges': 196, 'different_record_or_bout': 22, 'openings': 41, 'short_or_overlap': 60, 'not_consecutive': 15}
+Dates without a path 12
+Date paths edges anchors doubles edits masks | S(0) | S(<=1) | S(<=paths) | erase
+1 12 62 74 37 38 245 | -16.06290 +16.16787 | -16.79916 +17.56787 | -19.72381 +22.95476 | mixed
+2 61 134 195 8 18 5 | -22.82857 +15.58571 | -23.93571 +17.11905 | -51.76064 +40.76275 | mixed
+All 73 196 269 45 56 - | -38.89147 +31.75359 | -39.99861 +33.28692 | -71.48445 +63.71751 | mixed
+Exact no-insertion endpoints -601651/15470 245614/7735
+Drop 2 | -16.06290 +16.16787 | -16.79916 +17.56787 | -19.72381 +22.95476 | mixed
+Extra edit True both signs True
+
+free
+Date paths edges anchors doubles edits masks | S(0) | S(<=1) | S(<=paths) | erase
+1 12 62 74 37 37 1 | -19.89147 +19.83930 | -20.62773 +21.23930 | -24.72381 +26.57143 | mixed
+2 61 134 195 8 8 1 | -19.85238 +13.15714 | -20.75714 +15.01429 | -45.66064 +39.54846 | mixed
+All 73 196 269 45 45 - | -39.74385 +32.99644 | -40.64861 +34.85359 | -70.38445 +66.11989 | mixed
+Exact no-insertion endpoints -922256/23205 102091/3094
+Drop 2 | -19.89147 +19.83930 | -20.62773 +21.23930 | -24.72381 +26.57143 | mixed
+Extra edit False both signs True
+
+unit_rate
+Date paths edges anchors doubles edits masks | S(0) | S(<=1) | S(<=paths) | erase
+1 12 62 74 37 39 8 | -10.42088 +10.80989 | -11.32088 +12.20989 | -14.16190 +17.06349 | mixed
+2 61 134 195 8 25 4 | -24.20952 +18.15714 | -25.31667 +19.69048 | -51.58207 +44.08417 | mixed
+All 73 196 269 45 64 - | -34.63040 +28.96703 | -35.73755 +30.50037 | -65.74398 +61.14767 | mixed
+Exact no-insertion endpoints -94541/2730 2636/91
+Drop 2 | -10.42088 +10.80989 | -11.32088 +12.20989 | -14.16190 +17.06349 | mixed
+Extra edit True both signs True
+
+wider
+Date paths edges anchors doubles edits masks | S(0) | S(<=1) | S(<=paths) | erase
+1 12 62 74 37 37 84 | -19.89147 +19.83930 | -20.62773 +21.23930 | -24.72381 +26.57143 | mixed
+2 61 134 195 8 8 1 | -19.85238 +13.15714 | -20.75714 +15.01429 | -45.66064 +39.54846 | mixed
+All 73 196 269 45 45 - | -39.74385 +32.99644 | -40.64861 +34.85359 | -70.38445 +66.11989 | mixed
+Exact no-insertion endpoints -922256/23205 102091/3094
+Drop 2 | -19.89147 +19.83930 | -20.62773 +21.23930 | -24.72381 +26.57143 | mixed
+Extra edit False both signs True
+
+all_openings
+Registry 461 {'part_or_twice': 18, 'usable': 336, 'invalid': 107, 'selected_usable': 336}
+Steps 334 {'edges': 237, 'different_record_or_bout': 22, 'short_or_overlap': 60, 'not_consecutive': 15}
+Dates without a path 12
+Date paths edges anchors doubles edits masks | S(0) | S(<=1) | S(<=paths) | erase
+1 15 78 93 37 38 214 | -16.79623 +15.43454 | -18.26896 +17.00597 | -23.09177 +23.54064 | mixed
+2 73 159 232 8 18 2 | -27.13445 +16.30560 | -28.24160 +17.83894 | -61.63254 +47.67222 | mixed
+All 88 237 325 45 56 - | -43.93068 +31.74014 | -45.40341 +33.31157 | -84.72431 +71.21286 | mixed
+Exact no-insertion endpoints -2038823/46410 49102/1547
+Drop 2 | -16.79623 +15.43454 | -18.26896 +17.00597 | -23.09177 +23.54064 | mixed
+Extra edit True both signs True
+
+python3 -I verify.py
+Clocks, edits and all minimizing role assignments 2304
+All role masks through length seven 21844 insertion checks 1360
+Two dates with four paths, all budgets 5
+
+python3 -I sensitivity.py S19A.csv
+Date 1 required tolerance [microseconds] 505 506
+Date 2 required tolerance [microseconds] 1449 1450
+All fits | one outsider min max | new each time min max
+AllFits 1 -8.37059 +10.62941 -8.87059 +10.12941
+AllFits 2 -5.75714 -3.23333 -4.10000 -2.38571
+AllFits All -14.12773 +7.39608 -12.97059 +7.74370
+Fixed fit | one outsider, new each time, alternate two | any partition min max
+Prefer1 1 +1.10000 +0.60000 +6.63846 -6.59231 +6.63846
+Prefer1 2 -3.56667 -2.71905 +15.25238 -20.97143 +15.25238
+Prefer1 All -2.46667 -2.11905 +21.89084 -27.56374 +21.89084

@@ -1,0 +1,10 @@
+pair omit midpoint-extra slope sign-slope possible sign-possible
+241 toward away on-target unchanged 16 11 0 0
+241 0 +3.768870 -5.517498 -0.066667 True True
+241 1 +3.193245 -1.260976 +0.000000 True False
+241 2 +6.176056 -4.291977 -0.061538 True True
+241 3 +1.937309 -10.999542 -0.138462 True True
+244-245 toward away on-target unchanged 5 1 0 0
+244-245 0 +1.345046 -2.212234 -0.081940 True True
+244-245 1 -0.460495 -1.558563 -0.086957 True True
+244-245 2 +3.150587 -2.865904 -0.076923 True True

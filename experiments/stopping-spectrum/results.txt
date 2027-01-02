@@ -1,0 +1,20 @@
+grid K, (K,P) 4356 81796
+balanced 1513 36372
+capped 538 2562
+nonnegative 2184 42741
+stochastic 121 121
+distinct spectra 726
+spectral decisions [('both signs', 389), ('excess', 176), ('neutral', 1), ('nonnegative lambda', 35), ('persistence', 125)]
+nonstochastic spectra checked near upper endpoint 705
+first successful dyadic levels [(3, 14), (4, 44), (5, 73), (6, 111), (7, 97), (8, 56), (9, 27), (10, 20), (11, 18), (12, 44), (13, 49), (14, 80), (15, 69), (16, 3)]
+ambiguous trace 4/5 det 3/25 unit 1620 first None
+  det(P) 3/10 same tables and continued steps
+  det(P) 0 same tables and continued steps
+  det(P) -1/5 same tables and continued steps
+trace trace 6/5 det 27/80 unit 47320 first (4732000, 'persistence')
+  unit counts (18200, 5460, 5460, 18200) (8281, 0, 0, 8281) (4360, 2400, 2400, 4360)
+balanced trace 2/5 det -9/20 unit 2560 first (25600000, 'excess')
+capped trace 4/5 det -441/2500 unit 614400 first (61440000000, 'excess')
+open zero endpoint trace 2/5 det -1/4 unit 134680 first None
+stochastic trace 6/5 det 1/5 unit 1620 first (16200000, 'persistence')
+singular control abstained throughout

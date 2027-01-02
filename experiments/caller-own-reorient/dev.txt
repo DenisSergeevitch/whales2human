@@ -1,0 +1,55 @@
+caller-own-reorient: development run (development dates only)
+  sw061b 2015-03-02 sw15_061bprh10.mat sha ok; points 962, own codas 407; s06: ['1 faults of the depth bridged', 'ends at 26800 s, where the tag came off']
+  sw078a 2015-03-19 sw15_078aprh10.mat sha ok; points 173, own codas 70; s06: ['2 faults of the depth bridged', 'ends at 35570 s, where the tag came off']
+  sw078b 2015-03-19 sw15_078bprh10.mat sha ok; points 46, own codas 9; s06: ['2 faults of the depth bridged']
+  sw078c 2015-03-19 sw15_078cprh10.mat sha ok; points 61, own codas 22; s06: ['ends at 36143 s, where the tag came off', 'NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown']
+  sw085a 2015-03-26 sw15_085aprh10.mat sha ok; points 412, own codas 199; s06: ['ends at 34230 s, where the tag came off']
+  sw090a 2015-03-31 sw15_090aprh10.mat sha ok; points 445, own codas 142; s06: ['ends at 36851 s, where the tag came off']
+  sw090b 2015-03-31 sw15_090bprh10.mat sha ok; points 391, own codas 40; s06: ['1 faults of the depth bridged', 'ends at 32480 s, where the tag came off']
+  sw106a 2014-04-16 sw14_106aprh10.mat sha ok; points 56, own codas 50; s06: ['1 faults of the depth bridged', 'ends at 30625 s, where the tag came off']
+  sw106b 2014-04-16 sw14_106bprh10.mat sha ok; points 89, own codas 35; s06: ['1 faults of the depth bridged', 'wrong sign turned, accelerometer blamed', 'ends at 32120 s, where the tag came off']
+  sw114a 2014-04-24 sw14_114aprh10.mat sha ok; points 12, own codas 1; s06: ['2 faults of the depth bridged', 'ends at 27988 s, where the tag came off']
+  sw114b 2014-04-24 sw14_114bprh10.mat sha ok; points 94, own codas 28; s06: ['1 faults of the depth bridged', 'wrong sign turned, accelerometer blamed', 'ends at 23360 s, where the tag came off']
+  sw119a 2014-04-29 sw14_119aprh10.mat sha ok; points 152, own codas 59; s06: ['1 faults of the depth bridged', 'ends at 33440 s, where the tag came off']
+  sw119b 2014-04-29 sw14_119bprh10.mat sha ok; points 122, own codas 54; s06: ['3 faults of the depth bridged', 'wrong sign turned, accelerometer blamed', 'ends at 31580 s, where the tag came off']
+  abstentions: {'clockskip': 36, 'edge': 93, 'first10min': 139}
+  2014-04-16: points 145, C1 53, C3 7, mean Y 30.19 deg
+  2014-04-24: points 106, C1 26, C3 5, mean Y 13.71 deg
+  2014-04-29: points 274, C1 86, C3 10, mean Y 18.17 deg
+  2015-03-02: points 962, C1 312, C3 19, mean Y 27.31 deg
+  2015-03-19: points 280, C1 74, C3 8, mean Y 25.23 deg
+  2015-03-26: points 412, C1 165, C3 11, mean Y 21.62 deg
+  2015-03-31: points 836, C1 169, C3 18, mean Y 25.85 deg
+  C1 leave-one-date-out: mean gain -0.636 deg^2 on 4/7 dates; mean contrast +0.01 deg
+    2014-04-16: gain +1.038, contrast +3.71, points 145, cue 53
+    2014-04-24: gain +0.552, contrast -3.44, points 106, cue 26
+    2014-04-29: gain -2.567, contrast -4.53, points 274, cue 86
+    2015-03-02: gain +0.129, contrast +1.45, points 962, cue 312
+    2015-03-19: gain -2.945, contrast -3.90, points 280, cue 74
+    2015-03-26: gain +0.861, contrast +3.14, points 412, cue 165
+    2015-03-31: gain -1.521, contrast +3.63, points 836, cue 169
+  C3 leave-one-date-out: mean gain -0.623 deg^2 on 3/7 dates; mean contrast +0.12 deg
+    2014-04-16: gain -1.009, contrast -6.88, points 145, cue 7
+    2014-04-24: gain -0.555, contrast -6.03, points 106, cue 5
+    2014-04-29: gain +0.282, contrast -0.00, points 274, cue 10
+    2015-03-02: gain -1.065, contrast -2.39, points 962, cue 19
+    2015-03-19: gain -2.237, contrast -10.80, points 280, cue 8
+    2015-03-26: gain +0.162, contrast +13.35, points 412, cue 11
+    2015-03-31: gain +0.063, contrast +13.62, points 836, cue 18
+  FROZEN cue: C1 (default; development did not support either)
+  cue model on all development points, standardised coefficients:
+    const     +24.7638
+    rot0      +7.5297
+    rot1      +2.6985
+    dyn       -0.9516
+    depth     -1.0227
+    shallow   +0.6607
+    vspeed    -0.5902
+    abspitch  +1.3326
+    absroll   +2.8774
+    activity  +2.2136
+    heard5    +0.2690
+    ownhist   -1.3252
+    elapsed   -0.6041
+    tagtime   -0.4798
+    C1        +0.5857

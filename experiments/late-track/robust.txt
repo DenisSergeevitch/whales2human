@@ -1,0 +1,8 @@
+C period 1.0 of 100 [('110 to 100', 100)]
+C period 0.9995 of 100 [('110 to 100', 100)]
+C period 1.0005 of 100 [('110 to 100', 100)]
+rerun tracker C lost 0 flags 100
+keep labels C lost 0 flags 100
+delete assigned track C lost 5 flags 111
+float32 centre 2.9999997616 dot minus threshold -2.435189439e-08
+float64 centre 2.9999998165 dot minus threshold +1.676163652e-10

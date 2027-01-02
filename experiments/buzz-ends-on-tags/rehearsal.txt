@@ -1,0 +1,43 @@
+Answer: LESS STEADY, probably the whales | 9 whales with a vote, 702 finished ends
+   calls less buzzes, steady, one mistake forgiven in the buzzes: +31 points (+14 to +48)
+   calls less buzzes, two steps before less last two: +26 points (+7 to +44)
+   calls less buzzes, steady, nothing forgiven: +46 points (+26 to +63)
+   calls less buzzes, last two steps up: +15 points (-3 to +30)
+   calls less buzzes, two steps before them up: +41 points (+24 to +56)
+   double gaps: -0.7 (-1.4 to 0.1)
+   long gaps: 1.5 (0.6 to 2.6)
+   split gaps: 1.9 (0.1 to 3.9)
+   ends with a deep step back: 32.6 (18.2 to 48.6)
+   could it be the lists? single lost clicks: excluded, clicks lost in a row: excluded, extra clicks: excluded, clicks marked at a wrong pulse: excluded
+Second question, mostly in the two steps before the last two: yes
+
+                                  buzzes finished    steady   forgiven   last two     before
+calls                15 dates                 188        81%        87%        89%        88%
+Norway 2005-2017     sw05_196a        83       82        48%        49%        73%        57%
+Norway 2005-2017     sw09_153a        26       23        43%        57%        83%        57%
+Norway 2005-2017     sw09_160a       131      114        36%        55%        77%        44%
+Norway 2005-2017     sw10_150a        37       34        29%        32%        53%        47%
+Norway 2005-2017     sw17_180a        62       52        17%        46%        69%        33%
+Norway 2005-2017     sw17_182a        80       65        26%        40%        71%        35%
+Norway 2005-2017     sw17_184a        39       38        58%        66%        79%        71%
+Norway 2005-2017     sw17_186b       165      160        26%        43%        74%        39%
+Norway 2005-2017     sw17_191a       144      134        37%        60%        87%        42%
+without a vote, fewer than 60% of the buzzes with a finished end:
+Norway 2005-2017     sw05_199c        20        0          -
+Norway 2005-2017     sw16_126a       212       96        46%        53%        74%        57%
+Norway 2005-2017     sw16_130a        31        7        14%        14%        29%        43%
+Norway 2005-2017     sw16_131a        67       17        29%        35%        65%        53%
+Norway 2005-2017     sw16_134a        21       10        30%        30%        70%        30%
+Norway 2005-2017     sw16_134b        89       32        34%        50%        69%        47%
+Norway 2005-2017     sw16_135a        76       17        35%        47%        65%        53%
+Norway 2005-2017     sw16_136a       107       21        14%        19%        38%        24%
+Norway 2005-2017     sw17_182b        58       16         0%        19%        50%        25%
+Norway 2005-2017     sw17_188a       131       56        34%        52%        59%        54%
+
+The same answer in other ways:
+   Norway 2005-2017: 9 |       36%        50%        74%        47% | calls less buzzes, one mistake forgiven +31 (+14 to +48) | LESS STEADY, probably the whales
+   without sw21_211a: 9 |       36%        50%        74%        47% | calls less buzzes, one mistake forgiven +31 (+14 to +48) | LESS STEADY, probably the whales
+   all whales with five finished ends, vote or not: 18 |       31%        43%        66%        45% | calls less buzzes, one mistake forgiven +38 (+22 to +54) | LESS STEADY, not excluded: extra clicks
+   days, each with one vote: 9 |       36%        50%        74%        47% | calls less buzzes, one mistake forgiven +31 (+14 to +48) | LESS STEADY, probably the whales
+   ends after which the whale clicks on within a second: 9 |       44%        52%        74%        54% | calls less buzzes, one mistake forgiven +30 (+11 to +47) | LESS STEADY, not excluded: clicks marked at a wrong pulse
+   whales less steady than the calls (81%), one mistake forgiven: 9 of 9

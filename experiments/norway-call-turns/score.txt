@@ -1,0 +1,50 @@
+AS PLANNED
+  net way of the caller, 6 to 18 min after its call                       29 calls, 15 days | seen +0.375, foretold +0.294, more by +0.081 (-0.098 to +0.264) | chance of as much 0.1428, of as little 0.8586
+  without sw08_152                                                        26 calls, 14 days | seen +0.360, foretold +0.290, more by +0.070 (-0.118 to +0.266) | chance of as much 0.1925, of as little 0.8092
+  without sw09_141                                                        25 calls, 14 days | seen +0.372, foretold +0.295, more by +0.077 (-0.116 to +0.277) | chance of as much 0.1697, of as little 0.8320
+  without sw09_160                                                        28 calls, 14 days | seen +0.437, foretold +0.306, more by +0.131 (-0.025 to +0.303) | chance of as much 0.0456, of as little 0.9551
+  without sw10_149                                                        28 calls, 14 days | seen +0.377, foretold +0.283, more by +0.095 (-0.096 to +0.286) | chance of as much 0.1178, of as little 0.8835
+  without sw16_130                                                        28 calls, 14 days | seen +0.407, foretold +0.289, more by +0.119 (-0.058 to +0.298) | chance of as much 0.0549, of as little 0.9459
+  without sw16_131                                                        28 calls, 14 days | seen +0.360, foretold +0.303, more by +0.057 (-0.125 to +0.249) | chance of as much 0.2333, of as little 0.7686
+  without sw16_134                                                        28 calls, 14 days | seen +0.342, foretold +0.283, more by +0.059 (-0.124 to +0.251) | chance of as much 0.2295, of as little 0.7725
+  without sw16_135                                                        26 calls, 14 days | seen +0.368, foretold +0.293, more by +0.074 (-0.115 to +0.274) | chance of as much 0.1777, of as little 0.8239
+  without sw17_179                                                        28 calls, 14 days | seen +0.372, foretold +0.283, more by +0.089 (-0.100 to +0.284) | chance of as much 0.1300, of as little 0.8714
+  without sw17_182                                                        25 calls, 14 days | seen +0.388, foretold +0.293, more by +0.095 (-0.099 to +0.289) | chance of as much 0.1174, of as little 0.8839
+  without sw17_186                                                        28 calls, 14 days | seen +0.330, foretold +0.310, more by +0.020 (-0.135 to +0.163) | chance of as much 0.3969, of as little 0.6056
+  without sw19_241                                                        26 calls, 14 days | seen +0.383, foretold +0.295, more by +0.089 (-0.097 to +0.282) | chance of as much 0.1355, of as little 0.8659
+  without sw19_248                                                        28 calls, 14 days | seen +0.372, foretold +0.309, more by +0.063 (-0.118 to +0.262) | chance of as much 0.2017, of as little 0.8002
+  without sw19_254                                                        27 calls, 14 days | seen +0.369, foretold +0.285, more by +0.084 (-0.112 to +0.282) | chance of as much 0.1505, of as little 0.8510
+  without sw19_259                                                        27 calls, 14 days | seen +0.383, foretold +0.294, more by +0.090 (-0.104 to +0.286) | chance of as much 0.1274, of as little 0.8738
+VERDICT: no difference shown | largest chance without a day 0.3969 | upper limit +0.264
+Day by day: calls, seen, foretold
+   sw08_152 3 +0.583 +0.352
+   sw09_141 4 +0.417 +0.279
+   sw09_160 1 -0.500 +0.129
+   sw10_149 1 +0.333 +0.447
+   sw16_130 1 -0.083 +0.369
+   sw16_131 1 +0.583 +0.167
+   sw16_134 1 +0.833 +0.451
+   sw16_135 3 +0.472 +0.302
+   sw17_179 1 +0.417 +0.452
+   sw17_182 4 +0.187 +0.304
+   sw17_186 1 +1.000 +0.069
+   sw19_241 3 +0.250 +0.284
+   sw19_248 1 +0.417 +0.084
+   sw19_254 2 +0.458 +0.422
+   sw19_259 2 +0.250 +0.299
+WITHOUT A VOTE
+  as T-4386: against the moments 15 to 54 min away                        29 calls, 15 days | seen +0.375, foretold -0.061, more by +0.435 (+0.212 to +0.648) | chance of as much 0.0000, of as little 1.0000
+  the same 12 minutes BEFORE the call (18 to 6 min before)                29 calls, 15 days | seen -0.148, foretold -0.174, more by +0.026 (-0.034 to +0.085) | chance of as much 0.3456, of as little 0.6568
+  leaves the surface 6 to 12 min after the call                           29 calls, 15 days | seen +0.328, foretold +0.266, more by +0.062 (-0.078 to +0.197) | chance of as much 0.2348, of as little 0.7886
+  net way from 0 to 6 min                                                 29 calls, 15 days | seen +0.228, foretold +0.109, more by +0.119 (-0.056 to +0.342) | chance of as much 0.0372, of as little 0.9638
+  net way from 6 to 12 min                                                29 calls, 15 days | seen +0.437, foretold +0.322, more by +0.115 (-0.084 to +0.302) | chance of as much 0.0986, of as little 0.9032
+  net way from 12 to 18 min                                               29 calls, 15 days | seen +0.312, foretold +0.265, more by +0.047 (-0.150 to +0.254) | chance of as much 0.3325, of as little 0.6707
+  only calls at the surface or coming up                                  25 calls, 13 days | seen +0.330, foretold +0.333, more by -0.003 (-0.167 to +0.143) | chance of as much 0.5202, of as little 0.4828
+  no ship's test from an hour before to 18 min after                      11 calls,  8 days | seen +0.281, foretold +0.279, more by +0.002 (-0.146 to +0.169) | chance of as much 0.4947, of as little 0.5260
+  with a ship's test in the hour before                                   16 calls,  9 days | seen +0.340, foretold +0.327, more by +0.013 (-0.216 to +0.222) | chance of as much 0.4491, of as little 0.5572
+  exposure left out of the match (T-4413 as it stands)                    29 calls, 15 days | seen +0.375, foretold +0.307, more by +0.068 (-0.114 to +0.248) | chance of as much 0.1845, of as little 0.8172
+  alike moments of the same tag only, three or more                       13 calls, 10 days | seen +0.483, foretold +0.336, more by +0.148 (-0.011 to +0.319) | chance of as much 0.0143, of as little 0.9879
+  in a long rest only moments of like age (within x1.5)                   28 calls, 15 days | seen +0.371, foretold +0.277, more by +0.094 (-0.085 to +0.278) | chance of as much 0.1039, of as little 0.8972
+  without the marks 'coda?'                                               27 calls, 13 days | seen +0.394, foretold +0.298, more by +0.096 (-0.086 to +0.290) | chance of as much 0.1010, of as little 0.9002
+  first calls after 10 min without one                                    34 calls, 15 days | seen +0.375, foretold +0.293, more by +0.083 (-0.099 to +0.261) | chance of as much 0.1345, of as little 0.8663
+  every call the same weight, not every day                               29 calls, 29 days | seen +0.371, foretold +0.302, more by +0.069 (-0.069 to +0.210) | chance of as much 0.1371, of as little 0.8728

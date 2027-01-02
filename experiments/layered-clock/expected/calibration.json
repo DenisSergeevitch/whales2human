@@ -1,0 +1,174 @@
+{
+  "by_file": [
+    {
+      "assigned": 64,
+      "complete": 16,
+      "long": 64,
+      "tested": 68,
+      "two_short": 64
+    },
+    {
+      "assigned": 62,
+      "complete": 14,
+      "long": 62,
+      "shifted": 1,
+      "tested": 68,
+      "two_short": 60
+    },
+    {
+      "assigned": 64,
+      "complete": 16,
+      "long": 64,
+      "tested": 68,
+      "two_short": 64
+    }
+  ],
+  "complete_gate": true,
+  "control": {
+    "inconsistent": 1,
+    "open": 45
+  },
+  "digest": "ca91d7a5e63882dc189f4f381a5a469d2302aedb3a74cd0357770441e9273070",
+  "directions": {
+    "compatible": 56,
+    "unusable": 132
+  },
+  "errors": {
+    "above_m": {
+      "2": 54,
+      "3.4691": 14,
+      "5": 5
+    },
+    "max_abs_m": 33.420817,
+    "mean_m": 0.579439,
+    "median_abs_m": 1.259801,
+    "n": 190,
+    "rms_m": 3.605024
+  },
+  "failed": [
+    [
+      1,
+      17,
+      [
+        "A-weak",
+        "B-weak",
+        "C-weak",
+        "D-weak"
+      ]
+    ],
+    [
+      2,
+      8,
+      [
+        "A-weak",
+        "B-weak",
+        "D-short"
+      ]
+    ],
+    [
+      2,
+      11,
+      [
+        "B-short"
+      ]
+    ],
+    [
+      2,
+      17,
+      [
+        "A-weak",
+        "B-weak",
+        "C-weak",
+        "D-weak"
+      ]
+    ],
+    [
+      3,
+      16,
+      [
+        "inconsistent"
+      ]
+    ],
+    [
+      3,
+      17,
+      [
+        "A-weak",
+        "B-weak",
+        "C-weak",
+        "D-weak"
+      ]
+    ]
+  ],
+  "first16": {
+    "above_m": {
+      "2": 54,
+      "3.4691": 14,
+      "5": 5
+    },
+    "max_abs_m": 33.420817,
+    "mean_m": 0.579439,
+    "median_abs_m": 1.259801,
+    "n": 190,
+    "rms_m": 3.605024
+  },
+  "input_count": 1071,
+  "largest": 34,
+  "passed": false,
+  "stress": {
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "metres": 34,
+    "original": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    }
+  },
+  "totals": {
+    "assigned": 190,
+    "complete": 46,
+    "long": 190,
+    "shifted": 1,
+    "tested": 204,
+    "two_short": 188
+  }
+}

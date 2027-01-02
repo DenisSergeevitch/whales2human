@@ -11,6 +11,14 @@ starts to the first free track produced an even larger ratio in
 all 999 trials. A track constructed from timing is a poor control
 for an effect of timing.
 
+*Added 24 December 2026 ([T-2618](number-two.md)):*
+on 2 March 2015 one role number stands for several whales. With each number
+read inside one conversation, 399.5 starts are expected in place of 374.7,
+and the ratio is 1.66 in place of 1.77. If chance is also worked out inside
+the conversation, 494.8 are expected and the ratio is 1.34 (1.30 to 1.40
+without any one date). Most of that drop comes from any shorter stretch:
+cuts at wrong moments give 1.38 to 1.48.
+
 @vezmenov · [#129](https://github.com/DenisSergeevitch/whales2human/pull/129)
 · [plan and challenge](../../experiments/role-free-plan.md)
 · [replay](../../experiments/README.md#overlap-without-roles).
@@ -67,6 +75,8 @@ marks allow self-overlap, so this reference would be inappropriate
 for fixed voices that cannot overlap themselves. March 2 alone
 exceeds the all-start expectation. Removing that day leaves 0.756,
 while the screened cross-role ratio remains 1.401.
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) no date exceeds it. 2 March has 374 starts against 485.1 in place of 268.6. The all-start ratio is 0.764 in place of 1.017, and 0.752 to 0.779 with a date left out. The cross-role ratio of 1.34 stands in the note of 24 December.
 
 | Check | Cross-role ratio | All-start ratio | All-start range omitting one date |
 | --- | ---: | ---: | ---: |

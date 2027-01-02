@@ -1,0 +1,11 @@
+Direct partial permutations, flips and inserted words 930 cells 24000 strict reconstructions 11564
+N E M threshold 2863 28 143 114
+Witness E m S U excess 28 113 1127 1126.4660556 0.5339444
+Witness E m S U excess 28 114 1127 1127.2160556 -0.2160556
+Witness E m S U excess 28 143 1134 1155.6313328 -21.6313328
+Delay boundary in seconds 1447/10000 0.1447000 minimum at and immediately above 0.3686672 -1.6313328
+N E M threshold 1597 15 79 57
+Witness E m S U excess 15 56 618 617.4312085 0.5687915
+Witness E m S U excess 15 57 618 618.1375796 -0.1375796
+Witness E m S U excess 15 79 625 640.3453791 -15.3453791
+Delay boundary in seconds 383/2500 0.1532000 minimum at and immediately above 0.6520002 -1.3479998

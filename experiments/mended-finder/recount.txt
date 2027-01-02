@@ -1,0 +1,11 @@
+found, places that voted: version 3 239, mended 357 of 739
+found, Gulf of Maine: version 3 29, mended 47 of 78
+found, Savannah: version 3 14, mended 14 of 66
+lines backed: 1480 of 2158, not asked 712
+loud echoes gone: version 3 1407, mended 2147 of 4743
+loud straight clicks lost: version 3 191, mended 226 of 13976
+islands, at a line: version 3 4307, mended 5424 of 24252
+islands, 40 ms later: version 3 21, mended 51 of 9231
+islands, at neither: version 3 104, mended 231 of 109429
+atlantic: 205 recordings, mended 3488 lines, shaken 8; version 3 1819, shaken 19
+islands: 187 recordings, mended 8999 lines, shaken 103; version 3 4069, shaken 173

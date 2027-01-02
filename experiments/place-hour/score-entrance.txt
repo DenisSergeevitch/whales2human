@@ -1,0 +1,9 @@
+entrance: 5762 whales, 3 recorders, 1051 pairs. 1045 pairs on 204 days in 68 weeks have a stranger, in the middle 103. The weeks count like 24 equal ones, arms 1.22 times as long
+  planned                                              pairs +0.14 (+0.01 to +0.31)   strangers -0.01 (-0.03 to +0.02)   more by +0.15 (+0.01 to +0.32)   1045 pairs, 68 weeks
+  -> more than the hour
+  strangers within 20 degrees of the replaced whale    pairs +0.15 (+0.01 to +0.32)   strangers -0.02 (-0.09 to +0.04)   more by +0.17 (-0.01 to +0.39)   1020 pairs, 67 weeks
+  strangers within 1 hour                              pairs +0.14 (+0.01 to +0.31)   strangers -0.00 (-0.03 to +0.02)   more by +0.15 (+0.00 to +0.32)   1044 pairs, 68 weeks
+  strangers 1 to 3 days away                           pairs +0.12 (-0.02 to +0.29)   strangers +0.05 (+0.01 to +0.10)   more by +0.07 (-0.08 to +0.23)   986 pairs, 59 weeks
+  strangers 15 to 60 days away                         pairs +0.14 (+0.00 to +0.30)   strangers +0.01 (+0.00 to +0.03)   more by +0.12 (-0.01 to +0.28)   1051 pairs, 70 weeks
+  strangers 3 to 7 days away                           pairs +0.14 (+0.00 to +0.31)   strangers -0.05 (-0.11 to +0.01)   more by +0.20 (+0.04 to +0.38)   1022 pairs, 65 weeks
+  without the two heaviest weeks                       pairs +0.15 (+0.00 to +0.31)   strangers -0.00 (-0.03 to +0.02)   more by +0.15 (-0.00 to +0.32)   863 pairs, 66 weeks

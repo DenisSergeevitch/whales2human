@@ -1,0 +1,7 @@
+checked choices, training and gain 1 94 -88.122833
+endpoint corners 60 128 -277.657444 -10.961898
+endpoint corners 1500 128 -1486.347262 1847.347062
+verified full optimum and derivative 1308.435266 9.484675
+checked choices, training and gain -1 96 -481.681475
+endpoint corners 60 64 -463.069884 -282.096357
+endpoint corners 1500 64 -1521.921291 740.247795

@@ -1,0 +1,110 @@
+1. EVERY PLACE, the angle taken out; in brackets the range of the middle if the recordings are drawn again
+Kona         3 hydrophones   6 recordings  10 whales   -10.95 (-15.40 to -6.74)     0.54 (0.28 to 0.74)
+   453                      1 recordings   -17.26 (-17.26 to -17.26)     0.82 (0.82 to 0.82)
+   651                      2 recordings   -10.84 (-12.37 to -9.32)     0.39 (0.29 to 0.48)
+   691                      3 recordings    -9.54 (-13.54 to -4.15)     0.60 (0.27 to 0.66)
+PHR B south  4 hydrophones  39 recordings  82 whales   -14.42 (-17.70 to -12.14)     0.45 (0.36 to 0.49)
+   668                      9 recordings   -12.55 (-23.19 to -8.90)     0.47 (0.36 to 0.84)
+   678                      6 recordings   -13.29 (-20.34 to -7.66)     0.47 (0.24 to 0.62)
+   695                     15 recordings   -17.82 (-20.04 to -16.30)     0.30 (0.23 to 0.34)
+   993                      9 recordings    -8.45 (-12.28 to -6.67)     0.58 (0.45 to 0.80)
+PHR A        4 hydrophones  12 recordings  24 whales   -17.23 (-18.60 to -14.59)     0.78 (0.68 to 0.83)
+   487                      2 recordings   -14.59 (-15.19 to -14.00)     0.81 (0.75 to 0.88)
+   591                      7 recordings   -17.56 (-19.08 to -12.99)     0.80 (0.62 to 0.85)
+   593                      2 recordings   -23.43 (-28.74 to -18.11)     0.77 (0.74 to 0.81)
+   595                      1 recordings   -15.93 (-15.93 to -15.93)     0.51 (0.51 to 0.51)
+Saipan       4 hydrophones  27 recordings  57 whales   -18.05 (-18.64 to -14.74)     0.36 (0.24 to 0.56)
+   583                      6 recordings   -14.41 (-20.18 to -9.79)     0.32 (0.06 to 0.51)
+   668                      5 recordings   -27.03 (-37.41 to -17.20)     0.36 (-0.03 to 0.56)
+   691                      5 recordings   -12.23 (-21.59 to -8.16)     0.38 (0.24 to 0.85)
+   695                     11 recordings   -18.18 (-19.24 to -17.15)     0.56 (0.17 to 0.65)
+Wake west    1 hydrophones   1 recordings   1 whales   -18.35 (-18.35 to -18.35)     0.93 (0.93 to 0.93)
+   593                      1 recordings   -18.35 (-18.35 to -18.35)     0.93 (0.93 to 0.93)
+PHR B north  3 hydrophones  27 recordings  44 whales   -19.07 (-22.30 to -16.70)     0.72 (0.53 to 0.79)
+   675                     10 recordings   -17.89 (-23.80 to -14.38)     0.75 (0.63 to 0.84)
+   678                      7 recordings   -22.30 (-36.31 to -18.12)     0.50 (0.03 to 0.79)
+   716                     10 recordings   -17.64 (-22.34 to -15.35)     0.66 (0.50 to 0.82)
+Wake east    1 hydrophones  10 recordings  12 whales   -22.63 (-25.42 to -20.53)     0.60 (0.44 to 0.75)
+   599                     10 recordings   -22.63 (-25.42 to -20.53)     0.60 (0.43 to 0.75)
+Samoa        1 hydrophones   1 recordings   1 whales   -26.64 (-26.64 to -26.64)     0.01 (0.01 to 0.01)
+   965                      1 recordings   -26.64 (-26.64 to -26.64)     0.01 (0.01 to 0.01)
+Howland      1 hydrophones   1 recordings   1 whales   -32.07 (-32.07 to -32.07)     0.09 (0.09 to 0.09)
+   675                      1 recordings   -32.07 (-32.07 to -32.07)     0.09 (0.09 to 0.09)
+Kauai        2 hydrophones   5 recordings   5 whales   -32.07 (-38.35 to -14.99)     0.09 (0.01 to 0.75)
+   564                      1 recordings   -14.99 (-14.99 to -14.99)     0.75 (0.75 to 0.75)
+   736                      4 recordings   -35.13 (-38.35 to -21.05)     0.07 (0.01 to 0.69)
+
+2. THE SCATTER in four parts
+what comes back: between places 3.80, hydrophones of one place 4.02, recordings 3.07, whales of one recording 4.80. Of the scatter between recordings 28 of 100 parts go with the place
+the stretch: between places 0.12, hydrophones of one place 0.07, recordings 0.06, whales of one recording 0.24. Of the scatter between recordings 29 of 100 parts go with the place
+
+3. HOW MANY RECORDINGS for a place: 95 of 100 middles of so many recordings lie within
+what comes back: 1 recordings 11.51, 3 recordings 7.74, 5 recordings 5.89, 10 recordings 4.23, 20 recordings 2.71
+the stretch: 1 recordings 0.49, 3 recordings 0.28, 5 recordings 0.24, 10 recordings 0.16, 20 recordings 0.11
+
+4. THE COURSE OF THE ECHO, .3 to 2.2 ms after the first return: mean likeness of two recordings (1 the same, 0 nothing in common)
+   one hydrophone at one place +0.448 (471 pairs); one place, two hydrophones +0.393 (1108 pairs); one hydrophone, two places +0.442 (279 pairs); place and hydrophone differ +0.313 (6398 pairs)
+   hydrophones with three recordings or more, middle course of each: at one place +0.788, at two places +0.565, chance by lot 0.1237
+
+5. DAYS BETWEEN two recordings of one place: middle difference
+what comes back: up to 10 days 3.14 (34 pairs), 10 to 60 days 5.61 (116 pairs), 60 days to a year 5.14 (460 pairs), over a year 5.92 (969 pairs)
+the stretch: up to 10 days 0.18 (34 pairs), 10 to 60 days 0.19 (116 pairs), 60 days to a year 0.20 (460 pairs), over a year 0.22 (969 pairs)
+
+6. HOW LOUD must a recording be? Loud clicks a minute when it was chosen, recordings, those with a whale that counts
+   hours.csv
+     0 to  16: 103,   7
+    16 to  30: 106,   9
+    30 to  60: 155,  19
+    60 to 120: 137,  28
+   120 to 1000000000: 272,  36
+   Howland: 52 recordings, 1 with a whale that counts
+   Kauai: 85 recordings, 5 with a whale that counts
+   Kona: 170 recordings, 5 with a whale that counts
+   PHR A: 61 recordings, 10 with a whale that counts
+   PHR B north: 85 recordings, 23 with a whale that counts
+   PHR B south: 105 recordings, 36 with a whale that counts
+   Saipan: 86 recordings, 16 with a whale that counts
+   Samoa: 60 recordings, 1 with a whale that counts
+   Wake east: 60 recordings, 2 with a whale that counts
+   Wake west: 9 recordings, 0 with a whale that counts
+   second_hours.csv
+     0 to  16:  27,   1
+    16 to  30:  29,   2
+    30 to  60:  44,   6
+    60 to 120:  38,  11
+   120 to 1000000000:  32,  10
+   Howland: 20 recordings, 0 with a whale that counts
+   Kauai: 9 recordings, 0 with a whale that counts
+   Kona: 37 recordings, 1 with a whale that counts
+   PHR A: 5 recordings, 2 with a whale that counts
+   PHR B north: 24 recordings, 4 with a whale that counts
+   PHR B south: 12 recordings, 3 with a whale that counts
+   Saipan: 41 recordings, 11 with a whale that counts
+   Wake east: 18 recordings, 8 with a whale that counts
+   Wake west: 4 recordings, 1 with a whale that counts
+
+7. FAR FROM THE MIDDLE OF ITS PLACE: 8 dB or 0.33 and more
+   PHR B south  668 p_phr_b_12_20190326_060000: -8.8 dB, +0.49; 1 whales, minutes 3, first return 12.8 ms, noise -39 dB, what comes back -23, stretch 0.89
+   PHR B south  668 p_phr_b_12_20190530_233256: -10.6 dB, +0.39; 1 whales, minutes 4, first return 10.3 ms, noise -47 dB, what comes back -25, stretch 0.82
+   PHR B south  695 p_phr_b_13_20200501_124500: -8.5 dB, -0.15; 5 whales, minutes 3 3 3 4 4, first return 8.7 8.8 16.5 16.2 15.8 ms, noise -46 -36 -40 -42 -37 dB, what comes back -11 -13 -26 -25 -30, stretch 0.12 0.12 0.29 0.21 0.65
+   PHR B south  678 p_phr_b_15_20220920_161115: +9.2 dB, -0.32; 2 whales, minutes 3 3, first return 10.4 10.8 ms, noise -42 -37 dB, what comes back -6 -3, stretch 0.08 0.14
+   PHR B south  678 p_phr_b_15_20230312_144500: -8.6 dB, +0.05; 1 whales, minutes 21, first return 7.5 ms, noise -44 dB, what comes back -24, stretch 0.54
+   PHR B south  993 p_phr_b_16_20240304_122730: -16.0 dB, +0.25; 1 whales, minutes 3, first return 9.2 ms, noise -36 dB, what comes back -30, stretch 0.70
+   PHR B south  993 p_phr_b_16_20240617_152000: +4.6 dB, +0.35; 2 whales, minutes 9 4, first return 12.0 6.6 ms, noise -33 -35 dB, what comes back -9 -12, stretch 0.75 0.86
+   PHR B south  993 p_phr_b_16_20240724_174500: +10.0 dB, +0.52; 1 whales, minutes 3, first return 8.8 ms, noise -33 dB, what comes back -4, stretch 0.98
+   PHR A        593 p_phr_a_04_20110522_223345: -11.5 dB, -0.05; 1 whales, minutes 4, first return 8.4 ms, noise -43 dB, what comes back -29, stretch 0.76
+   Saipan       583 p_saipan_a_03_20121203_190600: +11.5 dB, -0.31; 1 whales, minutes 3, first return 8.3 ms, noise -36 dB, what comes back -7, stretch 0.08
+   Saipan       695 p_saipan_a_05_20150306_205930: +7.2 dB, -0.35; 1 whales, minutes 3, first return 7.8 ms, noise -40 dB, what comes back -12, stretch 0.05
+   Saipan       695 p_saipan_a_05_20150319_062930: -0.6 dB, +0.42; 1 whales, minutes 3, first return 7.9 ms, noise -39 dB, what comes back -19, stretch 0.82
+   Saipan       668 p_saipan_a_06_20150707_024945: -14.5 dB, -0.27; 1 whales, minutes 3, first return 18.4 ms, noise -43 dB, what comes back -38, stretch 0.00
+   Saipan       668 p_saipan_a_06_20150715_013445: -9.0 dB, -0.00; 2 whales, minutes 3 3, first return 11.9 7.0 ms, noise -40 -43 dB, what comes back -25 -30, stretch 0.73 0.00
+   Saipan       668 p_saipan_a_06_20160426_073300: -19.4 dB, -0.39; 2 whales, minutes 5 3, first return 7.8 8.1 ms, noise -45 -42 dB, what comes back -38 -38, stretch 0.00 0.00
+   Saipan       691 p_saipan_a_07_20170215_200330: +4.6 dB, +0.49; 2 whales, minutes 3 3, first return 9.8 7.1 ms, noise -37 -38 dB, what comes back -16 -12, stretch 0.86 0.90
+   Saipan       691 p_saipan_a_07_20170314_111630: +9.9 dB, +0.02; 1 whales, minutes 3, first return 9.8 ms, noise -43 dB, what comes back -8, stretch 0.37
+   PHR B north  716 p_phr_b_08_20150314_180000: -10.1 dB, -0.10; 1 whales, minutes 5, first return 11.7 ms, noise -45 dB, what comes back -29, stretch 0.58
+   PHR B north  675 p_phr_b_09_20160227_050115: -10.1 dB, +0.12; 1 whales, minutes 4, first return 9.6 ms, noise -42 dB, what comes back -29, stretch 0.84
+   PHR B north  678 p_phr_b_10_20161204_063000: -17.2 dB, -0.69; 1 whales, minutes 4, first return 11.3 ms, noise -35 dB, what comes back -36, stretch 0.00
+   PHR B north  678 p_phr_b_10_20161209_230230: -18.9 dB, -0.73; 1 whales, minutes 4, first return 8.8 ms, noise -44 dB, what comes back -38, stretch 0.00
+   PHR B north  678 p_phr_b_10_20170116_110230: -7.8 dB, -0.41; 1 whales, minutes 3, first return 8.1 ms, noise -39 dB, what comes back -27, stretch 0.34
+   Kauai        564 p_kauai_a_01_20100404_152000: +17.1 dB, +0.65; 1 whales, minutes 3, first return 7.9 ms, noise -38 dB, what comes back -16, stretch 0.78
+   Kauai        736 p_kauai_a_05_20170215_204930: +11.0 dB, +0.60; 1 whales, minutes 4, first return 7.8 ms, noise -45 dB, what comes back -22, stretch 0.73

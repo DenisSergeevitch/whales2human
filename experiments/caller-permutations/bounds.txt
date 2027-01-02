@@ -1,0 +1,6 @@
+S01 bounds times 10^6
+full 301997 780815
+training 56 259882 804577
+S19A bounds times 10^6
+full 487368 746398
+training 13 438272 877402

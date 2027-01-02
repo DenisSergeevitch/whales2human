@@ -1,0 +1,18 @@
+2022 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2023 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2024 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+weights 2023 joint / last alone / earlier alone 0.242362 0.094333 0.285818 0.000000 0.000000 0.213424
+order joint / last alone / earlier alone / no adjustment
+pooled MSE 261.077999 257.630187 279.059964 277.106413 savings % 5.784209 7.028428 -0.704982
+onset % -5.310189 -5.596751 -4.164439 -4.416758 descriptive in-sample weights 0.296930 -0.037800
+2022 MSE 241.681244 238.133749 258.554399 255.249347 savings % 5.315627 6.705442 -1.294832
+onset % -6.357373 -6.341669 -6.861693 -7.078781 descriptive in-sample weights 0.284617 -0.039323
+2024-25 MSE 285.946886 282.626879 305.350476 305.129703 savings % 6.286775 7.374839 -0.072354
+onset % -4.059835 -4.713516 -0.816990 -1.115273 descriptive in-sample weights 0.311665 -0.036026
+joint below 5% without week starting 2024-06-20 removed 24 4.263326 5.640363 -1.643526
+deletions below 5% 1 0 53 of 53
+last minus joint saving, 95% interval (pp) 0.098387 2.996197
+better draws 9877 of 9999
+draws below 5% 3790 1363 9999 of 9999
+last alone, onset interval (%) -15.654129 4.392710
+earlier alone, onset interval (%) -14.448875 5.531978

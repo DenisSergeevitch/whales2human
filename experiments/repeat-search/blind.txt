@@ -1,0 +1,10 @@
+invisible share, effective change 1/10 199/360
+determinants 1/200 -31/9919 rates 199/400 199/400 cells 448
+true shares 1/2 1/2 all misses 1417/4000
+invisible transition probabilities 1/10 1/10
+excess on n=3..8 -0.001658333 -0.003737469 -0.005984950 -0.008316604 -0.010696357 -0.013106172
+true shares 91/200 109/200 all misses 1417/4000
+invisible transition probabilities 1/91 19/109
+excess on n=3..8 +0.001036563 +0.002329837 +0.003725801 +0.005173111 +0.006649760 +0.008144747
+determinant range -1/198 1/200
+all six effective fits and both path enumerations agree

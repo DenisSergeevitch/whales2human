@@ -1,0 +1,7 @@
+slow: 84.8% of 788 trains with the sun below the horizon, 76.5% with the sun more than 6 degrees below
+usual: 58.7% of 2891 trains with the sun below the horizon, 55.6% with the sun more than 6 degrees below
+8433 recordings of the tables from March to July: 59.8% with the sun below the horizon
+slow trains per 100 recordings of March to July by hour UTC: 0:5 1:7 2:10 3:13 4:18 5:16 6:20 7:20 8:10 9:14 10:19 11:5 12:4 13:5 14:0 15:0 16:1 17:0 18:1 19:0 20:0 21:1 22:2 23:6
+VAC2018-510, slow trains per 100 recordings from 0 to 11 UTC, by month (recordings): 2018-11 0 (48), 2018-12 0 (147), 2019-01 0 (129), 2019-02 0 (267), 2019-03 1 (345), 2019-04 3 (669), 2019-05 17 (792), 2019-06 12 (645), 2019-07 19 (279)
+VAC2019-510, slow trains per 100 recordings from 0 to 11 UTC, by month (recordings): 2019-10 32 (72), 2019-12 0 (162), 2020-01 0 (363), 2020-02 0 (426), 2020-03 3 (648), 2020-04 14 (678), 2020-05 41 (690), 2020-06 4 (564)
+both, November to February: slow trains 1 in 1542 recordings from 0 to 11 UTC

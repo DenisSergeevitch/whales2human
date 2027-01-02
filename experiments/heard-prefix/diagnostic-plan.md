@@ -1,0 +1,9 @@
+# Which part of the clock matters?
+
+26 December 2026 · Post hoc diagnostic added while the [planned run](plan.md) continued. The first nine past-click simulations inspected at 2.2 ms (seeds 351400–402, 351422–424 and 351443–445) all gave p ≤.05 yet put the upper limit below the plant. The corresponding completed-cycle simulations covered it. The original decision still uses all 64 seeds and the original two clocks.
+
+Two things differ. A completed cycle uses a future end time. It also uses a retrospectively chosen sequence of beats, including filled gaps. **If just replacing the future interval with a past estimate explains the low limits, we should see much the same loss while retaining the original beat times and availability.**
+
+For 2.2 ms only, repeat the same 64 seeds and all other settings. Use #3145's completed beats and its exact activation rule (including the end of a run). In the cosine only, replace the current interval by the median of the preceding seven completed beat intervals within that run. At a query in interval j take the seven lengths at j−7 through j−1. If any is missing, keep the original denominator. Do not clip phase if elapsed time exceeds the estimate. This is a diagnostic with hindsight, since the run, any filled beats and activation still depend on future marks. Check the modified generator against the original with the replacement disabled.
+
+Report mean E, the count of limits below the plant and mean paired change in E against both original arms. Across **all** clocks, count E at or below the [published +0.343 ms²](../heard-click/results/score.txt) for real pairs. This last comparison is descriptive. It uses a rounded reference and different-day simulations with more pair-minutes, so it cannot supply a new bound on real responses. No retuning or additional vote.

@@ -1,0 +1,1902 @@
+{
+  "pm13_061": {
+    "all": {
+      "losses": 2,
+      "mean": 6.264361429,
+      "n": 7,
+      "ties": 0,
+      "wins": 5
+    },
+    "directions": {
+      "ab:pm13_061a": {
+        "all": {
+          "losses": 2,
+          "mean": 6.264361429,
+          "n": 7,
+          "ties": 0,
+          "wins": 5
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 0,
+            "mean": 17.9875,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-history": {
+            "losses": 1,
+            "mean": 4.14472,
+            "n": 3,
+            "ties": 0,
+            "wins": 2
+          },
+          "B-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          }
+        },
+        "paired": {
+          "losses": 1,
+          "mean": 4.47629,
+          "n": 3,
+          "ties": 0,
+          "wins": 2
+        },
+        "paired_contrast": 8.451146667,
+        "paired_earlier": -3.974856667,
+        "real_status": {
+          "A-history": 4,
+          "B-history": 40,
+          "ok": 7,
+          "thin": 27
+        },
+        "selection_D": 3.129125,
+        "sensitivity": {
+          "band": [
+            9.667789524,
+            10.810646667
+          ],
+          "difference_from_matched_to_plus1": 16.168631667,
+          "difference_from_matched_to_zero": 17.918631667,
+          "full_range": [
+            -9.174985714,
+            25.110728571
+          ],
+          "matched_mean_assumption": 10.239218095,
+          "negative_through_band": false,
+          "plus1_tip": 12.193775,
+          "zero_tip": 13.943775
+        },
+        "total": 78,
+        "unpaired": {
+          "losses": 1,
+          "mean": 7.605415,
+          "n": 4,
+          "ties": 0,
+          "wins": 3
+        }
+      },
+      "ab:pm13_061b": {
+        "all": {
+          "losses": 0,
+          "mean": null,
+          "n": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-history": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          }
+        },
+        "paired": {
+          "losses": 0,
+          "mean": null,
+          "n": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "paired_contrast": null,
+        "paired_earlier": null,
+        "real_status": {
+          "A-history": 5,
+          "thin": 2
+        },
+        "selection_D": null,
+        "sensitivity": null,
+        "total": 7,
+        "unpaired": {
+          "losses": 0,
+          "mean": null,
+          "n": 0,
+          "ties": 0,
+          "wins": 0
+        }
+      }
+    },
+    "missing_by_reason": {
+      "A-history": {
+        "losses": 0,
+        "mean": 17.9875,
+        "n": 1,
+        "ties": 0,
+        "wins": 1
+      },
+      "A-rapid": {
+        "losses": 0,
+        "mean": null,
+        "n": 0,
+        "ties": 0,
+        "wins": 0
+      },
+      "B-history": {
+        "losses": 1,
+        "mean": 4.14472,
+        "n": 3,
+        "ties": 0,
+        "wins": 2
+      },
+      "B-rapid": {
+        "losses": 0,
+        "mean": null,
+        "n": 0,
+        "ties": 0,
+        "wins": 0
+      },
+      "missing": {
+        "losses": 0,
+        "mean": null,
+        "n": 0,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "paired": {
+      "losses": 1,
+      "mean": 4.47629,
+      "n": 3,
+      "ties": 0,
+      "wins": 2
+    },
+    "paired_contrast": 8.451146667,
+    "paired_earlier": -3.974856667,
+    "real_status": {
+      "A-history": 9,
+      "B-history": 40,
+      "ok": 7,
+      "thin": 29
+    },
+    "selection_D": 3.129125,
+    "sensitivity": {
+      "band": [
+        9.667789524,
+        10.810646667
+      ],
+      "difference_from_matched_to_plus1": 16.168631667,
+      "difference_from_matched_to_zero": 17.918631667,
+      "full_range": [
+        -9.174985714,
+        25.110728571
+      ],
+      "matched_mean_assumption": 10.239218095,
+      "negative_through_band": false,
+      "plus1_tip": 12.193775,
+      "zero_tip": 13.943775
+    },
+    "total": 85,
+    "unpaired": {
+      "losses": 1,
+      "mean": 7.605415,
+      "n": 4,
+      "ties": 0,
+      "wins": 3
+    }
+  },
+  "primary": {
+    "directional_pass": false,
+    "leave_one_date_range": [
+      -0.733568059,
+      0.865285288
+    ],
+    "practical_pass": false,
+    "selection_equal_date_mean": 0.065858615
+  },
+  "sw03_253": {
+    "all": {
+      "losses": 56,
+      "mean": -0.8205369,
+      "n": 100,
+      "ties": 0,
+      "wins": 44
+    },
+    "directions": {
+      "ab:sw03_253a": {
+        "all": {
+          "losses": 15,
+          "mean": -2.13430375,
+          "n": 24,
+          "ties": 0,
+          "wins": 9
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": 12.64042,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          },
+          "B-history": {
+            "losses": 2,
+            "mean": 0.3666425,
+            "n": 4,
+            "ties": 0,
+            "wins": 2
+          },
+          "B-rapid": {
+            "losses": 1,
+            "mean": -9.36417,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 2,
+            "mean": -4.830343333,
+            "n": 3,
+            "ties": 0,
+            "wins": 1
+          }
+        },
+        "paired": {
+          "losses": 10,
+          "mean": -2.765005333,
+          "n": 15,
+          "ties": 0,
+          "wins": 5
+        },
+        "paired_contrast": -4.849948,
+        "paired_earlier": 2.084942667,
+        "real_status": {
+          "A-history": 17,
+          "B-history": 8,
+          "B-rapid": 1,
+          "missing": 3,
+          "ok": 24,
+          "thin": 25
+        },
+        "selection_D": 1.681870889,
+        "sensitivity": {
+          "band": [
+            -4.594246417,
+            -3.844246417
+          ],
+          "difference_from_matched_to_plus1": -13.917990444,
+          "difference_from_matched_to_zero": -11.251323778,
+          "full_range": [
+            -14.687392917,
+            7.812607083
+          ],
+          "matched_mean_assumption": -4.219246417,
+          "negative_through_band": true,
+          "plus1_tip": -11.833047778,
+          "zero_tip": -9.166381111
+        },
+        "total": 78,
+        "unpaired": {
+          "losses": 5,
+          "mean": -1.083134444,
+          "n": 9,
+          "ties": 0,
+          "wins": 4
+        }
+      },
+      "ab:sw03_253b": {
+        "all": {
+          "losses": 2,
+          "mean": -5.052813333,
+          "n": 3,
+          "ties": 0,
+          "wins": 1
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 1,
+            "mean": -12.86624,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": 5.64885,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          },
+          "B-history": {
+            "losses": 1,
+            "mean": -7.94105,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          }
+        },
+        "paired": {
+          "losses": 0,
+          "mean": null,
+          "n": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "paired_contrast": null,
+        "paired_earlier": null,
+        "real_status": {
+          "A-history": 15,
+          "B-history": 19,
+          "missing": 1,
+          "ok": 3,
+          "thin": 11
+        },
+        "selection_D": null,
+        "sensitivity": null,
+        "total": 49,
+        "unpaired": {
+          "losses": 2,
+          "mean": -5.052813333,
+          "n": 3,
+          "ties": 0,
+          "wins": 1
+        }
+      },
+      "ac:sw03_253a": {
+        "all": {
+          "losses": 9,
+          "mean": -2.13485,
+          "n": 16,
+          "ties": 0,
+          "wins": 7
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 1,
+            "mean": -11.00918,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-history": {
+            "losses": 1,
+            "mean": 5.57791,
+            "n": 3,
+            "ties": 0,
+            "wins": 2
+          },
+          "B-rapid": {
+            "losses": 0,
+            "mean": 8.4225,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          },
+          "missing": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          }
+        },
+        "paired": {
+          "losses": 7,
+          "mean": -4.391331818,
+          "n": 11,
+          "ties": 0,
+          "wins": 4
+        },
+        "paired_contrast": -6.496513636,
+        "paired_earlier": 2.105181818,
+        "real_status": {
+          "A-history": 17,
+          "B-history": 18,
+          "B-rapid": 1,
+          "missing": 1,
+          "ok": 16,
+          "thin": 25
+        },
+        "selection_D": 7.220741818,
+        "sensitivity": {
+          "band": [
+            -4.552531818,
+            -3.927531818
+          ],
+          "difference_from_matched_to_plus1": -16.768101818,
+          "difference_from_matched_to_zero": -13.568101818,
+          "full_range": [
+            -12.9571625,
+            5.7928375
+          ],
+          "matched_mean_assumption": -4.240031818,
+          "negative_through_band": true,
+          "plus1_tip": -14.66292,
+          "zero_tip": -11.46292
+        },
+        "total": 78,
+        "unpaired": {
+          "losses": 2,
+          "mean": 2.82941,
+          "n": 5,
+          "ties": 0,
+          "wins": 3
+        }
+      },
+      "ac:sw03_253c": {
+        "all": {
+          "losses": 11,
+          "mean": -0.722976,
+          "n": 20,
+          "ties": 0,
+          "wins": 9
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 0,
+            "mean": 1.58928,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          },
+          "A-rapid": {
+            "losses": 1,
+            "mean": -6.64334,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-history": {
+            "losses": 1,
+            "mean": -11.52978,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-rapid": {
+            "losses": 1,
+            "mean": -8.5977,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 2,
+            "mean": 0.28411,
+            "n": 4,
+            "ties": 0,
+            "wins": 2
+          }
+        },
+        "paired": {
+          "losses": 6,
+          "mean": 0.798798333,
+          "n": 12,
+          "ties": 0,
+          "wins": 6
+        },
+        "paired_contrast": -4.2118,
+        "paired_earlier": 5.010598333,
+        "real_status": {
+          "A-history": 11,
+          "B-history": 38,
+          "B-rapid": 2,
+          "missing": 5,
+          "ok": 20,
+          "thin": 43
+        },
+        "selection_D": -3.804435833,
+        "sensitivity": {
+          "band": [
+            -6.133574333,
+            -5.333574333
+          ],
+          "difference_from_matched_to_plus1": -16.833935833,
+          "difference_from_matched_to_zero": -14.333935833,
+          "full_range": [
+            -15.729335,
+            8.270665
+          ],
+          "matched_mean_assumption": -5.733574333,
+          "negative_through_band": true,
+          "plus1_tip": -11.8233375,
+          "zero_tip": -9.3233375
+        },
+        "total": 119,
+        "unpaired": {
+          "losses": 5,
+          "mean": -3.0056375,
+          "n": 8,
+          "ties": 0,
+          "wins": 3
+        }
+      },
+      "bc:sw03_253b": {
+        "all": {
+          "losses": 3,
+          "mean": 1.741268,
+          "n": 5,
+          "ties": 0,
+          "wins": 2
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 1,
+            "mean": -5.40104,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": 13.72322,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          },
+          "B-history": {
+            "losses": 1,
+            "mean": -8.35252,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-rapid": {
+            "losses": 1,
+            "mean": -5.95708,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 0,
+            "mean": 14.69376,
+            "n": 1,
+            "ties": 0,
+            "wins": 1
+          }
+        },
+        "paired": {
+          "losses": 0,
+          "mean": null,
+          "n": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "paired_contrast": null,
+        "paired_earlier": null,
+        "real_status": {
+          "A-history": 15,
+          "B-history": 18,
+          "ok": 5,
+          "thin": 11
+        },
+        "selection_D": null,
+        "sensitivity": null,
+        "total": 49,
+        "unpaired": {
+          "losses": 3,
+          "mean": 1.741268,
+          "n": 5,
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "bc:sw03_253c": {
+        "all": {
+          "losses": 16,
+          "mean": 0.757463125,
+          "n": 32,
+          "ties": 0,
+          "wins": 16
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 1,
+            "mean": 7.276876667,
+            "n": 3,
+            "ties": 0,
+            "wins": 2
+          },
+          "A-rapid": {
+            "losses": 1,
+            "mean": 4.074583333,
+            "n": 3,
+            "ties": 0,
+            "wins": 2
+          },
+          "B-history": {
+            "losses": 3,
+            "mean": 1.367397143,
+            "n": 7,
+            "ties": 0,
+            "wins": 4
+          },
+          "B-rapid": {
+            "losses": 1,
+            "mean": -7.14379,
+            "n": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          }
+        },
+        "paired": {
+          "losses": 10,
+          "mean": -0.680197222,
+          "n": 18,
+          "ties": 0,
+          "wins": 8
+        },
+        "paired_contrast": 0.285148333,
+        "paired_earlier": -0.965345556,
+        "real_status": {
+          "A-history": 11,
+          "B-history": 30,
+          "B-rapid": 1,
+          "missing": 2,
+          "ok": 32,
+          "thin": 43
+        },
+        "selection_D": 3.286080794,
+        "sensitivity": {
+          "band": [
+            1.285308681,
+            2.160308681
+          ],
+          "difference_from_matched_to_plus1": 1.652134127,
+          "difference_from_matched_to_zero": 3.937848413,
+          "full_range": [
+            -11.82453,
+            14.42547
+          ],
+          "matched_mean_assumption": 1.722808681,
+          "negative_through_band": false,
+          "plus1_tip": 0.686788571,
+          "zero_tip": 2.972502857
+        },
+        "total": 119,
+        "unpaired": {
+          "losses": 6,
+          "mean": 2.605883571,
+          "n": 14,
+          "ties": 0,
+          "wins": 8
+        }
+      }
+    },
+    "missing_by_reason": {
+      "A-history": {
+        "losses": 4,
+        "mean": -0.83665,
+        "n": 7,
+        "ties": 0,
+        "wins": 3
+      },
+      "A-rapid": {
+        "losses": 2,
+        "mean": 5.370414286,
+        "n": 7,
+        "ties": 0,
+        "wins": 5
+      },
+      "B-history": {
+        "losses": 9,
+        "mean": -0.003015882,
+        "n": 17,
+        "ties": 0,
+        "wins": 8
+      },
+      "B-rapid": {
+        "losses": 4,
+        "mean": -4.528048,
+        "n": 5,
+        "ties": 0,
+        "wins": 1
+      },
+      "missing": {
+        "losses": 4,
+        "mean": 0.16739625,
+        "n": 8,
+        "ties": 0,
+        "wins": 4
+      }
+    },
+    "paired": {
+      "losses": 33,
+      "mean": -1.650673214,
+      "n": 56,
+      "ties": 0,
+      "wins": 23
+    },
+    "paired_contrast": -3.386067857,
+    "paired_earlier": 1.735394643,
+    "real_status": {
+      "A-history": 86,
+      "B-history": 131,
+      "B-rapid": 5,
+      "missing": 12,
+      "ok": 100,
+      "thin": 158
+    },
+    "selection_D": 1.886673442,
+    "sensitivity": {
+      "band": [
+        -2.995931543,
+        -2.115931543
+      ],
+      "difference_from_matched_to_plus1": -8.081662597,
+      "difference_from_matched_to_zero": -5.808935325,
+      "full_range": [
+        -14.9923579,
+        11.4076421
+      ],
+      "matched_mean_assumption": -2.555931543,
+      "negative_through_band": true,
+      "plus1_tip": -6.346267955,
+      "zero_tip": -4.073540682
+    },
+    "total": 492,
+    "unpaired": {
+      "losses": 23,
+      "mean": 0.236000227,
+      "n": 44,
+      "ties": 0,
+      "wins": 21
+    }
+  },
+  "sw18_140": {
+    "all": {
+      "losses": 105,
+      "mean": -1.155661351,
+      "n": 185,
+      "ties": 0,
+      "wins": 80
+    },
+    "directions": {
+      "ab:sw18_140a": {
+        "all": {
+          "losses": 53,
+          "mean": -1.675627727,
+          "n": 88,
+          "ties": 0,
+          "wins": 35
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 4,
+            "mean": -1.352188571,
+            "n": 7,
+            "ties": 0,
+            "wins": 3
+          },
+          "A-rapid": {
+            "losses": 2,
+            "mean": 1.597864,
+            "n": 5,
+            "ties": 0,
+            "wins": 3
+          },
+          "B-history": {
+            "losses": 3,
+            "mean": -3.20807,
+            "n": 5,
+            "ties": 0,
+            "wins": 2
+          },
+          "B-rapid": {
+            "losses": 4,
+            "mean": -6.02,
+            "n": 5,
+            "ties": 0,
+            "wins": 1
+          },
+          "missing": {
+            "losses": 3,
+            "mean": -2.235664,
+            "n": 5,
+            "ties": 0,
+            "wins": 2
+          }
+        },
+        "paired": {
+          "losses": 37,
+          "mean": -1.453451967,
+          "n": 61,
+          "ties": 0,
+          "wins": 24
+        },
+        "paired_contrast": -1.238301311,
+        "paired_earlier": -0.215150656,
+        "real_status": {
+          "A-history": 7,
+          "B-history": 88,
+          "B-rapid": 9,
+          "missing": 5,
+          "ok": 88,
+          "thin": 37
+        },
+        "selection_D": -0.724128403,
+        "sensitivity": {
+          "band": [
+            -1.767295253,
+            -1.15365889
+          ],
+          "difference_from_matched_to_plus1": -8.019332678,
+          "difference_from_matched_to_zero": -4.760073418,
+          "full_range": [
+            -10.731034659,
+            7.67805625
+          ],
+          "matched_mean_assumption": -1.460477072,
+          "negative_through_band": true,
+          "plus1_tip": -8.234483333,
+          "zero_tip": -4.975224074
+        },
+        "total": 234,
+        "unpaired": {
+          "losses": 16,
+          "mean": -2.17758037,
+          "n": 27,
+          "ties": 0,
+          "wins": 11
+        }
+      },
+      "ab:sw18_140b": {
+        "all": {
+          "losses": 52,
+          "mean": -0.683939278,
+          "n": 97,
+          "ties": 0,
+          "wins": 45
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 4,
+            "mean": -3.591753333,
+            "n": 6,
+            "ties": 0,
+            "wins": 2
+          },
+          "A-rapid": {
+            "losses": 1,
+            "mean": 5.5885,
+            "n": 4,
+            "ties": 0,
+            "wins": 3
+          },
+          "B-history": {
+            "losses": 4,
+            "mean": -3.325287143,
+            "n": 7,
+            "ties": 0,
+            "wins": 3
+          },
+          "B-rapid": {
+            "losses": 7,
+            "mean": -4.062963333,
+            "n": 9,
+            "ties": 0,
+            "wins": 2
+          },
+          "missing": {
+            "losses": 2,
+            "mean": 3.362218333,
+            "n": 6,
+            "ties": 0,
+            "wins": 4
+          }
+        },
+        "paired": {
+          "losses": 34,
+          "mean": -0.422695692,
+          "n": 65,
+          "ties": 0,
+          "wins": 31
+        },
+        "paired_contrast": -2.138858462,
+        "paired_earlier": 1.716162769,
+        "real_status": {
+          "A-history": 3,
+          "B-history": 46,
+          "B-rapid": 12,
+          "missing": 5,
+          "ok": 97,
+          "thin": 25
+        },
+        "selection_D": -0.79189462,
+        "sensitivity": {
+          "band": [
+            -2.729998955,
+            -2.07020514
+          ],
+          "difference_from_matched_to_plus1": -10.306559332,
+          "difference_from_matched_to_zero": -7.275309332,
+          "full_range": [
+            -11.730852474,
+            8.062961959
+          ],
+          "matched_mean_assumption": -2.400102048,
+          "negative_through_band": true,
+          "plus1_tip": -8.590396563,
+          "zero_tip": -5.559146562
+        },
+        "total": 188,
+        "unpaired": {
+          "losses": 18,
+          "mean": -1.214590312,
+          "n": 32,
+          "ties": 0,
+          "wins": 14
+        }
+      }
+    },
+    "missing_by_reason": {
+      "A-history": {
+        "losses": 8,
+        "mean": -2.385833846,
+        "n": 13,
+        "ties": 0,
+        "wins": 5
+      },
+      "A-rapid": {
+        "losses": 3,
+        "mean": 3.37148,
+        "n": 9,
+        "ties": 0,
+        "wins": 6
+      },
+      "B-history": {
+        "losses": 7,
+        "mean": -3.276446667,
+        "n": 12,
+        "ties": 0,
+        "wins": 5
+      },
+      "B-rapid": {
+        "losses": 11,
+        "mean": -4.761905,
+        "n": 14,
+        "ties": 0,
+        "wins": 3
+      },
+      "missing": {
+        "losses": 5,
+        "mean": 0.817726364,
+        "n": 11,
+        "ties": 0,
+        "wins": 6
+      }
+    },
+    "paired": {
+      "losses": 71,
+      "mean": -0.921712619,
+      "n": 126,
+      "ties": 0,
+      "wins": 55
+    },
+    "paired_contrast": -1.702874444,
+    "paired_earlier": 0.781161825,
+    "real_status": {
+      "A-history": 10,
+      "B-history": 134,
+      "B-rapid": 21,
+      "missing": 10,
+      "ok": 185,
+      "thin": 62
+    },
+    "selection_D": -0.733568059,
+    "sensitivity": {
+      "band": [
+        -2.255742096,
+        -1.617904258
+      ],
+      "difference_from_matched_to_plus1": -9.208682842,
+      "difference_from_matched_to_zero": -6.073089622,
+      "full_range": [
+        -11.255263459,
+        7.879871676
+      ],
+      "matched_mean_assumption": -1.936823177,
+      "negative_through_band": true,
+      "plus1_tip": -8.427521017,
+      "zero_tip": -5.291927797
+    },
+    "total": 422,
+    "unpaired": {
+      "losses": 34,
+      "mean": -1.655280678,
+      "n": 59,
+      "ties": 0,
+      "wins": 25
+    }
+  },
+  "sw19_241": {
+    "all": {
+      "losses": 113,
+      "mean": 0.741316652,
+      "n": 230,
+      "ties": 0,
+      "wins": 117
+    },
+    "directions": {
+      "ab:sw19_241a": {
+        "all": {
+          "losses": 84,
+          "mean": 1.026749655,
+          "n": 174,
+          "ties": 0,
+          "wins": 90
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 12,
+            "mean": 1.878112692,
+            "n": 26,
+            "ties": 0,
+            "wins": 14
+          },
+          "A-rapid": {
+            "losses": 6,
+            "mean": 1.206606154,
+            "n": 13,
+            "ties": 0,
+            "wins": 7
+          },
+          "B-history": {
+            "losses": 14,
+            "mean": 0.931272963,
+            "n": 27,
+            "ties": 0,
+            "wins": 13
+          },
+          "B-rapid": {
+            "losses": 8,
+            "mean": -3.400598333,
+            "n": 12,
+            "ties": 0,
+            "wins": 4
+          },
+          "missing": {
+            "losses": 5,
+            "mean": 4.567243846,
+            "n": 13,
+            "ties": 0,
+            "wins": 8
+          }
+        },
+        "paired": {
+          "losses": 39,
+          "mean": 0.848509277,
+          "n": 83,
+          "ties": 0,
+          "wins": 44
+        },
+        "paired_contrast": -1.428965301,
+        "paired_earlier": 2.277474578,
+        "real_status": {
+          "A-history": 34,
+          "B-history": 165,
+          "B-rapid": 10,
+          "missing": 13,
+          "ok": 174,
+          "thin": 233
+        },
+        "selection_D": 0.340811272,
+        "sensitivity": {
+          "band": [
+            -1.773713429,
+            -0.727736417
+          ],
+          "difference_from_matched_to_plus1": -4.303583919,
+          "difference_from_matched_to_zero": -2.391496007,
+          "full_range": [
+            -15.749287069,
+            15.630023276
+          ],
+          "matched_mean_assumption": -1.250724923,
+          "negative_through_band": true,
+          "plus1_tip": -2.026109341,
+          "zero_tip": -0.114021429
+        },
+        "total": 629,
+        "unpaired": {
+          "losses": 45,
+          "mean": 1.189320549,
+          "n": 91,
+          "ties": 0,
+          "wins": 46
+        }
+      },
+      "ab:sw19_241b": {
+        "all": {
+          "losses": 29,
+          "mean": -0.145564464,
+          "n": 56,
+          "ties": 0,
+          "wins": 27
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 5,
+            "mean": 2.020325455,
+            "n": 11,
+            "ties": 0,
+            "wins": 6
+          },
+          "A-rapid": {
+            "losses": 2,
+            "mean": -8.66196,
+            "n": 2,
+            "ties": 0,
+            "wins": 0
+          },
+          "B-history": {
+            "losses": 3,
+            "mean": 2.96824,
+            "n": 8,
+            "ties": 0,
+            "wins": 5
+          },
+          "B-rapid": {
+            "losses": 1,
+            "mean": 5.4415825,
+            "n": 4,
+            "ties": 0,
+            "wins": 3
+          },
+          "missing": {
+            "losses": 2,
+            "mean": -10.722335,
+            "n": 2,
+            "ties": 0,
+            "wins": 0
+          }
+        },
+        "paired": {
+          "losses": 16,
+          "mean": -1.279960345,
+          "n": 29,
+          "ties": 0,
+          "wins": 13
+        },
+        "paired_contrast": -2.520161034,
+        "paired_earlier": 1.24020069,
+        "real_status": {
+          "A-history": 29,
+          "B-history": 59,
+          "B-rapid": 8,
+          "missing": 7,
+          "ok": 56,
+          "thin": 123
+        },
+        "selection_D": 2.352821086,
+        "sensitivity": {
+          "band": [
+            -1.867908011,
+            -0.903622297
+          ],
+          "difference_from_matched_to_plus1": -4.948253653,
+          "difference_from_matched_to_zero": -2.874179579,
+          "full_range": [
+            -15.252096964,
+            13.676474464
+          ],
+          "matched_mean_assumption": -1.385765154,
+          "negative_through_band": true,
+          "plus1_tip": -3.708052963,
+          "zero_tip": -1.633978889
+        },
+        "total": 282,
+        "unpaired": {
+          "losses": 13,
+          "mean": 1.072860741,
+          "n": 27,
+          "ties": 0,
+          "wins": 14
+        }
+      }
+    },
+    "missing_by_reason": {
+      "A-history": {
+        "losses": 17,
+        "mean": 1.920392162,
+        "n": 37,
+        "ties": 0,
+        "wins": 20
+      },
+      "A-rapid": {
+        "losses": 8,
+        "mean": -0.109202667,
+        "n": 15,
+        "ties": 0,
+        "wins": 7
+      },
+      "B-history": {
+        "losses": 17,
+        "mean": 1.396865429,
+        "n": 35,
+        "ties": 0,
+        "wins": 18
+      },
+      "B-rapid": {
+        "losses": 9,
+        "mean": -1.190053125,
+        "n": 16,
+        "ties": 0,
+        "wins": 7
+      },
+      "missing": {
+        "losses": 7,
+        "mean": 2.528633333,
+        "n": 15,
+        "ties": 0,
+        "wins": 8
+      }
+    },
+    "paired": {
+      "losses": 55,
+      "mean": 0.297387679,
+      "n": 112,
+      "ties": 0,
+      "wins": 57
+    },
+    "paired_contrast": -1.711507054,
+    "paired_earlier": 2.008894732,
+    "real_status": {
+      "A-history": 63,
+      "B-history": 224,
+      "B-rapid": 18,
+      "missing": 20,
+      "ok": 230,
+      "thin": 356
+    },
+    "selection_D": 0.865285288,
+    "sensitivity": {
+      "band": [
+        -1.780621558,
+        -0.754534602
+      ],
+      "difference_from_matched_to_plus1": -4.41985558,
+      "difference_from_matched_to_zero": -2.470703037,
+      "full_range": [
+        -15.628232087,
+        15.154376609
+      ],
+      "matched_mean_assumption": -1.26757808,
+      "negative_through_band": true,
+      "plus1_tip": -2.410960847,
+      "zero_tip": -0.461808305
+    },
+    "total": 911,
+    "unpaired": {
+      "losses": 58,
+      "mean": 1.162672966,
+      "n": 118,
+      "ties": 0,
+      "wins": 60
+    }
+  },
+  "sw19_255": {
+    "all": {
+      "losses": 48,
+      "mean": 2.329000536,
+      "n": 112,
+      "ties": 0,
+      "wins": 64
+    },
+    "directions": {
+      "bc:sw19_255b": {
+        "all": {
+          "losses": 14,
+          "mean": 4.531057209,
+          "n": 43,
+          "ties": 0,
+          "wins": 29
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 6,
+            "mean": 1.063690769,
+            "n": 13,
+            "ties": 0,
+            "wins": 7
+          },
+          "A-rapid": {
+            "losses": 2,
+            "mean": 4.174986667,
+            "n": 6,
+            "ties": 0,
+            "wins": 4
+          },
+          "B-history": {
+            "losses": 2,
+            "mean": 7.6247575,
+            "n": 8,
+            "ties": 0,
+            "wins": 6
+          },
+          "B-rapid": {
+            "losses": 3,
+            "mean": 0.6184,
+            "n": 6,
+            "ties": 0,
+            "wins": 3
+          },
+          "missing": {
+            "losses": 1,
+            "mean": 4.45647,
+            "n": 3,
+            "ties": 0,
+            "wins": 2
+          }
+        },
+        "paired": {
+          "losses": 0,
+          "mean": 11.12567,
+          "n": 7,
+          "ties": 0,
+          "wins": 7
+        },
+        "paired_contrast": 8.26392,
+        "paired_earlier": 2.86175,
+        "real_status": {
+          "A-history": 26,
+          "B-history": 220,
+          "B-rapid": 5,
+          "missing": 10,
+          "ok": 43,
+          "thin": 89
+        },
+        "selection_D": -7.876898611,
+        "sensitivity": {
+          "band": [
+            0.832097907,
+            2.506516512
+          ],
+          "difference_from_matched_to_plus1": 0.799450278,
+          "difference_from_matched_to_zero": 1.993894722,
+          "full_range": [
+            -21.05108814,
+            29.18147
+          ],
+          "matched_mean_assumption": 1.669307209,
+          "negative_through_band": false,
+          "plus1_tip": 3.661200278,
+          "zero_tip": 4.855644722
+        },
+        "total": 393,
+        "unpaired": {
+          "losses": 14,
+          "mean": 3.248771389,
+          "n": 36,
+          "ties": 0,
+          "wins": 22
+        }
+      },
+      "bc:sw19_255c": {
+        "all": {
+          "losses": 34,
+          "mean": 0.956704348,
+          "n": 69,
+          "ties": 0,
+          "wins": 35
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 14,
+            "mean": 0.349543214,
+            "n": 28,
+            "ties": 0,
+            "wins": 14
+          },
+          "A-rapid": {
+            "losses": 3,
+            "mean": 2.142305,
+            "n": 8,
+            "ties": 0,
+            "wins": 5
+          },
+          "B-history": {
+            "losses": 10,
+            "mean": -3.179022667,
+            "n": 15,
+            "ties": 0,
+            "wins": 5
+          },
+          "B-rapid": {
+            "losses": 2,
+            "mean": 3.3812,
+            "n": 3,
+            "ties": 0,
+            "wins": 1
+          },
+          "missing": {
+            "losses": 0,
+            "mean": 11.794586667,
+            "n": 3,
+            "ties": 0,
+            "wins": 3
+          }
+        },
+        "paired": {
+          "losses": 5,
+          "mean": 3.4370775,
+          "n": 12,
+          "ties": 0,
+          "wins": 7
+        },
+        "paired_contrast": 3.102886667,
+        "paired_earlier": 0.334190833,
+        "real_status": {
+          "A-history": 48,
+          "B-history": 141,
+          "B-rapid": 3,
+          "missing": 9,
+          "ok": 69,
+          "thin": 120
+        },
+        "selection_D": -3.002556974,
+        "sensitivity": {
+          "band": [
+            -0.203573442,
+            1.448600471
+          ],
+          "difference_from_matched_to_plus1": -0.456957325,
+          "difference_from_matched_to_zero": 0.753568991,
+          "full_range": [
+            -23.884024493,
+            25.681192899
+          ],
+          "matched_mean_assumption": 0.622513514,
+          "negative_through_band": false,
+          "plus1_tip": -0.122766491,
+          "zero_tip": 1.087759825
+        },
+        "total": 390,
+        "unpaired": {
+          "losses": 29,
+          "mean": 0.434520526,
+          "n": 57,
+          "ties": 0,
+          "wins": 28
+        }
+      }
+    },
+    "missing_by_reason": {
+      "A-history": {
+        "losses": 20,
+        "mean": 0.575980244,
+        "n": 41,
+        "ties": 0,
+        "wins": 21
+      },
+      "A-rapid": {
+        "losses": 5,
+        "mean": 3.013454286,
+        "n": 14,
+        "ties": 0,
+        "wins": 9
+      },
+      "B-history": {
+        "losses": 12,
+        "mean": 0.578813913,
+        "n": 23,
+        "ties": 0,
+        "wins": 11
+      },
+      "B-rapid": {
+        "losses": 5,
+        "mean": 1.539333333,
+        "n": 9,
+        "ties": 0,
+        "wins": 4
+      },
+      "missing": {
+        "losses": 1,
+        "mean": 8.125528333,
+        "n": 6,
+        "ties": 0,
+        "wins": 5
+      }
+    },
+    "paired": {
+      "losses": 5,
+      "mean": 6.269716842,
+      "n": 19,
+      "ties": 0,
+      "wins": 14
+    },
+    "paired_contrast": 5.00432,
+    "paired_earlier": 1.265396842,
+    "real_status": {
+      "A-history": 74,
+      "B-history": 361,
+      "B-rapid": 8,
+      "missing": 19,
+      "ok": 112,
+      "thin": 209
+    },
+    "selection_D": -4.745808885,
+    "sensitivity": {
+      "band": [
+        0.233246551,
+        1.893960836
+      ],
+      "difference_from_matched_to_plus1": 0.076597997,
+      "difference_from_matched_to_zero": 1.280899072,
+      "full_range": [
+        -22.796379286,
+        27.025049286
+      ],
+      "matched_mean_assumption": 1.063603694,
+      "negative_through_band": false,
+      "plus1_tip": 1.341994839,
+      "zero_tip": 2.546295914
+    },
+    "total": 783,
+    "unpaired": {
+      "losses": 43,
+      "mean": 1.523907957,
+      "n": 93,
+      "ties": 0,
+      "wins": 50
+    }
+  },
+  "sw19_259": {
+    "all": {
+      "losses": 30,
+      "mean": 3.401909767,
+      "n": 86,
+      "ties": 0,
+      "wins": 56
+    },
+    "directions": {
+      "ab:sw19_259a": {
+        "all": {
+          "losses": 17,
+          "mean": 2.899143958,
+          "n": 48,
+          "ties": 0,
+          "wins": 31
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 3,
+            "mean": 3.0749275,
+            "n": 8,
+            "ties": 0,
+            "wins": 5
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": 7.9042075,
+            "n": 4,
+            "ties": 0,
+            "wins": 4
+          },
+          "B-history": {
+            "losses": 3,
+            "mean": 3.183197778,
+            "n": 9,
+            "ties": 0,
+            "wins": 6
+          },
+          "B-rapid": {
+            "losses": 0,
+            "mean": null,
+            "n": 0,
+            "ties": 0,
+            "wins": 0
+          },
+          "missing": {
+            "losses": 2,
+            "mean": 2.35047,
+            "n": 5,
+            "ties": 0,
+            "wins": 3
+          }
+        },
+        "paired": {
+          "losses": 9,
+          "mean": 1.933705909,
+          "n": 22,
+          "ties": 0,
+          "wins": 13
+        },
+        "paired_contrast": 1.116222273,
+        "paired_earlier": 0.817483636,
+        "real_status": {
+          "B-history": 81,
+          "B-rapid": 13,
+          "missing": 12,
+          "ok": 48,
+          "thin": 82
+        },
+        "selection_D": 1.782347168,
+        "sensitivity": {
+          "band": [
+            1.539993655,
+            2.623326989
+          ],
+          "difference_from_matched_to_plus1": 1.996911364,
+          "difference_from_matched_to_zero": 3.84306521,
+          "full_range": [
+            -13.725536042,
+            18.774463958
+          ],
+          "matched_mean_assumption": 2.081660322,
+          "negative_through_band": false,
+          "plus1_tip": 2.814395,
+          "zero_tip": 4.660548846
+        },
+        "total": 236,
+        "unpaired": {
+          "losses": 8,
+          "mean": 3.716053077,
+          "n": 26,
+          "ties": 0,
+          "wins": 18
+        }
+      },
+      "ab:sw19_259b": {
+        "all": {
+          "losses": 13,
+          "mean": 4.036982368,
+          "n": 38,
+          "ties": 0,
+          "wins": 25
+        },
+        "missing_by_reason": {
+          "A-history": {
+            "losses": 4,
+            "mean": 3.560477273,
+            "n": 11,
+            "ties": 0,
+            "wins": 7
+          },
+          "A-rapid": {
+            "losses": 0,
+            "mean": 11.93842,
+            "n": 2,
+            "ties": 0,
+            "wins": 2
+          },
+          "B-history": {
+            "losses": 3,
+            "mean": 2.648407143,
+            "n": 7,
+            "ties": 0,
+            "wins": 4
+          },
+          "B-rapid": {
+            "losses": 1,
+            "mean": 1.8455,
+            "n": 3,
+            "ties": 0,
+            "wins": 2
+          },
+          "missing": {
+            "losses": 0,
+            "mean": 10.27416,
+            "n": 2,
+            "ties": 0,
+            "wins": 2
+          }
+        },
+        "paired": {
+          "losses": 5,
+          "mean": 3.518428462,
+          "n": 13,
+          "ties": 0,
+          "wins": 8
+        },
+        "paired_contrast": 5.378122308,
+        "paired_earlier": -1.859693846,
+        "real_status": {
+          "A-history": 90,
+          "B-history": 179,
+          "B-rapid": 14,
+          "missing": 10,
+          "ok": 38,
+          "thin": 410
+        },
+        "selection_D": 0.788201938,
+        "sensitivity": {
+          "band": [
+            5.238781478,
+            6.554570951
+          ],
+          "difference_from_matched_to_plus1": 7.442947846,
+          "difference_from_matched_to_zero": 8.962947846,
+          "full_range": [
+            -15.063648684,
+            24.410035526
+          ],
+          "matched_mean_assumption": 5.896676215,
+          "negative_through_band": false,
+          "plus1_tip": 5.583254,
+          "zero_tip": 7.103254
+        },
+        "total": 741,
+        "unpaired": {
+          "losses": 8,
+          "mean": 4.3066304,
+          "n": 25,
+          "ties": 0,
+          "wins": 17
+        }
+      }
+    },
+    "missing_by_reason": {
+      "A-history": {
+        "losses": 7,
+        "mean": 3.356035263,
+        "n": 19,
+        "ties": 0,
+        "wins": 12
+      },
+      "A-rapid": {
+        "losses": 0,
+        "mean": 9.248945,
+        "n": 6,
+        "ties": 0,
+        "wins": 6
+      },
+      "B-history": {
+        "losses": 6,
+        "mean": 2.949226875,
+        "n": 16,
+        "ties": 0,
+        "wins": 10
+      },
+      "B-rapid": {
+        "losses": 1,
+        "mean": 1.8455,
+        "n": 3,
+        "ties": 0,
+        "wins": 2
+      },
+      "missing": {
+        "losses": 2,
+        "mean": 4.614381429,
+        "n": 7,
+        "ties": 0,
+        "wins": 5
+      }
+    },
+    "paired": {
+      "losses": 14,
+      "mean": 2.522317143,
+      "n": 35,
+      "ties": 0,
+      "wins": 21
+    },
+    "paired_contrast": 2.699213714,
+    "paired_earlier": -0.176896571,
+    "real_status": {
+      "A-history": 90,
+      "B-history": 260,
+      "B-rapid": 27,
+      "missing": 22,
+      "ok": 86,
+      "thin": 492
+    },
+    "selection_D": 1.483234622,
+    "sensitivity": {
+      "band": [
+        2.985783083,
+        4.171829595
+      ],
+      "difference_from_matched_to_plus1": 4.348575395,
+      "difference_from_matched_to_zero": 6.034849905,
+      "full_range": [
+        -14.316795116,
+        21.264600233
+      ],
+      "matched_mean_assumption": 3.578806339,
+      "negative_through_band": false,
+      "plus1_tip": 4.171678824,
+      "zero_tip": 5.857953333
+    },
+    "total": 977,
+    "unpaired": {
+      "losses": 16,
+      "mean": 4.005551765,
+      "n": 51,
+      "ties": 0,
+      "wins": 35
+    }
+  }
+}

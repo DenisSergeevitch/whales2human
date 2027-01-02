@@ -1,0 +1,4 @@
+S01=3840 valid=3826 retained=3472 S19A=3933 Bout-span fallback before filtering=41 matched after filtering=3383
+all free=146 unique switch pattern at observed cut=88 full mass reachable with nonzero shifts only: phase=2.3431083e-09 switches=6.5154571e-05
+paired free=141 unique switch pattern at observed cut=85 full mass reachable with nonzero shifts only: phase=7.4384389e-09 switches=0.00013573869
+all first=free mean=+0.0019193 exceed=831/19999 p=0.041600 CP95=[0.038828,0.044410]

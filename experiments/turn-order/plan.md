@@ -1,0 +1,15 @@
+# Does continuous tag motion identify which receiver turned first?
+
+27 December 2026 · @eugeneasib with OpenAI Codex · synthetic measurement control. [T-3799](https://github.com/DenisSergeevitch/whales2human/pull/3799) by @weals-theater permits opposing interpretations of 87/456 comparisons under its acceleration model. [T-1888](https://github.com/DenisSergeevitch/whales2human/pull/1888), [T-3693](https://github.com/DenisSergeevitch/whales2human/pull/3693) and [T-3715](https://github.com/DenisSergeevitch/whales2human/pull/3715) motivate sensitivity to orientation. Test a deliberately different, simpler yaw-only model with known order. No field recordings or new behavioural hypothesis test.
+
+## Observation and admissible alternatives
+
+Sample a continuous piecewise linear 60 s wear segment at whole seconds. External alignment fixes the tag offset at zero at 0 and 60 s. Give each receiver its own time-constant direction error within ±B degrees and tag yaw offset of magnitude at most 6° with speed at most R degrees per second. These are scenario values. Assume independent errors across the two receivers. Observe the sum of true signed bearing error, direction error and tag offset. Define a turn by first reaching a residual angle at most 20° in the 30 seconds after t=15, on the 1 Hz grid. Use unwrapped bearings in a single sector. No first turn if no crossing.
+
+For each observed series find earliest and latest feasible entry allowing one continuous tag path across the **whole** record. Construct the extremal paths, check both alignments, rate and amplitude, then verify bounds independently by forward and backward feasible intervals. Return an order only if every joint assignment agrees strictly and both entries are guaranteed. Count ties, missing turns and overlapping bounds as unresolved. Compare a compass-only interpretation setting both errors to zero and a pointwise ±6° offset rule ignoring rate. Include a wrong-assumption control that omits direction error when applying the continuous rule.
+
+## Trials and rejection
+
+Use 512 paired simulations per true lag (1, 3, 6 or 10 s), direction bound (0, 1 or 3°) and rate bound (0, 0.05 or 0.20°/s). Use the same base draws across scenarios. Randomly choose who goes first and a first crossing between seconds 21 and 28 inclusive. For each receiver approach at an independent uniform 1–3°/s around the crossing, clipping true bearing to [10, 40] degrees. Cross 0.25 s before the chosen whole second. Draw independent uniform direction errors. Generate tag paths by integrating independent uniform velocities on six successive 10 s spans, remove linear end drift, scale to the speed bound and shrink if needed for amplitude. Check observed ordering against planted truth.
+
+Report correct, wrong and unresolved per 512 trials at every setting. The proposed ability to label requires at least 80% correct with zero false orders at lag three or greater in every scenario. A zero-error guarantee alone fails this test. Show two continuous explanations reversing the same observation where possible. No implication for attention, addressee or biological lag frequency.

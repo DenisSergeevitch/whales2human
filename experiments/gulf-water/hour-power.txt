@@ -1,0 +1,13 @@
+whales carried by 0 of the tide: share found 0.01, eight in ten -0.18 to 0.18, middle interval -0.36 to 0.34 | holds the truth 96%, above 0 1%, below 1 100%
+whales carried by 0.5 of the tide: share found 0.50, eight in ten 0.31 to 0.67, middle interval 0.12 to 0.82 | holds the truth 97%, above 0 82%, below 1 89%
+whales carried by 1 of the tide: share found 0.98, eight in ten 0.79 to 1.15, middle interval 0.60 to 1.31 | holds the truth 96%, above 0 100%, below 1 3%
+own common way of 0 m/s for each run of dates: common speed found 0.22, eight in ten -0.12 to 0.35 | water alone falls short in 0%, with water 1.5 times as strong 0% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.3 m/s for each run of dates: common speed found 0.38, eight in ten 0.20 to 0.49 | water alone falls short in 0%, with water 1.5 times as strong 0% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.45 m/s for each run of dates: common speed found 0.50, eight in ten 0.33 to 0.60 | water alone falls short in 3%, with water 1.5 times as strong 0% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.6 m/s for each run of dates: common speed found 0.62, eight in ten 0.45 to 0.73 | water alone falls short in 35%, with water 1.5 times as strong 5% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.8 m/s for each run of dates: common speed found 0.79, eight in ten 0.65 to 0.91 | water alone falls short in 79%, with water 1.5 times as strong 50% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0 m/s for each recording: common speed found 0.22, eight in ten -0.12 to 0.35 | water alone falls short in 0%, with water 1.5 times as strong 0% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.3 m/s for each recording: common speed found 0.38, eight in ten 0.23 to 0.46 | water alone falls short in 0%, with water 1.5 times as strong 0% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.45 m/s for each recording: common speed found 0.49, eight in ten 0.38 to 0.57 | water alone falls short in 8%, with water 1.5 times as strong 0% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.6 m/s for each recording: common speed found 0.62, eight in ten 0.52 to 0.69 | water alone falls short in 56%, with water 1.5 times as strong 9% | common speed that water gives, by case [0.22 0.3  0.33 0.46]
+own common way of 0.8 m/s for each recording: common speed found 0.79, eight in ten 0.70 to 0.86 | water alone falls short in 95%, with water 1.5 times as strong 77% | common speed that water gives, by case [0.22 0.3  0.33 0.46]

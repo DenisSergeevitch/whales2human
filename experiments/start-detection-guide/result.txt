@@ -1,0 +1,24 @@
+296 verified lines 29 34 68 73
+1647 verified lines 9 11
+2640 verified lines 6 7 43 44 73 74 75
+1564 verified lines 71 74
+1602 verified lines 3 5
+2698 verified lines 5 8 10
+2584 verified lines 33 35
+2586 verified lines 5 26
+2587 verified lines 5
+2589 verified lines 5
+2762 verified lines 3
+2823 verified lines 5 19 23 27 29
+2846 verified lines 18
+2879 verified lines 11 19
+2880 verified lines 20 22
+2881 verified lines 21
+reports 16
+v3 seed 137 recall %, distinct and occurrences 83.93 74.89
+paired start gains pp May and Remote 4.04 8.06
+failed pairs 81 missing, recovered with key, swapped 44 35 2
+83031 kept / placed and kept / marked % 82.35 38.89
+84015 rule and stricter rule, % of placed 46.67 20.0
+81019 misses, including inside [330,510) 50 6
+84015 cross-pair support minus 3-4 pp 0.0

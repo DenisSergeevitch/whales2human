@@ -1,0 +1,9 @@
+third raw difference 9/32768 conditional bound 9/16777216 loss bound 177957/18014398509481984
+necessary under any design 84057030004
+chosen gaps loss 7.81358484389e-13
+necessary for chosen gaps 1062720402992
+sufficient for this pair 3834004920156
+ratio to universal lower 45.61195
+probability comparisons 5120 max conditional difference 6561/19591036928
+conditional nonadjacency range 0.226861614 0.279346711
+above ten billion True within factor 1000 True

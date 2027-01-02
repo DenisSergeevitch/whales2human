@@ -1,0 +1,30 @@
+direct
+echo False step 250 displacement_m 5.0
+spacing_m 8.28399 18.660612 pressure_error_m 0.561499
+speed_m_s 1.408633 accel_m_s2 1.026052
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.068166
+min_endpoint_margin_mm 7.710619 min_triangle_slack_mm 2.000625
+echo
+echo True step 250 displacement_m 3.0
+spacing_m 4.28399 18.741499 pressure_error_m 0.602370
+speed_m_s 0.384021 accel_m_s2 0.096789
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.068509
+min_endpoint_margin_mm 10.000312 min_triangle_slack_mm 49.611943
+inverse
+echo False step 250 displacement_m 3.446071
+spacing_m 4.00001 18.706206 pressure_error_m 0.224500
+speed_m_s 3.113116 accel_m_s2 1.995026
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.066594
+min_endpoint_margin_mm 6.896191 min_triangle_slack_mm 2.193375
+turn
+echo False step 250 displacement_m 3.327516
+spacing_m 4.0 19.990001 pressure_error_m 0.602370
+speed_m_s 3.860382 accel_m_s2 1.996033
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.068596
+min_endpoint_margin_mm 3.597594 min_triangle_slack_mm 7.095080
+attached
+echo False step 100 displacement_m 3.231044
+spacing_m 4.0 18.830596 pressure_error_m 0.602530
+speed_m_s 3.788070 accel_m_s2 1.996183
+max_error_ms 0.499 count 226 focal 70 min_gap_ms 11.068173
+min_endpoint_margin_mm 0.609847 min_triangle_slack_mm 2.135606

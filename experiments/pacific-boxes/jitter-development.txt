@@ -1,0 +1,8 @@
+all pairs                          correlation +0.001 (-0.052 to +0.030), 195 pairs on 22 dates, trembling of one whale 0.192 degrees, shared +0.006
+less than 60 degrees apart         correlation +0.003 (-0.055 to +0.036), 160 pairs on 21 dates, trembling of one whale 0.202 degrees, shared +0.011
+60 to 120                          correlation +0.015 (-0.080 to +0.150), 30 pairs on 7 dates, trembling of one whale 0.146 degrees, shared +0.019
+more than 120                      correlation -0.312 (-0.892 to -0.076), 5 pairs on 3 dates, trembling of one whale 0.113 degrees, shared -0.065
+second whale moved by 2 to 5 windows correlation +0.016 (-0.033 to +0.043), 733 pairs on 22 dates, trembling of one whale 0.194 degrees, shared +0.024
+planted trembling of 0.05 degrees  correlation +0.056 (+0.017 to +0.094), 195 pairs on 22 dates, trembling of one whale 0.197 degrees, shared +0.046
+planted trembling of 0.1 degrees   correlation +0.177 (+0.133 to +0.250), 195 pairs on 22 dates, trembling of one whale 0.210 degrees, shared +0.088
+planted trembling of 0.2 degrees   correlation +0.450 (+0.384 to +0.553), 195 pairs on 22 dates, trembling of one whale 0.255 degrees, shared +0.171

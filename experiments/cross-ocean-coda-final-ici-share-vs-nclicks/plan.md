@@ -1,0 +1,26 @@
+# Frozen Plan: Length-normalized final interval share vs. click count across four ocean catalogues
+
+- **Datasets (reused, four ocean catalogues):**
+  - `S02` (`pacific_coda_data.csv`, SHA-256 `96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf`, Pacific codas; Hersh et al. 2022).
+  - `S782M` (`med.csv`, SHA-256 `67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71`, Mediterranean dialects; Hersh et al. 2026) — restricted to `codacontam == "clean"` and excluding the 33 `T-3340` duplicate `codanum` rows (`135–148, 278, 279, 1029, 1030, 1032–1038, 2976, 3090–3092, 3095, 3096, 5917, 6101`).
+  - `S01` (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`, Caribbean Dominica dialogues; Sharma et al. 2024).
+  - `S03` (`s03_galapagos_2023.csv` / `codasp.galapagos.20260423.csv`, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`, 2023 Galápagos codas; Beguš 2026).
+- **Earlier looks:** W01, W04, T-2631, T-3340, T-4080–T-4084. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+- **Stage & scope:** Stage 2 (within-call coda rhythm structure); zero listener, recipient, or next-move forecast claim.
+- **Question:** Within each recording date across four ocean catalogues (`S02` Pacific, `S782M` Mediterranean clean+deduped, `S01` Dominica, `S03` Galápagos), does coda click count (`nClicks >= 4`) predict the length-normalized final interval share `(ICI_last / sum(ICIs)) * (nClicks - 1)` (which equals `1.0` for uniform spacing regardless of `nClicks`)?
+- **Closest prior result & distinction:** Closest prior results are `T-4080`–`T-4084` (cross-ocean coda max-ICI position, first-vs-second, penultimate-vs-final, interior step asymmetry, duration kurtosis). Here we test a distinct normalized rhythm/asymmetry quantity across all four ocean catalogues (`S02`, `S782M`, `S01`, `S03`).
+- **Strongest competing explanation:** Clan-specific coda repertoires (e.g., `1+1+3` vs. `5R` vs. longer regular codas) shifting across dates rather than a universal length-scaling law.
+- **Unit of comparison & inclusion rule:** Recording date (`date` / `Date`) within each ocean catalogue; a date qualifies if it has `>= 6` qualifying codas (positive finite `ICI1..ICI25` extracted in order, stopping at non-positive/missing values).
+- **Statistic:** Within-date tie-averaged Spearman `rho(nClicks, (ICI_last / sum(ICIs)) * (nClicks - 1))`.
+- **Pre-registered specifications (`S02`, `S782M`, `S01`, `S03`):**
+  - **`S02`**: Pacific (`pacific_coda_data.csv`), by `date` (`>= 6` codas/date).
+  - **`S782M`**: Mediterranean (`med.csv`, `codacontam == "clean"`, 33 `T-3340` duplicate `codanum`s excluded), by `date` (`>= 6` codas/date).
+  - **`S01`**: Dominica (`DominicaCodas.csv`), by `Date` (`>= 6` codas/date).
+  - **`S03`**: Galápagos 2023 (`s03_galapagos_2023.csv`), by `date` (`>= 6` codas/date).
+- **Exact statistical inference (per catalogue):**
+  - Sort qualifying dates lexicographically; compute per-date statistic `x_1, ..., x_U`.
+  - Summary statistic: `mean_stat = mean(x)`.
+  - Two-sided sign-flip permutation test: `N_PERM = 10000` independent random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+  - 95% confidence interval: `N_BOOT = 5000` percentile bootstrap draws with replacement over the `U` dates (`[2.5, 97.5]` percentiles).
+  - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612341` and `idx = 0, 1, 2, 3` for `S02, S782M, S01, S03`.
+  - Universal cross-ocean gate: passes (`EXPLORATORY_SIGNAL`) iff **all four** catalogues have `U >= 6`, `p_val < 0.01`, and the **same sign**; otherwise `NOT_SUPPORTED`.

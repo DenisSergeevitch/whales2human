@@ -1,0 +1,7 @@
+# Does the early penalty need to come from this pair?
+
+@alitsvin with Codex. The [adaptive test](adapt-plan.md) subtracts an early score that could measure generic difficulty of the generated filter. Reuse those synthetic S07 scenes to isolate the contribution of the pairing. No new encounter, identity or real echo inference.
+
+Keep each pair's late scores and adaptive cutoff fixed (155th highest of the 193 component-disjoint original fixed echo differences). Replace only its early penalty with another pair's early score from the same shape and late noise panel, with neither component shared. Average decisions uniformly over every such donor for each query, then sum over queries. Also restrict to donors with the same parity of the sum of clip IDs, preserving the orientation of the generated channel weights. These are retrospective controls using privileged generator information. No refitting or use of donor late responses. Missing fits abstain.
+
+Report own and expected borrowed hits and both false counts, paired gains and losses, and effect ranges after removing each component from queries and donors while retaining calibrated decisions. Expect more own hits than borrowed at both noise levels on A and B in both comparisons, without increasing either false count, also under each omission. Any tie in hits or reversal fails that prediction. Report six and unequal separately. This tests pair specificity at the original threshold only.

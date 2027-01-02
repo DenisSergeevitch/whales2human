@@ -1,0 +1,27 @@
+a rows 334 flagged rows 8 exclusions {'spacing': 74, 'duplicate': 7} kept 111 threshold 0.429008
+b rows 297 flagged rows 8 exclusions {'spacing': 126, 'duplicate': 7} kept 123 threshold 0.40985
+parent 234
+PRE any / new / continuing 105 104 7
+POST any / new / continuing 95 92 18
+anchors 181 targets 43 losses {'alignment': 75, 'not retained': 37, 'credit': 100, 'competition': 1}
+targets by B {'b': 33, 'a': 10}
+max fixed residual in ms 91.6135
+PRE any / new / continuing 19 19 0
+POST any / new / continuing 20 20 4
+switch A/B lines 2229 2517 receiver b index 277081 ms past local/projected -40.0822 5.1479
+motion shift 0 samples. Projected first / local first / whole interval 1 0 0
+POST label changes 0
+20 ms: min, max, possible B lines (0, 1, [2108])
+200 ms: min, max, possible B lines (0, 7, [2108, 2187, 2399, 2400, 2401, 2517, 2523, 2558, 2601, 2609])
+motion shift -100 samples. Projected first / local first / whole interval 1 0 0
+20 ms: min, max, possible B lines (0, 1, [2577])
+200 ms: min, max, possible B lines (0, 6, [2189, 2192, 2523, 2558, 2577, 2601, 2609])
+motion shift 100 samples. Projected first / local first / whole interval 1 2 0
+20 ms: min, max, possible B lines (0, 1, [2397])
+200 ms: min, max, possible B lines (0, 6, [2187, 2397, 2401, 2437, 2449, 2458, 2517, 2601])
+motion shift -1 samples. Projected first / local first / whole interval 1 0 0
+20 ms: min, max, possible B lines (0, 0, [])
+200 ms: min, max, possible B lines (0, 7, [2108, 2189, 2397, 2399, 2400, 2499, 2517, 2557, 2558, 2601, 2609])
+motion shift 1 samples. Projected first / local first / whole interval 1 1 0
+20 ms: min, max, possible B lines (0, 1, [2187])
+200 ms: min, max, possible B lines (0, 9, [2108, 2187, 2386, 2401, 2402, 2517, 2523, 2543, 2557, 2558, 2601])

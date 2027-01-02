@@ -1,0 +1,8 @@
+  IN COMPANY LESS ALONE                          pace  -0.030 (-0.084 to +0.050) log interval, 196 pairs, 125 whales in company, 24 weeks
+  -> pace open
+  IN COMPANY LESS ALONE                          level +0.610 (-0.317 to +1.731) dB, 196 pairs, 125 whales in company, 24 weeks
+  -> level NO CHANGE beyond the limit
+  company in the later recording                 pace  -0.053 (-0.123 to +0.020) log interval, 90 pairs, 63 whales in company, 21 weeks
+  company in the earlier recording               pace  -0.011 (-0.082 to +0.100) log interval, 106 pairs, 80 whales in company, 20 weeks
+  company in the later recording                 level +0.172 (-0.916 to +1.625) dB, 90 pairs, 63 whales in company, 21 weeks
+  company in the earlier recording               level +0.943 (-0.330 to +2.414) dB, 106 pairs, 80 whales in company, 20 weeks

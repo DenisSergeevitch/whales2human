@@ -1,0 +1,12 @@
+Input, incomplete, missing geometry, candidates 15301 1786 13 336
+Navigation files and matched snapshots 7 273
+Missing navigation 0
+all, direct examples, strict common examples, bearing exclusions 336 267 158 47
+caps in metres 1000 5000. For each, yes no unknown.
+delay free finite 47 caps 33 14 0 47 0 0 widest_interval_ticks 1/2
+delay 0 finite 47 caps 33 14 0 47 0 0 widest_interval_ticks 1
+delay 1 finite 47 caps 33 14 0 47 0 0 widest_interval_ticks 1
+delay 5 finite 47 caps 33 14 0 47 0 0 widest_interval_ticks 1
+delay 10 finite 47 caps 33 14 0 47 0 0 widest_interval_ticks 1
+delay 20 finite 45 caps 31 16 0 45 2 0 widest_interval_ticks 1
+delay 40 finite 5 caps 5 42 0 5 42 0 widest_interval_ticks 1

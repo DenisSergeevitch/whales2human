@@ -1,0 +1,26 @@
+turns sharply 30 s anchor, lead in s, guard
+onset 10 next onset  3.99 (1.80 to 8.87), 29 seen, 10.9 expected, 13 dates
+onset 10 next end  4.20 (1.86 to 9.47), 31 seen, 11.2 expected, 13 dates
+onset 10 any onset  4.76 (2.28 to 9.93), 49 seen, 17.0 expected, 13 dates
+onset 11 next onset  3.94 (1.62 to 9.60), 27 seen, 10.2 expected, 13 dates
+onset 11 next end  3.91 (1.70 to 8.97), 28 seen, 10.6 expected, 13 dates
+onset 11 any onset  4.82 (2.31 to 10.08), 49 seen, 16.9 expected, 13 dates
+end 10 next onset  4.19 (1.86 to 9.43), 29 seen, 10.6 expected, 13 dates
+end 10 next end  4.41 (1.93 to 10.10), 31 seen, 10.9 expected, 13 dates
+end 10 any onset  4.93 (2.34 to 10.36), 49 seen, 16.7 expected, 13 dates
+end 11 next onset  4.14 (1.68 to 10.23), 27 seen, 9.9 expected, 13 dates
+end 11 next end  4.11 (1.76 to 9.59), 28 seen, 10.3 expected, 13 dates
+end 11 any onset  5.00 (2.38 to 10.52), 49 seen, 16.6 expected, 13 dates
+swims harder 30 s anchor, lead in s, guard
+onset 10 next onset  3.74 (1.52 to 9.21), 16 seen, 5.2 expected, 11 dates
+onset 10 next end  4.10 (1.95 to 8.64), 18 seen, 5.4 expected, 11 dates
+onset 10 any onset  4.02 (2.04 to 7.92), 26 seen, 8.0 expected, 12 dates
+onset 15 next onset  3.01 (1.19 to 7.64), 11 seen, 4.3 expected, 9 dates
+onset 15 next end  3.22 (1.22 to 8.49), 12 seen, 4.4 expected, 9 dates
+onset 15 any onset  4.19 (2.13 to 8.23), 26 seen, 7.7 expected, 11 dates
+end 10 next onset  3.00 (1.22 to 7.40), 13 seen, 5.0 expected, 11 dates
+end 10 next end  3.39 (1.64 to 6.97), 15 seen, 5.3 expected, 11 dates
+end 10 any onset  3.54 (1.81 to 6.93), 23 seen, 7.8 expected, 12 dates
+end 15 next onset  2.13 (0.86 to 4.58), 8 seen, 4.2 expected, 9 dates
+end 15 next end  2.36 (1.01 to 4.88), 9 seen, 4.3 expected, 9 dates
+end 15 any onset  3.68 (1.88 to 7.20), 23 seen, 7.6 expected, 11 dates

@@ -1,0 +1,29 @@
+all: 49 of 895 silences last an hour or more, on 41 of 118 tags. They hold 47% of the time at the surface. Longest 5.5 h
+Azores: 28 of 347 silences last an hour or more, on 22 of 30 tags. They hold 53% of the time at the surface. Longest 5.3 h
+Delaware: 0 of 15 silences last an hour or more, on 0 of 7 tags. They hold 0% of the time at the surface. Longest 0.3 h
+Dominica: 12 of 196 silences last an hour or more, on 11 of 32 tags. They hold 41% of the time at the surface. Longest 3.3 h
+GoM: 6 of 116 silences last an hour or more, on 6 of 26 tags. They hold 53% of the time at the surface. Longest 5.5 h
+Kaikoura: 0 of 19 silences last an hour or more, on 0 of 6 tags. They hold 0% of the time at the surface. Longest 0.7 h
+Mediterranean: 0 of 45 silences last an hour or more, on 0 of 8 tags. They hold 0% of the time at the surface. Longest 0.4 h
+Norway: 3 of 157 silences last an hour or more, on 2 of 9 tags. They hold 47% of the time at the surface. Longest 3.9 h
+
+places with groups of females: with 2 of 11 long silences outside Dominica left out by lot 30 min cover 60% (58% to 63%), 60 min 74%
+grown males: with 2 of 11 long silences outside Dominica left out by lot 30 min cover 74% (70% to 90%), 60 min 86%
+
+  sw14_119a: 1.3 h above 15 m, 30 min cover 100% by its own clicks, 100% with those of the other
+  sw14_119b: 1.2 h above 15 m, 30 min cover 97% by its own clicks, 100% with those of the other
+  sw15_061b: 1.4 h above 15 m, 30 min cover 62% by its own clicks, 98% with those of the other
+  sw15_061c: 1.4 h above 15 m, 30 min cover 99% by its own clicks, 100% with those of the other
+  sw15_078a: 1.1 h above 15 m, 30 min cover 100% by its own clicks, 100% with those of the other two
+  sw15_078b: 0.3 h above 15 m, 30 min cover 100% by its own clicks, 100% with those of the other two
+  sw15_078c: 1.2 h above 15 m, 30 min cover 100% by its own clicks, 100% with those of the other two
+  sw15_090a: 2.5 h above 15 m, 30 min cover 55% by its own clicks, 55% with those of the other
+  sw15_090b: 3.0 h above 15 m, 30 min cover 52% by its own clicks, 52% with those of the other
+  sw15_091a: 1.4 h above 15 m, 30 min cover 100% by its own clicks, 100% with those of the other
+  sw15_091b: 1.1 h above 15 m, 30 min cover 100% by its own clicks, 100% with those of the other
+hold, min           10    15    20    30    45    60    90   120   180
+its own clicks     26%   59%   73%   80%   83%   86%   91%   95%  100%
+with companions    56%   71%   78%   84%   86%   88%   91%   95%  100%
+
+hold, min    10    15    20    30    45    60    90   120   180 
+covered     22%   48%   59%   67%   74%   80%   89%   95%  100%

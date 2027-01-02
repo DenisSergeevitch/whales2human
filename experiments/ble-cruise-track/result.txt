@@ -1,0 +1,50 @@
+nav read 1342114 excluded 0 retained 1342114
+bath read 239677 excluded 0 retained 239677
+Drop control nearest_m 33.37
+before24h 5000 m occupied minutes 1242 2019-10-27T14:58:00 2019-10-28T14:57:59
+before24h 1000 m occupied minutes 904 2019-10-27T14:58:00 2019-10-28T14:57:59
+before24h within 500 m, soundings 721 min median max m 850.25 870.08 871.77
+after24h 5000 m occupied minutes 59 2019-10-28T14:58:00 2019-10-28T15:56:49
+after24h 1000 m occupied minutes 48 2019-10-28T14:58:00 2019-10-28T15:45:30
+after24h within 500 m, soundings 27 min median max m 870.20 870.68 871.19
+later 5000 m occupied minutes 0 - -
+later 1000 m occupied minutes 0 - -
+later within 500 m, soundings 0 min median max m -
+UTC_day total covered missing other eligible groups span_deg pass
+2019-10-28 30 30 0 27 3 1 0.00 False
+2019-10-29 63 0 63 0 0 0 0.00 False
+2019-10-30 57 57 0 57 0 0 0.00 False
+2019-10-31 54 0 54 0 0 0 0.00 False
+2019-11-01 42 42 0 42 0 0 0.00 False
+2019-11-02 114 114 0 114 0 0 0.00 False
+2019-11-03 9 9 0 9 0 0 0.00 False
+2019-11-04 57 57 0 57 0 0 0.00 False
+2019-11-05 57 57 0 57 0 0 0.00 False
+2019-11-06 39 39 0 39 0 0 0.00 False
+2019-11-08 3 0 3 0 0 0 0.00 False
+2019-11-09 3 0 3 0 0 0 0.00 False
+2019-11-10 18 0 18 0 0 0 0.00 False
+2019-11-11 15 0 15 0 0 0 0.00 False
+2019-11-12 9 0 9 0 0 0 0.00 False
+paired windows 570 covered 405 eligible 3 nearest_m 1127.6 pass False
+eligible UTC starts 2019-10-28T15:45:27 2019-10-28T15:46:27 2019-10-28T15:47:27
+2019-10-28 6 6 0 6 0 0 0.00 False
+2019-10-30 22 22 0 22 0 0 0.00 False
+2019-10-31 14 0 14 0 0 0 0.00 False
+2019-11-01 10 10 0 10 0 0 0.00 False
+2019-11-02 45 45 0 45 0 0 0.00 False
+2019-11-04 2 2 0 2 0 0 0.00 False
+2019-11-05 24 24 0 24 0 0 0.00 False
+2019-11-06 13 13 0 13 0 0 0.00 False
+2019-11-11 5 0 5 0 0 0 0.00 False
+contrasts windows 141 covered 122 eligible 0 nearest_m 30368.4 pass False
+2019-10-28 542 542 0 513 29 5 169.56 True
+2019-10-29 898 60 838 60 0 0 0.00 False
+ship only windows 1440 covered 602 eligible 29 nearest_m 16.3 pass True
+eligible UTC starts, first and last 2019-10-28T15:17:00 2019-10-28T15:19:00
+eligible UTC starts, first and last 2019-10-28T15:25:00 2019-10-28T15:29:00
+eligible UTC starts, first and last 2019-10-28T15:36:00 2019-10-28T15:56:00
+release centre windows 570 covered 405 eligible 3 nearest_m 1145.8 pass False
+10km windows 570 covered 405 eligible 6 nearest_m 1127.6 pass False
+shift -60 windows 570 covered 405 eligible 3 nearest_m 862.5 pass False
+shift 60 windows 570 covered 405 eligible 3 nearest_m 1448.4 pass False

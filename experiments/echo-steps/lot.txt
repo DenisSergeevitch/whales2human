@@ -1,0 +1,12 @@
+Recordings drawn by lot: lines, lines with time turned round, clean recordings
+   Kauai          5 recordings:     1     0   clean  0   1/0 0/0 0/0 0/0 0/0
+   PHR A          5 recordings:    64    34   clean  0   0/0 0/0 0/0 64/34 0/0
+   PHR B north    5 recordings:     0     0   clean  0   0/0 0/0 0/0 0/0 0/0
+   PHR B south    5 recordings:     0     0   clean  0   0/0 0/0 0/0 0/0 0/0
+   Kona           5 recordings:     0     0   clean  0   0/0 0/0 0/0 0/0 0/0
+   Saipan         5 recordings:     0     0   clean  0   0/0 0/0 0/0 0/0 0/0
+   Wake east      5 recordings:    22     0   clean  1   0/0 22/0 0/0 0/0 0/0
+   Wake west      5 recordings:     0     0   clean  0   0/0 0/0 0/0 0/0 0/0
+   Howland        5 recordings:    27    27   clean  0   0/0 0/0 0/0 0/0 27/27
+   Ladd           5 recordings:     0     0   clean  0   0/0 0/0 0/0 0/0 0/0
+   all           50 recordings:   114    61   clean  1   

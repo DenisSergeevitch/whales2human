@@ -1,0 +1,11 @@
+numpy==2.2.6
+packaging==26.4
+pandas==2.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+rdata==1.1.0
+scipy==1.16.3
+typing-extensions==4.16.0
+tzdata==2026.6
+xarray==2025.6.1
+z3-solver==4.16.0.0

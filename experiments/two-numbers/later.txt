@@ -1,0 +1,160 @@
+1. THE WHALE'S OWN SECOND PULSE stands 3.0 to 5.2 ms after the click in 80 of 100 whales, 4.0 ms in the middle. In 54 of 249 whales it is in the window in a third of the minutes or more
+chance that the places differ, 20,000 lots, so .00005 is none of them
+   all 249 whales, 97 recordings: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.05010
+   without those 54: 195 whales, 83 recordings: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.00345
+   first return at 5.5 ms or later: 168 whales, 72 recordings: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.32538
+   first return at 6.0 ms or later: 151 whales, 66 recordings: what comes back 0.00005, the stretch 0.00010, late energy 0.00005, first return alone 0.13614
+   first return at 6.5 ms or later: 140 whales, 61 recordings: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.22294
+   first return at 7.0 ms or later: 119 whales, 55 recordings: what comes back 0.00020, the stretch 0.00010, late energy 0.00005, first return alone 0.15089
+   first return at 7.5 ms or later: 106 whales, 51 recordings: what comes back 0.00160, the stretch 0.00005, late energy 0.00005, first return alone 0.46923
+
+2. THE PLACES with a first return at 6.5 ms or later, whales heard at 29 degrees or steeper, 39 in the middle. Angle taken out, in brackets the range of the middle if the recordings are drawn again
+   S1          5 recordings   8 whales    -25.6 dB (-36.6 to -23.1)   0.50 (0.15 to 0.78)
+   S1 moved   11 recordings  19 whales    -24.5 dB (-27.1 to -23.2)   0.49 (0.41 to 0.70)
+   S3 moved   13 recordings  23 whales    -19.6 dB (-21.4 to -18.6)   0.84 (0.81 to 0.85)
+   S6          1 recordings   1 whales    -24.0 dB (-24.0 to -24.0)   0.37 (0.37 to 0.37)
+   S7          2 recordings   5 whales    -23.1 dB (-26.0 to -20.1)   0.65 (0.41 to 0.88)
+   S9          8 recordings  12 whales    -21.2 dB (-25.5 to -19.0)   0.86 (0.66 to 0.91)
+   S9 moved   21 recordings  72 whales    -24.6 dB (-25.9 to -23.9)   0.65 (0.52 to 0.67)
+   and with all whales of the count, 31 degrees in the middle:
+   S1         12 recordings  32 whales    -22.8 dB (-26.7 to -16.4)   0.55 (0.33 to 0.77)
+   S1 moved   14 recordings  28 whales    -22.4 dB (-27.2 to -20.5)   0.54 (0.46 to 0.65)
+   S3          6 recordings   8 whales    -28.5 dB (-36.5 to -21.9)   0.80 (0.20 to 0.96)
+   S3 moved   18 recordings  47 whales    -18.1 dB (-19.7 to -17.1)   0.89 (0.88 to 0.92)
+   S6          5 recordings  11 whales    -23.6 dB (-33.1 to -21.8)   0.43 (0.31 to 0.71)
+   S7          4 recordings   8 whales    -26.4 dB (-29.7 to -18.0)   0.67 (0.34 to 0.86)
+   S9         16 recordings  38 whales    -17.7 dB (-20.6 to -17.0)   0.86 (0.79 to 0.91)
+   S9 moved   22 recordings  77 whales    -23.0 dB (-23.9 to -21.5)   0.68 (0.54 to 0.72)
+
+3. ON HOW MANY PLACES does it hang? Without
+   all whales, without S3 moved: 202 whales, 79 recordings: what comes back 0.00180, the stretch 0.01705, late energy 0.00040, first return alone 0.04465
+   all whales, without S9: 211 whales, 81 recordings: what comes back 0.00045, the stretch 0.00005, late energy 0.00005, first return alone 0.02965
+   all whales, without S3 moved and S9: 164 whales, 63 recordings: what comes back 0.46413, the stretch 0.66312, late energy 0.60817, first return alone 0.03855
+   first return at 6.5 ms or later, without S3 moved: 117 whales, 48 recordings: what comes back 0.29614, the stretch 0.03575, late energy 0.01660, first return alone 0.87261
+   first return at 6.5 ms or later, without S9: 128 whales, 53 recordings: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.09880
+   first return at 6.5 ms or later, without S3 moved and S9: 105 whales, 40 recordings: what comes back 0.72761, the stretch 0.47903, late energy 0.59617, first return alone 0.91740
+   any two places left out, what comes back, the worst four: S3 moved and S9 0.4641; S3 and S3 moved 0.0072; S3 moved and S9 moved 0.0019; S1 moved and S3 moved 0.0019
+   any two places left out, the stretch, the worst four: S3 moved and S9 0.6631; S3 moved and S9 moved 0.0321; S1 moved and S3 moved 0.0221; S3 moved and S6 0.0181
+
+4. THE BOX. Middle of the recordings of every recorder, angle taken out
+   box RH401  S1 moved   14 recordings, 20190519 to 20191105    -22.4 dB   0.54
+   box RH403  S3          4 recordings, 20180701 to 20180919    -25.0 dB   0.80
+   box RH404  S1          4 recordings, 20181217 to 20190404    -23.0 dB   0.62
+   box RH404  S6          3 recordings, 20191230 to 20200611    -23.6 dB   0.65
+   box RH405  S7          1 recordings, 20180830 to 20180830    -29.7 dB   0.34
+   box RH405  S3 moved    7 recordings, 20190612 to 20191027    -17.4 dB   0.88
+   box RH406  S1          8 recordings, 20180523 to 20180924    -22.2 dB   0.48
+   box RH406  S9 moved   12 recordings, 20191106 to 20200317    -23.7 dB   0.63
+   box RH407  S9         16 recordings, 20181116 to 20190503    -17.7 dB   0.86
+   box RH407  S3 moved   11 recordings, 20191106 to 20200522    -18.7 dB   0.91
+   box RH408  S6          2 recordings, 20190530 to 20190701    -27.4 dB   0.41
+   box RH409  S3          2 recordings, 20181228 to 20190410    -35.2 dB   0.56
+   box RH410  S7          3 recordings, 20181109 to 20181222    -23.5 dB   0.86
+   box RH411  S9 moved   10 recordings, 20190528 to 20191031    -22.3 dB   0.70
+
+5. THE COURSE OF THE ECHO, .35 to 2.5 m under the sea floor and .3 to 2.2 ms after the first return: mean likeness of two recordings (1 the same, 0 nothing in common)
+   metres: one recorder +0.097 (446 pairs); one place, two boxes +0.191 (246 pairs); one box, two places +0.065 (291 pairs); place and box differ +0.049 (3673 pairs)
+           every recorder: mean courses of 6 pairs of recorders with one place are +0.54 alike, of the other 85 pairs +0.24, chance 0.0428
+           every recorder: mean courses of 4 pairs of recorders with one box are +0.25 alike, of the other 87 pairs +0.26, chance 0.5270
+           recorders with three recordings or more: mean courses of 3 pairs of recorders with one place are +0.76 alike, of the other 52 pairs +0.24, chance 0.0075
+           recorders with three recordings or more: mean courses of 3 pairs of recorders with one box are +0.55 alike, of the other 52 pairs +0.25, chance 0.1345
+   time  : one recorder +0.069 (446 pairs); one place, two boxes +0.167 (246 pairs); one box, two places +0.038 (291 pairs); place and box differ +0.045 (3673 pairs)
+           every recorder: mean courses of 6 pairs of recorders with one place are +0.65 alike, of the other 85 pairs +0.25, chance 0.0001
+           every recorder: mean courses of 4 pairs of recorders with one box are +0.27 alike, of the other 87 pairs +0.28, chance 0.5375
+           recorders with three recordings or more: mean courses of 3 pairs of recorders with one place are +0.60 alike, of the other 52 pairs +0.21, chance 0.0060
+           recorders with three recordings or more: mean courses of 3 pairs of recorders with one box are +0.30 alike, of the other 52 pairs +0.23, chance 0.3367
+
+6. BOX RH405 AT A THIRD PLACE, from hours read after the count
+   WHALES OR SHIPS? A propeller keeps its beat: the delay of the line moves by less than 3% of itself, or other lines stand at whole multiples of it
+   the test: 249 lines, delay of the middle one moves by 23%. Like a ship: 5 (5 by a steady delay, 0 by multiples)
+   the further hours: 23 lines, delay of the middle one moves by 2%. Like a ship: 18 (15 by a steady delay, 14 by multiples)
+   the rules without the 5 lines of the test that are like a ship: 244 whales, 97 recordings: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.05070
+   every line of the further hours: 20180531_144815: 164 ms moves 0.059 like a ship -23/0.12, 337 ms moves 0.071 like a ship -22/0.15, 506 ms moves 0.077 like a ship -23/0.11; 20180613_115425: 143 ms moves 0.034 not like one -22/0.27, 288 ms moves 0.013 like a ship -23/0.29, 289 ms moves 0.014 like a ship -19/0.88; 20180706_200535: 249 ms moves 0.016 like a ship -17/0.19, 376 ms moves 0.008 like a ship -18/0.13; 20180716_041003: 113 ms moves 0.026 like a ship -22/0.81, 231 ms moves 0.030 like a ship -23/0.45, 461 ms moves 0.008 like a ship -22/0.87, 345 ms moves 0.008 like a ship -23/0.87, 575 ms moves 0.010 like a ship -23/0.48; 20180803_121850: 145 ms moves 0.067 not like one -20/0.29; 20180817_162537: 147 ms moves 0.020 like a ship -21/0.11; 20180827_133020: 135 ms moves 0.022 like a ship -21/0.16, 273 ms moves 0.014 like a ship -20/0.18, 410 ms moves 0.002 like a ship -22/0.12, 548 ms moves 0.009 like a ship -22/0.15; 20180909_073627: 150 ms moves 0.371 not like one -17/0.44, own second pulse in the window, 172 ms moves 0.108 not like one -12/0.92, own second pulse in the window; 20180909_083628: 107 ms moves 0.130 not like one -18/0.05, own second pulse in the window; 20180917_194031: 98 ms moves 0.010 like a ship -19/0.25
+   THE BOX: recordings of RH405 dealt out by lot between S3 moved and S7, angle taken out by the curve of the test, 23 lines in 10 further hours, most of them ships
+   all, what comes back: at S3 moved -17.41 (7 recordings), at S7 -21.64 (11: -29.69 -24.50 -24.23 -23.09 -22.10 -21.64 -20.83 -20.10 -18.77 -18.11 -16.82), chance that S7 is so low 0.0267; box RH410 at S7 -23.47
+   all, the stretch: at S3 moved 0.88 (7 recordings), at S7 0.31 (11: 0.06 0.14 0.16 0.21 0.22 0.31 0.34 0.34 0.34 0.69 0.85), chance that S7 is so low 0.0002; box RH410 at S7 0.86
+   all, late energy: at S3 moved -19.21 (7 recordings), at S7 -32.58 (11: -41.29 -39.60 -39.37 -38.07 -37.13 -32.58 -30.94 -30.79 -30.30 -26.45 -21.70), chance that S7 is so low 0.0001; box RH410 at S7 -28.89
+   all, first return alone: at S3 moved -25.28 (7 recordings), at S7 -23.60 (11: -30.88 -29.95 -25.06 -24.82 -23.62 -23.60 -22.39 -21.99 -21.20 -20.80 -18.45), chance that S7 is so low 0.9718; box RH410 at S7 -28.53
+   first return at 6.5 ms or later, what comes back: at S3 moved -19.13 (4 recordings), at S7 -22.79 (5: -25.01 -23.34 -22.79 -21.39 -19.33), chance that S7 is so low 0.0312; box RH410 at S7 -23.09
+   first return at 6.5 ms or later, the stretch: at S3 moved 0.82 (4 recordings), at S7 0.23 (5: 0.15 0.16 0.23 0.26 0.27), chance that S7 is so low 0.0075; box RH410 at S7 0.65
+   first return at 6.5 ms or later, late energy: at S3 moved -20.12 (4 recordings), at S7 -35.15 (5: -39.70 -36.09 -35.15 -33.50 -33.13), chance that S7 is so low 0.0075; box RH410 at S7 -27.11
+   first return at 6.5 ms or later, first return alone: at S3 moved -25.98 (4 recordings), at S7 -22.85 (5: -25.35 -23.22 -22.85 -21.65 -19.28), chance that S7 is so low 0.9839; box RH410 at S7 -28.77
+
+7. NEW AND EARLIER RECORDINGS TOGETHER, unit the recorder, middle of three recordings or more
+   what comes back: 13 recorders at 8 places, chance 0.0215: S1 -22.3 and -21.2, S1 moved -25.2, S3 -25.2 and -30.4, S3 moved -18.2 and -18.4, S6 -32.4 and -23.6, S7 -22.9, S9 -17.4, S9 moved -22.1 and -23.4
+   the stretch: 13 recorders at 8 places, chance 0.0432: S1 0.55 and 0.61, S1 moved 0.52, S3 0.75 and 0.83, S3 moved 0.91 and 0.92, S6 0.46 and 0.74, S7 0.88, S9 0.82, S9 moved 0.73 and 0.70
+   late energy: 13 recorders at 8 places, chance 0.0658: S1 -24.8 and -24.9, S1 moved -29.5, S3 -27.9 and -32.3, S3 moved -20.8 and -20.0, S6 -37.5 and -26.3, S7 -28.5, S9 -21.1, S9 moved -24.9 and -27.1
+   first return alone: 13 recorders at 8 places, chance 0.0158: S1 -26.0 and -25.0, S1 moved -29.3, S3 -32.2 and -38.9, S3 moved -24.7 and -26.7, S6 -33.7 and -28.8, S7 -28.2, S9 -24.7, S9 moved -28.2 and -27.5
+
+8. DISTANCE AND DEPTH OF THE WHALE from both echoes
+   middle distance and depth: S1 2179 and 551 m, S1 moved 2694 and 455 m, S3 1678 and 160 m, S3 moved 2117 and 438 m, S6 1190 and 137 m, S7 595 and 95 m, S9 1296 and 475 m, S9 moved 1701 and 435 m
+   taken out: angle, log_far: what comes back 0.00005, the stretch 0.00005
+   taken out: angle, deep: what comes back 0.00030, the stretch 0.00005
+   taken out: angle, log_far, deep, noise_db, loud, copy_stretch, nowhere_db: what comes back 0.00210, the stretch 0.00015
+
+9. JUST BEFORE THE GROUND CAN ANSWER
+   3.0 ms earlier, 102 whales: -38.0 dB in the middle, where the ground gives -24.6; chance that the places differ 0.8256
+   3.6 ms earlier, 81 whales: -38.0 dB in the middle, where the ground gives -25.3; chance that the places differ 0.4665
+
+10. THE ANGLE taken out in other ways
+   curve of degree 1: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.04500
+   curve of degree 2: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.05010
+   curve of degree 3: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.05560
+   curve of degree 4: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.04930
+   curve of degree 5: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.04605
+   curve of degree 6: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.04130
+   each whale against the middle of all whales of other recordings within 3 degrees (239 whales): what comes back 0.00010, the stretch 0.00005, late energy 0.00005, first return alone 0.07450
+
+11. A VERY SIMPLE SECOND MEASURE
+   energy around the way: chance 0.00005, with a first return at 6.5 ms or later 0.00005
+   share in the best .35 ms: chance 0.00955, with a first return at 6.5 ms or later 0.00140
+
+12. EVERY RECORDING FAR FROM THE MIDDLE of its place, more than 5.5 dB or 0.33 (angle taken out). First return, delay of the own second pulse, share of minutes in the window, what comes back / stretch, minutes, score of every whale
+   S1        dep01_s1_20180523_105804     -11.3 dB -0.13  no reason seen                           [9.9 ms, pulse 3.2, 0.0, -38/0.08, 5 min, 2]  [5.4 ms, pulse 3.0, 0.0, -31/0.65, 5 min, 3]
+   S1        dep01_s1_20180904_224805     -15.6 dB +0.39  nothing found on the way, below -35 dB   [6.1 ms, pulse 4.0, 0.0, -37/0.90, 3 min, 3]
+   S1        dep01_s1_20180919_005449      +6.6 dB +0.23  own second pulse in the window           [4.6 ms, pulse 5.5, 1.0, -11/0.97, 10 min, 5]  [4.9 ms, pulse 5.5, 1.0, -15/0.57, 3 min, 6]
+   S1        dep01_s1_20180921_115600      +6.2 dB -0.31  own second pulse in the window           [4.4 ms, pulse 4.2, 1.0, -13/0.23, 3 min, 5]
+   S1        dep01_s1_20180924_125727      +9.1 dB -0.15  own second pulse in the window           [4.8 ms, pulse 5.0, 1.0, -7/0.34, 4 min, 6]  [4.1 ms, pulse 5.2, 1.0, -10/0.99, 4 min, 4]  [4.9 ms, pulse 5.1, 1.0, -14/0.38, 11 min, 5]
+   S1        dep02_s1_20181230_181836      -6.8 dB +0.12  one whale only                           [4.4 ms, pulse 3.0, 0.0, -26/0.66, 3 min, 3]
+   S1        dep02_s1_20190325_115724     +16.6 dB -0.37  own second pulse in the window           [6.4 ms, pulse 6.3, 1.0, -6/0.14, 3 min, 3]
+   S1 moved  dep03_s1_20190519_131647      -7.2 dB -0.03  no reason seen                           [4.1 ms, pulse 4.2, 1.0, -26/0.50, 10 min, 7]  [8.3 ms, pulse 4.1, 0.0, -32/0.47, 5 min, 6]  [7.6 ms, pulse 4.2, 0.0, -27/0.24, 7 min, 8]
+   S1 moved  dep03_s1_20190801_005131      +0.1 dB +0.43  one whale only                           [8.8 ms, pulse 5.3, 0.0, -25/0.90, 3 min, 2]
+   S1 moved  dep03_s1_20190901_010610     -16.9 dB -0.50  nothing found on the way, below -35 dB   [5.9 ms, pulse 2.9, 0.0, -38/0.00, 5 min, 3]
+   S1 moved  dep03_s1_20191002_072056      -8.3 dB +0.08  one whale only                           [4.5 ms, pulse 3.8, 0.3, -27/0.61, 6 min, 4]
+   S3        dep01_s3_20180701_141008      -4.9 dB -0.52  no reason seen                           [5.3 ms, pulse 4.0, 0.0, -24/0.51, 3 min, 3]  [4.8 ms, pulse 3.8, 0.0, -37/0.00, 4 min, 4]
+   S3        dep01_s3_20180713_151554      +8.5 dB +0.15  own second pulse in the window           [3.9 ms, pulse 4.7, 1.0, -15/0.94, 5 min, 3]  [3.8 ms, pulse 4.7, 1.0, -16/0.94, 3 min, 4]
+   S3        dep02_s3_20190410_105314     -11.2 dB -0.67  nothing found on the way, below -35 dB   [4.4 ms, pulse 3.0, 0.0, -36/0.11, 8 min, 3]
+   S3 moved  dep04_s3_20200229_194020      -9.7 dB -0.25  one whale only                           [5.4 ms, pulse 2.9, 0.0, -26/0.60, 4 min, 2]
+   S6        dep03_s6_20190530_152322      -9.4 dB +0.00  no reason seen                           [4.1 ms, pulse 4.8, 1.0, -6/0.54, 3 min, 4]  [5.2 ms, pulse 4.3, 0.0, -31/0.27, 4 min, 6]  [6.4 ms, pulse 3.2, 0.0, -35/0.38, 5 min, 5]
+   S7        dep01_s7_20180830_113144      -3.3 dB -0.33  own second pulse in the window           [4.0 ms, pulse 4.6, 1.0, -25/0.33, 4 min, 3]
+   S7        dep02_s7_20181109_024817      +8.4 dB +0.19  no reason seen                           [8.1 ms, pulse 4.7, 0.0, -24/0.80, 5 min, 5]  [7.5 ms, pulse 4.7, 0.0, -19/0.44, 13 min, 7]  [8.7 ms, pulse 4.7, 0.0, -19/0.91, 6 min, 5]  [8.9 ms, pulse 4.7, 0.0, -20/0.94, 7 min, 7]  [3.9 ms, pulse 4.7, 1.0, -14/0.86, 5 min, 4]
+   S9        dep02_s9_2_20181207_222449    -5.7 dB +0.03  no reason seen                           [9.5 ms, pulse 3.2, 0.0, -26/0.76, 4 min, 3]  [6.3 ms, pulse 3.1, 0.0, -24/0.90, 8 min, 6]  [6.3 ms, pulse 3.1, 0.0, -23/0.91, 5 min, 7]  [5.0 ms, pulse 3.1, 0.0, -15/0.74, 6 min, 8]
+   S9        dep02_s9_2_20181217_202923    +1.0 dB -0.66  one whale only                           [5.6 ms, pulse 4.0, 0.0, -15/0.17, 5 min, 8]
+   S9        dep02_s9_2_20181230_163517    +1.0 dB -0.70  own second pulse in the window           [5.2 ms, pulse 2.9, 0.0, -15/0.08, 3 min, 8]  [5.3 ms, pulse 5.2, 0.9, -14/0.18, 7 min, 8]
+   S9        dep02_s9_2_20190125_224722    -5.5 dB +0.13  one whale only                           [9.7 ms, pulse 2.9, 0.0, -26/0.91, 11 min, 7]
+   S9        dep02_s9_2_20190503_233220    -6.0 dB -0.18  one whale only                           [9.7 ms, pulse 4.3, 0.0, -27/0.60, 4 min, 2]
+   S9 moved  dep03_s9_20190803_165507      +8.9 dB -0.18  own second pulse in the window           [5.5 ms, pulse 5.5, 1.0, -9/0.13, 5 min, 3]  [4.8 ms, pulse 5.3, 1.0, -14/0.82, 5 min, 3]
+   S9 moved  dep04_s9_20200112_164532      +7.0 dB -0.23  no reason seen                           [7.3 ms, pulse 4.2, 0.0, -15/0.33, 8 min, 8]  [7.2 ms, pulse 4.2, 0.0, -16/0.39, 3 min, 2]  [6.6 ms, pulse 4.2, 0.0, -19/0.61, 5 min, 4]
+   S9 moved  dep04_s9_20200114_174629      -3.0 dB -0.38  own second pulse in the window           [4.8 ms, pulse 5.0, 1.0, -28/0.26, 3 min, 4]  [7.9 ms, pulse 5.0, 0.0, -23/0.25, 5 min, 5]
+   26 of 97 recordings: 9 own second pulse in the window, 7 no reason seen, 7 one whale only, 3 nothing found on the way, below -35 dB
+
+13. TRACKS THAT COULD BE ONE ANIMAL TWICE: one recording, minutes that touch, first returns within 8 of 100 of each other
+   249 tracks, 229 if these are one animal each. Each counted once: what comes back 0.00005, the stretch 0.00005, late energy 0.00005, first return alone 0.06500
+
+14. THE CUT AT 22 DEGREES. It asks the delay that is followed, that of the strongest return (followed_ms). The numbers and the angle that is taken out begin at the first return (delay_ms), which can come earlier
+   followed delay: 5.03 ms or later in every whale. First return: 58 of 249 whales come below 22 degrees, 14.8 to 21.9, that is 3.41 to 4.97 ms. It lies 24% to 32% before the followed delay in the middle half of them. In 41 of the 58 the own second pulse stands in the window, in 13 of the others
+   of these 58: S1 12 of 32, S1 moved 3 of 28, S3 6 of 8, S3 moved 15 of 47, S6 5 of 11, S7 2 of 8, S9 13 of 38, S9 moved 2 of 77
+   first return at 22 degrees or steeper: 191 whales, 80 recordings: what comes back 0.00010, the stretch 0.00015, late energy 0.00005, first return alone 0.22569
+   S1          8 recordings  20 whales    -23.4 dB (-34.9 to -21.6)   0.56 (0.30 to 0.81)
+   S1 moved   13 recordings  25 whales    -23.6 dB (-27.5 to -22.4)   0.53 (0.42 to 0.67)
+   S3          2 recordings   2 whales    -28.8 dB (-31.0 to -26.7)   0.80 (0.58 to 1.03)
+   S3 moved   16 recordings  32 whales    -18.3 dB (-19.7 to -16.9)   0.87 (0.85 to 0.91)
+   S6          4 recordings   6 whales    -28.6 dB (-34.7 to -23.2)   0.40 (0.36 to 0.87)
+   S7          3 recordings   6 whales    -24.5 dB (-29.9 to -19.0)   0.87 (0.46 to 0.88)
+   S9         12 recordings  25 whales    -18.5 dB (-23.2 to -17.4)   0.91 (0.62 to 0.93)
+   S9 moved   22 recordings  75 whales    -23.6 dB (-24.8 to -22.7)   0.65 (0.50 to 0.72)
+      without S3 moved: 159 whales, 64 recordings: what comes back 0.03850, the stretch 0.07130
+      without S9: 166 whales, 68 recordings: what comes back 0.00015, the stretch 0.00010
+      without S3 moved and S9: 134 whales, 52 recordings: what comes back 0.70681, the stretch 0.43313
+   the cut made with the first return in every single minute, three minutes or more left: 196 whales, 82 recordings: what comes back 0.00005, the stretch 0.00025
+   all 249 whales, but the angle of the followed delay taken out: what comes back 0.00005, the stretch 0.00005

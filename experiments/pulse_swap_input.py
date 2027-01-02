@@ -10,6 +10,7 @@ from hashlib import sha256
 from itertools import chain, combinations, product
 from math import isfinite
 from pathlib import Path
+import runpy
 from struct import pack, unpack_from
 import subprocess
 
@@ -17,8 +18,8 @@ import numpy as np
 
 
 DECODER_SHA256 = "60841f9438638498968fd0092de0d8b3dea3662210357cfa01722a6e0c1a3b8d"
+MANIFEST_READER = "6d3024d4c1286accfd717e5d11deb7fa92abad295d91fa4a39c1dba7f4b06c26"
 MANIFESTS = {
-    "inputs.sha256": "abfb251c4ff4c7c1f829f58b80ade22aa461e92de0a74318303d6a3f29e0c6a4",
     "may-audio.sha256": "79b905ad4ea01a7eb9f2bc1d3777592b3ef12242848f2f08089458058c8f8a86",
 }
 
@@ -48,7 +49,12 @@ def _verified(path, digest):
 
 
 def _pins():
-    pins = {}
+    # Pin only the 27 worksheet rows. Other studies can extend inputs.sha256.
+    helper = Path(__file__).with_name("burst_input.py")
+    _verified(helper, MANIFEST_READER)
+    api = runpy.run_path(str(helper))
+    rows = api["manifest"]("inputs.sha256", {f"S04/{f}.xls" for f in api["FILES"]}, api["BASE"])
+    pins = {Path(name).name: key for name, key in rows.items()}
     for filename, digest in MANIFESTS.items():
         raw = _verified(Path(__file__).with_name(filename), digest)
         for line in raw.decode().splitlines():

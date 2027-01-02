@@ -1,0 +1,5 @@
+method,event,both,lost,gained,neither
+both,full,5,0,1,4
+both,hidden,1,2,1,6
+surface,full,1,0,0,9
+surface,hidden,1,1,1,7

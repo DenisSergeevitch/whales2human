@@ -1,0 +1,15 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+19-03-2015 last B remaining ms, next B delay s, intervening slots
+577 3.209 ['earlier']
+entrant and B click ranks within 1 ms, separation us [(1, 2, 50.0), (3, 3, 49.9)]
+absolute median IPI difference to B (ms) 0.9666666 far
+base prior B, returning B [('sw078c', 2)] [('sw078c', 3)]
+same two links as T-158 True
+strict prior B, returning B [] []
+26-03-2015 last B remaining ms, next B delay s, intervening slots
+171 10.803 ['entrant', 'entrant']
+entrant and B click ranks within 1 ms, separation us []
+absolute median IPI difference to B (ms) 0.1 unclear
+base prior B, returning B [] []
+strict prior B, returning B [] []

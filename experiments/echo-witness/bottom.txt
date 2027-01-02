@@ -1,0 +1,80 @@
+file 3
+background {'geometry': 20, 'noA': 157, 'noB': 3}
+early {'ok': 39, 'weak': 12}
+  history {'short': 20, 'hit': 24, 'miss': 7} clipped 0 rivals all/ok 4 2 order <=0/<=2 native samples 0 0
+  decisions 39 G W R 6 0 0
+  G at sample 425985 hidden 0.396 rival 0
+  G at sample 703209 hidden 0.455 rival 0
+  G at sample 1387854 hidden 0.571 rival 0
+  G at sample 1453112 hidden 0.408 rival 0
+  G at sample 1733863 hidden 0.444 rival 0
+  G at sample 1852867 hidden 0.498 rival 0
+late {'ok': 40, 'weak': 4}
+  history {'short': 12, 'hit': 21, 'miss': 11} clipped 0 rivals all/ok 3 2 order <=0/<=2 native samples 0 0
+  decisions 40 G W R 0 0 0
+plain_copy {'collision': 2, 'noA': 15, 'noB': 135, 'ok': 7, 'weak': 1}
+plain_other {'noA': 15, 'noB': 133, 'ok': 12}
+spread_copy {'collision': 1, 'noA': 15, 'noB': 135, 'ok': 8, 'weak': 1}
+spread_other {'noA': 15, 'noB': 134, 'ok': 11}
+plain joint 7 flags copy/other G 1/1 W 1/0 R 1/0
+plain post hoc common 6 flags copy/other G 0/0 W 0/0 R 0/0
+plain clean 5 flags copy/other G 1/1 W 1/0 R 1/0
+plain old edge 7 flags copy/other G 1/1 W 1/0 R 1/0
+  W miss 49 76 82 121 127 167
+  W false echo
+  insufficient support 7
+  insufficient support 7
+  insufficient support 7
+  conditional G 1 W copy/other 1 0
+  insufficient support 1
+spread joint 8 flags copy/other G 0/0 W 0/0 R 0/0
+spread post hoc common 6 flags copy/other G 0/0 W 0/0 R 0/0
+spread clean 6 flags copy/other G 0/0 W 0/0 R 0/0
+spread old edge 7 flags copy/other G 0/0 W 0/0 R 0/0
+  W miss 34 49 76 82 99 121 127 167
+  W false echo
+  insufficient support 8
+  insufficient support 8
+  insufficient support 8
+  conditional G 0 W copy/other 0 0
+  insufficient support 0
+file 9
+background {'geometry': 20, 'noA': 158, 'noB': 2}
+early {'ok': 40, 'weak': 5}
+  history {'missing': 1, 'miss': 21, 'short': 14, 'hit': 9} clipped 0 rivals all/ok 2 1 order <=0/<=2 native samples 0 0
+  decisions 40 G W R 4 0 0
+  G at sample 538882 hidden 0.64 rival 0
+  G at sample 562372 hidden 0.644 rival 0
+  G at sample 1922008 hidden 0.536 rival 0
+  G at sample 2095788 hidden 0.618 rival 0
+late {'ok': 37}
+  history {'miss': 21, 'hit': 7, 'short': 9} clipped 0 rivals all/ok 1 1 order <=0/<=2 native samples 0 0
+  decisions 37 G W R 2 0 0
+  G at sample 1993357 hidden 0.647 rival 0
+  G at sample 2421872 hidden 0.394 rival 0
+plain_copy {'collision': 1, 'noA': 11, 'noB': 145, 'ok': 1, 'weak': 2}
+plain_other {'noA': 11, 'noB': 148, 'ok': 1}
+spread_copy {'noA': 11, 'noB': 147, 'ok': 1, 'weak': 1}
+spread_other {'noA': 11, 'noB': 146, 'ok': 2, 'weak': 1}
+plain joint 1 flags copy/other G 0/0 W 0/0 R 0/0
+plain post hoc common 1 flags copy/other G 0/0 W 0/0 R 0/0
+plain clean 1 flags copy/other G 0/0 W 0/0 R 0/0
+plain old edge 0 flags copy/other G 0/0 W 0/0 R 0/0
+  W miss 135
+  W false echo
+  insufficient support 1
+  insufficient support 1
+  insufficient support 1
+  conditional G 0 W copy/other 0 0
+  insufficient support 0
+spread joint 1 flags copy/other G 0/0 W 0/0 R 0/0
+spread post hoc common 1 flags copy/other G 0/0 W 0/0 R 0/0
+spread clean 1 flags copy/other G 0/0 W 0/0 R 0/0
+spread old edge 0 flags copy/other G 0/0 W 0/0 R 0/0
+  W miss 135
+  W false echo
+  insufficient support 1
+  insufficient support 1
+  insufficient support 1
+  conditional G 0 W copy/other 0 0
+  insufficient support 0

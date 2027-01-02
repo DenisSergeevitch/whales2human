@@ -1,0 +1,179 @@
+synthetic 5 rank 3 number of constraints 0
+synthetic 6 rank 5 number of constraints 1
+synthetic 7 rank 7 number of constraints 3
+date 1 A B missing clock-excluded 95 92 0 2
+supported segment 95 bin size 101
+shift proposed unique unmatched-A unmatched-B 0 96 88 7 4
+shift proposed unique unmatched-A unmatched-B -30 6 4 91 88
+shift proposed unique unmatched-A unmatched-B 30 6 4 91 88
+date 2 A B missing clock-excluded 333 295 0 0
+supported segment 333 bin size 340
+shift proposed unique unmatched-A unmatched-B 0 314 189 144 106
+shift proposed unique unmatched-A unmatched-B -30 9 7 326 288
+shift proposed unique unmatched-A unmatched-B 30 8 6 327 289
+date 3 A B missing clock-excluded 119 128 0 0
+unsupported segment 0 bin size 0 ties 0
+supported segment 119 bin size 97
+shift proposed unique unmatched-A unmatched-B 0 88 52 67 76
+shift proposed unique unmatched-A unmatched-B -30 4 2 117 126
+shift proposed unique unmatched-A unmatched-B 30 5 1 118 127
+date 1 clicks 5 target pairs / rejected incl other lengths, short, identical 82 6 0 0
+shifted usable -30 +30 3 3
+date 2 clicks 5 target pairs / rejected incl other lengths, short, identical 152 37 0 0
+shifted usable -30 +30 6 5
+date 3 clicks 5 target pairs / rejected incl other lengths, short, identical 48 4 0 0
+shifted usable -30 +30 2 1
+support True
+selection primary 5 counts 82 152 48
+date 1 rank 3 fits True
+upper triangle +57.83792622 -48.83310334 +52.46343314
+L H, k rho +4.37297098 +5.42590037 +16.45944226 +0.26514972
+date 2 rank 3 fits True
+upper triangle +96.27834118 -10.37301018 +31.94157728
+L H, k rho +0.00000000 +1.15255669 1.386066 outside k>4 test
+date 3 rank 3 fits True
+upper triangle +2.52805639 -2.17570352 +2.21705648
+L H, k rho +0.20893602 +0.24174484 +23.10486486 +0.28496366
+encounter 1 rank 3 fits True
+upper triangle +57.83792622 -48.83310334 +52.46343314
+L H, k rho +4.37297098 +5.42590037 +16.45944226 +0.26514972
+encounter 2 rank 3 fits True
+upper triangle +49.40319878 -6.27435685 +17.07931688
+L H, k rho +0.00000000 +0.69715076 1.465338 outside k>4 test
+pooled rank 3 fits True
+upper triangle +53.62056250 -27.55373010 +34.77137501
+L H, k rho +0.28781912 +3.06152557 +4.31130092 +0.03412667
+selection intersection 5 counts 82 151 48
+date 1 rank 3 fits True
+upper triangle +57.83792622 -48.83310334 +52.46343314
+L H, k rho +4.37297098 +5.42590037 +16.45944226 +0.26514972
+date 2 rank 3 fits True
+upper triangle +66.63833019 -8.98550344 +32.08445086
+L H, k rho +0.00000000 +0.99838927 1.445093 outside k>4 test
+date 3 rank 3 fits True
+upper triangle +2.52805639 -2.17570352 +2.21705648
+L H, k rho +0.20893602 +0.24174484 +23.10486486 +0.28496366
+encounter 1 rank 3 fits True
+upper triangle +57.83792622 -48.83310334 +52.46343314
+L H, k rho +4.37297098 +5.42590037 +16.45944226 +0.26514972
+encounter 2 rank 3 fits True
+upper triangle +34.58319329 -5.58060348 +17.15075367
+L H, k rho +0.00000000 +0.62006705 1.550183 outside k>4 test
+pooled rank 3 fits True
+upper triangle +46.21055976 -27.20685341 +34.80709340
+L H, k rho +0.80598818 +3.02298371 +5.09064927 +0.09238729
+selection screened 5 counts 82 152 48
+date 1 rank 3 fits True
+upper triangle +57.83792622 -48.83310334 +52.46343314
+L H, k rho +4.37297098 +5.42590037 +16.45944226 +0.26514972
+date 2 rank 3 fits True
+upper triangle +96.27834118 -10.37301018 +31.94157728
+L H, k rho +0.00000000 +1.15255669 1.386066 outside k>4 test
+date 3 rank 3 fits True
+upper triangle +2.52805639 -2.17570352 +2.21705648
+L H, k rho +0.20893602 +0.24174484 +23.10486486 +0.28496366
+encounter 1 rank 3 fits True
+upper triangle +57.83792622 -48.83310334 +52.46343314
+L H, k rho +4.37297098 +5.42590037 +16.45944226 +0.26514972
+encounter 2 rank 3 fits True
+upper triangle +49.40319878 -6.27435685 +17.07931688
+L H, k rho +0.00000000 +0.69715076 1.465338 outside k>4 test
+pooled rank 3 fits True
+upper triangle +53.62056250 -27.55373010 +34.77137501
+L H, k rho +0.28781912 +3.06152557 +4.31130092 +0.03412667
+encounter 1 minimum raw lower, then six width inequalities +0.20370072 +1.20860839 +1.77801398 +2.64901814 +0.65531485 +1.57431326 +0.10496456
+encounter 2 minimum raw lower, then six width inequalities -3.98625619 +0.47286474 +4.06442156 +1.63108372 +2.63915614 +6.10165934 +4.45290768
+pooled minimum raw lower, then six width inequalities -1.89127774 +0.84073656 +2.92121777 +2.14005093 +1.64723549 +3.83798630 +2.27893612
+stable positive bound False
+date 1 clicks 6 target pairs / rejected incl other lengths, short, identical 1 87 0 0
+shifted usable -30 +30 0 0
+date 2 clicks 6 target pairs / rejected incl other lengths, short, identical 2 187 0 0
+shifted usable -30 +30 0 0
+date 3 clicks 6 target pairs / rejected incl other lengths, short, identical 0 52 0 0
+shifted usable -30 +30 0 0
+support False
+selection primary 6 counts 1 2 0
+date 1 insufficient observations
+date 2 rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+date 3 insufficient observations
+encounter 1 insufficient observations
+encounter 2 rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+pooled rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+selection intersection 6 counts 1 2 0
+date 1 insufficient observations
+date 2 rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+date 3 insufficient observations
+encounter 1 insufficient observations
+encounter 2 rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+pooled rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+selection screened 6 counts 1 2 0
+date 1 insufficient observations
+date 2 rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+date 3 insufficient observations
+encounter 1 insufficient observations
+encounter 2 rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+pooled rank 5 fits False
+constraints residuals -0.98852800
+identity -0.98852800
+date 1 clicks 7 target pairs / rejected incl other lengths, short, identical 2 86 0 0
+shifted usable -30 +30 0 0
+date 2 clicks 7 target pairs / rejected incl other lengths, short, identical 5 184 0 0
+shifted usable -30 +30 0 0
+date 3 clicks 7 target pairs / rejected incl other lengths, short, identical 3 49 0 0
+shifted usable -30 +30 0 0
+support False
+selection primary 7 counts 2 5 3
+date 1 rank 7 fits False
+constraints residuals +0.09437601 -0.73628443 -0.13461871
+date 2 rank 7 fits False
+constraints residuals +0.49787329 -17.75492530 -3.93764010
+date 3 rank 7 fits False
+constraints residuals +0.00077953 -0.00337215 -0.00141423
+encounter 1 rank 7 fits False
+constraints residuals +0.09437601 -0.73628443 -0.13461871
+encounter 2 rank 7 fits False
+constraints residuals +0.24932641 -8.87914873 -1.96952716
+pooled rank 7 fits False
+constraints residuals +0.17185121 -4.80771658 -1.05207293
+selection intersection 7 counts 2 5 3
+date 1 rank 7 fits False
+constraints residuals +0.09437601 -0.73628443 -0.13461871
+date 2 rank 7 fits False
+constraints residuals +0.49787329 -17.75492530 -3.93764010
+date 3 rank 7 fits False
+constraints residuals +0.00077953 -0.00337215 -0.00141423
+encounter 1 rank 7 fits False
+constraints residuals +0.09437601 -0.73628443 -0.13461871
+encounter 2 rank 7 fits False
+constraints residuals +0.24932641 -8.87914873 -1.96952716
+pooled rank 7 fits False
+constraints residuals +0.17185121 -4.80771658 -1.05207293
+selection screened 7 counts 2 5 3
+date 1 rank 7 fits False
+constraints residuals +0.09437601 -0.73628443 -0.13461871
+date 2 rank 7 fits False
+constraints residuals +0.49787329 -17.75492530 -3.93764010
+date 3 rank 7 fits False
+constraints residuals +0.00077953 -0.00337215 -0.00141423
+encounter 1 rank 7 fits False
+constraints residuals +0.09437601 -0.73628443 -0.13461871
+encounter 2 rank 7 fits False
+constraints residuals +0.24932641 -8.87914873 -1.96952716
+pooled rank 7 fits False
+constraints residuals +0.17185121 -4.80771658 -1.05207293

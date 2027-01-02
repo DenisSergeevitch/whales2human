@@ -13,6 +13,8 @@ for every event after seeing the movements left a loss on that date.
 · [decisions](../../experiments/level-pitch-audit.md)
 · [commands and every miss](../../experiments/README.md#leveling-after-three-clicks)
 
+**Tried on planted answers, 25 December 2026:** this test [was given whales that answer. How often it notices them, and what its number still says, is in the tables](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## Whose clicks reached which tag?
 
 We reused the four Dominica pairs from [#210](../current/recipient-sex.md).
@@ -123,6 +125,13 @@ to 25.92° saved 2.88°.
   No smaller positive common fraction rescues it. The April slope
   was +5.806°, so sufficiently small reductions would help there.
   This does not rescue the frozen 10% rule.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  the April slope is −0.895°, not +5.806°. So a smaller reduction would
+  not help there either. The rule stays retired.
 
 Codex separately recomputed all 84 forecasts and best-role bounds
 from the selected source rows and sensor files. This checks arithmetic

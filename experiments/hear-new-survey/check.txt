@@ -1,0 +1,5 @@
+types 22; rows 6181; dates 57
+coverage 0.7588 lower 0.6996; surrogate 0.0221; difference 0.7367 lower 0.6751
+by year 2019 0.7710, 2020 0.7484
+P1 False P2 True P3 True -> BROKEN
+unit 12 coverage 0.8629

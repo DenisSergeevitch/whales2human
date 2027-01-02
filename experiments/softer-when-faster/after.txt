@@ -1,0 +1,30 @@
+  heard from -90 to -2 degrees: +1.56 dB (+0.59 to +2.56), 215 tracks in 75 weeks, 56% of them above zero
+  heard from -2 to 2 degrees: +2.11 dB (+0.45 to +3.61), 302 tracks in 110 weeks, 56% of them above zero
+  heard from 2 to 5 degrees: +1.74 dB (+0.05 to +3.27), 162 tracks in 48 weeks, 55% of them above zero
+  heard from 5 to 10 degrees: +1.09 dB (+0.60 to +1.77), 507 tracks in 55 weeks, 54% of them above zero
+  heard from 10 to 20 degrees: +0.19 dB (-0.40 to +0.97), 355 tracks in 51 weeks, 55% of them above zero
+  heard from 20 to 40 degrees: -0.50 dB (-2.52 to +1.04), 55 tracks in 24 weeks, 55% of them above zero
+  heard from 40 to 90 degrees: 15 tracks, too few
+  all places, within 10 degrees: +1.54 dB (+0.98 to +2.16), 1183 tracks in 170 weeks, 55% of them above zero
+  all places, within 10 degrees, 200 m deep or more: +1.26 dB (+0.63 to +2.05), 608 tracks in 65 weeks, 55% of them above zero
+  all places, within 10 degrees, shallower: +1.33 dB (-0.53 to +3.62), 74 tracks in 31 weeks, 46% of them above zero
+  all places, within 10 degrees, depth unknown: +1.85 dB (+0.89 to +2.81), 501 tracks in 134 weeks, 56% of them above zero
+  all places, higher: +0.15 dB (-0.37 to +0.81), 425 tracks in 62 weeks, 55% of them above zero
+  all places, higher, 200 m deep or more: +0.86 dB (+0.28 to +1.54), 242 tracks in 31 weeks, 60% of them above zero
+  all places, higher, shallower: -1.08 dB (-1.91 to +0.21), 113 tracks in 26 weeks, 46% of them above zero
+  all places, higher, depth unknown: -0.09 dB (-1.89 to +1.47), 70 tracks in 40 weeks, 53% of them above zero
+  Blake Escarpment, within 10 degrees: +1.16 dB (+0.64 to +1.84), 662 tracks in 37 weeks, 55% of them above zero
+  Blake Escarpment, within 10 degrees, 200 m deep or more: +1.15 dB (+0.54 to +1.91), 540 tracks in 34 weeks, 56% of them above zero
+  Blake Escarpment, within 10 degrees, shallower: +0.24 dB (-1.94 to +2.17), 53 tracks in 14 weeks, 42% of them above zero
+  Blake Escarpment, within 10 degrees, depth unknown: +2.12 dB (+0.94 to +3.34), 69 tracks in 16 weeks, 62% of them above zero
+  Blake Escarpment, higher: +0.38 dB (-0.16 to +1.15), 369 tracks in 29 weeks, 56% of them above zero
+  Blake Escarpment, higher, 200 m deep or more: +0.94 dB (+0.44 to +1.57), 234 tracks in 24 weeks, 61% of them above zero
+  Blake Escarpment, higher, shallower: -0.95 dB (-1.90 to +0.63), 100 tracks in 18 weeks, 45% of them above zero
+  Blake Escarpment, higher, depth unknown: +0.98 dB (-1.01 to +2.82), 35 tracks in 14 weeks, 54% of them above zero
+1183 tracks, slowest over fastest half minute: middle 1.42 times, twice or more in 127
+level round its straight line: sd 3.0 dB. Of its square 0.9% goes with pace
+weeks with 3 tracks or more and a slope above zero: 56 of 84
+10 dB fainter inside a track, the 18 recorders: gap -3.8% (-5.4 to -2.4), 1183 tracks in 170 weeks
+10 dB fainter inside a track, large whales at the entrance of the Gulf of Maine, with the trial recorder: gap -3.6% (-6.7 to -0.7), 134 tracks in 48 weeks
+10 dB fainter inside a track, the same without it: gap -4.3% (-8.7 to -0.1), 82 tracks in 29 weeks
+half minutes that still count with every second click gone: 82%. Slope that this alone makes: +0.25 dB (+0.11 to +0.43, 200 draws)

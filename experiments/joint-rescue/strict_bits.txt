@@ -1,0 +1,9 @@
+panel group 000 001 010 011 100 101 110 111
+N weak 948 73 200 14 274 19 424 48
+N background 1847 7 590 4 557 1 993 1
+N best fixed and expected weak hits at 40 alarms or fewer: 154 310034/1847
+N after merging S and X into O: 154 310034/1847
+V weak 409 8 798 17 94 2 630 42
+V background 820 3 1648 3 179 0 1342 5
+V best fixed and expected weak hits at 40 alarms or fewer: 69 15077/179
+V after merging S and X into O: 69 68441/820

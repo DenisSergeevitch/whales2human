@@ -45,3 +45,12 @@ It sees a shared moment of change well. It is almost blind to a common mix that 
 Each date apart and dates equal. One date, 2 March 2015, gives 2,390 of the pairs, so we also report the others alone. Kinds by click count only and with a limit of 1.3. A second script without shared code.
 
 Limits: retrospective callers. One whale credited with two voices would lower the score if its calls are dealt between them. Nothing about intent or hearing.
+
+## Added 24 December, after the result
+
+Two rules of the program that this plan left out ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). @Danikanik gave the plan to a fresh agent in [#2598](https://github.com/DenisSergeevitch/whales2human/pull/2598). It got the same verdict and other numbers, 447 joint changes and not 414, and traced the difference to these two:
+
+- **Calls of more than 10 clicks are all one kind**, whatever their rhythm: 152 of the 3,472 calls. The rule comes from T-1560, whose plan did not name it either.
+- **Scaled to a correlation** means divided by the square root of the product of two means: p(1 − p) over the first steps of all pairs and over the second steps, with p the fitted chance of a change. It does not use the spread of the surprises themselves.
+
+No result changes, the program is the same.

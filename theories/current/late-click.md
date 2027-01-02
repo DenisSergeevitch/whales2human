@@ -109,6 +109,10 @@ Pressure squeezes the air that drives the clicks. If announced pauses are refill
 
 **What stands: air seems to limit all series.** At the bottom both kinds get shorter with depth, much as Wahlberg reported in 2002 for a few whales. In series that began after a pause, whales make about 145 clicks before an announced pause at 300 to 500 m, 127 at 500 to 700 m, 97 at 700 to 900 m and 78 below 900 m. Before abrupt pauses it is 125, 117, 85 and 67. So the late click does not single out the pauses for air. What sets the two kinds apart is open again.
 
+## Does the link point forward?
+
+A [direction audit](../../experiments/late-click-direction/README.md) compared both sides of the same late and on-time intervals on 88 reused S429C dates. Lateness added 1.164 percentage points before an upcoming gap and 1.003 points when looking backward. The forward excess was +0.160 points (95% interval −0.025 to +0.348), so a directional effect of the planned size remains inconclusive. The regular-omission check qualified only 16 dates against a planned minimum of 20. The comparison used marks on both sides of each candidate interval.
+
 ## What it may mean
 
 - The stop seems to be under way one or two clicks before it is there. The clicks may slow because pressure in the head is falling. The movement of the body speaks a little for that and against a change of mind, at least for announced pauses.

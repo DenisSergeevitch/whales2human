@@ -1,0 +1,21 @@
+17 whales, 2766 buzzes. Nothing is shown of the last third of a buzz
+In the middle: gaps 1.7 to 2.4 times their neighbours (a lost click), longer ones, gaps under 0.6 of their neighbours (an extra click), and of a thousand clicks how many lie 3 to 10 ms off their place
+   Norway 2019          sw19_241a     318 buzzes, pace 27.1 ms | middle: double 0.07%, longer 0.05%, short 0.05%, off their place 2 of 1,000 | another 143 after which the whale clicks on within a second
+   Norway 2019          sw19_248b     268 buzzes, pace 28.2 ms | middle: double 0.29%, longer 0.13%, short 0.11%, off their place 3 of 1,000 | another 377 after which the whale clicks on within a second
+   Norway 2019          sw19_250a     251 buzzes, pace 28.5 ms | middle: double 0.21%, longer 0.04%, short 0.08%, off their place 14 of 1,000 | another 246 after which the whale clicks on within a second
+   Norway 2019          sw19_253b+c   371 buzzes, pace 26.1 ms | middle: double 0.01%, longer 0.01%, short 0.03%, off their place 1 of 1,000 | another 347 after which the whale clicks on within a second
+   Norway 2019          sw19_254a     412 buzzes, pace 22.7 ms | middle: double 0.03%, longer 0.01%, short 0.02%, off their place 2 of 1,000 | another 143 after which the whale clicks on within a second
+   Norway 2019          sw19_255b     199 buzzes, pace 31.0 ms | middle: double 0.08%, longer 0.02%, short 0.08%, off their place 5 of 1,000 | another 151 after which the whale clicks on within a second
+   Norway 2019          sw19_255c     222 buzzes, pace 28.5 ms | middle: double 0.07%, longer 0.01%, short 0.12%, off their place 22 of 1,000 | another  74 after which the whale clicks on within a second
+   Norway 2019          sw19_259a     104 buzzes, pace 29.3 ms | middle: double 0.05%, longer 0.07%, short 0.04%, off their place 8 of 1,000 | another  67 after which the whale clicks on within a second
+   Mediterranean 2003   sw03_247a      36 buzzes, pace 23.5 ms | middle: double 0.12%, longer 0.00%, short 0.08%, off their place 10 of 1,000 | another   1 after which the whale clicks on within a second
+   Mediterranean 2003   sw03_249a      35 buzzes, pace 29.0 ms | middle: double 0.07%, longer 0.04%, short 0.00%, off their place 17 of 1,000 | another   7 after which the whale clicks on within a second
+   Mediterranean 2003   sw03_249c     120 buzzes, pace 25.9 ms | middle: double 0.02%, longer 0.00%, short 0.00%, off their place 2 of 1,000 | another  37 after which the whale clicks on within a second
+   Mediterranean 2003   sw03_253c      34 buzzes, pace 38.1 ms | middle: double 1.00%, longer 0.91%, short 0.91%, off their place 35 of 1,000 | another   7 after which the whale clicks on within a second
+   Azores 2021          sw21_196a      65 buzzes, pace 18.2 ms | middle: double 0.78%, longer 0.16%, short 0.23%, off their place 6 of 1,000 | another  44 after which the whale clicks on within a second
+   Azores 2021          sw21_209a      24 buzzes, pace 30.6 ms | middle: double 0.09%, longer 0.00%, short 0.27%, off their place 11 of 1,000 | another   0 after which the whale clicks on within a second
+   Azores 2021          sw21_211a     236 buzzes, pace 15.1 ms | middle: double 0.48%, longer 0.09%, short 0.10%, off their place 6 of 1,000 | another  74 after which the whale clicks on within a second
+   Azores 2021          sw21_215a      34 buzzes, pace 22.5 ms | middle: double 0.16%, longer 0.20%, short 0.16%, off their place 7 of 1,000 | another  20 after which the whale clicks on within a second
+   New Zealand 2013     pm13_061a      37 buzzes, pace 25.8 ms | middle: double 0.10%, longer 0.03%, short 0.06%, off their place 6 of 1,000 | another  17 after which the whale clicks on within a second
+   after 1755 more buzzes the whale clicks on within a second
+left out because of T-2964: {'sw19_241b': 66, 'sw19_243a': 208, 'sw19_245a': 44, 'sw19_248a': 13, 'sw19_259b': 168}

@@ -1,0 +1,20 @@
+POST HOC after review.
+1. Cue codas grouped into bouts (own codas of one tag less than 60 s apart).
+   A bout counts as restarting if any of its grid rows after a coda has Y=1.
+   dev: 9 bouts with cue rows, 0 with a restart; bouts per tag: sw14_106a 1, sw14_106b 1, sw14_114b 2, sw15_061b 3, sw15_078b 1, sw15_090a 1
+   later: 8 bouts with cue rows, 1 with a restart; bouts per tag: sw15_091a 1, sw15_100a 1, sw16_103a 4, sw16_133a 2
+
+2. Later rows after an own coda in each sensitivity: cue rows, restarts (only whether the 5 of the gate are reached), G
+   Restart counts of the sensitivities and at 60 s are withheld: beside the planned count they would place a click (S429C terms).
+   planned: 47, fewer than 5, G -5.3065
+   S1 pause >=20 s: 45, fewer than 5, G -3.5450
+   S2 depth >=200 m: 27, fewer than 5, G -0.0108
+   S3 cue window 20 s: 63, fewer than 5, G -4.7455
+
+3. Horizon 60 s instead of 30 s (refit on development, scored on later)
+   dev: rows 2368, cue rows 73, other Y share 0.1608
+   later: rows 1574, cue rows 47, other Y share 0.1179
+   own-coda slope -0.0069; G later +0.0012
+
+4. S19A rows with empty Focal (skipped by score.py) per tag with depth
+   sw16_133b 157

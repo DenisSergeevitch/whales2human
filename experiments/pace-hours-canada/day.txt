@@ -1,0 +1,14 @@
+pace less deployment mean
+  same day, 0.5 to 3.1 h apart                                   +0.23 (+0.20 to +0.26), 41622 pairs, 16892 trains, 563 weeks
+  same day, 6 to 24 h apart                                      +0.06 (+0.03 to +0.08), 63033 pairs, 13742 trains, 410 weeks
+  the first less the second                                      +0.17 (+0.14 to +0.21), 41622 pairs, 16892 trains, 563 weeks
+pace less day mean
+  same day, 0.5 to 3.1 h apart                                   -0.04 (-0.06 to -0.02), 41622 pairs, 16892 trains, 563 weeks
+  same day, 6 to 24 h apart                                      -0.15 (-0.17 to -0.13), 63033 pairs, 13742 trains, 410 weeks
+  the first less the second                                      +0.11 (+0.08 to +0.15), 41622 pairs, 16892 trains, 563 weeks
+made-up paces, means of 100 runs: A raw, A less day mean, same-day near less late (less day mean)
+  shared over hours 0.0, over the whole day 0.0: -0.000, -0.090 (sd 0.006), -0.022 (sd 0.007)
+  shared over hours 0.0, over the whole day 0.2: +0.183, -0.090 (sd 0.005), -0.021 (sd 0.008)
+  shared over hours 0.1, over the whole day 0.1: +0.160, -0.063 (sd 0.006), +0.032 (sd 0.009)
+  shared over hours 0.2, over the whole day 0.0: +0.134, -0.041 (sd 0.006), +0.075 (sd 0.011)
+  shared over hours 0.3, over the whole day 0.0: +0.203, -0.013 (sd 0.008), +0.129 (sd 0.013)

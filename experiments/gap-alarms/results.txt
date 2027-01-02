@@ -1,0 +1,7 @@
+primary ranks 7 7 7 7 7 7 exact recoveries 6
+none ranks 7 7 7 7 7 7 exact recoveries 6
+constant ranks 1 1 1 1 1 1 exact recoveries 0
+common ranks 9 9 9 9 9 9 exact recoveries 0
+det(P) -3/20
+common False first rejection on rounded panels, exponent None
+common True first rejection on rounded panels, exponent 22

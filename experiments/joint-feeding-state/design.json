@@ -1,0 +1,2626 @@
+{
+  "coverage": {
+    "eligible_coverage_only": {
+      "0": {
+        "by_pair": {
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          }
+        },
+        "dates": 1,
+        "dates_ge100": 1,
+        "exclusions": {
+          "B alignment": 13396,
+          "eligible": 144,
+          "history coverage": 5,
+          "mask/depth": 64,
+          "shallow": 153
+        },
+        "n": 144,
+        "pairs": 1
+      },
+      "10": {
+        "by_pair": {
+          "sw05_199b|199c": {
+            "max_abs_s": 3.0,
+            "median_abs_s": 3.0,
+            "min_abs_s": 3.0,
+            "min_overlap_s": 57.0,
+            "n": 149
+          },
+          "sw17_186a|186b": {
+            "max_abs_s": 7.0,
+            "median_abs_s": 7.0,
+            "min_abs_s": 7.0,
+            "min_overlap_s": 53.0,
+            "n": 144
+          },
+          "sw19_244a|245a": {
+            "max_abs_s": 6.2,
+            "median_abs_s": 6.2,
+            "min_abs_s": 6.2,
+            "min_overlap_s": 53.8,
+            "n": 148
+          },
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          }
+        },
+        "dates": 4,
+        "dates_ge100": 4,
+        "exclusions": {
+          "B alignment": 11375,
+          "eligible": 585,
+          "flag coverage": 2,
+          "history coverage": 20,
+          "mask/depth": 1142,
+          "shallow": 638
+        },
+        "n": 585,
+        "pairs": 4
+      },
+      "15": {
+        "by_pair": {
+          "sw05_199b|199c": {
+            "max_abs_s": 3.0,
+            "median_abs_s": 3.0,
+            "min_abs_s": 3.0,
+            "min_overlap_s": 57.0,
+            "n": 149
+          },
+          "sw17_186a|186b": {
+            "max_abs_s": 7.0,
+            "median_abs_s": 7.0,
+            "min_abs_s": 7.0,
+            "min_overlap_s": 53.0,
+            "n": 144
+          },
+          "sw19_244a|245a": {
+            "max_abs_s": 6.2,
+            "median_abs_s": 6.2,
+            "min_abs_s": 6.2,
+            "min_overlap_s": 53.8,
+            "n": 148
+          },
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          }
+        },
+        "dates": 4,
+        "dates_ge100": 4,
+        "exclusions": {
+          "B alignment": 11375,
+          "eligible": 585,
+          "flag coverage": 2,
+          "history coverage": 20,
+          "mask/depth": 1142,
+          "shallow": 638
+        },
+        "n": 585,
+        "pairs": 4
+      },
+      "20": {
+        "by_pair": {
+          "sw05_199b|199c": {
+            "max_abs_s": 3.0,
+            "median_abs_s": 3.0,
+            "min_abs_s": 3.0,
+            "min_overlap_s": 57.0,
+            "n": 149
+          },
+          "sw17_182a|182b": {
+            "max_abs_s": 18.8,
+            "median_abs_s": 18.8,
+            "min_abs_s": 18.8,
+            "min_overlap_s": 41.2,
+            "n": 66
+          },
+          "sw17_186a|186b": {
+            "max_abs_s": 7.0,
+            "median_abs_s": 7.0,
+            "min_abs_s": 7.0,
+            "min_overlap_s": 53.0,
+            "n": 144
+          },
+          "sw19_244a|245a": {
+            "max_abs_s": 6.2,
+            "median_abs_s": 6.2,
+            "min_abs_s": 6.2,
+            "min_overlap_s": 53.8,
+            "n": 148
+          },
+          "sw19_254a|255b": {
+            "max_abs_s": 16.8,
+            "median_abs_s": 16.8,
+            "min_abs_s": 16.8,
+            "min_overlap_s": 43.2,
+            "n": 157
+          },
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          },
+          "sw19_255b|255c": {
+            "max_abs_s": 16.8,
+            "median_abs_s": 16.8,
+            "min_abs_s": 16.8,
+            "min_overlap_s": 43.2,
+            "n": 204
+          }
+        },
+        "dates": 5,
+        "dates_ge100": 4,
+        "exclusions": {
+          "B alignment": 9722,
+          "eligible": 1012,
+          "flag coverage": 2,
+          "history coverage": 35,
+          "mask/depth": 1947,
+          "shallow": 1044
+        },
+        "n": 1012,
+        "pairs": 7
+      },
+      "25": {
+        "by_pair": {
+          "sw05_199a|199c": {
+            "max_abs_s": 25.0,
+            "median_abs_s": 25.0,
+            "min_abs_s": 25.0,
+            "min_overlap_s": 35.0,
+            "n": 106
+          },
+          "sw05_199b|199c": {
+            "max_abs_s": 3.0,
+            "median_abs_s": 3.0,
+            "min_abs_s": 3.0,
+            "min_overlap_s": 57.0,
+            "n": 149
+          },
+          "sw17_182a|182b": {
+            "max_abs_s": 18.8,
+            "median_abs_s": 18.8,
+            "min_abs_s": 18.8,
+            "min_overlap_s": 41.2,
+            "n": 66
+          },
+          "sw17_186a|186b": {
+            "max_abs_s": 7.0,
+            "median_abs_s": 7.0,
+            "min_abs_s": 7.0,
+            "min_overlap_s": 53.0,
+            "n": 144
+          },
+          "sw19_241a|241b": {
+            "max_abs_s": 25.0,
+            "median_abs_s": 25.0,
+            "min_abs_s": 25.0,
+            "min_overlap_s": 35.0,
+            "n": 453
+          },
+          "sw19_244a|245a": {
+            "max_abs_s": 6.2,
+            "median_abs_s": 6.2,
+            "min_abs_s": 6.2,
+            "min_overlap_s": 53.8,
+            "n": 148
+          },
+          "sw19_254a|255b": {
+            "max_abs_s": 16.8,
+            "median_abs_s": 16.8,
+            "min_abs_s": 16.8,
+            "min_overlap_s": 43.2,
+            "n": 157
+          },
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          },
+          "sw19_255b|255c": {
+            "max_abs_s": 16.8,
+            "median_abs_s": 16.8,
+            "min_abs_s": 16.8,
+            "min_overlap_s": 43.2,
+            "n": 204
+          },
+          "sw19_259a|259b": {
+            "max_abs_s": 24.0,
+            "median_abs_s": 24.0,
+            "min_abs_s": 24.0,
+            "min_overlap_s": 36.0,
+            "n": 168
+          }
+        },
+        "dates": 7,
+        "dates_ge100": 6,
+        "exclusions": {
+          "B alignment": 7396,
+          "eligible": 1739,
+          "flag coverage": 2,
+          "history coverage": 50,
+          "mask/depth": 2758,
+          "shallow": 1817
+        },
+        "n": 1739,
+        "pairs": 10
+      },
+      "30": {
+        "by_pair": {
+          "sw05_199a|199b": {
+            "max_abs_s": 28.0,
+            "median_abs_s": 28.0,
+            "min_abs_s": 28.0,
+            "min_overlap_s": 32.0,
+            "n": 172
+          },
+          "sw05_199a|199c": {
+            "max_abs_s": 25.0,
+            "median_abs_s": 25.0,
+            "min_abs_s": 25.0,
+            "min_overlap_s": 35.0,
+            "n": 106
+          },
+          "sw05_199b|199c": {
+            "max_abs_s": 3.0,
+            "median_abs_s": 3.0,
+            "min_abs_s": 3.0,
+            "min_overlap_s": 57.0,
+            "n": 149
+          },
+          "sw17_182a|182b": {
+            "max_abs_s": 18.8,
+            "median_abs_s": 18.8,
+            "min_abs_s": 18.8,
+            "min_overlap_s": 41.2,
+            "n": 66
+          },
+          "sw17_186a|186b": {
+            "max_abs_s": 7.0,
+            "median_abs_s": 7.0,
+            "min_abs_s": 7.0,
+            "min_overlap_s": 53.0,
+            "n": 144
+          },
+          "sw19_241a|241b": {
+            "max_abs_s": 25.0,
+            "median_abs_s": 25.0,
+            "min_abs_s": 25.0,
+            "min_overlap_s": 35.0,
+            "n": 453
+          },
+          "sw19_244a|245a": {
+            "max_abs_s": 6.2,
+            "median_abs_s": 6.2,
+            "min_abs_s": 6.2,
+            "min_overlap_s": 53.8,
+            "n": 148
+          },
+          "sw19_254a|255b": {
+            "max_abs_s": 16.8,
+            "median_abs_s": 16.8,
+            "min_abs_s": 16.8,
+            "min_overlap_s": 43.2,
+            "n": 157
+          },
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          },
+          "sw19_255b|255c": {
+            "max_abs_s": 16.8,
+            "median_abs_s": 16.8,
+            "min_abs_s": 16.8,
+            "min_overlap_s": 43.2,
+            "n": 204
+          },
+          "sw19_259a|259b": {
+            "max_abs_s": 24.0,
+            "median_abs_s": 24.0,
+            "min_abs_s": 24.0,
+            "min_overlap_s": 36.0,
+            "n": 168
+          }
+        },
+        "dates": 7,
+        "dates_ge100": 6,
+        "exclusions": {
+          "B alignment": 6597,
+          "eligible": 1911,
+          "flag coverage": 2,
+          "history coverage": 55,
+          "mask/depth": 2776,
+          "shallow": 2421
+        },
+        "n": 1911,
+        "pairs": 11
+      },
+      "5": {
+        "by_pair": {
+          "sw05_199b|199c": {
+            "max_abs_s": 3.0,
+            "median_abs_s": 3.0,
+            "min_abs_s": 3.0,
+            "min_overlap_s": 57.0,
+            "n": 149
+          },
+          "sw19_254a|255c": {
+            "max_abs_s": 0.0,
+            "median_abs_s": 0.0,
+            "min_abs_s": 0.0,
+            "min_overlap_s": 60.0,
+            "n": 144
+          }
+        },
+        "dates": 2,
+        "dates_ge100": 2,
+        "exclusions": {
+          "B alignment": 12731,
+          "eligible": 293,
+          "history coverage": 10,
+          "mask/depth": 204,
+          "shallow": 524
+        },
+        "n": 293,
+        "pairs": 2
+      }
+    },
+    "nearest_grid_offset": {
+      "sw05_199a|199b": {
+        "date": "2005-07-18",
+        "max_abs_s": 28.0,
+        "median_abs_s": 28.0,
+        "min_abs_s": 28.0,
+        "within30": 799
+      },
+      "sw05_199a|199c": {
+        "date": "2005-07-18",
+        "max_abs_s": 25.0,
+        "median_abs_s": 25.0,
+        "min_abs_s": 25.0,
+        "within30": 772
+      },
+      "sw05_199b|199c": {
+        "date": "2005-07-18",
+        "max_abs_s": 3.0,
+        "median_abs_s": 3.0,
+        "min_abs_s": 3.0,
+        "within30": 665
+      },
+      "sw17_182a|182b": {
+        "date": "2017-07-01",
+        "max_abs_s": 18.8,
+        "median_abs_s": 18.8,
+        "min_abs_s": 18.8,
+        "within30": 743
+      },
+      "sw17_186a|186b": {
+        "date": "2017-07-05",
+        "max_abs_s": 7.0,
+        "median_abs_s": 7.0,
+        "min_abs_s": 7.0,
+        "within30": 724
+      },
+      "sw19_241a|241b": {
+        "date": "2019-08-29/30",
+        "max_abs_s": 25.0,
+        "median_abs_s": 25.0,
+        "min_abs_s": 25.0,
+        "within30": 1254
+      },
+      "sw19_244a|245a": {
+        "date": "2019-09-02",
+        "max_abs_s": 6.2,
+        "median_abs_s": 6.2,
+        "min_abs_s": 6.2,
+        "within30": 632
+      },
+      "sw19_254a|255b": {
+        "date": "2019-09-12",
+        "max_abs_s": 16.8,
+        "median_abs_s": 16.8,
+        "min_abs_s": 16.8,
+        "within30": 418
+      },
+      "sw19_254a|255c": {
+        "date": "2019-09-12",
+        "max_abs_s": 0.0,
+        "median_abs_s": 0.0,
+        "min_abs_s": 0.0,
+        "within30": 366
+      },
+      "sw19_255b|255c": {
+        "date": "2019-09-12",
+        "max_abs_s": 16.8,
+        "median_abs_s": 16.8,
+        "min_abs_s": 16.8,
+        "within30": 492
+      },
+      "sw19_259a|259b": {
+        "date": "2019-09-16",
+        "max_abs_s": 24.0,
+        "median_abs_s": 24.0,
+        "min_abs_s": 24.0,
+        "within30": 300
+      }
+    }
+  },
+  "simulation": {
+    "expected_oracle": {
+      "0": {
+        "J": 1.0122740909437498,
+        "gain": 0.0,
+        "oracle": 1.0122740909437498,
+        "relative_gain": 0.0
+      },
+      "0.05": {
+        "J": 1.0122740909437498,
+        "gain": 0.00030816547203138533,
+        "oracle": 1.0119659254717184,
+        "relative_gain": 0.0003044288842205579
+      },
+      "0.1": {
+        "J": 1.0122740909437498,
+        "gain": 0.0012166201708116997,
+        "oracle": 1.011057470772938,
+        "relative_gain": 0.0012018683296313914
+      },
+      "0.2": {
+        "J": 1.0122740909437498,
+        "gain": 0.004789639727639017,
+        "oracle": 1.0074844512161107,
+        "relative_gain": 0.004731564079817161
+      },
+      "0.3": {
+        "J": 1.0122740909437498,
+        "gain": 0.01070104838737751,
+        "oracle": 1.0015730425563723,
+        "relative_gain": 0.010571295346896464
+      },
+      "0.4": {
+        "J": 1.0122740909437498,
+        "gain": 0.019016755230908178,
+        "oracle": 0.9932573357128416,
+        "relative_gain": 0.018786172046721786
+      }
+    },
+    "limitations": "Known marginals, synthetic cases, no actual decoy or learned marginal refit, no date heterogeneity; planning only.",
+    "min_tested_dates_80pct": {
+      "0": {
+        "1": null,
+        "5": null
+      },
+      "0.05": {
+        "1": null,
+        "5": null
+      },
+      "0.1": {
+        "1": null,
+        "5": null
+      },
+      "0.2": {
+        "1": null,
+        "5": null
+      },
+      "0.3": {
+        "1": null,
+        "5": null
+      },
+      "0.4": {
+        "1": 12,
+        "5": null
+      }
+    },
+    "simulations": [
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.005758803412266608,
+          -0.0013014453724203624,
+          0.00295170597132471
+        ],
+        "individual_gates": {
+          "bootstrap": 1,
+          "positive_dates": 16,
+          "positive_theta": 53,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 1.0,
+        "n_dates": 5,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0055915028941795775,
+          -0.0012959853601769863,
+          0.002876213703754521
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.01182335561433146,
+          -0.0019654847000531773,
+          0.006446203608081116
+        ],
+        "individual_gates": {
+          "bootstrap": 2,
+          "positive_dates": 17,
+          "positive_theta": 61,
+          "relative_gain": 2,
+          "support": 177
+        },
+        "median_positive_dates": 2.0,
+        "n_dates": 5,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.011700876030194573,
+          -0.001962795944350202,
+          0.00577381073172666
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.00582966185908652,
+          -0.0008336524186657313,
+          0.006549250039830019
+        ],
+        "individual_gates": {
+          "bootstrap": 6,
+          "positive_dates": 33,
+          "positive_theta": 103,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 2.0,
+        "n_dates": 5,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.005680895161728397,
+          -0.0008521356369728763,
+          0.006713890947598233
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.011204336082510619,
+          -0.001997750566065437,
+          0.005365261906359149
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 26,
+          "positive_theta": 87,
+          "relative_gain": 0,
+          "support": 173
+        },
+        "median_positive_dates": 1.5,
+        "n_dates": 5,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.011275204454304074,
+          -0.0019233575682650805,
+          0.005144524914082481
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.00525864993355923,
+          -0.0005860785234943823,
+          0.007599241630195523
+        ],
+        "individual_gates": {
+          "bootstrap": 11,
+          "positive_dates": 50,
+          "positive_theta": 135,
+          "relative_gain": 3,
+          "support": 200
+        },
+        "median_positive_dates": 3.0,
+        "n_dates": 5,
+        "pass_rate": 0.005,
+        "pass_wilson95": [
+          0.0008831687156009814,
+          0.02777370439789293
+        ],
+        "passes": 1,
+        "relative_gain_quantiles": [
+          -0.005269869326916028,
+          -0.0005786037974131427,
+          0.0076189566398616425
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.00985512132600171,
+          -0.0014301145006301863,
+          0.0087247948853628
+        ],
+        "individual_gates": {
+          "bootstrap": 8,
+          "positive_dates": 36,
+          "positive_theta": 121,
+          "relative_gain": 2,
+          "support": 182
+        },
+        "median_positive_dates": 2.0,
+        "n_dates": 5,
+        "pass_rate": 0.005,
+        "pass_wilson95": [
+          0.0008831687156009814,
+          0.02777370439789293
+        ],
+        "passes": 1,
+        "relative_gain_quantiles": [
+          -0.009402814376522454,
+          -0.0014054169542729285,
+          0.00824547600884296
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.003825718841130205,
+          0.002358690385591766,
+          0.01572041517621383
+        ],
+        "individual_gates": {
+          "bootstrap": 38,
+          "positive_dates": 86,
+          "positive_theta": 185,
+          "relative_gain": 19,
+          "support": 200
+        },
+        "median_positive_dates": 3.0,
+        "n_dates": 5,
+        "pass_rate": 0.075,
+        "pass_wilson95": [
+          0.04597491718438201,
+          0.12004361023629456
+        ],
+        "passes": 15,
+        "relative_gain_quantiles": [
+          -0.0036602761187328994,
+          0.0024303610428601007,
+          0.015765954667747675
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.008128088826482853,
+          0.0011989318707195662,
+          0.020121366789696116
+        ],
+        "individual_gates": {
+          "bootstrap": 22,
+          "positive_dates": 66,
+          "positive_theta": 165,
+          "relative_gain": 22,
+          "support": 194
+        },
+        "median_positive_dates": 3.0,
+        "n_dates": 5,
+        "pass_rate": 0.055,
+        "pass_wilson95": [
+          0.03098534170345884,
+          0.0957869987723084
+        ],
+        "passes": 11,
+        "relative_gain_quantiles": [
+          -0.008787247943474071,
+          0.0011837092760085962,
+          0.01986889198552535
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0007448651542337837,
+          0.008854888035818055,
+          0.026488664454624167
+        ],
+        "individual_gates": {
+          "bootstrap": 82,
+          "positive_dates": 139,
+          "positive_theta": 198,
+          "relative_gain": 88,
+          "support": 199
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 5,
+        "pass_rate": 0.275,
+        "pass_wilson95": [
+          0.21779700329307355,
+          0.34068339357669647
+        ],
+        "passes": 55,
+        "relative_gain_quantiles": [
+          -0.0007433150588031505,
+          0.008839133462906278,
+          0.026953519894288746
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.004139427985681582,
+          0.007493648023281752,
+          0.03031326292406008
+        ],
+        "individual_gates": {
+          "bootstrap": 51,
+          "positive_dates": 97,
+          "positive_theta": 195,
+          "relative_gain": 76,
+          "support": 191
+        },
+        "median_positive_dates": 3.0,
+        "n_dates": 5,
+        "pass_rate": 0.22,
+        "pass_wilson95": [
+          0.16816538358833258,
+          0.28238799918293667
+        ],
+        "passes": 44,
+        "relative_gain_quantiles": [
+          -0.004235441027415694,
+          0.007475178846912405,
+          0.028334207369095466
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.002077103790162461,
+          0.017975974259750494,
+          0.035861990307972394
+        ],
+        "individual_gates": {
+          "bootstrap": 125,
+          "positive_dates": 167,
+          "positive_theta": 200,
+          "relative_gain": 153,
+          "support": 200
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 5,
+        "pass_rate": 0.585,
+        "pass_wilson95": [
+          0.5157391490134403,
+          0.6510571455024242
+        ],
+        "passes": 117,
+        "relative_gain_quantiles": [
+          0.002021849087210091,
+          0.017693842980322956,
+          0.035504212375426655
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0037747790475110786,
+          0.014665447319754742,
+          0.041075994788889715
+        ],
+        "individual_gates": {
+          "bootstrap": 78,
+          "positive_dates": 139,
+          "positive_theta": 199,
+          "relative_gain": 136,
+          "support": 195
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 5,
+        "pass_rate": 0.345,
+        "pass_wilson95": [
+          0.2825979437674894,
+          0.4132441074094632
+        ],
+        "passes": 69,
+        "relative_gain_quantiles": [
+          -0.0037786596122128167,
+          0.014606970211489026,
+          0.0371395275757963
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0029257362165469878,
+          -0.0006253759854039365,
+          0.0022625045602121716
+        ],
+        "individual_gates": {
+          "bootstrap": 2,
+          "positive_dates": 25,
+          "positive_theta": 58,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 2.0,
+        "n_dates": 8,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.002813103973823164,
+          -0.0006155592056699022,
+          0.0021572105628680166
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.004972802841035198,
+          -0.0015735778058599478,
+          0.0038159318294634613
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 14,
+          "positive_theta": 54,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 2.5,
+        "n_dates": 8,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.00464175376263921,
+          -0.001548953799475112,
+          0.0035557818317979335
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0026309341915188096,
+          -0.0006018231337494365,
+          0.003990860390983272
+        ],
+        "individual_gates": {
+          "bootstrap": 1,
+          "positive_dates": 25,
+          "positive_theta": 116,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 8,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.002669294900286835,
+          -0.0005952988785217677,
+          0.0037448660984648256
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.005758070689769448,
+          -0.0012384500177518645,
+          0.005518586880186655
+        ],
+        "individual_gates": {
+          "bootstrap": 1,
+          "positive_dates": 19,
+          "positive_theta": 104,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 3.0,
+        "n_dates": 8,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.00566615028471683,
+          -0.001224399373208284,
+          0.0053227842374750315
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.002517367804234408,
+          1.6358971041317838e-05,
+          0.006916034878958671
+        ],
+        "individual_gates": {
+          "bootstrap": 11,
+          "positive_dates": 37,
+          "positive_theta": 159,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 8,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.002503322841865811,
+          1.601008456461979e-05,
+          0.006853773122544537
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.004669056122040068,
+          -0.000841728343148225,
+          0.00808500306255238
+        ],
+        "individual_gates": {
+          "bootstrap": 7,
+          "positive_dates": 40,
+          "positive_theta": 126,
+          "relative_gain": 2,
+          "support": 200
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 8,
+        "pass_rate": 0.01,
+        "pass_wilson95": [
+          0.0027466581335444384,
+          0.0357217617161768
+        ],
+        "passes": 2,
+        "relative_gain_quantiles": [
+          -0.004653516769711615,
+          -0.0008122839771938868,
+          0.00797590156573976
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0014998783224833786,
+          0.003436096451671415,
+          0.012923677216142694
+        ],
+        "individual_gates": {
+          "bootstrap": 37,
+          "positive_dates": 100,
+          "positive_theta": 199,
+          "relative_gain": 12,
+          "support": 200
+        },
+        "median_positive_dates": 5.5,
+        "n_dates": 8,
+        "pass_rate": 0.045,
+        "pass_wilson95": [
+          0.023852543001492997,
+          0.0832967040018196
+        ],
+        "passes": 9,
+        "relative_gain_quantiles": [
+          -0.0015284118830124031,
+          0.0033396760592078216,
+          0.012326183735790298
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.003976389134499776,
+          0.002129858096369071,
+          0.015339250909742471
+        ],
+        "individual_gates": {
+          "bootstrap": 15,
+          "positive_dates": 56,
+          "positive_theta": 191,
+          "relative_gain": 14,
+          "support": 200
+        },
+        "median_positive_dates": 5.0,
+        "n_dates": 8,
+        "pass_rate": 0.03,
+        "pass_wilson95": [
+          0.013820314340111346,
+          0.06389429245451925
+        ],
+        "passes": 6,
+        "relative_gain_quantiles": [
+          -0.003918267331722057,
+          0.002097233675043535,
+          0.014998889247211284
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.0013676642113865873,
+          0.009516758893761953,
+          0.02101708097966485
+        ],
+        "individual_gates": {
+          "bootstrap": 101,
+          "positive_dates": 156,
+          "positive_theta": 200,
+          "relative_gain": 90,
+          "support": 200
+        },
+        "median_positive_dates": 6.0,
+        "n_dates": 8,
+        "pass_rate": 0.34,
+        "pass_wilson95": [
+          0.27791545970908793,
+          0.4081150447316374
+        ],
+        "passes": 68,
+        "relative_gain_quantiles": [
+          0.0013827153625001584,
+          0.009418157192412235,
+          0.020302095713457025
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0013169441223378256,
+          0.008555827149254222,
+          0.02551970593410742
+        ],
+        "individual_gates": {
+          "bootstrap": 58,
+          "positive_dates": 106,
+          "positive_theta": 197,
+          "relative_gain": 86,
+          "support": 200
+        },
+        "median_positive_dates": 6.0,
+        "n_dates": 8,
+        "pass_rate": 0.215,
+        "pass_wilson95": [
+          0.1637187625450758,
+          0.27702307348996613
+        ],
+        "passes": 43,
+        "relative_gain_quantiles": [
+          -0.0014029307748370566,
+          0.008581421226887962,
+          0.024439023317555385
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.008195940694565905,
+          0.01812227812737216,
+          0.03299694562323191
+        ],
+        "individual_gates": {
+          "bootstrap": 164,
+          "positive_dates": 178,
+          "positive_theta": 200,
+          "relative_gain": 184,
+          "support": 200
+        },
+        "median_positive_dates": 7.0,
+        "n_dates": 8,
+        "pass_rate": 0.725,
+        "pass_wilson95": [
+          0.6593166064233035,
+          0.7822029967069265
+        ],
+        "passes": 145,
+        "relative_gain_quantiles": [
+          0.008207683878082152,
+          0.01773642411972886,
+          0.032114484438004035
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.002741555828910946,
+          0.017591453176161696,
+          0.03890436678520287
+        ],
+        "individual_gates": {
+          "bootstrap": 122,
+          "positive_dates": 155,
+          "positive_theta": 200,
+          "relative_gain": 162,
+          "support": 200
+        },
+        "median_positive_dates": 6.0,
+        "n_dates": 8,
+        "pass_rate": 0.54,
+        "pass_wilson95": [
+          0.4708228918895333,
+          0.6076694820002854
+        ],
+        "passes": 108,
+        "relative_gain_quantiles": [
+          0.002837641771772672,
+          0.017328260308061946,
+          0.03677492803218914
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0017084358101806115,
+          -0.000592387246720431,
+          0.001489870076396589
+        ],
+        "individual_gates": {
+          "bootstrap": 1,
+          "positive_dates": 5,
+          "positive_theta": 53,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 2.0,
+        "n_dates": 12,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0017449989097525122,
+          -0.0005721806654622142,
+          0.0014238261446382183
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0036712060309416266,
+          -0.0010296555452759398,
+          0.0017215233437672848
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 2,
+          "positive_theta": 64,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 4.0,
+        "n_dates": 12,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0035829938961933106,
+          -0.001012444108238534,
+          0.0015877011700263029
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0022584458790243234,
+          -0.00045404571182014464,
+          0.0020057771299825983
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 6,
+          "positive_theta": 118,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 5.0,
+        "n_dates": 12,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0021773607937123772,
+          -0.0004432396132151422,
+          0.001961937290704793
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.003651908906464701,
+          -0.0008198782327178873,
+          0.0031600431426661527
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 5,
+          "positive_theta": 109,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 5.0,
+        "n_dates": 12,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.003798209650387343,
+          -0.0007901404891744563,
+          0.002954732506189345
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0013754358647948951,
+          0.0003357085731109701,
+          0.003531974090487259
+        ],
+        "individual_gates": {
+          "bootstrap": 3,
+          "positive_dates": 32,
+          "positive_theta": 175,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 7.0,
+        "n_dates": 12,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0014096471131479515,
+          0.0003258040492893358,
+          0.003576617972638863
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0030047514890483235,
+          -0.00032129446397213823,
+          0.005212294614909906
+        ],
+        "individual_gates": {
+          "bootstrap": 2,
+          "positive_dates": 13,
+          "positive_theta": 146,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 6.0,
+        "n_dates": 12,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.003021766273437191,
+          -0.0003152011966988099,
+          0.005285660466057158
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -4.482593137353982e-05,
+          0.0036675772063030493,
+          0.011317003116953696
+        ],
+        "individual_gates": {
+          "bootstrap": 49,
+          "positive_dates": 82,
+          "positive_theta": 200,
+          "relative_gain": 8,
+          "support": 200
+        },
+        "median_positive_dates": 8.0,
+        "n_dates": 12,
+        "pass_rate": 0.03,
+        "pass_wilson95": [
+          0.013820314340111346,
+          0.06389429245451925
+        ],
+        "passes": 6,
+        "relative_gain_quantiles": [
+          -4.460306959502489e-05,
+          0.0036009244317507065,
+          0.011116788414738383
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0014409311749470706,
+          0.0032155348538249425,
+          0.01313381225502542
+        ],
+        "individual_gates": {
+          "bootstrap": 28,
+          "positive_dates": 42,
+          "positive_theta": 195,
+          "relative_gain": 17,
+          "support": 200
+        },
+        "median_positive_dates": 7.0,
+        "n_dates": 12,
+        "pass_rate": 0.05,
+        "pass_wilson95": [
+          0.02738264560076393,
+          0.08957814813877599
+        ],
+        "passes": 10,
+        "relative_gain_quantiles": [
+          -0.0013977582707649211,
+          0.0031191767139501286,
+          0.012516760740887117
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.0024541768812859385,
+          0.010088103948561675,
+          0.020049218374731243
+        ],
+        "individual_gates": {
+          "bootstrap": 144,
+          "positive_dates": 137,
+          "positive_theta": 200,
+          "relative_gain": 99,
+          "support": 200
+        },
+        "median_positive_dates": 9.0,
+        "n_dates": 12,
+        "pass_rate": 0.395,
+        "pass_wilson95": [
+          0.32984101013207967,
+          0.46411650840714636
+        ],
+        "passes": 79,
+        "relative_gain_quantiles": [
+          0.002447923357847512,
+          0.009941408244362772,
+          0.019608357022156624
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.001334404961448085,
+          0.008985697675771004,
+          0.02254392509837716
+        ],
+        "individual_gates": {
+          "bootstrap": 87,
+          "positive_dates": 101,
+          "positive_theta": 200,
+          "relative_gain": 86,
+          "support": 200
+        },
+        "median_positive_dates": 9.0,
+        "n_dates": 12,
+        "pass_rate": 0.26,
+        "pass_wilson95": [
+          0.20413830063574687,
+          0.32490745602534116
+        ],
+        "passes": 52,
+        "relative_gain_quantiles": [
+          0.001327476134664565,
+          0.008941948515246472,
+          0.02153454504468448
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.008817847303386585,
+          0.01836861182344649,
+          0.02996541151553456
+        ],
+        "individual_gates": {
+          "bootstrap": 190,
+          "positive_dates": 185,
+          "positive_theta": 200,
+          "relative_gain": 190,
+          "support": 200
+        },
+        "median_positive_dates": 10.0,
+        "n_dates": 12,
+        "pass_rate": 0.88,
+        "pass_wilson95": [
+          0.8276574790170326,
+          0.9180200729362449
+        ],
+        "passes": 176,
+        "relative_gain_quantiles": [
+          0.00884405818545435,
+          0.018363702653504396,
+          0.029655493785362357
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.00511913595078558,
+          0.01760733679852875,
+          0.030969056341064283
+        ],
+        "individual_gates": {
+          "bootstrap": 157,
+          "positive_dates": 152,
+          "positive_theta": 200,
+          "relative_gain": 171,
+          "support": 200
+        },
+        "median_positive_dates": 9.0,
+        "n_dates": 12,
+        "pass_rate": 0.65,
+        "pass_wilson95": [
+          0.5816346433604008,
+          0.7127117587264192
+        ],
+        "passes": 130,
+        "relative_gain_quantiles": [
+          0.0052183372197688125,
+          0.01728642651577545,
+          0.0306726509127865
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0015035592476950511,
+          -0.00033691070853612143,
+          0.0011105215749026523
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 1,
+          "positive_theta": 49,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 1.0,
+        "n_dates": 16,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0014384887137592925,
+          -0.00033135109679688216,
+          0.0011034317426976388
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0024754141715225718,
+          -0.0007833859057939548,
+          0.0014983598289206894
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 3,
+          "positive_theta": 55,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 5.0,
+        "n_dates": 16,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.002443544843772439,
+          -0.0007486368952025252,
+          0.0015409964988204873
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0013981327127506001,
+          -0.00011399879017338216,
+          0.0018616201120627389
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 3,
+          "positive_theta": 122,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 7.5,
+        "n_dates": 16,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0013544219746186555,
+          -0.0001146332224314085,
+          0.0017813155824684714
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.002662077309687778,
+          -0.0005794474465417067,
+          0.0032617056068129867
+        ],
+        "individual_gates": {
+          "bootstrap": 2,
+          "positive_dates": 7,
+          "positive_theta": 122,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 8.0,
+        "n_dates": 16,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0026737343408902727,
+          -0.000560038226473169,
+          0.0032825882920916073
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.001133607251592157,
+          0.0006917732587611129,
+          0.004705785691738971
+        ],
+        "individual_gates": {
+          "bootstrap": 19,
+          "positive_dates": 23,
+          "positive_theta": 180,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 9.0,
+        "n_dates": 16,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.001102836667590397,
+          0.0006814526499806747,
+          0.004611484900917749
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.002035960645495976,
+          0.0005205908313951381,
+          0.006222724124639147
+        ],
+        "individual_gates": {
+          "bootstrap": 4,
+          "positive_dates": 9,
+          "positive_theta": 168,
+          "relative_gain": 1,
+          "support": 200
+        },
+        "median_positive_dates": 9.0,
+        "n_dates": 16,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.001979307367906788,
+          0.0005197942686375016,
+          0.006311486139485939
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.00047122553023106183,
+          0.004150672141369074,
+          0.009677435939752437
+        ],
+        "individual_gates": {
+          "bootstrap": 79,
+          "positive_dates": 65,
+          "positive_theta": 199,
+          "relative_gain": 5,
+          "support": 200
+        },
+        "median_positive_dates": 11.0,
+        "n_dates": 16,
+        "pass_rate": 0.025,
+        "pass_wilson95": [
+          0.010724719651761264,
+          0.05717834040664198
+        ],
+        "passes": 5,
+        "relative_gain_quantiles": [
+          0.0004616501728926909,
+          0.004161767953827134,
+          0.009582256321361416
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.000501834384538275,
+          0.004607461345063169,
+          0.014787300827623518
+        ],
+        "individual_gates": {
+          "bootstrap": 36,
+          "positive_dates": 40,
+          "positive_theta": 198,
+          "relative_gain": 17,
+          "support": 200
+        },
+        "median_positive_dates": 10.0,
+        "n_dates": 16,
+        "pass_rate": 0.055,
+        "pass_wilson95": [
+          0.03098534170345884,
+          0.0957869987723084
+        ],
+        "passes": 11,
+        "relative_gain_quantiles": [
+          -0.0005029961949579507,
+          0.004551541891835513,
+          0.014331675848424659
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.004110031372488341,
+          0.00989090373796839,
+          0.01730683823715388
+        ],
+        "individual_gates": {
+          "bootstrap": 173,
+          "positive_dates": 147,
+          "positive_theta": 200,
+          "relative_gain": 97,
+          "support": 200
+        },
+        "median_positive_dates": 12.0,
+        "n_dates": 16,
+        "pass_rate": 0.41,
+        "pass_wilson95": [
+          0.34415674908482885,
+          0.4792354096630791
+        ],
+        "passes": 82,
+        "relative_gain_quantiles": [
+          0.004102427160298587,
+          0.009799105203294346,
+          0.017038399718994783
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.002035500529140951,
+          0.009732678439955709,
+          0.021478398505977603
+        ],
+        "individual_gates": {
+          "bootstrap": 123,
+          "positive_dates": 82,
+          "positive_theta": 200,
+          "relative_gain": 91,
+          "support": 200
+        },
+        "median_positive_dates": 11.0,
+        "n_dates": 16,
+        "pass_rate": 0.25,
+        "pass_wilson95": [
+          0.19508168006817497,
+          0.31434098312045833
+        ],
+        "passes": 50,
+        "relative_gain_quantiles": [
+          0.0020848854224798543,
+          0.009638905605856342,
+          0.020919174947676582
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.010373094501917512,
+          0.01917002006742376,
+          0.02783323946248306
+        ],
+        "individual_gates": {
+          "bootstrap": 197,
+          "positive_dates": 187,
+          "positive_theta": 200,
+          "relative_gain": 195,
+          "support": 200
+        },
+        "median_positive_dates": 14.0,
+        "n_dates": 16,
+        "pass_rate": 0.92,
+        "pass_wilson95": [
+          0.874010511732856,
+          0.9501594141102401
+        ],
+        "passes": 184,
+        "relative_gain_quantiles": [
+          0.010254032425524317,
+          0.01894792729398756,
+          0.027511796834370137
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.008655861265974415,
+          0.01836584928079887,
+          0.03377340454558412
+        ],
+        "individual_gates": {
+          "bootstrap": 188,
+          "positive_dates": 152,
+          "positive_theta": 200,
+          "relative_gain": 186,
+          "support": 200
+        },
+        "median_positive_dates": 12.0,
+        "n_dates": 16,
+        "pass_rate": 0.73,
+        "pass_wilson95": [
+          0.6645656480133157,
+          0.7867655018531416
+        ],
+        "passes": 146,
+        "relative_gain_quantiles": [
+          0.00895722254880605,
+          0.017984574496507245,
+          0.032413238089067056
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0012869488064153943,
+          -0.00017293898252278744,
+          0.0005138254000230292
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 1,
+          "positive_theta": 45,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 6.5,
+        "n_dates": 24,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0012921574318095395,
+          -0.0001713131641977229,
+          0.0005135558596740245
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0018340433214884024,
+          -0.0005212575002971898,
+          0.0010381480488813257
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 1,
+          "positive_theta": 65,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 7.0,
+        "n_dates": 24,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0018486355137226024,
+          -0.0005098027745498355,
+          0.0010313907869644496
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0010941192437681736,
+          -5.687663448781614e-08,
+          0.0013249865638444347
+        ],
+        "individual_gates": {
+          "bootstrap": 2,
+          "positive_dates": 2,
+          "positive_theta": 128,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 12.0,
+        "n_dates": 24,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0010779172481484322,
+          -5.5311224568733036e-08,
+          0.0013039688252940514
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.001668399123320155,
+          -4.0374035340714584e-05,
+          0.002026831809359056
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 0,
+          "positive_theta": 136,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 12.0,
+        "n_dates": 24,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.001659998249822912,
+          -3.922555620049642e-05,
+          0.0019604987155694073
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0004889414287067024,
+          0.0010149913371160246,
+          0.0030966584416734296
+        ],
+        "individual_gates": {
+          "bootstrap": 13,
+          "positive_dates": 9,
+          "positive_theta": 195,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 14.0,
+        "n_dates": 24,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0004802372501980569,
+          0.00100542513505013,
+          0.00314043260386507
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0014292889582264352,
+          0.0006362845849519719,
+          0.00488015572852656
+        ],
+        "individual_gates": {
+          "bootstrap": 6,
+          "positive_dates": 1,
+          "positive_theta": 175,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 13.0,
+        "n_dates": 24,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0014329731610448608,
+          0.0006208451972202461,
+          0.004643951323063892
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.0010646827888020662,
+          0.0042878897892867545,
+          0.008965220267826167
+        ],
+        "individual_gates": {
+          "bootstrap": 122,
+          "positive_dates": 52,
+          "positive_theta": 200,
+          "relative_gain": 2,
+          "support": 200
+        },
+        "median_positive_dates": 17.0,
+        "n_dates": 24,
+        "pass_rate": 0.01,
+        "pass_wilson95": [
+          0.0027466581335444384,
+          0.0357217617161768
+        ],
+        "passes": 2,
+        "relative_gain_quantiles": [
+          0.0010527149418733221,
+          0.004278171360275053,
+          0.008983434790953211
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.0003082265760704625,
+          0.004409120261546261,
+          0.010626032684484431
+        ],
+        "individual_gates": {
+          "bootstrap": 65,
+          "positive_dates": 11,
+          "positive_theta": 200,
+          "relative_gain": 8,
+          "support": 200
+        },
+        "median_positive_dates": 15.0,
+        "n_dates": 24,
+        "pass_rate": 0.02,
+        "pass_wilson95": [
+          0.0078044264163494685,
+          0.050287086905826436
+        ],
+        "passes": 4,
+        "relative_gain_quantiles": [
+          0.0003031413139641626,
+          0.004356075077403392,
+          0.010418161984072347
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.005022505039146259,
+          0.010485867375321152,
+          0.01756921113331173
+        ],
+        "individual_gates": {
+          "bootstrap": 199,
+          "positive_dates": 143,
+          "positive_theta": 200,
+          "relative_gain": 110,
+          "support": 200
+        },
+        "median_positive_dates": 18.0,
+        "n_dates": 24,
+        "pass_rate": 0.475,
+        "pass_wilson95": [
+          0.4069162264657108,
+          0.5440260398531525
+        ],
+        "passes": 95,
+        "relative_gain_quantiles": [
+          0.004971796046069573,
+          0.01037541401448491,
+          0.01723567385552547
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.0035033559902507764,
+          0.010305912130040132,
+          0.020161619489803374
+        ],
+        "individual_gates": {
+          "bootstrap": 164,
+          "positive_dates": 71,
+          "positive_theta": 200,
+          "relative_gain": 107,
+          "support": 200
+        },
+        "median_positive_dates": 17.0,
+        "n_dates": 24,
+        "pass_rate": 0.275,
+        "pass_wilson95": [
+          0.21779700329307355,
+          0.34068339357669647
+        ],
+        "passes": 55,
+        "relative_gain_quantiles": [
+          0.0035914615952606925,
+          0.010260186392452561,
+          0.019553469827348572
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.01197350672755417,
+          0.018528835032679797,
+          0.02818388048630793
+        ],
+        "individual_gates": {
+          "bootstrap": 200,
+          "positive_dates": 193,
+          "positive_theta": 200,
+          "relative_gain": 199,
+          "support": 200
+        },
+        "median_positive_dates": 20.0,
+        "n_dates": 24,
+        "pass_rate": 0.965,
+        "pass_wilson95": [
+          0.9295293884777092,
+          0.9829444579914328
+        ],
+        "passes": 193,
+        "relative_gain_quantiles": [
+          0.011998209220778672,
+          0.018383688510132792,
+          0.027278545874039727
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.010004480314899249,
+          0.018163567135193907,
+          0.030656821259186656
+        ],
+        "individual_gates": {
+          "bootstrap": 197,
+          "positive_dates": 153,
+          "positive_theta": 200,
+          "relative_gain": 194,
+          "support": 200
+        },
+        "median_positive_dates": 18.0,
+        "n_dates": 24,
+        "pass_rate": 0.74,
+        "pass_wilson95": [
+          0.6750925439746589,
+          0.7958616993642531
+        ],
+        "passes": 148,
+        "relative_gain_quantiles": [
+          0.009881978745308799,
+          0.018183923706103798,
+          0.029441046659307656
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.001072918463472602,
+          0.0,
+          0.0005464489966251438
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 1,
+          "positive_theta": 36,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 0.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0010605280058959645,
+          0.0,
+          0.0005310671051545552
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0014915908842592317,
+          -0.00021558316481048827,
+          0.0005182604193353177
+        ],
+        "individual_gates": {
+          "bootstrap": 1,
+          "positive_dates": 0,
+          "positive_theta": 46,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 5.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.001479426597460751,
+          -0.0002137079535598241,
+          0.0005046769298403031
+        ],
+        "true_theta": 0
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.0009261998785408439,
+          0.0,
+          0.0014195689251137093
+        ],
+        "individual_gates": {
+          "bootstrap": 2,
+          "positive_dates": 1,
+          "positive_theta": 146,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 17.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0009136396482339976,
+          0.0,
+          0.0014059891774371226
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.0013362152912422245,
+          0.0,
+          0.002145715306527013
+        ],
+        "individual_gates": {
+          "bootstrap": 0,
+          "positive_dates": 0,
+          "positive_theta": 134,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 16.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0013224001992366346,
+          0.0,
+          0.0021169859166883186
+        ],
+        "true_theta": 0.05
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          -0.00042730593719776433,
+          0.001002105274723688,
+          0.0034144127100480906
+        ],
+        "individual_gates": {
+          "bootstrap": 31,
+          "positive_dates": 5,
+          "positive_theta": 197,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 19.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0004253498234843421,
+          0.00097730516624718,
+          0.0033860427423852593
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          -0.001095728659971894,
+          0.0008053878520918045,
+          0.0034344364593775767
+        ],
+        "individual_gates": {
+          "bootstrap": 4,
+          "positive_dates": 0,
+          "positive_theta": 191,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 18.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          -0.0010970131872072343,
+          0.0007876787081387513,
+          0.0032684460781657577
+        ],
+        "true_theta": 0.1
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.002337229103125676,
+          0.004596528130625796,
+          0.008369402625866017
+        ],
+        "individual_gates": {
+          "bootstrap": 165,
+          "positive_dates": 48,
+          "positive_theta": 200,
+          "relative_gain": 0,
+          "support": 200
+        },
+        "median_positive_dates": 22.0,
+        "n_dates": 32,
+        "pass_rate": 0.0,
+        "pass_wilson95": [
+          1.734723475976807e-18,
+          0.018845326377266575
+        ],
+        "passes": 0,
+        "relative_gain_quantiles": [
+          0.002350053319466424,
+          0.004566251458876962,
+          0.008202823983794271
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.0005734423070842842,
+          0.004713939414964506,
+          0.009794203991314277
+        ],
+        "individual_gates": {
+          "bootstrap": 99,
+          "positive_dates": 9,
+          "positive_theta": 200,
+          "relative_gain": 4,
+          "support": 200
+        },
+        "median_positive_dates": 20.0,
+        "n_dates": 32,
+        "pass_rate": 0.01,
+        "pass_wilson95": [
+          0.0027466581335444384,
+          0.0357217617161768
+        ],
+        "passes": 2,
+        "relative_gain_quantiles": [
+          0.0005688469836154423,
+          0.004666679678633237,
+          0.009525407689340164
+        ],
+        "true_theta": 0.2
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.005789096256366873,
+          0.010812380361749554,
+          0.015808626641503766
+        ],
+        "individual_gates": {
+          "bootstrap": 200,
+          "positive_dates": 142,
+          "positive_theta": 200,
+          "relative_gain": 122,
+          "support": 200
+        },
+        "median_positive_dates": 25.0,
+        "n_dates": 32,
+        "pass_rate": 0.48,
+        "pass_wilson95": [
+          0.411791663783233,
+          0.5489621492718576
+        ],
+        "passes": 96,
+        "relative_gain_quantiles": [
+          0.005614487162228279,
+          0.01067074346979906,
+          0.01546637139805107
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.004842322092784803,
+          0.009974337891715942,
+          0.01798512131064001
+        ],
+        "individual_gates": {
+          "bootstrap": 194,
+          "positive_dates": 53,
+          "positive_theta": 200,
+          "relative_gain": 99,
+          "support": 200
+        },
+        "median_positive_dates": 22.0,
+        "n_dates": 32,
+        "pass_rate": 0.2,
+        "pass_wilson95": [
+          0.15045200926098115,
+          0.2608551865653788
+        ],
+        "passes": 40,
+        "relative_gain_quantiles": [
+          0.00487290273496088,
+          0.009862785642373351,
+          0.017488895663127866
+        ],
+        "true_theta": 0.3
+      },
+      {
+        "block": 1,
+        "gain_quantiles": [
+          0.011695350699643932,
+          0.018781597911829505,
+          0.025705602892605636
+        ],
+        "individual_gates": {
+          "bootstrap": 200,
+          "positive_dates": 193,
+          "positive_theta": 200,
+          "relative_gain": 199,
+          "support": 200
+        },
+        "median_positive_dates": 27.0,
+        "n_dates": 32,
+        "pass_rate": 0.965,
+        "pass_wilson95": [
+          0.9295293884777092,
+          0.9829444579914328
+        ],
+        "passes": 193,
+        "relative_gain_quantiles": [
+          0.011590489971279582,
+          0.01858295189224221,
+          0.02548306186915607
+        ],
+        "true_theta": 0.4
+      },
+      {
+        "block": 5,
+        "gain_quantiles": [
+          0.009731025607806696,
+          0.018874938861467128,
+          0.02856552374329909
+        ],
+        "individual_gates": {
+          "bootstrap": 200,
+          "positive_dates": 145,
+          "positive_theta": 200,
+          "relative_gain": 194,
+          "support": 200
+        },
+        "median_positive_dates": 25.0,
+        "n_dates": 32,
+        "pass_rate": 0.72,
+        "pass_wilson95": [
+          0.6540769541334929,
+          0.7776311022605097
+        ],
+        "passes": 144,
+        "relative_gain_quantiles": [
+          0.009888075424486852,
+          0.018462863149298882,
+          0.027870373931654285
+        ],
+        "true_theta": 0.4
+      }
+    ],
+    "total_replicates": 14400
+  }
+}

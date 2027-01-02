@@ -1,0 +1,19 @@
+spare way by distance
+  earlier and later whale: +0.26 (+0.17 to +0.46), 1437 pairs, 380 later whales on 36 days
+  without 10 and 11 September 2018: +0.33 (+0.06 to +0.55), 148 pairs, 106 later whales on 34 days
+  less the usual course of the day and strangers at the spot: +0.26 (+0.19 to +0.54), 834 pairs, 241 later whales on 27 days
+  forecast 0.39 times the mean of the earlier whales: +9.2% of the squared error (+1.9% to +22.1%), 380 later whales
+  STANDS
+without a vote
+  9978 candidate pairs fail the first rule. If all of them were one whale, 1024 more would pass it, of 2717
+  without the 1024 pairs nearest to the limit: +0.17 (-0.08 to +0.32), 1693 pairs, 400 later whales on 24 days
+  without the 1024 pairs that speak loudest for a likeness: -0.50 (-0.59 to -0.27), 1693 pairs, 434 later whales on 29 days
+  the development seasons, spare way by distance, multiple learned on the test seasons
+  earlier and later whale: +0.34 (+0.22 to +0.46), 2302 pairs, 1005 later whales on 56 days
+  without 10 and 11 September 2018: +0.34 (+0.22 to +0.46), 2302 pairs, 1005 later whales on 56 days
+  less the usual course of the day and strangers at the spot: +0.26 (+0.16 to +0.36), 2290 pairs, 1004 later whales on 56 days
+  forecast 0.35 times the mean of the earlier whales: +13.3% of the squared error (+5.1% to +21.7%), 1005 later whales
+  STANDS
+  as published, on the later whales of the test above: forecast +12.3% (+5.0% to +21.9%, 377)
+  both whales nearer than 2 km: +0.43 (+0.26 to +0.65), 139 pairs, 81 later whales on 21 days
+  nearer than 2.5 km: +0.36 (+0.23 to +0.56), 279 pairs, 141 later whales on 29 days

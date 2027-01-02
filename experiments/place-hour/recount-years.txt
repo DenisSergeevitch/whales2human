@@ -1,0 +1,5 @@
+1436 whales with places in four minutes or more, 66 encounters
+  two whales of one recording, 12 degrees apart     835 pairs: +0.186 (+0.122 to +0.230, not widened)
+  another year, same hour                         54407 pairs: +0.006 (-0.012 to +0.030, not widened)
+  another year, same half-day tide               106516 pairs: +0.002 (-0.011 to +0.015, not widened)
+  another year, same daily tide                   53623 pairs: +0.000 (-0.020 to +0.028, not widened)

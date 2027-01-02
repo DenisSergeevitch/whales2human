@@ -1,0 +1,45 @@
+AFTER THE SCORE. None of this was planned, and none of it changes the verdict.
+
+Only hours at the floor
+  VAC2018-510: 5778 hours, 9.1 to 14.4 degrees; double trains with the recorder on deck: 0
+  VAC2019-510: 6067 hours, 7.5 to 14.0 degrees; double trains with the recorder on deck: 0
+  gap: -4.72% per degree (-5.53 to -3.90), 14 nights -4.79% per degree (-5.62 to -3.96), as low on 0.00% of 17030 pairs of wrong dates. IT FOLLOWS, CLOSER TOGETHER WHEN WARMER
+  pace: -9.75% per degree (-11.66 to -7.84), 14 nights -9.08% per degree (-11.13 to -7.03), as low on 0.00% of 17030 pairs of wrong dates
+
+Ordinary trains of the same two recorders, most of them sperm whales, the same months and steps
+  pace: +0.76% per degree (-3.38 to +4.90) 221 trains
+  spacing of the pulses where it is clear: +3.30% per degree (+0.06 to +6.54) 163 trains
+
+Gap against the temperature some hours before (-) or after (+) the train
+  -24 h: -2.87% per degree (-3.88 to -1.85)
+  -12 h: -2.86% per degree (-4.14 to -1.59)
+   -6 h: -2.74% per degree (-3.71 to -1.77)
+   +0 h: -4.72% per degree (-5.53 to -3.90)
+   +6 h: -2.99% per degree (-3.95 to -2.03)
+  +12 h: -3.30% per degree (-4.36 to -2.24)
+  +24 h: -2.60% per degree (-3.54 to -1.65)
+  close by: -3 h -3.37, -2 h -3.56, -1.5 h -3.60, -1 h -4.19, -0.75 h -4.46, -0.5 h -4.63, -0.25 h -4.67, +0 h -4.72, +0.25 h -4.58, +0.5 h -4.30, +0.75 h -4.01, +1 h -3.71, +1.5 h -3.32, +2 h -3.26, +3 h -3.03
+
+Pace of all slow trains of the tables, 1.5 to 3 s from click to click, whether their clicks are double or not
+  all: -10.22% per degree (-11.89 to -8.56), 768 trains
+  only those not in the test: -10.89% per degree (-12.31 to -9.47), 532 trains
+
+Gap with more taken out
+  loudness, pitch, number of clicks, height: -4.70% per degree (-5.49 to -3.91)
+  the pace of the train: -3.59% per degree (-4.75 to -2.43)
+  only the first train of each night: -4.93% per degree (-5.57 to -4.30)
+
+Correlation of gap and pace
+  VAC2018-510: +0.42, with the temperature taken out +0.10; hour and date taken out +0.41, the temperature too +0.10
+  VAC2019-510: +0.76, with the temperature taken out +0.23; hour and date taken out +0.74, the temperature too +0.29
+
+Pairs of trains, nothing taken out
+  gap, same night, one direction: -2.64% per degree (-5.07 to +0.66), 32 pairs on 23 nights, 0.9 hours apart in the middle
+  gap, same night, different directions: -4.36% per degree (-6.93 to -2.58), 193 pairs on 47 nights, 1.7 hours apart in the middle
+  gap, one night apart, one direction: -4.73% per degree (-5.61 to -3.41), 71 pairs on 32 nights, 23.9 hours apart in the middle
+  pace, same night, one direction: -1.12% per degree (-12.69 to +11.05), 32 pairs on 23 nights, 0.9 hours apart in the middle
+  pace, same night, different directions: -5.45% per degree (-10.47 to -1.61), 193 pairs on 47 nights, 1.7 hours apart in the middle
+  pace, one night apart, one direction: -9.91% per degree (-12.77 to -5.44), 71 pairs on 32 nights, 23.9 hours apart in the middle
+  gap, difference of the means of neighbouring nights: -3.69% per degree (-5.06 to -2.21), 89 pairs of nights
+
+Sound travels 0.23% faster per degree at 11 degrees, so an echo over a fixed way would come that much sooner

@@ -1,0 +1,6 @@
+verified rows, Y, split Y 236 140 19
+followed, MAEs 4432 280.324 258.689
+remote False A, B, I 159 68 0.02665
+remote True A, B, I 174 59 0.06471
+difference 0.03806
+control 4427 280.174 258.472 220.518

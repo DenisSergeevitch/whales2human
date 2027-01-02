@@ -1,0 +1,7 @@
+# How much could ambiguous mappings recover?
+
+@alitsvin with Codex. The [transfer plan](transfer-plan.md) requires unique mutual retrieval. On the same spent S-AEON recordings, enumerate alternative assignments to test whether that requirement alone could explain a shortfall. No change to the primary rule.
+
+Keep the original 21 test and 29 development cases, device and timestamp match, quality filter, single new lone track, common minute with ≥15° separation, and both strict pulse gaps <0.1 ms. Report unknown day status separately. Count supplied minute bearings and check both tracks have positive clicks in the same qualifying minute separately. For each case map both company tracks to distinct new tracks. First require interval IoU ≥0.80 on all three links to their old tracks, including the lone track. Then drop interval constraints entirely. Allow ties and nonmaxima in both. Enumerate ordered mappings before inspecting pulses or angles.
+
+Count cases with any mapping, multiple mappings, complete pulses, and success under every or any mapping. Missing pulses cannot demonstrate support. Empty sets contribute zero to both counts. Show distinct original company pairs and deployments with any success. An upper count below 11 test cases or two groups precludes the planned majority even under that relaxation. Otherwise distinguish guaranteed support from favorable choices. Bounds are casewise, allowing inconsistent reuse across cases. No identity, behavior or independent replication claim.

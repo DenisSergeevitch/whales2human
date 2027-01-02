@@ -1,0 +1,37 @@
+band clips outcome full0 partial0 full2 partial2
+near 1340 1352 pass-clean unclear unclear pass-both pass-clean
+near 1359 1387 pass-clean unclear unclear pass-both pass-clean
+near 1226 1254 pass-clean unclear unclear pass-both pass-clean
+near 1216 1240 pass-clean unclear unclear pass-both pass-clean
+near 1225 1253 close
+near 1304 1329 pass-clean unclear unclear pass-both pass-clean
+near 1222 1247 pass-clean unclear unclear pass-both pass-clean
+near 1366 1389 pass-clean unclear unclear pass-both pass-clean
+near 1337 1349 unclear unclear unclear pass-both pass-both
+near 1293 1316 pass-clean unclear unclear pass-both pass-clean
+far 1297 1321 unclear unclear unclear pass-both pass-clean
+far 1270 1282 unclear unclear unclear pass-both pass-clean
+far 1298 1322 unclear unclear unclear pass-both pass-clean
+far 1262 1273 pass-one unclear unclear pass-both pass-one
+far 1286 1289 pass-clean unclear unclear pass-both pass-clean
+far 1214 1238 pass-clean unclear unclear pass-both pass-clean
+far 1339 1351 unclear unclear unclear pass-both pass-one
+far 1368 1391 unclear unclear unclear pass-both pass-clean
+far 1224 1251 ./././lag
+far 1308 1333 pass-clean unclear unclear pass-both pass-clean
+far full0 {'unclear': 9}
+far full2 {'pass-both': 9}
+far observed {'./././lag': 1, 'pass-clean': 3, 'pass-one': 1, 'unclear': 5}
+far partial0 {'unclear': 9}
+far partial2 {'pass-clean': 7, 'pass-one': 2}
+near full0 {'unclear': 9}
+near full2 {'pass-both': 9}
+near observed {'close': 1, 'pass-clean': 8, 'unclear': 1}
+near partial0 {'unclear': 9}
+near partial2 {'pass-both': 1, 'pass-clean': 8}
+near rotations (pass, swap) [(5, 2), (4, 3), (2, 5), (1, 6), (1, 6), (2, 5), (4, 3), (5, 2)] of 72 24 32
+far rotations (pass, swap) [(2, 2), (2, 2), (1, 2), (1, 2), (2, 2), (2, 2), (1, 1), (1, 2)] of 72 12 15
+1340 1352 full2 strong edge correlations 1.0000 1.0000
+1340 1352 full2 early edge correlations 1.0000 1.0000
+1340 1352 partial2 strong edge correlations 0.7642 0.8947
+1340 1352 partial2 early edge correlations 0.8192 0.8902

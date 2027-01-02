@@ -1,0 +1,12 @@
+station 16, AMAR384: louder by 3 dB at  67 of 150 arrivals (45%), at the other 48 clocks 4 to 16%, 2.5, 3, 3.5 and 4 h behind 9 11 12 14%. Halves 54 and 36%
+station 16, AMAR510: louder by 3 dB at  72 of 128 arrivals (56%), at the other 48 clocks 14 to 32%, 2.5, 3, 3.5 and 4 h behind 23 25 17 16%. Halves 56 and 57%
+station 13, AMAR386: louder by 3 dB at  69 of 162 arrivals (43%), at the other 48 clocks 12 to 28%, 2.5, 3, 3.5 and 4 h behind 15 21 25 22%. Halves 31 and 54%
+station 13, AMAR507: louder by 3 dB at  57 of 126 arrivals (45%), at the other 48 clocks 15 to 33%, 2.5, 3, 3.5 and 4 h behind 15 23 17 22%. Halves 39 and 52%
+station 17, AMAR383: louder by 3 dB at  63 of 155 arrivals (41%), at the other 48 clocks 12 to 22%, 2.5, 3, 3.5 and 4 h behind 17 14 22 14%. Halves 44 and 37%
+station 17, AMAR505: louder by 3 dB at  44 of 125 arrivals (35%), at the other 48 clocks 11 to 25%, 2.5, 3, 3.5 and 4 h behind 24 17 20 18%. Halves 32 and 38%
+station 14, AMAR376: louder by 3 dB at  55 of 163 arrivals (34%), at the other 48 clocks 10 to 21%, 2.5, 3, 3.5 and 4 h behind 17 16 16 16%. Halves 26 and 42%
+station 14, AMAR504: louder by 3 dB at  48 of 129 arrivals (37%), at the other 48 clocks 13 to 33%, 2.5, 3, 3.5 and 4 h behind 23 17 25 27%. Halves 34 and 40%
+station 15, AMAR377: louder by 3 dB at  33 of 153 arrivals (22%), at the other 48 clocks 4 to 12%, 2.5, 3, 3.5 and 4 h behind 8 9 8 8%. Halves 20 and 23%
+station 15, AMAR506: louder by 3 dB at  33 of 127 arrivals (26%), at the other 48 clocks 6 to 21%, 2.5, 3, 3.5 and 4 h behind 9 15 13 13%. Halves 26 and 26%
+station 19, AMAR385: louder by 3 dB at  37 of 147 arrivals (25%), at the other 48 clocks 5 to 13%, 2.5, 3, 3.5 and 4 h behind 8 8 12 6%. Halves 19 and 31%
+station 19, AMAR509: louder by 3 dB at  60 of 136 arrivals (44%), at the other 48 clocks 17 to 37%, 2.5, 3, 3.5 and 4 h behind 27 29 31 35%. Halves 37 and 51%

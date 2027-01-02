@@ -1,0 +1,7 @@
+exact residual scores checked 1900
+permutations 12 distinct 3 unchanged 4, translated arrangements 25
+paired plant draws 60, checks 120, skip reasons 2
+tiny cases 120, price screens 720
+false omission envelope rejected
+marks per side 6 F L H D contains 4 1 2 2 True
+marks per side 9 F L H D contains 7 1 1 2 False

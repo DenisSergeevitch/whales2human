@@ -1,0 +1,5 @@
+first panel cues and nonempty clock intervals 691 11949
+retained side cues and nonempty clock intervals 691 14160
+nonoverlapping windows within direction at nominal 11
+states with strict identity minimum on F and F less prior 14114
+dates with a strict increase possible at some offset 1

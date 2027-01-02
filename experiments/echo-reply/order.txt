@@ -1,0 +1,7 @@
+30 assigned 1000
+30 surface hits 54 overlap now/previous, +8ms now/previous, in flight +0/+6ms 45 0 54 0 54 54
+30 surface resolved 74 overlap now/previous, +8ms now/previous, in flight +0/+6ms 51 0 62 0 74 74
+25 assigned 6944
+25 distinct hits 35 overlap now/previous, +8ms now/previous, in flight +0/+6ms 0 0 0 0 35 35
+25 distinct resolved 718 overlap now/previous, +8ms now/previous, in flight +0/+6ms 0 0 1 1 718 718
+1032 nominal decisions match including veto, four predictions, target and hits

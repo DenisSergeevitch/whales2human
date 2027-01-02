@@ -1,0 +1,4 @@
+1214 calls, 78 bouts, 17 tags
+all: +0.607, p 0.001, 17 tags
+one stage: +0.244, p 0.002, 11 tags
+all bouts, on the 11 tags of the second line only: +0.611

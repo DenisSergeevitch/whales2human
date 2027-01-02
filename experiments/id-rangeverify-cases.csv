@@ -1,0 +1,11 @@
+mic,sequence,old_candidates,tracks,tracks_under20,new_candidates,status,old_both,new_both,old_surface,new_surface,old_nearest,new_nearest,old_support,new_support
+A,2,3,4,0,4,low_support,correct,unverified,correct,unverified,correct,unverified,wrong,unverified
+A,6,3,4,0,3,low_support,correct,unverified,hold,hold,correct,unverified,correct,unverified
+A,7,3,4,0,4,low_support,correct,unverified,hold,hold,correct,unverified,correct,hold
+B,0,3,5,4,1,low_support,hold,unverified,hold,hold,correct,unverified,wrong,unverified
+B,1,5,5,2,2,low_support,hold,unverified,wrong,hold,correct,unverified,hold,unverified
+B,2,3,5,0,4,low_support,correct,unverified,hold,hold,correct,unverified,wrong,hold
+E,2,3,5,2,3,verified,correct,correct,hold,hold,correct,correct,hold,correct
+F,0,5,5,1,3,low_support,hold,hold,hold,unverified,wrong,unverified,wrong,unverified
+F,1,6,5,2,3,low_support,hold,hold,hold,hold,wrong,unverified,wrong,unverified
+F,2,3,5,2,3,verified,hold,hold,hold,hold,correct,correct,correct,correct

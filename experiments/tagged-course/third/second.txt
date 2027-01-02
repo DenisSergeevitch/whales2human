@@ -1,0 +1,4 @@
+061a with 061b: 84 minutes, +0.442
+061a with 061c: 53 minutes, +0.654
+090c with 090a: 178 minutes, +0.595
+090c with 090b: 162 minutes, +0.586

@@ -1,0 +1,51 @@
+$ pull.py GOM/gps.csv --plan
+582 forecasts, 275 and 307, 71 blocks of six hours; way to the companion: median 0.8 km
+  companion's track of another day: p <= .05 in 2%, p <= .01 in 0% of 120 seas, about 147 forecasts
+  closes 0% of the distance in an hour: found in 0% of 90 seas
+  closes 5% of the distance in an hour: found in 7% of 90 seas
+  closes 10% of the distance in an hour: found in 53% of 90 seas
+  closes 20% of the distance in an hour: found in 100% of 90 seas
+
+$ pull.py GOM/gps.csv --extra
+582 forecasts, 275 and 307, 71 blocks of six hours; way to the companion: median 0.8 km
+  both whales: closes +4.7% of the distance in an hour, removes +0.1% of the error, by chance -0.2% (to +0.2%), p 0.1298, 582 forecasts
+  -> not shown
+  only 2003GoM-Pma-00843 moving to the other: closes +9.2% of the distance in an hour, removes +0.6% of the error, by chance -0.3% (to +0.6%), p 0.0530, 275 forecasts
+  only 2013GoM-Pma-00840 moving to the other: closes -0.3% of the distance in an hour, removes -1.9% of the error, by chance -0.5% (to +0.7%), p 0.9530, 307 forecasts
+  0 to 1 km apart: closes -3.0% of the distance in an hour, removes -0.6% of the error, by chance -0.3% (to +0.5%), p 0.8300, 318 forecasts
+  1 to 8 km apart: closes +5.4% of the distance in an hour, removes +0.3% of the error, by chance -0.3% (to +0.5%), p 0.0690, 264 forecasts
+  2 to 8 km apart: closes +7.4% of the distance in an hour, removes +0.2% of the error, by chance -0.5% (to +0.8%), p 0.1410, 144 forecasts
+  2 hours ahead: closes +5.3% of the distance in an hour, removes +0.1% of the error, by chance -0.2% (to +0.2%), p 0.1290, 602 forecasts
+  3 hours ahead: closes +3.2% of the distance in an hour, removes -0.1% of the error, by chance -0.1% (to +0.2%), p 0.3360, 603 forecasts
+  4 satellites: closes +2.8% of the distance in an hour, removes -0.0% of the error, by chance -0.1% (to +0.2%), p 0.3010, 803 forecasts
+  without the companion's last hour in the forecast: closes +6.6% of the distance in an hour, removes +0.3% of the error, by chance -0.1% (to +0.3%), p 0.0470, 582 forecasts
+
+$ recount.py GOM/gps.csv
+361 moments with both; distance km: quartiles [0.1 0.8 1.8], over 5 km 0%
+   1 h: the vector shrinks by +16% (126 moments), by chance to +11%, p 0.0045
+   2 h: the vector shrinks by +39% (138 moments), by chance to +18%, p 0.0005
+   3 h: the vector shrinks by +54% (129 moments), by chance to +24%, p 0.0005
+   6 h: the vector shrinks by +58% (135 moments), by chance to +25%, p 0.0005
+  12 h: the vector shrinks by +78% (105 moments), by chance to +38%, p 0.0005
+
+$ recount.py GOC/gps.csv 4405883 4405910
+258 moments with both; distance km: quartiles [4.1 5.7 7.5], over 5 km 59%
+   1 h: the vector shrinks by +10% (169 moments), by chance to +7%, p 0.0125
+   2 h: the vector shrinks by +26% (212 moments), by chance to +14%, p 0.0005
+   3 h: the vector shrinks by +32% (202 moments), by chance to +16%, p 0.0005
+   6 h: the vector shrinks by +35% (191 moments), by chance to +28%, p 0.0160
+  12 h: the vector shrinks by +57% (181 moments), by chance to +36%, p 0.0020
+
+$ review.py   (after an internal review)
+days with both 24.959027777777617 blocks 71
+simultaneous 361 share >2km 0.23 >5km 0.00
+base run (np.float64(0.0006444153553724075), np.float64(0.04674986609330512), np.float64(0.14))
+true gap med 0.63 way med 0.81 corr beyond base 0.92 slope 0.88
+  s 0.05 as planned [p.01,p.05,mean w] [0.12 0.28 0.06] true gap [0.1  0.22 0.04]
+  s 0.08 as planned [p.01,p.05,mean w] [0.32 0.57 0.08] true gap [0.18 0.48 0.07]
+  s 0.1 as planned [p.01,p.05,mean w] [0.5  0.79 0.1 ] true gap [0.35 0.61 0.09]
+  s 0.15 as planned [p.01,p.05,mean w] [0.89 0.98 0.15] true gap [0.82 0.95 0.13]
+  s 0.2 as planned [p.01,p.05,mean w] [1.   1.   0.19] true gap [0.98 1.   0.18]
+1 h shrink 0.16 boot [0.03 0.3 ] 126 31
+2 h shrink 0.39 boot [0.22 0.56] 138 30
+3 h shrink 0.54 boot [0.42 0.68] 129 29

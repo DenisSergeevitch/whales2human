@@ -1,0 +1,53 @@
+CHECK 1. Conversations by the numbers of S19A (Bout) instead of a silence of 20 s
+own                                        pairs  1083 · seen 0.1533 · shuffled 0.1293 · p 0.0001
+own+talk                                   pairs  1083 · seen 0.1533 · shuffled 0.1457 · p 0.1170
+
+CHECK 2 TO 5
+own, as planned                            pairs  1095 · seen 0.1536 · shuffled 0.1335 · p 0.0009
+second whale wears the tag                 pairs   421 · seen 0.1811 · shuffled 0.1661 · p 0.0393
+second whale is another                    pairs   674 · seen 0.1391 · shuffled 0.1166 · p 0.0079
+5R1 and 5R2 as one type                    pairs  1095 · seen 0.1371 · shuffled 0.1143 · p 0.0003
+own last two calls                         pairs  1095 · seen 0.1536 · shuffled 0.1403 · p 0.0060
+own last call and stage                    pairs  1095 · seen 0.1536 · shuffled 0.1462 · p 0.1168
+own+talk                                   pairs  1095 · seen 0.1536 · shuffled 0.1482 · p 0.2222
+stages {'surface': 179, 'ascent': 157, 'shallow': 592, 'descent': 167}
+
+CHECK 6. Without calls credited to the whale with the tag on both tags of a pair
+such rows 102
+own                                        pairs  1085 · seen 0.1531 · shuffled 0.1334 · p 0.0016
+own+talk                                   pairs  1085 · seen 0.1531 · shuffled 0.1477 · p 0.2237
+
+CHECK 7. Joining and leaving
+takes the other's type against its own last 14 · leaves the type that both had 12 · one-sided coin 0.423
+by date, joined and left {'2014-04-24': (0, 0), '2014-04-29': (0, 0), '2015-03-02': (2, 1), '2015-03-19': (1, 2), '2015-03-26': (4, 2), '2015-03-31': (3, 0), '2015-04-01': (0, 2), '2015-04-07': (0, 1), '2015-04-10': (2, 2), '2016-04-24': (0, 0), '2016-05-12': (2, 2), '2016-05-13': (0, 0)}
+
+CHECK 8. Whose pulses does a call have that takes the other's type?
+takes the other's type: {'like its own calls': 4, 'like the other whale': 2, 'too alike or too few': 8}
+repeats its own, the other's differs: {'too alike or too few': 62, 'like its own calls': 38, 'like the other whale': 1}
+
+CHECK 9. Pairs of one type, seen and expected, by date
+2014-04-24 pairs 26 · alike 26 · expected mix 26.0 · own 26.0 · own+talk 26.0
+2014-04-29 pairs 14 · alike 6 · expected mix 6.0 · own 6.0 · own+talk 6.0
+2015-03-02 pairs 356 · alike 344 · expected mix 333.1 · own 341.3 · own+talk 344.0
+2015-03-19 pairs 82 · alike 70 · expected mix 69.5 · own 71.0 · own+talk 71.0
+2015-03-26 pairs 209 · alike 188 · expected mix 174.2 · own 184.3 · own+talk 185.6
+2015-03-31 pairs 142 · alike 133 · expected mix 119.2 · own 129.6 · own+talk 131.0
+2015-04-01 pairs 64 · alike 56 · expected mix 44.4 · own 54.0 · own+talk 56.0
+2015-04-07 pairs 18 · alike 16 · expected mix 16.0 · own 16.0 · own+talk 16.0
+2015-04-10 pairs 98 · alike 72 · expected mix 70.2 · own 70.7 · own+talk 70.7
+2016-04-24 pairs 6 · alike 6 · expected mix 6.0 · own 6.0 · own+talk 6.0
+2016-05-12 pairs 71 · alike 34 · expected mix 34.5 · own 33.8 · own+talk 35.3
+2016-05-13 pairs 9 · alike 4 · expected mix 4.0 · own 4.0 · own+talk 4.0
+all pairs 1095 · alike 955 · expected mix 903.1 · own 942.7 · own+talk 951.5
+
+CHECK 10. Largest share of copies by the strictest shuffle
+  0% copies: 0.995
+  2% copies: 0.835
+  4% copies: 0.605
+  6% copies: 0.300
+  8% copies: 0.115
+  10% copies: 0.025
+  12% copies: 0.045
+  14% copies: 0.005
+  16% copies: 0.000
+largest share of copies not ruled out by own+talk 12

@@ -1,0 +1,388 @@
+{
+  "waves": {
+    "W1": {
+      "selected": 6,
+      "both_families": 6,
+      "excluded": [],
+      "counts": {
+        "7.5": {
+          "single_only_family": 6,
+          "double_including_family": 6,
+          "both": 6,
+          "either": 6,
+          "neither": 0
+        },
+        "15": {
+          "single_only_family": 6,
+          "double_including_family": 6,
+          "both": 6,
+          "either": 6,
+          "neither": 0
+        },
+        "30": {
+          "single_only_family": 6,
+          "double_including_family": 6,
+          "both": 6,
+          "either": 6,
+          "neither": 0
+        }
+      }
+    },
+    "W2": {
+      "selected": 15,
+      "both_families": 10,
+      "excluded": [
+        "W2 row121",
+        "W2 row122",
+        "W2 row123",
+        "W2 row124",
+        "W2 row166"
+      ],
+      "counts": {
+        "7.5": {
+          "single_only_family": 10,
+          "double_including_family": 10,
+          "both": 10,
+          "either": 10,
+          "neither": 0
+        },
+        "15": {
+          "single_only_family": 10,
+          "double_including_family": 10,
+          "both": 10,
+          "either": 10,
+          "neither": 0
+        },
+        "30": {
+          "single_only_family": 10,
+          "double_including_family": 10,
+          "both": 10,
+          "either": 10,
+          "neither": 0
+        }
+      }
+    }
+  },
+  "rows": {
+    "W1 row22": {
+      "margin_ms": [
+        494.0326831705385,
+        54.0092808593107
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W1 row38": {
+      "margin_ms": [
+        942.703237859972,
+        107.10829847170041
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W1 row51": {
+      "margin_ms": [
+        586.0604596397366,
+        120.09921056838752
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W1 row52": {
+      "margin_ms": [
+        608.9073036396597,
+        114.91161144016684
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W1 row54": {
+      "margin_ms": [
+        641.9426180440952,
+        106.22314388503645
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W1 row56": {
+      "margin_ms": [
+        907.0543576439891,
+        224.12948165941353
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row29": {
+      "margin_ms": [
+        464.8600895924749,
+        154.44380238929455
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row30": {
+      "margin_ms": [
+        479.9911927104206,
+        150.4692358884433
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row47": {
+      "margin_ms": [
+        308.3111003138623,
+        255.85684384214892
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row51": {
+      "margin_ms": [
+        294.8468604755317,
+        274.4671581970156
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row239": {
+      "margin_ms": [
+        116.405829958695,
+        721.7157201685003
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row279": {
+      "margin_ms": [
+        719.7275683302391,
+        329.31276164947644
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row367": {
+      "margin_ms": [
+        764.4587895465266,
+        251.0763128609891
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row374": {
+      "margin_ms": [
+        215.02942056608595,
+        242.28202134192142
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row430": {
+      "margin_ms": [
+        180.9486850054002,
+        148.2791856225822
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    },
+    "W2 row449": {
+      "margin_ms": [
+        375.8725496493929,
+        154.14957102591757
+      ],
+      "passes": {
+        "7.5": [
+          true,
+          true
+        ],
+        "15": [
+          true,
+          true
+        ],
+        "30": [
+          true,
+          true
+        ]
+      }
+    }
+  }
+}

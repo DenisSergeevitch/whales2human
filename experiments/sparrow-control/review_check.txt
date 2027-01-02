@@ -1,0 +1,15 @@
+sounds 10676 {'call': 9608, 'song': 899, 'trill': 169}
+lonely recordings 66 calls 3986 {'B1': 20, 'B2': 9, 'B3': 11, 'B4': 16, 'C3': 6, 'C4': 4}
+real pairs 32 pairs of birds 14 calls 4123
+
+share of 200 sets in which a link is noticed (middle size)
+                            lonely         strangers              real      real thinned
+T-124                22.5% ( 0.91)     23.5% ( 0.92)     84.0% ( 1.78)     50.5% ( 1.49)
+T-178                21.0% (-0.05)     18.0% ( 0.02)      8.0% (-0.09)     11.0% (-0.04)
+T-2408                0.5% ( 1.01)      0.5% ( 0.98)      1.5% ( 0.95)      3.0% ( 1.02)
+T-2381 strict                 0.0%              0.0%             99.0%             36.0%   rule of the plan: 4 or more of 16 pairs (0.7% by luck)
+                              6.0%              4.0%            100.0%             63.5%   3 or more of 16 pairs (4.3% by luck, like the other tests)
+                              5.3%              4.9%             38.3%             19.1%   single pairs (5% by luck)
+T-2381 simple                 7.0%              3.5%            100.0%             89.5%   rule of the plan: 4 or more of 16 pairs (0.7% by luck)
+                             19.5%              7.5%            100.0%             97.0%   3 or more of 16 pairs (4.3% by luck, like the other tests)
+                              9.4%              6.8%             52.9%             33.8%   single pairs (5% by luck)

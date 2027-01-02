@@ -1,0 +1,34 @@
+109 whales count of 155 that were followed, in 67 recordings, 19 hydrophones at 8 places
+
+place        hydrophone  recorders                recordings  whales   what comes back, dB       the stretch            angle
+Kauai        736         05                              4       4   -37.96 (-37.96 to -33.90)     0.00 (0.00 to 0.18)    43
+Kona         453         07                              1       1   -16.80 (-16.80 to -16.80)     0.80 (0.80 to 0.80)    41
+Kona         651         31                              2       2    -9.95 (-11.05 to -8.84)     0.36 (0.25 to 0.46)    46
+Kona         691         27 32                           3       4   -14.11 (-26.04 to -12.75)     0.20 (0.10 to 0.35)    48
+PHR A        591         05                              4       5   -15.09 (-17.37 to -14.07)     0.58 (0.43 to 0.68)    44
+PHR A        595         02                              1       1   -18.67 (-18.67 to -18.67)     0.48 (0.48 to 0.48)    33
+PHR B north  675         09                              5       8   -16.41 (-24.70 to -14.65)     0.77 (0.76 to 0.84)    24
+PHR B north  678         10                              3       4   -21.52 (-29.13 to -18.50)     0.72 (0.36 to 0.79)    33
+PHR B north  716         08                              5       7   -18.07 (-21.04 to -16.34)     0.58 (0.57 to 0.65)    40
+PHR B south  668         12                              5       6   -18.56 (-23.08 to -16.67)     0.57 (0.41 to 0.82)    36
+PHR B south  678         15                              5      12   -12.59 (-13.12 to -11.74)     0.43 (0.34 to 0.53)    23
+PHR B south  695         11 13                           9      19   -17.75 (-18.55 to -16.00)     0.41 (0.21 to 0.57)    36
+PHR B south  993         16                              6      14    -9.97 (-12.13 to -9.39)     0.56 (0.47 to 0.65)    37
+Saipan       583         03                              2       4   -17.13 (-18.66 to -15.61)     0.40 (0.34 to 0.46)    41
+Saipan       668         06                              3       3   -19.28 (-26.48 to -18.95)     0.20 (0.10 to 0.30)    32
+Saipan       691         07                              1       2    -8.94 (-8.94 to -8.94)     0.20 (0.20 to 0.20)    44
+Saipan       695         05                              5      10   -20.74 (-21.63 to -18.84)     0.21 (0.13 to 0.66)    45
+Samoa        965         01                              1       1   -26.30 (-26.30 to -26.30)     0.00 (0.00 to 0.00)    50
+Wake east    599         03 04                           2       2   -31.26 (-34.61 to -27.91)     0.36 (0.18 to 0.54)    38
+
+RULE 1: one place, another hydrophone (3 recordings or more each). A yes: the smaller chance is .025 or less, the other .05 or less
+what comes back: chance 0.18224, 9 hydrophones at 3 places. Two of them differ, at one place by 4.41, the same one at two places by 3.05 (3 pairs), others at other places by 4.25
+the stretch: chance 0.00495, 9 hydrophones at 3 places. Two of them differ, at one place by 0.08, the same one at two places by 0.27 (3 pairs), others at other places by 0.26
+VERDICT 1: undecided, fewer than 10 hydrophones or 4 places
+
+SITES with 5 recordings or more, angle taken out: Kona +4.5 dB -0.04, PHR A +1.9 dB +0.13, PHR B +1.1 dB +0.10, Saipan -1.7 dB -0.20
+
+RULE 2: does more come back where the ship's sonar hears a stronger ground? A yes: chance .05 or less, 6 sites or more
+weakest ground first, strength by the sonar and what comes back: PHR B -29.6 and +1.1 dB, Saipan -26.4 and -1.7 dB, Kona -23.6 and +4.5 dB, PHR A -22.9 and +1.9 dB
+rank correlation +0.60, chance 0.2083, 4 sites
+VERDICT 2: undecided, fewer than 6 sites

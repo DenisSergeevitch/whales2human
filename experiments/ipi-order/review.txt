@@ -1,0 +1,10 @@
+adjacent 1059
+adjacent_short 753
+nonadjacent 3396
+nonadjacent_short 5
+movable, sw061b, median_ms, over_half_ms 980 319 0.011666640 12
+single tag dates 7
+pooled reduction 0.181146
+cap_ms inf date_equal_reduction 0.191410
+cap_ms 0.1 date_equal_reduction 0.169948
+cap_ms 0.03 date_equal_reduction 0.128268

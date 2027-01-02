@@ -1,0 +1,7 @@
+a,b,ordinal,result,period_a,period_b,delay_a,delay_b,shared,loose,swap
+15,19,1,continuation,199,199,2388,1990,0,0,1
+15,19,2,restart,200,200,8974,8973,0,0,1
+16,21,1,restart,199,199,8455,8456,0,0,1
+16,21,2,continuation,199,199,1396,1197,0,0,1
+16,21,3,restart,199,199,9516,9515,0,0,1
+16,21,4,restart,199,199,6076,6075,0,0,1

@@ -1,0 +1,147 @@
+Columns: last gap / first gap; gap 3 / gap 2; gap 4 / gap 3; edge gaps / inner gaps; second half / first half; share of first gap; share of last gap; unevenness; unevenness of inner gaps; longest gap / shortest gap 
+Mean over 1500 dates with [6, 8, 12, 20, 40] codas of 5 clicks. Standard error about .01. 'Called there': in how many of 60 draws of 100 dates the measure that does so most often passes p <= 2.4e-05 beyond .05
+
+1. SHAPE HAS NO RULE THAT TIES IT TO THE PACE. Duration against shape
+gaps know nothing of each other. Ties by distance [-0.  0. -0.] in the second model [ 0. -0.  0.]
+  as it is               +0.749 +0.039 +0.500 +0.461 +0.628 -0.723 +0.636 +0.663 +0.051 +0.692   largest 0.749
+  minus independent gaps +0.000 +0.006 -0.002 +0.002 +0.002 +0.005 +0.004 +0.001 +0.014 +0.005   largest 0.014
+  minus a common pace    +0.025 +0.005 +0.015 +0.016 +0.022 -0.005 +0.027 +0.026 +0.013 +0.028   largest 0.028
+  minus distance only    +0.000 +0.003 -0.001 +0.002 +0.002 +0.005 +0.004 +0.001 +0.011 +0.005   largest 0.011
+  minus pace and ties    +0.026 +0.005 +0.014 +0.016 +0.023 -0.006 +0.028 +0.026 +0.014 +0.029   largest 0.029
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+one pace, equal jitter, even rhythm. Ties by distance [0.79 0.78 0.79] in the second model [0.79 0.78 0.79]
+  as it is               +0.002 -0.005 +0.004 +0.009 -0.000 -0.001 +0.003 +0.014 +0.024 +0.021   largest 0.024
+  minus independent gaps -0.001 -0.006 +0.001 +0.006 -0.005 -0.009 -0.010 -0.063 -0.021 -0.069   largest 0.069
+  minus a common pace    -0.001 -0.006 -0.002 +0.004 -0.003 +0.028 +0.025 -0.006 +0.014 +0.005   largest 0.028
+  minus distance only    -0.003 -0.009 -0.002 +0.007 -0.007 +0.016 +0.010 +0.003 +0.011 +0.010   largest 0.016
+  minus pace and ties    -0.003 -0.008 -0.002 +0.003 -0.006 +0.029 +0.024 -0.005 +0.014 +0.006   largest 0.029
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+one pace, equal jitter, uneven rhythm. Ties by distance [0.78 0.79 0.78] in the second model [0.78 0.79 0.78]
+  as it is               +0.060 +0.016 +0.039 +0.044 +0.060 -0.041 +0.060 +0.065 +0.016 +0.068   largest 0.068
+  minus independent gaps -0.231 -0.033 -0.189 -0.184 -0.224 +0.151 -0.271 -0.281 -0.039 -0.272   largest 0.281
+  minus a common pace    -0.012 +0.007 -0.018 -0.006 -0.006 +0.033 +0.010 +0.011 +0.005 +0.002   largest 0.033
+  minus distance only    +0.003 +0.005 +0.000 +0.007 +0.009 +0.014 +0.017 +0.018 +0.004 +0.012   largest 0.018
+  minus pace and ties    -0.013 +0.007 -0.018 -0.006 -0.005 +0.036 +0.011 +0.012 +0.006 +0.001   largest 0.036
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+one pace, first gap jitters most. Ties by distance [0.74 0.73 0.66] in the second model [0.74 0.73 0.66]
+  as it is               -0.125 +0.021 -0.047 +0.032 -0.097 +0.110 -0.120 -0.118 +0.022 -0.107   largest 0.125
+  minus independent gaps -0.201 -0.028 -0.209 -0.184 -0.218 +0.105 -0.321 -0.322 -0.031 -0.284   largest 0.322
+  minus a common pace    -0.039 +0.008 -0.035 -0.016 -0.024 +0.033 -0.031 -0.030 +0.009 -0.033   largest 0.039
+  minus distance only    +0.118 -0.004 +0.050 -0.015 +0.100 -0.126 +0.073 +0.085 -0.003 +0.107   largest 0.126
+  minus pace and ties    -0.041 +0.010 -0.037 -0.018 -0.027 +0.033 -0.035 -0.032 +0.011 -0.034   largest 0.041
+  called there: first model (a common pace) up to 0%, second (distance only) up to 42%, third (pace and ties) up to 0%, first and third up to 0%
+pace strong on some dates, absent on others. Ties by distance [0.42 0.41 0.34] in the second model [0.42 0.41 0.34]
+  as it is               -0.079 +0.026 +0.117 +0.200 -0.032 +0.129 +0.056 +0.040 +0.025 -0.011   largest 0.200
+  minus independent gaps -0.096 -0.019 -0.097 -0.107 -0.108 +0.051 -0.139 -0.143 -0.027 -0.136   largest 0.143
+  minus a common pace    +0.003 +0.004 +0.003 -0.004 +0.006 +0.004 +0.021 +0.021 +0.002 +0.011   largest 0.021
+  minus distance only    +0.050 -0.006 +0.025 -0.009 +0.038 -0.046 +0.043 +0.046 -0.007 +0.050   largest 0.050
+  minus pace and ties    +0.004 +0.002 +0.004 -0.004 +0.004 +0.004 +0.022 +0.020 +0.000 +0.012   largest 0.022
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+another rhythm and jitter on every third date. Ties by distance [0.76 0.75 0.7 ] in the second model [0.76 0.75 0.7 ]
+  as it is               -0.011 -0.024 +0.013 +0.002 -0.029 -0.001 -0.018 -0.059 +0.032 -0.057   largest 0.059
+  minus independent gaps -0.015 +0.031 -0.073 -0.076 -0.007 -0.027 -0.071 -0.212 -0.074 -0.202   largest 0.212
+  minus a common pace    -0.007 -0.007 -0.012 -0.019 -0.015 +0.016 +0.002 -0.023 +0.003 -0.024   largest 0.024
+  minus distance only    -0.008 +0.005 -0.034 -0.012 -0.007 -0.010 -0.018 +0.072 +0.001 +0.082   largest 0.082
+  minus pace and ties    -0.006 -0.005 -0.009 -0.018 -0.011 +0.016 +0.006 -0.021 +0.007 -0.023   largest 0.023
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+two whales, own pace, same rhythm. Ties by distance [0.77 0.77 0.77] in the second model [0.76 0.77 0.77]
+  as it is               +0.088 +0.026 +0.064 +0.069 +0.091 -0.062 +0.093 +0.097 +0.027 +0.096   largest 0.097
+  minus independent gaps -0.220 -0.023 -0.179 -0.177 -0.212 +0.137 -0.260 -0.265 -0.020 -0.266   largest 0.266
+  minus a common pace    -0.001 +0.010 -0.004 +0.005 +0.004 +0.027 +0.026 +0.026 +0.011 +0.012   largest 0.027
+  minus distance only    +0.011 +0.010 +0.003 +0.006 +0.015 -0.003 +0.017 +0.019 +0.011 +0.014   largest 0.019
+  minus pace and ties    +0.002 +0.009 -0.001 +0.008 +0.006 +0.027 +0.030 +0.030 +0.009 +0.015   largest 0.030
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+each gap follows the one before (.7). Ties by distance [0.68 0.47 0.33] in the second model [0.67 0.47 0.33]
+  as it is               +0.176 +0.094 +0.008 -0.026 +0.158 -0.198 +0.098 +0.113 +0.085 +0.148   largest 0.198
+  minus independent gaps -0.125 +0.052 -0.234 -0.264 -0.130 +0.009 -0.236 -0.239 +0.029 -0.199   largest 0.264
+  minus a common pace    +0.044 +0.074 -0.101 -0.133 +0.030 -0.084 -0.028 -0.021 +0.062 +0.011   largest 0.133
+  minus distance only    -0.005 -0.006 +0.020 +0.022 -0.003 +0.016 +0.006 -0.001 -0.010 -0.003   largest 0.022
+  minus pace and ties    -0.010 +0.014 -0.037 -0.046 -0.011 -0.000 -0.024 -0.027 +0.010 -0.017   largest 0.046
+  called there: first model (a common pace) up to 32%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+one pace, and each gap follows the one before. Ties by distance [0.88 0.79 0.74] in the second model [0.86 0.79 0.74]
+  as it is               +0.080 +0.052 -0.003 -0.024 +0.074 -0.091 +0.042 +0.051 +0.052 +0.070   largest 0.091
+  minus independent gaps -0.213 +0.005 -0.234 -0.257 -0.212 +0.102 -0.293 -0.302 -0.006 -0.277   largest 0.302
+  minus a common pace    +0.010 +0.038 -0.055 -0.076 +0.007 -0.016 -0.005 -0.002 +0.038 +0.006   largest 0.076
+  minus distance only    +0.002 +0.003 +0.012 +0.012 +0.007 +0.011 +0.015 +0.013 +0.003 +0.004   largest 0.015
+  minus pace and ties    -0.006 +0.011 -0.025 -0.039 -0.004 +0.011 -0.004 -0.004 +0.010 -0.005   largest 0.039
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+gaps 1 and 2 move together, 3 and 4 move together. Ties by distance [0.52 0.   0.01] in the second model [ 0.47  0.05 -0.03]
+  as it is               +0.244 +0.212 +0.075 +0.159 +0.247 -0.228 +0.242 +0.253 +0.169 +0.254   largest 0.254
+  minus independent gaps -0.042 +0.174 -0.154 -0.063 -0.028 -0.032 -0.076 -0.083 +0.123 -0.076   largest 0.174
+  minus a common pace    +0.051 +0.184 -0.073 +0.017 +0.064 -0.082 +0.045 +0.043 +0.138 +0.043   largest 0.184
+  minus distance only    -0.008 +0.040 +0.081 +0.189 +0.013 +0.044 +0.089 +0.070 +0.020 +0.030   largest 0.189
+  minus pace and ties    +0.011 +0.136 -0.021 +0.090 +0.030 -0.014 +0.051 +0.041 +0.103 +0.024   largest 0.136
+  called there: first model (a common pace) up to 95%, second (distance only) up to 93%, third (pace and ties) up to 43%, first and third up to 43%
+two whales, own pace, own rhythm. Ties by distance [0.56 0.55 0.56] in the second model [0.56 0.55 0.56]
+  as it is               +0.090 +0.004 +0.067 +0.056 +0.087 -0.059 +0.085 +0.093 +0.028 +0.099   largest 0.099
+  minus independent gaps -0.167 -0.042 -0.128 -0.118 -0.156 +0.173 -0.137 -0.159 -0.035 -0.182   largest 0.182
+  minus a common pace    -0.030 -0.017 -0.023 -0.016 -0.026 +0.105 +0.042 +0.027 -0.002 +0.002   largest 0.105
+  minus distance only    -0.002 -0.008 -0.011 +0.002 -0.000 +0.060 +0.052 +0.043 +0.001 +0.014   largest 0.060
+  minus pace and ties    -0.028 -0.018 -0.024 -0.019 -0.026 +0.100 +0.040 +0.025 -0.004 +0.000   largest 0.100
+  called there: first model (a common pace) up to 2%, second (distance only) up to 0%, third (pace and ties) up to 2%, first and third up to 2%
+four types, pace of a type by chance. Ties by distance [0.4 0.4 0.4] in the second model [0.4 0.4 0.4]
+  as it is               +0.124 +0.036 +0.105 +0.100 +0.123 -0.089 +0.138 +0.150 +0.038 +0.150   largest 0.150
+  minus independent gaps -0.129 -0.014 -0.088 -0.079 -0.119 +0.144 -0.077 -0.115 -0.038 -0.144   largest 0.144
+  minus a common pace    -0.028 +0.006 -0.011 -0.004 -0.023 +0.089 +0.049 +0.021 -0.008 -0.004   largest 0.089
+  minus distance only    -0.018 +0.010 -0.010 -0.001 -0.010 +0.069 +0.044 +0.023 -0.009 -0.001   largest 0.069
+  minus pace and ties    -0.029 +0.007 -0.010 -0.002 -0.022 +0.092 +0.049 +0.020 -0.009 -0.004   largest 0.092
+  called there: first model (a common pace) up to 0%, second (distance only) up to 0%, third (pace and ties) up to 0%, first and third up to 0%
+
+2. A REAL LINK. What do the models leave of it?
+the last gap follows the pace 0.5 times as much. Ties by distance [0.8  0.77 0.7 ] in the second model [0.8  0.77 0.7 ]
+  as it is               -0.519 +0.005 -0.542 -0.524 -0.488 +0.360 -0.592 -0.587 +0.008 -0.541   largest 0.592
+  minus independent gaps -0.477 -0.056 -0.394 -0.395 -0.485 +0.366 -0.475 -0.509 -0.064 -0.520   largest 0.520
+  minus a common pace    -0.428 -0.013 -0.417 -0.408 -0.421 +0.336 -0.399 -0.407 -0.011 -0.424   largest 0.428
+  minus distance only    -0.072 -0.007 +0.052 +0.078 -0.066 +0.112 +0.036 +0.019 -0.003 -0.037   largest 0.112
+  minus pace and ties    -0.262 +0.025 -0.229 -0.220 -0.255 +0.250 -0.221 -0.229 +0.023 -0.244   largest 0.262
+  called there: first model (a common pace) up to 100%, second (distance only) up to 37%, third (pace and ties) up to 100%, first and third up to 100%
+the last gap follows the pace 0.75 times as much. Ties by distance [0.84 0.83 0.81] in the second model [0.84 0.83 0.8 ]
+  as it is               -0.295 +0.012 -0.303 -0.288 -0.258 +0.189 -0.348 -0.345 +0.011 -0.309   largest 0.348
+  minus independent gaps -0.422 -0.045 -0.351 -0.346 -0.402 +0.280 -0.484 -0.507 -0.056 -0.484   largest 0.507
+  minus a common pace    -0.240 -0.005 -0.223 -0.214 -0.221 +0.186 -0.219 -0.224 -0.006 -0.234   largest 0.240
+  minus distance only    -0.001 -0.008 +0.040 +0.047 +0.005 +0.024 +0.046 +0.040 -0.009 +0.013   largest 0.047
+  minus pace and ties    -0.180 +0.006 -0.148 -0.138 -0.159 +0.158 -0.154 -0.160 +0.004 -0.169   largest 0.180
+  called there: first model (a common pace) up to 100%, second (distance only) up to 0%, third (pace and ties) up to 88%, first and third up to 88%
+the last gap follows the pace 1.5 times as much. Ties by distance [0.86 0.87 0.89] in the second model [0.86 0.87 0.88]
+  as it is               +0.635 +0.008 +0.620 +0.603 +0.596 -0.453 +0.699 +0.700 +0.008 +0.661   largest 0.700
+  minus independent gaps +0.098 -0.030 +0.129 +0.125 +0.086 -0.076 +0.115 +0.106 -0.041 +0.084   largest 0.129
+  minus a common pace    +0.328 +0.006 +0.319 +0.305 +0.295 -0.157 +0.393 +0.393 +0.005 +0.355   largest 0.393
+  minus distance only    -0.003 +0.003 +0.008 +0.006 -0.007 +0.028 +0.029 +0.025 +0.003 +0.009   largest 0.029
+  minus pace and ties    +0.328 +0.004 +0.319 +0.305 +0.294 -0.157 +0.392 +0.393 +0.004 +0.355   largest 0.393
+  called there: first model (a common pace) up to 100%, second (distance only) up to 0%, third (pace and ties) up to 100%, first and third up to 100%
+neighbours tied, and the last gap follows the pace 0.5 times as much. Ties by distance [0.88 0.8  0.75] in the second model [0.87 0.8  0.74]
+  as it is               -0.580 -0.001 -0.770 -0.725 -0.515 +0.344 -0.773 -0.744 -0.002 -0.625   largest 0.773
+  minus independent gaps -0.446 -0.061 -0.522 -0.504 -0.433 +0.304 -0.513 -0.528 -0.076 -0.490   largest 0.528
+  minus a common pace    -0.479 -0.017 -0.633 -0.599 -0.441 +0.316 -0.561 -0.544 -0.019 -0.495   largest 0.633
+  minus distance only    +0.011 -0.004 +0.016 +0.024 +0.023 -0.002 +0.020 +0.019 -0.005 +0.015   largest 0.024
+  minus pace and ties    -0.231 +0.044 -0.369 -0.340 -0.195 +0.180 -0.299 -0.282 +0.037 -0.232   largest 0.369
+  called there: first model (a common pace) up to 100%, second (distance only) up to 0%, third (pace and ties) up to 100%, first and third up to 100%
+neighbours tied, and the last gap follows the pace 1.5 times as much. Ties by distance [0.88 0.8  0.74] in the second model [0.87 0.8  0.74]
+  as it is               +0.545 +0.073 +0.603 +0.565 +0.503 -0.444 +0.600 +0.589 +0.073 +0.555   largest 0.603
+  minus independent gaps -0.012 +0.037 +0.083 +0.056 -0.030 -0.048 -0.008 -0.027 +0.029 -0.043   largest 0.083
+  minus a common pace    +0.211 +0.070 +0.265 +0.227 +0.173 -0.129 +0.260 +0.248 +0.070 +0.219   largest 0.265
+  minus distance only    +0.000 +0.007 -0.010 -0.017 -0.004 +0.009 +0.002 -0.001 +0.007 +0.002   largest 0.017
+  minus pace and ties    +0.210 +0.069 +0.265 +0.227 +0.170 -0.127 +0.259 +0.247 +0.069 +0.218   largest 0.265
+  called there: first model (a common pace) up to 100%, second (distance only) up to 0%, third (pace and ties) up to 100%, first and third up to 100%
+
+Largest error over the first seven worlds, one pace or none: {'minus independent gaps': 0.322, 'minus a common pace': 0.039, 'minus distance only': 0.126, 'minus pace and ties': 0.041}
+Called there by the first and third, worst of the twelve worlds without a rule: 43%
+Largest error over all twelve: {'minus a common pace': 0.184, 'minus distance only': 0.189, 'minus pace and ties': 0.136}
+
+3. A SINGLE GAP WITH DURATION, independent gaps (gap 1 to 4)
+gaps know nothing of each other
+  as it is               +0.110 +0.231 +0.276 +0.847   largest 0.847
+  minus independent gaps +0.003 -0.002 -0.009 +0.001   largest 0.009
+one pace, equal jitter, even rhythm
+  as it is               +0.880 +0.872 +0.875 +0.876   largest 0.880
+  minus independent gaps +0.432 +0.421 +0.424 +0.430   largest 0.432
+
+4. CLICKS WITH ANYTHING. Codas of 4 to 8 clicks, even rhythm, jitter 15%, pace has nothing to do with clicks: share of last gap, unevenness, longest / shortest, mean gap, duration
+  as it is               -0.040 +0.171 +0.353 +0.014 +0.790   largest 0.790
+  minus the deal         -0.029 -0.014 -0.008 +0.008 +0.015   largest 0.029
+
+5. TYPES CUT OUT OF ONE CLOUD. One pace, equal jitter, nothing there. A coda gets its type from the nearest of 4 centres in the gaps themselves. Inside a type
+  as it is               -0.215 -0.019 -0.194 -0.189 -0.202 +0.135 -0.262 -0.262 -0.010 -0.231   largest 0.262
+  minus a common pace    -0.143 -0.036 -0.083 -0.086 -0.145 +0.118 -0.104 -0.120 -0.032 -0.142   largest 0.145
+  minus distance only    -0.124 -0.031 -0.020 -0.004 -0.115 +0.121 -0.067 -0.084 -0.026 -0.108   largest 0.124
+  minus pace and ties    -0.134 -0.036 -0.042 -0.038 -0.131 +0.124 -0.081 -0.099 -0.029 -0.123   largest 0.134

@@ -1,0 +1,56 @@
+1. Tests with enough, of 45: dates as they were / spread evenly / every case by itself. As scored | corrected
+  as strong as the geese     x15.30 28 / 37 / 42 | 28 / 37 / 42
+  half of it                 x3.91  11 / 24 / 27 | 10 / 23 / 27
+  as in olive baboons        x1.59  1 / 2 / 2 | 1 / 2 / 2
+  a tenth of it              x1.31  0 / 0 / 0 | 0 / 0 / 0
+  olive, same pair (T-2763)  x1.73  2 / 3 / 5 | 2 / 3 / 5
+  olive, other attacks less  x2.88  9 / 11 / 23 | 8 / 11 / 23
+  planned rule with the corrected rows: prediction 1 UNDECIDED, prediction 2 HELD
+  about movements, x3.91: 0 of 11
+2. The seven rows: found at x15.30 and x3.91, as scored | corrected
+  T-131   matched-reply         95%  83% |  87%  64%, dates with both kinds 6
+  T-1832  type-change-turn      92%  61% |  76%  44%, dates with both kinds 4
+  T01     within-tag-listener   79%  25% |  79%  20%, dates with both kinds 5
+  T-80    recipient-latency     96%  70% |  87%  56%, dates with both kinds 4
+  T-1280  repeat-dose          100%  96% | 100%  92%, dates with both kinds 7
+  T-512   repeat-emphasis       98%  76% |  95%  71%, dates with both kinds 5
+  T-362   deep-rise             35%   3% |  57%   8%, dates with both kinds 10
+  all 45: largest date holds, middle test, 54% of the cases; fewer than five dates with both kinds in 17 tests
+3. What the tests themselves say of x3.91 (label of the plan), * had enough
+  range excludes such a link    7: overlap timing-risk* recipient-roll voice-reply same-call-again* next-role repeat-dose*
+  range includes it            23: matched-reply sixth-click* size-reply thirdvoice caller-acceleration second-sensor phase-entry type-change-turn recipient-latency type-switch opening-instability first-voice repeat-emphasis deep-cadence audience-identity* chorus-join split-switch vowel-switch* stroke-pause keep-five before-answer overlap-repeat backchannel
+  no range can be given         7: fast-listener resurfacing within-tag-listener paired-stay slower-restatement deep-rise clarification-repeat
+  a raw difference              8: return-competition* long-return unanswered* rhythm-bend* missed-beat click-vowel* quiet-recruit twin-start
+    matched-reply        x0.72 (0.15 to 1.17)
+    type-change-turn     x0.71 (0.05 to 2.73)
+    within-tag-listener  no range
+    recipient-latency    x1.69 (0.65 to 1000000000.00)
+    repeat-dose          x1.56 (0.93 to 3.67)
+    repeat-emphasis      x0.81 (0.20 to 1.76)
+    deep-rise            no range
+    resurfacing 24/42 against 0/9: chance if every case stood by itself 0.0015
+    paired-stay 8/8 against 0/4: chance if every case stood by itself 0.002
+    deep-rise 12/346 against 0/409: chance if every case stood by itself 7.7e-05
+4. The attempts to break it again, corrected rows, x3.91: dates as they were / even
+  as planned                         10 / 23
+  other random numbers               10 / 23
+  other random numbers               10 / 23
+  other random numbers               10 / 24
+  the act may also become rarer      12 / 23
+  cases in runs of four              5 / 8
+  usual chance alike on all dates    12 / 25
+  only the 28 tests with five or more dates that hold both kinds: 10 / 21
+  asked for 50% instead of 80%:     25 / 33
+  asked for 70% instead of 80%:     17 / 25
+  asked for 90% instead of 80%:     9 / 18
+  half of the geese inside dates, x2.78: 8 / 10
+  middle test finds x3.91 in 56% / 82%; largest link still found in 80% by the middle test: x9 / x4
+  within 4 points of the 80% line: as they were sixth-click 83% size-reply 79% | even recipient-roll 82% recipient-latency 78% chorus-join 80% overlap-repeat 84%
+5. Two choices of counts, x15.30 and x3.91
+  phase-entry                               89%  40%
+  type-switch                               92%  52%
+  phase-entry, without the 8 later pairs    79%  34%
+  type-switch, birth encounter added       100%  89%
+6. Dates needed, 10 cases a date, half with a call, by size
+  30 of 100 act without a call | x15.30: 4, x3.91: 10, x2.88: 12, x1.73: 50, x1.59: 70
+   5 of 100 act without a call | x15.30: 5, x3.91: 20, x2.88: 40, x1.73: 150, x1.59: 200

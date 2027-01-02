@@ -61,6 +61,8 @@ All numbers here come from the corrected run. The plan is as it was committed.
 
 **Follow-up.** The Dominica slope of −1.03 was not found again on other Caribbean recordings. [T-1489](longer-faster-caribbean.md) is unresolved: −.50 off Martinique, −.33 off Saint Lucia and −.37 (*p* = .08) off Dominica.
 
+**Another species, 24 December 2026.** Youngblood's value for Risso's dolphins mixes calls with hunting buzzes. [T-2628](dolphin-buzz-law.md) could not decide whether the law holds in their calls. It does not touch the codas on this page.
+
 **What would settle it:** new recordings of the Regular clan and of Greek units, with coda forms fixed in advance.
 
 A [Pacific form-pair follow-up](pacific-form-tempo.md) transferred the tempo
@@ -69,6 +71,12 @@ mean absolute log error from .337418 for a length-only rule to .249967 over
 184 reused dates. It lost in SI and was weaker than the same clan's history
 where that was available. The result applies to form pairs with cross-clan
 support in the existing catalogue.
+
+A [clan-versus-area follow-up](pacific-clan-area-tempo.md) held the
+catalogue form and donor year fixed. Same-clan samples from elsewhere
+gave .278827 absolute log error versus .415021 for local other-clan
+samples on 75 reused dates. Only 204 of 2,198 cells had both kinds of
+donor, and none had two paired donor years.
 
 Data: [S01](../../SOURCES.md#s01-dominica-dialogues), [S02](../../SOURCES.md#s02-pacific-codas) and [S28M](../../SOURCES.md#s28m-mediterranean-dialects). No rows included.
 The Mediterranean slopes and medians here derive from data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and are shared under the same terms.

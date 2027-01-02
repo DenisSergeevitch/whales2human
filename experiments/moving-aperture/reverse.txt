@@ -1,0 +1,13 @@
+approaching all four eligible 2005 of 2005
+flags 120, 103, 87, 71 921 642 337 0 central only 279 earlier only 0
+central-only min and max R (m) 428 484
+max R with central flag 484
+central minus earlier mean (pp) 29.659185
+per-look denominators 2005 2005 2005 2005 per-look contrast (pp) 29.659185
+receding all four eligible 1570 of 2005
+flags 120, 103, 87, 71 520 756 952 1115 central only 0 earlier only 595
+max R with central flag 491
+central minus earlier mean (pp) -26.815287
+per-look denominators 2005 1872 1721 1597 per-look contrast (pp) -16.408017
+directions equally weighted (pp) 1.421949
+fully eligible paths equally weighted (pp) 4.857809

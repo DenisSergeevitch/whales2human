@@ -1,0 +1,5 @@
+hosts 126, 5.8 dB 106/126, nothing 3/126, calibration holds
+finds 111/180, beside 60/639, corrected 57.7% (45.7 to 68.2)
+rule of use 7/25, others 104/155
+VOTE 1: repeats
+VOTE 2: does not carry over

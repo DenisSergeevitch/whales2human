@@ -1,0 +1,45 @@
+panel rule method present missing correct wrong issued_missing withheld
+nondev near joint 71 36 42.0 22.0 26.0 17.0
+nondev near cep 71 36 36.0 21.0 24.0 26.0
+nondev near gate 71 36 34.0 9.0 19.0 45.0
+nondev near gate_joint 71 36 33.0 16.0 13.0 45.0
+nondev near gate_cep 71 36 32.0 14.0 16.0 45.0
+nondev near gate_uniform 71 36 31.39 12.899 17.711 45.0
+nondev near strict 71 36 31.0 7.0 12.0 57.0
+nondev near strict_joint 71 36 29.5 11.5 9.0 57.0
+nondev near strict_cep 71 36 30.0 9.5 10.5 57.0
+nondev near strict_uniform 71 36 25.521 10.506 13.973 57.0
+nondev single joint 71 36 23.0 3.0 14.0 67.0
+nondev single cep 71 36 19.0 5.0 11.0 72.0
+nondev single gate 71 36 19.0 3.0 10.0 75.0
+nondev single gate_joint 71 36 19.0 3.0 10.0 75.0
+nondev single gate_cep 71 36 18.0 4.0 10.0 75.0
+nondev single gate_uniform 71 36 18.714 2.5 10.786 75.0
+nondev single strict 71 36 17.0 3.0 5.0 82.0
+nondev single strict_joint 71 36 17.0 3.0 5.0 82.0
+nondev single strict_cep 71 36 16.0 4.0 5.0 82.0
+nondev single strict_uniform 71 36 15.114 2.1 7.786 82.0
+untouched near joint 64 35 37.0 21.0 22.0 19.0
+untouched near cep 64 35 31.0 20.0 20.0 28.0
+untouched near gate 64 35 29.0 9.0 16.0 45.0
+untouched near gate_joint 64 35 29.0 14.0 11.0 45.0
+untouched near gate_cep 64 35 28.0 12.0 14.0 45.0
+untouched near gate_uniform 64 35 26.786 12.113 15.101 45.0
+untouched near strict 64 35 26.0 7.0 10.0 56.0
+untouched near strict_joint 64 35 25.5 9.5 8.0 56.0
+untouched near strict_cep 64 35 26.0 8.5 8.5 56.0
+untouched near strict_uniform 64 35 21.302 9.969 11.729 56.0
+untouched single joint 64 35 20.0 3.0 12.0 64.0
+untouched single cep 64 35 16.0 5.0 8.0 70.0
+untouched single gate 64 35 16.0 3.0 8.0 72.0
+untouched single gate_joint 64 35 16.0 3.0 8.0 72.0
+untouched single gate_cep 64 35 15.0 4.0 8.0 72.0
+untouched single gate_uniform 64 35 15.464 2.25 9.286 72.0
+untouched single strict 64 35 14.0 3.0 4.0 78.0
+untouched single strict_joint 64 35 14.0 3.0 4.0 78.0
+untouched single strict_cep 64 35 13.0 4.0 4.0 78.0
+untouched single strict_uniform 64 35 12.214 2.0 6.786 78.0
+near [('agreed', 62), ('cep_only', 3), ('different', 16), ('joint_only', 12), ('neither', 14)]
+ties and quality vetoes 2 5 [((0, 0), 50), ((0, 1), 4), ((1, 0), 6), ((1, 1), 2)]
+single [('agreed', 32), ('cep_only', 3), ('joint_only', 8), ('neither', 64)]
+ties and quality vetoes 2 5 [((0, 0), 25), ((0, 1), 4), ((1, 0), 2), ((1, 1), 1)]

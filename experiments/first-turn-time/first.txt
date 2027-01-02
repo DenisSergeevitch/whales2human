@@ -1,0 +1,18 @@
+tags 22 turn marks agree 3525 other marks 2353 after gap or first 57 used 57 on tags 15
+published routine 57 calls, 11 dates: 16 acts after, 25 before, ratio 0.65 (0.27 to 1.55)
+date calls after before ending-at-or-beyond-L ending-at-or-beyond-H contained-after contained-before
+2014-04-24 1 0 0 0 0 0 0
+2014-04-29 2 0 1 1 1 0 0
+2015-03-02 10 2 3 0 0 2 3
+2015-03-19 5 0 4 0 0 0 4
+2015-03-26 4 2 0 0 0 2 0
+2015-03-31 18 2 8 6 6 2 2
+2015-04-01 7 5 4 2 2 3 2
+2015-04-10 3 1 2 2 1 0 0
+2016-04-12 5 4 3 1 1 2 2
+2016-04-24 1 0 0 0 0 0 0
+2016-05-12 1 0 0 0 0 0 0
+all 57 16 25 12 11 11 13
+published ratio 0.64706 [0.27058, 1.54736] omit-date 0.53488 to 0.82857
+contained ratio 0.85185 [0.34108, 2.12750] omit-date 0.70370 to 1.21053
+H-L counts [(1, 10), (2, 33), (3, 13), (4, 1)]

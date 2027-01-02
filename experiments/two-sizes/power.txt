@@ -1,0 +1,4 @@
+  pace, shared part 0.35 at one moment, fading over 70 min: passes in 100% of 300 draws
+  pace, shared part 0.20 at one moment, fading over 70 min: passes in 90% of 300 draws
+  pace, shared part 0.10 at one moment, fading over 70 min: passes in 35% of 300 draws
+  pace, shared part 0.00 at one moment, fading over 70 min: passes in 1% of 300 draws

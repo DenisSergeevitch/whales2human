@@ -1,0 +1,43 @@
+A. each early voyage left out
+   lowest 2280 11 early days 0.294 [0.016 0.601]
+   highest 6987 22 early days 0.434 [0.133 0.781]
+   of 44 intervals above 0: 44 ; b at least 0.37: 5
+B. calendar years held one by one, and as one straight line
+   single years 0.048 [-0.249  0.434]
+   line 0.264 [-0.058  0.576]
+C. ground-years drawn in place of voyages
+   years held 0.347 [-0.124  0.725]   years free 0.579 [0.184 0.887]
+D. other grounds sizes and early limits, years free
+   500 km, years free                                      early  1469 days  56 voyages 0.321 a day, late  1759  74 0.267, b +0.470 (+0.166 to +0.734)
+   1000 km, years free                                     early  1165 days  44 voyages 0.334 a day, late  2096  80 0.256, b +0.579 (+0.288 to +0.864)
+   2000 km, years free                                     early   192 days  16 voyages 0.443 a day, late  3247  92 0.257, b +0.335 (-0.204 to +0.747)
+   years 0 to 1 against 5 to 26, years free                early   250 days  17 voyages 0.544 a day, late  2096  80 0.256, b +0.940 (+0.468 to +1.258)
+   years 1 to 2.4 against 5 to 26, years free              early   915 days  37 voyages 0.277 a day, late  2096  80 0.256, b +0.439 (+0.131 to +0.747)
+   years 2.4 to 5 against 5 to 26, years free              early  1320 days  54 voyages 0.329 a day, late  2096  80 0.256, b +0.376 (+0.160 to +0.578)
+   first year: {'East': (38, 7, np.float64(0.68)), 'Kamchatka': (167, 7, np.float64(0.56)), 'Okhotsk and Kurils': (6, 1, np.float64(0.17)), 'Japan Sea': (39, 6, np.float64(0.38))}
+   years free, other choices
+   'Whale' counted as right whale, north of 40 N           early  1183 days  41 voyages 0.357 a day, late  3514  91 0.289, b +0.326 (+0.049 to +0.606)
+   right whales north of 40 N                              early   969 days  39 voyages 0.342 a day, late  1892  71 0.262, b +0.609 (+0.263 to +0.938)
+   10 to 50 N                                              early   740 days  44 voyages 0.303 a day, late   440  56 0.195, b +0.492 (+0.070 to +0.912)
+   days with any strike                                    early  1165 days  44 voyages 0.285 a day, late  2096  80 0.237, b +0.462 (+0.218 to +0.712)
+   silent voyages kept                                     early  1449 days  56 voyages 0.268 a day, late  2537 102 0.211, b +0.662 (+0.342 to +0.974)
+   years 5 to 7.4 against 7.4 to 26                        early  1264 days  45 voyages 0.278 a day, late   832  51 0.221, b +0.191 (-0.087 to +0.444)
+   Maury only, ground                                      early  1043 days  37 voyages 0.316 a day, late  1769  57 0.261, b +0.541 (+0.198 to +0.894)
+   Maury only, ground+year                                 early  1043 days  37 voyages 0.316 a day, late  1769  57 0.261, b +0.292 (-0.066 to +0.612)
+   Census only, ground                                     early   122 days   7 voyages 0.484 a day, late   327  23 0.226, b +0.762 (+0.217 to +1.828)
+   Census only, ground+year                                early   122 days   7 voyages 0.484 a day, late   327  23 0.226, b +0.586 (-0.261 to +2.556)
+   each early voyage left out, years free 0.489 to 0.661
+   the planned rule without years would say: right whales fell too 0.579 [0.281 0.857] [0.661 0.555 0.585 0.54 ]
+   made-up trials for single years: planted b, mean estimate, SD, interval above 0
+      none 0.01 0.22 0.04
+      published 0.75 0.2 0.97
+E. the paper's curve, k((1 - f)/f + exp(-lag/c)), one point per year of lag, weight root of the days
+   sperm, all voyages, 10 to 50 N       fall 59% (46% to 69%), scale 2.4 years (0.6 to 6), R2 0.47
+   right, all voyages, 30 to 61 N       fall 192% (44% to 3430%), scale 57.6 years (0.2 to 1000), R2 0.23
+   right, silent left out, 30 to 61 N   fall 52% (37% to 2797%), scale 0.6 years (0.1 to 1000), R2 0.28
+   right, all voyages, 10 to 50 N       fall 68% (50% to 3585%), scale 6.8 years (0.9 to 1000), R2 0.30
+F. were fewer whales in sight later? Maury's file says one whale or more than one
+   early days with a number 764 of 1165 more than one 0.861 struck a day: one 0.264 more 0.234
+   late days with a number 1298 of 2096 more than one 0.838 struck a day: one 0.181 more 0.176
+   ground+year same days 0.184 [-0.181  0.661]  number of whales held 0.191 [-0.184  0.671]
+   ground same days 0.602 [0.11  1.099]  number of whales held 0.608 [0.114 1.101]

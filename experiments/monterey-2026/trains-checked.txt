@@ -1,0 +1,1 @@
+1,506 files, 8,376 trains, each the one of its table, each with its cepstrum

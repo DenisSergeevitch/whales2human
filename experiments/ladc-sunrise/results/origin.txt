@@ -1,0 +1,36 @@
+rank correlation of clicks in 5-minute bins; shift = bins by which the table is later where they agree best, of -48 h to +48 h in steps of 5 min up to 2 h and 1 h beyond
+table W recorder  1: -0.03, best -0.01 at shift 540
+table W recorder  2: -0.01, best +0.06 at shift 324
+table W recorder  3: +0.00, best +0.02 at shift 540
+table W recorder  4: +0.00, best +0.04 at shift -516
+table W recorder  5: +0.80, best +0.80 at shift 0
+table W recorder  6: -0.06, best -0.05 at shift 576
+table W recorder  9: +0.77, best +0.77 at shift 0
+table W recorder 10: -0.01, best +0.08 at shift -480
+table N recorder  1: +0.51, best +0.51 at shift 0
+table N recorder  2: +0.10, best +0.11 at shift 60
+table N recorder  3: +0.72, best +0.72 at shift 0
+table N recorder  4: +0.73, best +0.73 at shift 0
+table N recorder  5: +0.00, best +0.03 at shift -576
+table N recorder  6: +0.16, best +0.16 at shift 0
+table N recorder  9: +0.01, best +0.03 at shift -564
+table N recorder 10: +0.09, best +0.10 at shift -12
+table S recorder  1: +0.17, best +0.18 at shift -24
+table S recorder  2: +0.72, best +0.72 at shift 0
+table S recorder  3: +0.14, best +0.14 at shift -23
+table S recorder  4: +0.10, best +0.11 at shift -24
+table S recorder  5: +0.00, best +0.06 at shift 384
+table S recorder  6: -0.02, best -0.01 at shift 504
+table S recorder  9: +0.00, best +0.06 at shift 384
+table S recorder 10: +0.59, best +0.59 at shift 0
+recorders among themselves: 1-2 +0.10 1-3 +0.65 1-4 +0.53 1-5 -0.02 1-6 +0.22 1-9 -0.01 1-10 +0.06 2-3 +0.16 2-4 +0.13 2-5 +0.01 2-6 -0.01 2-9 +0.01 2-10 +0.71 3-4 +0.79 3-5 +0.01 3-6 +0.19 3-9 +0.02 3-10 +0.12 4-5 +0.01 4-6 +0.17 4-9 +0.02 4-10 +0.12 5-6 -0.04 5-9 +0.93 5-10 +0.01 6-9 -0.04 6-10 -0.02 9-10 +0.02
+5-minute bins with clicks within 15 minutes of a ship (3 km, 5 knots or more), after an hour without clicks; the same moments on eight other days
+ships at W, table W: 0.51 (13 ships), other days 0.15, at most 0.21
+ships at W, table N: 0.22 (11 ships), other days 0.13, at most 0.20
+ships at W, table S: 0.13 (23 ships), other days 0.13, at most 0.16
+ships at N, table W: 0.02 (7 ships), other days 0.10, at most 0.20
+ships at N, table N: 0.24 (6 ships), other days 0.12, at most 0.24
+ships at N, table S: 0.10 (15 ships), other days 0.12, at most 0.24
+ships at S, table W: 0.17 (6 ships), other days 0.13, at most 0.57
+ships at S, table N: 0.10 (3 ships), other days 0.10, at most 0.39
+ships at S, table S: 0.32 (20 ships), other days 0.07, at most 0.14

@@ -1,0 +1,6 @@
+29 calls on 15 days {'sw08_152': 3, 'sw09_141': 4, 'sw09_160': 1, 'sw10_149': 1, 'sw16_130': 1, 'sw16_131': 1, 'sw16_134': 1, 'sw16_135': 3, 'sw17_179': 1, 'sw17_182': 4, 'sw17_186': 1, 'sw19_241': 3, 'sw19_248': 1, 'sw19_254': 2, 'sw19_259': 2}
+  the call makes the caller leave in   0% of the cases: more by -0.024 (spread 0.072) | "more" in   1%, "less" in   4% | the limits hold the mean in  91%
+       the same stand-ins, no call among them, against the moments 15 to 54 min away: more by +0.317, "more" in  96%
+  the call makes the caller leave in  25% of the cases: more by +0.079 (spread 0.075) | "more" in  18%, "less" in   0% | the limits hold the mean in  94%
+  the call makes the caller leave in  50% of the cases: more by +0.171 (spread 0.076) | "more" in  65%, "less" in   0% | the limits hold the mean in  93%
+  the call makes the caller leave in 100% of the cases: more by +0.376 (spread 0.033) | "more" in 100%, "less" in   0% | the limits hold the mean in  98%

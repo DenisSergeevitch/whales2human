@@ -6,6 +6,8 @@
 
 *Later, 24 December 2026:* the Pacific part is questioned by [T-2419](clan-name-leak.md). Most Pacific days got their clan name from their own calls, and speed counted there. With days named by rhythm alone the link is weaker and undecided. The eight Caribbean families (+.48) are not touched.
 
+*Also later, 24 December 2026:* the clans of families 4, 5, 12, 15, 16 and X are given in the supplement of the paper. Seven of the nine Caribbean groups are families of one clan, EC2, and speed carries over among them too (+.51, p .029). So the second test holds for groups of whales and does not speak for clans. See [T-2657](accent-one-clan.md).
+
 ## Why ask
 
 [T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) found that the calls of one clan with the same number of clicks resemble each other. That could be a list of like calls, learned one by one. Or it could be a manner of clicking that shapes every call. A manner must carry over to lengths that were not used to learn it. Then a whale could place a stranger by a call it has never heard before.
@@ -91,6 +93,8 @@ This test was able to see something. An accent of half a unit's own mean manner 
 **But there was little to find.** At the *same* length the speed of these families links between halves of the dates with only +.04 (last gap +.52, first gap +.18). Families that do not differ in speed cannot carry a difference over. So this says that these nine families show no speed of their own. It does not say what families that differ would do. Off Dominica units do differ at the same length (+.33), and there the test is undecided (p = .075).
 
 It also bears on a doubt about the Caribbean. There the days of a group are often close together, so its members and its accent cannot be told apart. The families off Greece were met in the same way. If single voices made the link, it should show here, and it does not.
+
+**Note, 24 December 2026.** [T-2603](five-six-elsewhere.md) scored only fives against sixes, on the same two tables and with all dates of a group pooled. There the last gap does go together inside clans: +.53 in 30 groups (p .003). In the Greek families alone it is +.42 (p .34), so this does not overturn the Greek result above.
 
 ## Two rivals: the naming of clans, and time
 

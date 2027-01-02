@@ -1,0 +1,12 @@
+nonpositive 100 of 101
+last positive ms 15000 +0.020099340
+first nonpositive ms 15001 -0.017657403
+identical keys False rows 14
+exit 0 entry 1
+intersection 13 directions 2 old +0.020099340 new -0.020267142
+changed sound 0
+changed a_depth_row 4
+changed direction 1
+changed y 0
+new C with previous sign +0.024129118
+total change -0.040366482 sign at new C -0.044396260 remainder +0.004029778

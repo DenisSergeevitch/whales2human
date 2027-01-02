@@ -1,0 +1,8 @@
+ship,date,leg,heard,strength,best_shifted,error_map,error_flat,error_constant
+YM Uniform,2021-06-06,1,yes,0.51,0.45,51,43,20
+YM Uniform,2021-06-06,2,no,0.31,0.63,26,50,20
+Harbour Bridge,2023-03-02,1,no,0.43,0.55,50,55,19
+Harbour Bridge,2023-03-02,2,no,0.43,0.56,27,19,19
+Cscl Summer,2023-04-07,1,no,0.45,0.51,19,22,55
+Paramount Hydra,2023-04-19,1,no,0.35,0.62,34,46,20
+Paramount Hydra,2023-04-19,2,yes,1.22,0.58,6,6,20

@@ -1,0 +1,7 @@
+18 runs of dates, 487 pairs. Weights of the runs: [427, 221, 89, 53, 52, 35, 32, 14, 12, 10, 7, 7, 6, 3, 2, 1, 0, 0]
+  as in the plan            alike by 0.44: 8 runs 60.0%, 12 runs 74.0%, 16 runs 84.7%, 24 runs 94.7%, 32 runs 97.6%, 48 runs 99.7%
+  as in the plan            alike by 0.22: 8 runs 23.3%, 12 runs 34.1%, 16 runs 41.9%, 24 runs 53.4%, 32 runs 63.8%, 48 runs 80.0%
+  as in the plan            alike by 0.00: 8 runs 2.1%, 12 runs 1.9%, 16 runs 2.6%, 24 runs 2.8%, 32 runs 1.8%, 48 runs 2.0%
+  runs weigh as their root  alike by 0.44: 8 runs 62.4%, 12 runs 79.4%, 16 runs 87.2%, 24 runs 96.8%, 32 runs 99.5%, 48 runs 100.0%
+  runs weigh as their root  alike by 0.22: 8 runs 26.8%, 12 runs 34.8%, 16 runs 40.1%, 24 runs 52.7%, 32 runs 64.1%, 48 runs 79.0%
+  runs weigh as their root  alike by 0.00: 8 runs 2.6%, 12 runs 1.4%, 16 runs 2.5%, 24 runs 2.0%, 32 runs 2.6%, 48 runs 3.0%

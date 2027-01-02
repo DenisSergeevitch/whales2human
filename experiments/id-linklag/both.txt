@@ -1,0 +1,26 @@
+day query losses k trials correct wrong abstain hidden_issue always pairs
+sw119 A different 4 1720 0 0 1720 0 0 86
+sw119 A different 3 1720 1393 0 327 3 63 86
+sw119 A same 4 430 332 0 98 0 64 86
+sw119 A same 3 430 396 0 34 1 75 86
+sw119 B different 4 1720 0 0 1720 0 0 86
+sw119 B different 3 1720 1396 3 321 3 64 86
+sw119 B same 4 430 332 0 98 0 64 86
+sw119 B same 3 430 396 0 34 1 76 86
+sw090 A different 4 4320 0 0 4320 0 0 216
+sw090 A different 3 4320 3458 0 862 0 155 216
+sw090 A same 4 1080 815 0 265 0 155 216
+sw090 A same 3 1080 1013 0 67 0 195 216
+sw090 B different 4 4320 0 0 4320 0 0 216
+sw090 B different 3 4320 3458 0 862 0 155 216
+sw090 B same 4 1080 815 0 265 0 155 216
+sw090 B same 3 1080 1013 0 67 0 195 216
+sw091 A different 4 1280 0 0 1280 0 0 64
+sw091 A different 3 1280 1134 0 146 0 54 64
+sw091 A same 4 320 276 0 44 0 54 64
+sw091 A same 3 320 306 0 14 0 60 64
+sw091 B different 4 1280 0 0 1280 0 0 64
+sw091 B different 3 1280 1134 0 146 0 54 64
+sw091 B same 4 320 276 0 44 0 54 64
+sw091 B same 3 320 306 0 14 0 60 64
+pass False

@@ -1,0 +1,3 @@
+AMAR381 189 recordings {'share': 0.9472603880281523, 'loud': 294257, 'arms': [52.2, 49.6, 49.7], 'lean': 7.167910724876746} halves of the clicks give uprights 0.05 degrees apart
+AMAR509 62 recordings {'share': 0.9390966308774528, 'loud': 37814, 'arms': [52.7, 47.7, 49.7], 'lean': 4.361708621654092} halves of the clicks give uprights 0.19 degrees apart
+8167 windows 608 whales in 250 recordings

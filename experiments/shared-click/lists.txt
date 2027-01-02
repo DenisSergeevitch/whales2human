@@ -1,0 +1,50 @@
+Entries of the rewritten lists against the published ones, check_lists.py
+
+drop: coda-pairs.csv S19A: 461 entries, 386 left. All show the same codas as before: True. None is missing: True
+drop: coda-pairs.csv dialogues: 462 entries, 387 left. All show the same codas as before: True. None is missing: True
+drop: coda-pairs.csv DominicaCodas: 448 entries, 378 left. All show the same codas as before: True. None is missing: True
+drop: retag_context.csv S19A: 3933 entries, 3487 left. All show the same codas as before: True. None is missing: True
+drop: dive-events.csv dialogues: 45 entries, 45 left. All show the same codas as before: True. None is missing: True
+drop: paired-starts.csv dialogues: 19 entries, 19 left. All show the same codas as before: True. None is missing: True
+rows: coda-pairs.csv S19A: 461 entries, 381 left. All show the same codas as before: True. None is missing: True
+rows: coda-pairs.csv dialogues: 462 entries, 382 left. All show the same codas as before: True. None is missing: True
+rows: coda-pairs.csv DominicaCodas: 448 entries, 369 left. All show the same codas as before: True. None is missing: True
+rows: retag_context.csv S19A: 3933 entries, 3487 left. All show the same codas as before: True. None is missing: True
+rows: dive-events.csv dialogues: 45 entries, 42 left. All show the same codas as before: True. None is missing: True
+rows: paired-starts.csv dialogues: 19 entries, 15 left. All show the same codas as before: True. None is missing: True
+
+Programs that open such a list on the published table, found with the hook of opened.py inside the sandbox. Last: do they run without the rows, with a list that fits
+
+experiments/arrival-order/check.py | coda-pairs.csv | runs
+experiments/count-bursts/bursts.py | coda-pairs.csv | stops: AssertionError
+experiments/count-bursts/returns.py | coda-pairs.csv | stops: AssertionError
+experiments/foreign-history/score.py | coda-pairs.csv | runs
+experiments/gap-order-motion/cohort.py | coda-pairs.csv | runs
+experiments/glide-return/run.py | coda-pairs.csv | runs
+experiments/ipi_roles.py | dive-events.csv, paired-starts.csv | stops: ValueError: max() iterable argument is empty
+experiments/issue-history/run.py | coda-pairs.csv | runs
+experiments/pace-reset/check.py | retag_context.csv | runs
+experiments/paired_stay_check.py | dive-events.csv | runs
+experiments/posture-once/replay.py | coda-pairs.csv | runs
+experiments/pulse-turn/replay.py | coda-pairs.csv | runs
+experiments/reply-deadlines/score.py | coda-pairs.csv | runs
+experiments/role_delta/compare.py | retag_context.csv | stops: ValueError: Deployment counts differ
+experiments/roll-return/score.py | coda-pairs.csv | runs
+experiments/shared-anchors/anchors.py | coda-pairs.csv | stops: AssertionError
+experiments/shared-anchors/coverage.py | coda-pairs.csv | stops: AssertionError
+experiments/stretch-change/score.py | coda-pairs.csv | runs
+experiments/turns_long.py | retag_context.csv | stops: ValueError: zip() argument 2 is shorter than argument 1
+experiments/turns_long_check.py | retag_context.csv | stops: ValueError: not enough values to unpack (expected 1, got 0)
+experiments/turns_onset_check.py | retag_context.csv | runs
+experiments/w01-entry/run.py | coda-pairs.csv | runs
+experiments/which-side/score.py | coda-pairs.csv | runs
+
+Programs whose published command opens none of the coda tables, and which no longer count
+
+experiments/california_second_look.py
+experiments/pacific-fast-start/compare.py
+experiments/pitch_delay.py
+experiments/recent_source.py
+experiments/third-extension/test_bounds.py
+experiments/track-gap/limits_lp.py
+experiments/width-guard/check.py

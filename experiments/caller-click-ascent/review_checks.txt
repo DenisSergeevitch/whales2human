@@ -1,0 +1,5 @@
+# POST HOC after review; the plan verdict is unchanged by these lines
+headline reproduced: +0.00110 over 42 dives
+R1 date-only bootstrap 95%: +0.00058 to +0.00142; dates positive 5 of 5, one-sided sign test p 0.0312
+R2 single-tag dates ['sw15_097', 'sw16_103', 'sw16_133']: gain +0.00073 over 18 dives; dive bootstrap +0.00013 to +0.00129; two-stage bootstrap -0.00008 to +0.00158; dives positive 14 of 18
+R3 imputed pace rows dropped (dev 253, held 86): held-out gain +0.00111 over 42 dives

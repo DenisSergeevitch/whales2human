@@ -1,0 +1,9 @@
+dives that begin with a companion's tag on its whale: 106, companion clicking 55, silent 51, between and left out 0
+whales 19 on 8 days, with both states 15: 92 dives; steady clicking begins after 194 s in the middle, spread of the log inside a whale 0.38 and 217 s in the middle, spread of the log inside a whale 0.43 (without clicks on both tags)
+silent and leaving within 2 min of the companion: 24
+  planted +0%: YES 2%, NO 24%, OPEN 74%
+  planted -10%: YES 11%, NO 11%, OPEN 78%
+  planted -18%: YES 50%, NO 1%, OPEN 49%
+  planted -26%: YES 84%, NO 0%, OPEN 16%
+  planted -33%: YES 99%, NO 0%, OPEN 1%
+  planted +35%: YES 82%, NO 0%, OPEN 18%

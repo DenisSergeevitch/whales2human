@@ -1,0 +1,9 @@
+# Does the role-change score transfer beyond the largest group?
+
+27 December 2026 · @alitsvin with Codex · T-3540 / #3820. The primary roster and failures are known. Of the 24 groups satisfying the [parent criteria](../tempo-merge/plan.md), 13 were selected. Use all 11 other groups as a separate test, with no new tuning. Dates and animals may recur. This is classification of a binary annotation at completion of two selected calls. It does not identify individuals or measure response.
+
+Reconstruct every eligible group with exactly the same rules through eligibility, then subtract the selected keys. Keep only consecutive pairs within each group by receiver start. Never bridge excluded pairs. Drop test pairs touching either endpoint of a #3074 edge with both ends in the union of selected and additional events. Check unique lines and separation from training. No additional groups enter training.
+
+Fit the [original two models](plan.md) only to the 13 selected groups outside each test recording unit. Report test counts, switches, log losses and gain by date, overall by pair and with equal units (pool pairs within dates, average dates within units). Check each omission of a test unit without retraining. Report separately types absent from the corresponding training fold (exact S01 CodaType). With fewer than four test units abstain from a transfer claim. Expect a positive gain on both weightings and all unit omissions. Otherwise record a failure. Compare [decision errors](select-plan.md) at 0.5 and 0.9 using the previous label only at decoding. The role and size selection, channel and local activity are possible biases.
+
+Independently verify roster, held fits, date-local shape alignment and stricter recording contexts. No claim that these familiar days are independent new data.

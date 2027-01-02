@@ -1,0 +1,242 @@
+
+T-743 · width_library_repair_check.py
+  published    S02/pacific_coda_data.csv 16612 233 scores and coverage 2.17453 2.42473 2.22215 2.17408 2.15653 2.23097 0.50018
+  rows out     S02/pacific_coda_data.csv 16612 233 scores and coverage 2.16831 2.42815 2.21543 2.17282 2.16078 2.22836 0.50592
+  smoothed     S02/pacific_coda_data.csv 16612 233 scores and coverage 2.17383 2.42518 2.22365 2.17473 2.15542 2.23056 0.50215
+  other days 1 S02/pacific_coda_data.csv 16612 233 scores and coverage 2.25544 2.49294 2.29844 2.24674 2.22416 2.30932 0.49036
+  other days 2 S02/pacific_coda_data.csv 16612 233 scores and coverage 2.17196 2.42238 2.21962 2.17274 2.14707 2.23230 0.49739
+
+T-743 · width_library_transfer_check.py
+  published    S02/pacific_coda_data.csv 16612 233 scores and coverage 2.17995 2.42412 2.21290 2.17512 2.18151 2.23739 0.49990
+  rows out     S02/pacific_coda_data.csv 16612 233 scores and coverage 2.17586 2.42579 2.20642 2.17438 2.18401 2.23595 0.50490
+  smoothed     S02/pacific_coda_data.csv 16612 233 scores and coverage 2.18097 2.42321 2.21289 2.17558 2.17847 2.23674 0.50166
+  other days 1 S02/pacific_coda_data.csv 16612 233 scores and coverage 2.25814 2.49761 2.29161 2.25089 2.25385 2.31368 0.49076
+  other days 2 S02/pacific_coda_data.csv 16612 233 scores and coverage 2.17606 2.42396 2.21178 2.17232 2.17606 2.23818 0.49772
+
+T-1843 · conditional_gap_permutation.py
+  published    4227 calls of 221 groups on 82 dates: slope +0.5282 (+0.4511 to +0.6125), order of gaps permuted +1.0034, p 1.000
+  rows out     3781 calls of 204 groups on 74 dates: slope +0.5283 (+0.4484 to +0.6199), order of gaps permuted +1.0093, p 1.000
+  smoothed     4240 calls of 221 groups on 82 dates: slope +0.5263 (+0.4499 to +0.6102), order of gaps permuted +0.9993, p 1.000
+  other days 1 3847 calls of 204 groups on 75 dates: slope +0.5177 (+0.4399 to +0.6031), order of gaps permuted +0.9894, p 1.000
+  other days 2 3835 calls of 198 groups on 74 dates: slope +0.5461 (+0.4611 to +0.6371), order of gaps permuted +1.0123, p 1.000
+
+T-2050 · greeting/g4-label-bound/score.py
+  published    dates=196 equal_date_weight=1/196
+               g4_unique_unknown_baseline=0.07098
+               g4_adversarial_lower=0.06242
+               g4_adversarial_upper=0.07915
+               eligible_unknown_same_count_adjacencies=112
+  rows out     dates=183 equal_date_weight=1/183
+               g4_unique_unknown_baseline=0.06957
+               g4_adversarial_lower=0.06041
+               g4_adversarial_upper=0.07831
+               eligible_unknown_same_count_adjacencies=112
+  smoothed     dates=196 equal_date_weight=1/196
+               g4_unique_unknown_baseline=0.07098
+               g4_adversarial_lower=0.06242
+               g4_adversarial_upper=0.07915
+               eligible_unknown_same_count_adjacencies=112
+  other days 1 dates=174 equal_date_weight=1/174
+               g4_unique_unknown_baseline=0.07413
+               g4_adversarial_lower=0.06460
+               g4_adversarial_upper=0.08333
+               eligible_unknown_same_count_adjacencies=108
+  other days 2 dates=174 equal_date_weight=1/174
+               g4_unique_unknown_baseline=0.06192
+               g4_adversarial_lower=0.05798
+               g4_adversarial_upper=0.06422
+               eligible_unknown_same_count_adjacencies=31
+
+T-2050 · greeting/g4-label-bound/check.py
+  published    independent_dates=196
+               independent_g4_unique_unknown=0.07098
+  rows out     independent_dates=183
+               independent_g4_unique_unknown=0.06957
+  smoothed     independent_dates=196
+               independent_g4_unique_unknown=0.07098
+  other days 1 independent_dates=174
+               independent_g4_unique_unknown=0.07413
+  other days 2 independent_dates=174
+               independent_g4_unique_unknown=0.06192
+
+T03, #1308 · extra_mark.py
+  published    REFUTED: smoothing 0.9188, keeping every row 0.9900
+  rows out     REFUTED: smoothing 0.9129, keeping every row 0.9900
+  smoothed     REFUTED: smoothing 0.9188, keeping every row 0.9900
+  other days 1 REFUTED: smoothing 0.9118, keeping every row 0.9900
+  other days 2 REFUTED: smoothing 0.9139, keeping every row 0.9900
+
+T-607 · middle_order.py
+  published    dates 43 shape trend gain 0.53200 0.57983 -0.04782
+               dates 14 shape trend gain 0.65000 0.41190 0.23809
+               dates 39 shape trend gain 0.62529 0.53703 0.08825
+               S02 seven rows 2360
+               dates 195 shape trend gain 0.51747 0.76584 -0.24837
+               gain 95% date bootstrap -0.29749 -0.20225
+               dates 99 shape trend gain 0.47907 0.52407 -0.04500
+               dates 84 shape trend gain 0.52433 0.86189 -0.33756
+               dates 153 shape trend gain 0.53380 0.77402 -0.24021
+               dates 17 shape trend gain 0.45294 0.86274 -0.40980
+               dates 2 shape trend gain 1.00000 0.50000 0.50000
+               dates 9 shape trend gain 0.43518 0.62963 -0.19444
+  rows out     dates 43 shape trend gain 0.53200 0.57983 -0.04782
+               dates 14 shape trend gain 0.65000 0.41190 0.23809
+               dates 39 shape trend gain 0.62529 0.53703 0.08825
+               S02 seven rows 2213
+               dates 179 shape trend gain 0.52858 0.75731 -0.22873
+               gain 95% date bootstrap -0.27812 -0.18073
+               dates 95 shape trend gain 0.47381 0.52509 -0.05128
+               dates 68 shape trend gain 0.55519 0.86204 -0.30685
+               dates 148 shape trend gain 0.52932 0.77033 -0.24100
+               dates 17 shape trend gain 0.45294 0.86274 -0.40980
+               dates 2 shape trend gain 1.00000 0.50000 0.50000
+               dates 9 shape trend gain 0.43518 0.62963 -0.19444
+  smoothed     dates 43 shape trend gain 0.53200 0.57983 -0.04782
+               dates 14 shape trend gain 0.65000 0.41190 0.23809
+               dates 39 shape trend gain 0.62529 0.53703 0.08825
+               S02 seven rows 2360
+               dates 195 shape trend gain 0.52012 0.76365 -0.24353
+               gain 95% date bootstrap -0.29167 -0.19735
+               dates 102 shape trend gain 0.45763 0.51520 -0.05756
+               dates 84 shape trend gain 0.53050 0.85682 -0.32632
+               dates 153 shape trend gain 0.53380 0.77347 -0.23966
+               dates 17 shape trend gain 0.45294 0.86274 -0.40980
+               dates 2 shape trend gain 1.00000 0.50000 0.50000
+               dates 9 shape trend gain 0.43518 0.62963 -0.19444
+  other days 1 dates 43 shape trend gain 0.53200 0.57983 -0.04782
+               dates 14 shape trend gain 0.65000 0.41190 0.23809
+               dates 39 shape trend gain 0.62529 0.53703 0.08825
+               S02 seven rows 2082
+               dates 173 shape trend gain 0.52112 0.76379 -0.24267
+               gain 95% date bootstrap -0.29452 -0.19241
+               dates 85 shape trend gain 0.48768 0.51488 -0.02720
+               dates 78 shape trend gain 0.53139 0.86600 -0.33461
+               dates 130 shape trend gain 0.54627 0.79287 -0.24659
+               dates 17 shape trend gain 0.45294 0.86274 -0.40980
+               dates 2 shape trend gain 1.00000 0.50000 0.50000
+               dates 9 shape trend gain 0.43518 0.62963 -0.19444
+  other days 2 dates 43 shape trend gain 0.53200 0.57983 -0.04782
+               dates 14 shape trend gain 0.65000 0.41190 0.23809
+               dates 39 shape trend gain 0.62529 0.53703 0.08825
+               S02 seven rows 2182
+               dates 173 shape trend gain 0.51152 0.75974 -0.24822
+               gain 95% date bootstrap -0.29817 -0.19889
+               dates 90 shape trend gain 0.45128 0.53105 -0.07977
+               dates 69 shape trend gain 0.51649 0.86967 -0.35318
+               dates 138 shape trend gain 0.54368 0.77413 -0.23044
+               dates 17 shape trend gain 0.45294 0.86274 -0.40980
+               dates 2 shape trend gain 1.00000 0.50000 0.50000
+               dates 9 shape trend gain 0.43518 0.62963 -0.19444
+
+T-1422 · subdivision/transfer.py
+  published    five / kept / slow / early 7005 6911 545 12
+               n dates years 12 9 7 order: prop sqrt constant repeat endpoint, ms
+               sqrt gain, CI, omit-year range -6.2026 -12.4765 2.5341 -10.1364 -3.4299 wins/losses/ties 2 10 0 min gain row 14086 1993-03-28 -25.8347
+               constant gain, CI, omit-year range -6.3976 -20.7778 11.0839 -13.5868 0.4106 wins/losses/ties 3 9 0 min gain row 9691 1987-04-16 -35.8609
+               repeat gain, CI, omit-year range -32.9494 -61.5411 -0.3629 -43.2554 -23.6845 wins/losses/ties 1 11 0 min gain row 6732 1995-05-30 -94.2409
+               endpoint gain, CI, omit-year range 42.2885 24.8029 57.7203 37.9956 49.0556 wins/losses/ties 10 2 0 min gain row 14023 1993-03-28 -15.3221
+  rows out     five / kept / slow / early 6690 6617 482 10
+               n dates years 10 8 6 order: prop sqrt constant repeat endpoint, ms
+               sqrt gain, CI, omit-year range -6.6464 -13.2812 3.2750 -11.2055 -3.5595 wins/losses/ties 1 9 0 min gain row 9691 1987-04-16 -18.4046
+               constant gain, CI, omit-year range -8.9916 -23.4630 10.4258 -17.5785 -1.9134 wins/losses/ties 2 8 0 min gain row 9691 1987-04-16 -35.8609
+               repeat gain, CI, omit-year range -34.9062 -66.6730 1.5585 -47.5821 -24.7494 wins/losses/ties 1 9 0 min gain row 6732 1995-05-30 -94.2409
+               endpoint gain, CI, omit-year range 45.3651 26.1223 60.9117 40.8984 53.5385 wins/losses/ties 9 1 0 min gain row 13133 2000-11-07 -11.8485
+  smoothed     five / kept / slow / early 7005 6930 529 12
+               n dates years 12 9 7 order: prop sqrt constant repeat endpoint, ms
+               sqrt gain, CI, omit-year range -6.1694 -12.4697 2.5557 -10.0990 -3.3872 wins/losses/ties 2 10 0 min gain row 14086 1993-03-28 -26.3259
+               constant gain, CI, omit-year range -5.9653 -20.6502 11.6159 -13.1005 0.9664 wins/losses/ties 3 9 0 min gain row 9691 1987-04-16 -35.8609
+               repeat gain, CI, omit-year range -32.9183 -61.5108 -0.2689 -43.2155 -23.6446 wins/losses/ties 1 11 0 min gain row 6732 1995-05-30 -94.2409
+               endpoint gain, CI, omit-year range 42.2526 24.7669 57.7203 37.9552 49.0152 wins/losses/ties 10 2 0 min gain row 14023 1993-03-28 -12.6593
+  other days 1 five / kept / slow / early 6570 6476 503 11
+               n dates years 11 8 7 order: prop sqrt constant repeat endpoint, ms
+               sqrt gain, CI, omit-year range -4.6774 -10.9005 4.6072 -8.9552 -3.4299 wins/losses/ties 2 9 0 min gain row 12611 1993-03-28 -25.8347
+               constant gain, CI, omit-year range -2.7147 -17.0695 15.4031 -10.4048 0.4106 wins/losses/ties 3 8 0 min gain row 7258 1987-04-18 -24.5919
+               repeat gain, CI, omit-year range -30.9417 -63.1044 4.8495 -42.2961 -21.8990 wins/losses/ties 1 10 0 min gain row 5760 1995-05-30 -94.2409
+               endpoint gain, CI, omit-year range 42.7868 23.2166 59.6811 37.9519 50.5919 wins/losses/ties 9 2 0 min gain row 12548 1993-03-28 -15.3221
+  other days 2 five / kept / slow / early 6528 6436 501 12
+               n dates years 12 9 7 order: prop sqrt constant repeat endpoint, ms
+               sqrt gain, CI, omit-year range -6.2026 -12.4765 2.5341 -10.1364 -3.4299 wins/losses/ties 2 10 0 min gain row 13341 1993-03-28 -25.8347
+               constant gain, CI, omit-year range -6.3976 -20.7778 11.0839 -13.5868 0.4106 wins/losses/ties 3 9 0 min gain row 9064 1987-04-16 -35.8609
+               repeat gain, CI, omit-year range -32.9494 -61.5411 -0.3629 -43.2554 -23.6845 wins/losses/ties 1 11 0 min gain row 6329 1995-05-30 -94.2409
+               endpoint gain, CI, omit-year range 42.2885 24.8029 57.7203 37.9956 49.0556 wins/losses/ties 10 2 0 min gain row 13278 1993-03-28 -15.3221
+
+W01, #1500 · w01_prefix_rise.py
+  published    Targets <=2: 258/354; 56 dates, 14 years
+               Gain -0.02521; date interval [-0.07619, +0.02015]
+               Decision: INCONCLUSIVE
+  rows out     Targets <=2: 258/354; 56 dates, 14 years
+               Gain -0.02521; date interval [-0.07619, +0.02015]
+               Decision: INCONCLUSIVE
+  smoothed     Targets <=2: 258/354; 56 dates, 14 years
+               Gain -0.02521; date interval [-0.07619, +0.02015]
+               Decision: INCONCLUSIVE
+  other days 1 Targets <=2: 229/318; 50 dates, 13 years
+               Gain -0.05311; date interval [-0.11540, +0.00217]
+               Decision: PRESPECIFIED GAIN RULED OUT
+  other days 2 Targets <=2: 244/336; 46 dates, 12 years
+               Gain -0.00596; date interval [-0.05545, +0.03944]
+               Decision: INCONCLUSIVE
+
+W04 · w04_fifth_click.py
+  published    Pacific: 28 calls with a fifth click, 18 reach seven, 15 dates
+               adjusted odds ratio 2.9 [0.6, inf]
+               log loss with gaps 1-3 1.5775, gain from gap 4 -1.1683 [-2.2016, -0.3327], without 2013-02-18 -1.3411
+               verdict: UNRESOLVED
+  rows out     Pacific: 28 calls with a fifth click, 18 reach seven, 15 dates
+               adjusted odds ratio 2.9 [0.6, inf]
+               log loss with gaps 1-3 1.5775, gain from gap 4 -1.1683 [-2.2016, -0.3327], without 2013-02-18 -1.3411
+               verdict: UNRESOLVED
+  smoothed     Pacific: 28 calls with a fifth click, 18 reach seven, 15 dates
+               adjusted odds ratio 2.9 [0.6, inf]
+               log loss with gaps 1-3 1.5775, gain from gap 4 -1.1683 [-2.2016, -0.3327], without 2013-02-18 -1.3411
+               verdict: UNRESOLVED
+  other days 1 Pacific: 25 calls with a fifth click, 17 reach seven, 13 dates
+               adjusted odds ratio 4.3 [1.2, inf]
+               log loss with gaps 1-3 1.5267, gain from gap 4 -1.2472 [-2.4272, -0.2679], without 2013-02-18 -1.4544
+               verdict: HOLDS
+  other days 2 Pacific: 25 calls with a fifth click, 17 reach seven, 13 dates
+               adjusted odds ratio 2.7 [0.6, inf]
+               log loss with gaps 1-3 1.5654, gain from gap 4 -1.2945 [-2.4744, -0.3102], without 2013-02-18 -1.5081
+               verdict: UNRESOLVED
+
+W04 · w04_tail_opening.py
+  published    Pacific sharp 9/24 mild 9/87 ; controls {'any': '4416 on 209 dates', 'short': '2249 on 170 dates'}
+               Pacific sevens, W04 opening: 18 calls, 11 dates; T = 0.4696; without 2014-01-19 0.4835
+               against any   1/5/50% 0.096 0.137 0.311; sets at or below T 4515/5000; nearer than a control 0.355 [0.241, 0.520]; NOT SPECIAL
+               against short 1/5/50% 0.082 0.093 0.173; sets at or below T 4990/5000; nearer than a control 0.198 [0.108, 0.336]; NOT SPECIAL
+               against merged neighbours 1/5/50% 0.362 0.395 0.510; LIKE MERGES
+               against any   1/5/50% 0.125 0.147 0.252; sets at or below T 0/5000; nearer than a control 0.851 [0.784, 0.906]; SPECIAL
+               against short 1/5/50% 0.100 0.109 0.136; sets at or below T 3/5000; nearer than a control 0.768 [0.675, 0.844]; SPECIAL
+               against merged neighbours 1/5/50% 0.410 0.437 0.501; NOT MERGES
+  rows out     Pacific sharp 9/23 mild 9/87 ; controls {'any': '4223 on 194 dates', 'short': '2156 on 157 dates'}
+               Pacific sevens, W04 opening: 18 calls, 11 dates; T = 0.4696; without 2014-01-19 0.4835
+               against any   1/5/50% 0.099 0.136 0.306; sets at or below T 4573/5000; nearer than a control 0.342 [0.232, 0.535]; NOT SPECIAL
+               against short 1/5/50% 0.084 0.094 0.172; sets at or below T 4989/5000; nearer than a control 0.183 [0.098, 0.330]; NOT SPECIAL
+               against merged neighbours 1/5/50% 0.362 0.400 0.513; LIKE MERGES
+               against any   1/5/50% 0.125 0.147 0.252; sets at or below T 0/5000; nearer than a control 0.851 [0.789, 0.906]; SPECIAL
+               against short 1/5/50% 0.100 0.109 0.136; sets at or below T 3/5000; nearer than a control 0.768 [0.674, 0.843]; SPECIAL
+               against merged neighbours 1/5/50% 0.410 0.437 0.498; NOT MERGES
+  smoothed     Pacific sharp 9/24 mild 9/87 ; controls {'any': '4416 on 209 dates', 'short': '2252 on 170 dates'}
+               Pacific sevens, W04 opening: 18 calls, 11 dates; T = 0.4696; without 2014-01-19 0.4835
+               against any   1/5/50% 0.096 0.138 0.311; sets at or below T 4515/5000; nearer than a control 0.355 [0.241, 0.520]; NOT SPECIAL
+               against short 1/5/50% 0.084 0.094 0.176; sets at or below T 4990/5000; nearer than a control 0.199 [0.117, 0.354]; NOT SPECIAL
+               against merged neighbours 1/5/50% 0.362 0.395 0.510; LIKE MERGES
+               against any   1/5/50% 0.125 0.148 0.252; sets at or below T 0/5000; nearer than a control 0.851 [0.787, 0.903]; SPECIAL
+               against short 1/5/50% 0.100 0.109 0.136; sets at or below T 3/5000; nearer than a control 0.768 [0.674, 0.845]; SPECIAL
+               against merged neighbours 1/5/50% 0.410 0.437 0.498; NOT MERGES
+  other days 1 Pacific sharp 9/15 mild 8/69 ; controls {'any': '3845 on 185 dates', 'short': '1967 on 151 dates'}
+               Pacific sevens, W04 opening: 17 calls, 10 dates; T = 0.4835; without 2014-01-19 0.4876
+               against any   1/5/50% 0.088 0.128 0.305; sets at or below T 4413/5000; nearer than a control 0.335 [0.219, 0.513]; NOT SPECIAL
+               against short 1/5/50% 0.084 0.089 0.174; sets at or below T 4981/5000; nearer than a control 0.186 [0.103, 0.327]; NOT SPECIAL
+               against merged neighbours 1/5/50% 0.363 0.390 0.501; LIKE MERGES
+               against any   1/5/50% 0.130 0.149 0.255; sets at or below T 0/5000; nearer than a control 0.851 [0.782, 0.904]; SPECIAL
+               against short 1/5/50% 0.100 0.109 0.136; sets at or below T 6/5000; nearer than a control 0.768 [0.678, 0.845]; SPECIAL
+               against merged neighbours 1/5/50% 0.390 0.437 0.501; NOT MERGES
+  other days 2 Pacific sharp 9/24 mild 8/84 ; controls {'any': '4124 on 185 dates', 'short': '2115 on 149 dates'}
+               Pacific sevens, W04 opening: 17 calls, 10 dates; T = 0.4835; without 2014-01-19 0.4876
+               against any   1/5/50% 0.094 0.134 0.314; sets at or below T 4489/5000; nearer than a control 0.330 [0.217, 0.499]; NOT SPECIAL
+               against short 1/5/50% 0.084 0.089 0.182; sets at or below T 4975/5000; nearer than a control 0.177 [0.097, 0.326]; NOT SPECIAL
+               against merged neighbours 1/5/50% 0.363 0.390 0.501; LIKE MERGES
+               against any   1/5/50% 0.130 0.149 0.255; sets at or below T 0/5000; nearer than a control 0.851 [0.787, 0.903]; SPECIAL
+               against short 1/5/50% 0.100 0.109 0.136; sets at or below T 6/5000; nearer than a control 0.768 [0.678, 0.845]; SPECIAL
+               against merged neighbours 1/5/50% 0.390 0.437 0.501; NOT MERGES

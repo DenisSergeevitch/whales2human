@@ -1,0 +1,25 @@
+part,rows,pairs,alike,clear
+all,"next to each other, .6 to 3 s",5526,1621.818,4002.437
+all,minutes apart,9694,1869.222,7207.410
+all,at the same time,557,139.711,397.890
+all,halves of one row,1763,954.224,1349.127
+outline at 1.6 to 6.6 ms,"next to each other, .6 to 3 s",5526,1502.195,3469.798
+outline at 1.6 to 6.6 ms,minutes apart,9694,1760.062,6511.159
+outline at 1.6 to 6.6 ms,at the same time,557,109.702,340.379
+outline at 1.6 to 6.6 ms,halves of one row,1763,883.997,1205.445
+outline at 6.6 to 13.2 ms,"next to each other, .6 to 3 s",5526,1071.659,2291.625
+outline at 6.6 to 13.2 ms,minutes apart,9694,1157.793,3825.685
+outline at 6.6 to 13.2 ms,at the same time,557,84.008,225.794
+outline at 6.6 to 13.2 ms,halves of one row,1763,567.931,790.976
+"wave at .1 to 1.6 ms, the pitch","next to each other, .6 to 3 s",5526,1895.564,4964.605
+"wave at .1 to 1.6 ms, the pitch",minutes apart,9694,2057.814,8768.161
+"wave at .1 to 1.6 ms, the pitch",at the same time,557,193.179,505.154
+"wave at .1 to 1.6 ms, the pitch",halves of one row,1763,1147.594,1629.401
+wave at 1.6 to 6.6 ms,"next to each other, .6 to 3 s",5526,724.456,3681.185
+wave at 1.6 to 6.6 ms,minutes apart,9694,381.752,6670.206
+wave at 1.6 to 6.6 ms,at the same time,557,62.416,368.121
+wave at 1.6 to 6.6 ms,halves of one row,1763,664.588,1244.782
+wave at 6.6 to 13.2 ms,"next to each other, .6 to 3 s",5526,704.509,2731.400
+wave at 6.6 to 13.2 ms,minutes apart,9694,35.884,4564.488
+wave at 6.6 to 13.2 ms,at the same time,557,55.295,272.489
+wave at 6.6 to 13.2 ms,halves of one row,1763,526.925,911.586

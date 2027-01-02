@@ -1,0 +1,154 @@
+visits, recording dates, blocks 239 12 10
+visits by tag {'sw14_106a': 5, 'sw14_106b': 10, 'sw14_114a': 10, 'sw14_114b': 5, 'sw14_119a': 11, 'sw14_119b': 10, 'sw15_061a': 5, 'sw15_061b': 11, 'sw15_061c': 7, 'sw15_078a': 17, 'sw15_078b': 10, 'sw15_078c': 14, 'sw15_085a': 21, 'sw15_090a': 18, 'sw15_090b': 14, 'sw15_090c': 11, 'sw15_091a': 12, 'sw15_091b': 7, 'sw15_097a': 7, 'sw15_100a': 10, 'sw15_100b': 12, 'sw16_103a': 5, 'sw16_133a': 7}
+speed pitch gap method abstain miss detected early signed_median_s abs_p95_s radius_s
+Order cells are reversals/ties for seconds -10 -5 -2 -1 1 2 5 10
+Missing orders equal abstain + miss. Control flags describe background only.
+0 0 False past 58 181 0 0 None inf inf
+0 0 False retrospective 0 239 0 0 None inf inf
+0 0 False pressure 0 239 0 0 None inf inf
+0 0 False change 0 212 27 5 2.0 7.0 inf
+0.3 0 False past 58 180 1 0 2.4 2.4 inf
+order 0/0 0/0 0/0 0/0 1/0 1/0 0/0 0/0
+0.3 0 False retrospective 0 236 3 0 6.5 6.8 inf
+order 0/0 0/0 0/0 0/0 3/0 3/0 2/0 0/0
+0.3 0 False pressure 0 230 9 0 6.5 8.3 inf
+order 0/0 0/0 0/0 0/0 9/0 9/0 7/0 0/0
+0.3 0 False change 0 152 87 5 1.4 3.4 inf
+order 0/0 0/0 0/0 0/2 58/8 20/4 1/0 0/0
+0.3 0 True past 58 181 0 0 None inf inf
+order 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+0.3 0 True retrospective 0 237 2 0 6.65 6.8 inf
+order 0/0 0/0 0/0 0/0 2/0 2/0 2/0 0/0
+0.3 0 True pressure 0 231 8 0 7.1 8.6 inf
+order 0/0 0/0 0/0 0/0 8/0 8/0 8/0 0/0
+0.3 0 True change 0 214 25 5 6.5 9.7 inf
+order 0/0 0/0 0/0 0/2 20/0 20/0 20/0 0/1
+0.3 -12 False past 58 176 5 0 5.3 8.3 inf
+order 0/0 0/0 0/0 0/0 5/0 5/0 3/0 0/0
+0.3 -12 False retrospective 0 232 7 0 6.5 8.3 inf
+order 0/0 0/0 0/0 0/0 7/0 7/0 5/0 0/0
+0.3 -12 False pressure 0 230 9 0 6.5 8.3 inf
+order 0/0 0/0 0/0 0/0 9/0 9/0 7/0 0/0
+0.3 -12 False change 0 152 87 5 1.4 3.4 inf
+order 0/0 0/0 0/0 0/2 58/8 20/4 1/0 0/0
+0.3 -12 True past 58 177 4 0 7.85 8.6 inf
+order 0/0 0/0 0/0 0/0 4/0 4/0 4/0 0/0
+0.3 -12 True retrospective 0 233 6 0 7.1 8.6 inf
+order 0/0 0/0 0/0 0/0 6/0 6/0 6/0 0/0
+0.3 -12 True pressure 0 231 8 0 7.1 8.6 inf
+order 0/0 0/0 0/0 0/0 8/0 8/0 8/0 0/0
+0.3 -12 True change 0 214 25 5 6.5 9.7 inf
+order 0/0 0/0 0/0 0/2 20/0 20/0 20/0 0/1
+0.6 0 False past 58 162 19 0 5.9 10.0 inf
+order 0/0 0/0 0/0 0/0 18/0 18/0 13/1 0/1
+0.6 0 False retrospective 0 163 76 0 2.8 5.9 inf
+order 0/0 0/0 0/0 0/0 75/0 75/0 8/1 0/0
+0.6 0 False pressure 0 3 236 0 2.8 3.1 4.2
+order 0/0 0/0 0/0 0/0 235/0 235/0 2/1 0/0
+0.6 0 False change 0 6 233 5 0.9 1.6 3.0
+order 0/0 0/0 0/0 0/2 42/43 5/2 1/0 0/0
+0.6 0 True past 58 164 17 0 6.0 10.0 inf
+order 0/0 0/0 0/0 0/0 17/0 17/0 17/0 0/1
+0.6 0 True retrospective 0 166 73 0 5.4 7.1 inf
+order 0/0 0/0 0/0 0/0 73/0 73/0 73/0 0/0
+0.6 0 True pressure 0 3 236 0 5.4 5.5 6.6
+order 0/0 0/0 0/0 0/0 236/0 236/0 236/0 0/0
+0.6 0 True change 0 213 26 5 6.65 9.7 inf
+order 0/0 0/0 0/0 0/2 21/0 21/0 21/0 0/1
+0.6 -12 False past 58 4 177 0 2.8 3.1 inf
+order 0/0 0/0 0/0 0/0 176/0 176/0 0/0 0/0
+0.6 -12 False retrospective 0 22 217 0 2.8 3.2 inf
+order 0/0 0/0 0/0 0/0 216/0 216/0 5/0 0/0
+0.6 -12 False pressure 0 3 236 0 2.8 3.1 4.2
+order 0/0 0/0 0/0 0/0 235/0 235/0 2/1 0/0
+0.6 -12 False change 0 6 233 5 0.9 1.6 3.0
+order 0/0 0/0 0/0 0/2 42/43 5/2 1/0 0/0
+0.6 -12 True past 58 4 177 0 5.4 5.4 inf
+order 0/0 0/0 0/0 0/0 177/0 177/0 177/0 0/0
+0.6 -12 True retrospective 0 23 216 0 5.4 5.9 inf
+order 0/0 0/0 0/0 0/0 216/0 216/0 216/0 0/0
+0.6 -12 True pressure 0 3 236 0 5.4 5.5 6.6
+order 0/0 0/0 0/0 0/0 236/0 236/0 236/0 0/0
+0.6 -12 True change 0 213 26 5 6.65 9.7 inf
+order 0/0 0/0 0/0 0/2 21/0 21/0 21/0 0/1
+1.2 0 False past 58 161 20 0 5.9 9.6 inf
+order 0/0 0/0 0/0 0/0 19/0 19/0 13/2 0/1
+1.2 0 False retrospective 0 161 78 0 2.4 5.8 inf
+order 0/0 0/0 0/0 0/0 77/0 74/0 7/1 0/0
+1.2 0 False pressure 0 0 239 0 2.4 2.6 3.6
+order 0/0 0/0 0/0 0/0 238/0 218/3 0/0 0/0
+1.2 0 False change 0 0 239 5 0.6 0.8 1.8
+order 0/0 0/0 0/0 0/2 0/0 0/0 0/0 0/0
+1.2 0 True past 58 163 18 0 5.95 10.0 inf
+order 0/0 0/0 0/0 0/0 18/0 18/0 18/0 0/1
+1.2 0 True retrospective 0 165 74 0 5.4 7.0 inf
+order 0/0 0/0 0/0 0/0 74/0 74/0 74/0 0/0
+1.2 0 True pressure 0 0 239 0 5.4 5.4 6.4
+order 0/0 0/0 0/0 0/0 239/0 239/0 239/0 0/0
+1.2 0 True change 0 213 26 5 6.65 9.7 inf
+order 0/0 0/0 0/0 0/2 21/0 21/0 21/0 0/1
+1.2 -12 False past 58 4 177 0 2.4 2.6 inf
+order 0/0 0/0 0/0 0/0 176/0 161/2 0/0 0/0
+1.2 -12 False retrospective 0 20 219 0 2.4 2.7 inf
+order 0/0 0/0 0/0 0/0 218/0 204/3 3/0 0/0
+1.2 -12 False pressure 0 0 239 0 2.4 2.6 3.6
+order 0/0 0/0 0/0 0/0 238/0 218/3 0/0 0/0
+1.2 -12 False change 0 0 239 5 0.6 0.8 1.8
+order 0/0 0/0 0/0 0/2 0/0 0/0 0/0 0/0
+1.2 -12 True past 58 4 177 0 5.4 5.4 inf
+order 0/0 0/0 0/0 0/0 177/0 177/0 177/0 0/0
+1.2 -12 True retrospective 0 21 218 0 5.4 5.5 inf
+order 0/0 0/0 0/0 0/0 218/0 218/0 218/0 0/0
+1.2 -12 True pressure 0 0 239 0 5.4 5.4 6.4
+order 0/0 0/0 0/0 0/0 239/0 239/0 239/0 0/0
+1.2 -12 True change 0 213 26 5 6.65 9.7 inf
+order 0/0 0/0 0/0 0/2 21/0 21/0 21/0 0/1
+Primary omissions. Columns give method and the same timing statistics.
+omit None past 58 4 177 0 2.8 3.1 inf
+omit 2014-04-16 past 56 4 164 0 2.8 3.1 inf
+omit 2014-04-24 past 58 4 162 0 2.8 3.1 inf
+omit 2014-04-29 past 53 4 161 0 2.8 3.1 inf
+omit 2015-03-02 past 55 2 159 0 2.8 3.1 inf
+omit 2015-03-19 past 35 4 159 0 2.8 3.1 inf
+omit 2015-03-26 past 54 4 160 0 2.8 3.1 inf
+omit 2015-03-31 past 44 2 131 0 2.8 3.1 inf
+omit 2015-04-07 past 53 4 153 0 2.8 3.1 inf
+omit 2016-04-12 past 57 4 173 0 2.8 3.1 inf
+omit 2016-05-12 past 57 4 171 0 2.8 3.1 inf
+radius below 10 throughout past False
+omit None retrospective 0 22 217 0 2.8 3.2 inf
+omit 2014-04-16 retrospective 0 22 202 0 2.8 3.2 inf
+omit 2014-04-24 retrospective 0 22 202 0 2.8 3.2 inf
+omit 2014-04-29 retrospective 0 22 196 0 2.8 3.2 inf
+omit 2015-03-02 retrospective 0 19 197 0 2.8 3.2 inf
+omit 2015-03-19 retrospective 0 17 181 0 2.8 3.2 inf
+omit 2015-03-26 retrospective 0 22 196 0 2.8 3.7 inf
+omit 2015-03-31 retrospective 0 8 169 0 2.8 3.1 9.2
+omit 2015-04-07 retrospective 0 22 188 0 2.8 3.2 inf
+omit 2016-04-12 retrospective 0 22 212 0 2.8 3.2 inf
+omit 2016-05-12 retrospective 0 22 210 0 2.8 3.2 inf
+radius below 10 throughout retrospective False
+omit None pressure 0 3 236 0 2.8 3.1 4.2
+omit 2014-04-16 pressure 0 3 221 0 2.8 3.1 4.1
+omit 2014-04-24 pressure 0 3 221 0 2.8 3.1 4.2
+omit 2014-04-29 pressure 0 3 215 0 2.8 3.1 4.2
+omit 2015-03-02 pressure 0 2 214 0 2.8 3.1 4.1
+omit 2015-03-19 pressure 0 3 195 0 2.8 3.1 4.1
+omit 2015-03-26 pressure 0 3 215 0 2.8 3.1 4.2
+omit 2015-03-31 pressure 0 1 176 0 2.8 3.1 4.1
+omit 2015-04-07 pressure 0 3 207 0 2.8 3.1 4.2
+omit 2016-04-12 pressure 0 3 231 0 2.8 3.1 4.1
+omit 2016-05-12 pressure 0 3 229 0 2.8 3.1 4.2
+radius below 10 throughout pressure True
+omit None change 0 6 233 5 0.9 1.6 3.0
+omit 2014-04-16 change 0 5 219 5 0.9 1.6 3.0
+omit 2014-04-24 change 0 6 218 5 0.9 1.6 3.0
+omit 2014-04-29 change 0 6 212 4 0.9 1.6 3.2
+omit 2015-03-02 change 0 4 212 5 0.9 1.5 2.9
+omit 2015-03-19 change 0 5 193 4 0.9 1.6 3.0
+omit 2015-03-26 change 0 5 213 5 0.9 1.6 3.0
+omit 2015-03-31 change 0 5 172 4 0.9 1.4 3.0
+omit 2015-04-07 change 0 6 204 4 0.9 1.6 3.2
+omit 2016-04-12 change 0 6 228 4 0.9 1.5 3.0
+omit 2016-05-12 change 0 6 226 5 0.9 1.6 3.0
+radius below 10 throughout change True

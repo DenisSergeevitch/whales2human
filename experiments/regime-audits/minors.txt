@@ -1,0 +1,6 @@
+r 2 checks 3 span 14 signed terms 2 comparisons 468
+r 3 checks 5 span 22 signed terms 8 comparisons 702
+r 4 checks 7 span 30 signed terms 32 comparisons 936
+r 5 checks 9 span 38 signed terms 128 comparisons 1170
+r 6 checks 11 span 46 signed terms 512 comparisons 1404
+r 7 checks 13 span 54 signed terms 2048 comparisons 1638
