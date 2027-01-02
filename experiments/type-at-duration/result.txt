@@ -1,0 +1,71 @@
+rows, typed, not directly linked, no Bout: 3840 2790 106 12
+adjacent, primary, either-secondary excluded, screened: 1224 1095 1093 463
+parent: pairs=1095 strings=13 move=125 touch=107 ways=24190451712 matches=955 expected=953.455496 range=936..969 upper=10103582336 (0.417668)
+primary
+changed row/label tests: {'no': 40, 'yes': 85}
+no closest margin: 0.0444695
+  first (line, target): [(2970, '1+1+3'), (2971, '1+1+3'), (2972, '1+1+3'), (2973, '5R1'), (2974, '1+1+3')]
+yes closest margin: 0.0512113
+  first (line, target): [(779, '5R2'), (781, '5R2'), (783, '5R2'), (786, '5R2'), (788, '5R2')]
+parent: pairs=1095 strings=13 move=125 touch=107 ways=24190451712 matches=955 expected=953.455496 range=936..969 upper=10103582336 (0.417668)
+any: pairs=1095 strings=9 move=85 touch=65 ways=3999744 matches=955 expected=951.418459 range=943..959 upper=533120 (0.133289)
+donors: pairs=1095 strings=7 move=29 touch=19 ways=2112 matches=955 expected=954.136364 range=951..957 upper=816 (0.386364)
+first line, day, rows, ways and movable rows by test
+778 061 33 parent=31/31 any=31/31 donors=1/0
+1471 078 4 parent=2/2 any=2/2 donors=2/2
+1491 078 5 parent=2/2 any=2/2 donors=2/2
+1777 085 17 parent=36/15 any=36/15 donors=22/15
+1776 085 14 parent=7/12 any=7/12 donors=2/2
+2498 090 19 parent=16/17 any=16/17 donors=3/4
+2813 091 5 parent=2/2 any=2/2 donors=2/2
+2968 100 16 parent=4/6 any=1/0 donors=1/0
+2969 100 16 parent=14/14 any=1/0 donors=1/0
+3538 119 4 parent=2/2 any=2/2 donors=1/0
+3539 119 4 parent=2/2 any=2/2 donors=2/2
+3709 133 15 parent=9/13 any=1/0 donors=1/0
+3712 133 9 parent=12/7 any=1/0 donors=1/0
+omit 106 parent: pairs=1095 strings=13 move=125 touch=107 ways=24190451712 matches=955 expected=953.455496 range=936..969 upper=10103582336 (0.417668)
+omit 106 any: pairs=1095 strings=9 move=85 touch=65 ways=3999744 matches=955 expected=951.418459 range=943..959 upper=533120 (0.133289)
+omit 106 donors: pairs=1095 strings=7 move=29 touch=19 ways=2112 matches=955 expected=954.136364 range=951..957 upper=816 (0.386364)
+omit 114 parent: pairs=1069 strings=13 move=125 touch=107 ways=24190451712 matches=929 expected=927.455496 range=910..943 upper=10103582336 (0.417668)
+omit 114 any: pairs=1069 strings=9 move=85 touch=65 ways=3999744 matches=929 expected=925.418459 range=917..933 upper=533120 (0.133289)
+omit 114 donors: pairs=1069 strings=7 move=29 touch=19 ways=2112 matches=929 expected=928.136364 range=925..931 upper=816 (0.386364)
+omit 119 parent: pairs=1081 strings=11 move=121 touch=107 ways=6047612928 matches=949 expected=947.455496 range=930..963 upper=2525895584 (0.417668)
+omit 119 any: pairs=1081 strings=7 move=81 touch=65 ways=999936 matches=949 expected=945.418459 range=937..953 upper=133280 (0.133289)
+omit 119 donors: pairs=1081 strings=6 move=27 touch=19 ways=1056 matches=949 expected=948.136364 range=945..951 upper=408 (0.386364)
+omit 061 parent: pairs=739 strings=12 move=94 touch=64 ways=780337152 matches=611 expected=609.842593 range=593..624 upper=350180352 (0.448755)
+omit 061 any: pairs=739 strings=8 move=54 touch=22 ways=129024 matches=611 expected=607.805556 range=600..614 upper=21440 (0.166171)
+omit 061 donors: pairs=739 strings=7 move=29 touch=19 ways=2112 matches=611 expected=610.136364 range=607..613 upper=816 (0.386364)
+omit 078 parent: pairs=1013 strings=11 move=121 touch=107 ways=6047612928 matches=885 expected=883.455496 range=866..899 upper=2525895584 (0.417668)
+omit 078 any: pairs=1013 strings=7 move=81 touch=65 ways=999936 matches=885 expected=881.418459 range=873..889 upper=133280 (0.133289)
+omit 078 donors: pairs=1013 strings=5 move=25 touch=19 ways=528 matches=885 expected=884.136364 range=881..887 upper=204 (0.386364)
+omit 085 parent: pairs=886 strings=11 move=98 touch=89 ways=95993856 matches=767 expected=768.399940 range=757..778 upper=64761856 (0.674646)
+omit 085 any: pairs=886 strings=7 move=58 touch=47 ways=15872 matches=767 expected=766.362903 range=764..768 upper=6272 (0.395161)
+omit 085 donors: pairs=886 strings=5 move=12 touch=2 ways=48 matches=767 expected=767.000000 range=767..767 upper=48 (1.000000)
+omit 090+091 parent: pairs=889 strings=11 move=106 touch=103 ways=755951616 matches=766 expected=764.705496 range=749..780 upper=330438464 (0.437116)
+omit 090+091 any: pairs=889 strings=7 move=66 touch=61 ways=124992 matches=766 expected=762.668459 range=756..770 upper=18560 (0.148490)
+omit 090+091 donors: pairs=889 strings=5 move=23 touch=17 ways=352 matches=766 expected=765.136364 range=762..768 upper=136 (0.386364)
+omit 097+100 parent: pairs=979 strings=11 move=105 touch=82 ways=431972352 matches=867 expected=866.955496 range=852..881 upper=233997120 (0.541695)
+omit 097+100 any: pairs=979 strings=9 move=85 touch=65 ways=3999744 matches=867 expected=863.418459 range=855..871 upper=533120 (0.133289)
+omit 097+100 donors: pairs=979 strings=7 move=29 touch=19 ways=2112 matches=867 expected=866.136364 range=863..869 upper=816 (0.386364)
+omit 115 parent: pairs=1089 strings=13 move=125 touch=107 ways=24190451712 matches=949 expected=947.455496 range=930..963 upper=10103582336 (0.417668)
+omit 115 any: pairs=1089 strings=9 move=85 touch=65 ways=3999744 matches=949 expected=945.418459 range=937..953 upper=533120 (0.133289)
+omit 115 donors: pairs=1089 strings=7 move=29 touch=19 ways=2112 matches=949 expected=948.136364 range=945..951 upper=816 (0.386364)
+omit 133+134 parent: pairs=1015 strings=11 move=105 touch=90 ways=223985664 matches=917 expected=911.918459 range=901..921 upper=15000960 (0.066973)
+omit 133+134 any: pairs=1015 strings=9 move=85 touch=65 ways=3999744 matches=917 expected=913.418459 range=905..921 upper=533120 (0.133289)
+omit 133+134 donors: pairs=1015 strings=7 move=29 touch=19 ways=2112 matches=917 expected=916.136364 range=913..919 upper=816 (0.386364)
+strict
+changed row/label tests: {'no': 22, 'yes': 16}
+no closest margin: 0.0992045
+  first (line, target): [(2979, '5R1'), (2983, '1+1+3'), (3711, '5R1'), (3713, '5R1'), (3714, '1+1+3')]
+yes closest margin: 0.0512387
+  first (line, target): [(792, '1+1+3'), (793, '5R2'), (795, '5R2'), (797, '5R2'), (799, '5R2')]
+parent: pairs=463 strings=5 move=38 touch=18 ways=10800 matches=397 expected=398.675926 range=392..405 upper=8569 (0.793426)
+any: pairs=463 strings=2 move=16 touch=5 ways=50 matches=397 expected=396.000000 range=394..397 upper=14 (0.280000)
+donors: pairs=463 strings=0 move=0 touch=0 ways=1 matches=397 expected=397.000000 range=397..397 upper=1 (1.000000)
+first line, day, rows, ways and movable rows by test
+789 061 7 parent=5/5 any=5/5 donors=1/0
+1793 085 13 parent=10/11 any=10/11 donors=1/0
+2976 100 4 parent=2/2 any=1/0 donors=1/0
+3709 133 15 parent=9/13 any=1/0 donors=1/0
+3712 133 9 parent=12/7 any=1/0 donors=1/0

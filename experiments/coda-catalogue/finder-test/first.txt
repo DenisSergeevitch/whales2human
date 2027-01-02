@@ -1,0 +1,34 @@
+recordings 143 days 84 recorders Counter({'phr_b_15': 53, 'phr_b_16': 40, 'dep04_s3': 27, 'dep03_s1': 26, 'hawaii_k_33': 20, 'dep03_s9': 16, 'dep03_s3': 14, 'dep04_s6': 13, 'dep03_s6': 10, 'dep03_s7': 9, 'hawaii_k_36': 5, 'dep04_s9': 4, 'dep04_s7': 1})
+
+gulf hunting hours 3.34 pieces 120
+  5/h hidden n 1345 in 78 recordings: first 32.0 ground 38.8 both 46.3 | both less first +14.3 (11.8 to 16.9), less ground +7.5 (5.3 to 10.0)
+  5/h real   n 218 in 47 recordings: first 38.1 ground 37.2 both 45.0 | both less first +6.9 (0.0 to 14.0), less ground +7.8 (0.6 to 13.9)
+ 10/h hidden n 1345 in 78 recordings: first 35.8 ground 45.6 both 53.5 | both less first +17.8 (14.8 to 20.5), less ground +8.0 (6.2 to 9.8)
+ 10/h real   n 218 in 47 recordings: first 41.3 ground 47.7 both 59.6 | both less first +18.3 (10.4 to 27.2), less ground +11.9 (5.1 to 19.7)
+ 20/h hidden n 1345 in 78 recordings: first 41.9 ground 51.2 both 59.9 | both less first +18.0 (15.2 to 20.6), less ground +8.7 (6.8 to 10.6)
+ 20/h real   n 218 in 47 recordings: first 51.4 ground 54.1 both 73.9 | both less first +22.5 (16.0 to 29.9), less ground +19.7 (13.4 to 27.2)
+ 40/h hidden n 1345 in 78 recordings: first 50.0 ground 56.2 both 63.4 | both less first +13.4 (11.1 to 15.6), less ground +7.2 (5.5 to 8.9)
+ 40/h real   n 218 in 47 recordings: first 64.7 ground 63.3 both 80.7 | both less first +16.1 (10.5 to 21.3), less ground +17.4 (11.2 to 24.9)
+ locked cut: hunting 8.1/h, near calls 138/h, dealt anew 1.2/h, hidden 50.9, real 50.0
+
+pacific hunting hours 3.24 pieces 118
+  5/h hidden n 1304 in 65 recordings: first 13.0 ground 14.0 both 27.6 | both less first +14.6 (12.6 to 16.4), less ground +13.7 (11.8 to 15.4)
+  5/h real   n 138 in 43 recordings: first 26.1 ground 25.4 both 13.0 | both less first -13.0 (-35.3 to 11.0), less ground -12.3 (-34.8 to 11.0)
+ 10/h hidden n 1304 in 65 recordings: first 18.5 ground 23.3 both 38.0 | both less first +19.5 (17.2 to 21.8), less ground +14.6 (12.7 to 16.7)
+ 10/h real   n 138 in 43 recordings: first 32.6 ground 30.4 both 30.4 | both less first -2.2 (-18.7 to 18.6), less ground +0.0 (-17.1 to 21.3)
+ 20/h hidden n 1304 in 65 recordings: first 22.2 ground 31.2 both 43.4 | both less first +21.2 (18.8 to 23.6), less ground +12.2 (10.6 to 13.7)
+ 20/h real   n 138 in 43 recordings: first 35.5 ground 39.1 both 42.8 | both less first +7.2 (-6.7 to 24.2), less ground +3.6 (-8.6 to 18.9)
+ 40/h hidden n 1304 in 65 recordings: first 28.5 ground 40.7 both 47.4 | both less first +18.9 (16.9 to 20.8), less ground +6.7 (5.3 to 8.1)
+ 40/h real   n 138 in 43 recordings: first 42.8 ground 45.7 both 52.2 | both less first +9.4 (0.0 to 21.5), less ground +6.5 (-1.5 to 17.2)
+ locked cut: hunting 13.3/h, near calls 54/h, dealt anew 3.8/h, hidden 40.3, real 35.5
+
+together hunting hours 6.58 pieces 238
+  5/h hidden n 2649 in 143 recordings: first 22.3 ground 24.4 both 37.8 | both less first +15.4 (13.8 to 17.1), less ground +13.4 (11.9 to 14.9)
+  5/h real   n 356 in 90 recordings: first 31.7 ground 27.5 both 28.9 | both less first -2.8 (-14.3 to 6.6), less ground +1.4 (-11.4 to 11.6)
+ 10/h hidden n 2649 in 143 recordings: first 26.8 ground 31.6 both 45.0 | both less first +18.2 (16.4 to 20.1), less ground +13.4 (11.9 to 15.0)
+ 10/h real   n 356 in 90 recordings: first 37.4 ground 36.0 both 43.0 | both less first +5.6 (-3.4 to 13.7), less ground +7.0 (-2.8 to 15.3)
+ 20/h hidden n 2649 in 143 recordings: first 32.2 ground 41.2 both 51.4 | both less first +19.2 (17.3 to 21.0), less ground +10.2 (9.0 to 11.4)
+ 20/h real   n 356 in 90 recordings: first 44.1 ground 46.1 both 58.4 | both less first +14.3 (6.6 to 22.0), less ground +12.4 (5.0 to 19.7)
+ 40/h hidden n 2649 in 143 recordings: first 39.3 ground 49.0 both 55.4 | both less first +16.1 (14.4 to 17.8), less ground +6.4 (5.2 to 7.6)
+ 40/h real   n 356 in 90 recordings: first 54.2 ground 54.2 both 68.8 | both less first +14.6 (7.8 to 20.8), less ground +14.6 (7.4 to 21.5)
+ locked cut: hunting 10.6/h, near calls 96/h, dealt anew 2.6/h, hidden 45.7, real 44.4

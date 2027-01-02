@@ -1,0 +1,17 @@
+line 0.752. Of 400 made-up studies, 1,500 plants in each window on 110 hosts in 14 blocks, share that says
+  true ratio 0.45, blocks differ by 6%: does not hide it 0%, can hide it 100%, undecided 0%
+  true ratio 0.60, blocks differ by 6%: does not hide it 0%, can hide it 100%, undecided 0%
+  true ratio 0.70, blocks differ by 6%: does not hide it 0%, can hide it 36%, undecided 64%
+  true ratio 0.75, blocks differ by 6%: does not hide it 4%, can hide it 2%, undecided 94%
+  true ratio 0.80, blocks differ by 6%: does not hide it 61%, can hide it 0%, undecided 39%
+  true ratio 0.85, blocks differ by 6%: does not hide it 95%, can hide it 0%, undecided 5%
+  true ratio 0.90, blocks differ by 6%: does not hide it 100%, can hide it 0%, undecided 0%
+  true ratio 0.94, blocks differ by 6%: does not hide it 100%, can hide it 0%, undecided 0%
+  true ratio 0.45, blocks differ by 12%: does not hide it 0%, can hide it 100%, undecided 0%
+  true ratio 0.60, blocks differ by 12%: does not hide it 0%, can hide it 93%, undecided 7%
+  true ratio 0.70, blocks differ by 12%: does not hide it 0%, can hide it 21%, undecided 79%
+  true ratio 0.75, blocks differ by 12%: does not hide it 6%, can hide it 3%, undecided 91%
+  true ratio 0.80, blocks differ by 12%: does not hide it 36%, can hide it 0%, undecided 64%
+  true ratio 0.85, blocks differ by 12%: does not hide it 76%, can hide it 0%, undecided 24%
+  true ratio 0.90, blocks differ by 12%: does not hide it 95%, can hide it 0%, undecided 5%
+  true ratio 0.94, blocks differ by 12%: does not hide it 99%, can hide it 0%, undecided 1%
