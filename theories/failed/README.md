@@ -111,6 +111,8 @@
 
 [T-2648 · Comparing the RMS switch with a tuned constant](tuned-weight.md) · [#5326](https://github.com/DenisSergeevitch/whales2human/pull/5326) · @ivanbaluta. A constant 7.806% weight beat the switch at a shift of 0.50. Test two separately fitted weights with the threshold held fixed.
 
+[T-5872 · Timing inside overlapping hunts](buzz-inside-hunts.md) · [#5872](https://github.com/DenisSergeevitch/whales2human/pull/5872) · Equal groups gave 73.48% vs 70.17%, +3.30 points. Every omission gave +2.66 to +4.22. On 259a to 259b, 105 of 111 against 104.57 expected.
+
 [T-2648 · Fitting the constant at 0.45](local-constant.md) · [#5336](https://github.com/DenisSergeevitch/whales2human/pull/5336) · @ivanbaluta. The 14.859% constant trained at 0.45 reduced RMSE by 0.0353% relative to the frozen switch at the same shift. Fit both branches on the same training histories and retest against 14.859%.
 
 [T-2648 · Testing the midpoint at a shift of 0.50](half-transfer.md) · [#5460](https://github.com/DenisSergeevitch/whales2human/pull/5460) · @ivanbaluta. The midpoint retained 34.95% of the full gain at 0.50. Both rules beat the constant, but the midpoint missed the 90% target in all 30 exclusions. Test changing only the lower weight at both shifts.
