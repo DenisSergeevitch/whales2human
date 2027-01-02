@@ -145,11 +145,21 @@ def main():
     peak_counts = defaultdict(Counter)
     coverage_audit = defaultdict(Counter)
     checked_primary = Counter()
+    history_excursions, eligible_excursions = set(), set()
+    reverse_grid = Counter()
     for tag in score.TAGS:
         fs, pressure, acc = score.load_tag(args.directory, manifest, tag)
         for mode in score.MODES:
             trace, annotation, grid, cached = score.prepare(tag, fs, pressure, acc, marks["sw" + tag[5:]], mode)
             if mode == "forward":
+                # Post hoc upper bound. Keep valid wearer marks and pre-cue
+                # motion only. Calling-history counts enter matching, not eligibility.
+                for mark, first, _ in annotation.rows:
+                    if mark.focal != 1 or not mark.valid or mark.line in annotation.ambiguous:
+                        continue
+                    motion, _ = trace.motion(first, (0, 0))
+                    if motion is not None:
+                        history_excursions.add((tag, motion.excursion))
                 for line, reason in annotation.reason.items():
                     row = cases.pop((tag, mode, line))
                     assert row["status"] == reason
@@ -158,6 +168,16 @@ def main():
             for mark, first, last, cue, reason, match in recount_selection(entries, grid, cached):
                 row = cases.pop((tag, mode, mark.line))
                 assert row["status"] == reason and row["date"] == dates[tag]
+                if cue is not None and mode == "forward":
+                    eligible_excursions.add((tag, cue.excursion))
+                if cue is not None and mode == "reverse":
+                    for end in grid:
+                        start = end - (last - first)
+                        reverse_grid["all"] += 1
+                        if abs(end - last) >= 70:
+                            reverse_grid["distant"] += 1
+                            reverse_grid["blocked"] += int(annotation.blocked(start, end))
+                            reverse_grid["covered"] += int(annotation.inside(start, end))
                 if match is None:
                     if mode in ("forward", "reverse") and reason == "no_control":
                         coverage_audit[mode].update(audit_unmatched(trace, annotation, grid, first, last, cue))
@@ -186,6 +206,11 @@ def main():
     for mode in ("forward", "reverse"):
         print(f"{mode} direct unmatched-history check: {checked_primary[mode]}; "
               + ", ".join(f"{key}={value}" for key, value in sorted(coverage_audit[mode].items())))
+    assert eligible_excursions <= history_excursions
+    print("Forward tag-excursions, valid wearer marks with motion history / all cue screens:",
+          len(history_excursions), len(eligible_excursions))
+    print("Reverse grid, all / distant / distant blocked / distant fully covered:",
+          *(reverse_grid[key] for key in ("all", "distant", "blocked", "covered")))
     for mode in score.MODES:
         n = date_counts[mode]
         print(f"{mode}: {n['cue']}/{n['pairs']} cue vs {n['control']}/{n['pairs']} control; "
