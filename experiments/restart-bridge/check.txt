@@ -1,0 +1,8 @@
+Veto location, first applicable: [('inside restart', 1), ('other', 4), ('prior span', 1), ('restart opening', 3)]
+Common before veto 8 labels different 1
+Reference class, match, (RC on A,B), stable +/-1s: [(('continued', 'single match', (0, 1), True), 1), (('restart', 'no unique match', 0), 4), (('restart', 'single match', (0, 0), False), 1), (('unmatched', 'no unique match', 0), 1), (('unmatched', 'single match', (0, 1), True), 1)]
+features RC gate RC gain +0.02754331
+features RC gate list gain +0.00534207
+features list gate RC gain +0.02486590
+features list gate list gain +0.00266551
+Four agreement tables and 21 forecast summaries verified by scan joins and QR.

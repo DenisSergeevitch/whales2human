@@ -181,6 +181,8 @@ def render_theory(r: dict) -> str:
     lines.append("")
     lines.append("**Added 1 January 2027** (post hoc, [#5472](https://github.com/DenisSergeevitch/whales2human/pull/5472)): [S19A's known faults repaired](../../experiments/s19a-faults-own-studies/README.md), one at a time and together. The verdict stays: no interval excludes zero and p is never below .55. The sign of a near-zero slope can flip, and `type_match` keeps its sign under leave-one-date-out once the codas after the tag came off are removed. We rebuilt no null world. @sergey-nechaev [rebuilt them with the joined rows cut apart](https://github.com/DenisSergeevitch/whales2human/pull/5472#issuecomment-8277008695): every calibration gate still passes.")
     lines.append("")
+    lines.append("**Added 2 January 2027** (post hoc, exploratory, [#5700](https://github.com/DenisSergeevitch/whales2human/pull/5700)): [how small a link this test could have seen](../../experiments/partner-test-sensitivity/README.md). We planted links of known size into made-up data from the same 14 dates and counted how often this page's rule finds them, over 200 worlds per size. The rule often misses a doubling of the share of codas that end the bout (7 points more, against a published share of 7%): it found one in 122 of 200 worlds for same type, and in 67 and 53 for partner duration. The published intervals still exclude a doubling for same type in both directions and after shorter partner codas (post hoc comparison). A doubling after longer partner codas is still open, and so are smaller links. So the title's words, do not predict, are too strong mainly for partner duration and for small links. The verdict stays.")
+    lines.append("")
     lines.append("## Summary")
     lines.append("")
     lines.append(
