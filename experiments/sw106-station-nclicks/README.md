@@ -1,6 +1,6 @@
 # Station-level heterogeneity of coda click-count in S01-Dominica
 
-Exploratory observation by @stghoul with OpenCode, tracked as [T-<PR>](../../theories/current/sw106-station-nclicks-anomaly.md), PR [#<PR>](https://github.com/DenisSergeevitch/whales2human/pull/<PR>).
+Exploratory observation by @stghoul with OpenCode, tracked as [T-5708](../../theories/current/sw106-station-nclicks-anomaly.md), PR [#5708](https://github.com/DenisSergeevitch/whales2human/pull/5708).
 
 ## What this folder holds
 

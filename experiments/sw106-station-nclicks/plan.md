@@ -1,4 +1,4 @@
-# Plan — T-<PR> · Station-level heterogeneity of coda click-count in S01-Dominica
+# Plan — T-5708 · Station-level heterogeneity of coda click-count in S01-Dominica
 
 **Honest status: exploratory.** The outcomes were seen before this plan was written down; the station `sw106` was first noticed while testing the cross-ocean 5-click-mode question. Nothing here is a pre-registered forecast, and no listener behaviour is claimed. The plan records the exact rules so that a reader with the pinned table reaches the same counts without this repository's code.
 

@@ -1,7 +1,7 @@
-# T-<PR> · Station-level heterogeneity of coda click-count in S01-Dominica (OPEN — exploratory)
+# T-5708 · Station-level heterogeneity of coda click-count in S01-Dominica (OPEN — exploratory)
 
 - **Status:** `OPEN` — exploratory observation on the reused `S01` table. Not a pre-registered forecast; no listener claim; the annotation-artifact reading below is a hypothesis with internal evidence, not a finding.
-- **PR:** [#<PR>](https://github.com/DenisSergeevitch/whales2human/pull/<PR>)
+- **PR:** [#5708](https://github.com/DenisSergeevitch/whales2human/pull/5708)
 - **Frozen plan:** [`experiments/sw106-station-nclicks/plan.md`](../../experiments/sw106-station-nclicks/plan.md)
 - **Verifier:** [`check.py`](../../experiments/sw106-station-nclicks/check.py) (`CHECK_PASS`; exact two-sided Fisher by `math.comb`, permutation by `random` with a fixed seed, chi-square and two-sample KS by scipy 1.18.1, stdlib fallbacks printed when scipy is absent)
 - **Dataset & earlier looks:** Reused `S01` (`sperm-whale-dialogues.csv`, SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`, 3,840 rows; Sharma et al. 2024, Project CETI / Dominica Sperm Whale Project). Earlier click-count work on the Dominica family exists — T-4792 / T-4794 / T-4866 (S19A 5-click ICI-vs-duration), T-4185 (S02 click-count-vs-mean-ICI) — but none compares the click-count *distribution* across recording stations. @SeiOkami's [#4967](https://github.com/DenisSergeevitch/whales2human/pull/4967) already dropped `sw106a` from its development dates without naming a click-count reason; this page supplies that reason.

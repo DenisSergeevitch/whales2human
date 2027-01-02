@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T-<PR> · Station-level heterogeneity of coda click-count in S01-Dominica.
+"""T-5708 · Station-level heterogeneity of coda click-count in S01-Dominica.
 
 Reproduces every number quoted on theories/current/sw106-station-nclicks-anomaly.md
 from the pinned S01 dialogue table, and self-checks them.
