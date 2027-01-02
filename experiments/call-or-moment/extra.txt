@@ -1,0 +1,41 @@
+-- ridges with and without a mirror in the sound turned round
+with a mirror | first count: 79 cases on 71 dates, +0.177 and +0.043 after like moments, difference +0.134 (+0.068 to +0.201), standard error 0.034; without the correction +0.134
+with a mirror | fresh: 57 cases on 49 dates, +0.102 and +0.032 after like moments, difference +0.070 (+0.010 to +0.134), standard error 0.032; without the correction +0.070
+with a mirror | together: 199 cases on 157 dates, +0.111 and +0.030 after like moments, difference +0.081 (+0.047 to +0.117), standard error 0.018; without the correction +0.081
+forward only | first count: 79 cases on 71 dates, +0.055 and +0.020 after like moments, difference +0.035 (-0.014 to +0.084), standard error 0.025; without the correction +0.035
+forward only | fresh: 57 cases on 49 dates, +0.094 and +0.018 after like moments, difference +0.076 (+0.022 to +0.133), standard error 0.028; without the correction +0.076
+forward only | together: 199 cases on 157 dates, +0.058 and +0.016 after like moments, difference +0.043 (+0.014 to +0.072), standard error 0.015; without the correction +0.043
+   the same turned round, planned, mirror images left in
+turned round, all | first count: 79 cases on 71 dates, +0.160 and +0.033 after like moments, difference +0.128 (+0.060 to +0.196), standard error 0.035; without the correction +0.128
+turned round, all | fresh: 57 cases on 49 dates, +0.088 and +0.025 after like moments, difference +0.062 (-0.002 to +0.130), standard error 0.033; without the correction +0.062
+turned round, all | together: 199 cases on 157 dates, +0.102 and +0.021 after like moments, difference +0.081 (+0.045 to +0.118), standard error 0.019; without the correction +0.081
+
+-- is a line with a mirror an echo? An echo is fainter than its click, so the line should stand out more forward than turned round. Equal clicks of a train would stand out alike.
+first count: 858 sinking ridges in 45 cases, score forward less turned round +0.71 (+- 0.66), forward stronger in 62% of the cases
+fresh: 499 sinking ridges in 26 cases, score forward less turned round +1.14 (+- 0.94), forward stronger in 69% of the cases
+together: 1470 sinking ridges in 83 cases, score forward less turned round +0.78 (+- 0.50), forward stronger in 63% of the cases
+
+-- of 100 lines (ridges added up over cases)
+first count: after calls 32 sink and 12 rise, after like moments 16 and 12
+   single cases: median +0.048, above zero 54%
+fresh: after calls 28 sink and 10 rise, after like moments 14 and 10
+   single cases: median +0.059, above zero 63%
+together: after calls 28 sink and 10 rise, after like moments 15 and 11
+   single cases: median +0.023, above zero 55%
+
+-- like moments with marks
+none before, whatever comes after | first count: 81 cases on 73 dates, +0.148 and +0.066 after like moments, difference +0.083 (+0.020 to +0.149), standard error 0.033; without the correction +0.088
+none before, whatever comes after | fresh: 59 cases on 51 dates, +0.134 and +0.050 after like moments, difference +0.084 (+0.024 to +0.149), standard error 0.032; without the correction +0.087
+none before, whatever comes after | together: 203 cases on 161 dates, +0.113 and +0.046 after like moments, difference +0.066 (+0.032 to +0.103), standard error 0.018; without the correction +0.068
+any, but the same minute | first count: 82 cases on 74 dates, +0.147 and +0.070 after like moments, difference +0.077 (+0.016 to +0.139), standard error 0.032; without the correction +0.082
+any, but the same minute | fresh: 59 cases on 51 dates, +0.134 and +0.051 after like moments, difference +0.083 (+0.024 to +0.147), standard error 0.032; without the correction +0.086
+any, but the same minute | together: 205 cases on 162 dates, +0.112 and +0.051 after like moments, difference +0.061 (+0.028 to +0.096), standard error 0.017; without the correction +0.063
+
+-- nothing within a day of the call
+more than a day away | first count: 77 cases on 69 dates, +0.144 and +0.050 after like moments, difference +0.095 (+0.034 to +0.159), standard error 0.032; without the correction +0.100
+more than a day away | fresh: 57 cases on 49 dates, +0.136 and +0.039 after like moments, difference +0.096 (+0.034 to +0.162), standard error 0.032; without the correction +0.098
+more than a day away | together: 197 cases on 155 dates, +0.111 and +0.034 after like moments, difference +0.077 (+0.043 to +0.111), standard error 0.017; without the correction +0.079
+
+-- calls of no kind: the loudest minute of every block without a mark near, in place of a call
+loudest minute: 358 cases on 250 dates, +0.018 and +0.020 after like moments, difference -0.002 (-0.021 to +0.017), standard error 0.009; without the correction -0.004
+loudest minute after an ascent: 117 cases on 98 dates, +0.025 and +0.040 after like moments, difference -0.015 (-0.055 to +0.026), standard error 0.021; without the correction -0.017

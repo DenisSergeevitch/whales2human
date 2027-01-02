@@ -1,0 +1,4 @@
+dep03_s1: 23 old calls, 4 fresh, 47 blocks; other recorders that share its like moments: 0
+without dep03_s1 | first count: 64 cases on 59 dates, +0.160 and +0.038 after like moments, difference +0.122 (+0.050 to +0.198), standard error 0.037; without the correction +0.127
+without dep03_s1 | fresh: 53 cases on 45 dates, +0.127 and +0.040 after like moments, difference +0.087 (+0.024 to +0.155), standard error 0.034; without the correction +0.088
+without dep03_s1 | together: 173 cases on 141 dates, +0.114 and +0.027 after like moments, difference +0.087 (+0.050 to +0.124), standard error 0.019; without the correction +0.087

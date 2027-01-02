@@ -1,0 +1,16 @@
+334 blocks left. Table, marks in the Gulf, hours from the nearest mark to a block, blocks nearer than 6 h
+coda-catalogue/codas-gulf.csv: 4999, 6.6 h, 0
+coda-catalogue/left-out-gulf.csv: 2624, 6.2 h, 0
+who-calls-next/gulf.csv: 4202, 6.3 h, 0
+own-clicks/calls-1.csv: 2588, 6.3 h, 0
+own-clicks/calls-2.csv: 655, 6.7 h, 0
+own-clicks/live-1.csv: 2097, 6.9 h, 0
+own-clicks/live-2.csv: 1367, 6.3 h, 0
+own-clicks/everywhere.csv: 366, 7.9 h, 0
+pace-after-call/calls.csv: 280, 6.3 h, 0
+pace-after-call/second-calls.csv: 161, 6.1 h, 0
+full-stop/rows-1.csv: 1849, 6.9 h, 0
+full-stop/rows-2.csv: 1389, 6.3 h, 0
+after-the-end/rows.csv: 846, 6.3 h, 0
+distil-echoes/gulf_pairs.csv: 114, 7.4 h, 0
+distil-echoes/before_after.csv: 246, 7.4 h, 0

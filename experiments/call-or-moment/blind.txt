@@ -1,0 +1,19 @@
+POOL: 17671 moments in 431 blocks on 308 dates, 12314 without a mark from 40 min before to 20 min after, in 416 blocks; net way +0.022, spread 0.136; time turned round +0.016; no line after: 18%
+what was heard before foretells 2.2% of the net way on other dates
+came up and now quiet +0.069 (1952 moments), nothing came up +0.009 (8479), difference +0.061 (+0.046 to +0.076)
+T-4386 at its 4160 moments that are no call: Spearman 0.66, Pearson 0.72, means +0.034 (ours) and +0.001, spreads 0.166 and 0.212: one of our units is 1.28 of theirs
+CASES: 160 with whole sound, 142 with five or more like moments, 79 of them after a heard ascent, on 71 dates; like moments each 7.4
+ still unlike, all, in spreads: way before, 15 min -0.02, way before, 15 to 36 min +0.02, lines, last 6 min -0.06, lines, 6 to 12 min before -0.01, low rising lines, 15 min +0.05, loud clicks, last 3 min +0.13, clicks, 3 to 15 min before +0.12, noise, last 3 min +0.06
+ still unlike, after an ascent, in spreads: way before, 15 min -0.19, way before, 15 to 36 min +0.06, lines, last 6 min -0.03, lines, 6 to 12 min before +0.07, low rising lines, 15 min +0.07, loud clicks, last 3 min +0.16, clicks, 3 to 15 min before +0.21, noise, last 3 min +0.01
+NULL, moments of the cases 36 to 48 min before and 42 to 54 after the call: 569 cases on 121 dates, +0.044 and +0.027 after like moments, difference +0.016 (-0.013 to +0.044), standard error 0.015; without the correction +0.016
+  -48 min: 0 cases, too few
+  -45 min: 0 cases, too few
+  -42 min: 0 cases, too few
+  -39 min: 0 cases, too few
+  -36 min: 0 cases, too few
+  +42 min: 142 cases on 120 dates, +0.029 and +0.026 after like moments, difference +0.003 (-0.029 to +0.036), standard error 0.017; without the correction +0.001
+  +45 min: 143 cases on 121 dates, +0.037 and +0.024 after like moments, difference +0.014 (-0.020 to +0.047), standard error 0.017; without the correction +0.012
+  +48 min: 142 cases on 120 dates, +0.052 and +0.030 after like moments, difference +0.022 (-0.010 to +0.053), standard error 0.016; without the correction +0.022
+  +51 min: 142 cases on 120 dates, +0.056 and +0.029 after like moments, difference +0.027 (-0.005 to +0.059), standard error 0.016; without the correction +0.029
+  +54 min: 0 cases, too few
+  after an ascent only: 287 cases on 79 dates, +0.071 and +0.043 after like moments, difference +0.029 (-0.018 to +0.075), standard error 0.024; without the correction +0.030

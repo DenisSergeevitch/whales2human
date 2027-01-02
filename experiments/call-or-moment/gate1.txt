@@ -1,0 +1,4 @@
+turned round: 30 pieces of 20 min, net way changes by +0.023 (where few lines were +0.008), the right way in 27%, lines added 0.0
+sinks: 30 pieces of 20 min, net way changes by +0.271 (where few lines were +0.403), the right way in 67%, lines added 10.3
+rises: 30 pieces of 20 min, net way changes by -0.285 (where few lines were -0.384), the right way in 77%, lines added 8.5
+level: 30 pieces of 20 min, net way changes by +0.008 (where few lines were +0.025), the right way in 17%, lines added 17.3
