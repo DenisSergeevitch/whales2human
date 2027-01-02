@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5965 · Every choice of paired view keeps the terminal-gap slope between 1.484 and 1.509](last-gap-choices.md) · [#5965](https://github.com/DenisSergeevitch/whales2human/pull/5965) · On 425 paired calls the within-date slope ranges from 1.4838 to 1.5094 over every choice of one tag per call, compared with 1.4932 and 1.4999 using one side throughout. Repeat on a continuous independently cut catalogue with broad length support on each date and explicitly model count disagreements.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -281,6 +279,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-5373 · Can local edge evidence preserve both directions?](joint-edges.md) · @eugeneasib with OpenAI Codex · [#5373](https://github.com/DenisSergeevitch/whales2human/pull/5373). The shared template recovered some weak ends but lost more pairs than survived deletion and timing checks in every primary cell. Test local shifts separately.
 
 [T-4064 · Within-buzz pitch shift (pitch_mean - pitch_first) in S299R](s299r-buzz-pitch-change-within-train.md) · @kviz781 · [#4064](https://github.com/DenisSergeevitch/whales2human/pull/4064). `SUPPORTED` (`P1 = +0.1491`, `p_day = 0.00049`, `12/12` pos days, `G1`–`G4` all `p < 0.01`, reused `S299R` before first sonar). Next: Compare high-rate (`>= 5 Hz`) pitch trajectories from buzz onset to buzz end across pelagic and benthic foraging dives on multi-region DTAGs.
+
+[T-5965 · Every choice of paired view keeps the terminal-gap slope between 1.484 and 1.509](last-gap-choices.md) · [#5965](https://github.com/DenisSergeevitch/whales2human/pull/5965) · On 425 paired calls the within-date slope ranges from 1.4838 to 1.5094 over every choice of one tag per call, compared with 1.4932 and 1.4999 using one side throughout. Repeat on a continuous independently cut catalogue with broad length support on each date and explicitly model count disagreements.
 
 [T-4064 · Pitch before deep regular clicking resumes](../../experiments/s299r-nonterminal-buzz-pitch/README.md) · [#4693](https://github.com/DenisSergeevitch/whales2human/pull/4693). Seven matched buzzes in one supported block leave the role of dive ending unresolved. Separate pursuit and ascent using continuous pitch and depth on independent tags.
 
