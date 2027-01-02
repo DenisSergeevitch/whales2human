@@ -12,6 +12,8 @@
 
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
 
+[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](../theories/current/clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · [Plan](clear-bonus/plan.md) · [Code](clear-bonus/analysis.py) · [Output](clear-bonus/result.txt) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands.
+
 [T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.
 
 [T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
