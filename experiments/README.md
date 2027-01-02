@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5972 · One Blake block drops newly listed slow endings to 77.4% of the earlier rate at matched lengths](../theories/failed/blake-listing.md) · [#5972](https://github.com/DenisSergeevitch/whales2human/pull/5972) · [Plan](blake-listing/plan.md) · [Code](blake-listing/analysis.py) · [Output](blake-listing/result.txt) · Slow endings occur in 40 of 84 newly listed rows versus 45.80 expected at the previous length-specific rates. The ratio is 87.34% overall but drops below the planned 80% in two block deletions.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -11,6 +9,8 @@
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
 
 [T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.
+
+[T-5972 · One Blake block drops newly listed slow endings to 77.4% of the earlier rate at matched lengths](../theories/failed/blake-listing.md) · [#5972](https://github.com/DenisSergeevitch/whales2human/pull/5972) · [Plan](blake-listing/plan.md) · [Code](blake-listing/analysis.py) · [Output](blake-listing/result.txt) · Slow endings occur in 40 of 84 newly listed rows versus 45.80 expected at the previous length-specific rates. The ratio is 87.34% overall but drops below the planned 80% in two block deletions.
 
 [T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
 
