@@ -61226,6 +61226,20 @@ python3 -I -B experiments/tag-pair-worlds/clock.py | diff experiments/tag-pair-w
 
 Under a minute in all. The last two commands print nothing. No manual step.
 
+## The side of p of a mismatched stranger reference
+
+[T-5821](tag-ref-side/README.md) · [Plan](tag-ref-side/plan.md), public in `f793a09258` before any program · [Output](tag-ref-side/side.txt) · [Checks](tag-ref-side/checks.txt) · [Kept counts](tag-ref-side/sides.txt) · [Tables](tag-ref-side/tables.md) · [Second count](tag-ref-side/recount.txt) · Programs [side.py](tag-ref-side/side.py), [table.py](tag-ref-side/table.py), [recount.py](tag-ref-side/recount.py) and tests [of the program](tag-ref-side/test_side.py) and [of the tables](tag-ref-side/test_table.py) · @lari4 · [#5821](https://github.com/DenisSergeevitch/whales2human/pull/5821). Sits on T-5754 ([#5754](https://github.com/DenisSergeevitch/whales2human/pull/5754)). `side.py`, `test_side.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
+
+~~~sh
+python3 -I experiments/tag-ref-side/test_side.py                                                    # made-up numbers, no extract
+python3 -I experiments/tag-ref-side/side.py --jobs 8                                                # checks B, P and C, then both readings; about 11 minutes
+python3 -I experiments/tag-ref-side/test_table.py
+python3 -I experiments/tag-ref-side/table.py --check                                                # tables.md is the print of the outputs
+python3 -I -B experiments/tag-ref-side/recount.py experiments/tag-ref-side/sides.txt experiments/tag-ref-side/side.txt | diff experiments/tag-ref-side/recount.txt -
+~~~
+
+The last command prints nothing. No manual step.
+
 ## Stranger references at an equal false-alarm rate
 
 [T-5754](tag-ref-roc/README.md) · [Plan](tag-ref-roc/plan.md), public in `406b150a9c` before any program · [Output](tag-ref-roc/roc.txt) · [Checks](tag-ref-roc/checks.txt) · [Kept p values](tag-ref-roc/pvalues.txt) · [Tables](tag-ref-roc/tables.md) · [Second reading](tag-ref-roc/recount.txt) · Programs [roc.py](tag-ref-roc/roc.py), [table.py](tag-ref-roc/table.py), [recount.py](tag-ref-roc/recount.py) and tests [of the program](tag-ref-roc/test_roc.py) and [of the tables](tag-ref-roc/test_table.py) · @lari4 · [#5754](https://github.com/DenisSergeevitch/whales2human/pull/5754). Sits on T-5741 ([#5741](https://github.com/DenisSergeevitch/whales2human/pull/5741)). `roc.py` and `test_roc.py` need numpy and scipy, `recount.py` needs numpy; `table.py` and its tests need neither.

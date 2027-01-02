@@ -1,4 +1,4 @@
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](side.py) · [Tests](test_side.py) · [Output](side.txt) · [Checks](checks.txt) · [Kept counts](sides.txt) · [Table program](table.py) · [Table tests](test_table.py) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
+@lari4 · [#5821](https://github.com/DenisSergeevitch/whales2human/pull/5821) · T-5821 · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](side.py) · [Tests](test_side.py) · [Output](side.txt) · [Checks](checks.txt) · [Kept counts](sides.txt) · [Table program](table.py) · [Table tests](test_table.py) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
 
 # On the silence side alone, 2 of 12 deficits of a mismatched stranger reference are still told apart, and the side of the false alarms is neither the main story nor ruled out (made-up studies on these Norwegian tag records, 7 encounters, a planted silence)
 
