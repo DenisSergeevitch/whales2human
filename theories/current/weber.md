@@ -1,6 +1,6 @@
 # T-1427 · Does Weber's law hold for the timing of a sperm whale?
 
-**Open, because the marks are about as uncertain as the whales.** People and many animals time an interval with an error in proportion to its length. In even sperm whale calls the gaps scatter by about 7 ms around the speed of the call, or 3.4% of a gap in the Pacific. Marking the clicks alone would give about 5 ms. How the whale's own error grows with the gap depends on how much of this we take away.
+**Open. The answer depends on how accurately the clicks were marked.** People and many animals time an interval with an error in proportion to its length. In even sperm whale calls the gaps scatter by about 7 ms around the speed of the call, or 3.4% of a gap in the Pacific. Under our assumed marking error the marks alone would give about 5 ms. How the whale's own error grows with the gap depends on how much of this we take away.
 
 One thing is usable now: **in most of these calls the scatter is closer to a fixed number of milliseconds than to a fixed percentage.** In the Pacific this rests on one clan.
 
@@ -30,7 +30,7 @@ The marking error does two things. It moves the answer, and it takes away most o
 | 0.5, counter | 2%, 8%, 91% | 39%, 14%, 48% |
 | 1, timer | 23%, 1%, 77% | 64%, 4%, 33% |
 
-So the Pacific would mostly have come out open whatever the truth. In 23 of its 181 groups the scatter is no larger than the assumed marking error, and the program sets their remaining error to 5% of the scatter. The error of a mark is taken as 2.8 ms from calls marked on two tags off Dominica ([T-1374](inner-clock.md)). It is not known for the Pacific. Removing it moves beta from 0.26 to 0.71, across the whole question.
+So the Pacific would mostly have come out open whatever the truth. In 23 of its 181 groups the scatter is no larger than the assumed marking error, and the program sets their remaining error to 5% of the scatter. The error of a mark is taken as 2.8 ms from calls marked on two tags off Dominica ([T-1374](inner-clock.md)). The [pairing audit](mark-pair-audit.md) shows that the comparison includes competing matches. The size of marking error remains unknown in both seas. Removing it moves beta from 0.26 to 0.71, across the whole question.
 
 ## What to do with it
 

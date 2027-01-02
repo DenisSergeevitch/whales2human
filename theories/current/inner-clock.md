@@ -55,7 +55,9 @@ So the likeness of neighbors in the Pacific comes at least partly from endings t
 
 We shuffled the gaps of every Pacific call and then moved single clicks at random. The test finds a scatter of 3 ms in 98% of sets, 2 ms in 46%, and passes 5% with none. A clock with 3 ms of scatter or more would therefore show unless a stronger likeness of neighbors hides it. A finer clock could be missed.
 
-Careless marks work against our result, since a misplaced click makes one gap longer and the next shorter. For 508 calls marked on two tags off Dominica the error of one click is about 2.8 ms, or 7.4 ms with the worst 5% of gaps included. The true likeness of neighbors may be larger than D.
+Careless marks work against our result, since a misplaced click makes one gap longer and the next shorter. The 508 candidate pairs on two tags off Dominica give about 2.8 ms, or 7.4 ms with the worst 5% of gaps included, under the original assumptions. The true likeness of neighbors may be larger than D.
+
+**2 January 2027 · [Pairing audit](mark-pair-audit.md).** At most 428 of those pairs can coexist if a whole call has one counterpart per other tag. Both figures include pairing uncertainty. P4 required a negative D and never applied.
 
 ## T-1374 follow-up (#2314): millisecond quantization
 
