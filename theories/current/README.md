@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5952 · Within the same Gulf stretch, split rows outrank overlapping rows 82.1% of the time against 91.3% for distant pairs](local-voice-rank.md) · [#5952](https://github.com/DenisSergeevitch/whales2human/pull/5952) · On 115 Gulf stretches with all three references, within-row halves scored higher than simultaneous pairs 82.12% of the time, compared with 91.27% against pairs minutes apart. Test within-recording discrimination on externally localized sources, excluding shared clicks before building either voice.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -15,6 +13,8 @@
 [T-5769 · Choosing a later pulse](pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · 21/59 converted vs 23 fixed and 22.39 rotated. Even independent advances anywhere in 0–10 ms leave four conflicts across three dates.
 
 [T-5770 · Same halves across frequency bands](path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · 115 tracks match under both selections. Of 172 primary matches, 100 keep the same halves clear, and four readings on 97 span ≤0.15 ms. Similar neighbours also often fit.
+
+[T-5952 · Within the same Gulf stretch, split rows outrank overlapping rows 82.1% of the time against 91.3% for distant pairs](local-voice-rank.md) · [#5952](https://github.com/DenisSergeevitch/whales2human/pull/5952) · On 115 Gulf stretches with all three references, within-row halves scored higher than simultaneous pairs 82.12% of the time, compared with 91.27% against pairs minutes apart. Test within-recording discrimination on externally localized sources, excluding shared clicks before building either voice.
 
 [T-5772 · Can stranger similarity settle the Gulf test?](one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · No, for either original draw matrix or 44 date groups. At the half crossing (0.33863), 2,764 of 10,000 draws are undefined in the first matrix.
 
