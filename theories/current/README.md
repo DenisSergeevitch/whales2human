@@ -8,6 +8,12 @@
 
 [T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
 
+[T-5768 · One clock origin at a time](clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · 458/471 grid hits, seven of eight distinct resolved pairs. A common offset gives 80–100%, below 95% over 12.48% of origins.
+
+[T-5769 · Choosing a later pulse](pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · 21/59 converted vs 23 fixed and 22.39 rotated. Even independent advances anywhere in 0–10 ms leave four conflicts across three dates.
+
+[T-5770 · Same halves across frequency bands](path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · 115 tracks match under both selections. Of 172 primary matches, 100 keep the same halves clear, and four readings on 97 span ≤0.15 ms. Similar neighbours also often fit.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
@@ -23,11 +29,11 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [T-5666 · Receiver rotation and elevation](ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied.
 
+[T-5851 · Exact balance before a Gulf call](echo-balance.md) · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly.
+
 [Can two unused WAV columns supply an independent path?](spare-columns.md) · Times align at shifted offsets. A delay test fails.
 
 [T-5661 · A hidden shared event](shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · Both gains are 0.0225 with an uninformative proxy. The planted effects are 0 and 0.30.
-
-[T-5851 · Exact balance before a Gulf call](echo-balance.md) · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly.
 
 [After a leftover Gulf mark that a person takes for a call](gulf-leftover-call.md) · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · Agent look left 17 scored encounters; floor missed; a person look is still open.
 

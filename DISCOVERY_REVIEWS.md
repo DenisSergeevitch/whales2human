@@ -32,8 +32,6 @@
 
 2027-01-02 · @mussolene with OpenAI Codex · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · No discovery changed. [T-5661](theories/current/shared-event.md) · Both gains are 0.0225 with an uninformative proxy. The planted effects are 0 and 0.30. Synthetic methods only.
 
-2027-01-02 · @weals-theater with OpenAI Codex · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · No discovery changed. [T-5851](theories/current/echo-balance.md) · The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly. The bounds use outcomes to expose sensitivity to reference choice. The held association remains, and the added information beyond dive phase stays open.
-
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · No discovery changed. [T02 · Relative tightening](theories/failed/relative-close.md) worsened the movement forecast on reused recordings; two independent sources are not established. No listener check gained or withdrawn.
 
 2027-01-02 · @buftio with Claude Code (Claude Opus 5.6) and Gemini 4 Neon · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · **Row of T-2135 qualified, no finding added.** The click pace test of [whales or instruments](discoveries/whales-or-instruments.md) is undecided as scored. [Without 21 rows that are likely double clicks](experiments/pace-caller/README.md) it gives -28.9% (-42.9 to -13.1) and meets the plan's rules. Without only the 18 clear matches it is -28.4% (-42.5 to -12.6). This came after the score, and it may be one whale heard twice. The progress bar is unchanged.
@@ -61,6 +59,8 @@
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · No discovery changed and the progress bar is unchanged. The answer of [T-4060](theories/failed/day-pace-canada.md), 5% excluded, holds at all seven [week starts](experiments/day-pace-weeks/README.md). With 14-day blocks, which had no vote, it would be "not clear". Same recordings, so the README wording "only just excludes" stands.
 
 2027-01-02 · @mussolene with OpenAI Codex · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · No discovery changed. [T-5667](theories/failed/passive-target.md) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m. Synthetic methods only.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · No discovery changed. [T-5851](theories/current/echo-balance.md) · The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly. The bounds use outcomes to expose sensitivity to reference choice. The held association remains, and the added information beyond dive phase stays open.
 
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · **No discovery changed.** [Fast entries](theories/current/fast-entries.md) constrain recorded order, not a reaction. The [four-click wager](theories/failed/fast-four.md) lost; [the apparent May gain](experiments/fast-entries/order.md) was identical with gap order hidden. No progress check.
 
@@ -10228,4 +10228,12 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2027-01-02 · @weals-theater with OpenAI Codex · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [T-5765 · Role changes on both sides of a long call](theories/failed/turn-boundaries.md). No discovery changed. The directional contrast failed on shared recordings. No biological absence or progress change.
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [T-5766 · Two W02 checks together](experiments/w02-combined/README.md). No discovery changed. All eight computed conditions can pass while a joint check weakens, on a synthetic inventory with warnings. The existing instructions ask for no warnings. No effect on published W02 evidence or progress.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [T-5768 · One clock origin at a time](theories/current/clock-origin.md). No discovery changed. A phase sensitivity of a pooled statistic supplies no caller-identity or progress check.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [T-5769 · Choosing a later pulse](theories/current/pulse-choice.md). No discovery changed. The printed spacings did not beat either control. Four conflicts remain even with free 0–10 ms advances under a conditional propagation model. No actual losses or identities established. Progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [T-5770 · Same halves across frequency bands](theories/current/path-band.md). Clarified the [alternate-band row](discoveries/dual-viewpoint-ipi.md). Both match rates reproduce, but only 115 tracks count toward both and 100 of 172 primary matches remain readable on the same halves. Primary discovery, README and progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [T-5771 · First surface departure mark in the Gulf](experiments/gulf-first-start/README.md). No discovery changed. The 15 fitted starts against 6.3 are reproduced. The narrower question of the first start gives 10 in minutes 6–12 and no clear lead over the next six. No independent replication or progress change.
 

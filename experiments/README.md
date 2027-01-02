@@ -1,5 +1,13 @@
 # Reproduce the findings
 
+[T-5771 · First surface departure mark in the Gulf](../experiments/gulf-first-start/README.md) · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [Plan](gulf-first-start/plan.md) · Run `python3 -I experiments/gulf-first-start/count.py` with NumPy. Ten of 15 middle starts were first, with an excess over the next six minutes of 1.20 percentage points (−10.15 to +12.15).
+
+[T-5770 · Same halves across frequency bands](../theories/current/path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [Plan](path-band/plan.md) · [Replay](path-band/check.py). Run `python3 -IB experiments/path-band/check.py`. Keeping the same halves across bands leaves 100 readable primary matches, 97 stable. Only 17 are readable in the Pacific.
+
+[T-5769 · Choosing a later pulse](../theories/current/pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [Plan](pulse-choice/plan.md) · [Replay](pulse-choice/check.py). Run `python3 -IB experiments/pulse-choice/check.py S19A.csv --details`. Of 59 original timing conflicts, 21 fit after one printed shift vs 23 fixed, 22.39 under rotation.
+
+[T-5768 · One clock origin at a time](../theories/current/clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [Plan](clock-origin/plan.md) · [Exact sweep and replay](clock-origin/README.md). Separation reaches 80% at one clock origin despite 97.24% pooled.
+
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
 
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
@@ -39,8 +47,6 @@
 
 [T-5592, Audit of the single-microphone twice <= 0.5 judge](four-regions-judge-audit/results.md), [#5670](https://github.com/DenisSergeevitch/whales2human/pull/5670): [Frozen plan](four-regions-judge-audit/plan.md) (`211296ca49`), [summary](four-regions-judge-audit/summary.txt). Run `python3 -I -B experiments/four-regions-judge-audit/analyze.py --no-write` and independently `python3 -I -B experiments/four-regions-judge-audit/recount.py` (Python 3 stdlib only, no cross-imports). Expect `0` diff on `summary.txt` (151,415 bytes, 659 lines) and `636/636` verified data lines (`100.0%`, `0` skipped, `0` mismatches).
 
-[T-5851 · Exact balance before a Gulf call](../theories/current/echo-balance.md) · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · [Plan](echo-balance/plan.md) · [Program](echo-balance/analysis.py) · [Output](echo-balance/result.txt). The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly.
-
 [T-158 · The partner changes with the day](partner-identity/README.md) · [#5663](https://github.com/DenisSergeevitch/whales2human/pull/5663) · [Plan](partner-identity/plan.md) · [Counts](partner-identity/results.txt)
 
 [T-5688 - ESTOC Canary Islands 24-minute blind intake pilot](estoc-canary-intake/results.md), [#5688](https://github.com/DenisSergeevitch/whales2human/pull/5688) - Blind 24-date intake audit of EMSO-ERIC and PLOCAN ESTOC (256 kHz / 24-bit, CC-BY-4.0): `LOW_YIELD_ARCHIVE` (0/24 prespecified sperm whale trains, `RIFF ChunkSize = 8` on 24/24 WAVs). [Plan](estoc-canary-intake/plan.md), [Manifest](estoc-canary-intake/manifest.csv), [Summary](estoc-canary-intake/summary.txt). Run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --self-test` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py --self-test` (pure CPython 3.11+ stdlib, no audio needed); with the 24 cached slices in `WHALES_DATA_DIR`, run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --no-write` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py` (expect `LOW_YIELD_ARCHIVE` and `129/129`).
@@ -60,6 +66,8 @@
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
 
 [T-2666 · Third S1 of the Gulf](gulf-recorder/README.md) · [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709) · The place of one recorder put right by 98 km. [Distances and speed](gulf-recorder/where.py) · [The crew's sheets](gulf-recorder/sheets.py) · [Echo and wind again](gulf-recorder/waves.py) · [Before a gale again](gulf-recorder/gale.py) · [Output](gulf-recorder/result.txt). Expect 19.9 against 10.1 knots, +0.67 (+0.49 to +0.79), and +17.4% before a gale.
+
+[T-5851 · Exact balance before a Gulf call](../theories/current/echo-balance.md) · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · [Plan](echo-balance/plan.md) · [Program](echo-balance/analysis.py) · [Output](echo-balance/result.txt). The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly.
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
