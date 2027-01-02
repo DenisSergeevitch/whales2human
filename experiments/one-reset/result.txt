@@ -1,0 +1,50 @@
+retained {'all': 461, 'unique nonpart': 455, 'usable': 455, 'clicks': 381, 'no repair': 380, 'no shared': 334}
+
+ screened tags bouts links | flat reset many freeA freeB
+sw090a sw090b 6 3 18 | 8 1 0 1 1 | additional: minimum cuts to keep all 2
+sw090a sw090b 9 6 7 | 1 0 0 0 0 | additional: minimum cuts to keep all 1
+sw090a sw090b 10 8 23 | 10 6 0 6 6 | additional: minimum cuts to keep all 6
+sw090a sw090b 12 10 6 | 2 1 0 1 1 | additional: minimum cuts to keep all 3
+sw090a sw090b 14 12 8 | 1 0 0 0 0 | additional: minimum cuts to keep all 1
+sw090a sw090b 17 15 23 | 8 1 0 1 1 | additional: minimum cuts to keep all 2
+sw090a sw090b 22 20 16 | 3 0 0 0 0 | additional: minimum cuts to keep all 1
+sw119a sw119b 6 6 21 | 3 2 0 2 2 | additional: minimum cuts to keep all 3
+119 witness (line, role A, line, role B) [(3537, 2, 3631, 1), (3539, 2, 3633, 11), (3540, 2, 3634, 10)]
+all 40 cells 334 links | 36 11 0 11 11
+2014-04-29 8 77 | 3 2 0 2 2
+2015-03-19 3 8 | 0 0 0 0 0
+2015-03-31 20 180 | 33 9 0 9 9
+2015-04-01 7 60 | 0 0 0 0 0
+2016-05-12 2 9 | 0 0 0 0 0
+omit 2015-03-31 | 3 2 0 2 2
+omit ('sw090a', 'sw090b', 10, 8) | 26 5 0 5 5
+two conflicts in A order, line:start:role
+2032:5124.8715:1 2317:3675.0667:3
+2037:5138.6318:2 2322:3688.8266:3
+2054:5189.6294:4 2339:3739.825:3
+
+ broad tags bouts links | flat reset many freeA freeB
+sw078a sw078c 5 1 6 | 3 0 0 0 0 | additional: minimum cuts to keep all 1
+sw078a sw078c 6 4 4 | 1 0 0 0 0 | additional: minimum cuts to keep all 1
+sw078a sw078c 6 5 4 | 1 0 0 0 0 | additional: minimum cuts to keep all 1
+sw090a sw090b 6 3 29 | 15 4 0 4 4 | additional: minimum cuts to keep all 3
+sw090a sw090b 9 6 13 | 1 0 0 0 0 | additional: minimum cuts to keep all 1
+sw090a sw090b 10 8 34 | 12 9 0 9 9 | additional: minimum cuts to keep all 7
+sw090a sw090b 12 10 12 | 6 1 0 1 1 | additional: minimum cuts to keep all 3
+sw090a sw090b 14 12 8 | 1 0 0 0 0 | additional: minimum cuts to keep all 1
+sw090a sw090b 17 15 42 | 16 12 0 12 12 | additional: minimum cuts to keep all 9
+sw090a sw090b 22 20 21 | 4 0 0 0 0 | additional: minimum cuts to keep all 1
+sw119a sw119b 6 6 24 | 3 2 0 2 2 | additional: minimum cuts to keep all 3
+119 witness (line, role A, line, role B) [(3537, 2, 3631, 1), (3539, 2, 3633, 11), (3540, 2, 3634, 10)]
+all 45 cells 455 links | 63 28 0 28 28
+2014-04-29 8 94 | 3 2 0 2 2
+2015-03-19 8 27 | 5 0 0 0 0
+2015-03-31 20 254 | 55 26 0 26 26
+2015-04-01 7 70 | 0 0 0 0 0
+2016-05-12 2 10 | 0 0 0 0 0
+omit 2015-03-31 | 8 2 0 2 2
+omit ('sw090a', 'sw090b', 17, 15) | 47 16 0 16 16
+two conflicts in A order, line:start:role
+2029:5119.1632:2 2314:3669.3545:3
+2031:5124.5379:2 2316:3674.7324:4
+2035:5134.0637:2 2320:3684.2584:3

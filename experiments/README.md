@@ -153,6 +153,8 @@
 
 [T-2639 · Cross call clocks](cross-clock/README.md) · [#5442](https://github.com/DenisSergeevitch/whales2human/pull/5442) · Piece clocks recovered 23 starts versus one with continuous time.
 
+[T-5894 · One change of numbering](../theories/failed/one-reset.md) · [#5894](https://github.com/DenisSergeevitch/whales2human/pull/5894) · [Plan](one-reset/plan.md) · [Program](one-reset/analysis.py) · [Output](one-reset/result.txt). Of 334 screened links, 36 must go with no reset, 11 with one and none with unlimited breaks. Two remain without 31 March.
+
 [T-5490 · Proposal for two explicit Boolean confirmations before a pilot retry](w2h50-m27/README.md) · [#5490](https://github.com/DenisSergeevitch/whales2human/pull/5490). Only the hypothetical matrix differs (4/16 versus 1/16 allowed, all three differences involve the string "false"). The two actual calls pass Boolean literals and agree under both guards. The patch is unapplied. <!-- w2h50-M27 -->
 
 [T-5278 · Cross A02 pause](cross-pause/README.md) · [#5413](https://github.com/DenisSergeevitch/whales2human/pull/5413) · Four +100 µs matches around a 20-minute recorder gap.
