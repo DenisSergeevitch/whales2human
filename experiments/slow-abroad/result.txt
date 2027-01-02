@@ -1,0 +1,79 @@
+Blake 94 188
+Source rows 24237 sequential losses {'label': 682, 'date': 37, 'n': 17883, 'median': 795, 'short': 33}
+Different decimal and float inclusions or eligible shape decisions {(True, True, True, False): 1}
+Coarse among eligible 216
+All calls: slower endings, eligible, blocks
+all 263 4591 160
+loc BAK 0 2 1
+loc BOW 0 13 2
+loc CHL_N 27 794 11
+loc ECU 11 53 7
+loc ESP 0 23 2
+loc GAL 173 3343 104
+loc JPN_Ku 0 2 2
+loc JPN_Og 4 53 7
+loc MID 3 76 2
+loc MNP 2 13 3
+loc MRQ 7 17 1
+loc NZL_S 0 1 1
+loc PAL 0 9 1
+loc PER 1 14 4
+loc PNG 5 62 6
+loc SOC 8 39 1
+loc TON 22 77 6
+clan FP 32 153 20
+clan PALI 1 522 14
+clan PO 151 635 15
+clan REG 7 2595 50
+clan RI 17 127 10
+clan SH 53 455 37
+clan SI 2 104 14
+Restoring coarse
+All calls: slower endings, eligible, blocks
+all 348 4807 174
+loc BAK 10 28 3
+loc BOW 0 13 2
+loc CHL_N 35 819 12
+loc CHL_S 0 11 2
+loc EAS 0 5 1
+loc ECU 21 85 8
+loc ESP 0 23 2
+loc GAL 173 3343 104
+loc JPN_Ku 0 2 2
+loc JPN_Og 4 53 7
+loc KIR 0 17 3
+loc MID 3 76 2
+loc MNP 2 13 3
+loc MRQ 7 17 1
+loc NZL_N 1 3 1
+loc NZL_S 0 1 1
+loc PAL 0 9 1
+loc PER 8 52 6
+loc PNG 5 62 6
+loc SOC 8 39 1
+loc TON 71 136 7
+clan FP 92 253 23
+clan PALI 1 522 14
+clan PO 161 664 15
+clan REG 7 2595 50
+clan RI 17 127 10
+clan SH 64 516 46
+clan SI 6 130 16
+Matched pace True
+Insufficient donor blocks (clan, place) [((False, False), 2797), ((False, True), 319), ((True, False), 1403), ((True, True), 72)]
+Scored rows, target blocks, clans, places 2797 131 7 6
+Scored hits, uncovered rows and hits 167 1794 96
+Brier clan, place, unrestricted 0.08539541 0.19600105 0.12953902
+Contrast place minus clan +0.11060564
+Defined block deletions 160 of 160
+Contrast after removing one block +0.07285543 +0.11374571 scored rows range 2178 2797
+Decision clan
+Matched pace False
+Insufficient donor blocks (clan, place) [((False, False), 4016), ((False, True), 258), ((True, False), 317)]
+Scored rows, target blocks, clans, places 4016 139 7 7
+Scored hits, uncovered rows and hits 210 575 53
+Brier clan, place, unrestricted 0.09670123 0.12253538 0.10092891
+Contrast place minus clan +0.02583416
+Defined block deletions 160 of 160
+Contrast after removing one block +0.01853459 +0.03299582 scored rows range 3420 4016
+Decision clan

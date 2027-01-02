@@ -155,6 +155,8 @@
 
 [T01 · Clock steps](clock-step/README.md) · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · [Plan](clock-step/plan.md) · [Results](clock-step/results/transition.csv). Review 16/24 sample edits flagged as abrupt and eight ambiguous changes.
 
+[T-5890 · Slow endings across Pacific clans and places](../theories/current/slow-abroad.md) · [#5890](https://github.com/DenisSergeevitch/whales2human/pull/5890) · [Plan](slow-abroad/plan.md) · [Program](slow-abroad/analysis.py) · [Output](slow-abroad/result.txt). On 2,797 matched targets the clan Brier loss is 0.0854 vs 0.1960 by place and 0.1295 unrestricted. All 160 single-block removals preserve the advantage.
+
 [T01 · Transient echoes in noise](clock-step/noise-review.md) · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · Can short transients reveal an echo reversal in noisy audio? 154/160 artificial swaps within 1 ms with correct sign. Of 144 controls, 128 stable and 16 insufficient.
 
 [T02 · Pulse continuation or restart](pulse-or-echo/README.md) · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · Can two tags distinguish pulse continuation from a delayed packet? Packet pairing recovered 48/48 clean delayed copies versus 8/48. All 48 masked trains also looked like restarts. Five field links remain unresolved.
