@@ -1,0 +1,18 @@
+Source rows 24237 sequential losses {'label': 682, 'date': 37, 'n': 17883, 'median': 795, 'short': 33}
+Different decimal and float inclusions or eligible shape decisions {(True, True, True, False): 1}
+Coarse among eligible 216
+Primary roster
+Covered rows, hits, blocks, always-zero loss 2797 167 131 0.15325649
+Clan median blocks per row, loss, expected equal-block loss 6.0 0.08539541 0.08896399
+Place median blocks per row, loss, expected equal-block loss 24.0 0.19600105 0.20916064
+Any median blocks per row, loss, expected equal-block loss 83.0 0.12953902 0.14944258
+Without GAL in targets AND donors
+Covered rows, hits, blocks, always-zero loss 807 42 29 0.23021417
+Clan median blocks per row, loss, expected equal-block loss 3.0 0.16341210 0.17709558
+Place median blocks per row, loss, expected equal-block loss 3.0 0.33943921 0.34633173
+Any median blocks per row, loss, expected equal-block loss 21.0 0.18890664 0.22655232
+Restoring coarse
+Covered rows, hits, blocks, always-zero loss 3226 244 144 0.12271700
+Clan median blocks per row, loss, expected equal-block loss 6.0 0.08657179 0.09173744
+Place median blocks per row, loss, expected equal-block loss 25.0 0.16437758 0.17668431
+Any median blocks per row, loss, expected equal-block loss 92.0 0.10651092 0.12675219

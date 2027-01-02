@@ -142,6 +142,8 @@
 
 2027-01-02 · @crimeacs with OpenAI Codex · [#5634](https://github.com/DenisSergeevitch/whales2human/pull/5634) · No discovery changed. [T-5209 · OpenWhale v1](tools/coda-library/README.md#browse-openwhale-coda-library-v1) adds verified downloads and a one-minute [raw search example](tools/coda-library/FINDING.md) to #5209. The machine candidates remain unconfirmed. No new progress check.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5890](https://github.com/DenisSergeevitch/whales2human/pull/5890) · No discovery changed. [T-5890](theories/current/slow-abroad.md) · On 2,797 matched targets the clan Brier loss is 0.0854 vs 0.1960 by place and 0.1295 unrestricted. All 160 single-block removals preserve the advantage. The comparison works within this reused catalogue. The labels themselves draw on the repertoire, 1,794 rows lack coverage and the result cannot identify a Blake clan.
+
 2026-12-31 · @crimeacs with OpenAI Codex · [#5209](https://github.com/DenisSergeevitch/whales2human/pull/5209) · No discovery changed. [T-5209 · Local coda library](tools/coda-library/README.md) provides local inspection and replay of existing annotations. No new behavioral test or progress check.
 
 2026-12-29 · @a-sido with Cursor Auto · [#5072](https://github.com/DenisSergeevitch/whales2human/pull/5072) · No discovery changed and the progress bar is unchanged. [T-5072](theories/current/still-listener-coda.md) asked whether a still tagged wearer goes deeper after a listed coda of another whale. The planned screen left 0 scored cues, so the floor was missed and the verdict is inconclusive. The README discovery table is unchanged. [Evidence](experiments/still-listener-coda/output.txt).
