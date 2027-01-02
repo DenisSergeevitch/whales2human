@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5977 · A 5% reference error budget per receiver need not reverse the Bahamas result on 25 March](reference-switches.md) · [#5977](https://github.com/DenisSergeevitch/whales2human/pull/5977) · The smallest common receiver cap needed for a strict vote lead ranges from 3.92% to 5.88% on 25 March. It is 16.95% on 30 March. Independently label the disputed arrivals at each receiver, retaining the number of changed reference choices per physical echo line.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
