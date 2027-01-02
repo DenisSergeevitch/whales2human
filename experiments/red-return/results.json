@@ -1,0 +1,438 @@
+{
+  "excess": 0.0,
+  "flat": {
+    "files": [
+      {
+        "correct_by_gap": [
+          48,
+          48
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 96,
+          "agree_and_correct": 96,
+          "all_correct": 96,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 96,
+          "high_disagreements": 0,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 48,
+          "follows": 48,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 144,
+          "agree": 0,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": null,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 0,
+          "high_disagreements": 0,
+          "missing": 48
+        }
+      },
+      {
+        "correct_by_gap": [
+          48,
+          48
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 96,
+          "agree_and_correct": 96,
+          "all_correct": 96,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 96,
+          "high_disagreements": 0,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 48,
+          "follows": 48,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 144,
+          "agree": 0,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": null,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 0,
+          "high_disagreements": 0,
+          "missing": 48
+        }
+      },
+      {
+        "correct_by_gap": [
+          48,
+          48
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 96,
+          "agree_and_correct": 96,
+          "all_correct": 96,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 96,
+          "high_disagreements": 0,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 48,
+          "follows": 48,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 144,
+          "agree": 0,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": null,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 0,
+          "high_disagreements": 0,
+          "missing": 48
+        }
+      },
+      {
+        "correct_by_gap": [
+          48,
+          48
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 96,
+          "agree_and_correct": 96,
+          "all_correct": 96,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 96,
+          "high_disagreements": 0,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 48,
+          "follows": 48,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 144,
+          "agree": 0,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 0,
+          "disagree": 0,
+          "error_given_agreement": null,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 0,
+          "high_disagreements": 0,
+          "missing": 48
+        }
+      }
+    ],
+    "total": {
+      "correct_by_gap": [
+        192,
+        192
+      ],
+      "dual": {
+        "absent_readings": 0,
+        "agree": 384,
+        "agree_and_correct": 384,
+        "all_correct": 384,
+        "attempts": 384,
+        "common_error": 0,
+        "disagree": 0,
+        "error_given_agreement": 0.0,
+        "error_high": 0,
+        "error_rate": 0.0,
+        "high": 384,
+        "high_disagreements": 0,
+        "missing": 0
+      },
+      "shift": {
+        "also_single": 0,
+        "both": 192,
+        "follows": 192,
+        "stable_error": 0
+      },
+      "single": {
+        "absent_readings": 576,
+        "agree": 0,
+        "agree_and_correct": 0,
+        "all_correct": 0,
+        "attempts": 192,
+        "common_error": 0,
+        "disagree": 0,
+        "error_given_agreement": null,
+        "error_high": 0,
+        "error_rate": 0.0,
+        "high": 0,
+        "high_disagreements": 0,
+        "missing": 192
+      }
+    }
+  },
+  "omit_file": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "recurrent": false,
+  "red": {
+    "files": [
+      {
+        "correct_by_gap": [
+          35,
+          41
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 76,
+          "agree_and_correct": 76,
+          "all_correct": 76,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 20,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 84,
+          "high_disagreements": 9,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 31,
+          "follows": 31,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 7,
+          "agree": 3,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 3,
+          "disagree": 38,
+          "error_given_agreement": 1.0,
+          "error_high": 0,
+          "error_rate": 0.0625,
+          "high": 1,
+          "high_disagreements": 1,
+          "missing": 7
+        }
+      },
+      {
+        "correct_by_gap": [
+          42,
+          39
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 81,
+          "agree_and_correct": 81,
+          "all_correct": 81,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 15,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 84,
+          "high_disagreements": 4,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 34,
+          "follows": 34,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 22,
+          "agree": 2,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 2,
+          "disagree": 24,
+          "error_given_agreement": 1.0,
+          "error_high": 0,
+          "error_rate": 0.041666666666666664,
+          "high": 0,
+          "high_disagreements": 0,
+          "missing": 22
+        }
+      },
+      {
+        "correct_by_gap": [
+          41,
+          37
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 78,
+          "agree_and_correct": 78,
+          "all_correct": 78,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 18,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 84,
+          "high_disagreements": 6,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 33,
+          "follows": 33,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 9,
+          "agree": 1,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 1,
+          "disagree": 38,
+          "error_given_agreement": 1.0,
+          "error_high": 0,
+          "error_rate": 0.020833333333333332,
+          "high": 0,
+          "high_disagreements": 0,
+          "missing": 9
+        }
+      },
+      {
+        "correct_by_gap": [
+          47,
+          45
+        ],
+        "dual": {
+          "absent_readings": 0,
+          "agree": 92,
+          "agree_and_correct": 92,
+          "all_correct": 92,
+          "attempts": 96,
+          "common_error": 0,
+          "disagree": 4,
+          "error_given_agreement": 0.0,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 86,
+          "high_disagreements": 0,
+          "missing": 0
+        },
+        "shift": {
+          "also_single": 0,
+          "both": 44,
+          "follows": 44,
+          "stable_error": 0
+        },
+        "single": {
+          "absent_readings": 57,
+          "agree": 0,
+          "agree_and_correct": 0,
+          "all_correct": 0,
+          "attempts": 48,
+          "common_error": 0,
+          "disagree": 10,
+          "error_given_agreement": null,
+          "error_high": 0,
+          "error_rate": 0.0,
+          "high": 1,
+          "high_disagreements": 1,
+          "missing": 38
+        }
+      }
+    ],
+    "total": {
+      "correct_by_gap": [
+        165,
+        162
+      ],
+      "dual": {
+        "absent_readings": 0,
+        "agree": 327,
+        "agree_and_correct": 327,
+        "all_correct": 327,
+        "attempts": 384,
+        "common_error": 0,
+        "disagree": 57,
+        "error_given_agreement": 0.0,
+        "error_high": 0,
+        "error_rate": 0.0,
+        "high": 338,
+        "high_disagreements": 19,
+        "missing": 0
+      },
+      "shift": {
+        "also_single": 0,
+        "both": 142,
+        "follows": 142,
+        "stable_error": 0
+      },
+      "single": {
+        "absent_readings": 95,
+        "agree": 6,
+        "agree_and_correct": 0,
+        "all_correct": 0,
+        "attempts": 192,
+        "common_error": 6,
+        "disagree": 110,
+        "error_given_agreement": 1.0,
+        "error_high": 0,
+        "error_rate": 0.03125,
+        "high": 2,
+        "high_disagreements": 2,
+        "missing": 76
+      }
+    }
+  }
+}

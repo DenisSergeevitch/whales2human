@@ -50,6 +50,8 @@
 
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5604](https://github.com/DenisSergeevitch/whales2human/pull/5604) · No discovery changed. [W01 · Checking Pacific endings](experiments/w01-audit-budget/README.md) allocates hypothetical reviews on previously scored dates. It measures no omissions.
 
+2027-01-03 · @ivanbaluta · [#5930](https://github.com/DenisSergeevitch/whales2human/pull/5930) · No discovery changed. [T-5930 · Three receivers and a known pulse interval](theories/failed/red-return.md) found no common error on paired probes. Single-pulse counterexamples limit the use of receiver agreement. One underwater campaign, no animal recordings.
+
 2027-01-01 · @ignatnikitenko with OpenAI Codex · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · No discovery changed. T-5521 [PM01 and PM02 starts](theories/failed/pm-pairs.md) test a filename lookup only. No physical synchronization or behavior inferred.
 
 2027-01-01 · @Grigory1606 with OpenAI Codex · [#5530](https://github.com/DenisSergeevitch/whales2human/pull/5530) · No discovery changed. [T-5069 · Missing class and rhythm sensitivity](experiments/replay-supplement/followup.md) withdraws four auxiliary estimates from #5457. The supported subset cannot evaluate the full task.

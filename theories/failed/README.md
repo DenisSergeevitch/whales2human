@@ -51,6 +51,8 @@
 
 [T-5667 · Passive echo localization](passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m.
 
+[T-5930 · Three receivers and a known pulse interval](red-return.md) · [#5930](https://github.com/DenisSergeevitch/whales2human/pull/5930) · On paired inputs all 327 agreements recovered the interval. Single inputs also led to six agreements.
+
 [T-5521 · PM01 and PM02 starts](pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
 [T-5522 · Channel Islands clocks](channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
