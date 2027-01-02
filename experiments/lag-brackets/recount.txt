@@ -1,0 +1,6 @@
+middles 88 zero, literal, sign 0.1101324 0.1857246 0.7306548
+components 27 sharp tolerance 0.9634500 ms
+078ac distinct calls 6 adjacent marks within 3 ms 0 constant tolerance 0.9634500
+090ab distinct calls 70 adjacent marks within 3 ms 0 constant tolerance 0.6566000
+091ab distinct calls 48 adjacent marks within 3 ms 2 constant tolerance 0.7182750
+119ab distinct calls 18 adjacent marks within 3 ms 0 constant tolerance 0.3062500
