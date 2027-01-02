@@ -1,0 +1,15 @@
+# How many reassigned echo references could overturn local history’s lead over microphone votes?
+
+Performed by: @weals-theater with OpenAI Codex · Exploratory follow-up to [#4356](https://github.com/DenisSergeevitch/whales2human/pull/4356), [#3552](https://github.com/DenisSergeevitch/whales2human/pull/3552).
+
+#4356 compared local and joint choices to a waveform reference made from the same receiver. Even if it is biased, can dispersed labelling error account for the lead? Keep every scored receiver and late peak on 25 and 30 March 2002. Allow the reference for a chosen case to become the joint candidate when local alone is right. No change to detection, eligibility or choices. One edit can therefore subtract at most two correct matches from the local lead. Compute the minimum for a strict joint lead without restrictions. Then put the same fractional ceiling f on errors at each receiver, rounded down separately. Use the disagreement count d and signed lead g to bound eligible local wins between max(0,g) and floor((d+g)/2) inclusive. Require their sum to equal the reported local wins on disagreements (47 and 118 from the Disagreements paragraph of #4356). Enumerate feasible allocations. For each, find the smallest f at which enough edits fit, checking only k/scored for integer k from zero through each receiver total. Compare easiest and hardest allocations and repeat after dropping each microphone, keeping original feasible allocations on the rest. Verify capacity extremes by direct enumeration or integer recursion and verify row sums.
+
+Predict a cap of 1/20 per receiver can flip the 25th for every allocation but the 30th for none. One counterexample on either full date defeats it. The 5% scenario means one reference in twenty and is not a measured error rate. Shared peaks and a line spanning several cases can couple errors. This is robustness of a score, not travel-time adjudication.
+
+## Scope and replay
+
+[SMONACO](../../SOURCES.md#smonaco-bahamas-workshop-recordings) (NAVSEA Newport and AUTEC, Adam et al., clock notes by Eva-Marie Nosal, original terms unspecified) via @ormeilu #4356, worst-case relabelling at fixed candidate sets. Only the published summaries below enter. Prior results and example values were visible before this plan. These are spent observations in one development set, including any overlapping views and uncertain dates. No reserve, new biological replication, caller assignment, listener test or inference from silence. The question concerns the measurement or comparison alone. See the [project guide](../../theories/current/README.md#start-with-a-question) and the source ledger for prior uses and terms. No recordings are copied.
+
+From the repository root run `python3 -I experiments/reference-switches/analysis.py`. Check SHA-256 against the [input revision](https://github.com/DenisSergeevitch/whales2human/commit/d601248fda22a5688f2113385397e3ff55a92059) before computing.
+
+- [first-arrival-order/result.txt](../first-arrival-order/result.txt) — `070ce1fc965efd3282790085f40bdcfead62dea0ec5805f2b5c39ed50c26d3f7`

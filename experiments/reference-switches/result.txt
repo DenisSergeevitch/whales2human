@@ -1,0 +1,14 @@
+subset local_lead min_edits easiest hardest as_percent at_5pct
+date 25 allocations 2399
+all 18 10 2/51 1/17 3.9216 5.8824 some
+omit-A 4 3 1/43 2/43 2.3256 4.6512 all
+omit-B 13 7 1/30 2/35 3.3333 5.7143 some
+omit-C 10 6 1/34 2/43 2.9412 4.6512 all
+omit-E 23 12 2/35 3/43 5.7143 6.9767 none
+omit-F 22 12 3/52 3/43 5.7692 6.9767 none
+date 30 allocations 1
+all 112 57 10/59 10/59 16.9492 16.9492 none
+omit-G 45 23 4/39 4/39 10.2564 10.2564 none
+omit-H 102 52 23/118 23/118 19.4915 19.4915 none
+omit-I 88 45 12/65 12/65 18.4615 18.4615 none
+omit-J 101 51 17/88 17/88 19.3182 19.3182 none
