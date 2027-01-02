@@ -105,6 +105,8 @@
 
 [T-5627 · OC02 spectral step](../theories/failed/oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
+[T-5868 · Choosing among pace predictions](../theories/current/pace-priority.md) · [#5868](https://github.com/DenisSergeevitch/whales2human/pull/5868) · [Plan](pace-priority/plan.md) · [Program](pace-priority/analysis.py) · [Output](pace-priority/result.txt). Among 2,604 steps, closest pace saved 0.087%, the best fixed order with hindsight 1.294% and free choices 1.439%. A fixed order cost accuracy on 123 of 1,029 tracks.
+
 [T-5597 · OC01 background](../theories/failed/oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
 [T-5480 · Smaller rise corrections](rise-blend/README.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
