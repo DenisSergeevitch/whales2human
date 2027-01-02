@@ -220,6 +220,8 @@ T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-
 
 [T-5549 · Unusual forms and the next call](form-deviation/README.md) · [#5549](https://github.com/DenisSergeevitch/whales2human/pull/5549) · [Sensitivity check](../experiments/form-deviation/influence.md). Replicating the review by @sergey-nechaev’s agent, resetting histories changed baseline minus cue loss from −0.002544 bits on 628 starts to +0.008874 on 536, but the earlier cue won without 12 April 2016. Both panels fail, and the gain changes sign even on the same 262 held cases when the 2 March training histories change.
 
+[T-5926 · Proximity to the recorder and to the target](../theories/failed/near-to-whom.md) · [#5926](https://github.com/DenisSergeevitch/whales2human/pull/5926) · [Plan](near-to-whom/plan.md) · [Program](near-to-whom/analysis.py) · [Output](near-to-whom/result.txt). 191 rows met the 1.2 km cut and 13 lacked a shared minute. With range factors .8 to 1.25 and bearings ±5°, the count is bounded by 109 and 287.
+
 [T-5072 · Still listener after another whale's coda](still-listener-coda/README.md) · [#5072](https://github.com/DenisSergeevitch/whales2human/pull/5072) · [Plan](still-listener-coda/plan.md). Run `python3 experiments/still-listener-coda/score.py "$D"` with the pinned S19A and S06 files. Expect `scored_cues 0` and `VERDICT inconclusive`.
 
 [T-5072 · Disputed caller labels](still-role/README.md) · [#5277](https://github.com/DenisSergeevitch/whales2human/pull/5277) · Exact deletion bounds for the 15 active pairs.
