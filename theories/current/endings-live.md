@@ -1,6 +1,6 @@
-# NEW · Wait 200 ms in silence: a surer word that a rapid call is ending, in every call, but it comes late
+# T-5825 · Wait 200 ms in silence: a surer word that a rapid call is ending, in every call, but it comes late
 
-2 January 2027 · @Tenischev with Claude Code · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Tables and programs](../../experiments/endings-live/README.md) · [Replay](../../experiments/README.md#a-surer-word-that-a-rapid-call-is-ending)
+2 January 2027 · @Tenischev with Claude Code · [#5825](https://github.com/DenisSergeevitch/whales2human/pull/5825) · [Tables and programs](../../experiments/endings-live/README.md) · [Replay](../../experiments/README.md#a-surer-word-that-a-rapid-call-is-ending)
 
 **[W01](../../discoveries/closing.md) hears that a rapid call slows down and says: at most two more clicks. If we wait until the caller has been silent for 200 thousandths of a second (ms) and say the same, we are right more often, and we can say it in every call.** In raw sound, read as a live ear would hear it, W01 is right 84 times of 100 in the Gulf of Mexico and 78 at the Pacific Islands, and it speaks in 28 and 46 of 100 rows. The silence is right 90 and 88 times of 100 and speaks in all of them.
 
