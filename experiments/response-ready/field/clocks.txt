@@ -1,0 +1,27 @@
+Fig table_span stated plot_span start_offset end_offset excess (min)
+12 819.0 945.0 943.5 241.0 116.5 124.5
+13 2325.0 2325.0 2345.2 385.5 365.3 20.2
+14 221.0 220.0 220.8 228.1 228.3 -0.2
+15 971.0 971.0 971.7 340.7 340.0 0.7
+16 571.0 571.0 571.8 312.1 311.3 0.8
+7 May CATS minus DTAG start offset (min) 144.5
+Column variation 4 px, table variation 1 min per endpoint
+Start offset difference [119.7, 169.4]
+12 plot span minus table span [109.5, 139.7]
+13 plot span minus table span [-13.7, 54.5]
+14 plot span minus table span [-5.2, 4.9]
+15 plot span minus table span [-14.7, 16.2]
+16 plot span minus table span [-9.5, 11.2]
+Column variation 8 px, table variation 1 min per endpoint
+Start offset difference [96.9, 192.2]
+12 plot span minus table span [96.7, 153.0]
+13 plot span minus table span [-45.2, 87.3]
+14 plot span minus table span [-8.2, 8.0]
+15 plot span minus table span [-27.9, 30.0]
+16 plot span minus table span [-17.7, 19.7]
+PDF recheck. Fig ticks on_px off_px span start_offset end_offset
+12 17 214.0 1358.0 943.3 240.6 116.3
+13 21 212.0 1367.0 2343.7 384.3 365.6
+14 5 240.5 1358.5 220.9 228.2 228.2
+15 18 229.0 1355.0 970.8 340.0 340.2
+16 12 313.0 1337.0 571.4 311.8 311.4

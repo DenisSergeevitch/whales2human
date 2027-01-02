@@ -1,0 +1,10 @@
+Pair comparisons 253
+Same date 10
+consistent 1
+hour_error 1
+insufficient 7
+separate_spans 1
+Both timing checks passed 2
+sw15_090a sw15_090b hour_error
+sw15_091a sw15_091b consistent
+This table cannot verify callers, coverage or response outcomes.
