@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
