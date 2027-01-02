@@ -1,0 +1,35 @@
+Check 2 with plain means of the likeness: halves 0.5334, minutes 0.1917, together 0.2510
+  plain means for all three: 0.2824 over the higher mark: FAILS
+  plain mean of the halves against the low marks as defined: 0.1824 over the higher mark: FAILS
+
+Low mark "minutes" 0.2579
+  10 s, as in the main count                                                     left 0.9991  range 0.7616 to 1.3236  x1.302  46 encounters
+  10 s, edges open: .6 < t < 10                                                  left 0.9983  range 0.7634 to 1.3194  x1.302  46 encounters
+  10 s, .6 <= t < 10                                                             left 0.9975  range 0.7621 to 1.3190  x1.302  46 encounters
+  10 s, lots from all 53 encounters that have both kinds before the rule for sure ends       left 0.9991  range 0.7569 to 1.3215  x1.307  worth 11.06
+  later, as in the main count                                                    left 1.2651  range 0.7311 to 2.9518  x1.304  46 encounters
+  later, 10 <= t <= 20 (10.00 counts in both looks)                              left 1.2649  range 0.7309 to 2.9519  x1.304  46 encounters
+  later, 10 <= t < 20, and before .6 <= t < 10                                   left 1.2651  range 0.7321 to 2.9456  x1.304  46 encounters
+  later, only A and a from rows with 20 s of sound; B, b, n, m, w as at 10 s     left 1.2527  range 0.7221 to 2.9732  x1.302  46 encounters
+  10 s: arms made longer on the scale of the logarithm: 0.7685 to 1.3352
+  10 s: four parts divided by (1 - o), one sure own row = 1: A 0.3562, B 0.3027, a 0.3584, b 0.3043
+  10 s: 500 other lots: lower end 0.7492 to 0.7663, upper end 1.3012 to 1.3354; 400,000 draws: 0.7582 to 1.3199
+  later: arms made longer on the scale of the logarithm: 0.7597 to 3.1694
+  later: four parts divided by (1 - o), one sure own row = 1: A 0.1702, B 0.2971, a 0.1367, b 0.3018
+  later: 500 other lots: lower end 0.7055 to 0.7444, upper end 2.7776 to 3.2039; 400,000 draws: 0.7276 to 2.9465
+
+Low mark "together" 0.3510
+  10 s, as in the main count                                                     left 0.0765  range 0.0465 to 1.9731  x1.302  46 encounters
+  10 s, edges open: .6 < t < 10                                                  left 0.0837  range 0.0443 to 1.9729  x1.302  46 encounters
+  10 s, .6 <= t < 10                                                             left 0.0716  range 0.0519 to 1.9564  x1.302  46 encounters
+  10 s, lots from all 53 encounters that have both kinds before the rule for sure ends       left 0.0765  range 0.0578 to 1.9865  x1.307  worth 11.06
+  later, as in the main count                                                    left 0.1331  range -5.9444 to 12.5576  x1.304  46 encounters
+  later, 10 <= t <= 20 (10.00 counts in both looks)                              left 0.1329  range -5.8117 to 12.5545  x1.304  46 encounters
+  later, 10 <= t < 20, and before .6 <= t < 10                                   left 0.1252  range -6.1033 to 13.0355  x1.304  46 encounters
+  later, only A and a from rows with 20 s of sound; B, b, n, m, w as at 10 s     left 0.1072  range -5.7052 to 12.2693  x1.302  46 encounters
+  10 s: arms made longer on the scale of the logarithm: 0.0480 to 3.7933
+  10 s: four parts divided by (1 - o), one sure own row = 1: A 0.0651, B 0.0400, a 0.0961, b 0.0045
+  10 s: 500 other lots: lower end 0.0307 to 0.0639, upper end 1.8296 to 2.1502; 400,000 draws: 0.0486 to 1.9588
+  later: arms made longer on the scale of the logarithm: not possible, the lower end is below 0
+  later: four parts divided by (1 - o), one sure own row = 1: A -0.0968, B 0.0344, a -0.1019, b 0.0048
+  later: 500 other lots: lower end -8.1344 to -3.1982, upper end 9.2573 to 20.3675; 400,000 draws: -4.9882 to 13.5247

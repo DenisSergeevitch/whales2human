@@ -6,6 +6,8 @@ Owner @Takexito · [#417](https://github.com/DenisSergeevitch/whales2human/pull/
 
 *Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired a third date meets the minimum: 26 March 2015 now has 89 points and 5 starts. By the frozen rule the word is then "inconclusive" instead of "evidence gap". The mean gain is +0.027, positive on 2 of 4 dates, with p = 0.12 over the rotations. There is still no support.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* if [each conversation of 2 March is a stream of its own](../../experiments/conversation-borders/README.md) as well, the frozen rule says **"fails"**. `sw061b00` holds 37 conversations, and the grid had run through the silences between them. Of its 5,697 points 407 are left, and the risk difference over all dates goes from +0.027 to −0.027. The cluster of starts goes too: 7 of 7 had another whale's coda in the 8 s before, where 6.86 were expected. With the borders alone and the doubled clicks left in, the word stays "evidence gap".
+
 ## The question
 
 A tag records the whale carrying it (the *wearer*) and other whales nearby. Every earlier reply test on this table that we know of admits only a wearer that called within the last 30 s, so it studies a continuing exchange. This test admits only the complement. The wearer has **no annotated coda in the last 30 s**, which means quiet by annotation, not proven silent. We asked whether the quiet wearer is more likely to start a coda in the next 5 s when another whale's coda has just ended (within 3 s, the *fresh cue*).

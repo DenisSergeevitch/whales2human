@@ -1,0 +1,23 @@
+ without incomplete marks: history E/C=11/996 unmatched E=7 unused C=992
+  unmatched 695 Y=0.143579 Z=0.018057 last filter: recent signed speed
+  unmatched 1056 Y=0.013931 Z=0.002402 last filter: no piece/role/P-form control
+  unmatched 1061 Y=0.007810 Z=0.006463 last filter: control already used
+  unmatched 1065 Y=0.015702 Z=0.001306 last filter: no piece/role/P-form control
+  unmatched 1067 Y=0.032256 Z=0.006069 last filter: no piece/role/P-form control
+  unmatched 1210 Y=0.081357 Z=0.014807 last filter: no piece/role/P-form control
+  unmatched 2547 Y=0.975240 Z=0.407117 last filter: no piece/role/P-form control
+ without incomplete marks: pairs=4 missing Y E/C=0/0 complete=4
+  G4 sw061b A=356/344 P=353/341 dt=13.482 depth_diff=1.446 pre_diff=0.0256 Y=0.019932/0.001239 dY=0.018693 Z=0.034727/0.039907 dZ=-0.005180
+  G4 sw061b A=1044/1058 P=1043/1057 dt=-31.847 depth_diff=-6.307 pre_diff=-0.0181 Y=0.020272/0.001715 dY=0.018557 Z=0.008451/0.018522 dZ=-0.010070
+  G3 sw090b A=2298/2308 P=2296/2306 dt=-30.697 depth_diff=-0.461 pre_diff=-0.0182 Y=0.018119/0.068674 dY=-0.050555 Z=0.000314/0.011990 dZ=-0.011676
+  G2 sw134a A=3906/3896 P=3903/3895 dt=22.510 depth_diff=-1.093 pre_diff=-0.0320 Y=0.136126/0.035251 dY=0.100875 Z=0.068726/0.017703 dZ=0.051023
+  dY: G=3 positive=2 mean=0.022982 upper=3/8 group:mean/drop
+    G2:0.100875/-0.015965
+    G3:-0.050555/0.059750
+    G4:0.018625/0.025160
+    flips (- then +, last G varies fastest): -0.022982,-0.010565,-0.056685,-0.044268,0.044268,0.056685,0.010565,0.022982
+  dZ: G=3 positive=1 mean=0.010574 upper=4/8 group:mean/drop
+    G2:0.051023/-0.009651
+    G3:-0.011676/0.021699
+    G4:-0.007625/0.019674
+    flips (- then +, last G varies fastest): -0.010574,-0.015657,-0.018358,-0.023442,0.023442,0.018358,0.015657,0.010574

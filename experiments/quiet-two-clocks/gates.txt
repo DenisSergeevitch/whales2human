@@ -1,0 +1,5 @@
+mechanics: PASS (16 exact laws)
+joint directions and absolute margins, high + low nulls: PASS
+own before-outside risk falls in both nulls, net unchanged: PASS
+two null width gains >= .20: PASS
+positive C lower bounds in BOTH rate-doubling informative laws: FAIL

@@ -1,0 +1,33 @@
+A second count. Its own loading, map, gates and match to the published cases.
+Shared with corrected.py: slow.bouts, slow.listeners, slow.beginnings, slow.exposures, lander.azel, listen.arrays, the hash check
+
+A value stored on a gate: admit (the runs of the plan)
+earlier 2022+2024: published bouts found 720 of 737, published cases found 1006 of 1047 at 512 beginnings, 1006 of them scored in the rebuild; rebuilt bouts 755, beginnings 528, cases 1078, mean change -0.010745
+earlier 2023: published bouts found 324 of 332, published cases found 547 of 559 at 229 beginnings, 546 of them scored in the rebuild; rebuilt bouts 344, beginnings 235, cases 574, mean change -0.015244
+corrected 2022+2024: rebuilt bouts 750, beginnings 523, cases 1065, mean change -0.015336
+corrected 2023: rebuilt bouts 356, beginnings 237, cases 580, mean change -0.022701
+
+A value stored on a gate: reject (the other reading, counted afterwards)
+earlier 2022+2024: published bouts found 699 of 737, published cases found 977 of 1047 at 512 beginnings, 977 of them scored in the rebuild; rebuilt bouts 724, beginnings 504, cases 1026, mean change -0.008772
+earlier 2023: published bouts found 317 of 332, published cases found 531 of 559 at 229 beginnings, 531 of them scored in the rebuild; rebuilt bouts 324, beginnings 223, cases 546, mean change -0.010379
+corrected 2022+2024: rebuilt bouts 720, beginnings 499, cases 1015, mean change -0.010837
+corrected 2023: rebuilt bouts 334, beginnings 223, cases 555, mean change -0.016066
+
+Rows of the release stored on a gate, beside the two stored values next to it
+2022: loud 11.7 / 11.8 / 11.9: 0 / 38081 / 42213; alike 0.39 / 0.40 / 0.41: 8403 / 9611 / 10449; low 0.54 / 0.55 / 0.56: 26238 / 26527 / 26208
+2023: loud 11.7 / 11.8 / 11.9: 0 / 40448 / 44266; alike 0.39 / 0.40 / 0.41: 6987 / 7983 / 8818; low 0.54 / 0.55 / 0.56: 26010 / 25960 / 26065
+2024: loud 11.7 / 11.8 / 11.9: 0 / 31812 / 34250; alike 0.39 / 0.40 / 0.41: 8233 / 8752 / 9384; low 0.54 / 0.55 / 0.56: 17615 / 17692 / 17542
+
+The H2 formula of corrected.h2_of on the published tables of T-2038. The page has -0.66, p = 0.2029, and -0.85, p = 0.1827
+2022+2024 published tables: H2: -0.6622 points, p = 0.2029, 1047 cases at 449 beginnings in 54 weeks
+2023 published tables: H2: -0.8463 points, p = 0.1827, 559 cases at 210 beginnings in 25 weeks
+
+Bouts with no bout under the other array that begins within 0.5 s in the same recording, a value on a gate admitted
+2022 earlier only: 62 of 450; 11 overlap a bout there in time, 10 are beside a bout that does not overlap, 41 are in a recording with no bout there
+2022 corrected only: 46 of 434; 12 overlap a bout there in time, 13 are beside a bout that does not overlap, 21 are in a recording with no bout there
+2023 earlier only: 51 of 344; 19 overlap a bout there in time, 10 are beside a bout that does not overlap, 22 are in a recording with no bout there
+2023 corrected only: 63 of 356; 20 overlap a bout there in time, 8 are beside a bout that does not overlap, 35 are in a recording with no bout there
+2024 earlier only: 44 of 305; 18 overlap a bout there in time, 6 are beside a bout that does not overlap, 20 are in a recording with no bout there
+2024 corrected only: 55 of 316; 17 overlap a bout there in time, 6 are beside a bout that does not overlap, 32 are in a recording with no bout there
+all three seasons earlier only: 157 of 1099; 48 overlap, 26 beside, 83 alone
+all three seasons corrected only: 164 of 1106; 49 overlap, 27 beside, 88 alone

@@ -1,0 +1,53 @@
+rows, tags, dates 3933 23 14 named tags and wearers 21 14
+unknown ['sw103a', 'sw133b']
+repeat wearers [('FORK', 3), ('JOCASTA', 2), ('LAIUS', 2), ('SOPH', 2), ('TBB', 3)]
+co-deployment ceiling directions 18 B 12 days 7 groups 18
+  within-day triples {('FORK', 'NALGENE', 'TWEAK'): ['2015-03-19'], ('NALGENE', 'FORK', 'TWEAK'): ['2015-03-19'], ('TWEAK', 'FORK', 'NALGENE'): ['2015-03-19']} repeated 0
+  FORK 2015-03-19:NALGENE=1 2015-03-19:TWEAK=1 2015-03-31:PINCHY=1 df before/after 2 1
+  FRUIT 2014-04-16:SOURSOP=1 df before/after 0 0
+  JOCASTA 2014-04-24:SOPH=1 df before/after 0 0
+  LAIUS 2015-04-10:SOPH=1 df before/after 0 0
+  NALGENE 2015-03-19:FORK=1 2015-03-19:TWEAK=1 df before/after 1 1
+  PINCHY 2015-03-31:FORK=1 df before/after 0 0
+  SALLY 2014-04-29:TBB=1 df before/after 0 0
+  SAM 2015-04-01:TBB=1 df before/after 0 0
+  SOPH 2014-04-24:JOCASTA=1 2015-04-10:LAIUS=1 df before/after 1 0
+  SOURSOP 2014-04-16:FRUIT=1 df before/after 0 0
+  TBB 2014-04-29:SALLY=1 2015-04-01:SAM=1 df before/after 1 0
+  TWEAK 2015-03-19:FORK=1 2015-03-19:NALGENE=1 df before/after 1 1
+  summed df before/after 6 3
+edges, linked rows, groups 461 906 450
+groups {'no_credit': 174, 'ambiguous': 2, 'retained': 213, 'conflict': 51, 'unknown': 10}
+arbitrary credits, possible triples {('FORK', 'NALGENE', 'TWEAK'): ['2015-03-19'], ('NALGENE', 'FORK', 'TWEAK'): ['2015-03-19'], ('TWEAK', 'FORK', 'NALGENE'): ['2015-03-19']}
+permissive directions 213 B 6 days 4 groups 213
+  within-day triples {} repeated 0
+  FORK 2015-03-19:TWEAK=3 2015-03-31:PINCHY=84 df before/after 1 0
+  PINCHY 2015-03-31:FORK=19 df before/after 0 0
+  SALLY 2014-04-29:TBB=17 df before/after 0 0
+  SAM 2015-04-01:TBB=30 df before/after 0 0
+  TBB 2014-04-29:SALLY=21 2015-04-01:SAM=32 df before/after 1 0
+  TWEAK 2015-03-19:FORK=7 df before/after 0 0
+  summed df before/after 2 0
+directional losses, first bad row by line {'shared_click': 33, 'prefix': 23, 'odd_row': 5}
+screened directions 152 B 6 days 4 groups 152
+  within-day triples {} repeated 0
+  FORK 2015-03-19:TWEAK=3 2015-03-31:PINCHY=60 df before/after 1 0
+  PINCHY 2015-03-31:FORK=14 df before/after 0 0
+  SALLY 2014-04-29:TBB=15 df before/after 0 0
+  SAM 2015-04-01:TBB=24 df before/after 0 0
+  TBB 2014-04-29:SALLY=10 2015-04-01:SAM=25 df before/after 1 0
+  TWEAK 2015-03-19:FORK=1 df before/after 0 0
+  summed df before/after 2 0
+screened contrasts
+  B P date Q date | raw matching | rhythm matching | history matching
+  FORK PINCHY 2015-03-31 TWEAK 2015-03-19 | 180 3 | 0 0 | 0 0
+  TBB SALLY 2014-04-29 SAM 2015-04-01 | 250 10 | 89 4 | 4 1
+post hoc: inspect only matched cues and their prior starts
+TBB SALLY receiver row:uses {3632: 4} prior starts 1 disputed 0
+TBB SAM receiver row:uses {2614: 1, 2690: 1, 2694: 1, 2698: 1} prior starts 4 disputed 0
+edges / undisputed prior / equal counts / both 4 4 4 4
+delete day: permissive and screened df (before,after), screened cross-date pairs
+2014-04-29 (1, 0) (1, 0) 180
+2015-03-19 (1, 0) (1, 0) 250
+2015-03-31 (1, 0) (1, 0) 250
+2015-04-01 (1, 0) (1, 0) 180

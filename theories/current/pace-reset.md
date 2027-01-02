@@ -26,6 +26,8 @@ At onset, forecast the previous pace until a chosen gap, then the median earlier
 
 Hard lost by 2.1% to last instead of improving by 5%. The date sign-flip upper fractions for improvement were .682 vs last and .856 vs smooth. Without caps, hard still lost (.03563 vs .03449 on 845 targets). Among 27 gaps of at least a minute, hard gave .15376 vs .12925 last and .15713 smooth. Nineteen crossed REC boundaries. The eight within one REC came from only one date. This prevents interpreting a one-minute gap as a measured reset.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) all 27 cross a border. The eight lay between two conversations of `sw061b00`, whose name covers 37 of them. The answer stays the same.
+
 | Gap in seconds | Cases | Dates | Last error | Median error |
 |---|---:|---:|---:|---:|
 | Below 5 | 169 | 13 | .0246 | .0674 |

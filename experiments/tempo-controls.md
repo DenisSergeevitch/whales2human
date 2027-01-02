@@ -117,6 +117,8 @@ excess .000746 originally, .001759 refitted; cyclic .000787 and
 .001899). The stronger requirement in `92d9431` that **both** role
 controls clear .05/21 was unmet in both 1,000-draw runs.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](conversation-borders/README.md) it leaves 92%, and all of it once overlapping calls are left out. Shuffles within a conversation and a role reach the recorded gain in 211 of 999 draws in place of 2, and with the written exclusion in 506 in place of 3. The answer stays inconclusive.
+
 With one versus two exceedances changing the decision, we specified
 a separate precision check in `dd20e64`. Its intervals describe
 simulation error alone. For the original sample, the role permutation

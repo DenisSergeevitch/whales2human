@@ -1,10 +1,10 @@
 """Do the slow trains lack clicks? A screen of the sound between two clicks
 
-    python3 between.py TABLES OUT.csv [FROM TO]
+    python3 between.py TABLES OUT.csv [FROM TO [PACE.csv]]
 
 Takes at most 24 trains a day, evenly by their order, and fetches the sound of those of 1.1 s and slower from MBARI's open archive (16 kHz, CC BY 4.0). In every gap between two clicks it looks for a sound halfway, and at a third and two thirds of the way: the loudest 3 ms there against the loudest 3 ms at six places beside them. A train meets the screen for missed clicks if in more than half of its gaps a sound stands out by 4 dB, halfway or at both thirds. The screen sees sounds at these places, not whose they are. The days are 2015-08-01 to 2018-12-09 if none are given, the sound of the later ones is reserved for tests with a plan. TABLES as in pace.py.
 
-OUT.csv has a row for each train: day, begin and end in seconds, pace, number of gaps, share of the gaps with a sound halfway and at both thirds, the first and last byte of the piece of sound and its SHA-256. It stops if a piece is not the one of between-trains.csv, or of slow-trains.csv in ../monterey-lengths for the later days.
+OUT.csv has a row for each train: day, begin and end in seconds, pace, number of gaps, share of the gaps with a sound halfway and at both thirds, the first and last byte of the piece of sound and its SHA-256. It stops if a piece is not the one of between-trains.csv, or of slow-trains.csv in ../monterey-lengths for the later days. With PACE.csv, the table that pace.py has made of new days, the slow visits are those of PACE.csv, and their sound is read for the first time: a piece that no table knows is taken and its SHA-256 goes into OUT.csv. That table then belongs into ../monterey-2026 as slow-trains.csv, and from then on another piece is refused.
 """
 
 import hashlib
@@ -22,7 +22,9 @@ import sizes as z
 
 URL = "https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/{0}/{1}/MARS-{0}{1}{2}T000000Z-16kHz.wav"
 BAND = scipy.signal.butter(4, (1400, 4000), "bandpass", fs=16000, output="sos")
-SEEN = {(r.date, r.first_byte, r.last_byte): r.sha256 for f in (pace.HERE / "between-trains.csv", pace.HERE.parent / "monterey-lengths" / "slow-trains.csv") if f.exists() for r in pd.read_csv(f).itertuples()}
+NEW = pace.HERE.parent / "monterey-2026" / "slow-trains.csv"
+SEEN = {(r.date, r.first_byte, r.last_byte): r.sha256 for f in (pace.HERE / "between-trains.csv", pace.HERE.parent / "monterey-lengths" / "slow-trains.csv", NEW) if f.exists() for r in pd.read_csv(f).itertuples()}
+FIRST = len(sys.argv) > 5 and not NEW.exists()  # new days, and no table has their pieces yet
 PLACES = np.array([1 / 2, 1 / 3, 2 / 3, 0.18, 0.25, 0.42, 0.58, 0.75, 0.82])
 
 
@@ -40,7 +42,7 @@ def level(date, a, b):
     first, last = at + 8 + 3 * i, at + 7 + 3 * j
     piece = fetch(url, first, last)
     this = first, first + len(piece) - 1, hashlib.sha256(piece).hexdigest()
-    if SEEN.get((date, *this[:2])) != this[2]:
+    if SEEN.get((date, *this[:2]), this[2] if FIRST else None) != this[2]:
         raise SystemExit(f"{date}, bytes {first} to {last}: not a piece of sound of our tables")
     raw = np.frombuffer(piece, np.uint8)
     raw = raw[: len(raw) // 3 * 3].reshape(-1, 3).astype(np.int32)
@@ -80,9 +82,9 @@ if __name__ == "__main__":
         f"meet the screen for missed clicks: {(q.half > 0.5).sum()} trains halfway, {(q.thirds > 0.5).sum()} at both thirds, {(missed & summer).sum()} of them in summer. In the others at most {100 * q[~missed][['half', 'thirds']].max().max():.0f}% of the gaps hold such a sound"
     )
     print(q[missed][["date", "begin", "pace", "half", "thirds"]].round(2).to_string(index=False))
-    v = pace.visits(pd.read_csv(pace.HERE / "pace-days.csv"))
+    table = pd.read_csv(sys.argv[5] if len(sys.argv) > 5 else pace.HERE / "pace-days.csv")
+    v = pace.visits(table)
+    visit = q.date.map(dict(zip(sorted(table.date[table.trains > 0]), np.repeat(v.index, v.days))))
     v = v[(v.log > np.log(1.2)) & (v["first"] >= first) & (v["first"] <= last)]
-    own = [q[(q.date >= f) & (q.date <= str((pd.Timestamp(f) + pd.Timedelta(days=2 * n)).date()))] for f, n in zip(v["first"], v.days)]
-    print(
-        f"visits slower than 1.2 s among these days: {len(v)}, {sum(len(x) > 0 for x in own)} of them with {sum(map(len, own))} of these trains, {sum(((x.half > 0.5) | (x.thirds > 0.5)).sum() for x in own)} of which meet the screen"
-    )
+    own = [q[visit == i] for i in v.index]
+    print(f"visits slower than 1.2 s among these days: {len(v)}, {sum(len(x) > 0 for x in own)} of them with {sum(map(len, own))} of these trains, {sum(((x.half > 0.5) | (x.thirds > 0.5)).sum() for x in own)} of which meet the screen")

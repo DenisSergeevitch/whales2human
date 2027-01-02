@@ -1,0 +1,1758 @@
+number,kind,read,sure,lost,near
+0,slow,slow,1,0,2
+1,pace,pace,1,0,1
+2,slow,open,1,0,0
+3,pace,pace,1,0,0
+4,slow,slow,1,0,2
+5,pace,pace,1,0,2
+6,slow,open,1,0,0
+7,pace,pace,1,0,1
+8,slow,slow,1,0,1
+9,pace,not found,0,,2
+10,slow,not found,0,,2
+11,pace,pace,0,0,5
+12,slow,slow,1,0,0
+13,pace,pace,1,0,1
+14,slow,slow,1,1,3
+15,pace,pace,0,0,4
+17,pace,pace,0,0,8
+18,slow,slow,1,0,5
+19,pace,pace,1,0,1
+20,slow,not found,0,,1
+21,pace,pace,1,0,0
+22,slow,slow,1,0,2
+23,pace,pace,1,0,1
+24,slow,too short,0,,0
+25,pace,went_on,1,0,3
+26,slow,slow,1,0,3
+27,pace,pace,1,0,0
+28,slow,slow,1,0,1
+29,pace,pace,1,0,1
+30,slow,slow,1,0,2
+31,pace,pace,1,0,1
+32,slow,slow,1,0,1
+33,pace,pace,0,0,9
+34,slow,slow,1,0,2
+35,pace,pace,1,0,1
+36,slow,slow,1,0,0
+37,pace,pace,1,0,1
+38,slow,slow,1,0,1
+39,pace,pace,1,0,0
+40,slow,slow,1,0,2
+41,pace,pace,1,0,0
+42,slow,slow,1,0,0
+43,pace,pace,1,0,2
+44,slow,slow,1,0,1
+45,pace,pace,1,0,3
+46,slow,open,1,0,1
+47,pace,pace,0,0,4
+48,slow,slow,1,0,0
+49,pace,not found,0,,0
+50,slow,too short,0,,2
+52,slow,slow,1,0,3
+53,pace,too short,0,,1
+54,slow,too short,0,,2
+55,pace,pace,1,0,0
+56,slow,slow,0,0,2
+57,pace,pace,1,0,0
+58,slow,slow,1,0,1
+59,pace,pace,1,1,1
+60,slow,slow,1,0,3
+62,slow,slow,1,0,1
+63,pace,pace,1,0,0
+64,slow,too short,0,,5
+65,pace,pace,1,0,0
+66,slow,not found,0,,12
+67,pace,pace,1,0,1
+68,slow,slow,1,0,1
+69,pace,pace,1,0,0
+70,slow,too short,0,,1
+71,pace,pace,0,0,1
+72,slow,too short,0,,0
+73,pace,not found,0,,2
+74,slow,slow,1,0,1
+75,pace,pace,1,0,0
+76,slow,too short,0,,1
+77,pace,pace,1,0,1
+78,slow,slow,1,0,0
+79,pace,pace,1,0,1
+80,slow,slow,1,0,1
+81,pace,pace,1,0,0
+82,slow,slow,1,0,3
+83,pace,pace,1,0,1
+84,slow,slow,1,0,0
+85,pace,pace,0,0,14
+86,slow,too short,0,,2
+87,pace,pace,1,0,0
+88,slow,not found,0,,4
+89,pace,too short,0,,5
+90,slow,slow,1,0,1
+91,pace,pace,0,0,6
+92,slow,slow,1,0,1
+94,slow,slow,1,0,1
+95,pace,too short,0,,3
+96,slow,not found,0,,0
+97,pace,pace,0,0,16
+98,slow,slow,1,0,2
+99,pace,pace,1,0,0
+100,slow,too short,0,,2
+101,pace,pace,0,0,1
+103,pace,pace,1,0,0
+104,slow,slow,1,0,1
+105,pace,not found,0,,0
+106,slow,slow,1,0,1
+107,pace,pace,1,0,1
+108,slow,slow,1,0,0
+109,pace,open,1,0,1
+110,slow,pace,1,4,1
+111,pace,too short,0,,0
+112,slow,slow,1,0,1
+113,pace,pace,1,0,3
+114,slow,open,1,0,0
+115,pace,pace,1,0,1
+116,slow,slow,1,0,1
+117,pace,pace,1,1,0
+118,slow,open,1,0,1
+119,pace,pace,1,0,1
+120,slow,too short,0,,1
+121,pace,pace,1,0,1
+122,slow,slow,1,0,8
+123,pace,pace,1,0,0
+124,slow,slow,1,0,3
+125,pace,pace,1,0,1
+126,slow,not found,0,,5
+127,pace,pace,1,0,1
+128,slow,slow,1,0,5
+129,pace,pace,1,0,0
+130,slow,slow,1,0,1
+131,pace,pace,1,0,1
+132,slow,slow,1,0,3
+133,pace,open,1,0,2
+134,slow,not found,0,,6
+135,pace,pace,1,0,5
+136,slow,open,1,1,1
+137,pace,pace,0,1,11
+138,slow,slow,1,0,1
+139,pace,pace,1,0,2
+140,slow,open,0,1,11
+141,pace,pace,1,0,0
+142,slow,pace,1,5,5
+144,slow,slow,1,0,0
+145,pace,pace,1,0,1
+146,slow,slow,1,0,2
+147,pace,slow,1,0,3
+148,slow,open,1,0,2
+149,pace,pace,1,0,1
+150,slow,slow,1,1,1
+151,pace,not found,0,,5
+152,slow,pace,0,0,12
+153,pace,pace,0,0,0
+154,slow,slow,1,0,1
+155,pace,not found,0,,3
+156,slow,slow,1,0,0
+157,pace,pace,1,0,1
+158,slow,slow,1,0,1
+159,pace,pace,0,0,6
+160,slow,slow,1,0,1
+161,pace,pace,1,0,1
+162,slow,slow,1,0,2
+163,pace,pace,1,0,1
+164,slow,slow,1,0,1
+165,pace,pace,1,0,0
+166,slow,slow,1,0,1
+167,pace,pace,1,0,1
+168,slow,too short,0,,0
+169,pace,not found,0,,3
+170,slow,slow,1,0,1
+171,pace,between,1,1,2
+172,slow,slow,1,0,4
+173,pace,pace,1,0,1
+174,slow,slow,1,0,0
+175,pace,pace,0,0,3
+176,slow,slow,1,0,1
+177,pace,pace,0,1,5
+178,slow,slow,1,0,2
+179,pace,pace,1,0,1
+180,slow,slow,1,0,0
+181,pace,pace,1,0,3
+182,slow,slow,1,0,2
+183,pace,pace,1,0,0
+184,slow,slow,1,0,1
+185,pace,not found,0,,3
+186,slow,slow,1,0,1
+187,pace,not found,0,,1
+188,slow,slow,1,0,2
+189,pace,pace,1,0,0
+190,slow,slow,1,0,1
+191,pace,pace,1,0,1
+192,slow,slow,1,0,0
+193,pace,pace,1,0,1
+194,slow,slow,1,0,1
+195,pace,pace,1,3,0
+196,slow,slow,1,0,3
+197,pace,too short,0,,6
+198,slow,slow,1,0,0
+199,pace,pace,0,0,3
+200,slow,slow,1,0,2
+201,pace,pace,1,0,1
+202,slow,slow,1,0,2
+203,pace,pace,1,0,4
+204,slow,open,1,14,0
+205,pace,too short,0,,1
+207,pace,not found,0,,2
+208,slow,slow,1,0,7
+209,pace,pace,1,0,1
+210,slow,slow,1,0,1
+211,pace,pace,1,0,1
+212,slow,slow,1,0,9
+213,pace,not found,0,,0
+214,slow,slow,1,0,2
+215,pace,pace,1,0,0
+216,slow,slow,1,0,2
+217,pace,pace,0,0,12
+218,slow,slow,1,0,1
+219,pace,pace,1,0,0
+220,slow,slow,0,0,4
+221,pace,pace,1,0,1
+222,slow,slow,1,0,0
+223,pace,pace,1,0,1
+224,slow,not found,0,,0
+225,pace,too short,0,,5
+226,slow,slow,1,0,1
+227,pace,pace,1,0,1
+228,slow,too short,0,,0
+229,pace,pace,1,0,1
+230,slow,between,1,1,4
+231,pace,pace,1,0,3
+232,slow,between,1,2,1
+233,pace,pace,1,0,1
+234,slow,slow,0,0,0
+235,pace,pace,1,0,2
+236,slow,went_on,1,0,1
+237,pace,pace,0,0,2
+238,slow,too short,0,,1
+239,pace,pace,1,0,1
+240,slow,slow,1,0,0
+241,pace,pace,1,0,1
+242,slow,slow,1,0,3
+243,pace,pace,0,0,2
+244,slow,slow,1,0,1
+245,pace,pace,1,0,1
+246,slow,open,1,0,1
+247,pace,pace,1,0,1
+248,slow,too short,0,,1
+250,slow,slow,1,0,1
+251,pace,pace,1,0,3
+252,slow,slow,1,0,1
+253,pace,not found,0,,1
+254,slow,slow,0,0,5
+255,pace,pace,1,1,0
+256,slow,too short,0,,3
+257,pace,pace,1,0,1
+258,slow,slow,1,0,0
+259,pace,pace,1,0,17
+260,slow,not found,0,,1
+261,pace,pace,1,0,0
+262,slow,slow,1,0,1
+263,pace,pace,1,0,3
+264,slow,open,1,0,1
+265,pace,pace,1,0,1
+266,slow,too short,0,,1
+267,pace,pace,1,0,1
+268,slow,slow,1,0,2
+269,pace,pace,1,0,4
+270,slow,pace,1,6,1
+271,pace,between,1,0,1
+272,slow,slow,0,0,1
+273,pace,pace,1,0,0
+274,slow,open,1,0,3
+275,pace,slow,1,0,1
+276,slow,slow,1,0,0
+277,pace,pace,1,0,1
+278,slow,between,1,1,5
+279,pace,pace,1,0,0
+280,slow,slow,1,0,2
+281,pace,pace,1,0,1
+282,slow,slow,1,0,1
+283,pace,too short,0,,2
+284,slow,not found,0,,0
+285,pace,not found,0,,4
+286,slow,not found,0,,3
+288,slow,slow,0,0,11
+289,pace,pace,1,0,1
+290,slow,slow,0,0,2
+291,pace,pace,1,0,0
+292,slow,slow,1,0,1
+293,pace,pace,1,0,3
+294,slow,slow,1,0,0
+295,pace,pace,1,0,2
+296,slow,not found,0,,4
+297,pace,pace,0,0,5
+298,slow,slow,1,0,1
+299,pace,pace,1,0,4
+300,slow,slow,1,0,0
+301,pace,pace,1,0,1
+302,slow,slow,1,0,2
+303,pace,pace,1,0,0
+304,slow,not found,0,,7
+305,pace,pace,1,0,0
+306,slow,slow,1,0,0
+307,pace,pace,0,0,1
+308,slow,not found,0,,2
+309,pace,pace,1,0,0
+310,slow,slow,1,0,2
+311,pace,pace,0,0,1
+312,slow,slow,1,0,0
+313,pace,pace,1,0,1
+314,slow,slow,0,0,3
+315,pace,too short,0,,0
+316,slow,slow,1,0,1
+317,pace,not found,0,,12
+318,slow,slow,1,0,0
+319,pace,not found,0,,6
+320,slow,slow,1,0,2
+321,pace,pace,1,0,0
+322,slow,too short,0,,2
+323,pace,pace,1,0,1
+324,slow,open,0,0,3
+325,pace,pace,1,0,1
+326,slow,went_on,1,0,2
+327,pace,went_on,1,0,0
+328,slow,not found,0,,6
+329,pace,too short,0,,1
+330,slow,slow,1,0,0
+331,pace,pace,1,0,2
+332,slow,slow,1,0,1
+333,pace,pace,1,0,1
+334,slow,slow,1,0,4
+335,pace,pace,1,0,1
+336,slow,slow,1,0,0
+337,pace,pace,0,0,6
+338,slow,slow,1,0,1
+339,pace,pace,1,2,0
+340,slow,slow,1,0,1
+341,pace,pace,0,0,3
+342,slow,slow,1,0,2
+343,pace,pace,1,0,1
+344,slow,slow,1,0,1
+345,pace,pace,1,0,0
+346,slow,slow,1,0,2
+347,pace,pace,1,0,1
+348,slow,slow,1,0,1
+349,pace,pace,1,0,1
+350,slow,slow,1,0,4
+351,pace,not found,0,,0
+352,slow,slow,1,0,3
+353,pace,not found,0,,8
+354,slow,slow,1,0,0
+355,pace,pace,1,0,1
+356,slow,slow,1,0,4
+357,pace,not found,0,,1
+358,slow,slow,1,0,1
+359,pace,pace,1,0,2
+360,slow,slow,1,0,10
+361,pace,pace,1,0,1
+362,slow,slow,1,0,2
+363,pace,pace,1,0,2
+364,slow,open,1,0,1
+365,pace,not found,0,,0
+366,slow,slow,1,0,0
+368,slow,slow,1,0,4
+369,pace,pace,1,0,0
+370,slow,slow,1,0,1
+371,pace,pace,1,0,1
+372,slow,slow,1,0,1
+373,pace,pace,1,0,1
+374,slow,pace,1,1,3
+375,pace,pace,1,0,2
+376,slow,pace,0,1,5
+377,pace,pace,1,0,1
+378,slow,slow,1,0,1
+379,pace,between,1,0,3
+380,slow,not found,0,,3
+381,pace,pace,1,0,0
+382,slow,slow,1,0,1
+383,pace,open,0,2,3
+384,slow,slow,1,0,1
+385,pace,pace,1,0,1
+386,slow,not found,0,,4
+387,pace,pace,1,0,0
+388,slow,slow,1,0,1
+389,pace,pace,1,0,1
+390,slow,not found,0,,0
+391,pace,pace,1,0,1
+392,slow,slow,1,0,3
+393,pace,pace,1,0,0
+394,slow,slow,1,0,1
+395,pace,pace,1,1,3
+396,slow,open,1,3,1
+397,pace,pace,1,0,1
+398,slow,slow,1,0,1
+399,pace,pace,0,0,8
+400,slow,open,1,0,1
+401,pace,pace,1,0,1
+402,slow,slow,1,0,5
+403,pace,pace,0,0,5
+404,slow,slow,1,0,1
+405,pace,not found,0,,0
+406,slow,open,1,0,1
+407,pace,pace,1,0,9
+409,pace,pace,1,0,1
+410,slow,open,0,0,0
+411,pace,pace,1,0,0
+413,pace,pace,1,0,1
+414,slow,not found,0,,6
+415,pace,pace,1,0,2
+416,slow,slow,1,0,1
+417,pace,pace,0,0,7
+418,slow,slow,1,0,1
+419,pace,pace,1,0,1
+420,slow,slow,0,0,0
+421,pace,pace,1,2,2
+422,slow,not found,0,,0
+423,pace,too short,0,,0
+424,slow,slow,1,0,1
+425,pace,pace,1,0,3
+426,slow,slow,1,0,1
+427,pace,pace,1,0,1
+428,slow,slow,1,0,1
+429,pace,pace,1,0,5
+430,slow,slow,1,0,3
+431,pace,pace,1,0,2
+432,slow,slow,1,0,0
+433,pace,too short,0,,9
+434,slow,open,1,0,1
+435,pace,too short,0,,2
+436,slow,slow,1,0,5
+437,pace,pace,1,0,2
+438,slow,slow,1,0,0
+439,pace,pace,1,0,4
+440,slow,slow,1,0,1
+441,pace,pace,1,0,1
+443,pace,pace,1,0,3
+444,slow,slow,1,0,0
+445,pace,pace,1,2,1
+446,slow,slow,1,0,1
+447,pace,pace,1,0,0
+448,slow,open,1,0,1
+449,pace,not found,0,,0
+450,slow,too short,0,,3
+451,pace,pace,1,0,3
+452,slow,between,1,1,1
+454,slow,slow,1,0,1
+455,pace,slow,0,0,1
+456,slow,went_on,1,0,0
+457,pace,pace,1,0,2
+458,slow,slow,1,0,2
+459,pace,pace,1,0,0
+460,slow,not found,0,,3
+461,pace,pace,1,0,2
+462,slow,not found,0,,0
+463,pace,pace,1,0,7
+464,slow,open,1,0,1
+465,pace,too short,0,,0
+466,slow,slow,1,0,1
+467,pace,pace,1,0,1
+468,slow,slow,1,0,2
+469,pace,too short,0,,1
+470,slow,open,0,0,1
+471,pace,pace,1,0,0
+472,slow,slow,0,0,3
+473,pace,pace,1,0,1
+474,slow,slow,1,0,0
+475,pace,pace,1,0,1
+476,slow,slow,1,0,1
+477,pace,pace,1,0,2
+478,slow,slow,1,0,1
+479,pace,pace,1,0,1
+480,slow,slow,1,0,1
+481,pace,pace,1,0,1
+482,slow,slow,1,0,1
+483,pace,not found,0,,4
+484,slow,slow,1,0,1
+485,pace,pace,1,0,2
+486,slow,slow,1,0,0
+487,pace,pace,1,0,1
+488,slow,slow,1,0,1
+489,pace,pace,1,0,1
+490,slow,slow,1,0,1
+491,pace,pace,1,0,3
+492,slow,slow,1,0,0
+493,pace,pace,1,0,1
+494,slow,slow,1,0,1
+495,pace,not found,0,,0
+496,slow,slow,1,0,1
+497,pace,pace,1,0,1
+498,slow,slow,1,0,0
+499,pace,pace,1,0,1
+500,slow,not found,0,,0
+501,pace,pace,1,0,0
+502,slow,slow,1,0,3
+503,pace,not found,0,,0
+504,slow,slow,1,0,2
+505,pace,pace,1,0,1
+506,slow,slow,1,0,2
+508,slow,not found,0,,0
+509,pace,pace,1,0,3
+510,slow,not found,0,,4
+511,pace,between,1,0,1
+512,slow,slow,1,0,3
+513,pace,pace,1,0,0
+514,slow,slow,0,0,7
+515,pace,pace,1,1,1
+516,slow,too short,0,,5
+518,slow,slow,1,0,1
+519,pace,pace,1,0,0
+520,slow,slow,0,0,3
+521,pace,pace,1,0,1
+522,slow,slow,1,0,0
+523,pace,pace,1,0,1
+524,slow,slow,1,0,3
+525,pace,pace,1,0,0
+526,slow,slow,1,0,1
+527,pace,pace,0,0,0
+528,slow,too short,0,,0
+529,pace,pace,1,0,1
+530,slow,slow,1,0,3
+531,pace,pace,1,0,0
+532,slow,slow,1,0,3
+533,pace,pace,1,0,1
+534,slow,slow,0,0,3
+535,pace,pace,1,0,1
+536,slow,slow,1,0,3
+537,pace,too short,0,,0
+538,slow,slow,1,0,4
+539,pace,pace,0,0,2
+540,slow,slow,1,0,0
+541,pace,pace,1,0,1
+542,slow,slow,1,0,1
+543,pace,pace,1,1,0
+544,slow,slow,1,0,1
+545,pace,slow,1,0,1
+546,slow,slow,1,1,1
+547,pace,pace,1,0,1
+548,slow,slow,1,0,1
+549,pace,pace,1,0,1
+550,slow,slow,1,0,2
+551,pace,pace,1,0,3
+553,pace,pace,1,0,2
+554,slow,too short,0,,7
+555,pace,pace,1,0,0
+556,slow,open,1,0,1
+557,pace,pace,0,0,5
+558,slow,not found,0,,0
+559,pace,not found,0,,1
+560,slow,too short,0,,2
+561,pace,slow,1,0,0
+562,slow,too short,0,,4
+563,pace,slow,1,0,1
+564,slow,slow,0,1,4
+565,pace,pace,1,0,1
+566,slow,slow,1,0,0
+567,pace,pace,1,0,0
+568,slow,slow,1,0,3
+570,slow,slow,1,0,0
+571,pace,slow,0,0,1
+572,slow,slow,1,0,7
+573,pace,pace,1,0,0
+574,slow,slow,1,0,6
+575,pace,not found,0,,8
+576,slow,slow,1,0,2
+577,pace,pace,1,0,3
+578,slow,slow,1,0,1
+579,pace,pace,1,0,0
+580,slow,slow,1,0,1
+581,pace,pace,1,0,4
+582,slow,between,1,1,0
+583,pace,pace,1,0,5
+584,slow,slow,1,0,1
+585,pace,went_on,0,0,1
+586,slow,slow,1,0,1
+587,pace,pace,1,0,1
+588,slow,slow,0,0,1
+589,pace,not found,0,,0
+590,slow,open,1,1,3
+591,pace,too short,0,,3
+592,slow,slow,1,0,1
+593,pace,pace,1,0,2
+594,slow,slow,1,0,0
+595,pace,pace,1,0,1
+596,slow,slow,1,0,4
+597,pace,pace,1,0,0
+598,slow,slow,1,0,1
+599,pace,pace,1,0,8
+600,slow,slow,1,0,0
+601,pace,not found,0,,1
+602,slow,slow,1,0,1
+603,pace,pace,1,0,0
+604,slow,slow,1,0,0
+605,pace,pace,1,0,1
+606,slow,not found,0,,1
+607,pace,pace,1,0,1
+608,slow,slow,1,0,2
+609,pace,open,1,0,0
+610,slow,slow,1,0,1
+611,pace,pace,1,0,2
+612,slow,slow,1,0,0
+613,pace,pace,1,0,1
+614,slow,between,1,1,1
+615,pace,pace,1,0,3
+616,slow,slow,1,0,6
+617,pace,between,1,0,1
+618,slow,slow,1,0,0
+619,pace,too short,0,,2
+620,slow,slow,1,0,1
+621,pace,not found,0,,4
+622,slow,not found,0,,2
+623,pace,pace,1,0,4
+624,slow,not found,0,,18
+625,pace,pace,1,0,1
+626,slow,slow,1,0,1
+627,pace,pace,1,0,0
+628,slow,slow,1,0,4
+629,pace,pace,1,0,2
+630,slow,slow,1,0,2
+631,pace,pace,1,0,8
+632,slow,pace,1,13,1
+633,pace,pace,1,0,0
+634,slow,slow,1,0,1
+635,pace,pace,1,0,1
+636,slow,slow,1,0,1
+637,pace,pace,1,0,3
+638,slow,slow,1,0,1
+639,pace,open,1,0,1
+640,slow,slow,1,0,1
+641,pace,pace,0,0,6
+642,slow,slow,0,0,3
+643,pace,pace,0,0,13
+644,slow,slow,1,0,1
+645,pace,not found,0,,0
+646,slow,slow,1,0,1
+647,pace,pace,1,0,1
+648,slow,open,1,0,1
+649,pace,pace,1,0,1
+650,slow,open,1,0,1
+651,pace,pace,1,0,0
+652,slow,slow,1,0,1
+653,pace,pace,1,0,3
+654,slow,slow,1,0,3
+655,pace,pace,1,0,1
+657,pace,pace,1,0,0
+658,slow,not found,0,,4
+659,pace,not found,0,,0
+660,slow,pace,1,1,1
+661,pace,not found,0,,0
+662,slow,slow,1,0,3
+663,pace,pace,0,0,4
+664,slow,slow,1,0,1
+665,pace,pace,1,0,4
+667,pace,pace,0,0,3
+668,slow,slow,1,0,1
+669,pace,pace,1,0,2
+670,slow,slow,0,0,1
+671,pace,pace,1,0,6
+672,slow,too short,0,,3
+673,pace,too short,0,,2
+674,slow,open,1,0,1
+675,pace,not found,0,,0
+676,slow,slow,1,0,1
+677,pace,between,1,0,1
+678,slow,pace,1,1,0
+679,pace,pace,1,0,1
+680,slow,slow,1,0,0
+681,pace,pace,1,0,0
+682,slow,slow,1,0,3
+683,pace,pace,1,0,2
+684,slow,slow,1,0,1
+685,pace,pace,0,0,7
+686,slow,slow,1,0,2
+687,pace,pace,1,0,0
+688,slow,slow,1,0,1
+689,pace,pace,1,0,0
+690,slow,slow,1,0,3
+691,pace,pace,1,0,14
+692,slow,slow,1,0,1
+693,pace,pace,1,0,0
+694,slow,open,1,0,1
+695,pace,open,1,0,1
+696,slow,slow,1,0,0
+697,pace,pace,1,0,1
+698,slow,slow,1,0,1
+699,pace,pace,1,0,0
+700,slow,slow,1,0,1
+701,pace,not found,0,,3
+702,slow,slow,1,0,0
+703,pace,pace,1,0,4
+704,slow,slow,1,0,2
+705,pace,pace,1,0,4
+706,slow,slow,1,0,2
+707,pace,pace,1,0,1
+708,slow,slow,1,0,1
+709,pace,pace,1,0,5
+710,slow,pace,0,7,3
+711,pace,pace,1,0,0
+712,slow,not found,0,,0
+713,pace,pace,1,0,1
+714,slow,too short,0,,0
+715,pace,not found,0,,0
+716,slow,slow,1,0,1
+717,pace,pace,1,0,0
+718,slow,not found,0,,0
+719,pace,pace,1,0,1
+720,slow,slow,1,0,2
+721,pace,pace,1,0,6
+722,slow,too short,0,,2
+723,pace,pace,1,0,0
+724,slow,too short,0,,3
+725,pace,pace,1,0,1
+726,slow,slow,1,0,3
+727,pace,too short,0,,1
+728,slow,too short,0,,2
+729,pace,pace,1,0,0
+730,slow,slow,1,0,1
+731,pace,pace,1,0,1
+732,slow,slow,0,0,0
+733,pace,pace,1,0,2
+734,slow,slow,1,0,1
+735,pace,too short,0,,1
+736,slow,slow,1,0,1
+737,pace,pace,1,0,2
+738,slow,not found,0,,0
+739,pace,pace,1,0,1
+740,slow,slow,1,0,2
+741,pace,pace,1,0,0
+742,slow,slow,1,0,1
+743,pace,pace,1,0,1
+744,slow,slow,1,0,0
+745,pace,pace,1,0,2
+746,slow,too short,0,,1
+747,pace,pace,1,0,0
+748,slow,slow,1,0,1
+749,pace,pace,1,0,1
+750,slow,not found,0,,6
+751,pace,pace,1,0,1
+752,slow,slow,1,0,4
+753,pace,pace,1,0,0
+754,slow,too short,0,,4
+755,pace,pace,1,4,1
+756,slow,slow,1,0,0
+757,pace,pace,1,0,1
+758,slow,pace,1,3,1
+759,pace,pace,0,0,4
+760,slow,between,0,1,3
+761,pace,not found,0,,0
+762,slow,slow,1,0,0
+763,pace,not found,0,,0
+764,slow,slow,1,0,11
+765,pace,pace,1,0,0
+766,slow,slow,1,0,1
+767,pace,pace,1,0,4
+768,slow,slow,1,0,0
+769,pace,pace,1,0,2
+770,slow,slow,1,0,1
+771,pace,too short,0,,0
+772,slow,not found,0,,2
+773,pace,pace,1,0,1
+774,slow,slow,1,0,4
+775,pace,pace,1,2,1
+776,slow,slow,1,0,1
+777,pace,pace,1,0,1
+778,slow,slow,1,0,1
+779,pace,pace,1,0,4
+780,slow,pace,0,1,0
+781,pace,open,1,0,1
+782,slow,slow,1,0,1
+783,pace,pace,1,0,0
+784,slow,slow,1,0,1
+785,pace,pace,1,0,1
+786,slow,not found,0,,3
+787,pace,pace,1,0,1
+788,slow,slow,1,0,1
+789,pace,pace,1,0,0
+790,slow,slow,1,0,1
+791,pace,pace,1,0,1
+792,slow,slow,1,0,1
+793,pace,pace,1,1,2
+794,slow,slow,1,0,1
+795,pace,pace,1,0,0
+796,slow,slow,1,0,1
+797,pace,too short,0,,3
+798,slow,slow,1,0,0
+799,pace,pace,1,0,3
+800,slow,slow,1,0,1
+801,pace,pace,1,0,1
+802,slow,slow,1,0,1
+803,pace,pace,1,0,1
+804,slow,slow,0,0,2
+805,pace,pace,1,0,2
+806,slow,slow,1,0,3
+807,pace,pace,1,0,0
+808,slow,slow,1,0,1
+809,pace,pace,1,0,2
+810,slow,slow,1,0,0
+811,pace,pace,0,2,1
+812,slow,slow,1,0,1
+813,pace,pace,1,0,0
+814,slow,slow,0,0,7
+815,pace,pace,1,0,4
+816,slow,slow,1,0,0
+817,pace,too short,0,,3
+818,slow,pace,1,6,4
+819,pace,pace,1,0,3
+820,slow,not found,0,,1
+821,pace,pace,1,0,1
+822,slow,slow,1,0,0
+823,pace,pace,1,0,1
+824,slow,slow,1,0,1
+825,pace,pace,1,2,2
+827,pace,pace,1,0,1
+828,slow,slow,0,0,11
+829,pace,pace,1,0,2
+830,slow,slow,1,0,3
+831,pace,not found,0,,0
+832,slow,slow,0,0,2
+833,pace,pace,1,0,1
+834,slow,slow,1,0,0
+835,pace,pace,1,0,1
+836,slow,slow,1,0,0
+837,pace,too short,0,,1
+838,slow,slow,0,0,7
+839,pace,pace,1,0,1
+840,slow,slow,1,0,0
+841,pace,pace,1,0,1
+842,slow,slow,1,0,5
+843,pace,pace,1,0,0
+844,slow,slow,1,0,1
+845,pace,pace,1,0,5
+846,slow,slow,1,0,0
+847,pace,pace,1,0,1
+848,slow,slow,1,0,1
+849,pace,pace,1,0,1
+850,slow,slow,1,0,1
+851,pace,pace,1,1,1
+852,slow,open,0,0,5
+853,pace,pace,1,0,4
+854,slow,slow,1,0,1
+855,pace,pace,1,0,1
+856,slow,not found,0,,2
+857,pace,pace,0,0,1
+858,slow,slow,0,0,9
+859,pace,pace,0,0,3
+860,slow,slow,1,0,1
+861,pace,pace,1,0,0
+862,slow,slow,1,0,1
+863,pace,pace,1,0,1
+864,slow,slow,1,0,0
+865,pace,pace,1,0,1
+866,slow,slow,1,0,5
+867,pace,pace,1,0,0
+868,slow,slow,1,0,2
+869,pace,pace,1,0,1
+870,slow,slow,1,0,0
+871,pace,pace,1,0,0
+872,slow,too short,0,,1
+873,pace,pace,1,0,0
+874,slow,slow,1,0,1
+875,pace,pace,1,0,2
+876,slow,slow,1,0,0
+877,pace,pace,1,0,2
+878,slow,between,1,1,2
+879,pace,pace,1,0,0
+880,slow,slow,1,0,1
+882,slow,open,1,0,0
+883,pace,pace,1,0,1
+884,slow,slow,1,0,2
+885,pace,pace,0,0,0
+886,slow,too short,0,,1
+887,pace,too short,0,,1
+888,slow,slow,1,0,1
+889,pace,pace,1,0,1
+890,slow,slow,1,0,2
+891,pace,pace,1,0,0
+892,slow,slow,1,0,1
+893,pace,pace,1,0,1
+894,slow,open,1,0,1
+895,pace,pace,0,0,1
+896,slow,slow,1,0,1
+897,pace,too short,0,,0
+898,slow,slow,0,0,5
+899,pace,not found,0,,1
+900,slow,too short,0,,2
+901,pace,pace,1,0,1
+902,slow,slow,1,0,4
+903,pace,between,1,0,0
+904,slow,slow,0,0,2
+905,pace,pace,1,0,6
+906,slow,slow,1,0,2
+907,pace,too short,0,,1
+908,slow,slow,1,0,1
+909,pace,pace,1,0,0
+910,slow,open,1,0,2
+911,pace,pace,1,0,1
+912,slow,slow,1,0,0
+913,pace,pace,1,0,2
+914,slow,slow,1,0,2
+915,pace,pace,1,0,2
+916,slow,slow,1,0,3
+917,pace,pace,1,0,1
+918,slow,slow,1,0,5
+919,pace,pace,1,0,2
+920,slow,slow,0,0,3
+921,pace,pace,1,0,0
+922,slow,slow,0,0,6
+923,pace,pace,1,0,1
+924,slow,slow,1,0,3
+925,pace,pace,0,0,8
+926,slow,slow,1,0,1
+927,pace,pace,1,0,0
+928,slow,slow,1,0,1
+929,pace,pace,1,0,3
+930,slow,too short,0,,0
+931,pace,pace,1,0,1
+932,slow,slow,1,0,2
+933,pace,between,1,0,14
+934,slow,slow,1,0,2
+935,pace,pace,1,0,1
+936,slow,pace,1,4,0
+937,pace,pace,1,0,0
+938,slow,slow,1,0,6
+939,pace,pace,1,0,0
+940,slow,slow,1,0,1
+941,pace,pace,1,0,2
+942,slow,too short,0,,1
+943,pace,pace,1,0,2
+944,slow,slow,1,0,1
+945,pace,pace,1,0,2
+946,slow,slow,1,0,1
+947,pace,too short,0,,4
+948,slow,slow,0,0,0
+949,pace,pace,1,0,1
+950,slow,too short,0,,1
+951,pace,not found,0,,0
+952,slow,slow,1,0,1
+953,pace,pace,1,0,1
+954,slow,slow,1,0,0
+955,pace,pace,1,0,1
+956,slow,slow,1,0,5
+957,pace,slow,1,0,0
+958,slow,slow,1,0,2
+959,pace,pace,1,0,1
+960,slow,slow,1,0,0
+961,pace,not found,0,,0
+962,slow,slow,1,0,3
+963,pace,pace,1,0,1
+964,slow,slow,1,0,6
+965,pace,pace,1,0,1
+966,slow,open,1,1,0
+967,pace,pace,1,0,2
+968,slow,too short,0,,1
+969,pace,pace,1,0,0
+970,slow,slow,0,0,2
+972,slow,slow,1,0,0
+973,pace,pace,1,1,1
+974,slow,not found,0,,1
+975,pace,pace,1,0,0
+976,slow,slow,1,0,1
+977,pace,not found,0,,1
+978,slow,slow,1,0,0
+979,pace,too short,0,,14
+980,slow,slow,1,0,6
+981,pace,pace,1,0,0
+982,slow,slow,1,0,1
+983,pace,pace,1,0,1
+984,slow,too short,0,,4
+985,pace,not found,0,,0
+986,slow,slow,1,0,1
+987,pace,pace,1,0,0
+988,slow,slow,1,0,1
+989,pace,pace,1,0,1
+990,slow,slow,1,0,3
+991,pace,pace,1,0,1
+992,slow,slow,1,0,1
+993,pace,pace,1,0,0
+994,slow,slow,1,0,3
+995,pace,pace,1,0,0
+996,slow,slow,1,0,2
+997,pace,too short,0,,2
+998,slow,slow,1,0,1
+999,pace,pace,0,0,0
+1000,slow,slow,1,0,1
+1001,pace,too short,0,,2
+1002,slow,slow,1,0,0
+1003,pace,pace,1,0,1
+1004,slow,slow,1,0,2
+1005,pace,pace,1,1,3
+1006,slow,between,1,1,0
+1007,pace,pace,1,0,1
+1008,slow,slow,1,0,2
+1009,pace,too short,0,,1
+1010,slow,slow,1,0,1
+1011,pace,pace,1,0,0
+1012,slow,open,1,0,1
+1013,pace,pace,1,0,1
+1014,slow,too short,0,,0
+1015,pace,pace,1,0,1
+1016,slow,slow,1,0,1
+1018,slow,slow,1,0,4
+1019,pace,went_on,1,0,1
+1020,slow,slow,1,0,0
+1021,pace,not found,0,,0
+1022,slow,slow,1,0,5
+1023,pace,pace,1,0,1
+1024,slow,open,0,0,1
+1025,pace,pace,1,0,1
+1026,slow,slow,1,0,1
+1027,pace,pace,1,0,1
+1028,slow,open,0,0,1
+1029,pace,pace,1,0,0
+1030,slow,slow,1,0,1
+1031,pace,pace,1,0,1
+1032,slow,slow,1,0,0
+1033,pace,pace,1,3,1
+1034,slow,not found,0,,0
+1035,pace,pace,1,0,1
+1036,slow,slow,1,0,1
+1037,pace,pace,1,0,2
+1038,slow,slow,1,0,3
+1040,slow,slow,1,0,1
+1041,pace,pace,1,0,1
+1042,slow,slow,1,0,1
+1043,pace,pace,0,0,2
+1044,slow,slow,1,0,5
+1045,pace,too short,0,,1
+1046,slow,slow,1,0,3
+1047,pace,pace,1,0,1
+1048,slow,between,0,1,9
+1049,pace,too short,0,,1
+1050,slow,slow,1,0,0
+1051,pace,pace,1,0,2
+1052,slow,open,1,0,1
+1053,pace,not found,0,,0
+1054,slow,slow,1,0,1
+1055,pace,pace,1,0,1
+1056,slow,open,1,0,0
+1057,pace,pace,0,0,3
+1058,slow,slow,1,0,1
+1059,pace,pace,1,0,2
+1060,slow,slow,1,0,1
+1061,pace,pace,1,0,1
+1062,slow,open,1,2,0
+1063,pace,pace,1,0,2
+1064,slow,slow,1,0,2
+1065,pace,open,0,0,18
+1066,slow,slow,1,0,1
+1067,pace,pace,0,0,4
+1068,slow,slow,1,0,0
+1069,pace,too short,0,,1
+1070,slow,slow,1,0,1
+1071,pace,pace,1,0,0
+1072,slow,slow,1,0,4
+1073,pace,open,1,0,4
+1074,slow,too short,0,,0
+1075,pace,pace,1,0,3
+1076,slow,slow,1,0,4
+1077,pace,pace,1,0,0
+1078,slow,slow,1,0,3
+1080,slow,pace,1,2,0
+1081,pace,pace,1,0,4
+1082,slow,pace,1,3,1
+1083,pace,pace,1,0,7
+1084,slow,slow,0,0,2
+1085,pace,pace,1,0,2
+1086,slow,slow,1,0,1
+1087,pace,not found,0,,0
+1088,slow,not found,0,,0
+1089,pace,pace,1,0,1
+1090,slow,slow,1,0,1
+1091,pace,pace,1,0,5
+1092,slow,slow,1,0,6
+1093,pace,pace,1,0,1
+1094,slow,slow,1,0,1
+1095,pace,pace,0,0,0
+1096,slow,slow,0,0,5
+1097,pace,pace,0,0,8
+1098,slow,between,1,3,1
+1100,slow,not found,0,,1
+1101,pace,pace,1,0,0
+1102,slow,slow,1,0,1
+1103,pace,not found,0,,1
+1104,slow,slow,1,0,7
+1105,pace,pace,1,0,2
+1106,slow,too short,0,,3
+1107,pace,open,1,0,0
+1108,slow,slow,1,0,1
+1109,pace,pace,1,0,1
+1110,slow,slow,0,0,5
+1111,pace,between,1,0,1
+1112,slow,slow,1,0,1
+1114,slow,not found,0,,0
+1115,pace,went_on,1,0,1
+1116,slow,pace,1,0,0
+1117,pace,pace,1,0,1
+1118,slow,slow,1,0,1
+1119,pace,open,0,0,4
+1120,slow,open,1,0,1
+1121,pace,too short,0,,1
+1122,slow,between,1,1,4
+1123,pace,pace,1,0,1
+1124,slow,slow,1,0,4
+1125,pace,pace,1,0,2
+1126,slow,too short,0,,2
+1128,slow,open,0,1,0
+1129,pace,pace,1,0,1
+1130,slow,slow,1,0,1
+1131,pace,pace,1,0,0
+1132,slow,open,1,1,2
+1133,pace,pace,0,0,4
+1134,slow,slow,1,0,0
+1135,pace,pace,0,0,6
+1136,slow,slow,1,0,1
+1137,pace,pace,1,2,0
+1138,slow,slow,0,0,3
+1139,pace,pace,1,0,1
+1140,slow,slow,1,0,0
+1141,pace,pace,0,0,7
+1142,slow,slow,1,0,1
+1143,pace,slow,1,0,2
+1144,slow,slow,1,0,1
+1145,pace,not found,0,,3
+1146,slow,slow,1,0,0
+1147,pace,open,1,0,1
+1148,slow,slow,1,0,1
+1149,pace,pace,1,0,0
+1150,slow,slow,1,0,1
+1151,pace,pace,1,0,1
+1152,slow,slow,1,0,0
+1153,pace,pace,0,0,1
+1154,slow,slow,1,0,2
+1155,pace,pace,1,0,0
+1156,slow,open,1,0,1
+1157,pace,pace,1,0,1
+1158,slow,not found,0,,2
+1159,pace,pace,0,0,8
+1160,slow,slow,1,0,1
+1161,pace,not found,0,,0
+1162,slow,slow,1,0,8
+1163,pace,pace,1,0,1
+1164,slow,too short,0,,0
+1165,pace,pace,1,0,1
+1166,slow,slow,1,0,1
+1167,pace,too short,0,,4
+1168,slow,slow,1,0,1
+1169,pace,pace,1,0,1
+1170,slow,slow,1,0,0
+1171,pace,not found,0,,0
+1172,slow,slow,1,0,4
+1173,pace,too short,0,,0
+1174,slow,not found,0,,4
+1175,pace,pace,1,0,13
+1176,slow,slow,0,0,6
+1177,pace,pace,1,0,2
+1178,slow,slow,1,0,1
+1179,pace,pace,1,0,3
+1180,slow,slow,1,0,1
+1181,pace,pace,1,0,1
+1182,slow,slow,1,0,0
+1183,pace,pace,1,0,2
+1184,slow,slow,0,0,6
+1185,pace,pace,1,0,0
+1186,slow,slow,1,0,1
+1187,pace,too short,0,,1
+1188,slow,not found,0,,0
+1189,pace,too short,0,,1
+1190,slow,slow,1,0,2
+1191,pace,pace,1,0,0
+1192,slow,not found,0,,0
+1193,pace,pace,1,0,1
+1194,slow,slow,1,0,2
+1195,pace,pace,1,0,2
+1196,slow,slow,1,0,1
+1197,pace,pace,0,0,2
+1198,slow,slow,1,0,1
+1199,pace,too short,0,,1
+1200,slow,too short,0,,2
+1201,pace,not found,0,,4
+1202,slow,slow,1,0,4
+1203,pace,not found,0,,0
+1204,slow,slow,1,0,1
+1205,pace,pace,1,0,2
+1206,slow,slow,1,0,0
+1207,pace,pace,0,0,4
+1208,slow,slow,1,0,1
+1209,pace,pace,1,0,0
+1210,slow,slow,1,0,1
+1211,pace,pace,0,0,3
+1212,slow,slow,1,0,0
+1213,pace,pace,0,0,4
+1214,slow,not found,0,,0
+1215,pace,pace,1,0,0
+1217,pace,pace,1,0,1
+1218,slow,slow,0,1,7
+1219,pace,pace,1,0,5
+1220,slow,slow,1,0,1
+1221,pace,pace,0,0,5
+1222,slow,slow,1,0,1
+1223,pace,pace,1,0,1
+1224,slow,slow,1,0,0
+1225,pace,pace,1,0,0
+1226,slow,slow,1,0,1
+1227,pace,pace,1,0,0
+1228,slow,open,1,0,1
+1229,pace,pace,1,0,2
+1230,slow,slow,1,0,0
+1231,pace,pace,1,0,2
+1232,slow,too short,0,,4
+1233,pace,pace,1,0,0
+1234,slow,too short,0,,1
+1235,pace,not found,0,,0
+1236,slow,slow,1,0,0
+1237,pace,pace,1,0,5
+1238,slow,slow,1,0,1
+1239,pace,pace,1,3,1
+1240,slow,slow,1,0,1
+1241,pace,pace,1,0,1
+1242,slow,pace,0,1,2
+1243,pace,pace,1,2,1
+1244,slow,slow,1,0,1
+1245,pace,open,0,0,18
+1246,slow,not found,0,,0
+1247,pace,pace,1,0,1
+1248,slow,between,0,6,0
+1249,pace,pace,1,0,3
+1250,slow,slow,1,0,4
+1251,pace,pace,1,0,0
+1252,slow,slow,1,0,1
+1253,pace,not found,0,,1
+1254,slow,slow,1,0,0
+1255,pace,pace,1,0,2
+1256,slow,slow,1,0,3
+1257,pace,too short,0,,0
+1258,slow,slow,1,0,4
+1259,pace,pace,1,0,1
+1260,slow,slow,1,0,1
+1261,pace,between,0,0,4
+1262,slow,slow,1,0,1
+1263,pace,pace,1,0,0
+1264,slow,slow,1,0,1
+1265,pace,pace,1,0,1
+1266,slow,slow,1,0,0
+1267,pace,pace,1,0,1
+1268,slow,slow,1,0,3
+1269,pace,between,1,0,0
+1270,slow,slow,1,0,1
+1271,pace,open,1,0,2
+1272,slow,slow,1,0,1
+1273,pace,pace,1,1,2
+1274,slow,not found,0,,0
+1275,pace,pace,0,0,6
+1276,slow,slow,1,0,1
+1277,pace,pace,1,0,4
+1278,slow,slow,1,0,2
+1279,pace,slow,1,1,5
+1280,slow,open,1,1,2
+1281,pace,pace,1,0,0
+1282,slow,slow,1,0,1
+1283,pace,pace,1,0,1
+1284,slow,slow,1,0,0
+1285,pace,not found,0,,0
+1286,slow,slow,1,0,0
+1287,pace,pace,1,0,0
+1288,slow,slow,1,0,2
+1289,pace,too short,0,,2
+1290,slow,slow,1,0,0
+1291,pace,pace,1,0,2
+1292,slow,slow,1,0,1
+1293,pace,pace,1,0,0
+1294,slow,slow,1,0,1
+1295,pace,pace,1,0,1
+1296,slow,slow,1,0,1
+1297,pace,pace,1,1,4
+1298,slow,slow,0,0,6
+1299,pace,pace,1,0,0
+1300,slow,slow,0,0,2
+1301,pace,pace,1,2,5
+1302,slow,slow,1,0,0
+1303,pace,too short,0,,4
+1304,slow,slow,1,0,1
+1305,pace,slow,1,0,3
+1306,slow,slow,1,0,1
+1307,pace,pace,1,0,9
+1308,slow,slow,1,0,0
+1309,pace,pace,0,0,14
+1310,slow,slow,1,0,1
+1311,pace,not found,0,,3
+1312,slow,slow,1,0,1
+1313,pace,pace,1,0,1
+1314,slow,slow,1,0,2
+1315,pace,too short,0,,1
+1316,slow,slow,1,0,3
+1317,pace,pace,1,0,1
+1318,slow,not found,0,,0
+1319,pace,pace,1,0,1
+1320,slow,slow,1,0,2
+1321,pace,pace,1,0,1
+1323,pace,pace,0,26,2
+1324,slow,slow,1,0,1
+1325,pace,pace,1,0,1
+1326,slow,slow,1,0,0
+1327,pace,pace,0,0,2
+1328,slow,slow,1,0,1
+1329,pace,between,1,0,0
+1330,slow,slow,1,0,1
+1331,pace,not found,0,,2
+1332,slow,too short,0,,0
+1333,pace,pace,1,0,1
+1334,slow,not found,0,,5
+1335,pace,pace,1,0,0
+1336,slow,slow,1,0,1
+1337,pace,pace,1,0,1
+1338,slow,too short,0,,4
+1339,pace,pace,1,0,1
+1340,slow,slow,1,0,1
+1342,slow,slow,1,0,3
+1343,pace,pace,1,0,5
+1344,slow,slow,1,0,0
+1345,pace,not found,0,,5
+1346,slow,slow,1,0,1
+1347,pace,pace,1,0,0
+1348,slow,slow,1,0,1
+1349,pace,pace,1,0,1
+1350,slow,slow,1,0,0
+1351,pace,pace,0,0,2
+1352,slow,slow,1,0,4
+1353,pace,pace,0,0,3
+1354,slow,slow,1,0,1
+1355,pace,pace,1,0,1
+1356,slow,slow,1,0,0
+1357,pace,pace,1,0,1
+1358,slow,slow,1,0,1
+1359,pace,pace,1,0,0
+1360,slow,open,1,0,1
+1361,pace,pace,1,0,1
+1362,slow,slow,1,0,0
+1363,pace,pace,1,0,1
+1364,slow,slow,1,0,1
+1365,pace,between,1,0,0
+1366,slow,slow,1,0,1
+1367,pace,between,1,0,8
+1368,slow,pace,1,13,0
+1369,pace,pace,1,0,1
+1370,slow,slow,1,0,4
+1372,slow,slow,1,0,1
+1373,pace,too short,0,,1
+1374,slow,slow,1,0,0
+1375,pace,not found,0,,0
+1376,slow,slow,1,0,1
+1377,pace,pace,0,0,0
+1378,slow,slow,1,1,1
+1379,pace,pace,1,0,1
+1380,slow,slow,1,0,0
+1381,pace,pace,1,0,1
+1382,slow,slow,0,0,1
+1383,pace,not found,0,,0
+1384,slow,slow,1,0,2
+1385,pace,pace,1,0,1
+1386,slow,slow,1,0,0
+1387,pace,pace,0,0,7
+1388,slow,too short,0,,1
+1389,pace,pace,1,0,1
+1390,slow,slow,1,0,1
+1391,pace,pace,0,0,2
+1392,slow,slow,1,0,0
+1393,pace,pace,1,0,1
+1394,slow,slow,1,0,1
+1395,pace,too short,0,,1
+1396,slow,slow,1,0,1
+1397,pace,pace,1,0,2
+1398,slow,slow,1,0,1
+1399,pace,slow,1,0,2
+1400,slow,slow,1,0,1
+1401,pace,pace,1,0,0
+1402,slow,slow,1,0,1
+1403,pace,not found,0,,8
+1405,pace,not found,0,,4
+1406,slow,open,1,0,1
+1407,pace,open,1,0,0
+1408,slow,open,0,4,4
+1409,pace,pace,1,0,1
+1410,slow,slow,1,0,2
+1411,pace,pace,1,0,3
+1412,slow,slow,1,0,1
+1413,pace,pace,1,0,0
+1414,slow,slow,1,0,1
+1415,pace,pace,0,0,4
+1416,slow,not found,0,,2
+1417,pace,pace,1,0,1
+1418,slow,slow,1,0,3
+1419,pace,pace,0,1,4
+1420,slow,slow,1,0,0
+1421,pace,open,1,1,1
+1422,slow,slow,1,0,0
+1423,pace,pace,1,0,1
+1424,slow,open,0,0,1
+1425,pace,pace,1,0,0
+1426,slow,slow,1,0,2
+1427,pace,pace,1,0,1
+1428,slow,open,1,0,2
+1429,pace,pace,0,0,1
+1430,slow,slow,1,0,1
+1431,pace,pace,1,0,0
+1432,slow,slow,1,0,1
+1433,pace,pace,0,0,1
+1434,slow,slow,1,0,2
+1435,pace,pace,1,0,2
+1436,slow,not found,0,,1
+1437,pace,pace,1,0,0
+1438,slow,too short,0,,1
+1439,pace,pace,1,0,1
+1440,slow,too short,0,,1
+1441,pace,pace,1,0,1
+1442,slow,slow,1,0,1
+1443,pace,pace,1,0,1
+1444,slow,slow,1,0,2
+1445,pace,pace,1,0,1
+1446,slow,slow,1,0,0
+1447,pace,pace,1,0,2
+1448,slow,slow,1,0,6
+1449,pace,pace,1,0,1
+1450,slow,slow,1,0,1
+1451,pace,pace,1,0,2
+1452,slow,slow,1,0,0
+1453,pace,pace,1,0,1
+1454,slow,slow,1,0,1
+1455,pace,pace,1,1,0
+1456,slow,slow,1,0,1
+1457,pace,pace,1,0,1
+1458,slow,slow,1,0,0
+1459,pace,pace,1,0,4
+1460,slow,slow,1,0,2
+1461,pace,pace,0,0,3
+1462,slow,too short,0,,1
+1463,pace,too short,0,,2
+1464,slow,slow,1,0,2
+1465,pace,pace,1,0,1
+1466,slow,slow,1,0,1
+1467,pace,too short,0,,4
+1468,slow,slow,1,0,1
+1469,pace,pace,1,0,1
+1470,slow,slow,1,0,0
+1471,pace,pace,1,0,1
+1472,slow,slow,1,0,2
+1473,pace,pace,1,0,0
+1474,slow,went_on,1,0,1
+1475,pace,pace,1,0,1
+1476,slow,slow,1,0,0
+1477,pace,pace,1,0,4
+1479,pace,not found,0,,2
+1480,slow,slow,1,0,1
+1481,pace,pace,1,0,2
+1482,slow,slow,1,0,0
+1483,pace,pace,1,0,1
+1484,slow,too short,0,,4
+1485,pace,pace,1,0,2
+1486,slow,not found,0,,0
+1487,pace,pace,1,0,2
+1488,slow,too short,0,,0
+1489,pace,pace,1,0,1
+1490,slow,slow,1,0,4
+1491,pace,pace,1,0,1
+1492,slow,not found,0,,2
+1493,pace,between,1,0,1
+1495,pace,pace,1,0,1
+1496,slow,slow,1,0,1
+1497,pace,too short,0,,0
+1498,slow,went_on,0,0,9
+1499,pace,pace,0,0,7
+1500,slow,slow,1,0,0
+1501,pace,pace,1,0,1
+1502,slow,slow,1,0,1
+1503,pace,not found,0,,0
+1504,slow,not found,0,,0
+1505,pace,open,1,0,3
+1506,slow,open,1,0,3
+1507,pace,between,1,0,1
+1508,slow,slow,0,0,3
+1509,pace,pace,1,0,0
+1510,slow,slow,1,0,3
+1511,pace,pace,1,0,4
+1512,slow,too short,0,,0
+1513,pace,between,1,0,1
+1514,slow,slow,1,0,1
+1515,pace,not found,0,,0
+1516,slow,slow,1,0,2
+1517,pace,too short,0,,12
+1518,slow,not found,0,,0
+1519,pace,pace,1,0,4
+1520,slow,slow,0,0,7
+1521,pace,not found,0,,2
+1522,slow,slow,1,0,1
+1523,pace,slow,1,0,1
+1524,slow,slow,1,0,0
+1525,pace,pace,1,0,1
+1526,slow,slow,1,0,2
+1527,pace,pace,1,0,1
+1528,slow,slow,1,0,1
+1529,pace,pace,1,0,1
+1530,slow,slow,1,0,0
+1531,pace,pace,1,0,1
+1532,slow,slow,1,0,1
+1533,pace,not found,0,,0
+1534,slow,slow,1,0,1
+1535,pace,pace,1,0,1
+1536,slow,slow,1,0,0
+1537,pace,pace,1,0,3
+1538,slow,slow,1,0,2
+1539,pace,open,1,0,0
+1540,slow,slow,1,0,7
+1541,pace,not found,0,,10
+1542,slow,slow,1,1,2
+1543,pace,pace,1,0,1
+1544,slow,too short,0,,2
+1545,pace,pace,1,0,0
+1546,slow,slow,1,0,2
+1547,pace,pace,1,0,1
+1548,slow,slow,1,0,0
+1549,pace,pace,1,0,2
+1550,slow,slow,1,0,1
+1551,pace,open,1,0,0
+1552,slow,too short,0,,1
+1553,pace,pace,1,0,5
+1554,slow,slow,1,0,0
+1555,pace,pace,1,0,4
+1556,slow,slow,1,0,1
+1557,pace,pace,1,0,0
+1558,slow,slow,1,0,1
+1559,pace,pace,1,0,1
+1560,slow,slow,1,0,0
+1561,pace,pace,1,0,1
+1562,slow,slow,1,1,1
+1563,pace,too short,0,,0
+1564,slow,slow,1,0,1
+1565,pace,pace,0,0,2
+1566,slow,slow,1,0,0
+1567,pace,too short,0,,7
+1568,slow,slow,1,0,5
+1569,pace,pace,1,0,0
+1570,slow,slow,1,0,1
+1571,pace,pace,1,0,1
+1572,slow,slow,0,0,0
+1573,pace,pace,1,0,1
+1574,slow,slow,1,0,2
+1575,pace,pace,1,0,1
+1576,slow,slow,1,0,1
+1577,pace,pace,1,0,2
+1578,slow,between,1,3,0
+1579,pace,between,1,0,1
+1580,slow,pace,1,1,1
+1581,pace,pace,1,0,1
+1582,slow,not found,0,,0
+1583,pace,not found,0,,1
+1584,slow,slow,1,0,2
+1585,pace,pace,0,0,2
+1586,slow,not found,0,,0
+1587,pace,pace,1,0,0
+1588,slow,slow,1,0,4
+1589,pace,not found,0,,9
+1590,slow,slow,1,0,0
+1591,pace,not found,0,,6
+1592,slow,slow,1,0,0
+1593,pace,pace,1,0,3
+1594,slow,slow,1,0,0
+1595,pace,pace,1,0,1
+1596,slow,slow,1,0,0
+1597,pace,pace,1,0,1
+1598,slow,slow,0,0,5
+1599,pace,pace,1,0,1
+1600,slow,slow,1,0,1
+1601,pace,not found,0,,0
+1602,slow,slow,1,0,1
+1603,pace,pace,1,12,1
+1604,slow,not found,0,,2
+1605,pace,pace,1,0,0
+1606,slow,too short,0,,1
+1607,pace,pace,1,0,1
+1608,slow,slow,1,0,0
+1609,pace,slow,1,0,1
+1610,slow,slow,0,0,5
+1611,pace,pace,1,0,1
+1612,slow,slow,1,0,1
+1613,pace,pace,1,0,2
+1614,slow,open,1,0,0
+1615,pace,too short,0,,1
+1616,slow,too short,0,,1
+1617,pace,pace,0,0,3
+1618,slow,pace,0,12,8
+1619,pace,pace,1,0,2
+1620,slow,not found,0,,0
+1621,pace,pace,1,0,1
+1622,slow,slow,0,0,1
+1623,pace,pace,1,0,0
+1624,slow,slow,1,0,2
+1625,pace,pace,1,0,2
+1627,pace,not found,0,,0
+1629,pace,pace,1,0,0
+1630,slow,slow,1,0,2
+1631,pace,pace,1,0,1
+1632,slow,not found,0,,0
+1633,pace,pace,1,0,2
+1634,slow,slow,1,0,1
+1635,pace,pace,1,0,0
+1636,slow,slow,1,0,1
+1637,pace,not found,0,,0
+1638,slow,open,1,0,0
+1639,pace,pace,1,0,8
+1640,slow,slow,1,0,1
+1641,pace,pace,1,1,1
+1642,slow,slow,1,0,1
+1643,pace,pace,1,0,4
+1644,slow,slow,1,0,0
+1645,pace,pace,1,0,11
+1646,slow,slow,1,0,3
+1647,pace,slow,1,0,0
+1648,slow,open,1,0,1
+1649,pace,pace,1,0,1
+1650,slow,slow,1,0,2
+1651,pace,pace,1,0,2
+1652,slow,between,1,1,0
+1653,pace,pace,1,0,0
+1654,slow,slow,1,0,4
+1655,pace,pace,1,0,2
+1656,slow,pace,1,1,1
+1657,pace,too short,0,,8
+1658,slow,slow,1,0,1
+1659,pace,pace,0,0,1
+1660,slow,open,1,0,3
+1661,pace,pace,1,0,1
+1662,slow,slow,1,0,0
+1663,pace,not found,0,,2
+1664,slow,slow,1,0,3
+1665,pace,not found,0,,0
+1666,slow,slow,1,0,1
+1667,pace,not found,0,,0
+1668,slow,slow,1,0,0
+1669,pace,pace,1,0,1
+1670,slow,not found,0,,1
+1671,pace,pace,1,0,0
+1672,slow,slow,1,0,1
+1673,pace,pace,1,0,1
+1674,slow,slow,1,0,1
+1675,pace,pace,1,0,1
+1676,slow,not found,0,,0
+1677,pace,pace,1,0,0
+1678,slow,slow,1,0,1
+1679,pace,pace,1,0,1
+1680,slow,slow,0,1,10
+1681,pace,pace,1,0,1
+1682,slow,open,1,0,4
+1683,pace,pace,1,0,0
+1684,slow,slow,1,0,1
+1685,pace,pace,1,0,1
+1686,slow,slow,1,0,0
+1687,pace,pace,1,0,12
+1688,slow,not found,0,,2
+1689,pace,pace,1,0,1
+1690,slow,slow,1,0,1
+1691,pace,pace,1,0,3
+1692,slow,slow,1,0,0
+1693,pace,open,1,0,0
+1694,slow,slow,1,0,1
+1696,slow,slow,1,0,1
+1697,pace,pace,1,0,4
+1698,slow,between,1,4,0
+1699,pace,not found,0,,1
+1700,slow,slow,1,0,1
+1701,pace,not found,0,,0
+1702,slow,slow,1,0,2
+1703,pace,pace,0,0,2
+1704,slow,not found,0,,0
+1705,pace,too short,0,,3
+1706,slow,slow,1,0,1
+1707,pace,pace,1,0,1
+1708,slow,slow,1,0,2
+1709,pace,pace,1,0,1
+1710,slow,slow,1,0,1
+1711,pace,pace,1,0,2
+1712,slow,slow,1,0,2
+1713,pace,pace,1,0,0
+1714,slow,slow,1,0,4
+1715,pace,pace,1,0,2
+1716,slow,slow,1,0,0
+1717,pace,not found,0,,2
+1718,slow,slow,1,0,1
+1719,pace,pace,0,0,0
+1720,slow,slow,1,0,1
+1721,pace,between,1,0,3
+1722,slow,slow,1,0,0
+1723,pace,too short,0,,1
+1724,slow,slow,1,0,1
+1725,pace,pace,1,0,0
+1727,pace,pace,1,0,1
+1728,slow,slow,1,0,0
+1729,pace,too short,0,,1
+1730,slow,open,1,0,1
+1731,pace,pace,1,0,0
+1732,slow,slow,1,0,1
+1733,pace,not found,0,,1
+1734,slow,slow,1,0,0
+1735,pace,pace,0,1,5
+1736,slow,too short,0,,3
+1737,pace,pace,1,0,1
+1738,slow,slow,1,0,1
+1739,pace,pace,1,0,2
+1740,slow,open,1,0,0
+1741,pace,pace,0,0,1
+1742,slow,pace,1,1,1
+1743,pace,pace,1,4,1
+1744,slow,not found,0,,0
+1745,pace,pace,1,0,1
+1746,slow,slow,1,0,0
+1747,pace,pace,1,0,1
+1748,slow,slow,1,0,9
+1749,pace,pace,1,0,0
+1750,slow,slow,0,0,8
+1751,pace,pace,1,0,2
+1752,slow,slow,1,0,2
+1754,slow,slow,1,0,1
+1755,pace,pace,1,0,0
+1756,slow,slow,1,0,2
+1757,pace,too short,0,,1
+1758,slow,slow,1,0,0
+1759,pace,pace,0,0,6
+1760,slow,slow,1,0,1
+1762,slow,not found,0,,1
+1763,pace,pace,1,0,1
+1764,slow,too short,0,,0
+1765,pace,pace,1,0,3
+1766,slow,slow,1,0,2
+1767,pace,pace,0,0,6
+1768,slow,slow,1,0,0
+1769,pace,pace,1,0,1
+1770,slow,slow,1,0,0
+1771,pace,pace,1,1,1
+1772,slow,too short,0,,2
+1773,pace,not found,0,,0
+1774,slow,slow,1,0,4
+1775,pace,pace,1,0,1
+1776,slow,pace,0,1,3
+1777,pace,slow,0,0,1
+1778,slow,slow,0,0,4
+1779,pace,pace,1,0,0
+1780,slow,slow,1,0,1
+1781,pace,pace,1,0,1
+1783,pace,pace,1,0,1
+1784,slow,slow,1,0,6
+1785,pace,pace,1,0,3
+1786,slow,open,1,0,3
+1787,pace,pace,1,0,1
+1788,slow,slow,1,0,0
+1789,pace,pace,1,0,0
+1790,slow,slow,1,0,10
+1791,pace,pace,1,0,0
+1792,slow,slow,1,0,1
+1793,pace,pace,1,0,7
+1794,slow,slow,1,0,0
+1795,pace,pace,1,0,1
+1796,slow,too short,0,,1
+1797,pace,pace,1,0,0
+1798,slow,slow,1,0,2
+1799,pace,pace,1,0,1

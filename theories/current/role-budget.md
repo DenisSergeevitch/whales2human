@@ -59,6 +59,8 @@ needs different assumptions.
   Under interior-only insertion the design reaches 215, leaving
   the budgets 216 through 229 unresolved by this procedure.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the corrected combined bound needs 94 draws at 144 missing starts in place of 101, and so meets the 100 of the original prediction. The first design, for which that prediction was made, needs 238 in place of 276 and still fails. There are 227 blocks and 1,277 changes then. The starts that erase the sign go from 211 to 215 with free ends and from 230 to 236 inside the blocks, the pair comparisons of the later design from 82 to 77. With the [joined codas](../../experiments/s19a-rows/README.md) cut apart as well the later design needs 80, and without the borders 85, so there the 82 of the first paragraph is three short. Other cuts of the same recordings do the same: 17 of 20 need 100 draws or fewer.
+
 ## What to collect
 
 Freeze the proposed labels, inventory limits and sampling scheme.

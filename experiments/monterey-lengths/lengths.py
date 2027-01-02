@@ -235,12 +235,15 @@ def pace(loud, r, times):
         c = c.groupby("visit").sum()
         n = c.sum()
         drawn = np.array([numbers(c.iloc[r.integers(0, len(c), len(c))].sum()) for _ in range(times // 10)])
-        (a, b), low, high = numbers(n), *np.nanpercentile(drawn, (2.5, 97.5), axis=0)
+        (a, b), low, high, no = numbers(n), *np.nanpercentile(drawn, (2.5, 97.5), axis=0), 100 * (~np.isfinite(drawn)).mean(axis=0)
         print(f"{title}. Trains with loud clicks, and those with a large spacing:", ", ".join(f"{t} {n[t]} and {n[t + ' large']}" for t in ("fast", "middle", "slow")))
         print(f"   under 0.6 s a large spacing is {a:.2f} times as common as over 0.8 s (95% limits {low[0]:.2f} to {high[0]:.2f})")
         if title == "all days":
             print("   BY THE RULE:", "less often in fast trains" if high[0] < 1 else "open")
             print(f"   {100 * b:.0f}% of the trains with a large spacing have a pace of 0.8 s or less (95% limits {100 * low[1]:.0f} to {100 * high[1]:.0f}%). BY THE RULE:", "often" if low[1] > 0.1 else "open")
+            worst = np.where(np.isfinite(drawn), drawn, (np.inf, 0))  # a drawing without an answer counts against the claim
+            top, bottom = np.percentile(worst[:, 0], 97.5, method="higher"), np.percentile(worst[:, 1], 2.5, method="lower")
+            print(f"   drawings without an answer: {no[0]:.1f}% and {no[1]:.1f}%. COUNTED AGAINST THE CLAIM:", "less often in fast trains," if top < 1 and n["fast large"] else "open,", "often" if bottom > 0.1 else "open")
 
 
 def recount():
@@ -309,7 +312,7 @@ def quiet(files, inputs):
 
     with ThreadPoolExecutor(6) as pool:
         q = pd.DataFrame([r for day in pool.map(one, files) for r in day], columns=["date", "second", "loud_sounds", "spacing_ms"])
-    q.round({"spacing_ms": 3}).to_csv(out, index=False)
+    q.to_csv(out, index=False)
     q = q[q.loud_sounds >= CLICKS]
     print(f"{len(q)} stretches with {CLICKS} loud sounds or more on {q.date.nunique()} days without whales: {q.spacing_ms.notna().sum()} with a spacing, {(q.spacing_ms >= LARGE).sum()} of {LARGE} ms and more")
 
@@ -318,7 +321,7 @@ def best(q):
     """The loudest trains of each day whose large spacing two others of the day share, three a day"""
     q = q.assign(number=q.groupby("date").cumcount())
     s = q[(q.spacing >= LARGE) & (q.loud >= 25)]
-    s = s[[((s.spacing[s.date == d] - x).abs() < WIDE / 2).sum() >= TRAINS for d, x in zip(s.date, s.spacing)]]
+    s = s[np.array([((s.spacing[s.date == d] - x).abs() < WIDE / 2).sum() >= TRAINS for d, x in zip(s.date, s.spacing)], bool)]
     return s.sort_values("loud", ascending=False).groupby("date").head(3).sort_values(["date", "begin"])
 
 
@@ -341,6 +344,8 @@ def taken(t):
 def pulses(files, out):
     """Is there a third pulse, two spacings after the loudest? A single echo has none"""
     s = best(read(files, out))
+    if not len(s):
+        raise SystemExit("no train is loud enough and agreed with by two others of its day")
     files = {name(f): f for f in files}
     ms = np.arange(-400, 720) / FS * 1000
 

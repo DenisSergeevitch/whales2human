@@ -10,6 +10,8 @@ If fixing the wearer positions and label frequencies already guarantees R above 
 
 **R must exceed 1. It need not exceed 1.8.** This is conditional on the observed wearer positions, which may themselves encode behavior. Of 229 bouts, 165 have at most one other label and cannot change at all, including 3508. In 30 of the remaining 64, role 1 is absent.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](conversation-borders/README.md) R must still exceed 1. With the overlap rule the lower bound is 1.733 in place of 1.617, and the smallest ratio that the program builds is 1.843 in place of 1.728. Bound and example now straddle 1.8, so by the rule above it stays open whether R must exceed 1.8. Without the overlap rule it need not, as before (1.524).
+
 | No same-label overlap outside 3508 required? | S per bout | Lower bound | Feasible R | Lower bound omitting 3508 | Feasible R omitting 3508 |
 |---|---|---:|---:|---:|---:|
 | Yes | fixed | 1.61650 | 1.72809 | 1.61504 | 1.72710 |

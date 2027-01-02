@@ -2,7 +2,7 @@
 
   In a program:   sys.path.insert(0, "tools"); import coda_rows
                   rows = coda_rows.load("S19A.csv")             every row, nothing left out
-                  coda_rows.usable(rows)                        each coda once, with a known role and even gaps
+                  coda_rows.usable(rows)                        each coda once, with a known role, and none with a click or a coda too many
                   coda_rows.usable(rows, roles=False)           the same, but the role may be unknown
   A finished one: python3 -I tools/coda_rows.py audit S19A.csv LINES.csv     LINES has one line number of the table in each row, or two for a pair
                   python3 -I tools/coda_rows.py count S19A.csv               what is marked in the whole table
@@ -20,14 +20,18 @@ import sys
 
 SHA = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
 PAIRS = pathlib.Path(__file__).resolve().with_name("coda-pairs.csv")
+MENDED = pathlib.Path(__file__).resolve().parents[1] / "experiments/s19a-rows/rows.csv"  # rows that T-4592 repairs, with the clicks of each coda in them
 MARCH, APRIL, MAY = "מרץ", "אפר", "מאי"  # months written in Hebrew in some rows (T-2793)
 SHARED = 0.001  # s. Two marks of two voices closer than this are one click entered for both (T-2524)
 JUMP = "sw091a", 6432.0  # the clock of this tag skips 11.23 s here (#429)
+OFF = "sw106a", 30625.0  # s. This tag seems to leave the whale between about 30,633 and 30,655 s (experiments/tag-off/late-codas.md)
 FAULTS = {
     "copy": "a second tag heard this coda, and the other row stays (T-3074)",
     "no role": "Focal is empty: nobody says whether the wearer called",
     "two wearers": "both tags credit this coda to their own wearer (#168)",
     "zero gap": "a click is entered twice, or a gap of 0 stands between others",
+    "joined codas": "the row holds two or three codas, and its clicks, length and type are those of all together (T-4592)",
+    "tag off": "after the tag seems to have left the whale on sw106a: a real coda, but nobody knows the caller (#4389)",
     "clock jump": "after the jump of 11.23 s on sw091a: do not set it beside another tag (#429)",
 }
 
@@ -57,6 +61,8 @@ def load(path, text=None):
             faults.add("zero gap")
         if r["Tag"].startswith(JUMP[0]) and start > JUMP[1]:
             faults.add("clock jump")
+        if r["Tag"].startswith(OFF[0]) and start > OFF[1]:
+            faults.add("tag off")
         rows.append({
             "line": line, "tag": r["Tag"], "date": day(r["Date"]), "unit": r["Unit"], "type": r["guy_coda_type"],
             "role": {"1": "wearer", "0": "other"}.get(r["Focal"].strip()[:1]),
@@ -66,7 +72,17 @@ def load(path, text=None):
     if text is None:
         with open(PAIRS, encoding="utf-8", newline="") as f:
             mark_copies(rows, csv.DictReader(f))
+        with open(MENDED, encoding="utf-8", newline="") as f:
+            mark_joined(rows, csv.DictReader(f))
     return rows
+
+
+def mark_joined(rows, mended):
+    """T-4592 gives the clicks of each coda in a row: "5" for one coda with a click too many, "6 7" for two codas in one row"""
+    joined = {int(m["line"]) for m in mended if len(m["clicks"].split()) > 1}
+    for r in rows:
+        if r["line"] in joined:
+            r["faults"].add("joined codas")
 
 
 def mark_copies(rows, links):
@@ -101,7 +117,7 @@ def repeated(links):
 
 def usable(rows, once=True, roles=True):
     """Rows without the faults that change a count. once: each coda once. roles: the role must be known and not claimed by two wearers"""
-    bad = {"zero gap"} | ({"copy"} if once else set()) | ({"no role", "two wearers"} if roles else set())
+    bad = {"zero gap", "joined codas"} | ({"copy"} if once else set()) | ({"no role", "two wearers", "tag off"} if roles else set())
     return [r for r in rows if not r["faults"] & bad]
 
 

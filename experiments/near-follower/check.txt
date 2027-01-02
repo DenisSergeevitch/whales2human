@@ -1,0 +1,7 @@
+rows development match forecast.py PASS
+rows test match forecast.py PASS
+coefficients 0.45247611806980753 0.42115746832533579 0.19498945890572242 PASS
+check 1 zero-error fifth 8.9802 tenth 4.8741 PASS
+check 1 true-gap 0.679 fifth 3.0022 tenth 2.4673 PASS
+check 2 world full 5.5773 short 5.5537 PASS
+check 2 no-error measured 5.4067 formula 5.4067 diff 0.0000 PASS

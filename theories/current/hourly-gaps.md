@@ -15,6 +15,8 @@ describes briefly bypassing all hydrophones to measure noise. We
 asked if a ten-second break recurring at about hourly intervals
 could overlap that window.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) 342 additions are the fewest, and four gaps have to hold one of them: 2, 6, 11 and 24 in the [numbering of T-4557](../../experiments/hidden-boundary/README.md#where-an-independent-check-could-matter). Gap 9 with the window of 1.4731 s ends a conversation there, and no missing start is needed in it. What this page finds about a fixed hourly schedule and that window stays as it is.
+
 [Hide the hour containing the window](../../experiments/hourly-gaps/README.md#hide-the-target-hour)
 and use seven other cycles on the same tag. At a period within
 0.18 s of 3600, even allowing one second of jitter per occurrence

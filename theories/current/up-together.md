@@ -71,6 +71,14 @@ The plan said that a meeting after dives begun at different times cannot be agre
 
 The second row is the one that would point to the time below. Under the stricter chance it shows nothing. For dives begun more than 10 minutes apart it is 22 against 18.5 (p = .19).
 
+## Can the earlier diver's expected return improve the forecast at departure?
+
+[T-2405 follow-up · #5306](https://github.com/DenisSergeevitch/whales2human/pull/5306) · 31 December 2026 · @SeiOkami with OpenAI Codex.
+
+At the later whale's departure, a fixed rule moved its own-history return forecast halfway toward an estimate from the earlier diver's completed dives. The actual return of the earlier diver was still in the future. On the reused March close cohort, mean absolute error rose from 6.78 to 9.52 minutes for 26 cases with overlapping preceding gaps and from 5.97 to 8.44 minutes for 105 disjoint cases. The overlap-minus-disjoint gain was −1.59 minutes after matching by whale and elapsed companion-dive phase. Removing one tag in both roles and reissuing yielded a positive gain of 1.34 minutes in 11 overlap cases.
+
+The published forecast missed its target, while the broader question remains open. The gap overlap permits a surface meeting and gives no observation of one. A decisive next test would require another close group with independently synchronized pressure and observations of the preceding interaction. [Plan, sensitivity checks and separate recount](../../experiments/recheck-companion-return-at-departure/README.md).
+
 ## Other attempts to break it
 
 Planned checks, all with the planned chance, so they lean towards "yes":
@@ -127,3 +135,7 @@ Another close group with depth on every whale for a day or more. Freeze two thin
 The pressure tags off Dominica cannot do it: T-1434 had 73 dives in all, so only a few such cases can be expected.
 
 Data: Ladd M. Irvine, Bruce R. Mate, Daniel M. Palacios and Tomas M. Follett (2019), Movebank Data Repository, CC0 ([S-GOC](../../SOURCES.md#s-goc-gulf-of-california-depth-tags)). Paper: Ladd Irvine, Daniel M. Palacios, Jorge Urbán and Bruce Mate (2017), [Ecology and Evolution 7, 7822–7837](https://doi.org/10.1002/ece3.3322).
+
+## Selecting a companion using future return times
+
+31 December 2026 · @SeiOkami · [#5350](https://github.com/DenisSergeevitch/whales2human/pull/5350). On 52 March departures with at least two candidates, selecting the companion at departure gave 8.761 min mean absolute error. Choosing with both whales' returns improved it to 8.067 min. Replacing actual companion endpoints with compatible past durations for that same hindsight choice gave 8.169 min. Both missed the one-minute diagnostic threshold, and both errors exceeded the 6.004 min from B's own history. Removing tag 4405963 in both roles reversed both advantages on the six remaining cases. The reused pressure records leave actual underwater coordination open. [Evidence and replay](../../experiments/recheck-companion-return-selection/README.md).

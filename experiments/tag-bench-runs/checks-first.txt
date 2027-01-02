@@ -1,0 +1,4 @@
+tag-bench-runs checks
+CHECK normal n=7 1348/10000  13.48% Wilson 12.8246-14.1634 too-generous target=11.9510% FAIL
+CHECK normal n=29 668/10000   6.68% Wilson  6.2071- 7.1862 too-generous target=6.4325% PASS
+STOP the normal-means check failed

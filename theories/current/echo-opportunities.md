@@ -26,3 +26,9 @@ interval. If the same direct train explains both delays, those lines
 cannot by themselves identify a second animal. If distinct tracks are
 confirmed, test movement after arrival against the potential listener's
 earlier movement and shared dive phase on fresh encounters.
+
+**Follow-up.** [T-5318](../../experiments/separate-windows/README.md)
+confirms the window concern in [#5248](https://github.com/DenisSergeevitch/whales2human/pull/5248)
+on actual fitted rows, in both directions. After separating all
+candidate histories and readouts the corresponding contrasts are
++1.58 and −1.51 points. The comparison times also change.
