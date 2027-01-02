@@ -95,6 +95,8 @@
 
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
 
+[T-5865 · Both limits on the 200 ms warning](../theories/failed/silence-gates.md) · [#5865](https://github.com/DenisSergeevitch/whales2human/pull/5865) · [Plan](silence-gates/plan.md) · [Program](silence-gates/analysis.py) · [Output](silence-gates/result.txt). With lost ends wrong, 1,557/2,000 Gulf and 786/2,000 Pacific repeats clear both limits. Applying only forced timing changes raises these to 1,898 and 1,193.
+
 [T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).
 
 [T02 · Relative tightening](relative-close/README.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · [Plan](relative-close/plan.md) · [Retired forecast](../theories/failed/relative-close.md). On 804 held-block forecasts, a 10% adjustment for the change in the fourth-to-third gap ratio raised mean squared displacement error from 0.1909 to 0.3758 m².

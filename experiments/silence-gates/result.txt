@@ -1,0 +1,95 @@
+gulf {'table': 3280, 'lost': 194, 'not in table': 148} paired n, W01, 200 ms 910 760 803
+Only W01 / only 200 ms 21 64 hits/known/total 3094 3428 3622
+Encounters, informative, dates, shared dates 95 71 89 9
+Largest by paired n 77 202
+Parent 150 median 15.0 passes 100 /400
+Parent 300 median 27.0 passes 207 /400
+Parent 600 median 49.0 passes 336 /400
+Parent 900 median 69.5 passes 380 /400
+all encounters
+First divergence: trial, draws, paired, three lower limits 2 93 741 0.020831 0.866429 0.796874
+Median draws, informative, paired 66.0 50.0 616.0
+Undefined inner draws paired / known 0 0
+paired 1649/2000 = 0.8245 [0.8072,0.8405]
+paired + known 1649/2000 = 0.8245 [0.8072,0.8405]
+paired + all 1557/2000 = 0.7785 [0.7598,0.7962]
+drop largest
+First divergence: trial, draws, paired, three lower limits 6 88 611 0.009992 0.861123 0.795783
+Median draws, informative, paired 81.0 60.0 609.0
+Undefined inner draws paired / known 0 0
+paired 1624/2000 = 0.8120 [0.7943,0.8285]
+paired + known 1624/2000 = 0.8120 [0.7943,0.8285]
+paired + all 1549/2000 = 0.7745 [0.7557,0.7923]
+paired null
+First divergence: trial, draws, paired, three lower limits 1006 61 603 0.004483 0.861503 0.795502
+Median draws, informative, paired 66.0 50.0 616.0
+Undefined inner draws paired / known 0 0
+paired 69/2000 = 0.0345 [0.0274,0.0434]
+paired + known 69/2000 = 0.0345 [0.0274,0.0434]
+paired + all 66/2000 = 0.0330 [0.0260,0.0418]
+pacific {'table': 1958, 'not in table': 139, 'lost': 106} paired n, W01, 200 ms 903 708 806
+Only W01 / only 200 ms 19 117 hits/known/total 1847 2097 2203
+Encounters, informative, dates, shared dates 62 43 63 1
+Largest by paired n 219 193
+Parent 150 median 8.0 passes 221 /400
+Parent 300 median 15.0 passes 335 /400
+Parent 600 median 29.0 passes 399 /400
+Parent 900 median 43.0 passes 400 /400
+all encounters
+First divergence: trial, draws, paired, three lower limits 1 53 628 0.003275 0.848993 0.791205
+Median draws, informative, paired 47.0 30.0 675.0
+Undefined inner draws paired / known 0 0
+paired 1997/2000 = 0.9985 [0.9956,0.9995]
+paired + known 1982/2000 = 0.9910 [0.9858,0.9943]
+paired + all 786/2000 = 0.3930 [0.3718,0.4146]
+drop largest
+First divergence: trial, draws, paired, three lower limits 21 44 601 0.036225 0.854347 0.796288
+Median draws, informative, paired 52.5 36.0 641.0
+Undefined inner draws paired / known 0 0
+paired 1996/2000 = 0.9980 [0.9949,0.9992]
+paired + known 1996/2000 = 0.9980 [0.9949,0.9992]
+paired + all 1726/2000 = 0.8630 [0.8472,0.8774]
+paired null
+First divergence: trial, draws, paired, three lower limits 1 53 628 0.008332 0.849418 0.791642
+Median draws, informative, paired 47.0 30.0 675.0
+Undefined inner draws paired / known 0 0
+paired 91/2000 = 0.0455 [0.0372,0.0555]
+paired + known 91/2000 = 0.0455 [0.0372,0.0555]
+paired + all 31/2000 = 0.0155 [0.0109,0.0219]
+Post hoc #5869. Linked, forced changes {'gulf': 3034, 'pacific': 1773} {'gulf': 39, 'pacific': 32}
+gulf {'table': 3280, 'lost': 194, 'not in table': 148} paired n, W01, 200 ms 910 760 812
+Only W01 / only 200 ms 15 67 hits/known/total 3133 3428 3622
+Encounters, informative, dates, shared dates 95 71 89 9
+Largest by paired n 77 202
+timing sensitivity
+First divergence: trial, draws, paired, three lower limits 39 68 678 0.020464 0.862881 0.789130
+Median draws, informative, paired 66.0 50.0 616.0
+Undefined inner draws paired / known 0 0
+paired 1941/2000 = 0.9705 [0.9621,0.9771]
+paired + known 1941/2000 = 0.9705 [0.9621,0.9771]
+paired + all 1898/2000 = 0.9490 [0.9385,0.9578]
+timing without largest
+First divergence: trial, draws, paired, three lower limits 31 94 614 0.015347 0.870018 0.795569
+Median draws, informative, paired 81.0 60.0 609.0
+Undefined inner draws paired / known 0 0
+paired 1958/2000 = 0.9790 [0.9717,0.9844]
+paired + known 1958/2000 = 0.9790 [0.9717,0.9844]
+paired + all 1924/2000 = 0.9620 [0.9527,0.9695]
+pacific {'table': 1958, 'not in table': 139, 'lost': 106} paired n, W01, 200 ms 903 708 813
+Only W01 / only 200 ms 17 122 hits/known/total 1879 2097 2203
+Encounters, informative, dates, shared dates 62 43 63 1
+Largest by paired n 219 193
+timing sensitivity
+First divergence: trial, draws, paired, three lower limits 2 45 740 0.039435 0.865742 0.796487
+Median draws, informative, paired 47.0 30.0 675.0
+Undefined inner draws paired / known 0 0
+paired 1998/2000 = 0.9990 [0.9964,0.9997]
+paired + known 1998/2000 = 0.9990 [0.9964,0.9997]
+paired + all 1193/2000 = 0.5965 [0.5748,0.6178]
+timing without largest
+First divergence: trial, draws, paired, three lower limits 96 61 628 0.043126 0.848662 0.775646
+Median draws, informative, paired 52.5 36.0 641.0
+Undefined inner draws paired / known 0 0
+paired 1998/2000 = 0.9990 [0.9964,0.9997]
+paired + known 1998/2000 = 0.9990 [0.9964,0.9997]
+paired + all 1935/2000 = 0.9675 [0.9588,0.9744]

@@ -92,6 +92,8 @@
 
 2027-01-01 · @ignatnikitenko with OpenAI Codex · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · No discovery changed. T-5356 [SB02 coverage](experiments/stellwagen-flanks/README.md) depends on file joins for context. No synchronization or animal response established.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5865](https://github.com/DenisSergeevitch/whales2human/pull/5865) · No discovery changed. [T-5865](theories/failed/silence-gates.md) · With lost ends wrong, 1,557/2,000 Gulf and 786/2,000 Pacific repeats clear both limits. Applying only forced timing changes raises these to 1,898 and 1,193. The proposed assurance fails in the Pacific under these assumptions. The original paired simulation reproduces.
+
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · No discovery changed. T-5541, [Two interleaved click trains](theories/failed/interleaved-tracks.md). Delay failed to improve both splits and separated all nine simulated echoes. Hearing stays at 3/4.
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5485](https://github.com/DenisSergeevitch/whales2human/pull/5485) · No discovery changed. The [optional target log summary](tools/audio-overlap.md#what-if-the-log-is-missing) separates missing records from recorded misses. Overlapping planned intervals do not establish actual use or independent encounters. [Synthetic checks](tools/test_target_search.py). <!-- w2h50-M02 -->
