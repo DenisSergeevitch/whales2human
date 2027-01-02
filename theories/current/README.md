@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5975 · Only 14 of 36 Gulf picture pairs can be balanced on grade, length and pace](gulf-picture-bounds.md) · [#5975](https://github.com/DenisSergeevitch/whales2human/pull/5975) · The 26 versus 8 positive picture judgements shrink to an advantage of one to six over 14 matched pairs. If undecided pictures can resolve either way, the difference ranges from −5 to +8. Choose equal numbers of known and unfamiliar rhythms within grade, count and pace strata before independent blinded review.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

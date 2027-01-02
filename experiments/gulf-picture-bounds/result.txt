@@ -1,0 +1,58 @@
+gulf input 7623 removed for faults or invalid gaps 0
+calendar blocks (start through end) 2018-05-19/2018-05-20 2018-05-24/2018-05-26 2018-06-08/2018-06-08 2018-06-10/2018-06-10 2018-06-14/2018-06-14 2018-07-04/2018-07-04 2018-07-07/2018-07-07 2018-07-09/2018-07-09 2018-07-15/2018-07-15 2018-07-25/2018-07-25 2018-07-30/2018-07-30 2018-08-06/2018-08-06 2018-08-09/2018-08-09 2018-08-15/2018-08-15 2018-08-27/2018-08-27 2018-09-09/2018-09-09 2018-09-11/2018-09-11 2018-09-16/2018-09-17 2018-09-25/2018-09-25 2018-11-07/2018-11-07 2018-11-09/2018-11-09 2018-11-11/2018-11-11 2018-11-16/2018-11-16 2018-11-19/2018-11-19 2018-11-28/2018-11-28 2018-12-02/2018-12-02 2018-12-05/2018-12-05 2018-12-07/2018-12-07 2018-12-23/2018-12-23 2018-12-26/2018-12-26 2019-01-06/2019-01-08 2019-01-16/2019-01-18 2019-01-22/2019-01-22 2019-02-07/2019-02-07 2019-02-10/2019-02-10 2019-02-14/2019-02-14 2019-03-23/2019-03-24 2019-04-07/2019-04-07 2019-04-10/2019-04-10 2019-04-17/2019-04-17 2019-04-24/2019-04-24 2019-04-27/2019-04-27 2019-04-30/2019-04-30 2019-05-06/2019-05-07 2019-05-15/2019-05-15 2019-05-17/2019-05-17 2019-05-28/2019-05-28 2019-06-14/2019-06-14 2019-06-17/2019-06-17 2019-06-20/2019-06-22 2019-06-26/2019-06-26 2019-06-28/2019-06-29 2019-07-01/2019-07-01 2019-07-06/2019-07-06 2019-07-10/2019-07-10 2019-07-19/2019-07-19 2019-07-22/2019-07-26 2019-07-28/2019-07-28 2019-08-02/2019-08-02 2019-08-10/2019-08-10 2019-08-15/2019-08-15 2019-08-22/2019-08-25 2019-08-27/2019-08-27 2019-08-30/2019-08-31 2019-09-07/2019-09-07 2019-09-19/2019-09-19 2019-09-21/2019-09-21 2019-10-04/2019-10-04 2019-10-16/2019-10-16 2019-11-04/2019-11-04 2019-11-08/2019-11-08 2019-11-15/2019-11-16 2019-12-05/2019-12-05 2019-12-09/2019-12-09 2019-12-14/2019-12-16 2019-12-24/2019-12-25 2020-01-19/2020-01-19 2020-01-30/2020-01-30 2020-02-19/2020-02-20 2020-02-24/2020-02-24 2020-03-11/2020-03-11 2020-03-23/2020-03-23 2020-04-04/2020-04-07 2020-04-10/2020-04-10 2020-04-22/2020-04-22 2020-05-27/2020-05-28 2020-06-01/2020-06-03
+round 3, eligible 72 72 known flag / word Counter({(True, 'call'): 26, (False, 'undecided'): 16, (False, 'not a call'): 12, (True, 'undecided'): 10, (False, 'call'): 8})
+cell doubtful 5 1 known n, other n, pairs, net range 7 2 2 -1 1
+cell doubtful 5 2 known n, other n, pairs, net range 3 0 0 0 0
+cell doubtful 5 3 known n, other n, pairs, net range 2 0 0 0 0
+cell doubtful 6 0 known n, other n, pairs, net range 0 1 0 0 0
+cell doubtful 6 1 known n, other n, pairs, net range 3 0 0 0 0
+cell doubtful 6 2 known n, other n, pairs, net range 1 3 1 -1 0
+cell doubtful 7 2 known n, other n, pairs, net range 1 1 1 0 0
+cell doubtful 8 0 known n, other n, pairs, net range 0 1 0 0 0
+cell doubtful 9 0 known n, other n, pairs, net range 0 4 0 0 0
+cell doubtful 9 2 known n, other n, pairs, net range 0 1 0 0 0
+cell doubtful 10 0 known n, other n, pairs, net range 0 1 0 0 0
+cell doubtful 10 2 known n, other n, pairs, net range 0 2 0 0 0
+cell likely 5 1 known n, other n, pairs, net range 4 2 2 1 2
+cell likely 5 2 known n, other n, pairs, net range 6 3 3 1 2
+cell likely 5 3 known n, other n, pairs, net range 3 1 1 0 0
+cell likely 6 1 known n, other n, pairs, net range 4 2 2 1 1
+cell likely 6 2 known n, other n, pairs, net range 1 1 1 0 0
+cell likely 6 3 known n, other n, pairs, net range 0 1 0 0 0
+cell likely 7 0 known n, other n, pairs, net range 0 2 0 0 0
+cell likely 7 1 known n, other n, pairs, net range 0 1 0 0 0
+cell likely 7 2 known n, other n, pairs, net range 0 2 0 0 0
+cell likely 8 0 known n, other n, pairs, net range 0 2 0 0 0
+cell likely 8 1 known n, other n, pairs, net range 1 1 1 0 0
+cell likely 8 3 known n, other n, pairs, net range 0 1 0 0 0
+cell likely 9 0 known n, other n, pairs, net range 0 1 0 0 0
+pairs, minimum and maximum net calls (14, 1, 6)
+undecided free (14, -5, 8)
+2018-07-07 1 omitted (14, 1, 6) (14, -5, 8)
+2018-12-23 6 omitted (13, 3, 6) (13, -3, 8)
+2018-12-26 2 omitted (14, 1, 6) (14, -5, 8)
+2019-01-06 9 omitted (9, 1, 3) (9, -2, 4)
+2019-01-22 1 omitted (14, 1, 6) (14, -5, 8)
+2019-02-14 7 omitted (14, 1, 6) (14, -5, 8)
+2019-04-17 1 omitted (14, 1, 6) (14, -5, 8)
+2019-04-27 1 omitted (14, 1, 6) (14, -5, 8)
+2019-05-06 1 omitted (13, 1, 6) (13, -5, 8)
+2019-05-15 1 omitted (14, 1, 6) (14, -5, 8)
+2019-06-17 7 omitted (13, 2, 6) (13, -3, 7)
+2019-06-28 2 omitted (12, 0, 5) (12, -5, 7)
+2019-07-01 1 omitted (14, 1, 6) (14, -5, 8)
+2019-07-06 1 omitted (14, 1, 6) (14, -5, 8)
+2019-07-22 5 omitted (12, 2, 6) (12, -4, 7)
+2019-08-10 5 omitted (13, 0, 5) (13, -6, 7)
+2019-08-22 2 omitted (14, 1, 6) (14, -5, 8)
+2019-08-30 1 omitted (14, 1, 6) (14, -5, 8)
+2019-11-15 2 omitted (12, 2, 6) (12, -4, 8)
+2019-12-09 1 omitted (14, 1, 6) (14, -5, 8)
+2019-12-14 3 omitted (13, 0, 5) (13, -5, 7)
+2019-12-24 1 omitted (14, 1, 6) (14, -5, 8)
+2020-03-11 1 omitted (14, 1, 6) (14, -5, 8)
+2020-03-23 2 omitted (13, 1, 6) (13, -5, 8)
+2020-04-04 1 omitted (14, 1, 6) (14, -5, 8)
+2020-04-22 1 omitted (14, 1, 6) (14, -5, 8)
+2020-05-27 5 omitted (14, 1, 6) (14, -5, 8)
+2020-06-01 1 omitted (14, 1, 6) (14, -5, 8)
