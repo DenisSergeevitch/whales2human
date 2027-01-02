@@ -56,6 +56,8 @@
 
 [T-5760 · Which type orders fit the duration?](../theories/current/type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [Plan](type-at-duration/plan.md) · [Two checks and replay](type-at-duration/README.md). At fixed durations 65 of 107 pairs can change, 19 when reusing each profile once.
 
+[T-5987 · Timing from the coda end ranks 53.02% correctly against 51.08% from the start, with a reversal in one omission](../theories/failed/pause-origin.md) · [#5987](https://github.com/DenisSergeevitch/whales2human/pull/5987) · [Plan](pause-origin/plan.md) · [Code](pause-origin/analysis.py) · [Output](pause-origin/result.txt) · Only 201 of 4,826 close-versus-far comparisons changed rank credit between the two clocks. Without 28 October the start clock wins by 0.43 points.
+
 [T-5759 · Intervening starts on two peak lists](../theories/current/paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [Plan](paired-openings/plan.md) · [Script](paired-openings/check.py). Run `python3 -IB experiments/paired-openings/check.py DATA` on eight S04 originals. Expect 29/34 openings and 2/3 complete interruptions against none at 20 displaced clocks.
 
 [T-1762 follow-up · Four geometries of a five-click mirror decoder](coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758) · Frozen log direction decoder 98.01% on later Dominica versus 53.59% on a separately recorded historical Pacific subset; all four fixed scales fail the absolute transport gate. Retrospective method-only check. [Plan](coda-mirror-scale/protocol/SCALE-TRANSFER.md) · [Replay](coda-mirror-scale/replay.py).

@@ -55,6 +55,8 @@
 
 [T-5521 · PM01 and PM02 starts](pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
+[T-5987 · Timing from the coda end ranks 53.02% correctly against 51.08% from the start, with a reversal in one omission](pause-origin.md) · [#5987](https://github.com/DenisSergeevitch/whales2human/pull/5987) · Only 201 of 4,826 close-versus-far comparisons changed rank credit between the two clocks. Without 28 October the start clock wins by 0.43 points. Collect independently located starts without an end-gap eligibility rule and compare the two clocks on whole new encounters.
+
 [T-5522 · Channel Islands clocks](channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
 
 [T-2331 · Size of the next vertical move](vertical-distance.md) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · The latest step gave 32.13 m error against 32.07 m remembering the first. The seasons disagreed.
