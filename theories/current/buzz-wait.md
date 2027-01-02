@@ -97,3 +97,5 @@ left 20 vs 17. Requiring the actual burst to fit and pass the copy
 screen left 14 vs 17 in a later check. A separate forecast made at
 each eligible time lost to history alone on the recorded clocks.
 The waiting-time result remains inconclusive.
+
+[Allowing for sound travel](buzz-reach.md) in the forward forecast changed 91 cue flags but only six probabilities on the reported clocks. The adjustment needed at least ten. All six were on 16 September 2019.

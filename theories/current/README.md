@@ -415,6 +415,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4291 · Wait for a feeding buzz](buzz-wait.md) · @ormeilu · [#4291](https://github.com/DenisSergeevitch/whales2human/pull/4291). Three encounters supplied matches, four required. Resolve the clock on 259a and verify faint trains on new pairs. The [comparison audit](../failed/buzz-opportunity.md) found that 38 of the 82 controls could hold no start.
 
+[T-4291 · When the buzz end arrives](buzz-reach.md) · @maximlafe with Codex · [#5822](https://github.com/DenisSergeevitch/whales2human/pull/5822). Accounting for travel changed only six forecasts on the published clocks. Check arrival on new paired tags.
+
 [T-5018 · Five half intervals after row repair](pulse-repair.md) · [#5018](https://github.com/DenisSergeevitch/whales2human/pull/5018) · One sampling key survives a May replay. Five halves give 5.63% originally and an extrapolated 6.09% after repair, with three new large disagreements unread.
 
 [T-4097 · Which voices should we verify?](role-audit.md) · @astandrik · [#4097](https://github.com/DenisSergeevitch/whales2human/pull/4097). [T-3814](../failed/return-horizon.md) already flagged a clip with zero forecasts. [Which pairs of changes matter](role-audit.md#which-role-changes-count) depends on the timing assumptions.
