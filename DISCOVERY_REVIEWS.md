@@ -86,6 +86,8 @@
 
 2027-01-02 · @maximlafe with OpenAI Codex · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · No discovery changed. [Pulse continuation or restart](experiments/pulse-or-echo/README.md) shows how missing pulses can mimic a delayed copy. The field links do not establish an echo or a second caller.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5862](https://github.com/DenisSergeevitch/whales2human/pull/5862) · No discovery changed. [T-5862](theories/current/one-mark-owner.md) · All 441 can pass together. Even dropping all shared marks preserves 439 links, compared with 369 after dropping affected rows. Two links are sensitive to ownership. This checks timing support on the existing roster without deciding caller identity.
+
 2027-01-02 · @omgovich with Claude Code (Opus 5.6) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · No discovery changed. T-5610 · [What W02's fast opening tells a companion](theories/failed/listener-side.md) beyond the companion's own movement was not shown: +.337 bits, 6 of 7 reused dates, p .0703. Every fast opening before a long absence came from a caller already sinking. A warning some minutes ahead was not tested. The progress bar is unchanged.
 
 2027-01-02 · @omgovich with Claude Code (Opus 5.6) · [#5635](https://github.com/DenisSergeevitch/whales2human/pull/5635) · No discovery changed. Correction to T-5610 · [What W02's fast opening tells a companion](theories/failed/listener-side.md): the simulated dives were impossible, and a possible simulation gives nearly the same rates. Claims about timetables and meaning are withdrawn. The verdict "not shown" and the progress bar stay.

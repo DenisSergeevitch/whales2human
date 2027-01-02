@@ -1,0 +1,20 @@
+shared entries, components, distinct rows 281 265 446
+source 461 removed [('fields', 1), ('flag', 11), ('part', 6), ('short', 2)]
+day 078
+[('blocks', 6), ('groups', 9), ('guaranteed', 25), ('high', 25), ('largest', 4), ('low', 25), ('moving_high', 25), ('moving_low', 25), ('multi_link_blocks', 4), ('n', 25), ('none_shared', 25), ('possible', 25), ('untouched', 15)]
+day 090
+ miss (2186, 2473) surviving, targets 2 3 3 keep ((2186, 2), (2186, 3), (2474, 1), (2474, 2)) suppress [(2187, 1), (2187, 2), (2473, 2), (2473, 3)]
+[('blocks', 28), ('groups', 52), ('guaranteed', 244), ('high', 245), ('largest', 16), ('low', 244), ('moving_high', 245), ('moving_low', 244), ('multi_link_blocks', 24), ('n', 245), ('none_shared', 244), ('possible', 245), ('untouched', 193)]
+day 091
+ miss (2619, 2710) surviving, targets 2 3 3 keep ((2619, 3), (2620, 4), (2711, 2)) suppress [(2619, 5), (2620, 2), (2710, 3)]
+[('blocks', 4), ('groups', 8), ('guaranteed', 68), ('high', 69), ('largest', 8), ('low', 68), ('moving_high', 69), ('moving_low', 68), ('multi_link_blocks', 4), ('n', 69), ('none_shared', 68), ('possible', 69), ('untouched', 61)]
+day 119
+[('blocks', 1), ('groups', 1), ('guaranteed', 92), ('high', 92), ('largest', 2), ('low', 92), ('moving_high', 92), ('moving_low', 92), ('multi_link_blocks', 1), ('n', 92), ('none_shared', 92), ('possible', 92), ('untouched', 90)]
+day 133
+[('guaranteed', 10), ('high', 10), ('low', 10), ('moving_high', 10), ('moving_low', 10), ('n', 10), ('none_shared', 10), ('possible', 10), ('untouched', 10)]
+all [('blocks', 39), ('groups', 70), ('guaranteed', 439), ('high', 441), ('low', 439), ('moving_high', 441), ('moving_low', 439), ('multi_link_blocks', 33), ('n', 441), ('none_shared', 439), ('possible', 441), ('untouched', 369)]
+omit 078 links, minimum loss, maximum loss 416 0 2
+omit 090 links, minimum loss, maximum loss 196 0 1
+omit 091 links, minimum loss, maximum loss 372 0 1
+omit 119 links, minimum loss, maximum loss 349 0 2
+omit 133 links, minimum loss, maximum loss 431 0 2

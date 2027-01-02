@@ -135,6 +135,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3092 · When an answer becomes the next prediction](shared-answers.md) · [#5236](https://github.com/DenisSergeevitch/whales2human/pull/5236) checks which earlier answers constrain a count comparison. Moving only the other count gave nine matches on average, the same as observed.
 
+[T-5862 · Who gets each disputed mark?](one-mark-owner.md) · [#5862](https://github.com/DenisSergeevitch/whales2human/pull/5862) · All 441 can pass together. Even dropping all shared marks preserves 439 links, compared with 369 after dropping affected rows.
+
 [T-5504 · Central pressure and background at weak marks](side-level.md) · @ivanbaluta · [#5504](https://github.com/DenisSergeevitch/whales2human/pull/5504) · Replacing only the centre worked where replacing the background failed in four of 12 cases. Seven were required. Compare all marks within shared blocks.
 
 [T-4486 · Pair membership and timing](same-pair-clock.md) · Any weight-preserving reassignment within a pair leaves 18.51–20.15% saved against 19.47% observed. The lead over the hour remains uncertain. On independently localized tracks, test new departures from both prior motions at another array.
