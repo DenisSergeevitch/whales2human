@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](slow-week-family.md) · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward. Collect more independent weeks of identified, unmasked pairs and freeze one common endpoint or a joint statistic.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -13,6 +11,8 @@
 [T-5781 · Vertical turn order on hunting tracks](depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · 21/69 reversals after fresh turns, 44/134 otherwise. Brier error fell .25457 to .24948 in 2017–18 and rose .22970841 to .22971201 in 2019–20. Pooled gain .00230 (−.00464 to +.01394).
 
 [T-5782 · Higher waves in lighter wind](wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · Echo vs direct click, Gulf 35 vs 36 of 59 and 37 vs 35 of 60 after [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709), Pacific 42 vs 50 of 85, Atlantic 40 vs 74 of 146.
+
+[T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](slow-week-family.md) · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward. Collect more independent weeks of identified, unmasked pairs and freeze one common endpoint or a joint statistic.
 
 [T-5785 · Five-click share at matched pressure](pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · 10/44 supported on sw106a, 50/62 on sw106b. Allowing any unmatched reference gives −52.27 to +25.00 and −37.87 to −18.51 points.
 

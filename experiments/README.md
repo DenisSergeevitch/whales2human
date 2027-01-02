@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](../theories/failed/slow-week-family.md) · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · [Plan](slow-week-family/plan.md) · [Code](slow-week-family/analysis.py) · [Output](slow-week-family/result.txt) · The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -41,6 +39,8 @@
 [T-5768 · One clock origin at a time](../theories/current/clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [Plan](clock-origin/plan.md) · [Exact sweep and replay](clock-origin/README.md). Separation reaches 80% at one clock origin despite 97.24% pooled.
 
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
+
+[T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](../theories/failed/slow-week-family.md) · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · [Plan](slow-week-family/plan.md) · [Code](slow-week-family/analysis.py) · [Output](slow-week-family/result.txt) · The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward.
 
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
 

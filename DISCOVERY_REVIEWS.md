@@ -10230,6 +10230,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [T-5765 · Role changes on both sides of a long call](theories/failed/turn-boundaries.md). No discovery changed. The directional contrast failed on shared recordings. No biological absence or progress change.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · [T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](theories/failed/slow-week-family.md) · No discovery changed. The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward. Eight variable-quality pairs from seven weeks fall below the original coverage requirements. Masking and shared noise may affect all five outcomes. Reused evidence. No progress check changes.
+
 2027-01-02 · @weals-theater with OpenAI Codex · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [T-5766 · Two W02 checks together](experiments/w02-combined/README.md). No discovery changed. All eight computed conditions can pass while a joint check weakens, on a synthetic inventory with warnings. The existing instructions ask for no warnings. No effect on published W02 evidence or progress.
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [T-5768 · One clock origin at a time](theories/current/clock-origin.md). No discovery changed. A phase sensitivity of a pooled statistic supplies no caller-identity or progress check.
@@ -10270,4 +10272,3 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
 
-2027-01-02 · @weals-theater with OpenAI Codex · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · [T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](theories/failed/slow-week-family.md) · No discovery changed. The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward. Eight variable-quality pairs from seven weeks fall below the original coverage requirements. Masking and shared noise may affect all five outcomes. Reused evidence. No progress check changes.
