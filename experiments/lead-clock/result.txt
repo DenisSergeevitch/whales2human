@@ -1,0 +1,88 @@
+excluded [('later view', 11), ('opening', 72), ('outside', 810), ('short', 2832)] eligible 115
+zero-lead categories 8 46 17 3 41
+left, (ticks, line) min, max, median ticks 1 (1389416, 2336) (2891666, 2339) 1821624.5
+left, (ticks, line) min, max, median ticks 2 (2623750, 401) (3826583, 39) 3267750
+descriptive 200ms 22.75748 25.22719
+parent dates 5 n 115 W01, oracle (%), h=0 then h=100ms 49.45481 33.21067 49.45481 33.21067
+sign from tick (0, 1) (1916225, -1) (1940584, 1) (1962833, -1) (4250417, 0) both zero by 4250417
+date n h=0:w,c,k h=100ms:w,c,k
+2014-04-16 17 6 5 21 6 5 21
+ W01 misses at 100ms 3130 3132 3133 3136 3137 3139 3141 3222 3224 3233 3298
+ zero-deadline advances lost (line:ticks)
+2015-03-02 57 36 20 17 36 20 17
+ W01 misses at 100ms 56 124 129 155 232 234 267 268 360 477 702 903 1062 1065 1066 1067 1069 1075 1224 1225 1226
+ zero-deadline advances lost (line:ticks)
+2015-03-19 7 3 2 16 3 2 16
+ W01 misses at 100ms 1365 1468 1470 1549
+ zero-deadline advances lost (line:ticks)
+2015-03-26 15 8 7 19 8 7 19
+ W01 misses at 100ms 1762 1766 1767 1768 1769 1844 1984
+ zero-deadline advances lost (line:ticks)
+2015-03-31 19 10 5 18 10 5 18
+ W01 misses at 100ms 2100 2184 2185 2186 2204 2294 2295 2296 2297
+ zero-deadline advances lost (line:ticks)
+parent minus 2014-04-16 dates 4 n 98 W01, oracle (%), h=0 then h=100ms 52.99499 34.16040 52.99499 34.16040
+sign from tick (0, 1) (1916225, -1) (1940584, 1) (1963001, -1) (2654834, 1) (2891667, -1) (2998335, 1) (3018001, -1) (4250417, 0) both zero by 4250417
+parent minus 2015-03-02 dates 4 n 58 W01, oracle (%), h=0 then h=100ms 46.02904 32.74141 46.02904 32.74141
+sign from tick (0, 1) (1814584, -1) (4250417, 0) both zero by 4250417
+parent minus 2015-03-19 dates 4 n 108 W01, oracle (%), h=0 then h=100ms 51.10423 34.37049 51.10423 34.37049
+sign from tick (0, 1) (2152685, -1) (2543092, 1) (2623751, -1) (2636404, 1) (2891667, -1) (2908167, 1) (3051001, -1) (4250417, 0) both zero by 4250417
+parent minus 2015-03-26 dates 4 n 100 W01, oracle (%), h=0 then h=100ms 48.48518 29.84668 48.48518 29.84668
+sign from tick (0, 1) (1814584, -1) (4250417, 0) both zero by 4250417
+parent minus 2015-03-31 dates 4 n 96 W01, oracle (%), h=0 then h=100ms 48.66062 34.93439 48.66062 34.93439
+sign from tick (0, 1) (1814584, -1) (4141837, 0) both zero by 4141837
+first views dates 5 n 113 W01, oracle (%), h=0 then h=100ms 48.34026 32.65340 48.34026 32.65340
+sign from tick (0, 1) (1916225, -1) (1940584, 1) (1962833, -1) (4250417, 0) both zero by 4250417
+date n h=0:w,c,k h=100ms:w,c,k
+2014-04-16 17 6 5 21 6 5 21
+2015-03-02 57 36 20 17 36 20 17
+2015-03-19 7 3 2 16 3 2 16
+2015-03-26 15 8 7 19 8 7 19
+2015-03-31 17 8 4 19 8 4 19
+first views minus 2014-04-16 dates 4 n 96 W01, oracle (%), h=0 then h=100ms 51.60180 33.46381 51.60180 33.46381
+sign from tick (0, 1) (1916225, -1) (1940584, 1) (1963001, -1) (2654834, 1) (3072084, -1) (4250417, 0) both zero by 4250417
+first views minus 2015-03-02 dates 4 n 56 W01, oracle (%), h=0 then h=100ms 44.63585 32.04482 44.63585 32.04482
+sign from tick (0, 1) (1814584, -1) (4250417, 0) both zero by 4250417
+first views minus 2015-03-19 dates 4 n 106 W01, oracle (%), h=0 then h=100ms 49.71104 33.67389 49.71104 33.67389
+sign from tick (0, 1) (2152685, -1) (2543092, 1) (2623751, -1) (2636404, 1) (3072084, -1) (4250417, 0) both zero by 4250417
+first views minus 2015-03-26 dates 4 n 98 W01, oracle (%), h=0 then h=100ms 47.09199 29.15008 47.09199 29.15008
+sign from tick (0, 1) (1814584, -1) (4250417, 0) both zero by 4250417
+first views minus 2015-03-31 dates 4 n 96 W01, oracle (%), h=0 then h=100ms 48.66062 34.93439 48.66062 34.93439
+sign from tick (0, 1) (1814584, -1) (4141837, 0) both zero by 4141837
+other views dates 5 n 113 W01, oracle (%), h=0 then h=100ms 48.34026 32.65340 48.34026 32.65340
+sign from tick (0, 1) (1916225, -1) (1940584, 1) (1962833, -1) (4250417, 0) both zero by 4250417
+date n h=0:w,c,k h=100ms:w,c,k
+2014-04-16 17 6 5 21 6 5 21
+2015-03-02 57 36 20 17 36 20 17
+2015-03-19 7 3 2 16 3 2 16
+2015-03-26 15 8 7 19 8 7 19
+2015-03-31 17 8 4 19 8 4 19
+other views minus 2014-04-16 dates 4 n 96 W01, oracle (%), h=0 then h=100ms 51.60180 33.46381 51.60180 33.46381
+sign from tick (0, 1) (1916225, -1) (1940584, 1) (1963001, -1) (2654834, 1) (3072084, -1) (4250417, 0) both zero by 4250417
+other views minus 2015-03-02 dates 4 n 56 W01, oracle (%), h=0 then h=100ms 44.63585 32.04482 44.63585 32.04482
+sign from tick (0, 1) (1814584, -1) (4250417, 0) both zero by 4250417
+other views minus 2015-03-19 dates 4 n 106 W01, oracle (%), h=0 then h=100ms 49.71104 33.67389 49.71104 33.67389
+sign from tick (0, 1) (2152685, -1) (2543092, 1) (2623751, -1) (2636404, 1) (3072084, -1) (4250417, 0) both zero by 4250417
+other views minus 2015-03-26 dates 4 n 98 W01, oracle (%), h=0 then h=100ms 47.09199 29.15008 47.09199 29.15008
+sign from tick (0, 1) (1814584, -1) (4250417, 0) both zero by 4250417
+other views minus 2015-03-31 dates 4 n 96 W01, oracle (%), h=0 then h=100ms 48.66062 34.93439 48.66062 34.93439
+sign from tick (0, 1) (1814584, -1) (4141837, 0) both zero by 4141837
+further removals 52 129 466 881 1160 1701 1703 1706 1762 1844 1847 2208 2322 2339 3219
+screened dates 5 n 98 W01, oracle (%), h=0 then h=100ms 43.16087 32.06197 43.16087 32.06197
+sign from tick (0, 1) (1797501, -1) (3569418, 0) (3826584, -1) (3842084, 0) both zero by 3842084
+date n h=0:w,c,k h=100ms:w,c,k
+2014-04-16 16 5 5 21 5 5 21
+2015-03-02 52 32 18 17 32 18 17
+2015-03-19 7 3 2 16 3 2 16
+2015-03-26 9 4 4 18 4 4 18
+2015-03-31 14 5 3 19 5 3 19
+screened minus 2014-04-16 dates 4 n 82 W01, oracle (%), h=0 then h=100ms 46.13858 32.26496 46.13858 32.26496
+sign from tick (0, 1) (1797501, -1) (2908167, 1) (3051001, -1) (3447917, 0) (3560251, -1) (3566001, 0) (3826584, -1) (3842084, 0) both zero by 3842084
+screened minus 2015-03-02 dates 4 n 46 W01, oracle (%), h=0 then h=100ms 38.56647 31.42361 38.56647 31.42361
+sign from tick (0, 1) (1683751, -1) (3569418, 0) both zero by 3569418
+screened minus 2015-03-19 dates 4 n 91 W01, oracle (%), h=0 then h=100ms 43.23680 32.93460 43.23680 32.93460
+sign from tick (0, 1) (2137084, -1) (2684585, 1) (3072084, -1) (3569418, 0) (3826584, -1) (3842084, 0) both zero by 3842084
+screened minus 2015-03-26 dates 4 n 89 W01, oracle (%), h=0 then h=100ms 42.83997 28.96635 42.83997 28.96635
+sign from tick (0, 1) (1814584, -1) (3569418, 0) (3826584, -1) (3842084, 0) both zero by 3842084
+screened minus 2015-03-31 dates 4 n 84 W01, oracle (%), h=0 then h=100ms 45.02251 34.72031 45.02251 34.72031
+sign from tick (0, 1) (1797501, -1) (3569418, 0) (3826584, -1) (3842084, 0) both zero by 3842084

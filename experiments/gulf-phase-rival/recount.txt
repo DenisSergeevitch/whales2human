@@ -1,0 +1,3 @@
+recount encounters 50 dates 46
+recount mean +0.019137 (-0.050497 to +0.088994)
+recount abstain 3

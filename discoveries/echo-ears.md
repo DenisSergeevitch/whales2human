@@ -67,7 +67,7 @@ A place in the sea has three numbers. Three microphones that know only straight 
 
 **A second, very simple program gives 53 m.** For each moment it takes the place that most ears agree on ([simple.py](../experiments/echo-ears/simple.py)). So the gain comes from asking six ears together.
 
-**A microphone that had no part in it agrees.** Two of the three with their echoes place the whale, too, if they are told the side. The third one hears 19 to 31 of 100 clicks at the time due, and by chance 3 or 4. @eugeneasib asked for such a check on the same recordings ([#3313](https://github.com/DenisSergeevitch/whales2human/pull/3313)).
+**A third microphone checks the timing.** Two of the three with their echoes place the whale if they are told the side. After choosing the best common time shift on those same predictions, the third hears a peak within 5 ms for 19 to 31 of 100 direct arrivals, against 3 or 4 in the middle of the shifted controls. [Without that extra adjustment the rates are 0.7%, 5.6% and 12.9%](../theories/current/third-clock.md). @eugeneasib asked for such a check on the same recordings ([#3313](https://github.com/DenisSergeevitch/whales2human/pull/3313)).
 
 ## Four whales and five microphones
 

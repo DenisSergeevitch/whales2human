@@ -1,0 +1,82 @@
+unique fragment 1462/1462 other 5967/5967 BUZZ 1924/1924
+S2648R shared tags: scope n fragment other unknown same-previous-buzz
+all 7785 1462 5967 356 1896
+after 1955 899 997 59 1896
+fragment counts: group n matched start-only ambiguous matched-after-buzz after-buzz
+all 1462 1462 0 0 899 899
+BP-before 824 824 0 0 499 499
+sw16_126 182 182 0 0 70 70
+omit-sw16_126 1280 1280 0 0 829 829
+sw16_130 78 78 0 0 53 53
+omit-sw16_130 1384 1384 0 0 846 846
+sw16_131 120 120 0 0 41 41
+omit-sw16_131 1342 1342 0 0 858 858
+sw16_134 120 120 0 0 83 83
+omit-sw16_134 1342 1342 0 0 816 816
+sw16_135 145 145 0 0 94 94
+omit-sw16_135 1317 1317 0 0 805 805
+sw16_136 160 160 0 0 53 53
+omit-sw16_136 1302 1302 0 0 846 846
+sw17_180 27 27 0 0 20 20
+omit-sw17_180 1435 1435 0 0 879 879
+sw17_182 146 146 0 0 127 127
+omit-sw17_182 1316 1316 0 0 772 772
+sw17_184 71 71 0 0 54 54
+omit-sw17_184 1391 1391 0 0 845 845
+sw17_186 284 284 0 0 199 199
+omit-sw17_186 1178 1178 0 0 700 700
+sw17_188 64 64 0 0 52 52
+omit-sw17_188 1398 1398 0 0 847 847
+sw17_191 65 65 0 0 53 53
+omit-sw17_191 1397 1397 0 0 846 846
+fragment label_orig [('cs', 35), ('sc', 78), ('soc', 1349)]
+other label_orig [('cs', 11), ('soc', 5956)]
+BUZZ label_orig [('bz', 1924)]
+fragment both shifted edges inside preceding BUZZ 589 of 899
+other both shifted edges inside preceding BUZZ 75 of 997
+shift-10 1462 0 0 0 0 899
+shift+10 1462 0 1 0 0 899
+raw-left fragment 1456/1478 other 5946/5988 BUZZ 1924/1924
+raw-left 1478 1456 6 16 896 899
+raw-both fragment 1462/1478 other 5946/5988 BUZZ 1924/1924
+whales fragment 1462/1462 other 5967/5967 BUZZ 1924/1924
+trains fragment 0/0 other 5967/5967 BUZZ 1924/1924
+gone fragment 0/0 other 5967/5967 BUZZ 1924/1924
+before fragment 1462/1462 other 5967/5967 BUZZ 1924/1924
+single fragment 1462/1462 other 5967/5967 BUZZ 1924/1924
+all fragment 0/0 other 5967/5967 BUZZ 1924/1924
+S429C after BUZZ: tag kind total covered start(0,-10,+10) both(0,-10,+10)
+sw16_126a fragment 70 70 62 53 17 54 48 12
+sw16_130a fragment 53 53 33 33 16 29 29 9
+sw16_131a fragment 41 41 14 23 7 7 20 1
+sw16_134a fragment 15 15 12 13 2 12 13 1
+sw16_134b fragment 68 68 57 54 14 4 53 8
+sw16_135a fragment 94 94 57 60 27 38 46 7
+sw16_136a fragment 53 53 38 36 17 33 32 7
+sw17_180a fragment 20 20 18 17 9 2 17 5
+sw17_182a fragment 73 73 68 69 18 19 67 12
+sw17_182b fragment 54 54 21 41 11 11 39 2
+sw17_184a fragment 54 54 52 54 22 11 52 16
+sw17_186a fragment 75 75 42 18 27 4 10 9
+sw17_186b fragment 124 115 111 53 46 34 7 0
+sw17_188a fragment 52 52 42 37 26 14 27 13
+sw17_191a fragment 53 53 48 40 26 18 34 17
+all fragment 899 890 675 601 285 290 494 119
+sw16_126a other 7 7 7 5 3 7 5 2
+sw16_130a other 14 14 12 4 6 10 2 2
+sw16_131a other 1 1 1 0 0 1 0 0
+sw16_134a other 6 6 5 5 2 5 2 2
+sw16_134b other 65 65 51 39 23 51 10 8
+sw16_135a other 41 41 35 20 15 31 9 4
+sw16_136a other 18 18 8 10 8 7 7 4
+sw17_180a other 98 98 92 63 32 91 28 9
+sw17_182a other 68 68 60 51 35 55 19 19
+sw17_182b other 33 33 25 8 12 19 2 1
+sw17_184a other 54 54 54 43 20 54 11 14
+sw17_186a other 108 108 96 26 38 75 6 11
+sw17_186b other 154 154 138 108 67 136 39 17
+sw17_188a other 183 183 171 148 61 166 56 22
+sw17_191a other 147 147 137 102 58 136 36 30
+all other 997 997 892 632 380 844 232 145
+BP-before fragment 499 499 365 312 169 156 241 63
+BP-before other 562 562 506 342 212 481 121 75

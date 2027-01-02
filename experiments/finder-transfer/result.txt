@@ -1,0 +1,71 @@
+recorder calibration/exclusive/common 13 12 12
+recorder+date calibration/exclusive/common 59 44 19
+round 1 release floors -0.76613 -1.52236
+benchmark hidden 2649 26.8 45.0
+benchmark real 356 37.4 43.0
+benchmark once 305 34.8 43.6
+repeated 82 files cuts 2.23896 2.54145
+hunting 4.182579 hours 41 41 hits, rates 9.802566 9.802566 change 0.000000
+hidden 1530 28.431373 45.098039 change 16.666667 gained/lost 280 25
+once 183 32.786885 40.437158 change 7.650273 gained/lost 26 12
+exclusive 61 files cuts 2.23896 2.54145
+hunting 2.398186 hours 40 24 hits, rates 16.679273 10.007564 change -6.671709
+hidden 1119 28.060769 44.861483 change 16.800715 gained/lost 203 15
+once 122 38.524590 48.360656 change 9.836066 gained/lost 16 4
+pass True
+gulf 30 files cuts 2.23896 2.54145
+hunting 1.170638 hours 13 14 hits, rates 11.105060 11.959295 change 0.854235
+hidden 532 37.406015 50.563910 change 13.157895 gained/lost 82 12
+once 68 52.941176 66.176471 change 13.235294 gained/lost 11 2
+pacific 31 files cuts 2.23896 2.54145
+hunting 1.227548 hours 27 10 hits, rates 21.995059 8.146318 change -13.848741
+hidden 587 19.591141 39.693356 change 20.102215 gained/lost 121 3
+once 54 20.370370 25.925926 change 5.555556 gained/lost 5 2
+recalibrated 61 files cuts 2.72422 2.55633
+hunting 2.398186 hours 23 23 hits, rates 9.590582 9.590582 change 0.000000
+hidden 1119 24.754245 44.772118 change 20.017873 gained/lost 235 11
+once 122 37.704918 48.360656 change 10.655738 gained/lost 17 4
+omit calibrator supported 82 / 82 pass 82
+hunting change range -9.590582 -1.667927
+hidden change range 15.996425 19.749777
+once change range 8.196721 16.393443
+omit exclusive supported 61 / 61 pass 61
+hunting change range -9.391918 -5.247931
+hidden change range 16.101695 17.520969
+once change range 7.627119 10.924370
+recorder calibration/exclusive/common 13 12 12
+recorder+date calibration/exclusive/common 59 41 21
+round 2 release floors -0.61216 -1.27897
+benchmark hidden 2681 20.7 42.9
+benchmark real 354 27.1 33.9
+benchmark once 290 27.6 33.4
+repeated 82 files cuts 2.99492 2.30390
+hunting 4.907773 hours 49 49 hits, rates 9.984163 9.984163 change 0.000000
+hidden 1762 18.955732 43.076050 change 24.120318 gained/lost 443 18
+once 178 30.337079 37.078652 change 6.741573 gained/lost 24 12
+exclusive 53 files cuts 2.99492 2.30390
+hunting 1.728915 hours 15 32 hits, rates 8.675963 18.508720 change 9.832758
+hidden 919 22.524483 46.137106 change 23.612622 gained/lost 222 5
+once 112 22.321429 32.142857 change 9.821429 gained/lost 16 5
+pass False
+gulf 19 files cuts 2.99492 2.30390
+hunting 0.780349 hours 5 14 hits, rates 6.407386 17.940681 change 11.533295
+hidden 340 27.058824 50.882353 change 23.823529 gained/lost 82 1
+once 48 8.333333 20.833333 change 12.500000 gained/lost 6 0
+pacific 34 files cuts 2.99492 2.30390
+hunting 0.948565 hours 10 18 hits, rates 10.542236 18.976025 change 8.433789
+hidden 579 19.861831 43.350604 change 23.488774 gained/lost 140 4
+once 64 32.812500 40.625000 change 7.812500 gained/lost 10 5
+recalibrated 53 files cuts 2.90647 3.13934
+hunting 1.728915 hours 17 17 hits, rates 9.832758 9.832758 change 0.000000
+hidden 919 23.394995 40.805223 change 17.410229 gained/lost 175 15
+once 112 23.214286 24.107143 change 0.892857 gained/lost 9 8
+omit calibrator supported 82 / 82 pass 0
+hunting change range 6.940770 11.567950
+hidden change range 19.912949 24.483134
+once change range 7.142857 10.714286
+omit exclusive supported 53 / 53 pass 0
+hunting change range 8.037482 10.759014
+hidden change range 23.273942 23.951435
+once change range 8.490566 12.500000
+joint pass False
