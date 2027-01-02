@@ -222,6 +222,8 @@
 
 [T-5316 · Two stations](../theories/failed/hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
 
+[T-5919 · Fitting one history to 539 hypothetical interventions](../theories/current/follower-minutes.md) · [#5919](https://github.com/DenisSergeevitch/whales2human/pull/5919) · [Plan](follower-minutes/plan.md) · [Program](follower-minutes/analysis.py) · [Output](follower-minutes/result.txt). 77.65% can fit, against 97.08% if past means may change. One change per target and issue minute alone keeps 97.23%.
+
 [T-5316 · January HI03 noise](../theories/failed/hi03-noise.md#replay) · [#5334](https://github.com/DenisSergeevitch/whales2human/pull/5334) · [Plan](hi03-noise/plan.md). Only the lowest band passed the 3 dB test.
 
 [T-5548 · Partner weights in a fixed ten-call history](role-history/README.md) · [#5548](https://github.com/DenisSergeevitch/whales2human/pull/5548) · 123 of 420 paired starts. Changes of +0.00000548 and −0.00018984 bits on the two views. Only 2 test blocks for a minimum of 3. [Sensitivity check](../experiments/role-history/specificity.md). Eleven of 123 paired starts had multiple non-target roles in both histories, but only eight starts on a and two on b distinguished the weighting rules. These sets were disjoint and confined to 31 March 2015, so the role-specific comparison still abstains.

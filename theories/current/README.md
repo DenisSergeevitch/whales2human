@@ -260,6 +260,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4119 · Paired buzz vs. preceding regular-click peak level (zpeak0_buzz - zpeak0_rc) in S299R](s299r-buzz-zpeak-vs-rc-zpeak.md) · @kviz781 · [#4119](https://github.com/DenisSergeevitch/whales2human/pull/4119). Exploratory descriptive pattern on reused `S299R` (`P1 = -14.4351`, `p = 0.0002`, `G1`–`G4` all `p < 0.01`). Next: Test whether buzz-to-RC source-level drop predicts prey-capture success or post-buzz pause duration on independent DTAG deployments.
 
+[T-5919 · Fitting one history to 539 hypothetical interventions](follower-minutes.md) · [#5919](https://github.com/DenisSergeevitch/whales2human/pull/5919) · 77.65% can fit, against 97.08% if past means may change. One change per target and issue minute alone keeps 97.23%.
+
 [T-4090 · Last vs. first click-bout pace ln(ICI_last / ICI_first) in S429C](s429c-first-vs-last-bout-pace.md) · @kviz781 · [#4090](https://github.com/DenisSergeevitch/whales2human/pull/4090). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.4145`, `p = 0.0001`, `4/95` pos tags), driven mostly by dive phase and depth (vanishes in depth-matched segments: `|dz| < 25 m` gives `+0.0010`, `p = 0.9902`; plan-vs-code discrepancies disclosed). Next: Test opening vs. closing bout pace strictly within depth-matched bottom-phase bouts on new continuous-pressure DTAGs.
 
 [T-4105 · How many hunts does a louder sea hide?](louder-sea.md) · @lemonleks · [#4105](https://github.com/DenisSergeevitch/whales2human/pull/4105). With 3 dB more noise about half as many buzz-like rows of clicks are counted, at two places. Next: what a passing ship hides, and what it adds.
