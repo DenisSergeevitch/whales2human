@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5944 · Even the least favourable pairing by tag and count leaves 54 extra descent labels in 160 pairs](matched-openings.md) · [#5944](https://github.com/DenisSergeevitch/whales2human/pull/5944) · Fast minus slower descent ranges from +33.75 to +90.63 percentage points in 160 pairs. Day 085 alone allows either sign. Pair within independently verified dives at comparable prior motion before evaluating a future descent.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -151,6 +149,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-3092 · When an answer becomes the next prediction](shared-answers.md) · [#5236](https://github.com/DenisSergeevitch/whales2human/pull/5236) checks which earlier answers constrain a count comparison. Moving only the other count gave nine matches on average, the same as observed.
 
 [T-5504 · Central pressure and background at weak marks](side-level.md) · @ivanbaluta · [#5504](https://github.com/DenisSergeevitch/whales2human/pull/5504) · Replacing only the centre worked where replacing the background failed in four of 12 cases. Seven were required. Compare all marks within shared blocks.
+
+[T-5944 · Even the least favourable pairing by tag and count leaves 54 extra descent labels in 160 pairs](matched-openings.md) · [#5944](https://github.com/DenisSergeevitch/whales2human/pull/5944) · Fast minus slower descent ranges from +33.75 to +90.63 percentage points in 160 pairs. Day 085 alone allows either sign. Pair within independently verified dives at comparable prior motion before evaluating a future descent.
 
 [T-4486 · Pair membership and timing](same-pair-clock.md) · Any weight-preserving reassignment within a pair leaves 18.51–20.15% saved against 19.47% observed. The lead over the hour remains uncertain. On independently localized tracks, test new departures from both prior motions at another array.
 

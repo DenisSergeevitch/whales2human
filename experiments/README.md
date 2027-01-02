@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5944 · Even the least favourable pairing by tag and count leaves 54 extra descent labels in 160 pairs](../theories/current/matched-openings.md) · [#5944](https://github.com/DenisSergeevitch/whales2human/pull/5944) · [Plan](matched-openings/plan.md) · [Code](matched-openings/analysis.py) · [Output](matched-openings/result.txt) · Fast minus slower descent ranges from +33.75 to +90.63 percentage points in 160 pairs. Day 085 alone allows either sign.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -88,6 +86,8 @@
 [T-4060 · Station 16 in winter](winter-pace/README.md) · [#5633](https://github.com/DenisSergeevitch/whales2human/pull/5633) · [Plan](winter-pace/plan.md) · Run `python3 winter.py score` in `experiments/winter-pace` with numpy. Expect `NOT THERE AT THE SIZE OF SUMMER`.
 
 [T-5626 · FK01 background](../theories/failed/fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions. [Replay](fk01-turnover/check.py) · [Plan](fk01-turnover/plan.md)
+
+[T-5944 · Even the least favourable pairing by tag and count leaves 54 extra descent labels in 160 pairs](../theories/current/matched-openings.md) · [#5944](https://github.com/DenisSergeevitch/whales2human/pull/5944) · [Plan](matched-openings/plan.md) · [Code](matched-openings/analysis.py) · [Output](matched-openings/result.txt) · Fast minus slower descent ranges from +33.75 to +90.63 percentage points in 160 pairs. Day 085 alone allows either sign.
 
 [F04 and W02 · Tag 133a on the right clock](dive-state-clock/README.md) · [#5693](https://github.com/DenisSergeevitch/whales2human/pull/5693) · Two finished tests with a known clock fault put right. [Rebuild](dive-state-clock/rebuild.py) · [Output](dive-state-clock/result.txt). Expect .395 against .084 bits for F04 and 16 of 20 for W02.
 
