@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5969 · A rising run-up gives 107 advance wins against 44 losses in the Pacific but ties 27 to 27 in the Gulf](gap-recovery.md) · [#5969](https://github.com/DenisSergeevitch/whales2human/pull/5969) · Matching first-reader alerts by encounter, trigger position and gap band gives 63 extra advance hits in 315 Pacific pairs and zero in 136 Gulf pairs. Freeze actual alert timestamps and compare histories on independent paths at matched positions in fresh Gulf and Pacific encounters.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
