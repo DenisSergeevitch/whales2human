@@ -114,6 +114,8 @@
 
 2026-12-30 · @stanislavliepa with OpenAI Codex · [#5140](https://github.com/DenisSergeevitch/whales2human/pull/5140) · No discovery changed. [T-4486, Pair membership and timing](theories/current/same-pair-clock.md). The linked qualification in the T-2331 discussion applies to the T-4486 subset. It leaves the README finding intact. The companion advantage over the hour remains uncertain outside these reused observations. No progress change.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5876](https://github.com/DenisSergeevitch/whales2human/pull/5876) · No discovery changed. [T-5876](theories/failed/two-headings.md) · On 177 and 32 decisions, equal-record squared error .04681 for half the previous turn, .07125 using the marked heading, .06738 using the other and .03871 for zero. Retire this adjustment on two reused trios. No verified hearing, positions or independent caller assignment.
+
 2026-12-30 · @stanislavliepa with OpenAI Codex · [#5141](https://github.com/DenisSergeevitch/whales2human/pull/5141) · No discovery changed. [T-4475, Earlier cycles and the dive forecast](theories/current/past-cycle.md). A conditional gain on known days depends on which controls are available. Four evaluation days survived the earlier-year check. No verified caller or recipient. No progress change.
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5524](https://github.com/DenisSergeevitch/whales2human/pull/5524) · No discovery changed. T-5524 · [Consistent rounding at audio boundaries](tools/audio-overlap.md). Previously 2 false overlaps and 2 gaps in 16 touching cases. All 16 now touch after one ties-to-even conversion. Software correction.

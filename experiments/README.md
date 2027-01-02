@@ -117,6 +117,8 @@
 
 [T01 · Two-tag coverage](tag-coverage/README.md) · [Plan](tag-coverage/plan.md) · [Gaps](tag-coverage/gaps.txt) · Seven same-day flight pairs. Common recording time remains unknown.
 
+[T-5876 · Choosing a heading after a buzz](../theories/failed/two-headings.md) · [#5876](https://github.com/DenisSergeevitch/whales2human/pull/5876) · [Plan](two-headings/plan.md) · [Program](two-headings/analysis.py) · [Output](two-headings/result.txt). On 177 and 32 decisions, equal-record squared error .04681 for half the previous turn, .07125 using the marked heading, .06738 using the other and .03871 for zero.
+
 [T-5560 · Leftover Gulf marks after a blind look](gulf-eye-check/README.md) · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · [Plan](gulf-eye-check/plan.md) · Look took 18 of 53 marks for calls. Rest-and-quiet score +.016 on 17 encounters; floor missed; inconclusive.
 
 [T01 · Check clocks on two tags](tag-sync/README.md) · [Table plan](tag-sync/plan.md) · [Audio plan](tag-sync/audio-plan.md) · [Pair audit](tag-sync/results/pairs.csv). Check 253 combinations and 64 waveform pairings.

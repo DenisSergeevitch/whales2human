@@ -117,6 +117,8 @@
 
 [T-2648 · Matching the RMS gap to the earlier false switch rate](rms-window.md) · [#5222](https://github.com/DenisSergeevitch/whales2human/pull/5222) · @ivanbaluta. The RMS gap lowered RMSE by 2.08% against the signed mean gap but lost by 0.134% to ten seconds. The paired stable switch difference met the planned one percentage point margin.
 
+[T-5876 · Choosing a heading after a buzz](two-headings.md) · [#5876](https://github.com/DenisSergeevitch/whales2human/pull/5876) · On 177 and 32 decisions, equal-record squared error .04681 for half the previous turn, .07125 using the marked heading, .06738 using the other and .03871 for zero.
+
 [T-2648 · The 90% target at 0.3 and 0.5](mean-retention.md) · [#5158](https://github.com/DenisSergeevitch/whales2human/pull/5158) · @ivanbaluta. On 4,096 new synthetic records with a stable mean, using the previous ten seconds retained 59.81% of the known-mean gain at 0.3 and 91.74% at 0.5. Both estimates improved on local centering. The 90% target failed at 0.3 and remains open at 0.5. Compare ten and forty preceding seconds on new records.
 
 [T-5525 · Four pulses at one fixed point](fixed-arrival.md) · [#5525](https://github.com/DenisSergeevitch/whales2human/pull/5525) · @ivanbaluta · All 42 selected windows still passed with one stationary point and speed per window. A common fit leaves the source unidentified.
