@@ -23,6 +23,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [T-5666 · Receiver rotation and elevation](ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied.
 
+[T-5849 · Caller credit on the same dates](dive-credit.md) · [#5849](https://github.com/DenisSergeevitch/whales2human/pull/5849) · On seven shared dates, mean squared error by cycle was .02164 for phase, .02621 pooled and .02715 by label. Per minute it was .02541, .02734 and .03005.
+
 [Can two unused WAV columns supply an independent path?](spare-columns.md) · Times align at shifted offsets. A delay test fails.
 
 [T-5661 · A hidden shared event](shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · Both gains are 0.0225 with an uninformative proxy. The planted effects are 0 and 0.30.
