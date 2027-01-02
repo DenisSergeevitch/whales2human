@@ -1,0 +1,39 @@
+# Does a coda attributed to A forecast B repeating A's turn?
+
+T01 · @maximlafe with Codex · 2 January 2027 · Exploratory, specified before extracting turns.
+
+[Two tags can align because A turns](../../theories/failed/alignment.md). [Common course changes](../../theories/failed/coda-turn.md) can occur without a call. Here hold the presence of a linked call fixed. Does B turn more in the direction of A's **previous** turn when A is credited with the coda than when both records label the coda as coming from elsewhere? A shared maneuver or a louder recording when A turns could also produce this. The target is signed rotation of B's tag alone over the next five seconds. No inference about the bearing or position of A.
+
+## Inventory, availability and split
+
+Use only the hashes in [input.sha256](input.sha256) and [repo.sha256](repo.sha256), checking before analysis. S19A is retag.csv. Read S06 v2 prh10 files for 119a/b on 29 April 2014, 078a/c on 19 March 2015, 090a/b on 31 March 2015 and 091a/b on 1 April 2015. Test each of the first two dates and the last two together in turn, training on the other groups only. No 078b views or other sources enter. People have studied all four dates including our own pressure analysis. I have seen role totals, timestamp ranges, metadata, clock and sensor corrections and published outcomes, including #90, #436, #1931, #3260 and #3903. No new animal or fresh test set. Exclude 133 because 133b has blank Focal and an unresolved compass.
+
+Use the S19A entries of the [published link list](../../tools/coda-pairs.md) S3092L restricted to these tag pairs. Read S19A by line with header 1. This list uses click coincidences within 5 ms, at least three and 60% of the shorter row, near the estimated clock difference. Use its links as given. The full-record clock, matching and role annotations are retrospective. At each tag use TsTo directly as local first arrival s, keeping the S19A clock on 091a after its skip. No UTC conversion.
+
+1. Drop a link with either row in [the 76-row fault list](../s19a-rows/rows.csv) S5064R, nonzero part or nonempty click_twice. Require the two listed starts to differ by other_tag_later_s (second minus first) within 0.020 s, and on both tags at least three clicks, every listed ICI through nClicks−1 ≥0.015 s and their sum ≤3 s. Require both Focal labels to be 0 or 1. Drop dual credit. If just one is 1, use it as A, the other as B, r = 1. If both are 0, use both directions with r = 0. These are annotated roles. [Loudness can mimic credit](../../theories/current/caller-audio.md). The same event stays in the same split.
+2. Issue at s+3 s on each tag conditional on the archived link and label. Use local samples from time zero at 10 Hz. For a window ending at s+t take the ten samples strictly before that instant, i.e. indices ceil(10(s+t))−10 through ceil(10(s+t))−1, rounding the argument of ceil to 7 decimal places. Reserve [s−27,s+9) on both tags for all checks. Require this inside the record and ending at least 30 s before any release listed in [s06.py](../../tools/s06.py). Omit 078c if the reserve ends after 16346 s, and any reserve crossing 6432 on 091a. Require finite A and M three-vectors and pressure throughout the reserve and usable axes for every window below. Count losses. Keep all eligible calls including overlapping windows.
+3. Group events within a date by consecutive gaps ≤60 s between eligible first arrivals on the alphabetically first tag. Equal weight per group of dates, per included date within it, per episode within date, per linked coda within episode and per direction within coda. Recompute these weights after subsetting. Training weights and test weights each sum to one. Within a held group give no weight to dates with no eligible cases.
+
+## Measurement
+
+Avoid the future-dependent body-axis fit of [#3903](../../theories/current/prior-orientation.md). Read stored A, M and p directly. On 119b negate the first component of A, repeating with M instead as the competing [repair](../../discoveries/compass-repair.md). Use no stored heading or fitted tag posture. For each one-second window let U be its mean acceleration normalized, E the normalized cross product of U and mean magnetic vector, N = E cross U. Require both normalization lengths >1e−9. Take mean p in meters. At e = −10, −5, 0, 3 and 8 seconds relative to s use windows ending at e. For two ends i,j define
+
+    turn(i,j) = (N_i dot E_j − E_i dot N_j) / 2
+
+This is signed sine for a pure turn about the vertical. It is bounded, can miss a half turn and can include tilt and acceleration. A constant proper rotation of the sensor axes leaves it unchanged. Test with artificial turns and different mountings. No acoustic clock correction from the movements.
+
+## Predictions
+
+Use ordinary ridge regression for each model, minimizing weighted squared error plus 0.01 times the sum of squared slopes, intercept unpenalized. Clip predictions to [−1,1]. Score the same weighted squared error without penalty. Target y = turn_B(3,8). For each tag define u = turn(−5,0), v = turn(−10,−5), w = turn(0,3). Use fixed scales throughout.
+
+* H includes an intercept and B's u, v, w, |u|, |w|, p(3)/100 and (p(3)−p(−5))/8.
+* C adds the seven equivalent A features, the products of corresponding u and w between tags (two terms), the dot product U(0) with U(3) on each tag (two terms), and B's (nClicks−5)/5 and ln((ICI1+ICI2)/0.3). The last two describe the call in both role conditions.
+* R adds r. F adds r times u of A. The primary gain is R loss minus F loss. A positive interaction predicts extra same-direction turning specifically when A was credited. Also show C minus F and H minus F. For the information in sound timing itself, compare C with C omitting both click features. This secondary comparison cannot rescue F.
+
+Report per-date and per-group scores, signs of the fitted interaction and individual counterexamples. Repeat the main comparison 15 s earlier (all movement windows displaced together, same call features and labels), with both movement records displaced by ±0.5 s, and with the other 119b repair. For a spacing check keep only the earliest eligible event then wait ≥8 s on the alphabetically first tag from each retained event, keeping all its directions. For a link check keep only usual_rule = 1. For a context check keep only date and B combinations containing both r values. In subsets skip a held group with no cases and report its absence. Fit only if at least two groups remain.
+
+**Control for generic coordination.** Keep R and every row fixed. Within each date and ordered tag pair rotate the entire vector of r values in onset order on the first tag by one uniform integer offset including zero, independently for each stratum in sorted date/A/B order. Use NumPy default_rng(1062), positive np.roll and 999 draws. Replace r only in the interaction, refit F and count gains at least as large. This diagnostic keeps the real credit main effect. It cannot randomize source, context or loudness. Report movable directions. Add a sensitivity check replacing y by clip(y + 0.5 r u_A, −1,1) and refit all models. This probes recovery on these observations only.
+
+## Decision
+
+Require all three groups, each with at least one r = 0 and one r = 1, and at least 30 distinct calls per condition overall. Otherwise insufficient support. A candidate needs positive slopes and positive gains over H, C and R in each held group, mean primary gain above the earlier control and positive with both time shifts, the competing repair, spacing and both subset checks, and fewer than 50 of 999 draws as good. Otherwise retire this directional rule. No conclusion of absent response. A positive result requires later verification on new encounters with separate caller evidence, attachment checks and real-time reception estimates.

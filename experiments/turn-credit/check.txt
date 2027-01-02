@@ -1,0 +1,70 @@
+90 synthetic rotations checked
+S19A links 461 rows 3933 repair list 76
+2014-04-29 {'links': 94, 'dual': 37, 'single': 37, 'onset': 1, 'neither': 18, 'row': 1}
+2015-03-19 {'links': 21, 'neither': 8, 'row': 3, 'single': 9, 'onset': 1}
+2015-03-31 {'links': 256, 'neither': 136, 'single': 98, 'row': 11, 'onset': 3, 'dual': 8}
+2015-04-01 {'links': 70, 'single': 60, 'row': 1, 'dual': 6, 'neither': 2, 'onset': 1}
+raw window sets checked 1064
+
+main
+H checked 0.040451105 frozen gain credited -0.000207184 any 0.000419488
+no_sound checked 0.050811760
+C checked 0.061521485 frozen gain credited -0.000709623 any -0.000067713
+R checked 0.063618992 frozen gain credited -0.000654263 any -0.000068575
+F checked 0.062803279
+2014-04-29 sound gain -0.004282715 contribution -0.001427572
+2015-03-19 sound gain -0.000034459 contribution -0.000011486
+2015-03-31 sound gain -0.011664352 contribution -0.001944059
+2015-04-01 sound gain -0.043959654 contribution -0.007326609
+largest absolute sound contribution (3507, 3602) 119b 0.000637651
+
+spaced
+H checked 0.067873203 frozen gain credited -0.003826498 any -0.002258739
+no_sound checked 0.088784458
+C checked 0.079577228 frozen gain credited -0.004389026 any -0.001399309
+R checked 0.081810973 frozen gain credited -0.004052378 any -0.001675995
+F checked 0.082035864
+2014-04-29 sound gain 0.010331673 contribution 0.003443891
+2015-03-19 sound gain 0.008315863 contribution 0.002771954
+2015-03-31 sound gain 0.024483066 contribution 0.004080511
+2015-04-01 sound gain -0.006534754 contribution -0.001089126
+largest absolute sound contribution (3507, 3602) 119b 0.004372964
+
+usual
+H checked 0.100667303 frozen gain credited 0.001055003 any 0.001076005
+no_sound checked 0.122113750
+C checked 0.055791729 frozen gain credited -0.000214688 any -0.000188926
+R checked 0.050361774 frozen gain credited -0.000323829 any -0.000375750
+F checked 0.051104340
+2014-04-29 sound gain 0.007344674 contribution 0.002448225
+2015-03-19 sound gain -0.005273134 contribution -0.001757711
+2015-03-31 sound gain 0.107678873 contribution 0.017946479
+2015-04-01 sound gain 0.286110174 contribution 0.047685029
+largest absolute sound contribution (2630, 2721) 091a 0.004127921
+
+training test errors before/after sound and numbers clipped
+main main loss 0.050811760 0.061521485 gain -0.010709726 clipped 0 0
+main usual loss 0.056172488 0.068775284 gain -0.012602796 clipped 0 0
+usual main loss 0.116882984 0.048240829 gain 0.068642155 clipped 3 0
+usual usual loss 0.122113750 0.055791729 gain 0.066322021 clipped 3 0
+main spaced loss 0.075837958 0.084183275 gain -0.008345317 clipped 0 0
+spaced main loss 0.056201570 0.052300610 gain 0.003900960 clipped 1 0
+spaced spaced loss 0.088784458 0.079577228 gain 0.009207231 clipped 1 0
+
+Pressure audit by displacement
+main calls hitting fault 0 with pad 2 late 0
+raw 532 R-F 0.000815713 H-F -0.022352174 no_sound-C -0.010709726
+bridged 532 R-F 0.000824200 H-F -0.022345107 no_sound-C -0.010746147
+drop_pad 530 R-F 0.000562192 H-F -0.024054373 no_sound-C -0.011562478
+earlier calls hitting fault 1 with pad 3 late 1
+raw 532 R-F -0.000135792 H-F 0.004488692 no_sound-C 0.002653084
+bridged 532 R-F -0.000125832 H-F 0.004554023 no_sound-C 0.002123203
+drop_pad 529 R-F -0.000110087 H-F 0.004526924 no_sound-C 0.001879001
+minus calls hitting fault 0 with pad 1 late 0
+raw 532 R-F 0.001144552 H-F -0.016929352 no_sound-C -0.007420164
+bridged 532 R-F 0.001145212 H-F -0.016930705 no_sound-C -0.007422455
+drop_pad 531 R-F 0.001184353 H-F -0.016844693 no_sound-C -0.007411321
+plus calls hitting fault 0 with pad 2 late 0
+raw 532 R-F 0.000403160 H-F -0.019794335 no_sound-C -0.009817123
+bridged 532 R-F 0.000401993 H-F -0.020062811 no_sound-C -0.010147820
+drop_pad 530 R-F -0.000105203 H-F -0.023105857 no_sound-C -0.009775724
