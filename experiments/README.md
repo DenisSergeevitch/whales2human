@@ -2,6 +2,8 @@
 
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
+[T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
@@ -4099,6 +4101,9 @@ The [fixed-start reply-window audit](recheck-cue-tempo-window/README.md#replay)
 checks the implied cue ends under the two class-preserving controls on
 both spent T-269 panels. The independent check agrees on 722 pairs and
 417 incompatible transfers across the two controls.
+[Keeping answers and prior tempos fixed](fixed-reply-histories/README.md#replay)
+leaves 0 and 15 movable cues on the six later dates. The replay scores
+all 34,560 within-class assignments.
 
 ## T-2795 · One wait across two stretches
 
