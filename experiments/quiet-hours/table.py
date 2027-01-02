@@ -54,17 +54,18 @@ def beat(x, seed):
 
 
 def extract(name, t, az, snr, low, seconds, seed=0):
-    """Rows and, where there is a row, listeners and the caller's own usual clicks, at one grid start"""
+    """Rows, listeners and the caller's own usual clicks, at one grid start"""
     b = slow.bouts(t, az, snr, low)
-    if not b:
-        return [], []
     who = [("listener", c, x) for c, x in slow.listeners(t, az, [v[5] for v in b])]
     for v in b:
         x = np.sort(t[abs(turn(az - v[5])) < 6])
         i = np.diff(x)
         near = (np.r_[9, i] < 1.6) | (np.r_[i, 9] < 1.6)
         who.append(("caller", v[5], x[near & (np.minimum(np.r_[9, i], np.r_[i, 9]) > 0.25)]))
-    return b, [(w, c, steps(x, seconds), beat(x, seed) if w == "listener" and len(x) else 0.0) for w, c, x in who]
+    def gaps(x):                                                 # usual intervals, in the step in which each ends: a listener needs 20 of them
+        d = np.diff(x)
+        return steps(x[1:][(d > 0.25) & (d < 1.6)], seconds)
+    return b, [(w, c, steps(x, seconds), beat(x, seed) if w == "listener" and len(x) else 0.0, gaps(x)) for w, c, x in who]
 
 
 def one(path):
@@ -74,8 +75,11 @@ def one(path):
     if t is not None:
         whales = len(slow.listeners(t, az, []))
         seed = zlib.crc32(path.stem.encode())
-        for k in range(16):
-            b, h = extract(path.stem, t, turn(az + 0.25 * k), snr, low, seconds, seed)
+        turns = [turn(az + 0.25 * k) for k in range(16)]
+        if not any(slow.bouts(t, a, snr, low) for a in turns):    # listeners are written at all starts if there is a row at any, for the moved rows of rule 8
+            turns = []
+        for k in range(len(turns)):
+            b, h = extract(path.stem, t, turns[k], snr, low, seconds, seed)
             rows += [(path.stem, k, *v) for v in b]
             heard += [(path.stem, k, *v) for v in h]
     return path.stem, seconds, whales, float(np.median(noise)) if len(noise) else 0.0, rows, heard
@@ -95,7 +99,7 @@ def table(work, name):
     write(work / name / "recordings.csv.gz", "recording,seconds,whales,noise", [(n, str(s), str(w), f"{q:.1f}") for n, s, w, q, _, _ in out])
     write(work / name / "rows.csv.gz", "recording,start,begin,end,clicks,gap,scatter,bearing,snr,low",
           [(r[0], str(r[1]), f"{r[2]:.2f}", f"{r[3]:.2f}", str(r[4]), f"{r[5]:.2f}", f"{r[6]:.3f}", f"{r[7]:.1f}", f"{r[8]:.1f}", f"{r[9]:.2f}") for o in out for r in o[4]])
-    write(work / name / "listeners.csv.gz", "recording,start,who,bearing,beat,clicks_in_5s", [(h[0], str(h[1]), h[2], f"{h[3]:.1f}", f"{h[5]:.3f}", code(h[4])) for o in out for h in o[5]])
+    write(work / name / "listeners.csv.gz", "recording,start,who,bearing,beat,clicks_in_5s,gaps_in_5s", [(h[0], str(h[1]), h[2], f"{h[3]:.1f}", f"{h[5]:.3f}", code(h[4]), code(h[6])) for o in out for h in o[5]])
     short = sum(o[1] < 240 for o in out)
     print(f"{name}: {len(out)} recordings, {short} shorter than 240 s, {sum(any(r[1] == 0 for r in o[4]) for o in out)} with a row at start 0")
 
@@ -113,7 +117,7 @@ def load(work, names):
                 B.setdefault((int(r["start"]), r["recording"]), []).append({k: float(v) for k, v in r.items() if k not in ("recording", "start")})
         for r in rd("listeners.csv.gz"):
             if r["recording"] in R:
-                L.setdefault((int(r["start"]), r["recording"]), []).append((r["who"], float(r["bearing"]), float(r["beat"]), np.array([int(c, 36) for c in r["clicks_in_5s"]])))
+                L.setdefault((int(r["start"]), r["recording"]), []).append((r["who"], float(r["bearing"]), float(r["beat"]), *(np.array([int(c, 36) for c in r[x]]) for x in ("clicks_in_5s", "gaps_in_5s"))))
     return R, B, L
 
 
@@ -127,7 +131,7 @@ def beginnings(b, seconds, window=60):
 
 def count(work, names):
     R, B, L = load(work, names)
-    C = [(n, v["begin"], v["scatter"] < STEADY, bt >= BEAT) for (k, n), b in B.items() if k == 0 for v in beginnings(b, R[n]) for w, c, bt, s in L[k, n] if w == "listener"]
+    C = [(n, v["begin"], v["scatter"] < STEADY, bt >= BEAT) for (k, n), b in B.items() if k == 0 for v in beginnings(b, R[n]) for w, c, bt, *_ in L[k, n] if w == "listener"]
     weeks = {slow.minute(c[0]) // 10080 for c in C}
     rows = sum(len(b) for (k, n), b in B.items() if k == 0)
     print(f"{' '.join(names)}: {len(R)} recordings, {rows} rows, {len({c[:2] for c in C})} beginnings with a listener, {len(C)} cases in {len(weeks)} weeks, {sum(c[2] for c in C)} at steady rows, {sum(c[3] for c in C)} with a beat")

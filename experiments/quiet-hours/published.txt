@@ -1,0 +1,29 @@
+  all listeners                                              -0.0099  95% [-0.0294, +0.0050]  1047 cases, 53 weeks
+  steady rows                                                -0.0066  95% [-0.0290, +0.0123]  527 cases, 47 weeks
+  listeners with a beat                                      -0.0171  95% [-0.0383, +0.0011]  840 cases, 51 weeks
+  moved rows -0.0018, limits -0.0189 to +0.0133, score inside. Clicking before: 0.271 of the time
+  grid start 0                                               -0.0099  95% [-0.0294, +0.0050]  1047 cases, 53 weeks
+  grid start 1                                               -0.0121  95% [-0.0316, +0.0023]  1009 cases, 53 weeks
+  grid start 2                                               -0.0115  95% [-0.0298, +0.0028]  980 cases, 52 weeks
+  grid start 3                                               -0.0114  95% [-0.0296, +0.0028]  959 cases, 52 weeks
+  grid start 4                                               -0.0160  95% [-0.0342, -0.0013]  942 cases, 52 weeks
+  grid start 5                                               -0.0169  95% [-0.0357, -0.0022]  935 cases, 51 weeks
+  grid start 6                                               -0.0188  95% [-0.0379, -0.0041]  929 cases, 51 weeks
+  grid start 7                                               -0.0198  95% [-0.0391, -0.0047]  927 cases, 51 weeks
+  grid start 8                                               -0.0215  95% [-0.0401, -0.0072]  910 cases, 51 weeks
+  grid start 9                                               -0.0192  95% [-0.0391, -0.0037]  930 cases, 51 weeks
+  grid start 10                                              -0.0174  95% [-0.0362, -0.0027]  930 cases, 52 weeks
+  grid start 11                                              -0.0176  95% [-0.0372, -0.0025]  930 cases, 52 weeks
+  grid start 12                                              -0.0143  95% [-0.0339, +0.0008]  947 cases, 51 weeks
+  grid start 13                                              -0.0127  95% [-0.0333, +0.0034]  955 cases, 51 weeks
+  grid start 14                                              -0.0093  95% [-0.0291, +0.0060]  990 cases, 52 weeks
+  grid start 15                                              -0.0110  95% [-0.0306, +0.0039]  1003 cases, 52 weeks
+{'S16': np.float64(-0.015133787481008677), 'I16': (np.float64(-0.034164549773467646), np.float64(-0.0013279883204854058)), 'starts': np.int64(15)}
+VERDICT: not refuted
+Without a vote
+  both parts                                                 -0.0124  95% [-0.0427, +0.0139]  417 cases, 46 weeks
+  listener more than 15 degrees from every row               -0.0107  95% [-0.0306, +0.0047]  1031 cases, 53 weeks
+  30 s before and after                                      -0.0205  95% [-0.0419, -0.0011]  1112 cases, 54 weeks
+  120 s before and after                                     +0.0014  95% [-0.0177, +0.0180]  697 cases, 50 weeks
+  AMAR370                                                    -0.0044  95% [-0.0358, +0.0137]  456 cases, 23 weeks
+  AMAR511                                                    -0.0142  95% [-0.0398, +0.0080]  591 cases, 30 weeks

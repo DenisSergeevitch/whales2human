@@ -70,7 +70,7 @@ Each gate is run by a program in the branch that prints "passed" or "failed" fro
 
 ## The score
 
-One run of `score` on the frozen tables, after G0 to G8. Then the no-vote rows of rule 12. Then a separate Fable 5.2 check before anything is written up. Derived rows (rows, listeners, 5-second series) are packed into the branch so that every printed number comes back without sound (maintainer's ask in #5600).
+One run of `score` on the frozen tables, after G0 to G8. Then the no-vote rows of rule 12. Then a separate check by a separate reader before anything is written up. Derived rows (rows, listeners, 5-second series) are packed into the branch so that every printed number comes back without sound (maintainer's ask in #5600).
 
 ---
 
@@ -92,3 +92,8 @@ One run of `score` on the frozen tables, after G0 to G8. Then the no-vote rows o
 - **Moved rows (rule 8):** giver and recipient are both recordings with at least one row. The names are sorted within a recorder and length class and shifted cyclically. A listener within 15 degrees of a row that was moved to it is kept, as its own caller's clicks were already taken out.
 - **Order of work:** the trial (G3) first, then test batches in order.
 - **Order of reading (2 January, 14:26 UTC, before any unread hour but the 100 of G2 was read):** @valeriyischenko has reserved 909 of these hours on AMAR700 and AMAR370 for T-2122 ([plan](https://github.com/valeriyischenko/whales2human/blob/bd737cbb291774b47e0334777d3a9007dd378175/experiments/slow-audience/hour-coverage/pilot.md#planned-follow-up)), another question. The author is told first. Meanwhile the clicks of AMAR511 are fetched. The batches, their order and what counts stay the same, and no row or case of a test batch is counted before the trial is done.
+- **Moved rows, final form (replaces the first note; 14:40 UTC, before any count):** a set holds every recording with a row at any of the 16 grid starts, and its listeners are found at all 16. So one shift serves all starts, as in a real study. In the output of [judge.py](judge.py) the limits are the lowest and highest 2.5% of 401.
+- **Made-up worlds, final form:** silence is put in by 5-second steps (13 steps from the one that holds the first slow click). A silenced listener leaves the list if fewer than 30 clicks or 20 usual intervals are left. *Hindsight:* if under 16% of the cases at moved rows have fewer than 30 clicks before, others are dropped by lot until 16% have. *Noise:* levels are not in the table, so every click after the beginning is lost with probability 1/15, a fifth of a third.
+- **Limits for made-up studies** are those of 400 moved sets of the recorded listeners.
+- **Tried on the 615 recordings of T-2038, whose outcome was public:** 1,047 cases come back, -1.0 points (-2.9 to +0.5 with weeks from Monday; T-2038 cuts weeks on Thursday), and the rule says "not refuted" ([output](published.txt)).
+- **Others told (G0):** [comment of 2 January, 14:32 UTC](https://github.com/DenisSergeevitch/whales2human/pull/5070#issuecomment-8309120700) to @valeriyischenko and @abarsegov.
