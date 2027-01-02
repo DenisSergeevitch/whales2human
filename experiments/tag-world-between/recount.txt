@@ -1,0 +1,10 @@
+tag-world-between recount
+tags=44 listeners=29 pairs=1148
+L25a lists same 2296, differ 0; hunts locked 4669 of 18508 (0.2523); cues placed 208138; positions as printed 29 of 29; median 0.297510 min 0.025940 max 0.430721
+L25b lists same 2296, differ 0; hunts locked 4575 of 18508 (0.2472); cues placed 208750; positions as printed 29 of 29; median 0.294061 min 0.157695 max 0.419780
+L50a lists same 2296, differ 0; hunts locked 9245 of 18508 (0.4995); cues placed 216613; positions as printed 29 of 29; median 0.538367 min 0.237477 max 0.670797
+L50b lists same 2296, differ 0; hunts locked 9261 of 18508 (0.5004); cues placed 216083; positions as printed 29 of 29; median 0.546567 min 0.397718 max 0.673551
+L75a lists same 2296, differ 0; hunts locked 13876 of 18508 (0.7497); cues placed 224424; positions as printed 29 of 29; median 0.787792 min 0.505001 max 0.881916
+L75b lists same 2296, differ 0; hunts locked 13980 of 18508 (0.7553); cues placed 225653; positions as printed 29 of 29; median 0.776360 min 0.694736 max 0.875378
+nested locks: yes
+recount: all the same
