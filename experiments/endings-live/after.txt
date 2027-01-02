@@ -1,0 +1,15 @@
+Dominica, S01: 115 calls that begin as W01 asks; W01 right 71 of 74
+  100 ms of silence: right 95 = 82.6 (69.0 to 95.7); over already 35.7
+  150 ms of silence: right 115 = 100.0 (100.0 to 100.0); over already 47.8
+  200 ms of silence: right 115 = 100.0 (100.0 to 100.0); over already 82.6
+  300 ms of silence: right 115 = 100.0 (100.0 to 100.0); over already 100.0
+Gulf of Mexico: 2867 calls that begin as W01 asks; W01 right 795 of 846
+  100 ms of silence: right 2755 = 96.1 (94.9 to 97.0); over already 70.5
+  150 ms of silence: right 2825 = 98.5 (97.8 to 99.1); over already 85.5
+  200 ms of silence: right 2840 = 99.1 (98.5 to 99.5); over already 92.3
+  300 ms of silence: right 2849 = 99.4 (98.9 to 99.7); over already 96.4
+Pacific Islands: 1743 calls that begin as W01 asks; W01 right 754 of 930
+  100 ms of silence: right 1438 = 82.5 (73.4 to 91.9); over already 46.6
+  150 ms of silence: right 1639 = 94.0 (91.4 to 96.3); over already 63.3
+  200 ms of silence: right 1685 = 96.7 (95.3 to 97.6); over already 78.3
+  300 ms of silence: right 1728 = 99.1 (98.6 to 99.5); over already 91.6

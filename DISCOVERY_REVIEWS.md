@@ -4840,6 +4840,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-21 by @artkruglov in [#1051](https://github.com/DenisSergeevitch/whales2human/pull/1051). No discovery changed. The [T02 stereo comparison](theories/failed/channel-abx.md) missed its correction target in both directions. Matching synchronized windows cannot establish source identity or listener behavior.*
 
+*Reviewed 2027-01-02 in [#5825](https://github.com/DenisSergeevitch/whales2human/pull/5825) by @Tenischev. No discovery changed, the progress bar unchanged. [A surer word that a rapid call is ending](theories/current/endings-live.md): on the known sound of T-3250, heard live, 200 ms of silence says "at most two more clicks" more often rightly than W01 (+4.7 and +10.9 points on the same rows) and in every row, but in 83 and 70 of 100 rows the call is over by then. Exploratory. The rule for a test on new sound is on the page. [T-3250](discoveries/own-clicks.md) got a link to it and to three pages that checked it from outside.*
+
 
 *Reviewed 2026-12-23 in [#2237](https://github.com/DenisSergeevitch/whales2human/pull/2237). No discovery changed. [T-2237](theories/failed/id-collisionaudit.md) Of 90 joint calls, 26 linked missing partners. Agreement retained 19 such links in 62 calls, against 13 when the same number of calls was chosen by joint distance. Both measurements share a score component.*
 

@@ -40946,6 +40946,24 @@ calls short. Gains show wins, mean, central 95% limits and omission
 range. Expect MAE .020293 against no change .016377 earlier.
 The second command checks 115 full and 85 disjoint cases.
 
+## A surer word that a rapid call is ending
+
+[Page](../theories/current/endings-live.md) · [Tables and programs](endings-live/README.md)
+
+**No sound is needed,** only Python 3.12 and NumPy, and Matplotlib for the picture (half a minute):
+
+```sh
+cd experiments/endings-live; D=$(mktemp -d); mkdir "$D/S01"
+curl -sSfL -o "$D/S01/sperm-whale-dialogues.csv" https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv
+echo "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2  $D/S01/sperm-whale-dialogues.csv" | sha256sum -c -
+python3 silence_count.py live > "$D/live.txt"; cmp "$D/live.txt" live.txt && echo "live.txt is the same"
+python3 silence_count.py early > "$D/early.txt"; cmp "$D/early.txt" early.txt && echo "early.txt is the same"
+python3 silence_count.py after "$D/S01/sperm-whale-dialogues.csv" > "$D/after.txt"; cmp "$D/after.txt" after.txt && echo "after.txt is the same"
+python3 silence_draw.py "$D/waiting.png"
+```
+
+Expected: "OK" and three times "is the same". To read the sound again, take the steps of [T-3250](#where-a-rapid-call-ends) up to the folder of rows that `listen.py` writes from `test.csv` (KEEP), then `python3 silence_read.py read KEEP STATES 4` and `python3 silence_read.py tables STATES KEEP OUT`. That takes some hours.
+
 ## Assigning two pulse estimates
 
 [T-957](../theories/failed/pulse-pairs.md) · Use [S120](../SOURCES.md#s120-dominica-pulse-intervals) and NumPy. Run `python3 -IB experiments/pulse_pairs.py /path/to/IPI_dataset.xlsx`. Expect 7,272 later pairs on 22 dates, accuracy .5174131 vs .5053336 for interpolation. Add `--misses` for all cases where interpolation alone was correct in that comparison. Add `--round9` separately for the exploratory precision check.

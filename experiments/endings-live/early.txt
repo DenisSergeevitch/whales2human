@@ -1,0 +1,10 @@
+Gulf of Mexico: 9711 rows of 5 clicks or more in 112 encounters
+  at click 5: 9711 rows, at most two more in 36 of 100; right with one answer for all 64, by pace 73, by rhythm 77; sure 'at most two more' 887 of 957 = 92.7 (86.0 to 95.9); sure 'more than two' 796 of 868 = 91.7 (89.3 to 94.6)
+  at click 6: 7957 rows, at most two more in 30 of 100; right with one answer for all 70, by pace 75, by rhythm 77; sure 'at most two more' 237 of 267 = 88.8 (82.4 to 93.1); sure 'more than two' 808 of 897 = 90.1 (87.6 to 92.7)
+  at click 7: 6990 rows, at most two more in 28 of 100; right with one answer for all 72, by pace 74, by rhythm 77; sure 'at most two more' 86 of 102 = 84.3 (76.2 to 93.0); sure 'more than two' 771 of 869 = 88.7 (86.1 to 91.9)
+  at click 8: 6246 rows, at most two more in 28 of 100; right with one answer for all 72, by pace 73, by rhythm 77; sure 'at most two more' 68 of 83 = 81.9 (72.6 to 89.7); sure 'more than two' 680 of 756 = 89.9 (86.8 to 93.4)
+Pacific Islands: 6579 rows of 5 clicks or more in 89 encounters
+  at click 5: 6579 rows, at most two more in 24 of 100; right with one answer for all 76, by pace 76, by rhythm 77; sure 'at most two more' 0 of 0; sure 'more than two' 792 of 870 = 91.0 (88.2 to 93.5)
+  at click 6: 6044 rows, at most two more in 25 of 100; right with one answer for all 75, by pace 74, by rhythm 79; sure 'at most two more' 61 of 70 = 87.1 (78.7 to 94.1); sure 'more than two' 720 of 784 = 91.8 (87.2 to 94.1)
+  at click 7: 5503 rows, at most two more in 27 of 100; right with one answer for all 73, by pace 73, by rhythm 78; sure 'at most two more' 99 of 113 = 87.6 (81.8 to 92.8); sure 'more than two' 744 of 801 = 92.9 (87.8 to 95.3)
+  at click 8: 5018 rows, at most two more in 29 of 100; right with one answer for all 71, by pace 69, by rhythm 78; sure 'at most two more' 130 of 144 = 90.3 (83.9 to 95.1); sure 'more than two' 665 of 740 = 89.9 (83.0 to 93.7)
