@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5937 · The same planted hunt yielded two decisive readings 100 times against 72.20 expected after matching](paired-hosts.md) · [#5937](https://github.com/DenisSergeevitch/whales2human/pull/5937) · Both placements yielded a right or wrong W01 decision on 100 of 577 hunting rows. Reassigning second placements within tag, length bin and original verdict predicts 72.20. Cross the same source rhythms with balanced donors, levels and independent background dates, retaining every failed reading.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -251,6 +249,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4436 · Sperm whales are heard a little softer when they click faster, in loud tracks near the horizon](softer-when-faster.md) · @lemonleks · [#4436](https://github.com/DenisSergeevitch/whales2human/pull/4436). 1.5 dB for half the time between clicks, by a plan, at 18 recorders. Next: recorders some kilometres apart that hear the same whale.
 
 [T-2564 · Click pace when detected company changes](crowd-pace-switches.md) · @SeiOkami with OpenAI Codex · Inconclusive on 72 matched changes from 28 dates at Blake. A [follow-up audit](../../experiments/recheck-blake-weak-company/README.md) in [#5162](https://github.com/DenisSergeevitch/whales2human/pull/5162) found assigned companion clicks on the apparently solo side of 14 of 95 switches. Next compare independently followed companions through detector gaps.
+
+[T-5937 · The same planted hunt yielded two decisive readings 100 times against 72.20 expected after matching](paired-hosts.md) · [#5937](https://github.com/DenisSergeevitch/whales2human/pull/5937) · Both placements yielded a right or wrong W01 decision on 100 of 577 hunting rows. Reassigning second placements within tag, length bin and original verdict predicts 72.20. Cross the same source rhythms with balanced donors, levels and independent background dates, retaining every failed reading.
 
 [Paired path-length audit of T-4436](../../experiments/paired-echo-spreading/README.md) · @SeiOkami with Codex · [#4655](https://github.com/DenisSergeevitch/whales2human/pull/4655). The common slope was +0.99 dB before and +1.05 dB after geometric correction on 601 reused tracks. A +1° shift in arrival angles and removal of Blake Escarpment were inconclusive. Compare the same emissions at well-spaced receivers with independent range.
 
