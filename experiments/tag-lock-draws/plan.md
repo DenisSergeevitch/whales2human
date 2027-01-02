@@ -208,3 +208,18 @@ python3 -I experiments/tag-lock-draws/locks.py --jobs K
 `worlds` does check W and the positions and writes `worlds.txt`. `--smoke N` runs the first N studies of each of the 32 cells and writes only `DIR/smoke.txt`. The last command removes an older `locks.txt`, does the lists of check W, then check A, then the 28 cells, and writes `checks.txt` and `locks.txt`. Those files hold no time and no job count, and are the same bytes for any K. One thread is set for the numeric libraries before they are loaded.
 
 The full command is not part of the session that writes this plan.
+
+## Note, 2 January 2027, before any new cell was run
+
+Two sentences above need a correction. No rule changes.
+
+- Under "What was already examined", "The four columns of this task are the last four rows" should read: the four published cells of this task are the last four rows.
+- Under "By chance", a crossing table "can cross in four places at once" means that one odd table of lock draws can take all four of Ta, Tn, S2 and S20 over the line together.
+
+Three things settled while writing the program.
+
+- When the differences have no spread, F and the limit on the lock spread are printed as `undefined`.
+- A count is "on A only" or "on B only" in the headline, and "one" is the two added together.
+- `--smoke` and a bare call: the long run starts only when `--jobs` is given without `--smoke`.
+
+The `worlds` command was run before this note. Check W passed: 9,184 of 9,184 lists and 232 of 232 blocks of means. The medians at 75 are all within 0.05 of the level. At 50 seven of eight are, and `L50h` is not: 0.5567. So the prediction about the positions is wrong for that world.
