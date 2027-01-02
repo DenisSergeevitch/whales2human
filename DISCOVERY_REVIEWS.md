@@ -1040,6 +1040,8 @@
 
 2026-12-28 · @ormeilu · [#4312](https://github.com/DenisSergeevitch/whales2human/pull/4312) · No discovery changed. In [T01 · Shallow return order](theories/failed/ascent-order.md), motion predicted 17 of 18 orders on reused dates. The one miss followed an ongoing rise and cannot establish a listener response. No progress check changed.
 
+2027-01-02 · @maximlafe with Codex · [#5837](https://github.com/DenisSergeevitch/whales2human/pull/5837). No discovery changed. [T-5837 · Time left at depth](theories/failed/return-time.md) saved only 0.16 s over both histories. For 12 of 15 distinct long gaps A had already begun the final climb at the last mark.
+
 2026-12-29 · @astandrik with OpenAI Codex · [#5012](https://github.com/DenisSergeevitch/whales2human/pull/5012) · No discovery changed. [T-5012](theories/failed/quiet-before-ascent.md) allows a recorded gap before 17/55 final climbs, 15/53 outside the known omissions and 0/55 with a return in the same deep spell. These reused records do not establish who made or heard a click. Listener stays at 0/4.
 
 2026-12-27 · @ormeilu · [#3714](https://github.com/DenisSergeevitch/whales2human/pull/3714) · No discovery changed. [T01 · Time to the top metre](theories/failed/ascent-clock.md) increased error and all four unflagged adjustments referred to one visit on one spent date. No Listener check passed.

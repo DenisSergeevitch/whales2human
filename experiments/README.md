@@ -56209,6 +56209,10 @@ P="$D/env/bin/python"; E=experiments/left-before-click
 With the pinned S429C table and 14 S06 v2 files run `python3 -I experiments/ascent-order/score.py "$D"`.
 Expect 22 forecasts, 18 scored orders and 17 correct from motion.
 
+## T-5837 · Time left at depth on another tag
+
+[Replay](return-time/README.md) · [#5837](https://github.com/DenisSergeevitch/whales2human/pull/5837) · [Result](../theories/failed/return-time.md). The elapsed gap on A saved 0.16 s over the histories of both tags on 651 forecasts.
+
 ## A pause before ascent
 
 [T-5012](../theories/failed/quiet-before-ascent.md) · [Plan](quiet-before-ascent/plan.md) · [Inputs, checks and replay](quiet-before-ascent/README.md). Run `python3 -ISB experiments/quiet-before-ascent/verify.py` with Python 3.11+ for 17/55 final and 61/229 local rises with a possible 30 s gap. Outside the [known omissions](quiet-before-ascent/method.md#missing-dives-and-returns-at-depth) these become 15/53 and 51/219. The raw replay also needs S429C, S06 v2, NumPy and SciPy. The [two-reader check](quiet-before-ascent/review.md) still needs the original sounds.
