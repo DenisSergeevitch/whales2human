@@ -9,7 +9,7 @@
   The list:         python tools/s06.py list
 
 Choose with S06_REPAIR=faults,end,compass (the default, any part of it, or none) and S06_COMPASS=acc (default) or mag.
-A fourth repair, posture, runs only if you name it: S06_REPAIR=faults,end,compass,posture, or s06.loadmat(file, repair=s06.ALL + ("posture",)).
+Two more, posture and offsets, run only if you name them: S06_REPAIR=faults,end,compass,posture,offsets, or s06.loadmat(file, repair=s06.KNOWN).
 Without it s06.notes(m) says where pitch, roll and heading are known to be wrong. `run` and s06_path print that on stderr, s06.loadmat prints nothing.
 What each repair does, who found the error, and what stays unrepaired: tools/s06.md. Files on disk are never changed."""
 import os
@@ -41,12 +41,15 @@ POSTURE = ("sw14_106b", "sw14_114b", "sw15_061b", "sw15_061c", "sw15_090a", "sw1
            "sw16_133a", "sw16_133b", "sw16_134a")
 TURNS = Path(__file__).resolve().parents[1] / "experiments" / "nose-axis" / "stays.csv"
 TURNED = ("pitch", "roll", "head", "Aw", "Mw")
+# The magnetometer is steady, but each axis has a wrong offset and gain, and the offset moves with depth. experiments/steady-compass, @buftio
+SLIDING = ("sw16_133b",)
+OFFSET, PER_M, GAIN = (-43.213, .601, -9.724), (-.01900, -.02016, .03714), (.07856, .04390, .02195)
 # Known and not repaired here
 STAYS = {"sw16_115b": "pitch, roll, heading, Aw and Mw, the nose is off by some 74 degrees: leave them out",
-         "sw16_133b": "unsteady magnetometer: heading not usable", "sw15_091a": "the record skips 11.23 s at 6,432 s",
+         "sw15_091a": "the record skips 11.23 s at 6,432 s",
          "sw15_078c": "the record skips 9 to 17 s at 16,346 s, length unknown"}
 ALL = ("faults", "end", "compass")                                     # what runs unless you choose
-KNOWN = ALL + ("posture",)
+KNOWN = ALL + ("posture", "offsets")
 real, say = None, False
 
 
@@ -136,6 +139,12 @@ def unmirror(m, blame="acc"):
     return out
 
 
+def rezero(M, depth):
+    """the field of sw16_133b with its offsets and gains put right, strength 1. Holds from 0 to 290 m while the tag was on the whale"""
+    import numpy as np
+    return (M - np.array(OFFSET) - np.outer(np.clip(np.ravel(depth), 0, 290), PER_M)) * GAIN
+
+
 def dip_spread(m, where=slice(None)):
     """middle half of the angle between gravity and the magnetic field, in degrees. A whole compass gives a few, a mirrored one over 40"""
     import numpy as np
@@ -183,6 +192,24 @@ def fix(m, tag, repair=None, blame=None):
                 if k in m:
                     m[k] = v.reshape(np.shape(m[k]))
             done.append(f"wrong sign turned, {'accelerometer' if blame == 'acc' else 'magnetometer'} blamed")
+    if tag in SLIDING and any(k in m for k in ("head", "Mw", "M")):
+        missing = [k for k in ("A", "M", "Aw", "Mw", "p") if k not in m]
+        if "offsets" not in part:
+            done.append("NOT repaired: M, Mw and heading, the offsets of the magnetometer are wrong and move with depth, add offsets to S06_REPAIR")
+        elif missing:
+            raise KeyError(f"{tag}: the repair of the offsets needs {', '.join(missing)}. Use s06.loadmat")
+        elif dip_spread(m) < 5:
+            done.append("offsets left alone: this file is already repaired")
+        else:
+            old = {k: np.asarray(m[k], float) for k in ("A", "M", "Aw", "Mw")}
+            new = rezero(old["M"], mend(m["p"], fs, FAULTS[tag]))
+            for a, b in FAULTS[tag]:                                   # every sensor is wrong there, and no line between neighbours is a field
+                new[max(0, round((a - 1) * fs)):round((b + 1) * fs) + 1] = np.nan
+            turned = np.einsum("nij,nj->ni", turn_of(old), new)
+            for k, v in (("M", new), ("Mw", turned), ("head", angles(old["Aw"], turned)[2])):
+                if k in m:
+                    m[k] = v.reshape(np.shape(m[k]))
+            done.append("offsets of the magnetometer put right, strength 1. Use the heading from 2,343 s, when the tag came on")
     if "end" in part and tag in END:
         n = int(END[tag] * fs)
         for k in long:
@@ -209,8 +236,8 @@ def loadmat(file, *args, repair=None, blame=None, variable_names=None, **options
     if tag is None:
         return real(file, *args, variable_names=variable_names, **options)
     asked = None if variable_names is None else {variable_names} if isinstance(variable_names, str) else set(variable_names)
-    axes = tag in MIRROR and "compass" in choice(repair) or tag in POSTURE and "posture" in choice(repair)
-    more = None if asked is None else sorted(asked | {"fs"} | ({"A", "M", "Aw", "Mw"} if axes and asked - {"p", "fs"} else set()))
+    axes = tag in MIRROR and "compass" in choice(repair) or tag in POSTURE and "posture" in choice(repair) or tag in SLIDING and "offsets" in choice(repair)
+    more = None if asked is None else sorted(asked | {"fs"} | ({"A", "M", "Aw", "Mw", "p"} if axes and asked - {"p", "fs"} else set()))
     plain = {k: v for k, v in options.items() if k != "squeeze_me"}
     m = real(file, *args, variable_names=more, **plain)
     m = fix(m, tag, repair, blame)
@@ -271,7 +298,7 @@ def check(folder):
         if tag in MIRROR or tag == "sw16_133b":
             deep = np.ravel(clean) > 50
             now = dip_spread(m, deep)
-            say(now > 20, f"angle between gravity and the magnetic field: middle half spans {now:.0f} degrees" + (f", repaired {dip_spread(unmirror(m), deep):.0f}" if tag in MIRROR else ", no repair known"))
+            say(now > 20, f"angle between gravity and the magnetic field: middle half spans {now:.0f} degrees" + (f", repaired {dip_spread(unmirror(m), deep):.0f}" if tag in MIRROR else f", repaired {np.subtract(*np.nanpercentile(np.degrees(np.arcsin((unit(m['A'] * 1.) * unit(rezero(m['M'] * 1., clean))).sum(1)))[deep], [75, 25])):.0f}"))
     print(f"{wrong} listed errors are not there")
     return wrong
 
