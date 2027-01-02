@@ -10264,3 +10264,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [T-5788 · Brief hunting click counts inside the Gulf of Maine](theories/current/interior-count.md). No discovery changed. The brief count comparison remains open with either baseline inside the Gulf. The minute change of −0.842 points reproduces. No hearing evidence or progress change.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [T-5789 · Two pairs of gaps](theories/current/two-pairs.md). No discovery changed. The exact rank expectation applies to the same selected calls. No claim of production, perception or progress.
+

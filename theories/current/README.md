@@ -26,6 +26,8 @@
 
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · 386 cases in 81 weeks. Earlier baseline −10.23% (−25.29 to +9.25), last 20 s −3.16% (−19.47 to +13.94). Matching both histories gave −27.15%, with a median −11.79% at shifted times.
 
+[T-5789 · Two pairs of gaps](two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · In 3,312 1+1+3 calls on 56 dates, independently shuffling each pair retains 85.74% of the mean rank association (−.28182 versus −.32869). Each date omission retains at least 82.54%.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
