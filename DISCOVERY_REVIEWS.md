@@ -8421,6 +8421,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-28 · @ormeilu · [#4305](https://github.com/DenisSergeevitch/whales2human/pull/4305) · No discovery changed. [T-3274 · Background carried with slow clicks](experiments/slow-probes/README.md) tests detector recovery over 250 ms on two reused clips. Only May met the five-point threshold. Neither a listener response nor a change to the one-minute result follows. No progress check changed.
 
+2027-01-02 · @maximlafe with Codex · [#5995](https://github.com/DenisSergeevitch/whales2human/pull/5995). No discovery changed. [T-4442 · Moving the noise window](theories/current/second-edge.md) measures a loss of earlier detections on unchanged recordings. The remaining deficit after arrival does not establish a listener response. No progress change.
+
 2026-12-28 · @Serouce · [#4442](https://github.com/DenisSergeevitch/whales2human/pull/4442) · No discovery changed. [Later sound can hide an earlier peak](theories/current/slow-inserts.md) tests the detector in edited audio. It does not retest the minute-scale listener finding.
 
 2026-12-27 · @ormeilu · [#3707](https://github.com/DenisSergeevitch/whales2human/pull/3707) · No discovery changed. [T-3707 · Four apparent replies](theories/current/slow-owners.md) admits both zero and eight credited hits on one reused Norwegian pair. The male who made the marks is unknown. No Listener check or change to the progress bar.
