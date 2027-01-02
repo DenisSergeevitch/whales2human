@@ -1,0 +1,93 @@
+tag-world-between draws
+size=7 Zb level=25 a=259 b=301 difference=-42 ratio=-1.91
+size=7 Zb level=50 a=277 b=283 difference=-6 ratio=-0.27
+size=7 Zb level=75 a=273 b=259 difference=14 ratio=0.65
+size=7 Zf level=25 a=80 b=94 difference=-14 ratio=-1.09
+size=7 Zf level=50 a=78 b=90 difference=-12 ratio=-0.95
+size=7 Zf level=75 a=82 b=87 difference=-5 ratio=-0.39
+size=7 Zs level=25 a=41 b=43 difference=-2 ratio=-0.22
+size=7 Zs level=50 a=31 b=45 difference=-14 ratio=-1.62
+size=7 Zs level=75 a=42 b=33 difference=9 ratio=1.05
+size=7 Zt level=25 a=79 b=93 difference=-14 ratio=-1.09
+size=7 Zt level=50 a=72 b=80 difference=-8 ratio=-0.66
+size=7 Zt level=75 a=76 b=75 difference=1 ratio=0.08
+size=7 Ta level=25 a=129 b=128 difference=1 ratio=0.06
+size=7 Ta level=50 a=152 b=145 difference=7 ratio=0.42
+size=7 Ta level=75 a=158 b=151 difference=7 ratio=0.41
+size=7 Tn level=25 a=139 b=130 difference=9 ratio=0.57
+size=7 Tn level=50 a=164 b=162 difference=2 ratio=0.12
+size=7 Tn level=75 a=161 b=153 difference=8 ratio=0.47
+size=7 S2 level=25 a=129 b=139 difference=-10 ratio=-0.63
+size=7 S2 level=50 a=160 b=156 difference=4 ratio=0.23
+size=7 S2 level=75 a=162 b=160 difference=2 ratio=0.12
+size=7 S20 level=25 a=131 b=140 difference=-9 ratio=-0.57
+size=7 S20 level=50 a=158 b=158 difference=0 ratio=0.00
+size=7 S20 level=75 a=179 b=163 difference=16 ratio=0.90
+size=7 Ck level=25 a=146 b=147 difference=-1 ratio=-0.06
+size=7 Ck level=50 a=135 b=151 difference=-16 ratio=-0.98
+size=7 Ck level=75 a=114 b=106 difference=8 ratio=0.55
+size=7 In level=25 a=101 b=123 difference=-22 ratio=-1.51
+size=7 In level=50 a=120 b=143 difference=-23 ratio=-1.47
+size=7 In level=75 a=136 b=125 difference=11 ratio=0.70
+size=7 Me level=25 a=238 b=287 difference=-49 ratio=-2.30 over
+size=7 Me level=50 a=255 b=296 difference=-41 ratio=-1.88
+size=7 Me level=75 a=296 b=272 difference=24 ratio=1.09
+size=7 Mp level=25 a=185 b=198 difference=-13 ratio=-0.70
+size=7 Mp level=50 a=184 b=223 difference=-39 ratio=-2.04 over
+size=7 Mp level=75 a=225 b=228 difference=-3 ratio=-0.15
+size=7 Oh level=25 a=146 b=178 difference=-32 ratio=-1.86
+size=7 Oh level=50 a=160 b=161 difference=-1 ratio=-0.06
+size=7 Oh level=75 a=165 b=133 difference=32 ratio=1.93
+size=7 Rf level=25 a=95 b=102 difference=-7 ratio=-0.51
+size=7 Rf level=50 a=93 b=109 difference=-16 ratio=-1.16
+size=7 Rf level=75 a=86 b=85 difference=1 ratio=0.08
+size=7 Mr level=25 a=259 b=297 difference=-38 ratio=-1.74
+size=7 Mr level=50 a=268 b=299 difference=-31 ratio=-1.41
+size=7 Mr level=75 a=282 b=298 difference=-16 ratio=-0.72
+SUMMARY size=7 pairs=45 at_or_over_1.96=2
+size=29 Zb level=25 a=146 b=140 difference=6 ratio=0.37
+size=29 Zb level=50 a=171 b=138 difference=33 ratio=1.96
+size=29 Zb level=75 a=158 b=136 difference=22 ratio=1.33
+size=29 Zf level=25 a=100 b=95 difference=5 ratio=0.37
+size=29 Zf level=50 a=112 b=91 difference=21 ratio=1.51
+size=29 Zf level=75 a=100 b=87 difference=13 ratio=0.97
+size=29 Zs level=25 a=58 b=47 difference=11 ratio=1.09
+size=29 Zs level=50 a=49 b=41 difference=8 ratio=0.85
+size=29 Zs level=75 a=54 b=61 difference=-7 ratio=-0.66
+size=29 Zt level=25 a=95 b=89 difference=6 ratio=0.45
+size=29 Zt level=50 a=101 b=81 difference=20 ratio=1.52
+size=29 Zt level=75 a=94 b=84 difference=10 ratio=0.77
+size=29 Ta level=25 a=124 b=137 difference=-13 ratio=-0.83
+size=29 Ta level=50 a=157 b=147 difference=10 ratio=0.60
+size=29 Ta level=75 a=182 b=150 difference=32 ratio=1.83
+size=29 Tn level=25 a=127 b=147 difference=-20 ratio=-1.25
+size=29 Tn level=50 a=155 b=135 difference=20 ratio=1.22
+size=29 Tn level=75 a=175 b=146 difference=29 ratio=1.69
+size=29 S2 level=25 a=130 b=136 difference=-6 ratio=-0.38
+size=29 S2 level=50 a=160 b=147 difference=13 ratio=0.77
+size=29 S2 level=75 a=182 b=146 difference=36 ratio=2.08 over
+size=29 S20 level=25 a=125 b=132 difference=-7 ratio=-0.45
+size=29 S20 level=50 a=167 b=150 difference=17 ratio=1.00
+size=29 S20 level=75 a=185 b=146 difference=39 ratio=2.24 over
+size=29 Ck level=25 a=122 b=160 difference=-38 ratio=-2.35 over
+size=29 Ck level=50 a=134 b=114 difference=20 ratio=1.31
+size=29 Ck level=75 a=120 b=97 difference=23 ratio=1.61
+size=29 In level=25 a=116 b=160 difference=-44 ratio=-2.75 over
+size=29 In level=50 a=133 b=189 difference=-56 ratio=-3.26 over
+size=29 In level=75 a=202 b=206 difference=-4 ratio=-0.21
+size=29 Me level=25 a=249 b=317 difference=-68 ratio=-3.09 over
+size=29 Me level=50 a=258 b=272 difference=-14 ratio=-0.65
+size=29 Me level=75 a=278 b=262 difference=16 ratio=0.74
+size=29 Mp level=25 a=175 b=177 difference=-2 ratio=-0.11
+size=29 Mp level=50 a=190 b=208 difference=-18 ratio=-0.95
+size=29 Mp level=75 a=211 b=222 difference=-11 ratio=-0.56
+size=29 Oh level=25 a=174 b=191 difference=-17 ratio=-0.93
+size=29 Oh level=50 a=157 b=184 difference=-27 ratio=-1.53
+size=29 Oh level=75 a=168 b=140 difference=28 ratio=1.66
+size=29 Rf level=25 a=111 b=102 difference=9 ratio=0.63
+size=29 Rf level=50 a=94 b=103 difference=-9 ratio=-0.66
+size=29 Rf level=75 a=102 b=96 difference=6 ratio=0.44
+size=29 Mr level=25 a=223 b=278 difference=-55 ratio=-2.63 over
+size=29 Mr level=50 a=283 b=249 difference=34 ratio=1.58
+size=29 Mr level=75 a=306 b=251 difference=55 ratio=2.51 over
+SUMMARY size=29 pairs=45 at_or_over_1.96=8

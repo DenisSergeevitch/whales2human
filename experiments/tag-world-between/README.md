@@ -1,14 +1,14 @@
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](between.py) · [Tests](test_between.py) · [Table tests](test_table.py) · [Output](between.txt) · [Checks](checks.txt) · [Worlds](worlds.txt) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
+@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](between.py) · [Tests](test_between.py) · [Table tests](test_table.py) · [Output](between.txt) · [Checks](checks.txt) · [Worlds](worlds.txt) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt) · [The two draws](draws.txt)
 
-# Made-up worlds on these Norwegian tag records, size 29: Zf, Zs, Zt and Rf are not too generous at 50 and at 75
+# Half and three quarters of the way from the clock to locked hunts, nine of the tag bench's eleven control comparisons give too many false alarms in both draws (made-up studies of 29 encounters)
 
 This asks which of the usual comparisons still give about 5% false alarms when nobody responds, in made-up worlds at one quarter, one half and three quarters of the way from the clock to hunts locked by number. The unit is the made-up study. Each cell is 2,000 studies. Each study draws its listeners and strangers from the 29 encounters of the extract, so the cells share whales and are not independent samples of whales.
 
-The headline is size 29, the buzz score, no gap between cues. Holds is the bench's word for a count of 2,000 whose Wilson interval covers 5%. A lower limit above 5% is too generous. An upper limit below 5% is too strict. The comparisons that are not too generous at 50 are Zf (112 and 91 of 2,000, both holds), Zs (49 and 41, both too strict), Zt (101 and 81, both holds) and Rf (94 and 103, both holds). At 75 they are Zf (100 and 87, both holds), Zs (54 and 61, both too strict), Zt (94 and 84, both holds) and Rf (102 and 96, both holds). The other eleven are too generous at both of those levels. Ten of them are too generous in both draws. Ck is too generous because the draws disagree: 134 of 2,000 too generous and 114 of 2,000 holds at 50, and 120 of 2,000 too generous and 97 of 2,000 holds at 75. The plan predicted that Ck holds.
+The headline is size 29, the buzz score, no gap between cues. Holds is the bench's word for a count of 2,000 whose Wilson interval covers 5%. A lower limit above 5% is too generous. An upper limit below 5% is too strict. The comparisons that are not too generous at 50 are Zf (112 and 91 of 2,000, both holds), Zs (49 and 41, both too strict), Zt (101 and 81, both holds) and Rf (94 and 103, both holds). At 75 they are Zf (100 and 87, both holds), Zs (54 and 61, both too strict), Zt (94 and 84, both holds) and Rf (102 and 96, both holds). The other eleven are too generous at both of those levels. Ten of them are too generous in both draws: Zb, which uses no control, and nine of the eleven comparisons that do (Ta, Tn, S2, S20, In, Me, Mp, Oh and Mr). Ck is too generous because the draws disagree: 134 of 2,000 too generous and 114 of 2,000 holds at 50, and 120 of 2,000 too generous and 97 of 2,000 holds at 75. The plan predicted that Ck holds.
 
 Of 68 predictions, 14 were wrong. The word at 50 and at 75 for Ck was predicted "holds", and the word at 75 for Zt was predicted "too strict". The counts were predicted to fall for Zb, Zf, Zs, Zt, Me and Rf, and to rise for Ta, S20 and Mr. Each of those nine is does-not-rise. The plan says "The two draws are predicted to share it." Ck's draws do not, at 50 and at 75. The headline named Zf, Zs, Zt, Ck and Rf as not too generous at 50, and the same five at 75 with Zt too strict. The ten comparisons other than those five are too generous at both levels, as the last sentence of the headline said.
 
-Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. Each middle level has two draws, and the run is the buzz score, cue buzz, with no gap rule. A comparison that holds here is not shown to be safe on real pairs. Rf holds in these cells because the reference uses the same locks, and that does not say Rf is safe on a real pair, where the companion shares hunts with the listener and the strangers of the reference do not.
+Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. Each middle level has two draws, and at size 29 they differ by more than their study seeds alone would give in 8 of 45 pairs of counts, so two draws do not show how far a third would lie. The run is the buzz score, cue buzz, with no gap rule. A comparison that holds here is not shown to be safe on real pairs. Rf holds in these cells because the reference uses the same locks, and that does not say Rf is safe on a real pair, where the companion shares hunts with the listener and the strangers of the reference do not.
 
 ## The worlds and where they sit
 
@@ -246,6 +246,16 @@ Three level words at size 29 do depend on one draw. In at 25 is too generous bec
 | 50 | Ck | 134/2000 too-generous | 114/2000 holds | too-generous |
 | 75 | Ck | 120/2000 too-generous | 97/2000 holds | too-generous |
 
+### Are two draws enough?
+
+Added by the supervisor after the results were seen; it is not in the plan. [`draws.py`](draws.py) reads `between.txt` and asks, for each comparison at each middle level, whether the counts of draw a and draw b differ by more than two samples of one rate would: it divides the difference by the spread of a difference of two counts of 2,000 studies and marks a ratio at or over 1.96. From the seeds alone about 1 pair in 20 would be marked, which is 2 of 45.
+
+At size 7, 2 of 45 pairs are marked: Me at 25 (238 against 287, ratio −2.30) and Mp at 50 (184 against 223, −2.04). At size 29, 8 of 45 are: Ck at 25 (122 against 160, −2.35), In at 25 (116 against 160, −2.75), Me at 25 (249 against 317, −3.09), Mr at 25 (223 against 278, −2.63), In at 50 (133 against 189, −3.26), S2 at 75 (182 against 146, 2.08), S20 at 75 (185 against 146, 2.24) and Mr at 75 (306 against 251, 2.51). So at size 29 which hunts are locked moves some counts by more than the seeds do. Two draws of the locks are then too few to say where a third would lie, and a count at a middle level is one world's count, not the level's.
+
+The two pairs that decide the word for Ck are not among them: 134 against 114 at 50 has a ratio of 1.31 and 120 against 97 at 75 has 1.61. Seeds alone can give those differences, so this run does not tell whether Ck is too generous at 50 and at 75 or holds there. The rule fixed in the plan calls the level too generous, and that stays the reading.
+
+The comparisons of one cell are read on the same 2,000 studies, so the 45 pairs are not 45 separate trials. The count is a description, not a test.
+
 ## What holds by construction
 
 Rf draws its reference from strangers placed by the same locks as the stranger whose cues are scored. With nothing planted, the cue and the reference are exchangeable in these worlds. [The bench](../../tools/tag-onset-bench.md) calls Rf "a check that the program is fair, until a response is planted".
@@ -341,7 +351,7 @@ This is a check of methods on made-up worlds. It is exploratory. It claims nothi
 
 A comparison that holds here is not shown to be safe on real pairs. One that fails here at a level real pairs reach has a named reason to be distrusted there. The two encounters over the middle of the scale sit nearest 50 and 75. At size 29, Ta, Tn, S2, S20, In, Me, Mp, Oh and Mr are too generous at both of those levels, in both draws. The plan's reason is that the control can leave the hunt fraction: a shift, a turn, another second of the same third, or the same fraction of another hunt. Ck is too generous at those two levels in draw a only. Zb is too generous there too, and it was already too generous at 0 and at 100. Zb uses no control, so the hunt-fraction story is not its reason. These are explanations of counts on made-up studies.
 
-Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. The run has two draws at each middle level, not a larger set of lock patterns. It is one score, buzz against buzz, with no gap rule.
+Locking whole hunts is one way of many to sit between the two worlds. Real companions may share parts of every hunt instead. Two real encounters set the target, and #5677 is a description on used dates. The strangers never shared a sea hour with the listener. The run has two draws at each middle level, not a larger set of lock patterns, and at size 29 the draws differ by more than their seeds in 8 of 45 pairs of counts ([above](#are-two-draws-enough)). It is one score, buzz against buzz, with no gap rule.
 
 ## Counted once more
 
@@ -375,14 +385,17 @@ python3 -I experiments/tag-world-between/between.py worlds
 python3 -I experiments/tag-world-between/recount.py
 python3 -I experiments/tag-world-between/between.py --jobs 12
 python3 -I experiments/tag-world-between/table.py
+python3 -I experiments/tag-world-between/draws.py
 ```
 
 ## Credits
 
 Sound: Alec Burslem, Patrick Miller and Saana Isojunno, and the Norwegian field and acoustic teams, [S2648R](../../SOURCES.md), CC BY 4.0, as [the bench](../../tools/tag-onset-bench.md) credits them. The program reads the committed extract and checks its SHA-256 before using it.
 
-The parents are [T-5605](../../tools/tag-onset-bench.md), the bench, and [T-5632](../tag-bench-runs/README.md), the runs and the nearer-side count. [#5677](https://github.com/DenisSergeevitch/whales2human/pull/5677) (track T-5677, not on main) supplied the two target levels, 0.57 and 0.84. The supervisor ran the full command, on 12 processes and on 7, and ran the recount. The tables and this page were written afterwards from the outputs. No study was run again.
+The parents are [T-5605](../../tools/tag-onset-bench.md), the bench, and [T-5632](../tag-bench-runs/README.md), the runs and the nearer-side count. [#5677](https://github.com/DenisSergeevitch/whales2human/pull/5677) (track T-5677, not on main) supplied the two target levels, 0.57 and 0.84. The supervisor ran the full command, on 12 processes and on 7, wrote and ran the recount, and afterwards wrote `draws.py` and the section on the two draws. The tables and this page were written afterwards from the outputs. No study was run again.
 
 ## Next steps
 
 The first next step is the mismatch that was not run. Take the cues from a world at a level above 0, and place the reference strangers by the clock. That is the shape of a real pair: the companion shares hunts with the listener, and the strangers of the reference do not. This page does not choose a comparison for that pair.
+
+The second is more draws of the locks at size 29, at 50 and at 75, to see how far the counts of one level spread and on which side Ck falls.
