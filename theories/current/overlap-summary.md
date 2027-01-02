@@ -1,6 +1,6 @@
-# T-NEWPR · When one whale starts a coda over another's: what held, what fell, what is open
+# T-5819 · When one whale starts a coda over another's: what held, what fell, what is open
 
-@spacecatburrito with Claude Code · [#NEWPR](https://github.com/DenisSergeevitch/whales2human/pull/NEWPR) · 2 January 2027 · Summary of 98 pages, no new analysis
+@spacecatburrito with Claude Code · [#5819](https://github.com/DenisSergeevitch/whales2human/pull/5819) · 2 January 2027 · Summary of 98 pages, no new analysis
 
 **When one sperm whale starts a coda while another's is still sounding, no page here shows that either whale reacts to it. Differences afterwards were seen, but timing may explain them, the cases are few, or the page leaves them open. From 2014 to 2016 tagged whales that had come in over another called again within four seconds more often. After an overlap in either order a tagged whale's next coda had the other's type slightly more often, and after overlapping calls of others tagged whales dived less often. A companion that starts within a second of a tagged whale's coda is less often the next to call than both whales' own rhythms foretell, on 13 dates off Dominica, but in three planned checks the range reaches zero. If the annotators tell the callers apart rightly, overlaps are more common than chance, but by how much depends on how chance is worked out, and on the tags of S19A nearly all of the excess starts within half a second of the tagged whale's coda.** None of this shows that whales ignore each other. Most tests could have missed a small reaction, and a stop at once could hardly be tested.
 

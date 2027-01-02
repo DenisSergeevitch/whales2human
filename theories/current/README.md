@@ -77,6 +77,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Does the next marked return avoid the latest outside form? | [Recent form audit](recent-form-veto.md) |
 | Does the other call help predict the next click count or type? | [Coda choice](coda-choice-summary.md) |
 | Does the order of a whale's codas carry anything beyond repetition? | [Order of codas](order-summary.md) |
+| Does anything follow when one whale starts a coda over another's? | [Overlapping codas](overlap-summary.md) |
 | Does close click timing within an overlap predict a new repeat? | [Focal repetition](s01-overlap-click-repair.md) · 105 overlaps, only two dates with adequate support per proximity class. |
 | Do short click gaps predict extra projected closing? | [Projected pair motion](mauritius-relative-motion.md) · [#3924](https://github.com/DenisSergeevitch/whales2human/pull/3924) |
 | Which questions about calls between whales can the public recordings test at all? | [Twelve questions and their candidates](testable-questions.md) · [#5071](https://github.com/DenisSergeevitch/whales2human/pull/5071) |
