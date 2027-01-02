@@ -10268,3 +10268,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [T-5790 · How much do the other five marks add?](theories/failed/weakest-mark.md). No discovery changed. Replayed all 18 commitments and reproduced the T-3615 product and constant Brier scores. The stronger matched ordering prediction failed. README and progress unchanged.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
+

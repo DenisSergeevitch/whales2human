@@ -16,6 +16,8 @@
 
 [T-5790 · How much do the other five marks add?](weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · Among 1,944 comparisons with one survivor, 982 wins, 170 ties and 792 losses. Equal mixtures 54.9% against 50%, 53.3–59.6% after omitting one mixture.
 
+[T-5791 · Finder thresholds in other recordings](finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · Thresholds calibrated on 82 repeated files. In 61 and 53 other files earlier calls recovered rose by 12 and 11, hunting finds went from 40 to 24 and 15 to 32. Equalizing to 17 in round two leaves one extra earlier call.
+
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
