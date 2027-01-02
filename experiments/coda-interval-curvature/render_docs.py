@@ -381,7 +381,7 @@ def render_theory(res: Dict[str, Any]) -> str:
         )
 
     lines: List[str] = [
-        "# T-NEW · Does within-coda log-ICI quadratic curvature (`5 <= n <= 10`) show a consistent cross-ocean sign beyond the terminal gap?",
+        "# T-5913 · Does within-coda log-ICI quadratic curvature (`5 <= n <= 10`) show a consistent cross-ocean sign beyond the terminal gap?",
         "",
         headline,
         "",

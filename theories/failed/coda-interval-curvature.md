@@ -1,4 +1,4 @@
-# T-NEW · Does within-coda log-ICI quadratic curvature (`5 <= n <= 10`) show a consistent cross-ocean sign beyond the terminal gap?
+# T-5913 · Does within-coda log-ICI quadratic curvature (`5 <= n <= 10`) show a consistent cross-ocean sign beyond the terminal gap?
 
 **Not consistent across oceans or interior gaps (`HETEROGENEOUS_OR_TERMINAL_ONLY_OR_NULL`):** across the 12 non-overlapping primary cohorts (`23,865` unique codas, `5 <= n <= 10`), orthogonal log-ICI quadratic curvature fails the pre-registered cross-ocean and interior-persistence gates. Full-coda curvature (`kappa_full`) shows extreme heterogeneity (`mu_RE = +0.07694`, normal RE CI `[+0.01066, +0.14323]`, **Hartung-Knapp 95% CI `[-0.03557, +0.18946]`, `p_HK = 0.1605`**, `Q = 1536.32`, `I^2 = 99.3%`; `6` `U_SHAPED` vs. `3` `INVERTED_U`), and excluding the terminal gap collapses interior-only curvature (`kappa_int`) to null (`mu_RE = +0.01526`, RE CI `[-0.02618, +0.05671]`, **HK 95% CI `[-0.05923, +0.08975]`, `p_HK = 0.6608`**).
 
