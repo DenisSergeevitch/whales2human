@@ -1,0 +1,30 @@
+earlier {'gulf': 3243, 'pacific': 1951}
+gulf total eligible file_overlap ambiguous matched reused continuations files encounters
+clear 3381 2740 2509 0 31 0 1 1 1
+1ms 3381 2740 2509 0 31 0 1 1 1
+9plus 236 236 210 0 25 0 1 1 1
+shift -1 3381 2740 2509 0 0 0 0 0 0
+shift 1 3381 2740 2509 0 0 0 0 0 0
+doubtful 1471 1006 905 0 16 0 1 1 1
+echo_copy 382 181 172 0 3 0 0 0 0
+likely 1618 1236 1126 0 17 0 0 0 0
+piece_of_a_row 617 460 413 0 13 0 1 1 1
+second_path 154 112 109 0 1 0 0 0 0
+ID part:line encounter k n1 n2 m extra1_ms extra2_ms max_reader_difference_ms
+G3367 1:1617 77 9 13 13 12 379.3 379.3 0.0
+review G3367 dep03_s6 20190810_025714 through 13 from catalogue end ms 587.6 587.6 other rows sharing a later mark [] earlier words ('wrong', '10', '3', 'wrong')
+pacific total eligible file_overlap ambiguous matched reused continuations files encounters
+clear 2647 2052 1290 0 33 0 1 1 1
+1ms 2647 2052 1290 0 33 0 1 1 1
+9plus 552 552 274 0 31 0 1 1 1
+shift -1 2647 2052 1290 0 0 0 0 0 0
+shift 1 2647 2052 1290 0 0 0 0 0 0
+doubtful 1036 733 461 0 8 0 0 0 0
+echo_copy 708 406 224 0 1 0 0 0 0
+likely 1485 1150 772 0 23 0 2 2 2
+piece_of_a_row 661 482 353 0 6 0 1 1 1
+second_path 116 93 73 0 1 0 0 0 0
+ID part:line encounter k n1 n2 m extra1_ms extra2_ms max_reader_difference_ms
+P1902 2:1051 187 9 16 13 12 145.5 145.5 0.1
+review P1902 phr_b_13 20200607_203115 through 13 from catalogue end ms 200.7 200.6 other rows sharing a later mark [] earlier words ('right', '16', '0', 'no forecast')
+prediction held True

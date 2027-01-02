@@ -8,6 +8,8 @@ A [forecast after three clicks](../failed/hearing-the-middle.md) tested later so
 
 The [May waveform audit](may-boundaries.md) found no clear contradiction but missed one of three marked continuations in matched windows. The boundary question remains open.
 
+[Two clear catalogue entries](../../experiments/clear-endings/README.md) end at nine marks where both earlier readers agree through thirteen. G3367 and P1902 give two places to check the sound. The readers share their first nine clicks and cannot establish who made the next four.
+
 The [W01 advance-warning sensitivity](w01-tail-omission.md) finds that at least 41 of 354 targeted Pacific endpoint corrections would erase its difference from Dominica. The calculation uses spent date summaries. Continuous audio is needed to measure omitted marks.
 
 [Which Pacific endings to check first](../../experiments/w01-audit-budget/README.md) · [#5604](https://github.com/DenisSergeevitch/whales2human/pull/5604). With Dominica fixed, 28 clean checks on 16 dates would rule out the single added mark explanation even if one year of checks were unusable. The next step is to locate continuous audio for those dates. No endings were reviewed.
