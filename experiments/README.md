@@ -185,6 +185,8 @@
 
 [T-5072 · Count versus prior movement](still-rank/README.md) · [#5246](https://github.com/DenisSergeevitch/whales2human/pull/5246) · [Plan](still-rank/plan.md) · [Scores](still-rank/result.txt)
 
+[T-5903 · Selective copies of a completed call](../theories/current/selective-copies.md) · [#5903](https://github.com/DenisSergeevitch/whales2human/pull/5903) · [Plan](selective-copies/plan.md) · [Program](selective-copies/analysis.py) · [Output](selective-copies/result.txt). Of 1,017 turns, at most 205 fit duration and 43 fit the individual gaps with the same count and rhythm. Own history permits 690 and 378.
+
 [T-5203, T-4561 timing and date audit](clan-packing-resolution-dates/results.md), [plan](clan-packing-resolution-dates/plan.md), [output](clan-packing-resolution-dates/summary.txt). With S02 under WHALES_DATA_DIR run `python3 -I experiments/clan-packing-resolution-dates/analyze.py` and `python3 -I experiments/clan-packing-resolution-dates/recount.py`. Both reproduce EXPANSION and give joint FAIL (+0.6786, p = 0.1095).
 [T-2565 follow-up - Air-gun upper-tail and reacting-minority audit](air-gun-minority-tail/results.md), [Plan](air-gun-minority-tail/plan.md), [Summary](air-gun-minority-tail/summary.txt). Run `python3 -I experiments/air-gun-minority-tail/analyze.py --no-write` and `python3 -I experiments/air-gun-minority-tail/recount.py` offline (Python 3.11+ standard library). Expect `NO_TAIL_EXCESS` on 7,965 heard vs 5,221 deaf recordings (48 heard calendar weeks, 49 combined shot weeks, 50 two-way jackknife weeks); weighted mean excludes reacting minorities down to `p* = 0.35` (8 ms delay) and `p* = 0.50` (1-in-20 pause), while smaller minorities (`<= 25%` delay, `<= 35%` pause) remain open.
 

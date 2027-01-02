@@ -168,6 +168,8 @@
 
 2026-12-31 · @AlexandrYZ · [#5354](https://github.com/DenisSergeevitch/whales2human/pull/5354) · No discovery changed. [T-5354 · Quiet clicks](theories/failed/quiet-midpoint.md) failed the prediction of a 2 ms delay at both recorders. This comparison of retained peaks cannot establish emission time or a listener response. Progress unchanged.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5903](https://github.com/DenisSergeevitch/whales2human/pull/5903) · No discovery changed. [T-5903](theories/current/selective-copies.md) · Of 1,017 turns, at most 205 fit duration and 43 fit the individual gaps with the same count and rhythm. Own history permits 690 and 378. These are upper bounds under a realized budget. They neither measure copying nor retest the uniform simulation.
+
 2027-01-01 · @ivanbaluta · [#5504](https://github.com/DenisSergeevitch/whales2human/pull/5504) · No discovery changed. [T-5504 · Central pressure and background at weak marks](theories/current/side-level.md) found no majority for either component at the 12 low ratios in [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503). The two subsets occupy different time blocks.
 
 2026-12-29 · @AlexandrYZ · [#5034](https://github.com/DenisSergeevitch/whales2human/pull/5034) · No discovery changed. [T-5034 · Bearing scatter](theories/failed/bearing-scatter.md) missed the predicted 0.2° excess at both arrays. Scatter of retained clicks does not test [shared course](discoveries/shared-course.md) or listener behaviour. Progress unchanged.
