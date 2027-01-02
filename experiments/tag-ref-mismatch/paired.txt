@@ -1,0 +1,42 @@
+tag-ref-mismatch paired
+PAIR group=clock cue=L25a ref=W0 size=7 matched=95/2000 other=83/2000 both=63 more=20 fewer=32 p=0.1263
+PAIR group=clock cue=L25a ref=W0 size=29 matched=111/2000 other=97/2000 both=81 more=16 fewer=30 p=0.0541
+PAIR group=clock cue=L25b ref=W0 size=7 matched=102/2000 other=113/2000 both=77 more=36 fewer=25 p=0.2000
+PAIR group=clock cue=L25b ref=W0 size=29 matched=102/2000 other=106/2000 both=81 more=25 fewer=21 p=0.6587
+PAIR group=clock cue=L50a ref=W0 size=7 matched=93/2000 other=110/2000 both=61 more=49 fewer=32 p=0.0748
+PAIR group=clock cue=L50a ref=W0 size=29 matched=94/2000 other=125/2000 both=68 more=57 fewer=26 p=0.0009 marked-at-.05/40
+PAIR group=clock cue=L50b ref=W0 size=7 matched=109/2000 other=124/2000 both=75 more=49 fewer=34 p=0.1239
+PAIR group=clock cue=L50b ref=W0 size=29 matched=103/2000 other=104/2000 both=76 more=28 fewer=27 p=1.0000
+PAIR group=clock cue=L75a ref=W0 size=7 matched=86/2000 other=129/2000 both=68 more=61 fewer=18 p=0.0000 marked-at-.05/40
+PAIR group=clock cue=L75a ref=W0 size=29 matched=102/2000 other=136/2000 both=84 more=52 fewer=18 p=0.0001 marked-at-.05/40
+PAIR group=clock cue=L75b ref=W0 size=7 matched=85/2000 other=101/2000 both=48 more=53 fewer=37 p=0.1133
+PAIR group=clock cue=L75b ref=W0 size=29 matched=96/2000 other=101/2000 both=63 more=38 fewer=33 p=0.6353
+PAIR group=clock cue=W1 ref=W0 size=7 matched=83/2000 other=144/2000 both=60 more=84 fewer=23 p=0.0000 marked-at-.05/40
+PAIR group=clock cue=W1 ref=W0 size=29 matched=90/2000 other=117/2000 both=73 more=44 fewer=17 p=0.0007 marked-at-.05/40
+PAIR group=hunt-number cue=W0 ref=W1 size=7 matched=109/2000 other=113/2000 both=72 more=41 fewer=37 p=0.7343
+PAIR group=hunt-number cue=W0 ref=W1 size=29 matched=105/2000 other=93/2000 both=67 more=26 fewer=38 p=0.1686
+PAIR group=hunt-number cue=L25a ref=W1 size=7 matched=95/2000 other=84/2000 both=52 more=32 fewer=43 p=0.2480
+PAIR group=hunt-number cue=L25a ref=W1 size=29 matched=111/2000 other=77/2000 both=61 more=16 fewer=50 p=0.0000 marked-at-.05/40
+PAIR group=hunt-number cue=L25b ref=W1 size=7 matched=102/2000 other=109/2000 both=66 more=43 fewer=36 p=0.4999
+PAIR group=hunt-number cue=L25b ref=W1 size=29 matched=102/2000 other=98/2000 both=70 more=28 fewer=32 p=0.6989
+PAIR group=hunt-number cue=L50a ref=W1 size=7 matched=93/2000 other=87/2000 both=62 more=25 fewer=31 p=0.5044
+PAIR group=hunt-number cue=L50a ref=W1 size=29 matched=94/2000 other=85/2000 both=67 more=18 fewer=27 p=0.2327
+PAIR group=hunt-number cue=L50b ref=W1 size=7 matched=109/2000 other=97/2000 both=72 more=25 fewer=37 p=0.1619
+PAIR group=hunt-number cue=L50b ref=W1 size=29 matched=103/2000 other=93/2000 both=80 more=13 fewer=23 p=0.1325
+PAIR group=hunt-number cue=L75a ref=W1 size=7 matched=86/2000 other=100/2000 both=67 more=33 fewer=19 p=0.0704
+PAIR group=hunt-number cue=L75a ref=W1 size=29 matched=102/2000 other=110/2000 both=83 more=27 fewer=19 p=0.3020
+PAIR group=hunt-number cue=L75b ref=W1 size=7 matched=85/2000 other=83/2000 both=57 more=26 fewer=28 p=0.8919
+PAIR group=hunt-number cue=L75b ref=W1 size=29 matched=96/2000 other=87/2000 both=72 more=15 fewer=24 p=0.1996
+PAIR group=other-locks cue=L25a ref=L25b size=7 matched=95/2000 other=83/2000 both=58 more=25 fewer=37 p=0.1619
+PAIR group=other-locks cue=L25a ref=L25b size=29 matched=111/2000 other=92/2000 both=74 more=18 fewer=37 p=0.0145 marked-at-.05
+PAIR group=other-locks cue=L25b ref=L25a size=7 matched=102/2000 other=131/2000 both=77 more=54 fewer=25 p=0.0015 marked-at-.05
+PAIR group=other-locks cue=L25b ref=L25a size=29 matched=102/2000 other=127/2000 both=86 more=41 fewer=16 p=0.0013 marked-at-.05
+PAIR group=other-locks cue=L50a ref=L50b size=7 matched=93/2000 other=101/2000 both=61 more=40 fewer=32 p=0.4096
+PAIR group=other-locks cue=L50a ref=L50b size=29 matched=94/2000 other=104/2000 both=68 more=36 fewer=26 p=0.2529
+PAIR group=other-locks cue=L50b ref=L50a size=7 matched=109/2000 other=123/2000 both=75 more=48 fewer=34 p=0.1507
+PAIR group=other-locks cue=L50b ref=L50a size=29 matched=103/2000 other=126/2000 both=81 more=45 fewer=22 p=0.0067 marked-at-.05
+PAIR group=other-locks cue=L75a ref=L75b size=7 matched=86/2000 other=116/2000 both=66 more=50 fewer=20 p=0.0004 marked-at-.05/40
+PAIR group=other-locks cue=L75a ref=L75b size=29 matched=102/2000 other=122/2000 both=89 more=33 fewer=13 p=0.0045 marked-at-.05
+PAIR group=other-locks cue=L75b ref=L75a size=7 matched=85/2000 other=82/2000 both=54 more=28 fewer=31 p=0.7948
+PAIR group=other-locks cue=L75b ref=L75a size=29 matched=96/2000 other=81/2000 both=68 more=13 fewer=28 p=0.0275 marked-at-.05
+SUMMARY cells=40 marked-at-.05=13 of-which-at-.05/40=7
