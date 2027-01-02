@@ -59432,7 +59432,10 @@ Its float cross-check reports the one spent tail that sits exactly on the
 
 ## T-360 Joint search
 
+[T01 · Rapid clicks on two tags](../theories/failed/rapid-copy.md#replay) · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753) · [Method](rapid-copy/PLAN.md) · [Results](rapid-copy/results.txt). Run `python3 -I experiments/rapid-copy/arrival.py /path/to/clall.txt`. Including 259, 51 of 673 cases had enough marks and the one match was ambiguous.
+
 [Travel time on both sides of the comparison](joint-search-arrival/README.md#counts-and-replay) · [Plan](joint-search-arrival/plan.md) · [#5025](https://github.com/DenisSergeevitch/whales2human/pull/5025).
+
 The same CSV gives 2/32 vs 7.97% and 14/97 vs 11.79% after restricting
 both arms to windows where sound sent at the start would arrive too late.
 
@@ -71635,6 +71638,8 @@ python3 -I experiments/s19a-coda-ipi-vs-duration/check.py --data-dir "$D" --scor
 Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `+0.0441`, exact `p = 0.6860`, `13` days), and `CHECK_PASS max_diff=7.105e-15`.
 
 ## After a call, who goes down
+
+[T-4413 · Two descents before a shared coda](pinchy-fork-opening/README.md) · [#5749](https://github.com/DenisSergeevitch/whales2human/pull/5749) · On the one linked opening among 21 entries, both tags were already descending before the coda. The later direction averages were positive.
 
 **Can a second tag supply the caller's movement?** [T-4413 coverage audit](paired-surface/README.md) · [#5567](https://github.com/DenisSergeevitch/whales2human/pull/5567) · @Billibonk with OpenAI Codex. One candidate in 21 receiver entries, none among the nine surface entries. Use the same `T` and `D` as below, with only 090a/b and 091a/b required from S06.
 
