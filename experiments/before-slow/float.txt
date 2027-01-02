@@ -1,0 +1,3 @@
+2022 listed 3654 ('admitted', 2073672) ('candidates', 769341) ('files', 3609) ('pair', 2731) ('pair_B', 1173) ('raw', np.int64(2193708)) ('single', 21763) ('single_B', 9712)
+2023 listed 3030 ('admitted', 2016129) ('candidates', 709602) ('files', 3003) ('pair', 2132) ('pair_B', 1092) ('raw', np.int64(2126855)) ('single', 17542) ('single_B', 8895)
+2024 listed 2695 ('admitted', 1479456) ('candidates', 592685) ('files', 2670) ('pair', 1908) ('pair_B', 743) ('raw', np.int64(1639373)) ('single', 20780) ('single_B', 6136)
