@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5759 · Intervening starts on two peak lists](../theories/current/paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [Plan](paired-openings/plan.md) · [Script](paired-openings/check.py). Run `python3 -IB experiments/paired-openings/check.py DATA` on eight S04 originals. Expect 29/34 openings and 2/3 complete interruptions against none at 20 displaced clocks.
+
 [T-1762 follow-up · Four geometries of a five-click mirror decoder](coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758) · Frozen log direction decoder 98.01% on later Dominica versus 53.59% on a separately recorded historical Pacific subset; all four fixed scales fail the absolute transport gate. Retrospective method-only check. [Plan](coda-mirror-scale/protocol/SCALE-TRANSFER.md) · [Replay](coda-mirror-scale/replay.py).
 
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
