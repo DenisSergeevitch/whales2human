@@ -1,6 +1,6 @@
-# NEW · The project's coda patterns, counted again on 6,434 codas from the new lists
+# T-5808 · The project's coda patterns, counted again on 6,434 codas from the new lists
 
-2 January 2027 · @Tenischev with Claude Code · [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) · [Tables and programs](../../experiments/patterns-again/README.md) · [Replay](../../experiments/README.md#known-patterns-on-the-new-codas)
+2 January 2027 · @Tenischev with Claude Code · [#5808](https://github.com/DenisSergeevitch/whales2human/pull/5808) · [Tables and programs](../../experiments/patterns-again/README.md) · [Replay](../../experiments/README.md#known-patterns-on-the-new-codas)
 
 **Most patterns hold in new places. Two belong to one clan of Dominica only.** Many patterns of this project were first found in the catalogue of Dominica. We now have 6,028 clear codas from the [Gulf of Mexico and the Pacific Islands](../../discoveries/coda-catalogue.md) and [406 from Blake Escarpment and Ladd Seamount](../../discoveries/coda-new-places.md), 138 of them on earlier lists of others. We asked of ten patterns whether they show there, too. **Exploratory: all tables were known to us and nothing was locked.** It is no finding about meaning, callers or listeners.
 
@@ -65,7 +65,7 @@ With the gaps of each coda in another order it would be 8 to 11, 1 to 4 and 0 to
 
 - **Is it only the mean shape?** If codas of a place are on average slow at both ends, mixing their gaps would make such codas, too (last column). Over 6, 7 and 8 clicks together the real ones have it more often, by these points of 100: Gulf **+22.0** (16.3 to 25.7), Pacific Islands **+14.2** (8.6 to 18.9), Blake Escarpment +11.8 (5.1 to 17.5), Ladd Seamount +13.0 (3.0 to 22.1), EC1 **+14.4** (10.5 to 18.4). EC2 has nothing: +.3 (−3.2 to +5.0). So the turn is in the single coda.
 - **Do ordinary rows have it?** Yes, but less. Codas are above pieces of rows by 17.4 in the Gulf (5.0 to 26.3) and 9.4 in the Pacific (1.2 to 17.8).
-- **Did our grades pick it?** Another program of ours ([own-clicks](../../discoveries/own-clicks.md)) wrote down all rows without grades, hunting among them. In the Gulf its rows still have the turn, +12.8 over mixed gaps (8.1 to 16.6). **In the Pacific they do not,** +2.4 (−1.5 to +6.0). So there the shape depends on which rows one calls codas.
+- **Did our grades pick it?** Another program of ours ([own-clicks](../../discoveries/own-clicks.md)) wrote down all rows without grades, hunting among them. In the Gulf its rows still have the turn, +12.8 over mixed gaps (8.1 to 16.6), but not surely more than pieces of rows (+5.5, −4.6 to +12.2). **In the Pacific they do not,** +2.4 (−1.5 to +6.0). So there the shape depends on which rows one calls codas.
 - **Is it a few days or one recorder?** Without the three richest days the Gulf has 54 of 100 with six clicks, the Pacific Islands 35, EC1 42. All ten Gulf recorders with 30 codas or more have it, from 19 to 73 of 100. That is a wide spread, so groups of whales may differ.
 
 **Who saw it before?** T-1762 found "ends against middle" as one part of the outline that three seas share, and [T-2957](cross-ocean-coda-linear-vs-curved-contour.md) asked for bends in the small errors around a rhythm. [T-4101](coda-interiors.md) could not forecast the middle of a coda from its ends. We found no page that counts this shape in single codas. In the Gulf our ["gets faster"](../../discoveries/coda-new-places.md#three-rhythms-that-stand-out) is in part the same codas.
