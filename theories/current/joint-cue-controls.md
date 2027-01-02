@@ -103,6 +103,14 @@ the original T-269 reply window. On the seven development dates, 138 of
 window. The corresponding permutation count is 487 of 502. The window
 check leaves the forecast verdict unchanged.
 
+[When a cue is also a reply](../../experiments/fixed-reply-histories/README.md),
+keeping all answers and prior self tempos fixed reduces those counts
+to 19 and 179. On the six later dates, no rotation can change a tempo
+and within-class permutations can change 15 of 163 cues. Recomputing
+delays and recent tempo across all 34,560 later assignments keeps the
+gain negative against the shared-tempo baseline. Omitting 12 May 2016
+reverses the observed sign.
+
 Before scoring, list what a proposed control must keep fixed. Count the
 positions it can change, including after recipient history enters the cue.
 If unchanged draws alone exhaust the tail budget, report that limit.

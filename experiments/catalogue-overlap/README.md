@@ -33,9 +33,12 @@ A neighbor means a different catalogue start in the **same recording**, more tha
 
 ## Replay and evidence limits
 
-Use Python 3.12 and set EXTERNAL to a directory containing the two unmodified files recordings.csv and codas-gulf.csv from [the submitted revision](https://github.com/Tenischev/whales2human/tree/54fc596a9207bfcf1d7a3f5e183f77f567b7960a/experiments/coda-catalogue). The other three inputs come from this checkout. See [the input hashes](inputs.sha256) and [plan with original credits](plan.md). The replay reads the pinned files offline, runs both implementations in a temporary directory, prints the counts and checks both result hashes. From the repository root run
+Use Python 3.12 and set EXTERNAL to a directory containing the two unmodified files recordings.csv and codas-gulf.csv from [the submitted revision](https://github.com/Tenischev/whales2human/tree/54fc596a9207bfcf1d7a3f5e183f77f567b7960a/experiments/coda-catalogue). The replay can read the other three inputs from this checkout. See [the input hashes](inputs.sha256) and [plan with original credits](plan.md). The replay reads the pinned files offline, runs both implementations in a temporary directory, prints the counts and checks both result hashes.
+
+Also stage [known-faults.csv at the original revision](https://github.com/DenisSergeevitch/whales2human/blob/61a95563893282cb18e1f43d872d6a154de16358/tools/known-faults.csv) in the same directory. The current ledger includes a later Norway entry. A staged copy of any input takes precedence. All original SHA-256 checks still apply. In a clone containing the historical commit, set EXTERNAL to the directory with the source files and run
 
 ```sh
+git show 61a95563893282cb18e1f43d872d6a154de16358:tools/known-faults.csv > "$EXTERNAL/known-faults.csv"
 python3.12 -IB experiments/catalogue-overlap/replay.py "$EXTERNAL"
 ```
 
