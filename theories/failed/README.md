@@ -91,6 +91,8 @@
 
 [T-1522 · Recent neighbour course and focal turns](adeon-neighbour-course-bend-retention.md) · [#5403](https://github.com/DenisSergeevitch/whales2human/pull/5403). The fixed forecast lost to both controls on 54 cases.
 
+[T-5863 · A change of pace across Pacific clans](clan-bends.md) · [#5863](https://github.com/DenisSergeevitch/whales2human/pull/5863) · PALI and PO cleared both lengths. Three of five missed, or four of six with the pooled gate. Restoring 193 coarse rows changes neither verdict.
+
 [T-2748 · Overlap after a slow series](slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · Among 766 pairs only 133 could change overlap by rotating one train. The fixed increase worsened the forecast.
 
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
