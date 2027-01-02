@@ -1,0 +1,29 @@
+incident edges outside and inside list 80 88
+cut=inf edges=508 total=470154.355561 max_kept=465557.666374 must_lose=0.0097770
+largest size=428 SSE=80780.607177..382080.002650
+cut=inf edges=507 total=416525.017297 max_kept=411928.328110 must_lose=0.0110358
+largest size=427 SSE=27151.268913..328450.664385
+omit none outside_share=0.8313798
+omit sw078 outside_share=0.8190224
+omit sw090 outside_share=0.6720303
+omit sw091 outside_share=0.8277401
+omit sw119 outside_share=0.9414487
+omit sw133 outside_share=0.8381190
+omit sw090+sw091 outside_share=0.6515820
+cut=27.753450 edges=508 total=66454.102348 max_kept=62155.103271 must_lose=0.0646913
+cut=27.753450 edges=507 total=66417.014083 max_kept=62118.015006 must_lose=0.0647274
+omit none outside_share=0.8315298
+omit sw078 outside_share=0.8457632
+omit sw090 outside_share=0.7347140
+omit sw091 outside_share=0.8187792
+omit sw119 outside_share=0.8563142
+omit sw133 outside_share=0.8315347
+omit sw090+sw091 outside_share=0.5621336
+cap=0.1 above=231 closest_distance_ms=0.000000000
+cap=1 above=137 closest_distance_ms=0.010425000
+cap=2.84 above=106 closest_distance_ms=0.039750000
+cap=7.36 above=71 closest_distance_ms=0.109775000
+lines 2178 2465 linked=True SSE=1.019875 required_ms=0.272550
+lines 2179 2466 linked=True SSE=7.021084 required_ms=0.856300
+lines 2179 2465 linked=False SSE=57428.660653 required_ms=102.928450
+lines 3547 3641 linked=True SSE=53629.338264 required_ms=57.897250
