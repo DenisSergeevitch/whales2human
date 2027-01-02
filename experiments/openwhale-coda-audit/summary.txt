@@ -1,0 +1,197 @@
+# OpenWhale Coda Library v1 Audit (plan.md frozen before scoring)
+
+[MODULE_A_INTAKE_AND_CENSUS]
+A_PIN table=expert bytes=39731 sha256=f04990179fdc7a223f92126f06fd890723385af310ca9d84881e0d4b80f37143 rows=85
+A_PIN table=candidates bytes=1750393 sha256=0e4746bcbe43fe72223e57e7db46643cbf7da5f1e4c625e9835d7dde8171afc1 rows=2906
+A_KNOWN_FAULTS_FILE path=tools/known-faults.csv sha256=5623f18ec56dea2cff0082851dd6a1e25cb30c48bc6730cbcb64ba75ce413361
+A_VOLUME table=expert rows=85 recordings=84 dates=4 places=1 recorders=1 sources=1 methods=2 detector_versions=7 min_gap_lt15ms=1 t5076_elig=84 clicks_ge9=3 clicks_ge12=0
+A_OVERLAP table=expert pairs=1 shared_5ms_pairs=0 nested_5ms_pairs=0 same_det_pairs=0 cross_det_pairs=1 components=1 rows_in_overlap=2 rows_in_overlap_share=0.023529 rows_removed_dedup=1 max_comp_size=2 exact_timing_copies=0
+A_REGULARITY table=expert cv_pop_lt05=0 cv_pop_lt05_share=0.000000 cv_sample_lt05=0 cv_pop_lt065=1 nearly_fixed_beat=0 grid_20ms_fit=0
+A_UNEVEN_SCREEN table=expert c_min45=74 c_ratio26=72 c_med60_220=35 c_cv065=84 c_step2_6ms=85 uneven_timing=29 find_groups_full=29 find_groups_full_share=0.341176
+A_VOLUME table=candidates rows=2906 recordings=377 dates=331 places=20 recorders=25 sources=6 methods=7 detector_versions=33 min_gap_lt15ms=2 t5076_elig=2264 clicks_ge9=399 clicks_ge12=35
+A_OVERLAP table=candidates pairs=55 shared_5ms_pairs=18 nested_5ms_pairs=0 same_det_pairs=28 cross_det_pairs=27 components=24 rows_in_overlap=66 rows_in_overlap_share=0.022712 rows_removed_dedup=42 max_comp_size=6 exact_timing_copies=0
+A_REGULARITY table=candidates cv_pop_lt05=701 cv_pop_lt05_share=0.241225 cv_sample_lt05=600 cv_pop_lt065=846 nearly_fixed_beat=0 grid_20ms_fit=2
+A_UNEVEN_SCREEN table=candidates c_min45=2797 c_ratio26=2575 c_med60_220=2626 c_cv065=2060 c_step2_6ms=2274 uneven_timing=1536 find_groups_full=1118 find_groups_full_share=0.384721
+A_FAULTS table=expert s07_mismatch_clips=0 s07_flat_tops=0 any=0
+A_FAULTS table=candidates islands_dropouts=23 islands_one_value=0 lander_dead_stretch=12 gulf_s9=0 any=35
+A_WIL2020_CROSSCHECK span_recs=645 span_gt_neg40db=234 flagged_files=5 matched_in_table=2 confirmed_gt_neg40db=0 matched_noise_db=20210704T002101Z:-77.4,20210704T032103Z:-83.4
+A_UNEVEN_INT10K table=candidates c_min450=2798 c_step2_60=2276 find_groups_full=1119 diff_count=1 diff_ids=coda-81b0eb0449
+A_MULTIDATE_RECORDINGS scope=cand_clean elig_multi_recs=19 elig_multi_rows=391 elig_total=1613 all_multi_recs=21 all_multi_rows=418 all_total=1728
+A_TRUST trust=weak rows=1620 dates=319 cv_pop_lt05=197 find_groups_full=592
+A_TRUST trust=likely rows=1286 dates=35 cv_pop_lt05=504 find_groups_full=526
+A_LEVEL level=B rows=1065 likely=1065 dates=29 cv_pop_lt05=442 find_groups_full=437
+A_LEVEL level=C rows=678 likely=188 dates=37 cv_pop_lt05=117 find_groups_full=362
+A_LEVEL level=D rows=1163 likely=33 dates=310 cv_pop_lt05=142 find_groups_full=319
+A_TRUST_LEVEL trust=likely level=B rows=1065 cv_pop_lt05=442 find_groups_full=437
+A_TRUST_LEVEL trust=likely level=C rows=188 cv_pop_lt05=61 find_groups_full=81
+A_TRUST_LEVEL trust=likely level=D rows=33 cv_pop_lt05=1 find_groups_full=8
+A_TRUST_LEVEL trust=weak level=C rows=490 cv_pop_lt05=56 find_groups_full=281
+A_TRUST_LEVEL trust=weak level=D rows=1130 cv_pop_lt05=141 find_groups_full=311
+A_SOURCE source=PIFSC rows=2285 likely=1123 dates=267 cv_pop_lt05=668
+A_SOURCE source=BOEM rows=326 likely=163 dates=3 cv_pop_lt05=6
+A_SOURCE source=ADEON rows=139 likely=0 dates=43 cv_pop_lt05=16
+A_SOURCE source=SANCTSOUND rows=94 likely=0 dates=15 cv_pop_lt05=5
+A_SOURCE source=SWFSC rows=49 likely=0 dates=2 cv_pop_lt05=2
+A_SOURCE source=AEON rows=13 likely=0 dates=4 cv_pop_lt05=4
+A_METHOD rows=1989 likely=675 dates=309 cv_pop_lt05=449 find_groups_full=763 method="peaks in 1.8-4.8 kHz"
+A_METHOD rows=312 likely=149 dates=3 cv_pop_lt05=5 find_groups_full=190 method="peaks in 2-10 kHz"
+A_METHOD rows=263 likely=263 dates=19 cv_pop_lt05=148 find_groups_full=101 method="PIPAN high-band peaks, local waveform checked"
+A_METHOD rows=171 likely=171 dates=3 cv_pop_lt05=91 find_groups_full=42 method="PIPAN spectral template ranked peaks, local waveform checked"
+A_METHOD rows=143 likely=0 dates=17 cv_pop_lt05=7 find_groups_full=1 method="detector"
+A_METHOD rows=14 likely=14 dates=1 cv_pop_lt05=1 find_groups_full=7 method="CodaSeg clicks"
+A_METHOD rows=14 likely=14 dates=1 cv_pop_lt05=0 find_groups_full=14 method="PIPAN broadband contrast peaks, local waveform checked"
+A_TOP_PLACE rank=1 place="Pearl and Hermes Reef" rows=1122 likely=791 dates=60 cv_pop_lt05=371
+A_TOP_PLACE rank=2 place="Saipan" rows=845 likely=332 dates=106 cv_pop_lt05=268
+A_TOP_PLACE rank=3 place="Gulf of Mexico" rows=326 likely=163 dates=3 cv_pop_lt05=6
+A_TOP_PLACE rank=4 place="Ladd Seamount, Hawaii" rows=105 likely=0 dates=13 cv_pop_lt05=5
+A_TOP_PLACE rank=5 place="Wake" rows=96 likely=0 dates=33 cv_pop_lt05=4
+A_TOP_PLACE rank=6 place="US East Coast (Hatteras)" rows=92 likely=0 dates=31 cv_pop_lt05=10
+A_TOP_PLACE rank=7 place="Papahanaumokuakea (SanctSound PM05)" rows=67 likely=0 dates=4 cv_pop_lt05=2
+A_TOP_PLACE rank=8 place="US West Coast" rows=49 likely=0 dates=2 cv_pop_lt05=2
+A_TOP_PLACE rank=9 place="US East Coast (Jacksonville)" rows=35 likely=0 dates=8 cv_pop_lt05=5
+A_TOP_PLACE rank=10 place="Cross Seamount, Hawaii" rows=28 likely=0 dates=5 cv_pop_lt05=1
+A_LIKELY_PLACE place="Pearl and Hermes Reef" rows=791 share_of_likely=0.615086
+A_LIKELY_PLACE place="Saipan" rows=332 share_of_likely=0.258165
+A_LIKELY_PLACE place="Gulf of Mexico" rows=163 share_of_likely=0.126750
+A_CONCENTRATION top2_phr_all=612 top2_phr_all_share=0.210599 top2_phr_likely=499 top2_phr_likely_share=0.388025 phr_all=1122 phr_likely=791 top_date=2011-06-18 top_date_rows=614 top_date_share=0.211287
+A_TOP_RECORDING rank=1 recording="PHR_A_04_110617_141230" rows=338 likely=329 cv_pop_lt05=108
+A_TOP_RECORDING rank=2 recording="PHR_A_04_110618_123345" rows=274 likely=170 cv_pop_lt05=90
+A_TOP_RECORDING rank=3 recording="Saipan_A_08_180225_212130_df20" rows=224 likely=116 cv_pop_lt05=17
+A_TOP_RECORDING rank=4 recording="dep03_s3_20190515T061311" rows=120 likely=30 cv_pop_lt05=0
+A_TOP_RECORDING rank=5 recording="PHR_A_04_110706_013000" rows=115 likely=71 cv_pop_lt05=2
+A_TOP_RECORDING rank=6 recording="dep03_s6_20190810T015712" rows=108 likely=61 cv_pop_lt05=3
+A_TOP_RECORDING rank=7 recording="PHR_A_04_110618_183345" rows=93 likely=83 cv_pop_lt05=64
+A_TOP_RECORDING rank=8 recording="Saipan_A_08_180316_023615_df20" rows=59 likely=47 cv_pop_lt05=39
+A_TOP_RECORDING rank=9 recording="Saipan_A_06_150905_190930" rows=56 likely=40 cv_pop_lt05=42
+A_TOP_RECORDING rank=10 recording="PHR_A_04_110705_030845" rows=42 likely=36 cv_pop_lt05=13
+A_TOP_DATE rank=1 date=2011-06-18 rows=614 likely=501 recordings=3 cv_pop_lt05=199
+A_TOP_DATE rank=2 date=2018-02-26 rows=223 likely=116 recordings=1 cv_pop_lt05=17
+A_TOP_DATE rank=3 date=2019-08-10 rows=174 likely=115 recordings=4 cv_pop_lt05=6
+A_TOP_DATE rank=4 date=2019-05-15 rows=151 likely=48 recordings=5 cv_pop_lt05=0
+A_TOP_DATE rank=5 date=2011-07-06 rows=125 likely=80 recordings=2 cv_pop_lt05=6
+A_TOP_DATE rank=6 date=2011-06-19 rows=91 likely=81 recordings=1 cv_pop_lt05=63
+A_TOP_DATE rank=7 date=2017-03-20 rows=71 likely=0 recordings=5 cv_pop_lt05=29
+A_TOP_DATE rank=8 date=2018-03-17 rows=59 likely=47 recordings=1 cv_pop_lt05=39
+A_TOP_DATE rank=9 date=2015-09-06 rows=56 likely=40 recordings=1 cv_pop_lt05=42
+A_TOP_DATE rank=10 date=2018-11-30 rows=47 likely=0 recordings=3 cv_pop_lt05=2
+A_TOP_DETECTOR rank=1 rows=555 likely=0 cv_pop_lt05=70 find_groups_full=188 detector_version="wider call shape, read by pieces, coda-ocean/calls/sweep"
+A_TOP_DETECTOR rank=2 rows=536 likely=409 cv_pop_lt05=227 find_groups_full=209 detector_version="lone groups on 10 kHz sound (pacific-history)"
+A_TOP_DETECTOR rank=3 rows=490 likely=266 cv_pop_lt05=89 find_groups_full=262 detector_version="coda-like groups on 10 kHz sound (coda-ocean/calls/pacific_more.py)"
+A_TOP_DETECTOR rank=4 rows=244 likely=97 cv_pop_lt05=3 find_groups_full=156 detector_version="coda-like groups (coda-ocean/calls/rank.py)"
+A_TOP_DETECTOR rank=5 rows=131 likely=0 cv_pop_lt05=35 find_groups_full=36 detector_version="coda-like groups, read by pieces, coda-ocean/calls/sweep"
+A_TOP_DETECTOR rank=6 rows=110 likely=0 cv_pop_lt05=21 find_groups_full=46 detector_version="coda-like groups, coda-ocean/calls/small"
+A_TOP_DETECTOR rank=7 rows=86 likely=0 cv_pop_lt05=0 find_groups_full=0 detector_version="open call shape, read by pieces, coda-ocean/calls/sweep"
+A_TOP_DETECTOR rank=8 rows=76 likely=76 cv_pop_lt05=75 find_groups_full=0 detector_version="pacific_repeat v1"
+A_TOP_DETECTOR rank=9 rows=72 likely=72 cv_pop_lt05=63 find_groups_full=0 detector_version="reef_cadence v1"
+A_TOP_DETECTOR rank=10 rows=54 likely=0 cv_pop_lt05=2 find_groups_full=0 detector_version="CodaSeg-v1.4-two-strengths"
+
+[MODULE_B_T5076_TRANSFER]
+B_T5076 subset=expert_raw n_elig=84 dates_elig=3 dates_contrib=3 codas_cells=82 r=+0.708981 ci95=[-0.797262,+0.985377] beta=+0.440619 p_perm=0.0005 r2_lodo=+0.526677 r2_within=+0.245002 scored_lodo=74 r_uncond=+0.788410 uci95=[-0.797262,+0.985377] r2_uncond=+0.571384 r_x_lnm=-0.582256
+B_T5076 subset=expert_dedup n_elig=83 dates_elig=3 dates_contrib=3 codas_cells=81 r=+0.708920 ci95=[-0.797262,+0.985377] beta=+0.440551 p_perm=0.0005 r2_lodo=+0.525004 r2_within=+0.244767 scored_lodo=73 r_uncond=+0.788060 uci95=[-0.797262,+0.985377] r2_uncond=+0.570759 r_x_lnm=-0.581454
+B_T5076 subset=cand_raw n_elig=2264 dates_elig=313 dates_contrib=110 codas_cells=1896 r=+0.439939 ci95=[+0.278332,+0.599212] beta=+0.290684 p_perm=0.0005 r2_lodo=+0.280843 r2_within=+0.153845 scored_lodo=2264 r_uncond=+0.211495 uci95=[+0.127725,+0.306286] r2_uncond=+0.076408 r_x_lnm=-0.108232
+B_T5076 subset=cand_dedup n_elig=2240 dates_elig=313 dates_contrib=110 codas_cells=1870 r=+0.470528 ci95=[+0.334097,+0.617254] beta=+0.301713 p_perm=0.0005 r2_lodo=+0.295896 r2_within=+0.172665 scored_lodo=2240 r_uncond=+0.234985 uci95=[+0.153568,+0.328436] r2_uncond=+0.084034 r_x_lnm=-0.099897
+B_T5076 subset=cand_dedup_no_cv5 n_elig=1988 dates_elig=284 dates_contrib=97 codas_cells=1646 r=+0.446248 ci95=[+0.302051,+0.603261] beta=+0.280683 p_perm=0.0005 r2_lodo=+0.266778 r2_within=+0.145529 scored_lodo=1988 r_uncond=+0.225233 uci95=[+0.132976,+0.322704] r2_uncond=+0.081145 r_x_lnm=-0.086145
+B_T5076 subset=cand_dedup_no_top2phr n_elig=1886 dates_elig=313 dates_contrib=109 codas_cells=1515 r=+0.539135 ci95=[+0.383330,+0.640093] beta=+0.396909 p_perm=0.0005 r2_lodo=+0.335917 r2_within=+0.279307 scored_lodo=1886 r_uncond=+0.257037 uci95=[+0.151221,+0.342730] r2_uncond=+0.122337 r_x_lnm=-0.178320
+B_T5076 subset=cand_clean n_elig=1613 dates_elig=278 dates_contrib=93 codas_cells=1281 r=+0.515569 ci95=[+0.338813,+0.623869] beta=+0.377077 p_perm=0.0005 r2_lodo=+0.302902 r2_within=+0.250935 scored_lodo=1613 r_uncond=+0.246314 uci95=[+0.127800,+0.341588] r2_uncond=+0.117457 r_x_lnm=-0.171914
+B_T5076 subset=cand_clean_keep_wil2020 n_elig=1621 dates_elig=281 dates_contrib=94 codas_cells=1283 r=+0.515465 ci95=[+0.343527,+0.623729] beta=+0.376950 p_perm=0.0005 r2_lodo=+0.302723 r2_within=+0.250821 scored_lodo=1621 r_uncond=+0.244606 uci95=[+0.124259,+0.340192] r2_uncond=+0.116352 r_x_lnm=-0.172239
+B_T5076 subset=cand_drop_all_ovl_clean n_elig=1596 dates_elig=278 dates_contrib=93 codas_cells=1266 r=+0.506473 ci95=[+0.324666,+0.607723] beta=+0.376292 p_perm=0.0005 r2_lodo=+0.297458 r2_within=+0.241390 scored_lodo=1596 r_uncond=+0.222770 uci95=[+0.073998,+0.331056] r2_uncond=+0.106027 r_x_lnm=-0.191770
+B_T5076 subset=trust_likely_raw n_elig=761 dates_elig=22 dates_contrib=16 codas_cells=740 r=+0.445791 ci95=[+0.354438,+0.738078] beta=+0.270311 p_perm=0.0005 r2_lodo=+0.249841 r2_within=+0.041092 scored_lodo=761 r_uncond=+0.297964 uci95=[+0.231519,+0.418500] r2_uncond=-0.025795 r_x_lnm=+0.087087
+B_T5076 subset=trust_likely_dedup n_elig=760 dates_elig=22 dates_contrib=16 codas_cells=739 r=+0.445988 ci95=[+0.354623,+0.738078] beta=+0.270392 p_perm=0.0005 r2_lodo=+0.251225 r2_within=+0.041011 scored_lodo=760 r_uncond=+0.298384 uci95=[+0.231519,+0.419340] r2_uncond=-0.025804 r_x_lnm=+0.087145
+B_T5076 subset=trust_likely_clean n_elig=445 dates_elig=18 dates_contrib=13 codas_cells=426 r=+0.516397 ci95=[+0.426794,+0.720148] beta=+0.419497 p_perm=0.0005 r2_lodo=+0.439056 r2_within=+0.260731 scored_lodo=445 r_uncond=+0.354883 uci95=[+0.192938,+0.413847] r2_uncond=+0.270097 r_x_lnm=-0.063239
+B_T5076 subset=trust_weak_raw n_elig=1503 dates_elig=307 dates_contrib=105 codas_cells=1138 r=+0.429642 ci95=[+0.228212,+0.621290] beta=+0.300395 p_perm=0.0005 r2_lodo=+0.274359 r2_within=+0.162854 scored_lodo=1503 r_uncond=+0.168970 uci95=[+0.078468,+0.274201] r2_uncond=+0.063552 r_x_lnm=-0.206670
+B_T5076 subset=trust_weak_dedup n_elig=1480 dates_elig=307 dates_contrib=105 codas_cells=1113 r=+0.478684 ci95=[+0.306484,+0.637918] beta=+0.320806 p_perm=0.0005 r2_lodo=+0.299015 r2_within=+0.205915 scored_lodo=1480 r_uncond=+0.201496 uci95=[+0.103747,+0.308780] r2_uncond=+0.075993 r_x_lnm=-0.198875
+B_T5076 subset=trust_weak_clean n_elig=1168 dates_elig=273 dates_contrib=89 codas_cells=836 r=+0.497411 ci95=[+0.304371,+0.661273] beta=+0.353169 p_perm=0.0005 r2_lodo=+0.291794 r2_within=+0.227098 scored_lodo=1168 r_uncond=+0.216637 uci95=[+0.102398,+0.321134] r2_uncond=+0.091673 r_x_lnm=-0.191435
+B_T5076 subset=level_B_dedup n_elig=610 dates_elig=22 dates_contrib=16 codas_cells=589 r=+0.417702 ci95=[+0.339868,+0.656016] beta=+0.213843 p_perm=0.0005 r2_lodo=+0.259159 r2_within=+0.044422 scored_lodo=610 r_uncond=+0.215576 uci95=[+0.173037,+0.325710] r2_uncond=+0.042101 r_x_lnm=+0.018284
+B_T5076 subset=level_C_dedup n_elig=596 dates_elig=30 dates_contrib=24 codas_cells=549 r=+0.559272 ci95=[+0.313351,+0.777928] beta=+0.388174 p_perm=0.0005 r2_lodo=+0.360489 r2_within=+0.190966 scored_lodo=596 r_uncond=+0.365227 uci95=[+0.214638,+0.543602] r2_uncond=+0.023207 r_x_lnm=-0.014999
+B_T5076 subset=level_D_dedup n_elig=1034 dates_elig=298 dates_contrib=95 codas_cells=672 r=+0.480969 ci95=[+0.288593,+0.645380] beta=+0.328734 p_perm=0.0005 r2_lodo=+0.279519 r2_within=+0.213318 scored_lodo=1034 r_uncond=+0.185184 uci95=[+0.082906,+0.275492] r2_uncond=+0.066731 r_x_lnm=-0.200412
+B_T5076 subset=src_PIFSC_dedup n_elig=1717 dates_elig=256 dates_contrib=91 codas_cells=1428 r=+0.495752 ci95=[+0.374218,+0.679756] beta=+0.280450 p_perm=0.0005 r2_lodo=+0.287588 r2_within=+0.120411 scored_lodo=1717 r_uncond=+0.206890 uci95=[+0.152060,+0.289250] r2_uncond=+0.047991 r_x_lnm=-0.110451
+B_T5076 subset=src_PIFSC_clean n_elig=1124 dates_elig=227 dates_contrib=76 codas_cells=860 r=+0.608160 ci95=[+0.511447,+0.689871] beta=+0.411752 p_perm=0.0005 r2_lodo=+0.214173 r2_within=+0.365531 scored_lodo=1124 r_uncond=+0.203227 uci95=[+0.112163,+0.279373] r2_uncond=+0.041025 r_x_lnm=-0.245174
+B_T5076 subset=src_BOEM_clean n_elig=310 dates_elig=3 dates_contrib=2 codas_cells=307 r=+0.576442 ci95=[+0.305327,+0.637851] beta=+0.473399 p_perm=0.0005 r2_lodo=+0.262724 r2_within=+0.282758 scored_lodo=291 r_uncond=+0.441852 uci95=[-1.000000,+0.487910] r2_uncond=+0.242304 r_x_lnm=+0.062599
+B_T5076 subset=src_ADEON_clean n_elig=114 dates_elig=39 dates_contrib=10 codas_cells=66 r=+0.701754 ci95=[+0.430953,+0.953933] beta=+0.611244 p_perm=0.0005 r2_lodo=+0.407351 r2_within=+0.355532 scored_lodo=114 r_uncond=+0.279076 uci95=[-0.076901,+0.484531] r2_uncond=+0.161768 r_x_lnm=-0.342561
+B_T5076 subset=src_SANCTSOUND_clean n_elig=37 dates_elig=10 dates_contrib=4 codas_cells=21 r=+0.112399 ci95=[-0.435861,+0.869994] beta=+0.076531 p_perm=0.7290 r2_lodo=-0.032026 r2_within=-0.227503 scored_lodo=35 r_uncond=+0.202462 uci95=[-0.091134,+0.391237] r2_uncond=+0.031563 r_x_lnm=-0.158444
+B_T5076 subset=src_SWFSC_clean n_elig=28 dates_elig=2 dates_contrib=1 codas_cells=26 r=-0.482922 ci95=[NA,NA] beta=-0.270635 p_perm=0.0400 r2_lodo=-4.365451 r2_within=NA scored_lodo=1 r_uncond=-0.284019 uci95=[NA,NA] r2_uncond=-2.205685 r_x_lnm=-0.147705
+B_T5076 subset=src_AEON_clean n_elig=0 dates_elig=0 dates_contrib=0 codas_cells=0 r=NA ci95=[NA,NA] beta=NA p_perm=NA r2_lodo=NA r2_within=NA scored_lodo=0 r_uncond=NA uci95=[NA,NA] r2_uncond=NA r_x_lnm=NA
+B_T5076 subset=cand_clean_uneven_pass n_elig=770 dates_elig=132 dates_contrib=43 codas_cells=615 r=+0.577343 ci95=[+0.421243,+0.745375] beta=+0.430360 p_perm=0.0005 r2_lodo=+0.325611 r2_within=+0.324658 scored_lodo=770 r_uncond=+0.416106 uci95=[+0.270538,+0.565683] r2_uncond=+0.240239 r_x_lnm=-0.062556
+B_T5076 subset=cand_clean_uneven_fail n_elig=843 dates_elig=233 dates_contrib=67 codas_cells=585 r=+0.409780 ci95=[+0.123215,+0.588877] beta=+0.294048 p_perm=0.0005 r2_lodo=+0.254013 r2_within=+0.128806 scored_lodo=843 r_uncond=+0.199671 uci95=[+0.057728,+0.309673] r2_uncond=+0.067529 r_x_lnm=-0.165209
+B_T5076_NO_TOP_DATE subset=cand_raw n_elig=1909 dates_elig=312 dates_contrib=109 codas_cells=1541 r=+0.496013 ci95=[+0.306336,+0.631345] beta=+0.374260 p_perm=0.0005 r2_lodo=+0.314278 r2_within=+0.231843 scored_lodo=1909 r_uncond=+0.226593 uci95=[+0.123106,+0.319645] r2_uncond=+0.106619 r_x_lnm=-0.185977 dropped_date=2011-06-18 dropped_elig=355
+B_T5076_NO_TOP_DATE subset=cand_dedup n_elig=1885 dates_elig=312 dates_contrib=109 codas_cells=1515 r=+0.539135 ci95=[+0.383330,+0.640093] beta=+0.396909 p_perm=0.0005 r2_lodo=+0.336340 r2_within=+0.279307 scored_lodo=1885 r_uncond=+0.257037 uci95=[+0.151221,+0.342730] r2_uncond=+0.122397 r_x_lnm=-0.178320 dropped_date=2011-06-18 dropped_elig=355
+B_T5076_NO_TOP_DATE subset=cand_clean n_elig=1412 dates_elig=277 dates_contrib=92 codas_cells=1080 r=+0.508282 ci95=[+0.310838,+0.629288] beta=+0.368049 p_perm=0.0005 r2_lodo=+0.324041 r2_within=+0.239738 scored_lodo=1412 r_uncond=+0.254777 uci95=[+0.123048,+0.349533] r2_uncond=+0.124465 r_x_lnm=-0.181277 dropped_date=2018-02-26 dropped_elig=201
+B_T5076_DETECTOR subset=dedup n_elig=481 dates_elig=24 dates_contrib=17 codas_cells=443 r=+0.723526 ci95=[+0.639183,+0.837919] beta=+0.572246 p_perm=0.0005 r2_lodo=+0.383654 r2_within=+0.516720 scored_lodo=481 r_uncond=+0.333504 uci95=[+0.230040,+0.485654] r2_uncond=+0.143456 r_x_lnm=-0.165328 detector_version="coda-like groups on 10 kHz sound (coda-ocean/calls/pacific_more.py)"
+B_T5076_DETECTOR subset=dedup n_elig=532 dates_elig=178 dates_contrib=53 codas_cells=334 r=+0.629349 ci95=[+0.463949,+0.783081] beta=+0.420796 p_perm=0.0005 r2_lodo=+0.377811 r2_within=+0.370443 scored_lodo=532 r_uncond=+0.312039 uci95=[+0.163171,+0.441785] r2_uncond=+0.114075 r_x_lnm=-0.246410 detector_version="wider call shape, read by pieces, coda-ocean/calls/sweep"
+B_T5076_DETECTOR subset=dedup n_elig=290 dates_elig=10 dates_contrib=8 codas_cells=277 r=+0.123885 ci95=[-0.040797,+0.842572] beta=+0.043319 p_perm=0.1285 r2_lodo=-0.357736 r2_within=-1.553782 scored_lodo=290 r_uncond=+0.492313 uci95=[+0.061430,+0.587315] r2_uncond=+0.209901 r_x_lnm=+0.451707 detector_version="lone groups on 10 kHz sound (pacific-history)"
+B_T5076_DETECTOR subset=dedup n_elig=240 dates_elig=2 dates_contrib=2 codas_cells=239 r=+0.658274 ci95=[+0.270255,+0.768569] beta=+0.534356 p_perm=0.0005 r2_lodo=+0.177612 r2_within=+0.300447 scored_lodo=225 r_uncond=+0.481354 uci95=[+0.210837,+0.563086] r2_uncond=+0.225686 r_x_lnm=+0.001832 detector_version="coda-like groups (coda-ocean/calls/rank.py)"
+B_T5076_DETECTOR subset=dedup n_elig=108 dates_elig=30 dates_contrib=15 codas_cells=74 r=+0.564053 ci95=[+0.066037,+0.840598] beta=+0.482306 p_perm=0.0045 r2_lodo=+0.553496 r2_within=+0.247640 scored_lodo=107 r_uncond=+0.180096 uci95=[-0.150345,+0.432882] r2_uncond=+0.101626 r_x_lnm=-0.100676 detector_version="coda-like groups, coda-ocean/calls/small"
+B_T5076_DETECTOR subset=dedup n_elig=36 dates_elig=1 dates_contrib=1 codas_cells=36 r=+0.217535 ci95=[NA,NA] beta=+0.123757 p_perm=0.2300 r2_lodo=NA r2_within=NA scored_lodo=0 r_uncond=+0.105409 uci95=[NA,NA] r2_uncond=NA r_x_lnm=+0.037619 detector_version="reef_ends v1"
+B_T5076_DETECTOR subset=dedup n_elig=77 dates_elig=39 dates_contrib=9 codas_cells=25 r=+0.828005 ci95=[+0.468458,+0.893028] beta=+0.658282 p_perm=0.0015 r2_lodo=+0.040949 r2_within=+0.531263 scored_lodo=77 r_uncond=+0.712416 uci95=[+0.453948,+0.848970] r2_uncond=+0.018199 r_x_lnm=+0.328171 detector_version="open call shape, read by pieces, coda-ocean/calls/sweep"
+B_T5076_DETECTOR subset=dedup n_elig=25 dates_elig=1 dates_contrib=1 codas_cells=25 r=-0.101277 ci95=[NA,NA] beta=-0.046707 p_perm=0.6740 r2_lodo=NA r2_within=NA scored_lodo=0 r_uncond=-0.423991 uci95=[NA,NA] r2_uncond=NA r_x_lnm=-0.417937 detector_version="reef_upper v1"
+B_T5076_DETECTOR subset=dedup n_elig=39 dates_elig=11 dates_contrib=6 codas_cells=25 r=+0.892885 ci95=[+0.864210,+0.966726] beta=+0.691884 p_perm=0.0005 r2_lodo=+0.021163 r2_within=+0.760509 scored_lodo=37 r_uncond=+0.485859 uci95=[+0.329234,+0.658708] r2_uncond=+0.400579 r_x_lnm=-0.180110 detector_version="wide shape filter, coda-ocean/calls/again"
+B_T5076_DETECTOR subset=dedup n_elig=32 dates_elig=7 dates_contrib=4 codas_cells=23 r=-0.115018 ci95=[-0.600246,+0.125768] beta=-0.082832 p_perm=0.7400 r2_lodo=-0.300483 r2_within=-0.582835 scored_lodo=32 r_uncond=+0.072150 uci95=[-0.137585,+0.330844] r2_uncond=+0.000791 r_x_lnm=-0.173231 detector_version="CodaSeg-v1.4-two-strengths"
+B_T5076_DETECTOR subset=dedup n_elig=128 dates_elig=99 dates_contrib=10 codas_cells=21 r=+0.282785 ci95=[-0.790078,+0.862069] beta=+0.203877 p_perm=0.9335 r2_lodo=+0.283664 r2_within=-1.179683 scored_lodo=128 r_uncond=+0.630230 uci95=[+0.335205,+0.799281] r2_uncond=-0.015506 r_x_lnm=+0.111976 detector_version="coda-like groups, read by pieces, coda-ocean/calls/sweep"
+B_T5076_DETECTOR subset=clean n_elig=374 dates_elig=21 dates_contrib=15 codas_cells=339 r=+0.673348 ci95=[+0.578988,+0.821147] beta=+0.522116 p_perm=0.0005 r2_lodo=+0.390956 r2_within=+0.443558 scored_lodo=374 r_uncond=+0.314653 uci95=[+0.198716,+0.514174] r2_uncond=+0.105016 r_x_lnm=-0.140962 detector_version="coda-like groups on 10 kHz sound (coda-ocean/calls/pacific_more.py)"
+B_T5076_DETECTOR subset=clean n_elig=445 dates_elig=164 dates_contrib=46 codas_cells=261 r=+0.663965 ci95=[+0.508058,+0.804331] beta=+0.476680 p_perm=0.0005 r2_lodo=+0.395938 r2_within=+0.429740 scored_lodo=445 r_uncond=+0.340813 uci95=[+0.176871,+0.469540] r2_uncond=+0.144715 r_x_lnm=-0.242925 detector_version="wider call shape, read by pieces, coda-ocean/calls/sweep"
+B_T5076_DETECTOR subset=clean n_elig=237 dates_elig=2 dates_contrib=2 codas_cells=236 r=+0.657270 ci95=[+0.270255,+0.768589] beta=+0.531569 p_perm=0.0005 r2_lodo=+0.174287 r2_within=+0.300798 scored_lodo=222 r_uncond=+0.479438 uci95=[+0.210837,+0.562236] r2_uncond=+0.227076 r_x_lnm=-0.002843 detector_version="coda-like groups (coda-ocean/calls/rank.py)"
+B_T5076_DETECTOR subset=clean n_elig=63 dates_elig=9 dates_contrib=6 codas_cells=49 r=+0.473655 ci95=[+0.092821,+0.804787] beta=+0.310262 p_perm=0.0090 r2_lodo=+0.202179 r2_within=-0.278518 scored_lodo=61 r_uncond=+0.259695 uci95=[-0.295625,+0.618624] r2_uncond=-0.132331 r_x_lnm=-0.549943 detector_version="lone groups on 10 kHz sound (pacific-history)"
+B_T5076_DETECTOR subset=clean n_elig=76 dates_elig=28 dates_contrib=12 codas_cells=41 r=+0.282487 ci95=[-0.005802,+0.606610] beta=+0.425005 p_perm=0.2415 r2_lodo=+0.485971 r2_within=+0.021869 scored_lodo=75 r_uncond=+0.135265 uci95=[-0.268002,+0.517544] r2_uncond=+0.106142 r_x_lnm=-0.135932 detector_version="coda-like groups, coda-ocean/calls/small"
+B_T5076_DETECTOR subset=clean n_elig=36 dates_elig=1 dates_contrib=1 codas_cells=36 r=+0.217535 ci95=[NA,NA] beta=+0.123757 p_perm=0.2300 r2_lodo=NA r2_within=NA scored_lodo=0 r_uncond=+0.105409 uci95=[NA,NA] r2_uncond=NA r_x_lnm=+0.037619 detector_version="reef_ends v1"
+B_T5076_DETECTOR subset=clean n_elig=72 dates_elig=36 dates_contrib=8 codas_cells=23 r=+0.832478 ci95=[+0.499808,+0.915760] beta=+0.651170 p_perm=0.0030 r2_lodo=+0.058473 r2_within=+0.521666 scored_lodo=72 r_uncond=+0.728985 uci95=[+0.482633,+0.868227] r2_uncond=-0.039293 r_x_lnm=+0.350252 detector_version="open call shape, read by pieces, coda-ocean/calls/sweep"
+B_T5076_DETECTOR subset=clean n_elig=31 dates_elig=7 dates_contrib=4 codas_cells=22 r=-0.101730 ci95=[-0.604494,+0.140171] beta=-0.074118 p_perm=0.7605 r2_lodo=-0.316494 r2_within=-0.652422 scored_lodo=31 r_uncond=+0.079930 uci95=[-0.137585,+0.401494] r2_uncond=-0.001852 r_x_lnm=-0.169506 detector_version="CodaSeg-v1.4-two-strengths"
+B_T5076_DIAG subset=pacific_history_top2phr_dedup n_elig=208 dates_elig=1 dates_contrib=1 codas_cells=207 r=-0.067724 ci95=[NA,NA] beta=-0.017544 p_perm=0.3500 r2_lodo=NA r2_within=NA scored_lodo=0 r_uncond=+0.530477 uci95=[NA,NA] r2_uncond=NA r_x_lnm=+0.606812
+
+[MODULE_C_W01_TRANSFER]
+C_W01_ATTRITION subset=expert_raw total=85 fail_lt9=82 fail_min15=0 fail_first2_230=0 fail_pace_lt30=0 fail_pace_gt60=0 elig=3
+C_W01 subset=expert_raw total=85 elig=3 no_fc=3 issued=0 hits=0 hit_rate=NA hit_ci95=[NA,NA] iss_dates=0 rem=0,0,0,0 unmiss_le11=0 ge12_iss=0 ge12_hits=0 trig12_iss=0 trig12_hits=0 matched=0 m_dates=0 m_hits=0 m_exp=0.00 m_diff=NA m_diff_ci95=[NA,NA] ge12_m=0 ge12_m_hits=0 ge12_m_exp=0.00 ge12_m_diff=NA
+C_W01_ATTRITION subset=cand_raw total=2906 fail_lt9=2507 fail_min15=1 fail_first2_230=24 fail_pace_lt30=0 fail_pace_gt60=353 elig=21
+C_W01 subset=cand_raw total=2906 elig=21 no_fc=8 issued=13 hits=12 hit_rate=0.9231 hit_ci95=[0.7500,1.0000] iss_dates=11 rem=7,1,4,1 unmiss_le11=10 ge12_iss=3 ge12_hits=2 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=cand_dedup total=2864 fail_lt9=2469 fail_min15=0 fail_first2_230=21 fail_pace_lt30=0 fail_pace_gt60=353 elig=21
+C_W01 subset=cand_dedup total=2864 elig=21 no_fc=8 issued=13 hits=12 hit_rate=0.9231 hit_ci95=[0.7500,1.0000] iss_dates=11 rem=7,1,4,1 unmiss_le11=10 ge12_iss=3 ge12_hits=2 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=cand_dedup_no_cv5 total=2167 fail_lt9=1794 fail_min15=0 fail_first2_230=21 fail_pace_lt30=0 fail_pace_gt60=331 elig=21
+C_W01 subset=cand_dedup_no_cv5 total=2167 elig=21 no_fc=8 issued=13 hits=12 hit_rate=0.9231 hit_ci95=[0.7500,1.0000] iss_dates=11 rem=7,1,4,1 unmiss_le11=10 ge12_iss=3 ge12_hits=2 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=cand_dedup_no_top2phr total=2252 fail_lt9=1997 fail_min15=0 fail_first2_230=21 fail_pace_lt30=0 fail_pace_gt60=213 elig=21
+C_W01 subset=cand_dedup_no_top2phr total=2252 elig=21 no_fc=8 issued=13 hits=12 hit_rate=0.9231 hit_ci95=[0.7500,1.0000] iss_dates=11 rem=7,1,4,1 unmiss_le11=10 ge12_iss=3 ge12_hits=2 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=cand_clean total=1728 fail_lt9=1497 fail_min15=0 fail_first2_230=21 fail_pace_lt30=0 fail_pace_gt60=189 elig=21
+C_W01 subset=cand_clean total=1728 elig=21 no_fc=8 issued=13 hits=12 hit_rate=0.9231 hit_ci95=[0.7500,1.0000] iss_dates=11 rem=7,1,4,1 unmiss_le11=10 ge12_iss=3 ge12_hits=2 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=cand_clean_keep_wil2020 total=1737 fail_lt9=1505 fail_min15=0 fail_first2_230=21 fail_pace_lt30=0 fail_pace_gt60=190 elig=21
+C_W01 subset=cand_clean_keep_wil2020 total=1737 elig=21 no_fc=8 issued=13 hits=12 hit_rate=0.9231 hit_ci95=[0.7500,1.0000] iss_dates=11 rem=7,1,4,1 unmiss_le11=10 ge12_iss=3 ge12_hits=2 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=trust_likely_dedup total=1285 fail_lt9=1108 fail_min15=0 fail_first2_230=1 fail_pace_lt30=0 fail_pace_gt60=174 elig=2
+C_W01 subset=trust_likely_dedup total=1285 elig=2 no_fc=1 issued=1 hits=1 hit_rate=1.0000 hit_ci95=[NA,NA] iss_dates=1 rem=0,0,1,0 unmiss_le11=0 ge12_iss=1 ge12_hits=1 trig12_iss=0 trig12_hits=0 matched=1 m_dates=1 m_hits=1 m_exp=1.00 m_diff=+0.0000 m_diff_ci95=[NA,NA] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00 ge12_m_diff=+0.0000
+C_W01_ATTRITION subset=trust_weak_dedup total=1579 fail_lt9=1361 fail_min15=0 fail_first2_230=20 fail_pace_lt30=0 fail_pace_gt60=179 elig=19
+C_W01 subset=trust_weak_dedup total=1579 elig=19 no_fc=7 issued=12 hits=11 hit_rate=0.9167 hit_ci95=[0.7273,1.0000] iss_dates=10 rem=7,1,3,1 unmiss_le11=10 ge12_iss=2 ge12_hits=1 trig12_iss=0 trig12_hits=0 matched=0 m_dates=0 m_hits=0 m_exp=0.00 m_diff=NA m_diff_ci95=[NA,NA] ge12_m=0 ge12_m_hits=0 ge12_m_exp=0.00 ge12_m_diff=NA
+C_W01_REL2X_DIAG subset=cand_raw elig=398 issued=55 iss_dates=30 hits=52 hit_rate=0.9455 unmiss_le11=49 matched=14 m_dates=9 m_hits=14 m_exp=14.00 m_diff=+0.0000 m_diff_ci95=[+0.0000,+0.0000] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00
+C_W01_REL2X_DIAG subset=cand_dedup elig=395 issued=54 iss_dates=30 hits=52 hit_rate=0.9630 unmiss_le11=49 matched=14 m_dates=9 m_hits=14 m_exp=14.00 m_diff=+0.0000 m_diff_ci95=[+0.0000,+0.0000] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00
+C_W01_REL2X_DIAG subset=cand_clean elig=231 issued=52 iss_dates=28 hits=50 hit_rate=0.9615 unmiss_le11=47 matched=12 m_dates=7 m_hits=12 m_exp=12.00 m_diff=+0.0000 m_diff_ci95=[+0.0000,+0.0000] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00
+C_W01_REL2X_DIAG subset=cand_clean_keep_wil2020 elig=232 issued=52 iss_dates=28 hits=50 hit_rate=0.9615 unmiss_le11=47 matched=12 m_dates=7 m_hits=12 m_exp=12.00 m_diff=+0.0000 m_diff_ci95=[+0.0000,+0.0000] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00
+C_W01_REL2X_DIAG subset=trust_likely_dedup elig=177 issued=6 iss_dates=4 hits=6 hit_rate=1.0000 unmiss_le11=5 matched=4 m_dates=4 m_hits=4 m_exp=4.00 m_diff=+0.0000 m_diff_ci95=[+0.0000,+0.0000] ge12_m=0 ge12_m_hits=0 ge12_m_exp=0.00
+C_W01_REL2X_DIAG subset=trust_weak_dedup elig=218 issued=48 iss_dates=27 hits=46 hit_rate=0.9583 unmiss_le11=44 matched=10 m_dates=6 m_hits=10 m_exp=10.00 m_diff=+0.0000 m_diff_ci95=[+0.0000,+0.0000] ge12_m=1 ge12_m_hits=1 ge12_m_exp=1.00
+
+[MODULE_D_SYNTHETIC_FILTER_NULL]
+D_SYNTH_T5076 subset=D0_unfiltered n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=+0.846856 ci95=[+0.837105,+0.855806] beta=+0.755938 p_perm=0.0005 r2_lodo=+0.716355 r2_within=+0.716989 scored_lodo=4000 r_uncond=+0.557717 uci95=[+0.540652,+0.574177] r2_uncond=+0.310533 r_x_lnm=-0.012593 accepted=4000 attempted=4000 accept_rate=1.000000 skipped_cap=0
+D_SYNTH_T5076 subset=D0_uneven n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=+0.800638 ci95=[+0.790253,+0.810109] beta=+0.692945 p_perm=0.0005 r2_lodo=+0.644603 r2_within=+0.640843 scored_lodo=4000 r_uncond=+0.492097 uci95=[+0.470147,+0.514616] r2_uncond=+0.243538 r_x_lnm=-0.013711 accepted=4000 attempted=4379 accept_rate=0.913451 skipped_cap=0
+D_SYNTH_T5076 subset=D1_unfiltered n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=-0.030302 ci95=[-0.064383,+0.000904] beta=-0.013849 p_perm=0.0625 r2_lodo=+0.000332 r2_within=+0.000359 scored_lodo=4000 r_uncond=-0.038067 uci95=[-0.069177,-0.007350] r2_uncond=+0.000866 r_x_lnm=-0.025612 accepted=4000 attempted=4000 accept_rate=1.000000 skipped_cap=0
+D_SYNTH_T5076 subset=D1_uneven n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=3995 r=+0.497777 ci95=[+0.474861,+0.519607] beta=+0.368105 p_perm=0.0005 r2_lodo=+0.247023 r2_within=+0.247591 scored_lodo=4000 r_uncond=+0.326583 uci95=[+0.302680,+0.350396] r2_uncond=+0.106815 r_x_lnm=-0.028127 accepted=4000 attempted=24799 accept_rate=0.161297 skipped_cap=0
+D_SYNTH_T5076 subset=D2_seg_only n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=+0.005677 ci95=[-0.029814,+0.039559] beta=+0.002521 p_perm=0.7440 r2_lodo=-0.000664 r2_within=-0.000618 scored_lodo=4000 r_uncond=-0.021296 uci95=[-0.052345,+0.011088] r2_uncond=-0.000135 r_x_lnm=-0.023054 accepted=4000 attempted=4001 accept_rate=0.999750 skipped_cap=0
+D_SYNTH_T5076 subset=D2_uneven n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=+0.214272 ci95=[+0.188976,+0.239596] beta=+0.122535 p_perm=0.0005 r2_lodo=+0.046994 r2_within=+0.045555 scored_lodo=4000 r_uncond=+0.118948 uci95=[+0.083496,+0.152348] r2_uncond=+0.014043 r_x_lnm=+0.019873 accepted=4000 attempted=7792 accept_rate=0.513347 skipped_cap=0
+D_SYNTH_T5076 subset=D3_seg_only n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=+0.011804 ci95=[-0.015707,+0.039683] beta=+0.005355 p_perm=0.4600 r2_lodo=-0.000245 r2_within=-0.000268 scored_lodo=4000 r_uncond=+0.022543 uci95=[-0.000656,+0.046905] r2_uncond=+0.000229 r_x_lnm=+0.019765 accepted=4000 attempted=4025 accept_rate=0.993789 skipped_cap=0
+D_SYNTH_T5076 subset=D3_uneven n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=3983 r=+0.363771 ci95=[+0.337756,+0.389323] beta=+0.246557 p_perm=0.0005 r2_lodo=+0.131301 r2_within=+0.131974 scored_lodo=4000 r_uncond=+0.249034 uci95=[+0.217476,+0.282223] r2_uncond=+0.062572 r_x_lnm=+0.026937 accepted=4000 attempted=17133 accept_rate=0.233468 skipped_cap=0
+D_SYNTH_T5076 subset=D4_unfiltered n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=+0.000917 ci95=[-0.021411,+0.023490] beta=+0.000405 p_perm=0.9590 r2_lodo=-0.000256 r2_within=-0.000273 scored_lodo=4000 r_uncond=-0.025443 uci95=[-0.057973,+0.006920] r2_uncond=+0.000159 r_x_lnm=-0.025758 accepted=4000 attempted=4000 accept_rate=1.000000 skipped_cap=0
+D_SYNTH_T5076 subset=D4_uneven n_elig=4000 dates_elig=40 dates_contrib=40 codas_cells=4000 r=-0.007655 ci95=[-0.034381,+0.019383] beta=-0.003267 p_perm=0.6580 r2_lodo=-0.000425 r2_within=-0.000346 scored_lodo=4000 r_uncond=-0.008312 uci95=[-0.035961,+0.020363] r2_uncond=-0.000365 r_x_lnm=-0.007836 accepted=4000 attempted=4196 accept_rate=0.953289 skipped_cap=0
+D_SYNTH_T5076 subset=D5_unfiltered n_elig=2240 dates_elig=313 dates_contrib=110 codas_cells=1870 r=-0.036600 ci95=[-0.087281,+0.017645] beta=-0.020729 p_perm=0.1395 r2_lodo=-0.000609 r2_within=-0.000076 scored_lodo=2240 r_uncond=-0.015062 uci95=[-0.064183,+0.034897] r2_uncond=-0.000685 r_x_lnm=-0.008887 accepted=2240 attempted=2240 accept_rate=1.000000 skipped_cap=0
+D_SYNTH_T5076 subset=D5_uneven n_elig=1758 dates_elig=232 dates_contrib=91 codas_cells=1499 r=+0.177258 ci95=[+0.126686,+0.236017] beta=+0.101722 p_perm=0.0005 r2_lodo=+0.028510 r2_within=+0.029347 scored_lodo=1758 r_uncond=+0.103922 uci95=[+0.044340,+0.188655] r2_uncond=+0.007168 r_x_lnm=+0.007579 accepted=1758 attempted=4792 accept_rate=0.366861 skipped_cap=0
+D_SYNTH_T5076 subset=D5_ratio_26_only n_elig=2240 dates_elig=313 dates_contrib=110 codas_cells=1870 r=+0.277658 ci95=[+0.238793,+0.316053] beta=+0.183373 p_perm=0.0005 r2_lodo=+0.074994 r2_within=+0.075919 scored_lodo=2240 r_uncond=+0.124228 uci95=[+0.081981,+0.191730] r2_uncond=+0.012276 r_x_lnm=-0.015766 accepted=2240 attempted=5350 accept_rate=0.418692 skipped_cap=0
+D_SYNTH_T5076 subset=D5_cv_065_only n_elig=2240 dates_elig=313 dates_contrib=110 codas_cells=1870 r=-0.007366 ci95=[-0.056071,+0.052302] beta=-0.004138 p_perm=0.7545 r2_lodo=-0.001319 r2_within=-0.001424 scored_lodo=2240 r_uncond=+0.042247 uci95=[-0.002686,+0.088307] r2_uncond=+0.000279 r_x_lnm=+0.052308 accepted=2240 attempted=2268 accept_rate=0.987654 skipped_cap=0
+D_SYNTH_T5076 subset=D5_ratio_145_weber n_elig=1758 dates_elig=232 dates_contrib=91 codas_cells=1499 r=+0.878266 ci95=[+0.867995,+0.886697] beta=+0.823222 p_perm=0.0005 r2_lodo=+0.774779 r2_within=+0.771042 scored_lodo=1758 r_uncond=+0.616339 uci95=[+0.574029,+0.668418] r2_uncond=+0.288652 r_x_lnm=-0.012026 accepted=1758 attempted=835855 accept_rate=0.002103 skipped_cap=0
+D_SYNTH_W01 subset=D6a_stream_uncapped total=149948 elig=62238 no_fc=28550 issued=33688 hits=7482 hit_rate=0.2221 hit_ci95=[0.2185,0.2258] iss_dates=30 rem=2734,2412,2336,26206 unmiss_le11=2232 ge12_iss=31456 ge12_hits=5250 trig12_iss=19953 trig12_hits=4418 matched=33473 m_dates=30 m_hits=7436 m_exp=7395.50 m_diff=+0.0012 m_diff_ci95=[-0.0044,+0.0069] ge12_m=31242 ge12_m_hits=5205 ge12_m_exp=6894.83 ge12_m_diff=-0.0541 groups=149948
+D_SYNTH_W01_REL2X subset=D6a_stream_uncapped groups=149948 elig=83763 issued=42941 hits=9501 hit_rate=0.2213 unmiss_le11=2730 matched=42730 m_dates=30 m_hits=9449 m_exp=9509.83 m_diff=-0.0014 m_diff_ci95=[-0.0064,+0.0038] ge12_m=40001 ge12_m_hits=6720 ge12_m_exp=8918.00
+D_SYNTH_W01 subset=D6b_stream_cap12 total=56729 elig=17549 no_fc=14187 issued=3362 hits=3050 hit_rate=0.9072 hit_ci95=[0.8971,0.9169] iss_dates=30 rem=1352,994,704,312 unmiss_le11=2232 ge12_iss=1130 ge12_hits=818 trig12_iss=245 trig12_hits=245 matched=3342 m_dates=30 m_hits=3031 m_exp=3006.67 m_diff=+0.0073 m_diff_ci95=[-0.0034,+0.0174] ge12_m=1120 ge12_m_hits=809 ge12_m_exp=1056.67 ge12_m_diff=-0.2211 groups=56729
+D_SYNTH_W01_REL2X subset=D6b_stream_cap12 groups=56729 elig=23667 issued=4141 hits=3752 hit_rate=0.9061 unmiss_le11=2730 matched=4124 m_dates=30 m_hits=3735 m_exp=3715.00 m_diff=+0.0048 m_diff_ci95=[-0.0049,+0.0140] ge12_m=1401 ge12_m_hits=1012 ge12_m_exp=1319.00
+D_SYNTH_W01 subset=D6c_stream_uneven total=4481 elig=310 no_fc=284 issued=26 hits=24 hit_rate=0.9231 hit_ci95=[0.8077,1.0000] iss_dates=17 rem=14,8,2,2 unmiss_le11=19 ge12_iss=7 ge12_hits=5 trig12_iss=1 trig12_hits=1 matched=23 m_dates=16 m_hits=21 m_exp=22.00 m_diff=-0.0435 m_diff_ci95=[-0.1733,+0.0500] ge12_m=7 ge12_m_hits=5 ge12_m_exp=6.67 ge12_m_diff=-0.2381 groups=4481
+D_SYNTH_W01_REL2X subset=D6c_stream_uneven groups=4481 elig=1077 issued=21 hits=20 hit_rate=0.9524 unmiss_le11=16 matched=21 m_dates=15 m_hits=20 m_exp=20.00 m_diff=+0.0000 m_diff_ci95=[-0.1271,+0.0926] ge12_m=5 ge12_m_hits=4 ge12_m_exp=5.00
+D_SYNTH_W01 subset=D6d_stream_ratio26_cv065_cap12 total=31413 elig=9103 no_fc=8880 issued=223 hits=206 hit_rate=0.9238 hit_ci95=[0.8823,0.9578] iss_dates=30 rem=103,71,32,17 unmiss_le11=158 ge12_iss=65 ge12_hits=48 trig12_iss=16 trig12_hits=16 matched=222 m_dates=30 m_hits=205 m_exp=208.00 m_diff=-0.0135 m_diff_ci95=[-0.0501,+0.0222] ge12_m=65 ge12_m_hits=48 ge12_m_exp=63.00 ge12_m_diff=-0.2308 groups=31413
+D_SYNTH_W01_REL2X subset=D6d_stream_ratio26_cv065_cap12 groups=31413 elig=11068 issued=104 hits=98 hit_rate=0.9423 unmiss_le11=78 matched=104 m_dates=29 m_hits=98 m_exp=98.33 m_diff=-0.0032 m_diff_ci95=[-0.0556,+0.0412] ge12_m=26 ge12_m_hits=20 ge12_m_exp=24.67
+
+[VERDICT]
+V_T5076_SUMMARY r_clean=+0.515569 r2_clean=+0.302902 r_null_max=+0.497777 mech_share_clean=0.9655 mech_share_uneven=0.8622 no_top_date_pass=1 trust_ok=1
+V_W01_SUMMARY matched_clean=1 m_dates_clean=1 m_diff_clean=+0.0000 diff_null_max=+0.0073 ge12_matched_clean=1 ge12_diff_clean=+0.0000
+HYGIENE_VERDICT=MATERIAL_CONCENTRATION_AND_ARTIFACTS
+T5076_VERDICT=FILTER_CONFOUNDED
+W01_VERDICT=UNDERPOWERED
+OVERALL_VERDICT=FILTER_CONFOUNDED

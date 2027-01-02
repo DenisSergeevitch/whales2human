@@ -30,9 +30,13 @@
 
 [T-5543 follow-up · One type per coda](coherent-dialogues/README.md) · [Plan](coherent-dialogues/plan.md) · [Exact and simulated counts](coherent-dialogues/result.txt). Expect 955 matches against 953.46 at fixed within-role transitions. [Direction check](coherent-dialogues/direction.md#replay): 97 ties and three own repeats in 100 comparisons. Same Dominica recordings.
 
+[T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
+
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
+
+[T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).
 
 [T02 · Relative tightening](relative-close/README.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · [Plan](relative-close/plan.md) · [Retired forecast](../theories/failed/relative-close.md). On 804 held-block forecasts, a 10% adjustment for the change in the fourth-to-third gap ratio raised mean squared displacement error from 0.1909 to 0.3758 m².
 
@@ -75564,4 +75568,18 @@ python3 -I $A/check.py "$S19"
 ```
 
 Expect no output from `diff` with the same numpy version, then `match: 1269 codas, answer HOLDS`.
+
+## OpenWhale v1 structural audit and synthetic filter null
+
+[Plan (frozen before scoring)](openwhale-coda-audit/plan.md), [Results](openwhale-coda-audit/results.md), [Summary](openwhale-coda-audit/summary.txt), [Scorer](openwhale-coda-audit/analyze.py), [Independent recount](openwhale-coda-audit/recount.py) ([#5668](https://github.com/DenisSergeevitch/whales2human/pull/5668)). Standard library only (Python 3.11+). Fetch the two pinned OpenWhale v1 CSVs (`expert.csv`, SHA-256 `f04990179fdc7a223f92126f06fd890723385af310ca9d84881e0d4b80f37143`, and `candidates.csv`, SHA-256 `0e4746bcbe43fe72223e57e7db46643cbf7da5f1e4c625e9835d7dde8171afc1`) outside the repository into `$WHALES_DATA_DIR`, then verify:
+
+```sh
+mkdir -p "$WHALES_DATA_DIR"
+python3 -I tools/coda-library/openwhale.py expert "$WHALES_DATA_DIR"
+python3 -I tools/coda-library/openwhale.py candidates "$WHALES_DATA_DIR"
+python3 -I experiments/openwhale-coda-audit/analyze.py --no-write
+python3 -I experiments/openwhale-coda-audit/recount.py
+```
+
+Expect `NO_WRITE_CHECK PASS: 0 differences from summary.txt` and `RECOUNT PASS: verified 186/186 data lines (100.0%, 0 skipped, 0 mismatches)`, with verdicts `HYGIENE_VERDICT=MATERIAL_CONCENTRATION_AND_ARTIFACTS`, `T5076_VERDICT=FILTER_CONFOUNDED`, `W01_VERDICT=UNDERPOWERED`, and `OVERALL_VERDICT=FILTER_CONFOUNDED`.
 
