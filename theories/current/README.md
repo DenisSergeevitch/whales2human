@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5933 · The printed cut favors quickening then slowing by 11.79 and 4.57 extra points over longer trains](rhythm-seam.md) · [#5933](https://github.com/DenisSergeevitch/whales2human/pull/5933) · After preserving the circular order of every gap sequence, the excess of turns over the control rows is 11.79 percentage points in the Gulf and 4.57 at the Pacific Islands. Use a continuous stream marked without reference to local acceleration. Compare human cuts against plausible alternative starts on the same recording.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
