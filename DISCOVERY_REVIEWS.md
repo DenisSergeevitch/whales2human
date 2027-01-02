@@ -10286,3 +10286,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5794](https://github.com/DenisSergeevitch/whales2human/pull/5794) · [T-5794 · Matching sites across recorder changes](theories/current/returning-sites.md). Added a follow-up to [Two numbers](discoveries/two-numbers.md) on the supplementary full profile. Six of six first choices among four candidates, five in reverse, two of three with delayed first returns. No change to the two-number result, README or progress.
 
+*Reviewed 2026-12-24 in [#2581](https://github.com/DenisSergeevitch/whales2human/pull/2581). No discovery changed. [Sphyrna recorder delays](theories/failed/monaco-listen.md) gave a 5.54% hit rate on S70, close to the 4.99% background checked on 2 January 2027.*

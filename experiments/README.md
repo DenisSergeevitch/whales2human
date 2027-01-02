@@ -76039,3 +76039,37 @@ python3 -I -B experiments/monterey-2026-audit/recount.py
 ```
 
 Expect `SELF-TEST PASS: all 6 end-to-end synthetic validation suites passed.`, `NO-WRITE PASS: exact 0-byte diff against summary.txt (328 lines).`, `RECOUNT SELF-TEST PASS: all 6 independent synthetic validation suites passed.`, and `RECOUNT PASS: verified 316/316 data lines (100.0%, 0 skipped, 0 mismatches).`
+
+## Held pulses on S70
+
+[T-2581](../theories/failed/monaco-listen.md) · [Plan](monaco-listen-plan.md) · [S2581P](../SOURCES.md#s2581p-sphyrna-odyssey-audio) · [Pins](monaco-listen.sha256). Tested with Python 3.12.10, NumPy 2.5.1 and SciPy 1.18.1. Set P to that interpreter and D to a new external directory with 2.5 GB free. From the repository root in a POSIX shell with curl, run
+
+```sh
+"$P" -I experiments/monaco_listen.py --ranges > "$D/ranges.txt" || exit 1
+while read -r name span; do
+  case "$name" in
+    *.wav) dest="$D/$name.part" ;;
+    *) dest="$D/$name" ;;
+  esac
+  curl --fail --location --proto '=https' --retry 2 --range "$span" --max-filesize 245760000 "https://cian.lis-lab.fr/pub/$name" -o "$dest" || exit 1
+done < "$D/ranges.txt"
+"$P" -I experiments/monaco_listen.py "$D"
+```
+
+Each audio digest covers the indicated byte range, inclusive, without the WAV header. The text digest covers the full museum export. Verification is automatic. No manual choices after download. Expect four scored minutes and 194 marks. Mean hit fractions are 1.00000 on ONECAT, 0.05544 on S70, 0.08968 swapped, 0.07134 pooled and `failed`. For all misses add `--details`. Each mark gives label, observed millisecond from the start of the minute, predicted S70 millisecond and binary scores in the order of the test summary keys. Fitted lines print intercept in ms and slope in units of 0.5 ms/s.
+
+For the 2 January 2027 post-score diagnostic, reuse the verified ranges and the same environment. The four scored S70 regions begin 35 s into each padded range. Expect 599, 1362, 1679 and 1745 hits, each out of 27000.
+
+```sh
+"$P" -I - "$D" <<'PY'
+from pathlib import Path
+from runpy import run_path
+import sys
+m = run_path("experiments/monaco_listen.py")
+files = m["inventory"](Path(sys.argv[1]), False)
+for i in (1, 2, 4, 5):
+    hits = m["detect"](files[2*i])[35000:62000]
+    assert len(hits) == 27000
+    print(i, int(hits.sum()), len(hits), round(100 * hits.mean(), 4))
+PY
+```
