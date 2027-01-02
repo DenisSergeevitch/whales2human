@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5945 · Course agreement at the same Blake coda loses its advantage without 16 April](../theories/failed/course-together.md) · [#5945](https://github.com/DenisSergeevitch/whales2human/pull/5945) · [Plan](course-together/plan.md) · [Code](course-together/analysis.py) · [Output](course-together/result.txt) · On 29 codas simultaneous course scores differed by 0.773 against 0.802 across codas. Without 16 April the advantage was −0.022.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -106,6 +104,8 @@
 [T-2695 · One extra first-event clock](quiet-two-clocks/README.md) · [#5639](https://github.com/DenisSergeevitch/whales2human/pull/5639) · What can we tell about a quiet restart before an outside call, and without the outside call? [Frozen plan](quiet-two-clocks/plan.md), [results](quiet-two-clocks/population.csv). Run `python3 -I experiments/quiet-two-clocks/replay.py --check` (NumPy).
 
 [T-5499 / T-2695 · Can the earlier quiet-listener opportunity stay enrolled?](prospective-quiet/README.md) · [#5624](https://github.com/DenisSergeevitch/whales2human/pull/5624) · Exact synthetic histories, encounter-level decisions and an independent arithmetic check.
+
+[T-5945 · Course agreement at the same Blake coda loses its advantage without 16 April](../theories/failed/course-together.md) · [#5945](https://github.com/DenisSergeevitch/whales2human/pull/5945) · [Plan](course-together/plan.md) · [Code](course-together/analysis.py) · [Output](course-together/result.txt) · On 29 codas simultaneous course scores differed by 0.773 against 0.802 across codas. Without 16 April the advantage was −0.022.
 
 [T-5662 · Two waveform scores on the same path changes](../theories/failed/path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · [Plan](path-scores/plan.md) · [Replay](../theories/failed/path-scores.md#replay).
 

@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5945 · Course agreement at the same Blake coda loses its advantage without 16 April](course-together.md) · [#5945](https://github.com/DenisSergeevitch/whales2human/pull/5945) · On 29 codas simultaneous course scores differed by 0.773 against 0.802 across codas. Without 16 April the advantage was −0.022. Measure synchronized, independently located tracks across new calls and equally spaced uncued intervals.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -54,6 +52,8 @@
 [T-5521 · PM01 and PM02 starts](pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
 [T-5522 · Channel Islands clocks](channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
+
+[T-5945 · Course agreement at the same Blake coda loses its advantage without 16 April](course-together.md) · [#5945](https://github.com/DenisSergeevitch/whales2human/pull/5945) · On 29 codas simultaneous course scores differed by 0.773 against 0.802 across codas. Without 16 April the advantage was −0.022. Measure synchronized, independently located tracks across new calls and equally spaced uncued intervals.
 
 [T-2331 · Size of the next vertical move](vertical-distance.md) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · The latest step gave 32.13 m error against 32.07 m remembering the first. The seasons disagreed.
 
