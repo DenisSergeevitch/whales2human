@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5934 · Three dates agree with each other for 479 of 565 Gulf rhythm matches](../theories/current/three-neighbours.md) · [#5934](https://github.com/DenisSergeevitch/whales2human/pull/5934) · [Plan](three-neighbours/plan.md) · [Code](three-neighbours/analysis.py) · [Output](three-neighbours/result.txt) · Of 565 unsure Gulf rows with three clear matches on other dates, 479 admit three witnesses that also match one another. Among fragments of long trains the count is 30 of 40.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -33,6 +31,8 @@
 [T-5772 · Can stranger similarity settle the Gulf test?](../theories/current/one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · [Plan](one-low-mark/plan.md) · [Continuous bounds and verification](one-low-mark/README.md). No common calibration between the T-5611 marks gives a 10 s upper limit below one with either draw matrix.
 
 [T-5771 · First surface departure mark in the Gulf](../experiments/gulf-first-start/README.md) · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [Plan](gulf-first-start/plan.md) · Run `python3 -I experiments/gulf-first-start/count.py` with NumPy. Ten of 15 middle starts were first, with an excess over the next six minutes of 1.20 percentage points (−10.15 to +12.15).
+
+[T-5934 · Three dates agree with each other for 479 of 565 Gulf rhythm matches](../theories/current/three-neighbours.md) · [#5934](https://github.com/DenisSergeevitch/whales2human/pull/5934) · [Plan](three-neighbours/plan.md) · [Code](three-neighbours/analysis.py) · [Output](three-neighbours/result.txt) · Of 565 unsure Gulf rows with three clear matches on other dates, 479 admit three witnesses that also match one another. Among fragments of long trains the count is 30 of 40.
 
 [T-5770 · Same halves across frequency bands](../theories/current/path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [Plan](path-band/plan.md) · [Replay](path-band/check.py). Run `python3 -IB experiments/path-band/check.py`. Keeping the same halves across bands leaves 100 readable primary matches, 97 stable. Only 17 are readable in the Pacific.
 
