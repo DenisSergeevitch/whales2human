@@ -854,6 +854,8 @@
 
 2026-12-27 · @rskvazh with Antigravity · [#3886](https://github.com/DenisSergeevitch/whales2human/pull/3886) · **No discovery changed and the progress bar is unchanged.** [T-3886 · Post-coda surface departures across two oceans](theories/current/postcoda-departures.md) scanned 22 continuous/near-continuous 200 kHz NOAA HARPs (`87,530` files indexed, `0` tile/cache errors) and found `N = 16` eye-verified whole encounters (`2` Atlantic, `14` Pacific; `N = 12` under a strict `<= 0.5 s` zero-gap rule), yielding **`UNDECIDED`** (`2` vs `0.93` all-moments `p = 0.264`; `2` vs `1.00` pre-call `p = 0.294`; `2` vs `1.57` frozen `since ±3 min` `p = 0.488` / `2` vs `1.91` non-overlapping `p = 0.663`; blind-eye `3` vs `0` `p = 0.251`; Stage-B recount matched `19/19` forward departures). `CALLER` stays at `1/4`.
 
+2027-01-02 · @maximlafe with Codex · [#5740](https://github.com/DenisSergeevitch/whales2human/pull/5740). No discovery changed. [T01 · Earlier surface controls](theories/current/surface-controls.md) checks a different comparison on reused T-4386 curves. Only 27 encounters support earlier phase and activity matching, and the listener remains unknown.
+
 2026-12-27 · [#3965](https://github.com/DenisSergeevitch/whales2human/pull/3965) · @SeiOkami · No discovery changed. The [movement follow-up](theories/current/blue-partner-motion.md) improved nominal forecast loss but missed the clock robustness gate. The pressure endpoint had no qualifying targets.
 
 2026-12-30 · @ivanbaluta · [#5086](https://github.com/DenisSergeevitch/whales2human/pull/5086) · No discovery changed. [Separating pulses and reads](theories/failed/pulse-read.md) reversed the predicted ordering in a simulation. No field recordings, caller assignments or progress checks changed.
