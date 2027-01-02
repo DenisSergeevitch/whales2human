@@ -46,6 +46,7 @@ def main():
             paths=[Path(out)/'a.wav',Path(out)/'b.wav']
             for f,x in zip(paths,[a,b2]):
                 sf.write(f,x,60000,subtype='PCM_16')
+            assert audio(paths,dict(shifted,b_to_a_samples=None))['caller'] is None
             test=audio(paths,shifted)
             assert test['caller']==kind and test['measured_samples']==r['measured_samples']
     for i in range(24):

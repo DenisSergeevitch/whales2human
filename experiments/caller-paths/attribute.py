@@ -136,8 +136,10 @@ def audio(paths,config):
             x.seek(m-FAR-MARGIN)
             windows.append(x.read(FAR+2*MARGIN+1,dtype='float64',always_2d=True))
         local=dict(config)
-        if 'b_to_a_samples' in local:
+        try:
             local['b_to_a_samples']=float(local['b_to_a_samples'])+marks[1]-marks[0]
+        except (KeyError,ValueError,TypeError,OverflowError):
+            return refuse('missing_or_unsupported_calibration')
         return review(*windows,[FAR+MARGIN]*2,local)
 
 

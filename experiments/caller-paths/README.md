@@ -44,7 +44,7 @@ and 50 after each mark. The output is offline and uses no later event.
   directional margins assume calibrated receiver positions and delays.
   No field calibration for these tolerances was established.
 * history_complete requires verified earlier coverage. Site labels use
-  matching geometry within the allowed timing uncertainty and a
+  matching geometry within the allowed timing uncertainty and an
   18–200 ms earlier-copy check. A compatible site is a hypothesis.
   Reporting caller also requires four independent attestations.
   wearers_verified covers both attachments. direct_paths_verified
