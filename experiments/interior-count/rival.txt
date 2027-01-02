@@ -1,0 +1,24 @@
+Post hoc. Full recording with no bin at the stored ceiling of 35
+unsaturated           303 76   -5.44 [-26.46, +27.03]   -2.74 [-19.67, +18.54]   -2.78 [-17.99, +20.41]
+history               249 71  -27.15 [-43.52,  -7.17]  -26.51 [-42.69,  -6.64]   -0.87 [ -4.26,  +2.28]
+  eligible control seconds min, median, max [  1.7   78.   319.84]
+First two windows (O and F), cases, P, cP
+0 101 350.0 647.377
+1 43 187.0 496.225
+2 105 1031.0 1002.704
+both nonzero          105 46   +1.08 [-16.99, +25.12]   +1.15 [-16.68, +25.30]   -0.07 [ -3.18,  +2.92]
+  eligible control seconds min, median, max [  1.7  30.  213. ]
+Eligibility recalculated at 4000 uniform circular shifts, shared in each file
+Observed n then 2.5, 50 and 97.5 percentiles of n 249 [231. 245. 260.]
+matched observed P/O P/F F/O [-27.153 -26.51   -0.874]
+2.5, 50 and 97.5 percentiles at shifts
+[[-31.655 -31.373  -3.015]
+ [-11.79  -11.655  -0.166]
+ [ 13.285  12.824   2.825]]
+Shifts as low [ 277  300 1226]
+same, unrestricted observed P/O P/F F/O [50.209 56.83  -4.222]
+2.5, 50 and 97.5 percentiles at shifts
+[[ 20.373  23.215 -17.687]
+ [ 55.004  58.148  -2.186]
+ [100.538 102.43   16.9  ]]
+Shifts as low [1611 1901 1600]

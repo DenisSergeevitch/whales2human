@@ -24,6 +24,8 @@
 
 [T-5786 · Shared evidence in the Blake list](blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · 1/22 shared rows clear, 3/49 outside Blake. Caps 15 and 4 require fixed rate transfer. Two additions depend on the same single witness.
 
+[T-5788 · Brief hunting click counts inside the Gulf of Maine](interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · 386 cases in 81 weeks. Earlier baseline −10.23% (−25.29 to +9.25), last 20 s −3.16% (−19.47 to +13.94). Matching both histories gave −27.15%, with a median −11.79% at shifted times.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
@@ -49,6 +51,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 | What do you want to predict? | Read first |
 | --- | --- |
+| Does the 20 s fall in hunting click counts recur inside the Gulf of Maine? | [T-3274 follow-up](interior-count.md) Both baselines remain uncertain on 386 cases. |
 | How much upward movement was already under way? | [Earlier rises](../../experiments/rise-prefix/README.md) · Seven of 18 retained half a metre, below the predicted nine. |
 | Do two whales heard hours apart share a pace, or is it one whale heard again? | [T-5600 · Candidate overlaps](two-at-once.md) · [#5600](https://github.com/DenisSergeevitch/whales2human/pull/5600) · The shared pace off eastern Canada comes back from the sound. Two whales or one: undecided. |
 | After another whale's coda, does a still tagged whale go deeper? | [T-5072 · Still listener after another whale's coda](still-listener-coda.md) · [#5072](https://github.com/DenisSergeevitch/whales2human/pull/5072) · Inconclusive: 0 scored cues, floor missed. |
