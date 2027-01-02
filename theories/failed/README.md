@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5983 · Adding the final ascent worsens forecasts of the next deep departure on nine tags pooled](return-transit.md) · [#5983](https://github.com/DenisSergeevitch/whales2human/pull/5983) · On 1,907 forecasts, final transit raised equal-tag Brier loss to 0.19957 from 0.18997 with depth and duration. Freeze the stronger depth and duration comparator before testing a sound cue on new tags with complete pressure and independent timing.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -9,6 +7,8 @@
 [T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
 
 [T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
+
+[T-5983 · Adding the final ascent worsens forecasts of the next deep departure on nine tags pooled](return-transit.md) · [#5983](https://github.com/DenisSergeevitch/whales2human/pull/5983) · On 1,907 forecasts, final transit raised equal-tag Brier loss to 0.19957 from 0.18997 with depth and duration. Freeze the stronger depth and duration comparator before testing a sound cue on new tags with complete pressure and independent timing.
 
 [T-5781 · Vertical turn order on hunting tracks](depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · 21/69 reversals after fresh turns, 44/134 otherwise. Brier error fell .25457 to .24948 in 2017–18 and rose .22970841 to .22971201 in 2019–20. Pooled gain .00230 (−.00464 to +.01394).
 
