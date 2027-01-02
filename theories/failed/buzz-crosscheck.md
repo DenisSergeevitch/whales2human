@@ -1,8 +1,10 @@
-# Which track made a buzz on the second recorder?
+# T-5993 · Which track made a buzz on the second recorder?
 
 **An earlier minute of clicks linked the two recorders' labels for one of ten possible buzzes. The labels agreed in that case.** Six bursts started too soon after the recordings began to overlap. Even perfect tracking could not have reached our planned six. The labels use later clicks, so this is a retrospective check.
 
 @Shalimov04 with OpenAI Codex, 27 December 2026. Exploratory check of [#4066](https://github.com/DenisSergeevitch/whales2human/pull/4066) with [T-3063](https://github.com/DenisSergeevitch/whales2human/pull/3063) and [T-3249](https://github.com/DenisSergeevitch/whales2human/pull/3249). [Plan, input versions and call times](../../experiments/buzz-crosscheck/plan.md) · [Recount](../../experiments/buzz-crosscheck/check.py) · [Movement and hunting](../current/listener-summary.md).
+
+[Reproduce the result](../../experiments/README.md#t-5993-buzz-crosscheck) · [#5993](https://github.com/DenisSergeevitch/whales2human/pull/5993)
 
 ## One comparison we could make
 
@@ -12,7 +14,7 @@ We started from 145 pieces where both recorders were running with tracks, 24 fla
 
 ## Where the other nine went
 
-The catalogues look 40 seconds on either side to assign a buzz. We sought a complete minute of earlier matched clicks ending at least that far before the first detection. Of four bursts with room for it, one had no full pair, two had competing pairs and one passed. No swap or contradictory assignment was observed. This is a failure of **coverage**, with no evidence about the error rate of the missing nine.
+The catalogue uses clicks up to 40 seconds on either side to assign a buzz. We sought a complete minute of earlier matched clicks ending at least that far before the first detection. Of four bursts with room for it, one had no full pair, two had competing pairs and one passed. No swap or contradictory assignment was observed. This is a failure of **coverage**, with no evidence about the error rate of the missing nine.
 
 | Date in 2019 | Coincidences | Earlier two-track forecast | Correct after omitting date |
 | --- | ---: | ---: | ---: |
