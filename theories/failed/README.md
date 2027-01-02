@@ -33,6 +33,8 @@
 
 [T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
 
+[T-5900 · Sampling phase and third-click timing](phase-crossing.md) · [#5900](https://github.com/DenisSergeevitch/whales2human/pull/5900) · Yes. On the worst grid the median residual is 7.74 μs for the peak vs 13.84 μs for the crossing. The crossing still wins 1,045,527 of 1,048,576 grids.
+
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
 [T02 · Relative tightening and vertical movement](relative-close.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · The change in two pauses lost to history on 13 of 14 dates. Even two separately chosen multipliers could not save 1% on these forecasts.
