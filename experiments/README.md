@@ -143,6 +143,8 @@
 
 [T01 · A change of echo or clock?](clock-step/echo-review.md) · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · [Plan](clock-step/echo-plan.md) · [270 cases](clock-step/echo-results/final.csv). Compare a change in relative lag with the arrival that became louder.
 
+[T-5889 · One direction for three sideways signs](../theories/current/three-course-signs.md) · [#5889](https://github.com/DenisSergeevitch/whales2human/pull/5889) · [Plan](three-course-signs/plan.md) · [Program](three-course-signs/analysis.py) · [Output](three-course-signs/result.txt). Across nine equal nights, 86.39% fit, against 78.14% holding the plus count and 75% with independent signs. The earliest trio gave only 79.20% vs 76.39%.
+
 [T01 · Clock steps](clock-step/README.md) · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · [Plan](clock-step/plan.md) · [Results](clock-step/results/transition.csv). Review 16/24 sample edits flagged as abrupt and eight ambiguous changes.
 
 [T01 · Transient echoes in noise](clock-step/noise-review.md) · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · Can short transients reveal an echo reversal in noisy audio? 154/160 artificial swaps within 1 ms with correct sign. Of 144 controls, 128 stable and 16 insufficient.
