@@ -61227,6 +61227,20 @@ python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-worl
 
 The two last commands print nothing. No manual step.
 
+## Eight lock draws on two seed sets
+
+[T-5737](tag-lock-draws/README.md) · [Plan](tag-lock-draws/plan.md), public in `a0d4e5e317` before any program · [Output](tag-lock-draws/locks.txt) · [Checks](tag-lock-draws/checks.txt) · [Worlds](tag-lock-draws/worlds.txt) · [Tables](tag-lock-draws/tables.md) · [Second count](tag-lock-draws/recount.txt) · Programs [locks.py](tag-lock-draws/locks.py), [table.py](tag-lock-draws/table.py), [recount.py](tag-lock-draws/recount.py) and tests [of the program](tag-lock-draws/test_locks.py) and [of the tables](tag-lock-draws/test_table.py) · @lari4 · [#5737](https://github.com/DenisSergeevitch/whales2human/pull/5737). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). `locks.py`, `test_locks.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
+
+~~~sh
+python3 -I experiments/tag-lock-draws/test_locks.py                                                 # made-up records, no extract
+python3 -I experiments/tag-lock-draws/locks.py --jobs 12                                            # checks W and A, then the 28 new cells; about 20 minutes
+python3 -I experiments/tag-lock-draws/test_table.py
+python3 -I experiments/tag-lock-draws/table.py --check                                              # tables.md is the print of the outputs
+python3 -I -B experiments/tag-lock-draws/recount.py experiments/tag-lock-draws/locks.txt | diff experiments/tag-lock-draws/recount.txt -
+~~~
+
+The last command prints nothing. No manual step.
+
 ## Onset bench with a shared state
 
 [T-4582](../tools/onset-state.md) · [Plan](onset-shared-state/plan.md), public in `149f433331` before any run, with twelve notes in `8226a93e1f` before the first. Standard library only, tested with Python 3.13. It reads the same tables as the [Onset bench](#onset-bench), checks their SHA-256 and stops on any other file. The worlds are in `tools/onset_bench.py`. From the repository root:
