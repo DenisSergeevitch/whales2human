@@ -12,7 +12,7 @@ python3 experiments/call-or-moment/replay.py
 
 Expect +.094 for the first count, +.100 for the fresh calls and +.080 for all. It starts from two tables: [pool-moments-mended.csv.gz](pool-moments-mended.csv.gz), 13,694 moments of 334 blocks, and [call-moments-mended.csv.gz](call-moments-mended.csv.gz), 160 old and 52 fresh calls. With the word `first` it reads the [first](pool-moments.csv.gz) [tables](call-moments.csv.gz), 431 blocks and 66 fresh calls, and gives +.100, +.098 and +.079. Columns: net way after the moment (`after`), number of ridges (`lines`), a heard ascent, a mark of a call near (`marked`) and the eight numbers from before.
 
-**Every printed number but the made-up whales**, without sound, in about three minutes on four cores. Needs NumPy, SciPy, Numba and SoundFile. [tables/](tables) (3.3 MB, made by [bundle.py](bundle.py), which says what the columns are) holds every echo line with a score of 7 or more, forward and turned round, the clicks and the noise of every half minute and every mark:
+**Every printed number but the made-up whales**, without sound, in about five minutes on four cores. Needs NumPy, SciPy, Numba and SoundFile. [tables/](tables) (3.3 MB, made by [bundle.py](bundle.py), which says what the columns are) holds every echo line with a score of 7 or more, forward and turned round, the clicks and the noise of every half minute and every mark:
 
 ```sh
 sh experiments/call-or-moment/again.sh

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Every printed number but those of gate1.txt, from tables/ alone, without sound.   sh again.sh
-# Needs Python 3.12 or newer with NumPy, SciPy, Numba and SoundFile. About three minutes on four cores.
+# Needs Python 3.12 or newer with NumPy, SciPy, Numba and SoundFile. About five minutes on four cores.
 set -e
 cd "$(dirname "$0")"; D=$(mktemp -d); W="words_A.csv words_B.csv"; export OMP_NUM_THREADS=1
 python3 bundle.py unpack "$D"
