@@ -18954,6 +18954,8 @@ marks and rebuilding history. Shifting 259b forward 6 s cost .001227.
 
 [Result](../theories/failed/buzz-window.md) · [Plan](buzz-window/plan.md) · [Inputs and replay](buzz-window/README.md#reproduction). A common 30 s buffer reversed the log-loss gain on the same 372 decisions. Check aggregates from the repository root with `python3 -ISB -Werror experiments/buzz-window/validate.py`. A source replay also tests both directions across years.
 
+[T-5276 · Ship sightings and clocks](sight-times/README.md) · [#5830](https://github.com/DenisSergeevitch/whales2human/pull/5830) · [Result](../theories/failed/sight-times.md). Across 68 clock differences with a 15 s allowance, 20 native and no fixed-buffer forecasts met every requirement.
+
 ## T02 · Turn and call
 
 [Rebuild the five-date roster and conditional tables](section-support.md) with the [S19A annotations](../SOURCES.md#s19a-retagged-deployment). None of 15 recording sections contains all four pulse and start combinations. The [failed forecast](../theories/failed/section-support.md) includes its own optional sensor replay.

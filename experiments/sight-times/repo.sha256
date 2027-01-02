@@ -1,0 +1,4 @@
+586dd3e583732f605bc857d196ece9145a5f626e47474ff1fd65ea50f4498220  experiments/buzz-window/inputs.py
+e5922e630d2481ff948b174d56d9f54cc199de6077b6302d18dc87c480c60956  experiments/buzz-window/forecast.py
+bdd853bff63ac5cfc2a01f2567675836f58910b4dcc8ab80e2f5e8710d3023ca  experiments/buzz-window/expected.json
+1708c7856cad17d700caf01c696113001b7771ca0150d9721c6efee3732c612e  experiments/tagged-course/norway/table.py

@@ -1,0 +1,60 @@
+native zero 392 +1.859336
+15 s, numbers passing each original requirement
+percent 20
+without259 39
+timing 20
+timing_omits 20
+support 68
+folds 241 -1.025514 -0.727973
+folds 245 +0.529698 +1.185783
+folds 255 +0.231278 +0.871945
+folds 259 +0.766673 +3.646529
+omit 241 +0.602298 +2.345773
+omit 245 +0.139684 +1.633798
+omit 255 +0.236880 +1.663139
+omit 259 -0.088129 +0.194213
+aligned zero 397 -0.826175
+15 s, numbers passing each original requirement
+percent 19
+without259 68
+timing 0
+timing_omits 17
+support 68
+folds 241 -0.297819 +0.446433
+folds 245 +2.883027 +3.406381
+folds 255 -0.912542 -0.657287
+folds 259 -7.284665 +2.032978
+omit 241 -2.397748 +1.915306
+omit 245 -3.662194 +0.769302
+omit 255 -2.017175 +1.738601
+omit 259 +1.029842 +1.244935
+screen model shifts minimum_pct maximum_pct positive passes
+original native 204 -1.554134 +1.896100 123 59
+original aligned 204 -2.802760 +1.863292 115 18
+depth native 204 -1.554134 +1.896100 123 59
+depth aligned 204 -2.802760 +1.863292 115 18
+both0 empty
+both30 native 145 -1.554134 +1.896100 120 59
+both30 aligned 145 -2.802760 +1.863292 83 11
+both60 native 204 -1.554134 +1.896100 123 59
+both60 aligned 204 -2.802760 +1.863292 115 18
+both15 native 68 +0.236305 +1.526205 68 20
+both15 aligned 68 -1.839696 +1.390620 52 0
+nine native 151 -1.554134 +1.896100 120 59
+nine aligned 151 -2.802760 +1.721414 87 5
+all_depth native 204 -1.554134 +1.896100 123 59
+all_depth aligned 204 -2.802760 +1.863292 115 18
+all15 native 68 +0.236305 +1.526205 68 20
+all15 aligned 68 -1.839696 +1.390620 52 0
+swap empty
+after scoring, keep only one 259a candidate
+keep_1 -101..251
+keep_1 native 353 -1.554134 +1.896100 286 83
+keep_1 aligned 353 -2.802760 +2.931348 264 1
+keep_2 -159..-34
+keep_2 native 126 -0.409759 +1.526205 81 20
+keep_2 aligned 126 -1.839696 +2.878695 110 31
+first nonempty padding 7 -85..-50
+first nonpositive native padding 22 -115..-20
+threshold native 96 -0.213936 +1.526205 95 34
+threshold aligned 96 -2.802760 +1.714219 66 2

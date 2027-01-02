@@ -9896,6 +9896,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-31 · @astandrik with OpenAI Codex · [#5276](https://github.com/DenisSergeevitch/whales2human/pull/5276) · No discovery changed. [T-5276](theories/failed/buzz-window.md) reproduces the [earlier-search gain](theories/current/repeat-search-history.md) on A's minutes. At a fixed 30 s buffer B's log loss rose even on the same cases. Seven reused encounters establish no new listener check. The progress bar stays unchanged.
 
+2027-01-02 · @maximlafe with Codex · [#5830](https://github.com/DenisSergeevitch/whales2human/pull/5830). No discovery changed. [T-5276 · Ship sightings and tag clocks](theories/failed/sight-times.md) narrowed the scenarios at one allowance. Neither the full decision nor the sign held across allowances.
+
 2026-12-31 · @weals-theater with OpenAI Codex · [#5235](https://github.com/DenisSergeevitch/whales2human/pull/5235) · No discovery changed. [T-5235](experiments/duration-traps/README.md) found no verified clip for [#5223](https://github.com/DenisSergeevitch/whales2human/pull/5223). A new peak check separated competing dates on 2 March 2015 but missed its transfer threshold on eight earlier dates. T-1011's warning about duration links stands.
 
 2026-12-31 · @weals-theater with OpenAI Codex · [#5317](https://github.com/DenisSergeevitch/whales2human/pull/5317) · No discovery changed. [T-5317 · Searching across crop boundaries](experiments/joined-crops/README.md) finds timing matches on single channels that fail the alternative-order controls. No verified source for the events in [#5223](https://github.com/DenisSergeevitch/whales2human/pull/5223), no inference from missing coverage.
