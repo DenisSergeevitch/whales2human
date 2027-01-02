@@ -1,0 +1,58 @@
+links by readability (BLE3, BLE4) [((False, False), 246), ((False, True), 79), ((True, False), 66), ((True, True), 57)]
+cross-date links 6
+panel | queries days primary discrepancies | agreement count uniform (>0.30, >0.15)
+base 56 5 0 0.00000 0.00000 0.00000 3.00000 4.50000 4.40000
+day quotas 56 5 0 0.00000 0.00000 0.00000 3.00000 5.50000 4.40000
+reverse 54 5 0 0.00000 0.00000 0.00000 3.00000 5.50000 4.40000
+rounded 56 5 0 0.00000 0.00000 0.00000 3.00000 4.50000 4.40000
+below 5 56 5 0 0.00000 0.00000 0.00000 3.00000 4.50000 4.40000
+1:1 42 5 0 0.00000 0.00000 0.00000 2.00000 3.00000 2.40000
+only 20191028 2 1 0 0.00000 0.00000 0.00000 1.00000 1.00000 0.80000
+omit 20191028 54 4 0 0.00000 0.00000 0.00000 2.00000 3.50000 3.60000
+only 20191030 15 1 0 0.00000 0.00000 0.00000 1.00000 1.50000 1.20000
+omit 20191030 41 4 0 0.00000 0.00000 0.00000 2.00000 3.00000 3.20000
+only 20191031 21 1 0 0.00000 0.00000 0.00000 0.00000 1.00000 0.80000
+omit 20191031 35 4 0 0.00000 0.00000 0.00000 3.00000 3.50000 3.60000
+only 20191101 6 1 0 0.00000 0.00000 0.00000 1.00000 1.00000 0.80000
+omit 20191101 49 4 0 0.00000 0.00000 0.00000 2.00000 3.50000 3.60000
+only 20191102 12 1 0 0.00000 0.00000 0.00000 0.00000 1.00000 0.80000
+omit 20191102 44 4 0 0.00000 0.00000 0.00000 3.00000 4.50000 3.60000
+only 20191103 0 0 0 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+omit 20191103 56 5 0 0.00000 0.00000 0.00000 3.00000 4.50000 4.40000
+only 20191104 0 0 0 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+omit 20191104 56 5 0 0.00000 0.00000 0.00000 3.00000 4.50000 4.40000
+recording pairs 91
+omit pair, better than (count, uniform) [((False, False), 91)]
+vs count min 0 ('AMAR384.20191028T160618Z', 'AMAR705.20191028T155956Z')
+vs count max 0 ('AMAR384.20191104T004618Z', 'AMAR705.20191104T003958Z')
+vs uniform min 0 ('AMAR384.20191028T160618Z', 'AMAR705.20191028T155956Z')
+vs uniform max 0 ('AMAR384.20191104T004618Z', 'AMAR705.20191104T003958Z')
+query 1021 partners and discrepancies [(2284, '0.25720')] retained 1.00000 1.00000 0.80000
+query 1164 partners and discrepancies [(2371, '0.12015'), (2374, '0.26630')] retained 0.00000 1.00000 0.80000
+query 1283 partners and discrepancies [(2513, '0.18490')] retained 1.00000 1.00000 0.80000
+query 1458 partners and discrepancies [(2672, '0.19960')] retained 0.00000 1.00000 0.80000
+query 1634 partners and discrepancies [(2891, '0.15150')] retained 1.00000 1.00000 0.80000
+query 2035 partners and discrepancies [(3290, '0.27985')] retained 0.00000 0.00000 0.80000
+all readable queries 112 unverified 56
+largest joint mean difference 0.27985
+  mismatch first_ms 1164 2374 partner consensus True 0.36400
+  mismatch first_ms 1542 2757 partner consensus False 1.30800
+  mismatch first_ms 1826 3079 partner consensus False 0.34100
+  mismatch first_ms 2023 3276 partner consensus False 4.10700
+  mismatch first_ms 2043 3296 partner consensus False 3.82300
+post hoc first_ms (partner consensus, discrepancy >0.30) [((False, False), 9), ((False, True), 4), ((True, False), 56), ((True, True), 1)]
+  mismatch second_ms 1458 2672 partner consensus True 0.30320
+  mismatch second_ms 1524 2733 partner consensus False 0.35270
+  mismatch second_ms 1536 2749 partner consensus False 0.34800
+  mismatch second_ms 2035 3290 partner consensus True 0.33770
+post hoc second_ms (partner consensus, discrepancy >0.30) [((False, False), 17), ((False, True), 2), ((True, False), 55), ((True, True), 2)]
+3/10 agreement unverified low high 41.60000 0.00000 41.60000
+3/10 count unverified low high 43.30000 0.00000 43.30000
+  paired difference vs count -11.40000 9.70000
+3/10 uniform unverified low high 44.80000 0.00000 44.80000
+  paired difference vs uniform -11.20000 8.00000
+3/20 agreement unverified low high 41.60000 4.00000 45.60000
+3/20 count unverified low high 43.30000 4.50000 47.80000
+  paired difference vs count -11.90000 9.20000
+3/20 uniform unverified low high 44.80000 4.40000 49.20000
+  paired difference vs uniform -11.60000 7.60000
