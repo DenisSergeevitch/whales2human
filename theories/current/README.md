@@ -10,6 +10,8 @@
 
 [T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
 
+[T-5768 · One clock origin at a time](clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · 458/471 grid hits, seven of eight distinct resolved pairs. A common offset gives 80–100%, below 95% over 12.48% of origins.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
