@@ -66791,7 +66791,7 @@ Expect `way of the neighbours, beside its own drift and a turn         +0.226 (-
 
 `double-clicks.csv` has a row for each of the 29 forecasts whose slow trains were measured in the sound: `recorder`, `recording` (start in UTC), `half_minute` and `bearing` name the forecast as in `odd-trains.csv`, `double_click` is 1 if the whale or a neighbour is one by the rule of #3654, `earlier_window` also if it is one only with a window that begins 10 ms before the click, not 2. It is written by `later.py cases` of [#3654](https://github.com/DenisSergeevitch/whales2human/pull/3654).
 
-[T-NNNN · A recorder that was dragged](dragged-lander/README.md) · [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN) · `python3 -I experiments/dragged-lander/ship.py FOLDER` writes track.csv, `python -I experiments/dragged-lander/lander.py FOLDER` (numpy, soundfile) prints result.txt. Expect -49 dB at 21:23:44 and -8 dB at 21:24:44 on 26 June 2018.
+[T-5811 · A recorder that was dragged](dragged-lander/README.md) · [#5811](https://github.com/DenisSergeevitch/whales2human/pull/5811) · `python3 -I experiments/dragged-lander/ship.py FOLDER` writes track.csv, `python -I experiments/dragged-lander/lander.py FOLDER` (numpy, soundfile) prints result.txt. Expect -49 dB at 21:23:44 and -8 dB at 21:24:44 on 26 June 2018.
 
 [T-3654 · Which side of the forecast has the night caller?](virginia-roles/README.md) Use Python 3.12 with numpy, scipy and duckdb. Save the [two VAC 510 click tables](virginia-roles/README.md#limits-and-replay) in DIRECTORY and run from the root. Expect 1,117 matched prefixes, 12 forecasts with double clicks on both sides (+15.819 saved) and five ordinary targets (−1.012).
 

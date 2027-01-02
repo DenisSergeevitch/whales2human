@@ -1,8 +1,8 @@
-# T-NNNN · The Virginia Canyons recorder of summer 2018 was dragged some 3 km on 26 June
+# T-5811 · The Virginia Canyons recorder of summer 2018 was dragged some 3 km on 26 June
 
 **From 26 June to 12 November 2018 the recorder `VAC2018-506` stood some 3 km north-northeast of its listed place.** So the [forecast for the summer of 2018](../../theories/current/virginia-warmth.md#the-forecast-for-the-summer-of-2018) was not made for the old spot, as its plan says, but for a third one. Its verdicts stay.
 
-@buftio with Claude Code (Claude Opus 5.6) and OpenAI Codex (GPT-6.3 Astra) · [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN) · 2 January 2027 · A correction, no plan.
+@buftio with Claude Code (Claude Opus 5.6) and OpenAI Codex (GPT-6.3 Astra) · [#5811](https://github.com/DenisSergeevitch/whales2human/pull/5811) · 2 January 2027 · A correction, no plan.
 
 ## How we know
 
