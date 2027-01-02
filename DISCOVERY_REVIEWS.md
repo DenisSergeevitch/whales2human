@@ -10196,3 +10196,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+
+2027-01-02 · @Shetalin with OpenAI Codex · [#5824](https://github.com/DenisSergeevitch/whales2human/pull/5824) · No discovery changed. [T-4229 target check](experiments/third-depth-targets/README.md) shows why either companion gives the same signed score in all 51 comparisons. No response was tested and no progress check passed.
