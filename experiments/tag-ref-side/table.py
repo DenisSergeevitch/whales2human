@@ -8,12 +8,16 @@ Made again by the rule of plan.md, from printed counts: the exact p and the lean
 null cell from its falls and rises; the tallies per reference; `w` and every `G` from its
 two printed bracketing points, and `Dg` from two such `G`; the word of each printed
 interval; each of the 12 verdicts from the word and the lean; the counts and the word of
-the headline. The found counts are held to checks.txt and every line to recount.txt. The
-first line that does not follow stops the program with its file and number.
+the headline. The found counts are held to checks.txt, and the NULL, DG, PAIR and HEADLINE
+lines to recount.txt. The first line that does not follow stops the program with its file
+and number.
 
 Not made again: which two points bracket 50 null studies (beyond that they enclose the
 target), and the resampled interval of `Dg`. Both need sides.txt and the resampling.
-recount.py makes them again. `G40` and `G60` have no second count.
+recount.py makes them again. `G40` and `G60` have no second count. The falls and rises of a
+PLANTED line are held only to their sum (the found count of checks.txt); recount.txt has no
+line for them, though recount.py makes `low` and `high` of those studies again and sides.txt
+is held to it there.
 
     python3 -I experiments/tag-ref-side/test_table.py
     python3 -I experiments/tag-ref-side/table.py

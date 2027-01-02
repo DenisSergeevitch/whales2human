@@ -7,9 +7,11 @@ Written by the supervisor from `plan.md`, before the full command was run. It re
 Part 1 makes `low` and `high` of every study and reference again. It takes from the
 bench the loaded tags, the pools and the cue lists (`tag_onset_bench.ensure`,
 `between.install_worlds`) and, from the supervisor's second count of T-5741
-(`experiments/tag-ref-power/recount.py`), the random stream, the plant and the score
-of every second. The draw of listeners and strangers, the score of each list, the
-200 reference sets and the two counts are made here. A null study is a planted study
+(`experiments/tag-ref-power/recount.py`), the random stream, the plant, the score
+of every second, the mean of a list, the table of planted seeds and the order of the
+references. The draw of listeners and strangers, the 200 reference sets and the two
+counts are made here. It is independent of this task's program, not of that earlier
+second count. A null study is a planted study
 with share 0: nothing is deleted.
 
 Part 2 makes the two readings again from the counts of part 1: the split of the false
@@ -254,6 +256,16 @@ def same_word(mine, theirs):
     return False
 
 
+def same_headline(mine, theirs):
+    """The run writes the headline word in its own way; compare by what it says."""
+    t = theirs.lower()
+    if mine == "neither":
+        return t == "neither"
+    if mine == "wrong-as-main-story":
+        return "wrong" in t and "main story" in t
+    return "main story" in t and "wrong" not in t
+
+
 def main(argv):
     global DATA
     jobs = 6
@@ -354,6 +366,7 @@ def main(argv):
     if compare:
         m = re.match(r"HEADLINE of=(\d+) explains=(\d+) fails=(\d+) cannot-be-told=(\d+)", r_head or "")
         ok = m is not None and [int(x) for x in m.groups()] == [12, verdicts.count("explains"), verdicts.count("fails"), verdicts.count("cannot-be-told")]
+        ok = ok and same_headline(headline_of(verdicts), (r_head or "").split(": ")[-1])
         print(f"recount of verdicts: {agree} of 12 the same")
         head += f" run=[{(r_head or '').split(': ')[-1]}] {'same' if ok else 'DIFFERENT'}"
     print(head)

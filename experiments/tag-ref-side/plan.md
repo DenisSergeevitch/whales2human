@@ -294,3 +294,11 @@ Note of 2 January 2027, by the supervisor, after the run. The full command was r
 Note of 2 January 2027, after the run. [`table.py`](table.py), its tests, [`tables.md`](tables.md) and [the result page](README.md) were written after the run, from `side.txt`, `checks.txt` and `recount.txt`. No study was run again. No rule, prediction or count above was changed. The page labels what it reads beyond this plan. One sentence above did not hold everywhere: "So the interval of `Dg` is wider than that of `D`" is true in 9 of the 12 pairs; in the other 3, all at share 0.5, the interval of `Dg` is a little narrower.
 
 Note of 2 January 2027, by the supervisor. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5821 and T-5821; the header of this plan keeps its placeholders. The page names who did what in its credits; the supervising session is Claude Code (Fable 5.2), and no person recounted anything.
+
+Note of 2 January 2027, by the supervisor, after a review of the page. Five corrections. None changes a count, a word or a verdict.
+
+1. `recount.py` printed "same" for the headline after comparing its three counts only. It now compares the word too. Its print for the committed run is unchanged, byte for byte.
+2. The supervisor's note above and the docstring of `recount.py` said the score of each list and the plant are its own. The random stream, the plant, the score of every second, the mean of a list and the table of planted seeds come from the supervisor's second count of T-5741, which it loads. It is independent of `side.py`, `roc.py` and `power.py`, not of that earlier second count.
+3. The docstring of `table.py` said every line of `side.txt` is held to `recount.txt`. The NULL, DG, PAIR and HEADLINE lines are. The falls and rises of a PLANTED line are held only to their sum.
+4. The page quoted this plan's sentence on what speaks against the rival and named only the null cells behind the 12 pairs. The sentence has no such limit. The page now also names W0 cues under the hunt-number reference at 7 encounters and `L50b` under the clock reference.
+5. The key of the page gave the two-sided p without its cap at 1.
