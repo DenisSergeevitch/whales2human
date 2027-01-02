@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5799 · Pacific site matching after a hydrophone change](pacific-site-returns.md) · [#5799](https://github.com/DenisSergeevitch/whales2human/pull/5799) · 1/6 right, 0/6 in reverse. Of 720 assignments, 353 reach truth. All four-choice subsets give 15/60.
+
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
