@@ -67,6 +67,13 @@ lacked a positive training state when March 31 was held out. Their
 scores remain in the joint comparison. Even setting the rotation
 criterion aside, no rule passed the other requirements.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+two rules do, 11519 and 11719. Each saves 13.42% of the four-second net
+depth error, and in every joint rotation some rule did better. No
+forecast passes, as before.
+
 ## What drove the apparent gain?
 
 **14729 · Four seconds of upward travel.** Use the weighted contrast

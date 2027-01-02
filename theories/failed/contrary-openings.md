@@ -66,6 +66,19 @@ left nine choices and .02364 saved. Dropping both singleton dates left
 was .14060, saving .01977. Later no nonnegative constant shift saved
 anything. These date checks cannot establish independent encounters.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+development saves .02205 on 65 choices, and .00960 on 69 with the joined
+codas cut apart too. Four sentences on this page change. Without both
+singleton dates .01621 is saved, and after the cut .00454 is lost. With
+B and C both after A's predecessor .02622 is saved on 26, and after the
+cut .00443 is lost. On the returns after A ended resemblance still beats
+the update on 49 (.17133 against .18733), and after the cut the update
+wins on 52 (.22251 against .22932). And leaving out the sets with a
+match on another tag turns the saving into a loss on both tables, .02777
+on 62 and .02899 on 63. The three later choices and the verdict stay.
+
 In sw061b002_14375, A row 374 narrowed from 355.75 to 352.33 ms.
 B widened, C narrowed. C returned on row 375. History assigned C 1/6
 and the update 2/7. The probability improved but B remained favored.

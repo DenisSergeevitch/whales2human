@@ -23,6 +23,8 @@ Only five dates contributed pseudo matches; `sw106a` and `sw114b` had none. Remo
 
 Leave-one-date-out contrasts are descriptive and change sign: +0.000169 without `sw119b`, +0.000440 without `sw061b`, +0.000075 without `sw078a`, +0.000128 without `sw090b`, and −0.000136 without `sw085a`. Removing `sw106a` leaves +0.000135 because it had no pseudo match. This sensitivity is not a new gate.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) they no longer change sign: +0.000121 to +0.001152, and +0.000021 to +0.000997 with the joined codas cut apart too. Without the same dates as above they are +0.000853, +0.001152, +0.000738, +0.000121 and +0.000549. With all dates it is +0.000682 and +0.000581.
+
 The pseudo control is also imbalanced in recent annotated activity. By construction, all 77 pseudo windows have no annotated coda start in the preceding 10 s; 72 of 77 real windows do have at least one such start (only five do not). The comparison therefore cannot separate coda timing from surrounding call activity. This post-score screen weakens interpretation of the already inconclusive contrast; it does not alter the frozen outcome support or verdict.
 
 ## Reproduction and limits

@@ -101,6 +101,19 @@ cases, the real cue gained **+.007332**, the preceding opportunity's cue
 offline comparisons that keep cue order and episode membership with wrap.
 The preceding cue beat the real cue, so the frozen forecast missed its gate.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the real cue beats both neighbours: +.0284 against +.0088 for the
+preceding one and +.0049 for the following one on 178 movable cases.
+With the joined codas cut apart too it is +.0295 against +.0091 and
++.0020 on 183. The three listed gates are then met. One group decides
+this: sw097a on 7 April 2015 had two openings that did not repeat, both
+from rows that hold a click twice. Repaired, all its openings repeat, so
+it can no longer be rotated. The overall gain is still small and
+uncertain, +.00055 (95% range −.0055 to +.0056), and on openings with
+separated pulses it stays negative. The result remains inconclusive.
+
 [An earlier test in #33](../failed/next-role.md) also forecast whether the
 wearer would start next within four seconds and compared Brier losses on
 held-out dates. It used the split-five opening at click five. Adding that

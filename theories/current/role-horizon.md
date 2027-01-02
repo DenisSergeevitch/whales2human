@@ -105,6 +105,13 @@ already showed losses to medians. Here zero change also beats all
 three. The extended label and spectral panels use exactly the same
 cases and add no evidence.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the three spectral forecasts lose to history as well, by .00015, .00040
+and .00012, and by .00018, .00048 and .00012 with the joined codas cut
+apart too. All ten decisions stay.
+
 ## Could one day or repeated marks explain the result?
 
 Reference minus cue loss on the four supported tests. Resample

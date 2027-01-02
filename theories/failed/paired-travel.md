@@ -51,6 +51,14 @@ change in A's prior vertical speed. All three fitted slopes were negative.
 A duration below one second therefore raised predicted total travel.
 This is a fitted association on these dates.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+cycle 53, three seconds of travel, passes all of them except the joint
+rotation too: it saves 11.70 mm (5.95%), with a gain on every date.
+Cycle 54 saves 15.75 mm (6.59%). Their joint fractions are .954 and
+.926, far from the .05 asked.
+
 * Gains of 7.32, 5.15 and 41.59 mm on March 19, March 31 and April 1,
   2015. Equal calls gave 17.40 mm. Omitting each test date without
   refitting gave 23.37, 24.45 and 6.23 mm. All six tag averages improved.

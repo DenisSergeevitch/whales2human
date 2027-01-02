@@ -109,6 +109,14 @@ about all spectral information.
   sharing rows, the two pulse cues still lose to medians (.151464 vs
   .085109 and .048993 vs .021961, 75 triples). The spectral cue loses
   to history and median (.185582 vs .185507 and .133398, 134 triples).
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  the spectral cue loses to the median only: .17878 against .17883 for
+  history on 135 triples, and .17997 against .18037 with the joined
+  codas cut apart too.
+
 - Allow intervening nonoverlapping calls of the same credited wearer
   with unique starts and no competing credit. Use the earliest A per
   B for each question. In this changed population 4 still has four

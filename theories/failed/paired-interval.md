@@ -62,6 +62,13 @@ gave .038815 or .015741. Omitting one retained call ranged from
 widening (1.240726 vs 1.311416 warning and 1.333730 baseline).
 The earlier target, which includes the call, gave .005010 gain.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the gain without one call ranges from .001764 to .027338, so none of
+these three lines erases it. Always widening still scores better, and
+the rule stays retired.
+
 | Single change | Gain over corresponding baseline |
 | --- | ---: |
 | Means | .009068 |

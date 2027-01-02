@@ -78,6 +78,9 @@ Every frozen pass gate failed:
 - **Gate 1 (gain ≥ +0.005 and ≥ +1%):** failed (**−0.005567**, **−1.45%**). Pooled (row-weighted) development MSE also worsened (**0.423757 → 0.425848** on the initial float run; negative on exact decimal too).
 - **Gate 2 (positive `beta_cue` in ≥ 5/7 folds and full fit):** failed (**0/7** positive folds; full fit **−0.118189**). Notice that even in the reversed (smaller-turn) direction that the model actually fitted, the cue still increased out-of-sample error on both development and held-out later dates.
 - **Gate 3 (delete-one-date jackknife > 0 for every omitted date):** failed (**[−0.012294, +0.005741]**, negative for 6 of 7 omissions; only omitting `2014-04-29`, where 2 `cue = 1` turns of 4.65° and 10.16° contradicted the negative fitted slope, moved the mean above zero, still with a negative slope).
+
+  *Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [the joined codas of S19A cut apart](../../experiments/s19a-rows/README.md) the range is −0.010663 to −0.000067, so the mean is negative for every omission. With the clicks listed once and no coda cut it is −0.012121 to +0.005385. The gate fails as before.
+
 - **Gate 4 (within-tag cyclic rotation `p < 0.05`):** failed (**p = 0.5684** across 1,000 shifts; rotation mean **−0.004499**, 95th percentile **+0.009844**).
 - **Gate 5a (pre-cue placebo):** failed (**+0.011187** pre-cue gain vs **−0.005567** post-cue).
 - **Gate 5b (held-out later dates):** failed (**−0.009139**, **−1.89%**, losing on 5 of 6 dates).

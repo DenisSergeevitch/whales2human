@@ -7,6 +7,14 @@
 from the date with three calls. On the two larger dates, continuing
 at the listener's recent speed worked better.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+forecast 2729, four seconds of upward travel, leads with 23.74%, and
+16530 has 22.89%. 2729 gains on two dates (+62.72 and +.22 mm) and loses
+on April 1 (−5.70 mm). March 19, the date with three calls, still
+carries the benefit. No rule passes, as before.
+
 ## What changed?
 
 [#3520](https://github.com/DenisSergeevitch/whales2human/pull/3520)

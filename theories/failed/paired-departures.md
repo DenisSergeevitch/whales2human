@@ -61,6 +61,13 @@ gaps divided by duration, times the absolute mismatch between A's and B's
 speed changes. All three fitted coefficients were negative. Greater
 spread with greater mismatch predicted a closer approach to the line.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+cycles 1570 and 1770 change places: 17.10% and 17.13%. Cycle 1770 saves
+6.76 mm over the blend and .60 mm over movement without the clicks.
+Moved half a second earlier, both are a loss, as before.
+
 | Forecast | Mean absolute error (mm) |
 | --- | ---: |
 | B's previous deviation | 54.674 |

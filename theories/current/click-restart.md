@@ -6,6 +6,8 @@ T02 · [#3159](https://github.com/DenisSergeevitch/whales2human/pull/3159) · 26
 
 The two ways of finding starts agreed at **950 of 959 returns**. All nine disagreements came from one tag on one day. These records give little opportunity to tell which cue matters to the whale.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [the joined codas of S19A cut apart](../../experiments/s19a-rows/README.md) the answer stays. The gap rule keeps 101.33% of the gain and gains on 13 dates. Three sentences change. The two ways agree at 969 of 981 returns, and one of the twelve disagreements falls on a second day, 26 March. Without March 2 the gap rule keeps 96.59%, less than the whole gain. And the true labels do better than the rotated ones, by 0.0018 nat, on 10 of 14 dates. With every click listed once and no coda cut the first two stand, and the third is already open (+0.0005 nat, 7 of 14 dates).
+
 ## What gets predicted?
 
 A coda is a patterned series of clicks. B is the local tag-wearer label. A pools the other labeled roles. Imagine B last finished a coda three seconds ago. Among the waits on that tag that reached three seconds, which one ended in a B start then? Repeat at each observed return time. This tests relative timing among recorded waits. It gives no absolute chance of a reply.

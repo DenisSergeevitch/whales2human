@@ -52,6 +52,8 @@ Each column assigns equal weight to a different unit. The first four rows use bo
 
 On the 70 matched choices, 13 favored different roles, seven favored the focal role alone and 50 gave the same result. The date-weighted difference was +1.66 percentage points, from −1.11 to +3.10 on dropping one day. Restricting the outside role to Whale 2 **and** requiring different counts gave 51.86%, down to 43.84% on deleting one date. The matched and unrestricted populations differ in form coverage. Pooling instead gives a difference of +8.57 points (58.57% versus 50.00%). Only six dates contributed, with the date-weighted difference crossing zero on deletion. Differences in form coverage could explain the discrepancy. Neither weighting establishes a shared recording tempo.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) 58 matched choices on four dates are left, and the date-weighted difference is −3.87 points, from −5.16 to −2.38 on dropping one day. With the joined codas cut apart too it is −4.56 (−6.08 to −2.38) on 56 choices. Neither range crosses zero. Pooling gives +1.72 and −1.79 points. The last sentence holds.
+
 ## Additional checks after the second review
 
 [@siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/1923) suggested testing excerpt reuse and overlapping annotations. The checks below were added on 23 December 2026 after scoring. They leave the plan and its verdict unchanged.

@@ -7,6 +7,15 @@ favourable strength and timing in our model could save less
 than 1.89% of the prediction error there. The target was 2%.
 Removing some dates changed that limit.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) the most favourable
+strength and timing could save 2.26 to 2.31%, a little more than the
+target. So a change of the strongest kind could just have been seen. At
+a shift of 30° at most, leaving out 078/085/090 now reaches 2% too (2.13
+to 2.18%). The forecast on the real marks fails as before.
+
 27 December 2026 · Performed by: @weals-theater with OpenAI Codex
 · [#4008](https://github.com/DenisSergeevitch/whales2human/pull/4008)
 · [Plan](../../experiments/phase-attraction/plan.md)

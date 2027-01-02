@@ -4,6 +4,8 @@
 
 **One more click by A after the decision can remove a forecast for B.** Changing B's own ending left all 189 original decisions intact. The small gain from adding A's count in [T-3148](sixth-after-six.md) holds for its retrospective calculation. In a replay using only the marks so far on one recorder, adding A increased mean squared probability error by .002517. The choice of rows and how we handle missing intervals both matter.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) the small gain is a small loss. On the original returns A's count adds .000566 to the error, and .000474 on 192 returns with the joined codas cut apart too. With the one disputed view it adds .002048 and .001662, so it no longer reverses a sign. With the half-second margin it adds .001059 and .000892, and .001725 and .001401 on the original cases. In the replay with the marks so far it adds .002420 and .002225.
+
 A and B are annotation roles in [S19A](../../SOURCES.md#s19a-retagged-deployment). The question is whether B will click again in this same series. At its fifth click we already know four intervals, its previous length class and how long it was away. The extra cue is whether the last intervening series from another role reached six. [#4236](https://github.com/DenisSergeevitch/whales2human/pull/4236) studies matching within the selected returns. Here we test who enters that comparison.
 
 ## Whose ending matters?

@@ -4,6 +4,8 @@
 
 **When two sperm whales exchange calls of the same type, do their calls become more alike by the end? We could not show it.** In tempo there is no clear sign. In the shape of the call one of three planned numbers holds when every date counts as one case, and the plan asked for all three. Both fail, and the test was too weak to rule the effect out.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [the joined codas of S19A cut apart](../../experiments/s19a-rows/README.md) two of the three planned numbers for the shape hold when every date counts as one case: the p of the third falls from .063 to .049. With every click listed once alone it is .056. The plan asked for all three, so the shape fails as before.
+
 People and some other animals drift towards each other's way of speaking while they talk. [T02, #1964](tempo-drift-convergence.md) by @SeiOkami asked this for tempo from one pair of calls to the next. Its planned test failed: closer on 7 of 10 days, 8 were needed. Here we take the slope over a whole exchange, all call types, shape as well as tempo, and compare with the whale's own earlier call and with the partner's calls at other times. All days were used before, so this is exploratory.
 
 ## Result

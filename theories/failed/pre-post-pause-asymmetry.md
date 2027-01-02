@@ -6,6 +6,8 @@
 
 **Not shown.** The verdict is `SYMMETRIC_OR_NULL`. The plan gives it to every result that does not meet its rule, so it does not mean that the two gaps are equal. The difference is -0.058 (95% interval -0.167 to +0.020, p 0.189). With the length of the neighbouring coda held fixed it is -0.149 (95% interval -0.379 to +0.184, p 0.389). A moderate difference in either direction is not excluded. The work is exploratory and changes no discovery and no progress bar.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [the joined codas of S19A cut apart](../../experiments/s19a-rows/README.md) both signs turn: +0.008 (95% interval −0.110 to +0.082, p 0.934) and +0.205 (−0.164 to +0.417, p 0.553). Both intervals still take in zero, and the verdict stays. Listing every click once changes neither.
+
 ## Question
 
 A speaker may need more time before a long phrase (planning) or after it (recovery). In a run of codas labelled as one whale's, is the gap before a coda tied to the length of that coda more, or less, than the gap after it?

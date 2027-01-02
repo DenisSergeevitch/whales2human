@@ -143,6 +143,14 @@ Dropping 2015-03-02 made the remaining four-date MAE gain **+0.00475**,
 below that subset's shuffle 95th percentile of +0.00939. The planned
 rule does not treat that subset as a pass.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) that gain is +0.0079 and
+lies above the 95th percentile of its shuffles, +0.0044 (p .021). With
+every click listed once alone it stays below (+0.0051 against +0.0084).
+The planned rule does not count this subset on any table.
+
 The secondary Brier score for a start within 2 s uses a
 leave-one-date-out rate model. Pooled error fell from 0.26432 to
 0.25412. Equal-date error fell from 0.26049 to 0.25234. The plan kept

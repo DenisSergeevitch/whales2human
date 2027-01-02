@@ -90,6 +90,14 @@ for the later comparison. All dates reused. The plan was fixed locally before sc
   3710/3711 are both reversals in sw133a004_20239. Remove that
   excerpt's date and later error **rises** from .3811 to .3938.
   These ranges measure sensitivity to dates, not sampling confidence.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  the later error falls without that date, from .3760 to .3718, and from
+  .4011 to .3998 with the joined codas cut apart too. No omission then
+  gives a loss against history (+.0041 and +.0013 at worst).
+
 - With 75 of 100 pairs from one date, the smallest training fold
   had exactly 25. Omitting any represented date and retraining leaves
   a fold with just 10–23. The strict check stopped. The

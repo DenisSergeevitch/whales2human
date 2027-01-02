@@ -109,6 +109,13 @@ This bound applies only to rescaling these particular corrections.
   **6.97%** on 103a. The [clock audit](../../experiments/depth-order-audit.md)
   explains why those stress tests cannot certify attachment or arrival.
 
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  moving the windows later loses in development too, 0.045%, and 0.135%
+  with the joined codas cut apart as well. On 103a it loses 5.70% and
+  3.89%.
+
 ## Who clicked and who moved?
 
 [Assayag et al. S19A](../../SOURCES.md#s19a-retagged-deployment) supply

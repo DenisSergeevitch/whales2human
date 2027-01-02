@@ -120,6 +120,19 @@ adversarially gives 0 to +13.33 points on all dates, +20 to +40
 on FORK. These ranges address different uncertainties and neither
 is a confidence interval.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) B returns within four
+seconds after the third entry of 2 March. On the first clock the
+three-date difference is then +42.22 points in place of +8.89, and
++13.33 to +80.00 when a date is dropped. Across all three dates B is
+back 0.090 s sooner, not 1.044 s later. Assigning both missing outcomes
+gives +33.33 to +46.67 points. On the clock from B's last click the
+difference stays −15.56, so the two clocks now lie further apart. The
+two FORK dates change in one place, −12.41 to −12.73. Listing every
+click once, without the cut, changes none of this.
+
 ## Which FORK comparison survives?
 
 * **19 March.** Both of the two pairs of clicks within 0.1 ms

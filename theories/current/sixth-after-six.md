@@ -29,6 +29,8 @@ Lower is better. Stop always predicts five. Own uses the 15 closest prefixes and
 
 Only three days improved. Refitting without each date gave gains from −.001474 (omit March 31) to +.001235 (omit April 16), including +.001068 without March 2, which supplied 109 returns. These are sensitivity bounds across seven reused days. The shift changed only 20 bits, so beating it gives weak evidence against shared activity. Requiring half a second between calls removed 5 long and 35 shorter cues. On 149 returns in 40 records, own .088914 vs added .086497 still missed the floor, with only 14 bits changed by rotation.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [every click listed once](../../experiments/s19a-rows/README.md) these refits give −.00245 to +.00137, and the gain without March 2 is a loss, −.00043. With the joined codas cut apart too they give −.00296 to +.00136 and −.00104.
+
 For example, A row 213 and B row 214 both reached six on March 2. Adding the cue raised the forecast from 2/15 to 3/15 and still missed. On the same day A row 230 reached six and B row 232 stopped at five. Rows count the header as one.
 
 ## How much could this comparison detect?

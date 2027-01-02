@@ -8,6 +8,15 @@ most calls. Counting each call equally, error increased both when the
 timing measure rose and when it fell. One date with three calls
 explains why averaging by date gives such a different answer.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+this forecast saves 26.71% and still loses on the two dates with the
+most calls. Counted by call, its error rises by 1.96 mm where the
+measure fell and falls by .50 mm where it rose. Over all calls it rises
+by .55 mm. It then has the highest score of all, before 19349 with
+24.97%. No forecast passes, as before.
+
 ## Test the prediction in both directions
 
 [#3525](https://github.com/DenisSergeevitch/whales2human/pull/3525)

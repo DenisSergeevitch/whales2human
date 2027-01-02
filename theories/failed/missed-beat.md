@@ -9,6 +9,20 @@ B's past irregularity accounts for part of the pooled difference.
 Within each prior group the difference persists on development.
 The forecast saved too little across dates and increased error later.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) the alert is still
+retired, on a plainer ground: with equal weight per date it now loses
+.00067 on development, where it had gained .00172. Pooled it still gains
+(.00955), and later it still loses (.00122). A tag that had one case has
+four. Two sentences below change with it. On six development dates with
+both alert states B's excess of misses is now the larger one before A,
+2.84 points against −6.01 after it, or 11.17 against 2.33 with the
+starts that S01 has for the cut codas. Refitting without one development
+date gives −.00291 to +.00201. Listing every click once, without the
+cut, changes none of the three.
+
 ## A decision halfway through B's expected interval
 
 Suppose B most recently called four seconds apart. Two seconds after

@@ -109,6 +109,15 @@ the review within .001. These bouts include dates with fewer than
 two bouts per role. They address a different question from the first
 11-date comparison.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the two residuals for other credits are +.0083 (acceleration) and −.0051
+(magnetic), and with the joined codas cut apart too +.0055 and −.0029.
+So the first no longer lies below zero. With the starts that S01 has for
+the cut codas it does again, −.0025. Those of the wearer stay far above
+them: +.0590 and +.0639, then +.0630 and +.0618.
+
 We also [rotated the lags](../../experiments/stroke-clock/anchor-plan.md)
 without changing their cyclic order or allowing any start to change
 its nearest anchor or cross another start. Use only dates supporting

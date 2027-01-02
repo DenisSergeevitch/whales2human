@@ -8,6 +8,15 @@ tag, 924 of 999 searches found a gain at least that large. The median
 best shifted gain was 22.58%. Searching so many related rules can
 produce a persuasive winner on these three dates.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+forecast 13901, one second of descent, leads with 14.75%, and 4002 has
+12.09%. 13901 is retired, because movement alone has the smaller error
+(37.22 against 40.28 mm). Ten forecasts then pass every check except the
+joint rotation: those listed below without 60, and 9156 and 9956. No
+rule passes, as before.
+
 ## What each batch asks
 
 [#3509](https://github.com/DenisSergeevitch/whales2human/pull/3509)

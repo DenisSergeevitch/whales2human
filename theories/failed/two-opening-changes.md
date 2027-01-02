@@ -84,6 +84,14 @@ The Brier gain over the stronger model vanishes with disjoint triples.
 Predicting a constant already wins both S19A comparisons. The two
 different May days cannot support precise uncertainty estimates.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut
+apart](../../experiments/s19a-rows/README.md) 82 triples are scored in
+place of 81, and 6/12 and 7/12 dates favor adding A. The second gain no
+longer survives every omission (−.000047 at worst). Both forecasts still
+lose to substitute openings on May 20 and to the constants.
+
 [Gubnitsky et al. S04](../../SOURCES.md#s04-may-recordings), first
 sheets from 27 clips in 2018. Of 550 windows on May 20, exclude 82
 in a disputed clip, 11 invalid or duplicated, 403 by roles and 36

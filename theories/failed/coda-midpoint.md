@@ -84,6 +84,13 @@ flipped the sign. Later coverage missed the ten-start minimum. May
 provides different recordings but only one group. Neither can confirm
 a biological effect.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md) no
+omission flips it: the refits without one date give −0.261 to −0.058,
+and −0.252 to −0.050 with the joined codas cut apart too. The prediction
+fails as before.
+
 **Could a smaller pull work?** For each case the error at weight w is
 the absolute value of P + w(A − P) − X. Between consecutive weights
 where a forecast hits its target, mean error is linear. So checking

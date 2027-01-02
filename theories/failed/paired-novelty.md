@@ -104,6 +104,12 @@ error fell from 231.13 to 195.91 mm. Gains were 76.78, 7.81 and
 rotation produced a maximum above its 15.24% gain. No rule reached
 the frozen .05 cutoff.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+seven pass, and 14779 is barely the best of them: 14.96% against 14.93%
+for 14719. No forecast passes the joint rotations, as before.
+
 ## Follow-ups specified before scoring
 
 Gains in mm over speed with equal date weights. Margin compares the

@@ -7,6 +7,15 @@ predicting five seconds of upward travel. It lost on both larger
 dates. After reassigning timing within each tag, the best forecast
 typically improved about as much as the observed winner.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+this forecast gains .33 mm on March 31, so it loses on one of the two
+larger dates only (−6.39 mm on April 1). 16 forecasts, no longer 26,
+pass everything except the joint rotations, and the best of them is
+15534 with 21.81%, before 15735 with 19.98%. No forecast passes, as
+before.
+
 ## A proportional change or just its direction?
 
 [#3525](https://github.com/DenisSergeevitch/whales2human/pull/3525)
