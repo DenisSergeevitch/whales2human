@@ -60140,6 +60140,17 @@ git diff --exit-code $E/shares.csv
 
 Expect 23 of 263 calls listed above 2 m and 777 of 840 at 2 to 200 m, then 44 dives. Each program takes seconds. Both compare every input with [inputs.sha256](listing-share/inputs.sha256) first and stop, writing nothing, if a file is missing or differs.
 
+## T-2009 · Type-specific coda rate by depth
+
+[Result and replay](s46-depth-rate.md) · [Frozen plan](s46-depth-rate-plan.md). The exploratory S19A/S06 comparison reports listed focal `1+1+3` rows per supported tag-on second at 0–2 m and 2–200 m. It needs the pinned S19A retag table and the 22 S06 v2 files named in the plan, outside the checkout. It checks T-1632 `deployments.csv` against its pin.
+
+```sh
+python -I experiments/s46_depth_rate.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06" --details
+python -I experiments/s46_depth_rate_check.py --s19a "$DATA/retag.csv" --s06-dir "$DATA/S06"
+```
+
+The listed-row target counts are `52/121139 s` at 0–2 m and `713/103967 s` at 2–200 m, a ratio of 15.976243. The all-focal ratio is 18.443380 (76 versus 1,203). Add `--coda-pairs "$DATA/coda-pairs.csv"` with the [pinned pair table](s46-depth-rate.md#replay) to repeat the 2027-01-02 recount excluding both copies of 51 double-focal pairs. The submerged counts fall to 665 target and 1,101 all focal, yielding ratios 14.900704 and 16.879602. Both replays include 21 tag-dates, 13 dates and 10 encounters. Both programs print the date contrasts, encounter interval and listing envelopes. Use `--without-090b-cut` for the deployment-end comparison. The production question remains inconclusive.
+
 ## Last minute
 
 [Result](../theories/failed/last-minute.md) · [Plan](last-minute/plan.md) · [Expected output](last-minute/output.txt).
