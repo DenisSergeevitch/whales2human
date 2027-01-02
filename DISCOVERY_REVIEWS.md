@@ -4781,6 +4781,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-23 in [#2250](https://github.com/DenisSergeevitch/whales2human/pull/2250). No discovery changed. [T-2250](theories/failed/id-emptysearch.md) Unmarked intervals can contain clicks. These rates cannot estimate false caller assignments.*
 
+*Reviewed 2027-01-02 in [PR to follow](https://github.com/DenisSergeevitch/whales2human/pulls/Tenischev) by @Tenischev. No discovery changed, the progress bar unchanged. [Known patterns on the new codas](theories/current/patterns-again.md): most of ten known patterns hold on 6,434 codas of four regions, two belong to clan EC1 of Dominica only, one cannot be asked. The forecast of T-1762 for a new sea passes at five of six places, and ordinary click rows pass, too. A shape that may be new, "quickens, then slows", is named with the test that could end it. Exploratory, all tables were known.*
+
 *Reviewed 2026-12-23 in [#2271](https://github.com/DenisSergeevitch/whales2human/pull/2271). No discovery changed. [T-2271](theories/failed/id-gridconsensus.md) Unmatched peaks may be real sounds. Selection uses the whole recording.*
 
 *Reviewed 2026-12-23 in [#2301](https://github.com/DenisSergeevitch/whales2human/pull/2301). No discovery changed. [T-2301](theories/failed/id-nameceiling.md) Of six earlier joint successes all survived local shifts, but only one retained all four detected peaks. Extending the rank list restored no complete quartet.*
