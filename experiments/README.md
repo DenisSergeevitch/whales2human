@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-1762 follow-up · Four geometries of a five-click mirror decoder](coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758) · Frozen log direction decoder 98.01% on later Dominica versus 53.59% on a separately recorded historical Pacific subset; all four fixed scales fail the absolute transport gate. Retrospective method-only check. [Plan](coda-mirror-scale/protocol/SCALE-TRANSFER.md) · [Replay](coda-mirror-scale/replay.py).
+
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
@@ -840,6 +842,8 @@ python3 -IB experiments/one-channel-split/check.py
 
 
 [T-4303 · Search after a feeding mark](../theories/failed/search-layer.md) · [Plan](search-layer/plan.md) · [Replay](../theories/failed/search-layer.md#replay) · [Independent count](search-layer/check.txt). Using S148M, reproduce 135 and 169 forecasts and the effect of adding both tags’ earlier feeding depths.
+
+[T01 · The next 20 seconds of search](../theories/failed/prompt-search.md#replay) · [#5756](https://github.com/DenisSergeevitch/whales2human/pull/5756) · [Method](prompt-search/PLAN.md) · [Results](prompt-search/results.txt) · [Order](prompt-search/order.txt). Run sh experiments/prompt-search/replay.sh with the absolute input folder. Adding the buzz improved one of seven pairs overall. [Alert timing](prompt-search/prefix.txt) checks first click against completion.
 
 [T-3590 · A common prey layer improves prediction between independent simulated hunters](prey-layer-control/README.md) · [Plan](prey-layer-control/plan.md) · [Output](prey-layer-control/result.txt). With no response planted, the common layer gave 1.484 s and 2.228 m gains. Exact layer adjustment gave −0.002 s and −0.002 m. Noisy adjustment left 0.563 s and 0.843 m.
 
@@ -12447,6 +12451,8 @@ Expect `primary 714 0.03755979 0.03910743 0.03933636 0.03926387` for B alone, co
 [T-2648 · Repeating the 90% test](../theories/current/borrow-repeat.md) · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · @ivanbaluta. At 0.7 with a stable mean, using the previous ten seconds reduced four-second correlation RMSE from 0.08117 to 0.06157 on 4,096 new synthetic records. The adjusted lower bound for the 90% margin was 0.00143. [Plan](noise-borrow/repeat-plan.md), [replay and table checksums](../theories/current/borrow-repeat.md#replay) and [summary](noise-borrow/repeat.txt).
 
 [T-5527 · Mistimed links with a stationary fit](../theories/current/shifted-point.md) · [Plan](shifted-point/plan.md) · [Replay](../theories/current/shifted-point.md#replay) · [Results](shifted-point/results.txt) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527)
+
+[T-5744 · Shape and pulse order on seven trains](../theories/current/wave-match.md) · [Plan](wave-match/plan.md) · [Replay](../theories/current/wave-match.md#replay) · [Results](wave-match/results.txt) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744)
 
 ## Changing the older mean while holding recent noise fixed
 
@@ -35619,6 +35625,7 @@ python3 wide_weights.py pace-stations.csv gulf-known-pace.csv gulf-pace.csv
 python3 reach.py range-fix/test-whales.csv
 python3 gulf_wide.py gulf-known-pace.csv --new gulf-pace.csv
 python3 certain.py ../adeon gulf-known-pace.csv gulf-pace.csv
+python3 ../blake-pace-seasons/split.py        # each season by itself, added by T-5755
 ```
 
 The first command is the planned test with the ranges as first scored. Expect for whales 3 km apart or more **+0.96 (+0.24 to +1.76)** in course and **+0.41 (+0.15 to +0.92)** in pace, near less far -0.50 and **-0.05 (-0.46 to +0.25)** ([output](moves-together/reach-test.txt), [2018-2019](moves-together/reach-development.txt), [planted once](moves-together/reach-planted.txt), [planted 200 times](moves-together/reach-plants.txt), [checks](moves-together/reach-after.txt)). `place.py` puts whales of other days at the same places in the stead of each pair of the shared depth ([output](moves-together/place.txt)). The tables come from `hour.py` [above](#an-hour-not-a-moment). `range-fix/` holds the same tables and outputs with the [right range](https://github.com/DenisSergeevitch/whales2human/pull/2272), +0.91 and +0.41. `limits.py` takes the course apart ([output](moves-together/limits.txt)). **To make the tables again from tracks or audio,** #2272 is needed for the right range. It is still open. `pace.py`, its five pace tables and the recorders of the Gulf of Maine are on `main`. `weights.py` and `wide_weights.py` weigh days in other ways ([output](moves-together/weights.txt), [second](moves-together/wide-weights.txt)). `stations.py` makes `pace-stations.csv` (SHA-256 `fc359c6adad9881a9011642e61a40017d6b66448109eb98c381f703259458c4f`) from the pace tables of [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978).
