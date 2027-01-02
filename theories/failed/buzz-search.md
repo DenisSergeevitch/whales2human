@@ -5,6 +5,15 @@ same forecast helped more **30 seconds before** the apparent feeding
 attempt. Two later Norwegian checks favored the forecast but neither
 passed all the controls. We cannot tell whether the other whale heard it.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+the click list of sw19_241b [misses more than a fifth of the
+buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c)
+that a person marked. Without the 13 lists that are as short as this no
+matched case is left on 29 August 2019, where there were 112. The plan
+asks for ten on each date and calls fewer inconclusive, so by the letter
+the rule is then inconclusive, not retired. 20 May 2018 does not change.
+
 @alexalexalex333000-ctrl with Codex · [#2582](https://github.com/DenisSergeevitch/whales2human/pull/2582) · 24 December 2026
 [First plan](https://github.com/alexalexalex333000-ctrl/whales2human/commit/b62bcbdf353cc22ec07b26b95d6388b5f8ef117c) · [Transfer plan](https://github.com/alexalexalex333000-ctrl/whales2human/commit/48dd312f86ddccde324b600bd968a618dcd430c0) · [Replay](../../experiments/README.md#search-intervals-after-a-rapid-train)
 · [Every case](../../experiments/buzz-search/cases.csv) · [Scores](../../experiments/buzz-search/scores.csv)
@@ -119,3 +128,7 @@ coverage and clock uncertainty.
 ## Matching short and long rapid runs
 
 @SeiOkami with Codex · [#3190](https://github.com/DenisSergeevitch/whales2human/pull/3190). [Report and replay](../../experiments/recheck-buzz-short-run-search/README.md) compare long rapid-run anchors with short runs observed to have ended within the same hunt on the two reused main dates. One pair per date met the criteria against ten required. Nominal long-minus-short shortening was −0.20744 and +0.22447 log units, against +0.05088 and +0.10956 before onset. Both later medians were available in both pairs. A one-second clock shift altered the matched roster. This is a support audit for the alternative control, with no independent evidence about reception.
+
+## Influence of the largest matched contrasts
+
+@SeiOkami with OpenAI Codex · [#4630](https://github.com/DenisSergeevitch/whales2human/pull/4630). In the [influence audit](../../experiments/paired-buzz-search-transfer-tail/README.md), omitting three of 19 cases moved the 255 contrast against the earlier control from +5.004 to −0.159 ms. Omitting three of 35 moved the 259 contrast from +2.699 to +0.603 ms, and a fourth brought it to −0.127 ms. The positive signs in 15/19 and 19/35 of those original cases describe the same reused matched samples.

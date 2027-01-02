@@ -29,6 +29,8 @@ Within deduplicated pre-sonar `ExposureType == 'BP'` foraging buzzes (`BUZZ`) in
 
 **Focal-label limit:** `181` of the `1,074` buzzes have `Focal = False`; this represents sound recorded alongside wearer movement, and the focal-only subset yields `+0.2116` (`p = 0.0088`). The deep subset misses the guard at `p = 0.3018`.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* `Focal = FALSE` is no such limit. It stands on every row of `sw17_182a` and `sw17_186a`, the second whales of their pairs, because the ship approached their partners. It does not say whose clicks a buzz holds, so the focal-only subset is the same test with two whales fewer ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Reproduction
 
 ```bash

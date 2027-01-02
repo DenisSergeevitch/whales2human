@@ -23,6 +23,10 @@ A world where the caller shares a state with the listeners and nobody responds (
 
     false_alarm(my_test, state="day")               bouts moved between recordings of one day; also "noise", "company", "hour"
     false_alarm(my_test, state=("minute", 1.0))     onsets put after a busy minute of the listeners; also "quarter", "around"
+
+A response put into such a world (T-5027, experiments/onset-planted-state):
+
+    false_alarm(my_test, state=("minute", 0.511), how="silence", share=0.05)
 """
 import argparse
 import bisect
@@ -618,15 +622,19 @@ def run(records, world, how, seeds, pool=None):
     return pool.map(one, jobs, chunksize=10) if pool else list(map(one, jobs))
 
 
-def false_alarm(test, records="test", world="redrawn", studies=200, seed=0, how=None, state=None):
+def false_alarm(test, records="test", world="redrawn", studies=200, seed=0, how=None, state=None, share=None):
     """{level: (share of studies found, low, high)} for your own test(study, rng) -> p. how: "silence" or "exchange" plants a response.
-    state: a world where caller and listeners share a state, see make_study."""
+    state: a world where caller and listeners share a state, see make_study. With both, the onsets get their place from the
+    records as they were and the response is put in afterwards (T-5027). share: another chance of a response than PLANT has,
+    refused without how, because nothing would be planted and the rate of false alarms would come back as a sight."""
+    if share is not None and not how:
+        raise ValueError("share needs how: without a response there is nothing to plant")
     recs, p = records_of(records), []
     for s in range(seed, seed + studies):
         rng = random.Random(s)
         study = make_study(recs, rng, world, state=state)
         if how:
-            plant(study, how, rng)
+            plant(study, how, rng, share)
         p.append(test(study, rng))
     return {a: (sum(x <= a + 1e-12 for x in p) / len(p), *limits(sum(x <= a + 1e-12 for x in p), len(p))) for a in (0.05, 0.10)}
 

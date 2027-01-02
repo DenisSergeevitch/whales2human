@@ -47,6 +47,8 @@ The rule of T-866 has four steps: 0.02 bits, 5 of 7 dates above zero, more than 
 | One tag per date | 857 | −0.007 | +0.045 (−0.045 to +0.134) | 0 → 3 |
 | All 14 dates without such codas | 1,154 | +0.065 | **+0.072 (+0.021 to +0.123)** | 4 → 4 |
 
+*Added 2 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the first row reads 984 gaps, +0.005, +0.054 (−0.033 to +0.141) and 2 → 3 steps. With equal votes none of 200 broken pairings does as well, in place of 20, and without 2 March the gain is +0.001 in place of −0.004. Cuts at other codas of that day do much the same: on 20 copies the gain with equal votes lies between −0.004 and +0.005, above zero in 10, and passes one step in 19 and two in one. The three other rows keep their steps: 908, 850 and 1,147 gaps give 3 → 4, 0 → 3 and 4 → 4 steps. T-866 still fails by its own rule, and the headline stands: +0.07 on 14 dates (95% +0.02 to +0.13 in place of +0.12), and an interval that includes zero on seven.
+
 **T-866 still fails by its own rule.** That rule was frozen with one vote per date. We chose the weights and the set of 915 gaps when its gains by date
 were public, and we knew that the first step would pass. The third step is easy: a broken pairing makes the forecast worse, and on 915 gaps 95% of them lie
 below −0.003 bits. A gain of zero would pass it.
@@ -172,6 +174,8 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 ## Recheck of pitch and roll, 25 December 2026
 
 [PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired that recheck gives +0.116 after the coda and +0.110 before, a difference of +0.006 (−0.042 to +0.051). With the joined codas cut apart too it is +0.008 (−0.038 to +0.052). Prior movement stays a rival, and the interval is still too broad.
 
 ## Recovery after a recent own call, 27 December 2026
 

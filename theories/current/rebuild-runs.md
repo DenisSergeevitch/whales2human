@@ -18,6 +18,8 @@ This is sharp under the stated edit rules. Without the largest date
 and with up to 16 bad entries the corresponding numbers are 72 and
 73. The predicted ten-percent reduction for omissions alone failed.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) 134 remain protected and 135 can suffice. Breaks still have to be rebuilt after a repair.
+
 [How to test another roster](../../experiments/rebuild-runs/README.md)
 · [Why the label inside a gap matters](../../experiments/rebuild-runs/proof.md)
 · [Why a deletion may differ from a flip](../../experiments/rebuild-runs/independent/README.md)

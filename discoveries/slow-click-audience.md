@@ -50,6 +50,8 @@ The rule was: the whole interval within 25%. This was not a blind test. Our firs
 
 In a [recount of the same seasons](../experiments/slow-audience/hour-coverage/README.md) by @valeriyischenko ([#3609](https://github.com/DenisSergeevitch/whales2human/pull/3609)), comparing the same lag on both sides when both hours had rows gave **−2.51%** (−8.87% to +3.65%, 216 call hours). Requiring all six hours gave **+4.21%** (−6.39% to +16.89%, only 26 call hours in nine weeks). Both intervals fit inside the planned margin. Both restrictions favor hours with clicks, so we still cannot tell what the skipped recordings would have shown.
 
+**How much could the skipped hours hide?** In a [sensitivity check](../experiments/slow-audience/hour-coverage/sensitivity.md) following [review](https://github.com/DenisSergeevitch/whales2human/pull/3609#issuecomment-8107777284), 169 of 1,005 missing hours served both sides for different calls. Reusing the same recordings, one direction in just one recording per skipped hour can put the 95% interval outside ±25% if the bearings systematically favor one side. Under that cap the point cannot reach ±25%. A [different detector](../experiments/aeon-season/README.md#count) found trains in 32 of 46 skipped hours it sampled. It cannot supply the missing counts.
+
 ## Tried to break it
 
 - **Are slow clicks lost in a crowd?** We put 16,200 real rows of them into recordings that had none. 89% were found, and 84 to 92% with one to six other whales. This was done on the clicks we had picked, not on the sound.

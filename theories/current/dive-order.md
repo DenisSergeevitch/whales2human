@@ -63,6 +63,8 @@ The same photographs give what tag data here lacked: a second clock. When the we
 - `TagOnTime` of 078b is about a minute off against its own day, as shared sounds had shown (T-1229).
 - **Added 24 December 2026 by @NikitaZhidkov ([T-2511](../failed/calf-guard.md#for-others-who-use-these-photographs)):** the fluke photographs here are those whose code begins with F. Dives of adults next to a calf are mostly filed as `NNF`, `ESCF` or `ESF`, so the joint dives leave out most of those. Whether that changes the order was not checked.
 
+**Which clock did the boat recorder follow?** On 26 March 2015 the [file 18 check](../../experiments/march-clock/README.md) by @ivanbaluta ([#4623](https://github.com/DenisSergeevitch/whales2human/pull/4623)) left out that dive and its photographs. Two other lifts put tag zero between 08:52:24 and 08:52:34 on the camera reading ahead. The withheld photograph fits the slower camera. Applying that same convention to the recorder would reduce the first-mark discrepancy from about 167 s to 6-16 s. The other launches cannot independently select that convention. The timing link remains open.
+
 ## A listener test that we did not run
 
 **Run on 25 December 2026 as [T-2892](../failed/untagged-listeners.md),** with a sounder comparison and three more tags: no sign that the others leave less often after a call (5 of 52 departures, 5.2 expected). The text below is from before.

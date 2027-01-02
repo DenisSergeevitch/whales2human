@@ -1,0 +1,120 @@
+{
+  "complete_private_output_file_count": 74,
+  "complete_private_output_manifest_sha256": "57ddd5ba695a04f7a9fb51742860dd2727d5a10f42f7116c5a2c41019dcba34e",
+  "gates": {
+    "advance": false,
+    "alone_controls": 6,
+    "strict_near_long": 0,
+    "strict_near_short": 0,
+    "valid_hosts": 6
+  },
+  "near_sham_alarm_host_count": 3,
+  "trial_classifications": {
+    "borrowed_MS|alone|oracle|12": {
+      "miss": 7,
+      "on_time": 5
+    },
+    "borrowed_MS|alone|oracle|60": {
+      "late": 1,
+      "miss": 11
+    },
+    "borrowed_MS|alone|seed|12": {
+      "miss": 7,
+      "on_time": 5
+    },
+    "borrowed_MS|alone|seed|60": {
+      "late": 1,
+      "miss": 11
+    },
+    "borrowed_MS|far|oracle|12": {
+      "miss": 7,
+      "on_time": 5
+    },
+    "borrowed_MS|far|oracle|60": {
+      "late": 1,
+      "miss": 11
+    },
+    "borrowed_MS|far|seed|12": {
+      "miss": 7,
+      "on_time": 5
+    },
+    "borrowed_MS|far|seed|60": {
+      "late": 1,
+      "miss": 11
+    },
+    "borrowed_MS|near|oracle|12": {
+      "miss": 7,
+      "on_time": 5
+    },
+    "borrowed_MS|near|oracle|60": {
+      "late": 1,
+      "miss": 11
+    },
+    "borrowed_MS|near|seed|12": {
+      "impure": 4,
+      "miss": 8
+    },
+    "borrowed_MS|near|seed|60": {
+      "late": 1,
+      "miss": 11
+    },
+    "fixed08|alone|oracle|12": {
+      "on_time": 10,
+      "wrong_sign": 2
+    },
+    "fixed08|alone|oracle|60": {
+      "late": 1,
+      "miss": 9,
+      "on_time": 2
+    },
+    "fixed08|alone|seed|12": {
+      "early": 2,
+      "on_time": 9,
+      "wrong_sign": 1
+    },
+    "fixed08|alone|seed|60": {
+      "late": 1,
+      "miss": 9,
+      "on_time": 2
+    },
+    "fixed08|far|oracle|12": {
+      "on_time": 10,
+      "wrong_sign": 2
+    },
+    "fixed08|far|oracle|60": {
+      "late": 1,
+      "miss": 9,
+      "on_time": 2
+    },
+    "fixed08|far|seed|12": {
+      "early": 2,
+      "on_time": 9,
+      "wrong_sign": 1
+    },
+    "fixed08|far|seed|60": {
+      "late": 1,
+      "miss": 9,
+      "on_time": 2
+    },
+    "fixed08|near|oracle|12": {
+      "on_time": 10,
+      "wrong_sign": 2
+    },
+    "fixed08|near|oracle|60": {
+      "late": 1,
+      "miss": 9,
+      "on_time": 2
+    },
+    "fixed08|near|seed|12": {
+      "impure": 9,
+      "late": 2,
+      "wrong_sign": 1
+    },
+    "fixed08|near|seed|60": {
+      "impure": 2,
+      "miss": 10
+    }
+  },
+  "untouched_phantom_association_denominator": 150,
+  "untouched_phantom_association_max_count": 19
+}

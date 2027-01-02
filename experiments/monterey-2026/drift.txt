@@ -1,0 +1,10 @@
+heard for 7 days, step of 0 ms a day: 6 to 18 hours 81% in truth, 71% found, rule 1 holds in 95%; 2 to 5 days 68% in truth, 59% found, rule 2 holds in 0%; both in 0%
+heard for 7 days, step of 0.05 ms a day: 6 to 18 hours 81% in truth, 72% found, rule 1 holds in 85%; 2 to 5 days 69% in truth, 60% found, rule 2 holds in 0%; both in 0%
+heard for 7 days, step of 0.1 ms a day: 6 to 18 hours 80% in truth, 71% found, rule 1 holds in 80%; 2 to 5 days 69% in truth, 51% found, rule 2 holds in 0%; both in 0%
+heard for 7 days, step of 0.2 ms a day: 6 to 18 hours 81% in truth, 67% found, rule 1 holds in 57%; 2 to 5 days 67% in truth, 28% found, rule 2 holds in 42%; both in 22%
+heard for 7 days, step of 0.3 ms a day: 6 to 18 hours 81% in truth, 60% found, rule 1 holds in 30%; 2 to 5 days 68% in truth, 17% found, rule 2 holds in 92%; both in 28%
+heard for 14 days, step of 0 ms a day: 6 to 18 hours 66% in truth, 59% found, rule 1 holds in 18%; 2 to 5 days 62% in truth, 54% found, rule 2 holds in 0%; both in 0%
+heard for 14 days, step of 0.05 ms a day: 6 to 18 hours 67% in truth, 58% found, rule 1 holds in 20%; 2 to 5 days 61% in truth, 53% found, rule 2 holds in 0%; both in 0%
+heard for 14 days, step of 0.1 ms a day: 6 to 18 hours 65% in truth, 59% found, rule 1 holds in 20%; 2 to 5 days 61% in truth, 46% found, rule 2 holds in 0%; both in 0%
+heard for 14 days, step of 0.2 ms a day: 6 to 18 hours 64% in truth, 53% found, rule 1 holds in 8%; 2 to 5 days 60% in truth, 25% found, rule 2 holds in 68%; both in 2%
+heard for 14 days, step of 0.3 ms a day: 6 to 18 hours 68% in truth, 51% found, rule 1 holds in 10%; 2 to 5 days 62% in truth, 15% found, rule 2 holds in 95%; both in 10%

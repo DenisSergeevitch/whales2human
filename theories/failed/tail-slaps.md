@@ -50,6 +50,8 @@ In the first five minutes 4 others left, where 10.5 were expected. From 5 to 30 
 - **The camera is the simplest reason.** Who photographs a slapping whale misses the others. Side flukes hold the eye too, but perhaps less.
 - Whales that socialise stay up, with or without a slap.
 
+**Without the faults found since (29 December 2026, [#4990](https://github.com/DenisSergeevitch/whales2human/pull/4990)).** Nothing changes. With the cluster numbers of 5 March 2010 told apart and ten photographs with night times of 10 April 2016 left out, both programs print the same lines. [Page](../../experiments/faults-since/README.md), [output](../../experiments/faults-since/output.txt).
+
 ## Limits
 
 - **The log holds photographs, not dives.** Departures that nobody photographed are missing, after slaps and after quiet acts.

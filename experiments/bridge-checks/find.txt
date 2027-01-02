@@ -1,0 +1,20 @@
+starts 2829 by date 46 1 95 1266 182 427 329 119 44 47 134 45 52 42
+starts 2851 by date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+starts 2851 by date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+losses 0 size 5 seconds 38.5783 ranks 2 8 18 20 24
+worst H 1.049412419 lost
+worst H 0.864899153 lost
+losses 0 size 7 seconds 31.2106 ranks 8 11 13 18 20 23 30
+worst H 0.633709766 lost
+worst H 0.447255567 lost
+losses 1 size 10 seconds 58.6449 ranks 2 5 8 9 11 13 18 20 21 24
+worst H 0.516697576 lost 20
+worst H 0.410410894 lost 20
+losses 1 size 11 seconds 57.2233 ranks 2 8 9 11 13 16 18 20 21 24 30
+worst H 0.451258919 lost 20
+worst H 0.327772012 lost 20
+losses 0 size 6 seconds 31.8698 ranks 8 11 13 18 20 24
+worst H 1.668840852 lost
+worst H 1.460711758 lost
+examples generated 74
+examples kept 40 identical to supports.txt

@@ -73,6 +73,8 @@ The clicks of one whale come in the same uneven pattern to both recorders. We la
 - **Two whales are two whales here.** Of 683 trains during which the array followed a whale, 41 are one of those whales. They are left out of the test. Their pace at both recorders differs by 4% in the middle (2.8% in the plan, where trains were matched more closely), that of two whales by 9%.
 - **The codas of S6 do not show at the canyon.** @ormeilu had [looked for the calls of 9 July 2018](../failed/gulf-receiver.md) there and asked for a tie between the clocks. With it, 12 of the 149 clicks of the 35 [accepted codas](gulf-codas.md) of that hour meet one at the canyon, as many as at wrong delays (12 in the middle, up to 17). In 11 other hours it never passes what 95% of wrong delays give either ([output](../../experiments/ten-km/codas.txt)). So there is still no second view of that exchange.
 
+**Clock coverage follow-up, 2026-12-29.** On these 138 matches, [an affine-fit audit](../../experiments/s6-canyon-clock-envelope/README.md) found modeled 9 July direct lags bounded by 6.552 to 28.616 s, whereas the ±11 s search ran from 3.380 to 25.380 s. The separate ±60 s search covered these bounds. The detection counts above still stand.
+
 ## Limits
 
 - **Few independent days.** 47 days are 9 runs of dates, worth 2.5 equal ones. One run, 2 to 17 July, has 56% of the weight.

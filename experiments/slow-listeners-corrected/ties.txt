@@ -1,0 +1,70 @@
+The same counts under both readings of a value stored exactly on a gate.
+loud is stored to 0.1 and gated at > 11.8; alike and low to 0.01 and gated at > 0.4 and > 0.55.
+admit: the stored value passes (the runs of the plan). reject: it fails. Neither is the gate
+T-2038 applied to the unrounded values. Counted after the outcomes were seen. Exploratory.
+
+ties: admit
+published cases found: 1006 of 1047 (floor 943), 547 of 559 (floor 476); published bouts found: 1044 of 1069
+earlier 2022+2024: 1078 cases at 466 beginnings with a listener, mean -0.010745
+    1. listeners, clicking after minus before      -0.011  95% [-0.028, +0.003]  1078 listeners at 528 beginnings, 54 weeks. Before: 0.275 of the time
+    random moments of the same recordings       +0.001, 95% of them between -0.014 and +0.015
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording -0.015  95% [-0.051, +0.020]  0.130 against 0.145, 755 bouts, 62 weeks
+    -> NOT ANSWERED, at most half as often again
+    H2: -0.7293 points, p = 0.1451, 1078 cases at 466 beginnings in 54 weeks
+    floor of the mean: distance 0.000745 from -0.010, limit 0.015: PASS
+earlier 2023: 574 cases at 217 beginnings with a listener, mean -0.015244
+    1. listeners, clicking after minus before      -0.015  95% [-0.035, +0.009]  574 listeners at 235 beginnings, 25 weeks. Before: 0.286 of the time
+    random moments of the same recordings       -0.004, 95% of them between -0.024 and +0.017
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording +0.017  95% [-0.051, +0.085]  0.169 against 0.151, 344 bouts, 30 weeks
+    -> open
+    H2: -1.1047 points, p = 0.1083, 574 cases at 217 beginnings in 25 weeks
+    floor of the mean: distance 0.004244 from -0.011, limit 0.020: PASS
+corrected 2022+2024: 1065 cases at 465 beginnings with a listener, mean -0.015336
+    1. listeners, clicking after minus before      -0.015  95% [-0.033, -0.001]  1065 listeners at 523 beginnings, 54 weeks. Before: 0.278 of the time
+    random moments of the same recordings       -0.001, 95% of them between -0.018 and +0.014
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording -0.010  95% [-0.045, +0.022]  0.129 against 0.140, 750 bouts, 60 weeks
+    -> NOT ANSWERED, at most half as often again
+    H2: -0.8690 points, p = 0.0877, 1065 cases at 465 beginnings in 54 weeks
+corrected 2023: 580 cases at 214 beginnings with a listener, mean -0.022701
+    1. listeners, clicking after minus before      -0.023  95% [-0.035, -0.007]  580 listeners at 237 beginnings, 25 weeks. Before: 0.281 of the time
+    random moments of the same recordings       -0.002, 95% of them between -0.021 and +0.016
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording +0.029  95% [-0.032, +0.089]  0.166 against 0.137, 356 bouts, 30 weeks
+    -> open
+    H2: -1.5218 points, p = 0.0267, 580 cases at 214 beginnings in 25 weeks
+
+ties: reject
+published cases found: 977 of 1047 (floor 943), 531 of 559 (floor 476); published bouts found: 1016 of 1069
+earlier 2022+2024: 1026 cases at 440 beginnings with a listener, mean -0.008772
+    1. listeners, clicking after minus before      -0.009  95% [-0.026, +0.006]  1026 listeners at 504 beginnings, 54 weeks. Before: 0.273 of the time
+    random moments of the same recordings       +0.000, 95% of them between -0.015 and +0.013
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording -0.018  95% [-0.057, +0.021]  0.123 against 0.141, 724 bouts, 63 weeks
+    -> NOT ANSWERED, at most half as often again
+    H2: -0.6656 points, p = 0.2057, 1026 cases at 440 beginnings in 54 weeks
+    floor of the mean: distance 0.001228 from -0.010, limit 0.015: PASS
+earlier 2023: 546 cases at 204 beginnings with a listener, mean -0.010379
+    1. listeners, clicking after minus before      -0.010  95% [-0.029, +0.014]  546 listeners at 223 beginnings, 25 weeks. Before: 0.283 of the time
+    random moments of the same recordings       -0.003, 95% of them between -0.025 and +0.018
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording +0.019  95% [-0.060, +0.095]  0.157 against 0.139, 324 bouts, 30 weeks
+    -> open
+    H2: -0.6924 points, p = 0.2437, 546 cases at 204 beginnings in 25 weeks
+    floor of the mean: distance 0.000621 from -0.011, limit 0.020: PASS
+corrected 2022+2024: 1015 cases at 442 beginnings with a listener, mean -0.010837
+    1. listeners, clicking after minus before      -0.011  95% [-0.028, +0.003]  1015 listeners at 499 beginnings, 54 weeks. Before: 0.275 of the time
+    random moments of the same recordings       -0.002, 95% of them between -0.018 and +0.012
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording -0.015  95% [-0.055, +0.023]  0.122 against 0.137, 720 bouts, 60 weeks
+    -> NOT ANSWERED, at most half as often again
+    H2: -0.6255 points, p = 0.2092, 1015 cases at 442 beginnings in 54 weeks
+corrected 2023: 555 cases at 200 beginnings with a listener, mean -0.016066
+    1. listeners, clicking after minus before      -0.016  95% [-0.028, +0.000]  555 listeners at 223 beginnings, 25 weeks. Before: 0.275 of the time
+    random moments of the same recordings       -0.000, 95% of them between -0.019 and +0.021
+    -> THEY GO ON HUNTING, no change of more than 0.04
+    2. another slow clicker, same minus next recording +0.016  95% [-0.050, +0.080]  0.147 against 0.131, 334 bouts, 30 weeks
+    -> open
+    H2: -1.3185 points, p = 0.0305, 555 cases at 200 beginnings in 25 weeks

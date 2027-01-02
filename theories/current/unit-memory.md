@@ -29,6 +29,8 @@ test and positive advantages after removing each target date with
 the forecasts held fixed. H1 and H2 use strictly earlier dates for
 their references. H3 uses a conditional comparison on completed days.
 
+[A four-click follow-up](../../experiments/idcall-opening-group/README.md) compared earlier days of the same S19 archive repertoire group with different groups at matched span and final-gap share. The same-group history scored 89.5978% versus 92.5934% across eight components, missing its planned advantage. The repertoire codes are supplied by the archive.
+
 ## H1 · Type frequencies transferred
 
 Before the target date, use the latest earlier same-unit histogram
@@ -108,3 +110,5 @@ units on comparable windows with independently verified membership.
 ## Follow-up with disjoint named rosters
 
 [#2518](https://github.com/DenisSergeevitch/whales2human/pull/2518) used [S01](../../SOURCES.md#s01-dominica-dialogues) to compare two earlier donors disjoint from the target’s supplied five-click caller codes. Brier loss was .63628 for the same-unit donor versus .87082 for a date-matched other unit on 267 marks across ten reused dates. The all-length roster check had five date groups against six required. [Evidence and replay](../../experiments/disjoint-roster-repertoire/README.md).
+
+[#4948](https://github.com/DenisSergeevitch/whales2human/pull/4948) measured total span within an exact five-click type with disjoint recorded name rosters. [Errors were .082573 versus .090558](../../experiments/s01-disjoint-roster-exact-form-span-transfer/README.md) for same-unit and matched other-unit histories. Two units qualified against three required. A test on separate dates needs independently verified callers making the same type in comparable recording windows.

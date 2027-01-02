@@ -1,0 +1,17 @@
+actual, supported by all references 53 53
+unsupported row lines []
+encounter controls per start 587 9787
+X actual / shifted / difference / deletion range -0.029798 -0.018211 -0.011586 -0.017289 -0.008613
+Y actual / shifted / difference / deletion range +0.031863 -0.008310 +0.040174 +0.034162 +0.045694
+outer actual / shifted / difference / deletion range +0.002066 -0.026521 +0.028587 +0.024062 +0.035235
+negative control means 13 of 13
+recording controls per start 134 3347
+X actual / shifted / difference / deletion range -0.029798 -0.018650 -0.011148 -0.016282 -0.007954
+Y actual / shifted / difference / deletion range +0.031863 -0.009197 +0.041060 +0.033320 +0.046551
+outer actual / shifted / difference / deletion range +0.002066 -0.027847 +0.029912 +0.023937 +0.037296
+negative control means 12 of 13
+start controls per start 134 845
+X actual / shifted / difference / deletion range -0.029798 -0.018592 -0.011205 -0.016341 -0.008053
+Y actual / shifted / difference / deletion range +0.031863 -0.008949 +0.040812 +0.033086 +0.046293
+outer actual / shifted / difference / deletion range +0.002066 -0.027541 +0.029606 +0.023921 +0.036442
+negative control means 12 of 13

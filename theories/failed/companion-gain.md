@@ -1,5 +1,7 @@
 # T-2544 · A companion has just come up, or gone down. Does that help to say what this whale does next?
 
+**Follow-up, 29 December 2026.** The [departure audit](../../experiments/phase-matched-departures/README.md) ([#4636](https://github.com/DenisSergeevitch/whales2human/pull/4636)) matched elapsed time since B's previous listed return and UTC band after staggered returns. In the reused close Gulf cohort, 6 of 26 gaps ended in the next two minutes, compared with 1.67 expected. Two of eight planned shifts of a single tag clock reversed the surplus. Departures remain undecided.
+
 **After a companion comes up: no.** A sperm whale's own clock already tells, right in about 84 to 85 of 100 cases, whether it will come up or leave the surface within the next ten minutes. Knowing that a companion has just come up took nothing off the error of that forecast: **−0.4%** (−1.2 to +0.4).
 
 **After a companion goes down: undecided, and the lead is weaker than we first wrote.** Our program gave **4.3%** off the squared error (−1.2 to +11.7). But it had not trained the whale's own clock on all the minutes that our plan names. Trained as the plan says, it is **2.4%** (−1.9 to +8.3), [about half](#trained-on-every-minute-as-the-plan-says). @DenisSergeevitch found this in review.

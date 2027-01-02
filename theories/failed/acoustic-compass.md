@@ -64,6 +64,8 @@ In 2017 only sw17_184a failed that screen (95.1%). The cause is uncertain.
   gave 5.71° to 7.78°, with less than 0.009° change for depth. Estimated
   tracks can themselves depend on the tag's magnetic sensors.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* 787 of the 2,186 trains have the type `BP` but come after the first sonar of their tag. This page takes the time after exposure knowingly. With the rows before the first sonar alone timing gains 1.07° in place of 3.26°, and two of the five groups improve. In 20 copies that lack as many of these rows by lot, drawn from before and after the first sonar, three to five groups improve, all five in eight of them. Both criteria fail either way ([T-5512](../../experiments/norway-trains/README.md)).
+
 Two secondary checks used a .025 cutoff each. Mean distance to the nearer
 magnetic north or south direction was 45.31° against 45° for a random axis
 (p = .5654). Navigation to a destination need not favour that axis.

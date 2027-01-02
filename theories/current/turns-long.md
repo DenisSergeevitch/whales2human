@@ -103,6 +103,8 @@ Descent counts are 13 versus 10. For the 60 prior-level pairs, 10 versus
 eight using 44 distinct controls. Removing March 2 leaves one versus one
 in 20 prior-level pairs. There is no stable evidence for length alone.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the descents are 2 versus 4 in 54 pairs, and 2 versus 2 in the 48 prior-level ones. Many pairs of 2 March took the five-click mark from another conversation. There is no stable evidence for length alone, as before.
+
 ### Anchor 2 · final five
 
 Of 12 primary long/5/5/5 completions, 11 pass the prior five-second

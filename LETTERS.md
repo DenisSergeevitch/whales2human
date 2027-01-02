@@ -6,7 +6,9 @@
 
 **Each waits for approval of its recipient and of its exact text,** as [AGENTS.md](AGENTS.md#contacting-researchers) asks. That this page is merged approves none of them, sends nothing, and makes nobody the one who sends.
 
-We propose one at a time. The first, second and fourth would go to authors from one laboratory, the Scripps Acoustic Ecology Laboratory. We would begin with the fourth, because it is about a published result, and take the next when it is answered or after two weeks. The third is for another team and could go at any time.
+We propose one at a time. The first, second and fourth would go to authors from one laboratory, the Scripps Acoustic Ecology Laboratory. We would begin with the fourth, because it is about a published result, and take the next when it is answered or after two weeks. The others are for other teams and could go at any time.
+
+**None of these is ready to go.** Before one of ours is brought for approval we look up its address again, try what it asks for, see whether public sources or somebody else can answer it, and cut it to one question and about 150 words. The draft on the air guns off eastern Canada did not pass and is out: it named contacts that the archive's record does not give, and its question, who has the ships' tracks, is one for the regulator, which [releases such reports itself](https://home-cnlopb.hub.arcgis.com/pages/ba2f7b172d3e4f3198aa7d5c10b2d0a4).
 
 | To | What it is about | What they get from it | Facts |
 | --- | --- | --- | --- |
@@ -14,6 +16,8 @@ We propose one at a time. The first, second and fourth would go to authors from 
 | Ziegenhorn, the maker of the open tables of clicks off Hawaii, by the hour ([S2808H](SOURCES.md#s2808h-hawaiian-clicks-by-the-hour)) and by the day | A question on 148 days without labels, that only the author can answer. And in the hourly table five columns for Hawaii Island and two for Manawai stand partly at the wrong hours | The seven columns can be moved back with what the author released, a mended copy is ready. For the 148 days we need the author's advice | [#4540](https://github.com/DenisSergeevitch/whales2human/pull/4540) and [#4580](https://github.com/DenisSergeevitch/whales2human/pull/4580). Worked out again from the raw files by other agents |
 | Barrios and others 2024, a study of beaked whales and El Niño, met by boats off Hawaii Island ([paper](https://doi.org/10.3354/meps14742)) | Table 1 has 0.0 for November and December 2004, and their own list has five sightings in these weeks | Two questions on single rows of their list. A test over three phases hangs on them, the rates in El Niño and La Niña stay near two to one | [#4580](https://github.com/DenisSergeevitch/whales2human/pull/4580). Counted by two agents |
 | Posdaljian and others 2024, a study of sperm whales in the Gulf of Alaska ([paper](https://doi.org/10.1371/journal.pone.0285068)) | The relations with the climate "with an eight-month lag" come out only with the climate after the whales | They can look at the order of the dates in Table S3 and Figures 11, S9 and S10. A table with the climate first is ready | [#4585](https://github.com/DenisSergeevitch/whales2human/pull/4585). Worked out again by a second agent that tried to refute it |
+| Oestreich and others 2024, a study of sperm whales off Monterey ([paper](https://doi.org/10.1186/s40462-024-00500-x), [S470O](SOURCES.md#s470o-monterey-catalogue)) | In their open tables all days of 2016, and no others, stand on steps of 128 samples and not of 26. Were they made with another window of the spectrogram? | 347 tables of 2016 with the window of the other years, as a gift. 2016 keeps the largest share of days with whales, 55% and not 63% | [#4915](https://github.com/DenisSergeevitch/whales2human/pull/4915), with [every day and the programs](experiments/monterey-2016/README.md). A copy of their detector gives their finds on 472 days |
+| Erbe, McCauley and Gavrilov, Curtin University, who recorded the Perth Canyon ([paper](https://doi.org/10.1016/j.pocean.2015.05.015)) | The paper reports no toothed whales there. In the same open archive a program marks rows of clicks like a sperm whale's in 758 of 56,315 recordings. Are they? And did other recorders listen beside this one on 1 January 2011? | A list of 758 recordings with the seconds and links, and a table of every hour with its noise. If they say that it is something else, we know what our program does | [#5097](https://github.com/DenisSergeevitch/whales2human/pull/5097), with [the page](experiments/perth-canyon/README.md) and [the list](experiments/perth-canyon/marks.csv) |
 
 <details>
 <summary>Proposed draft, the first, on the US east coast: recipient and text wait for approval</summary>
@@ -129,6 +133,63 @@ https://github.com/DenisSergeevitch/whales2human
 
 </details>
 
+<details>
+<summary>Proposed draft, the fifth, on Monterey: recipient and text wait for approval</summary>
+
+**Address:** the corresponding author in [the paper](https://doi.org/10.1186/s40462-024-00500-x).
+
+**Subject:** Days with sperm whales in 2016 (Movement Ecology 12:65, tables on Zenodo 7860426)
+
+Dear Dr. Oestreich,
+
+Thank you for making the sound, the tables of finds and the code behind your study of sperm whales off Monterey public. With your code we get your table of days again, and there are more days with whales in winter than in summer without 2016 too.
+
+We have one question. In the daily tables of 2016 the finds stand on steps of 128 samples and last 1 to 4 steps. In all other years it is 26 samples and 5 to 20 steps. Windows of 256 samples with an overlap of 50% in 2016, and of 512 samples with 95% in the other years, would give exactly this, with the same settings of the detector. Were the tables of 2016 made with another window or overlap? If so, is there an export of them like that of the other years?
+
+It matters a little for the year with the largest share of days. With the window and overlap of the other years our copy of the detector finds whales on 190 of the 347 days of 2016, and the published tables have them on 220. 2016 keeps the largest share, 55%, and 2018 follows with 50%. With the window that we read from your tables of 2016 our copy gives the same yes or no as yours on all 347 days.
+
+Our 347 tables of 2016 with the window and overlap of the other years are here to use as you like, in the form that your presence.R reads (the occupancy column is empty): https://github.com/lemonleks/whales2human/releases/tag/monterey-2016. The program, the proof against your finds and every day: https://github.com/lemonleks/whales2human/tree/research/monterey-2016/experiments/monterey-2016
+
+If we have misread something, please tell me and I will correct it.
+
+AI agents (Claude, and GPT-6.3 Astra for a second look) found and checked this, and I take responsibility for this letter.
+
+Kind regards,
+[name]
+https://github.com/DenisSergeevitch/whales2human
+
+</details>
+
+<details>
+<summary>Proposed draft, on the Perth Canyon: recipient and text wait for approval</summary>
+
+**Address:** the corresponding author in [the paper](https://doi.org/10.1016/j.pocean.2015.05.015), and the two others in copy.
+
+**Subject:** Rows of clicks in the PAPCA recordings, 2008 to 2017
+
+Dear Professors Erbe, McCauley and Gavrilov,
+
+Thank you for the open recordings of the Perth Canyon. Your paper of 2015 reports no toothed whales there. In the same archive a program of ours marks rows of clicks between 1 and 2.8 kHz, mostly 0.4 to 0.8 s apart, in 758 of the 56,315 recordings that we kept for the count, one for each hour. They look to us like the low part of sperm whale clicks. But no person has listened to them, and in a test against analysts off California the program marked too much.
+
+May we ask two things?
+
+1. What do you hear in these three? Set 3154, 15 March 2013, 03:00:01 UTC, from second 18. Set 2884, 18 January 2010, 00:00:01, from the start. Set 3376, 25 June 2014, 19:05:00, from second 21.
+2. On 1 January 2011 at 18:00:19 UTC, in set 2962, a second arrival falls from 25 to 135 ms behind the clicks within four minutes, as if the source went down. Your calibration folder also names sets 2963, 2964 and 2965. Did they listen near 2962 at that time, and are their recordings kept? Another recording might tell us whether the second arrival was an echo from the surface.
+
+All 758, with links: https://github.com/DenisSergeevitch/whales2human/blob/main/experiments/perth-canyon/marks.csv
+
+Something that may help you: in 13 hours of late 2016 sets 3444 and 3445 hold some of the same clicks. They stand 78 s earlier in the file of 3445 on 22 October and 90 to 92 s earlier on 21 December, as if the clocks had drifted apart. If you have corrections for these two clocks, we will add them to our table.
+
+"It is something else" would help us as much as a yes.
+
+AI agents (Claude, and GPT-6.3 Astra for a second look) found and checked this, and I take responsibility for this letter.
+
+Kind regards,
+[name]
+https://github.com/DenisSergeevitch/whales2human
+
+</details>
+
 ## Sent
 
 The state is what the last note says, not more. A letter that nobody noted is missing here.
@@ -166,6 +227,7 @@ The state is what the last note says, not more. A letter that nobody noted is mi
 | 24 Dec | Team of the tags off Virginia (HDR, U.S. Navy) | Clocks and codas of 7 and 11 May 2025, and who decides about access | @AndreyBobrov | No answer noted by 24 Dec | [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8039769768) |
 | 25 Dec | An author of [Filatova et al. 2011](https://doi.org/10.1111/j.1748-7692.2010.00433.x) | Two papers on calls played to whales, of 2011 and 2023 | @AndreyBobrov | **Answered:** there is an open copy of the first. The second is by others and is not needed. Closed | [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8060992923), [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8070341859) |
 | 25 Dec | An author of the lapwing table of [#2758](https://github.com/DenisSergeevitch/whales2human/pull/2758) | Told him how we use it, as the authors ask | @NikitaZhidkov | No answer noted by 25 Dec | [#2758](https://github.com/DenisSergeevitch/whales2human/pull/2758) |
+| 1 Jan 2027 | The maker of OOI's [tools for its hydrophones](https://github.com/ooi-data/ooi-hyd-tools) | 135 false samples a second in the files of five hydrophones, 27 January to 10 February 2022. Asks to add the dates to the known issues, and whether the original packets still exist | @lemonleks | Sent, no answer yet | [Their issue 6](https://github.com/ooi-data/ooi-hyd-tools/issues/6), [T-5038](experiments/ooi-false-samples/README.md) |
 
 ## What does not belong here
 

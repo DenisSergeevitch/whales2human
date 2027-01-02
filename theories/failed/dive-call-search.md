@@ -62,6 +62,8 @@ Decoys with a random rhythm are probably too easy where other animals or machine
 
 The scan used a setting taken from the tags (0.8 s). We then tried 68 settings on half of the marked quick fives. The best was 0.48 s, starting on a click, 200 bits, scaled by the background. We fixed it and read the other half once: 64 marked calls in 10 recordings, false matches counted on 187 other hours of Gray's Reef.
 
+[The reef date audit](../../experiments/reef-dates/README.md) found no dates shared between tuning and test windows. All 12 test deployments also contributed to tuning. The reef test scores set the cutoffs, so a new deployment is needed to measure false alarms at those fixed cutoffs.
+
 | Found, of 64 | At 1 false per 100 h | At 7 false per 100 h |
 | --- | ---: | ---: |
 | This setting | 26 | 30 |

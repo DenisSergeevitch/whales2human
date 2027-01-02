@@ -41,6 +41,8 @@ If the clocks were up to 90 seconds off, the answer is the same (p .23 to .49, a
 
 **After another whale had left, the tagged whale seldom called.** 0.5 of 52 in the next five minutes, 3.5 expected (a half stands for one of two possible times). In ten minutes it is 2.5 against 6.4. The plan used this row only for the wording of a yes and expected the opposite, more calls after than before. It is one of many rows, without 31 March 2015 it has p = .07, and with only the 37 departures whose camera time is certain p = .06 (none against 2.5), a weakness that @siriusfreak [pointed to](https://github.com/DenisSergeevitch/whales2human/pull/2892) after replaying all three programs. One plain reading: departures come when the gathering, and its calling, is over. But then calls should be rare before a departure too, and they are not. [T-1442](../current/hush-then-call.md) saw codas just *after* a tagged whale itself had left, which is another question.
 
+**Without the faults found since (29 December 2026, [#4990](https://github.com/DenisSergeevitch/whales2human/pull/4990)).** Still not shown: 5 of 52, 5.2 expected, p .53. Left out are the codas of `106a` after its tag came off and 51 codas credited to the wearer on two tags, and the clocks of `091a` and `078c` are mended. The lead stays too, 0.5 against 3.5 (p .024). [Page](../../experiments/faults-since/README.md), [output](../../experiments/faults-since/output.txt).
+
 ## Limits
 
 - **52 departures and about 5 expected calls.** That finds only strong effects. Half as many departures after a call would be missed in about two of three tries.

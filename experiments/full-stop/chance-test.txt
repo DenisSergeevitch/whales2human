@@ -1,0 +1,8 @@
+made-up tests with 720 slow ends and 1039 ends at full pace in 89 encounters, 56 of them with both, worth 10.0 equal ones
+practice rows of the gulf: 3304 rows within 10 s after 1233, 38% of them of the same voice; chance by likeness: 2% 5% 11% 25% 46% 65% 78% 86% 84%
+  full stops, 0% of the slow ends            left 1.01, range 0.72 to 1.33 | of 100 tests: 99 OPEN, it hangs on the low mark, 1 OPEN
+  full stops, 25% of the slow ends           left 0.77, range 0.55 to 1.06 | of 100 tests: 68 OPEN, it hangs on the low mark, 32 OPEN
+  full stops, 50% of the slow ends           left 0.54, range 0.35 to 0.77 | of 100 tests: 99 OPEN, 1 OPEN, it hangs on the low mark
+  full stops, 75% of the slow ends           left 0.31, range 0.17 to 0.47 | of 100 tests: 60 OPEN, it hangs on the low mark, 40 OPEN
+  full stops, 100% of the slow ends          left 0.09, range -0.02 to 0.21 | of 100 tests: 100 OPEN, it hangs on the low mark
+  a pause 5 s longer after every slow end    left 0.63, range 0.44 to 0.87 | of 100 tests: 81 OPEN, 19 OPEN, it hangs on the low mark

@@ -1,0 +1,2471 @@
+{
+  "decision": {
+    "crowding_checks": {
+      "full_sample_negative": false,
+      "loco_ge_6_of_7_negative": true,
+      "n300_negative": false,
+      "primary_p_two_sided_le_005": false,
+      "primary_rho_le_neg075": false
+    },
+    "crowding_support": false,
+    "destination": "theories/current/clan-acoustic-packing.md",
+    "expansion_checks": {
+      "full_sample_positive": true,
+      "loco_ge_6_of_7_positive": true,
+      "n300_positive": true,
+      "primary_p_two_sided_le_005": true,
+      "primary_rho_ge_pos075": true
+    },
+    "expansion_support": true,
+    "verdict": "EXPANSION"
+  },
+  "experiment": "clan-acoustic-packing",
+  "frozen_plan_commit": "a835006a81",
+  "hygiene": {
+    "dropped_exact_dup": 725,
+    "dropped_ici": 91,
+    "dropped_missing_meta": 1408,
+    "dropped_nclicks": 0,
+    "dropped_year": 0,
+    "kept_rows": 22013,
+    "raw_rows": 24237
+  },
+  "input": {
+    "filename": "pacific_coda_data.csv",
+    "sha256": "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
+    "source_id": "S02"
+  },
+  "post_hoc": {
+    "date_coverage": {
+      "FP": {
+        "dominant_date": "2003-07-01",
+        "dominant_date_codas": 200,
+        "dominant_date_share": 0.08074283407347597,
+        "eligible_codas": 2477,
+        "unique_dates": 27,
+        "year_max": 2014,
+        "year_min": 1985
+      },
+      "PALI": {
+        "dominant_date": "2013-02-11",
+        "dominant_date_codas": 348,
+        "dominant_date_share": 0.17042115572967678,
+        "eligible_codas": 2042,
+        "unique_dates": 15,
+        "year_max": 2014,
+        "year_min": 1993
+      },
+      "PO": {
+        "dominant_date": "1987-04-16",
+        "dominant_date_codas": 442,
+        "dominant_date_share": 0.22300706357214933,
+        "eligible_codas": 1982,
+        "unique_dates": 15,
+        "year_max": 1993,
+        "year_min": 1978
+      },
+      "REG": {
+        "dominant_date": "2000-04-09",
+        "dominant_date_codas": 1959,
+        "dominant_date_share": 0.24185185185185185,
+        "eligible_codas": 8100,
+        "unique_dates": 50,
+        "year_max": 2007,
+        "year_min": 1985
+      },
+      "RI": {
+        "dominant_date": "2007-05-26",
+        "dominant_date_codas": 207,
+        "dominant_date_share": 0.11993047508690614,
+        "eligible_codas": 1726,
+        "unique_dates": 19,
+        "year_max": 2013,
+        "year_min": 1985
+      },
+      "SH": {
+        "dominant_date": "2000-10-03",
+        "dominant_date_codas": 772,
+        "dominant_date_share": 0.1694840834248079,
+        "eligible_codas": 4555,
+        "unique_dates": 54,
+        "year_max": 2014,
+        "year_min": 1985
+      },
+      "SI": {
+        "dominant_date": "1999-03-15",
+        "dominant_date_codas": 177,
+        "dominant_date_share": 0.15649867374005305,
+        "eligible_codas": 1131,
+        "unique_dates": 16,
+        "year_max": 2017,
+        "year_min": 1987
+      }
+    },
+    "note": "Post-hoc date-coverage audit and REG dominant-date (2000-04-09) omission sensitivity requested in PR #4561 review; not part of the pre-registered decision gate.",
+    "omit_reg_dominant_date_n500_min5": {
+      "clan_counts": {
+        "FP": 2477,
+        "PALI": 2042,
+        "PO": 1982,
+        "REG": 6141,
+        "RI": 1726,
+        "SH": 4555,
+        "SI": 1131
+      },
+      "clans": [
+        "FP",
+        "PALI",
+        "PO",
+        "REG",
+        "RI",
+        "SH",
+        "SI"
+      ],
+      "correlations": {
+        "NND_dur_overall": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.8002443895363603,
+            0.14505093149398518
+          ],
+          "draw_rho_mean": -0.36939903385368084,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.2488095238095238,
+          "p_two_sided": 0.4976190476190476,
+          "rho": -0.3214285714285714,
+          "valid_joint_draws": 200
+        },
+        "NND_dur_within_k": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.7822193781913006,
+            0.11036483918020648
+          ],
+          "draw_rho_mean": -0.4056371894183233,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.1767857142857143,
+          "p_two_sided": 0.3535714285714286,
+          "rho": -0.4285714285714285,
+          "valid_joint_draws": 200
+        },
+        "NND_rhythm_only": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            0.10536522317698128,
+            0.6678835221919889
+          ],
+          "draw_rho_mean": 0.34315386888761645,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.7511904761904762,
+          "p_two_sided": 0.555952380952381,
+          "rho": 0.2857142857142857,
+          "valid_joint_draws": 200
+        },
+        "Range_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.11101709295111553,
+            0.6669906650491315
+          ],
+          "draw_rho_mean": 0.2891334794854617,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.33075396825396824,
+          "p_two_sided": 0.6615079365079365,
+          "rho": 0.21428571428571425,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.21672943413131893,
+            0.7207499701564472
+          ],
+          "draw_rho_mean": 0.3001380024682732,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.2779761904761905,
+          "p_two_sided": 0.555952380952381,
+          "rho": 0.2857142857142857,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_within_k": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.3210508255757694,
+            0.9374254299347291
+          ],
+          "draw_rho_mean": 0.6966047964358008,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.04404761904761905,
+          "p_two_sided": 0.0880952380952381,
+          "rho": 0.7142857142857142,
+          "valid_joint_draws": 200
+        },
+        "Spread_rhythm_only": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.5761495073938099,
+            0.898246427188579
+          ],
+          "draw_rho_mean": 0.7658539430459641,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.033134920634920635,
+          "p_two_sided": 0.06626984126984127,
+          "rho": 0.7499999999999999,
+          "valid_joint_draws": 200
+        },
+        "mean_MPD": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.2857142857142857,
+            0.9549937104572925
+          ],
+          "draw_rho_mean": 0.7011642623347787,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.017063492063492062,
+          "p_two_sided": 0.034126984126984124,
+          "rho": 0.8214285714285713,
+          "valid_joint_draws": 200
+        },
+        "mean_NND": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.5228729922971957,
+            0.52344466582612
+          ],
+          "draw_rho_mean": -0.006328686186977629,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.35654761904761906,
+          "p_two_sided": 0.7130952380952381,
+          "rho": -0.17857142857142855,
+          "valid_joint_draws": 200
+        },
+        "mean_Spread": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.5582553143392149,
+            0.9549937104572925
+          ],
+          "draw_rho_mean": 0.7916783800983549,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.017063492063492062,
+          "p_two_sided": 0.034126984126984124,
+          "rho": 0.8214285714285713,
+          "valid_joint_draws": 200
+        }
+      },
+      "excluded_clans": {},
+      "loco": {
+        "mean_NND": {
+          "max_rho": 0.3142857142857143,
+          "min_rho": -0.5428571428571428,
+          "n_predicted_sign": 5,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": -0.2571428571428571
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": -0.2571428571428571
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.02857142857142857
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": -0.2571428571428571
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": -0.5428571428571428
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.3142857142857143
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": -0.2571428571428571
+            }
+          ]
+        },
+        "mean_Spread": {
+          "max_rho": 0.8857142857142857,
+          "min_rho": 0.7142857142857143,
+          "n_predicted_sign": 7,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.7142857142857143
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.7142857142857143
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.8857142857142857
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.8857142857142857
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.7714285714285715
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.7714285714285715
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.8857142857142857
+            }
+          ]
+        }
+      },
+      "min_type_n": 5,
+      "n_draws": 200,
+      "n_eff": 500,
+      "omitted_clan": "REG",
+      "omitted_codas": 1959,
+      "omitted_date": "2000-04-09",
+      "per_clan": {
+        "FP": {
+          "K": 24.555,
+          "K_paired": 24.245,
+          "NND_dur_overall": 0.04631400593583215,
+          "NND_dur_within_k": 0.1253018714642704,
+          "NND_rhythm_only": 0.10786945102723877,
+          "Range_dur_overall": 1.6634667789855981,
+          "Spread_dur_overall": 0.3616980290498619,
+          "Spread_dur_within_k": 0.21723402235153447,
+          "Spread_rhythm_only": 0.1299211418670339,
+          "mean_MPD": 0.4266590629869227,
+          "mean_NND": 0.2394958742640684,
+          "mean_Spread": 0.2705055320870058,
+          "valid_draws": 200
+        },
+        "PALI": {
+          "K": 22.015,
+          "K_paired": 21.105,
+          "NND_dur_overall": 0.027955833702669096,
+          "NND_dur_within_k": 0.2409756446631107,
+          "NND_rhythm_only": 0.09544154448037848,
+          "Range_dur_overall": 0.9691996242660023,
+          "Spread_dur_overall": 0.2077049475660248,
+          "Spread_dur_within_k": 0.20362312544735173,
+          "Spread_rhythm_only": 0.08229747592278586,
+          "mean_MPD": 0.40400008781344815,
+          "mean_NND": 0.28566693931698817,
+          "mean_Spread": 0.22772648870092335,
+          "valid_draws": 200
+        },
+        "PO": {
+          "K": 16.56,
+          "K_paired": 14.97,
+          "NND_dur_overall": 0.038358019894641215,
+          "NND_dur_within_k": 0.2626562962989467,
+          "NND_rhythm_only": 0.07186850707428726,
+          "Range_dur_overall": 0.9946184330708239,
+          "Spread_dur_overall": 0.2526811037914963,
+          "Spread_dur_within_k": 0.20721018809946087,
+          "Spread_rhythm_only": 0.05673846262698432,
+          "mean_MPD": 0.3979463237708954,
+          "mean_NND": 0.2908381310073793,
+          "mean_Spread": 0.22126299822370502,
+          "valid_draws": 200
+        },
+        "REG": {
+          "K": 17.495,
+          "K_paired": 16.095,
+          "NND_dur_overall": 0.05803516375351075,
+          "NND_dur_within_k": 0.21576573130727034,
+          "NND_rhythm_only": 0.020500163433399297,
+          "Range_dur_overall": 1.523583206457566,
+          "Spread_dur_overall": 0.34212151907256755,
+          "Spread_dur_within_k": 0.1831526618982792,
+          "Spread_rhythm_only": 0.018160043085643663,
+          "mean_MPD": 0.3319112725935455,
+          "mean_NND": 0.22286594858825082,
+          "mean_Spread": 0.185785065701488,
+          "valid_draws": 200
+        },
+        "RI": {
+          "K": 26.83,
+          "K_paired": 26.57,
+          "NND_dur_overall": 0.051560829114466265,
+          "NND_dur_within_k": 0.24199229519083928,
+          "NND_rhythm_only": 0.11017677567362737,
+          "Range_dur_overall": 2.093440309685045,
+          "Spread_dur_overall": 0.3561812316231729,
+          "Spread_dur_within_k": 0.31274510557208324,
+          "Spread_rhythm_only": 0.11261555681319167,
+          "mean_MPD": 0.5723953306116037,
+          "mean_NND": 0.3244018645632125,
+          "mean_Spread": 0.34864408655896617,
+          "valid_draws": 200
+        },
+        "SH": {
+          "K": 29.27,
+          "K_paired": 27.74,
+          "NND_dur_overall": 0.02980668485314995,
+          "NND_dur_within_k": 0.1359329470972461,
+          "NND_rhythm_only": 0.06289034423000321,
+          "Range_dur_overall": 1.499829875224326,
+          "Spread_dur_overall": 0.35033679073573154,
+          "Spread_dur_within_k": 0.2565754077071684,
+          "Spread_rhythm_only": 0.09927818174903624,
+          "mean_MPD": 0.4476783268457117,
+          "mean_NND": 0.21458177945692053,
+          "mean_Spread": 0.28666102555520173,
+          "valid_draws": 200
+        },
+        "SI": {
+          "K": 17.285,
+          "K_paired": 14.925,
+          "NND_dur_overall": 0.07547890501545872,
+          "NND_dur_within_k": 0.18901229386656734,
+          "NND_rhythm_only": 0.0815735343686127,
+          "Range_dur_overall": 1.786091237587422,
+          "Spread_dur_overall": 0.3565190538999011,
+          "Spread_dur_within_k": 0.1861997281865303,
+          "Spread_rhythm_only": 0.07264770780853173,
+          "mean_MPD": 0.3488708469761423,
+          "mean_NND": 0.2270839863459621,
+          "mean_Spread": 0.20558434201812506,
+          "valid_draws": 200
+        }
+      },
+      "seed": 20261228,
+      "target_n": 500
+    }
+  },
+  "primary_n500_min5": {
+    "clan_counts": {
+      "FP": 2477,
+      "PALI": 2042,
+      "PO": 1982,
+      "REG": 8100,
+      "RI": 1726,
+      "SH": 4555,
+      "SI": 1131
+    },
+    "clans": [
+      "FP",
+      "PALI",
+      "PO",
+      "REG",
+      "RI",
+      "SH",
+      "SI"
+    ],
+    "correlations": {
+      "NND_dur_overall": {
+        "direction": "less",
+        "draw_rho_ci95": [
+          -0.8650992541066425,
+          -0.018018749253911177
+        ],
+        "draw_rho_mean": -0.44633044675957917,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.2488095238095238,
+        "p_two_sided": 0.4976190476190476,
+        "rho": -0.3214285714285714,
+        "valid_joint_draws": 200
+      },
+      "NND_dur_within_k": {
+        "direction": "less",
+        "draw_rho_ci95": [
+          -0.8367613951303671,
+          -0.017568280522563297
+        ],
+        "draw_rho_mean": -0.47862853755325185,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.05476190476190476,
+        "p_two_sided": 0.10952380952380952,
+        "rho": -0.6785714285714285,
+        "valid_joint_draws": 200
+      },
+      "NND_rhythm_only": {
+        "direction": "less",
+        "draw_rho_ci95": [
+          0.09045289283376304,
+          0.6309612468611475
+        ],
+        "draw_rho_mean": 0.36534706189687943,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.8232142857142857,
+        "p_two_sided": 0.3956349206349206,
+        "rho": 0.3928571428571428,
+        "valid_joint_draws": 200
+      },
+      "Range_dur_overall": {
+        "direction": "greater",
+        "draw_rho_ci95": [
+          -0.3190401066258823,
+          0.5406870338166515
+        ],
+        "draw_rho_mean": 0.10376658715068716,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.39126984126984127,
+        "p_two_sided": 0.7825396825396825,
+        "rho": 0.14285714285714285,
+        "valid_joint_draws": 200
+      },
+      "Spread_dur_overall": {
+        "direction": "greater",
+        "draw_rho_ci95": [
+          -0.35757030057134964,
+          0.6431520560534137
+        ],
+        "draw_rho_mean": 0.07953929006867495,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.48174603174603176,
+        "p_two_sided": 0.9634920634920635,
+        "rho": 0.03571428571428571,
+        "valid_joint_draws": 200
+      },
+      "Spread_dur_within_k": {
+        "direction": "greater",
+        "draw_rho_ci95": [
+          0.12726470619115512,
+          0.8833691821729956
+        ],
+        "draw_rho_mean": 0.5384718961619501,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.1,
+        "p_two_sided": 0.2,
+        "rho": 0.5714285714285714,
+        "valid_joint_draws": 200
+      },
+      "Spread_rhythm_only": {
+        "direction": "greater",
+        "draw_rho_ci95": [
+          0.5996445775443208,
+          0.927454668379679
+        ],
+        "draw_rho_mean": 0.7777334698671825,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.017063492063492062,
+        "p_two_sided": 0.034126984126984124,
+        "rho": 0.8214285714285713,
+        "valid_joint_draws": 200
+      },
+      "mean_MPD": {
+        "direction": "greater",
+        "draw_rho_ci95": [
+          0.07270652861241181,
+          0.9191463477963928
+        ],
+        "draw_rho_mean": 0.5975931423844046,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.02400793650793651,
+        "p_two_sided": 0.04801587301587302,
+        "rho": 0.7857142857142856,
+        "valid_joint_draws": 200
+      },
+      "mean_NND": {
+        "direction": "less",
+        "draw_rho_ci95": [
+          -0.5225437283634242,
+          0.41478473773324404
+        ],
+        "draw_rho_mean": -0.09526983481213101,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.2779761904761905,
+        "p_two_sided": 0.555952380952381,
+        "rho": -0.2857142857142857,
+        "valid_joint_draws": 200
+      },
+      "mean_Spread": {
+        "direction": "greater",
+        "draw_rho_ci95": [
+          0.46358946594037104,
+          0.9374084250588101
+        ],
+        "draw_rho_mean": 0.7458488974186104,
+        "n": 7,
+        "n_perms": 5040,
+        "p_one_sided": 0.02400793650793651,
+        "p_two_sided": 0.04801587301587302,
+        "rho": 0.7857142857142856,
+        "valid_joint_draws": 200
+      }
+    },
+    "excluded_clans": {},
+    "loco": {
+      "mean_NND": {
+        "max_rho": 0.14285714285714285,
+        "min_rho": -0.7142857142857143,
+        "n_predicted_sign": 6,
+        "n_subsets": 7,
+        "subsets": [
+          {
+            "dropped_clan": "FP",
+            "rho": -0.2571428571428571
+          },
+          {
+            "dropped_clan": "PALI",
+            "rho": -0.37142857142857144
+          },
+          {
+            "dropped_clan": "PO",
+            "rho": -0.14285714285714285
+          },
+          {
+            "dropped_clan": "REG",
+            "rho": -0.2571428571428571
+          },
+          {
+            "dropped_clan": "RI",
+            "rho": -0.7142857142857143
+          },
+          {
+            "dropped_clan": "SH",
+            "rho": 0.14285714285714285
+          },
+          {
+            "dropped_clan": "SI",
+            "rho": -0.37142857142857144
+          }
+        ]
+      },
+      "mean_Spread": {
+        "max_rho": 0.8857142857142857,
+        "min_rho": 0.6571428571428571,
+        "n_predicted_sign": 7,
+        "n_subsets": 7,
+        "subsets": [
+          {
+            "dropped_clan": "FP",
+            "rho": 0.6571428571428571
+          },
+          {
+            "dropped_clan": "PALI",
+            "rho": 0.7714285714285715
+          },
+          {
+            "dropped_clan": "PO",
+            "rho": 0.7714285714285715
+          },
+          {
+            "dropped_clan": "REG",
+            "rho": 0.8857142857142857
+          },
+          {
+            "dropped_clan": "RI",
+            "rho": 0.7142857142857143
+          },
+          {
+            "dropped_clan": "SH",
+            "rho": 0.7142857142857143
+          },
+          {
+            "dropped_clan": "SI",
+            "rho": 0.8857142857142857
+          }
+        ]
+      }
+    },
+    "min_type_n": 5,
+    "n_draws": 200,
+    "n_eff": 500,
+    "per_clan": {
+      "FP": {
+        "K": 24.36,
+        "K_paired": 24.065,
+        "NND_dur_overall": 0.04666593386068007,
+        "NND_dur_within_k": 0.12469610765988859,
+        "NND_rhythm_only": 0.10910683855240669,
+        "Range_dur_overall": 1.6662157219244906,
+        "Spread_dur_overall": 0.3629039460493672,
+        "Spread_dur_within_k": 0.21608436486443222,
+        "Spread_rhythm_only": 0.13003979019526749,
+        "mean_MPD": 0.42537287969798854,
+        "mean_NND": 0.24019492240752843,
+        "mean_Spread": 0.26906730871528006,
+        "valid_draws": 200
+      },
+      "PALI": {
+        "K": 21.865,
+        "K_paired": 20.94,
+        "NND_dur_overall": 0.02835142100705688,
+        "NND_dur_within_k": 0.2415195583728305,
+        "NND_rhythm_only": 0.0961429935870215,
+        "Range_dur_overall": 0.9647729529202224,
+        "Spread_dur_overall": 0.20647707258006381,
+        "Spread_dur_within_k": 0.20300806853038666,
+        "Spread_rhythm_only": 0.08266621161148688,
+        "mean_MPD": 0.4037560091095393,
+        "mean_NND": 0.28638936430490497,
+        "mean_Spread": 0.22707202268127838,
+        "valid_draws": 200
+      },
+      "PO": {
+        "K": 16.58,
+        "K_paired": 15.01,
+        "NND_dur_overall": 0.03742479098251597,
+        "NND_dur_within_k": 0.26648366316090644,
+        "NND_rhythm_only": 0.07259339630850091,
+        "Range_dur_overall": 0.9862610699575063,
+        "Spread_dur_overall": 0.252655854941389,
+        "Spread_dur_within_k": 0.20811574885999506,
+        "Spread_rhythm_only": 0.056692978330706655,
+        "mean_MPD": 0.40099428567000567,
+        "mean_NND": 0.29446468513645413,
+        "mean_Spread": 0.2222582161129144,
+        "valid_draws": 200
+      },
+      "REG": {
+        "K": 16.805,
+        "K_paired": 15.45,
+        "NND_dur_overall": 0.08409065196181835,
+        "NND_dur_within_k": 0.24805390527994342,
+        "NND_rhythm_only": 0.01860175868368113,
+        "Range_dur_overall": 1.8795775766621918,
+        "Spread_dur_overall": 0.3967554455265003,
+        "Spread_dur_within_k": 0.2290791386005958,
+        "Spread_rhythm_only": 0.016843074973816787,
+        "mean_MPD": 0.4046528658310025,
+        "mean_NND": 0.2534624473331066,
+        "mean_Spread": 0.23113057740101278,
+        "valid_draws": 200
+      },
+      "RI": {
+        "K": 26.7,
+        "K_paired": 26.455,
+        "NND_dur_overall": 0.05233513427969338,
+        "NND_dur_within_k": 0.24582957258570562,
+        "NND_rhythm_only": 0.11149548263717442,
+        "Range_dur_overall": 2.1062448282924864,
+        "Spread_dur_overall": 0.35652230413268937,
+        "Spread_dur_within_k": 0.31459621120684433,
+        "Spread_rhythm_only": 0.11283311307503864,
+        "mean_MPD": 0.5757757898900748,
+        "mean_NND": 0.3278010571616363,
+        "mean_Spread": 0.3505969551210742,
+        "valid_draws": 200
+      },
+      "SH": {
+        "K": 29.135,
+        "K_paired": 27.535,
+        "NND_dur_overall": 0.02949813906286087,
+        "NND_dur_within_k": 0.13442506537571122,
+        "NND_rhythm_only": 0.06303641387614384,
+        "Range_dur_overall": 1.4880288975324945,
+        "Spread_dur_overall": 0.35111287875667097,
+        "Spread_dur_within_k": 0.2534687614905787,
+        "Spread_rhythm_only": 0.09990949510995727,
+        "mean_MPD": 0.44324910174722204,
+        "mean_NND": 0.21402164090468984,
+        "mean_Spread": 0.2839023225741019,
+        "valid_draws": 200
+      },
+      "SI": {
+        "K": 17.285,
+        "K_paired": 15.06,
+        "NND_dur_overall": 0.07363081271192576,
+        "NND_dur_within_k": 0.18718101689968478,
+        "NND_rhythm_only": 0.08155191127633948,
+        "Range_dur_overall": 1.7704850459185701,
+        "Spread_dur_overall": 0.3551946557061345,
+        "Spread_dur_within_k": 0.18607809223140837,
+        "Spread_rhythm_only": 0.0729163937113764,
+        "mean_MPD": 0.3482738093687254,
+        "mean_NND": 0.2251350245944446,
+        "mean_Spread": 0.20574845722245422,
+        "valid_draws": 200
+      }
+    },
+    "seed": 20261228,
+    "target_n": 500
+  },
+  "sensitivities": {
+    "fine_grid_min5": {
+      "clan_counts": {
+        "FP": 2451,
+        "PALI": 2038,
+        "PO": 1964,
+        "REG": 8099,
+        "RI": 1722,
+        "SH": 4416,
+        "SI": 1113
+      },
+      "clans": [
+        "FP",
+        "PALI",
+        "PO",
+        "REG",
+        "RI",
+        "SH",
+        "SI"
+      ],
+      "correlations": {
+        "NND_dur_overall": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.7928249671720918,
+            -0.034821428571428364
+          ],
+          "draw_rho_mean": -0.46956402104775385,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.15119047619047618,
+          "p_two_sided": 0.30238095238095236,
+          "rho": -0.46428571428571425,
+          "valid_joint_draws": 200
+        },
+        "NND_dur_within_k": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.8216144187848549,
+            -0.05359769871054724
+          ],
+          "draw_rho_mean": -0.4741206426681491,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.04404761904761905,
+          "p_two_sided": 0.0880952380952381,
+          "rho": -0.7142857142857142,
+          "valid_joint_draws": 200
+        },
+        "NND_rhythm_only": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            0.01773020358167439,
+            0.6848702428344253
+          ],
+          "draw_rho_mean": 0.3760193688770786,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.8666666666666667,
+          "p_two_sided": 0.30238095238095236,
+          "rho": 0.46428571428571425,
+          "valid_joint_draws": 200
+        },
+        "Range_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.28829998806257884,
+            0.43723707297522757
+          ],
+          "draw_rho_mean": 0.09707181401629289,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.5182539682539683,
+          "p_two_sided": 1.0,
+          "rho": 0.0,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.35776131841211034,
+            0.6133929663385843
+          ],
+          "draw_rho_mean": 0.09361703447764592,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.5182539682539683,
+          "p_two_sided": 1.0,
+          "rho": 0.0,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_within_k": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.21726713029357037,
+            0.9013879314269069
+          ],
+          "draw_rho_mean": 0.5831855353480468,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.13333333333333333,
+          "p_two_sided": 0.26666666666666666,
+          "rho": 0.49999999999999994,
+          "valid_joint_draws": 200
+        },
+        "Spread_rhythm_only": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.6425372622647627,
+            0.900937462695559
+          ],
+          "draw_rho_mean": 0.7897506294850372,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.011904761904761904,
+          "p_two_sided": 0.023809523809523808,
+          "rho": 0.857142857142857,
+          "valid_joint_draws": 200
+        },
+        "mean_MPD": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.16362605081719941,
+            0.9287815168872274
+          ],
+          "draw_rho_mean": 0.6473221605945302,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.017063492063492062,
+          "p_two_sided": 0.034126984126984124,
+          "rho": 0.8214285714285713,
+          "valid_joint_draws": 200
+        },
+        "mean_NND": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.541012946348683,
+            0.30699982369601536
+          ],
+          "draw_rho_mean": -0.08438625872443248,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.39126984126984127,
+          "p_two_sided": 0.7825396825396825,
+          "rho": -0.14285714285714285,
+          "valid_joint_draws": 200
+        },
+        "mean_Spread": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.4859507169663546,
+            0.9549937104572925
+          ],
+          "draw_rho_mean": 0.7708610404212196,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.04404761904761905,
+          "p_two_sided": 0.0880952380952381,
+          "rho": 0.7142857142857142,
+          "valid_joint_draws": 200
+        }
+      },
+      "excluded_clans": {},
+      "loco": {
+        "mean_NND": {
+          "max_rho": 0.37142857142857144,
+          "min_rho": -0.4857142857142857,
+          "n_predicted_sign": 6,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": -0.02857142857142857
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": -0.3142857142857143
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": -0.14285714285714285
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": -0.14285714285714285
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": -0.4857142857142857
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.37142857142857144
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": -0.2
+            }
+          ]
+        },
+        "mean_Spread": {
+          "max_rho": 0.8857142857142857,
+          "min_rho": 0.5428571428571428,
+          "n_predicted_sign": 7,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.5428571428571428
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.7142857142857143
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.7714285714285715
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.8857142857142857
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.6
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.6
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.7714285714285715
+            }
+          ]
+        }
+      },
+      "min_type_n": 5,
+      "n_draws": 200,
+      "n_eff": 500,
+      "per_clan": {
+        "FP": {
+          "K": 24.425,
+          "K_paired": 24.17,
+          "NND_dur_overall": 0.04708126131636676,
+          "NND_dur_within_k": 0.1282344564384924,
+          "NND_rhythm_only": 0.10713282742381722,
+          "Range_dur_overall": 1.6737170076827985,
+          "Spread_dur_overall": 0.3623804887663609,
+          "Spread_dur_within_k": 0.21618519186445836,
+          "Spread_rhythm_only": 0.1279820759232159,
+          "mean_MPD": 0.4247292668741344,
+          "mean_NND": 0.2426722914921557,
+          "mean_Spread": 0.2680624624318592,
+          "valid_draws": 200
+        },
+        "PALI": {
+          "K": 21.67,
+          "K_paired": 20.725,
+          "NND_dur_overall": 0.028008641587707175,
+          "NND_dur_within_k": 0.24342045639425364,
+          "NND_rhythm_only": 0.09656406545522594,
+          "Range_dur_overall": 0.953172916832353,
+          "Spread_dur_overall": 0.20514859518134837,
+          "Spread_dur_within_k": 0.2023328800704406,
+          "Spread_rhythm_only": 0.08254820628125352,
+          "mean_MPD": 0.40331296713667164,
+          "mean_NND": 0.287821738006575,
+          "mean_Spread": 0.22656622120136805,
+          "valid_draws": 200
+        },
+        "PO": {
+          "K": 16.84,
+          "K_paired": 15.3,
+          "NND_dur_overall": 0.036872857784575844,
+          "NND_dur_within_k": 0.25512459884383487,
+          "NND_rhythm_only": 0.0696867821991258,
+          "Range_dur_overall": 0.9925848160194825,
+          "Spread_dur_overall": 0.25212656859524024,
+          "Spread_dur_within_k": 0.2042944265552882,
+          "Spread_rhythm_only": 0.05578811534854477,
+          "mean_MPD": 0.3919178786990451,
+          "mean_NND": 0.28190799680474493,
+          "mean_Spread": 0.2180630726105411,
+          "valid_draws": 200
+        },
+        "REG": {
+          "K": 16.8,
+          "K_paired": 15.67,
+          "NND_dur_overall": 0.08581568878995537,
+          "NND_dur_within_k": 0.24647440747626195,
+          "NND_rhythm_only": 0.018631470800281685,
+          "Range_dur_overall": 1.893036244013369,
+          "Spread_dur_overall": 0.3948520080994292,
+          "Spread_dur_within_k": 0.22826058159547885,
+          "Spread_rhythm_only": 0.016690811414058912,
+          "mean_MPD": 0.4024926257114302,
+          "mean_NND": 0.25237439302674064,
+          "mean_Spread": 0.23022080366097059,
+          "valid_draws": 200
+        },
+        "RI": {
+          "K": 27.075,
+          "K_paired": 26.835,
+          "NND_dur_overall": 0.05011099461921819,
+          "NND_dur_within_k": 0.2407485605528633,
+          "NND_rhythm_only": 0.1097487275559525,
+          "Range_dur_overall": 2.09515348534394,
+          "Spread_dur_overall": 0.3558496400495816,
+          "Spread_dur_within_k": 0.31282769971600466,
+          "Spread_rhythm_only": 0.11261997792116216,
+          "mean_MPD": 0.5725813288090691,
+          "mean_NND": 0.3247257296981843,
+          "mean_Spread": 0.34892708757349744,
+          "valid_draws": 200
+        },
+        "SH": {
+          "K": 29.74,
+          "K_paired": 28.145,
+          "NND_dur_overall": 0.028849420036320114,
+          "NND_dur_within_k": 0.13465504389485566,
+          "NND_rhythm_only": 0.06292574723545355,
+          "Range_dur_overall": 1.4958876151039493,
+          "Spread_dur_overall": 0.35382113228146844,
+          "Spread_dur_within_k": 0.25736224675463576,
+          "Spread_rhythm_only": 0.09930230216194728,
+          "mean_MPD": 0.44806672500919853,
+          "mean_NND": 0.21334904889294623,
+          "mean_Spread": 0.2875843127963255,
+          "valid_draws": 200
+        },
+        "SI": {
+          "K": 17.31,
+          "K_paired": 15.045,
+          "NND_dur_overall": 0.07453548591485779,
+          "NND_dur_within_k": 0.19068422008591232,
+          "NND_rhythm_only": 0.08225558162063663,
+          "Range_dur_overall": 1.770917367241354,
+          "Spread_dur_overall": 0.3532340237808667,
+          "Spread_dur_within_k": 0.18553451865662818,
+          "Spread_rhythm_only": 0.07177381669780923,
+          "mean_MPD": 0.34831463378136107,
+          "mean_NND": 0.22951503817047442,
+          "mean_Spread": 0.2047323632953065,
+          "valid_draws": 200
+        }
+      },
+      "seed": 20261228,
+      "target_n": 500
+    },
+    "full_sample_min5": {
+      "clan_counts": {
+        "FP": 2477,
+        "PALI": 2042,
+        "PO": 1982,
+        "REG": 8100,
+        "RI": 1726,
+        "SH": 4555,
+        "SI": 1131
+      },
+      "clans": [
+        "FP",
+        "PALI",
+        "PO",
+        "REG",
+        "RI",
+        "SH",
+        "SI"
+      ],
+      "correlations": {
+        "NND_dur_overall": {
+          "direction": "less",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.17777777777777778,
+          "p_two_sided": 0.35555555555555557,
+          "rho": -0.41443123283995714
+        },
+        "NND_dur_within_k": {
+          "direction": "less",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.22817460317460317,
+          "p_two_sided": 0.45634920634920634,
+          "rho": -0.3423562358243124
+        },
+        "NND_rhythm_only": {
+          "direction": "less",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.5563492063492064,
+          "p_two_sided": 0.919047619047619,
+          "rho": 0.05405624776173354
+        },
+        "Range_dur_overall": {
+          "direction": "greater",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.0630952380952381,
+          "p_two_sided": 0.1261904761904762,
+          "rho": 0.6486749731408025
+        },
+        "Spread_dur_overall": {
+          "direction": "greater",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.4595238095238095,
+          "p_two_sided": 0.919047619047619,
+          "rho": 0.05405624776173354
+        },
+        "Spread_dur_within_k": {
+          "direction": "greater",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.012698412698412698,
+          "p_two_sided": 0.025396825396825397,
+          "rho": 0.8468812149338254
+        },
+        "Spread_rhythm_only": {
+          "direction": "greater",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.05992063492063492,
+          "p_two_sided": 0.11984126984126985,
+          "rho": 0.6666937223947136
+        },
+        "mean_MPD": {
+          "direction": "greater",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.00753968253968254,
+          "p_two_sided": 0.01507936507936508,
+          "rho": 0.8829187134416477
+        },
+        "mean_NND": {
+          "direction": "less",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.5714285714285714,
+          "p_two_sided": 0.8873015873015873,
+          "rho": 0.07207499701564471
+        },
+        "mean_Spread": {
+          "direction": "greater",
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.00753968253968254,
+          "p_two_sided": 0.01507936507936508,
+          "rho": 0.8829187134416477
+        }
+      },
+      "excluded_clans": {},
+      "loco": {
+        "mean_NND": {
+          "max_rho": 0.550782483869826,
+          "min_rho": -0.20291986247835694,
+          "n_predicted_sign": 2,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": -0.20291986247835694
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.11595420713048969
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.08571428571428572
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.028988551782622423
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": -0.20291986247835694
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.550782483869826
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.14285714285714285
+            }
+          ]
+        },
+        "mean_Spread": {
+          "max_rho": 0.9856107606091623,
+          "min_rho": 0.8116794499134278,
+          "n_predicted_sign": 7,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.9276336570439175
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.8116794499134278
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.8285714285714286
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.8116794499134278
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.9276336570439175
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.9856107606091623
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.8285714285714286
+            }
+          ]
+        }
+      },
+      "min_type_n": 5,
+      "n_draws": 1,
+      "n_eff": null,
+      "per_clan": {
+        "FP": {
+          "K": 50.0,
+          "K_paired": 49.0,
+          "NND_dur_overall": 0.02715363094251142,
+          "NND_dur_within_k": 0.15451243077788807,
+          "NND_rhythm_only": 0.06807299693065033,
+          "Range_dur_overall": 1.937937998209048,
+          "Spread_dur_overall": 0.393658916641432,
+          "Spread_dur_within_k": 0.29370038210866195,
+          "Spread_rhythm_only": 0.11673766532002178,
+          "mean_MPD": 0.5332611793219628,
+          "mean_NND": 0.24181348041067663,
+          "mean_Spread": 0.3390546785059952,
+          "valid_draws": 1
+        },
+        "PALI": {
+          "K": 43.0,
+          "K_paired": 43.0,
+          "NND_dur_overall": 0.029164173916971247,
+          "NND_dur_within_k": 0.1405841726953782,
+          "NND_rhythm_only": 0.07634347412899598,
+          "Range_dur_overall": 1.692563115382685,
+          "Spread_dur_overall": 0.23824152721297087,
+          "Spread_dur_within_k": 0.2297569579591358,
+          "Spread_rhythm_only": 0.10526531793667938,
+          "mean_MPD": 0.4247984548627071,
+          "mean_NND": 0.2064532992648263,
+          "mean_Spread": 0.26744722262199705,
+          "valid_draws": 1
+        },
+        "PO": {
+          "K": 31.0,
+          "K_paired": 31.0,
+          "NND_dur_overall": 0.028730959183972477,
+          "NND_dur_within_k": 0.15674924643614035,
+          "NND_rhythm_only": 0.06516025386113773,
+          "Range_dur_overall": 1.2639167487009806,
+          "Spread_dur_overall": 0.27333894517932406,
+          "Spread_dur_within_k": 0.23024819589221732,
+          "Spread_rhythm_only": 0.06963933286940976,
+          "mean_MPD": 0.39885836880806375,
+          "mean_NND": 0.2034094470166478,
+          "mean_Spread": 0.2510124669627542,
+          "valid_draws": 1
+        },
+        "REG": {
+          "K": 49.0,
+          "K_paired": 49.0,
+          "NND_dur_overall": 0.021163143670392365,
+          "NND_dur_within_k": 0.1395290026971197,
+          "NND_rhythm_only": 0.039546331470623315,
+          "Range_dur_overall": 2.10819076137105,
+          "Spread_dur_overall": 0.41106754330679673,
+          "Spread_dur_within_k": 0.2589138133456683,
+          "Spread_rhythm_only": 0.059122827203967394,
+          "mean_MPD": 0.435501022545608,
+          "mean_NND": 0.18034367638654625,
+          "mean_Spread": 0.2759337116897636,
+          "valid_draws": 1
+        },
+        "RI": {
+          "K": 53.0,
+          "K_paired": 53.0,
+          "NND_dur_overall": 0.03243157789560144,
+          "NND_dur_within_k": 0.17184667294159992,
+          "NND_rhythm_only": 0.0842787802518962,
+          "Range_dur_overall": 2.5489598602088446,
+          "Spread_dur_overall": 0.42686018733222797,
+          "Spread_dur_within_k": 0.39179877195597873,
+          "Spread_rhythm_only": 0.12503472067695542,
+          "mean_MPD": 0.6618080282636674,
+          "mean_NND": 0.28037850722756236,
+          "mean_Spread": 0.4289099603392701,
+          "valid_draws": 1
+        },
+        "SH": {
+          "K": 69.0,
+          "K_paired": 69.0,
+          "NND_dur_overall": 0.022547048000609488,
+          "NND_dur_within_k": 0.10035230364405988,
+          "NND_rhythm_only": 0.05350813063808879,
+          "Range_dur_overall": 2.3342232293403558,
+          "Spread_dur_overall": 0.38659090652689104,
+          "Spread_dur_within_k": 0.2998582649637646,
+          "Spread_rhythm_only": 0.10678334772981456,
+          "mean_MPD": 0.4977254200218735,
+          "mean_NND": 0.19632735995535391,
+          "mean_Spread": 0.3339893329969036,
+          "valid_draws": 1
+        },
+        "SI": {
+          "K": 31.0,
+          "K_paired": 29.0,
+          "NND_dur_overall": 0.05010217601928065,
+          "NND_dur_within_k": 0.1698470732995077,
+          "NND_rhythm_only": 0.05873836357907892,
+          "Range_dur_overall": 2.3297418638398684,
+          "Spread_dur_overall": 0.4334064251964378,
+          "Spread_dur_within_k": 0.234549755509522,
+          "Spread_rhythm_only": 0.0775390060338242,
+          "mean_MPD": 0.4152634048304846,
+          "mean_NND": 0.2190428196329458,
+          "mean_Spread": 0.25574561601564616,
+          "valid_draws": 1
+        }
+      },
+      "seed": null,
+      "target_n": null
+    },
+    "post_1993_min5": {
+      "clan_counts": {
+        "FP": 1295,
+        "PALI": 2012,
+        "REG": 5023,
+        "RI": 1444,
+        "SH": 3202,
+        "SI": 848
+      },
+      "clans": [
+        "FP",
+        "PALI",
+        "REG",
+        "RI",
+        "SH",
+        "SI"
+      ],
+      "correlations": {
+        "NND_dur_overall": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.971373373659073,
+            -0.4846056139402377
+          ],
+          "draw_rho_mean": -0.7325095584355923,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.12083333333333333,
+          "p_two_sided": 0.24166666666666667,
+          "rho": -0.6,
+          "valid_joint_draws": 200
+        },
+        "NND_dur_within_k": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.8857142857142857,
+            0.1765469659009499
+          ],
+          "draw_rho_mean": -0.4462037906467076,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.17777777777777778,
+          "p_two_sided": 0.35555555555555557,
+          "rho": -0.4857142857142857,
+          "valid_joint_draws": 200
+        },
+        "NND_rhythm_only": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.23190841426097938,
+            0.4942548078937126
+          ],
+          "draw_rho_mean": 0.2738124483542488,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.7902777777777777,
+          "p_two_sided": 0.49722222222222223,
+          "rho": 0.37142857142857144,
+          "valid_joint_draws": 200
+        },
+        "Range_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.7714285714285715,
+            0.3142857142857143
+          ],
+          "draw_rho_mean": -0.31288277847679347,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.7513888888888889,
+          "p_two_sided": 0.5638888888888889,
+          "rho": -0.3142857142857143,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.5428571428571428,
+            0.5428571428571428
+          ],
+          "draw_rho_mean": 0.054206930982091166,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.5,
+          "p_two_sided": 1.0,
+          "rho": 0.02857142857142857,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_within_k": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.3728571428571429,
+            0.7724348433906931
+          ],
+          "draw_rho_mean": 0.29293614307561705,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.28194444444444444,
+          "p_two_sided": 0.5638888888888889,
+          "rho": 0.3142857142857143,
+          "valid_joint_draws": 200
+        },
+        "Spread_rhythm_only": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.5210692182926381,
+            1.0
+          ],
+          "draw_rho_mean": 0.7824609302134281,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.029166666666666667,
+          "p_two_sided": 0.058333333333333334,
+          "rho": 0.8285714285714286,
+          "valid_joint_draws": 200
+        },
+        "mean_MPD": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.3142857142857143,
+            0.8285714285714286
+          ],
+          "draw_rho_mean": 0.3715240676291202,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.12083333333333333,
+          "p_two_sided": 0.24166666666666667,
+          "rho": 0.6,
+          "valid_joint_draws": 200
+        },
+        "mean_NND": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.6957252427829381,
+            0.6009437034804425
+          ],
+          "draw_rho_mean": -0.07533256940957456,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.5986111111111111,
+          "p_two_sided": 0.9194444444444444,
+          "rho": 0.08571428571428572,
+          "valid_joint_draws": 200
+        },
+        "mean_Spread": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.029999999999999968,
+            0.8857142857142857
+          ],
+          "draw_rho_mean": 0.5480610268473225,
+          "n": 6,
+          "n_perms": 720,
+          "p_one_sided": 0.05138888888888889,
+          "p_two_sided": 0.10277777777777777,
+          "rho": 0.7714285714285715,
+          "valid_joint_draws": 200
+        }
+      },
+      "excluded_clans": {
+        "PO": 0
+      },
+      "loco": {
+        "mean_NND": {
+          "max_rho": 0.4999999999999999,
+          "min_rho": -0.29999999999999993,
+          "n_predicted_sign": 2,
+          "n_subsets": 6,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.19999999999999996
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.0
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.29999999999999993
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": -0.19999999999999996
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.4999999999999999
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": -0.29999999999999993
+            }
+          ]
+        },
+        "mean_Spread": {
+          "max_rho": 0.8999999999999998,
+          "min_rho": 0.5999999999999999,
+          "n_predicted_sign": 6,
+          "n_subsets": 6,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.5999999999999999
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.7999999999999998
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.8999999999999998
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.6999999999999998
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.6999999999999998
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.7999999999999998
+            }
+          ]
+        }
+      },
+      "min_type_n": 5,
+      "n_draws": 200,
+      "n_eff": 500,
+      "per_clan": {
+        "FP": {
+          "K": 24.155,
+          "K_paired": 23.415,
+          "NND_dur_overall": 0.04117865629176724,
+          "NND_dur_within_k": 0.12871282012676732,
+          "NND_rhythm_only": 0.09379383799128493,
+          "Range_dur_overall": 1.5928355748526986,
+          "Spread_dur_overall": 0.38951143156995727,
+          "Spread_dur_within_k": 0.22123345980601117,
+          "Spread_rhythm_only": 0.11027201684535061,
+          "mean_MPD": 0.4148162548317383,
+          "mean_NND": 0.23236832209185254,
+          "mean_Spread": 0.2622941883185879,
+          "valid_draws": 200
+        },
+        "PALI": {
+          "K": 21.585,
+          "K_paired": 20.665,
+          "NND_dur_overall": 0.028005712772813406,
+          "NND_dur_within_k": 0.2517893387724255,
+          "NND_rhythm_only": 0.0956490568071846,
+          "Range_dur_overall": 0.9618876782092523,
+          "Spread_dur_overall": 0.20843407183184673,
+          "Spread_dur_within_k": 0.20509756772236906,
+          "Spread_rhythm_only": 0.08182613464815168,
+          "mean_MPD": 0.4095689178553431,
+          "mean_NND": 0.2946245882874252,
+          "mean_Spread": 0.22847846410065856,
+          "valid_draws": 200
+        },
+        "REG": {
+          "K": 13.6,
+          "K_paired": 13.18,
+          "NND_dur_overall": 0.101580781790248,
+          "NND_dur_within_k": 0.24598608992167456,
+          "NND_rhythm_only": 0.028238380468292225,
+          "Range_dur_overall": 1.678071755850938,
+          "Spread_dur_overall": 0.3375150038437221,
+          "Spread_dur_within_k": 0.25242302230250663,
+          "Spread_rhythm_only": 0.025853499768826737,
+          "mean_MPD": 0.4442634099296361,
+          "mean_NND": 0.26032821996886035,
+          "mean_Spread": 0.25801006215039757,
+          "valid_draws": 200
+        },
+        "RI": {
+          "K": 24.92,
+          "K_paired": 24.66,
+          "NND_dur_overall": 0.041547383332934416,
+          "NND_dur_within_k": 0.22836612289320204,
+          "NND_rhythm_only": 0.11674324975035084,
+          "Range_dur_overall": 1.6956690550776272,
+          "Spread_dur_overall": 0.3030393445486926,
+          "Spread_dur_within_k": 0.2564197827269204,
+          "Spread_rhythm_only": 0.11321003219097149,
+          "mean_MPD": 0.5038565236446094,
+          "mean_NND": 0.31168325228279886,
+          "mean_Spread": 0.2999382597253983,
+          "valid_draws": 200
+        },
+        "SH": {
+          "K": 30.625,
+          "K_paired": 29.31,
+          "NND_dur_overall": 0.029685667163917934,
+          "NND_dur_within_k": 0.14658719532614367,
+          "NND_rhythm_only": 0.06428174038654881,
+          "Range_dur_overall": 1.5449454114916135,
+          "Spread_dur_overall": 0.34450630192497045,
+          "Spread_dur_within_k": 0.2522323755764378,
+          "Spread_rhythm_only": 0.10134941328910795,
+          "mean_MPD": 0.44703685634680906,
+          "mean_NND": 0.22565831126572516,
+          "mean_Spread": 0.2834495802313093,
+          "valid_draws": 200
+        },
+        "SI": {
+          "K": 16.18,
+          "K_paired": 13.89,
+          "NND_dur_overall": 0.07201619786224372,
+          "NND_dur_within_k": 0.18040114237928756,
+          "NND_rhythm_only": 0.08609234920105616,
+          "Range_dur_overall": 1.7834909183000178,
+          "Spread_dur_overall": 0.34686584339898585,
+          "Spread_dur_within_k": 0.17390927812957638,
+          "Spread_rhythm_only": 0.07195318245142339,
+          "mean_MPD": 0.33112651951928124,
+          "mean_NND": 0.2202299989727325,
+          "mean_Spread": 0.19465966503602783,
+          "valid_draws": 200
+        }
+      },
+      "seed": 20261228,
+      "target_n": 500
+    },
+    "rarefaction_n300_min5": {
+      "clan_counts": {
+        "FP": 2477,
+        "PALI": 2042,
+        "PO": 1982,
+        "REG": 8100,
+        "RI": 1726,
+        "SH": 4555,
+        "SI": 1131
+      },
+      "clans": [
+        "FP",
+        "PALI",
+        "PO",
+        "REG",
+        "RI",
+        "SH",
+        "SI"
+      ],
+      "correlations": {
+        "NND_dur_overall": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.7793119151414265,
+            0.1095635657226546
+          ],
+          "draw_rho_mean": -0.3709261451326307,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.11785714285714285,
+          "p_two_sided": 0.2357142857142857,
+          "rho": -0.5357142857142857,
+          "valid_joint_draws": 200
+        },
+        "NND_dur_within_k": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.7209160450888686,
+            0.07362362671478441
+          ],
+          "draw_rho_mean": -0.3342205201597745,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.2488095238095238,
+          "p_two_sided": 0.4976190476190476,
+          "rho": -0.3214285714285714,
+          "valid_joint_draws": 200
+        },
+        "NND_rhythm_only": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.10901343298616262,
+            0.6078695109712946
+          ],
+          "draw_rho_mean": 0.24635314880469458,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.702579365079365,
+          "p_two_sided": 0.6615079365079365,
+          "rho": 0.21428571428571425,
+          "valid_joint_draws": 200
+        },
+        "Range_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.3638696880917514,
+            0.6309612468611475
+          ],
+          "draw_rho_mean": 0.18898775593291936,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.35654761904761906,
+          "p_two_sided": 0.7130952380952381,
+          "rho": 0.17857142857142855,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.3709060745701115,
+            0.6300767767800599
+          ],
+          "draw_rho_mean": 0.09339938475008633,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.7220238095238095,
+          "p_two_sided": 0.5948412698412698,
+          "rho": -0.24999999999999997,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_within_k": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.16224452963052632,
+            0.8930591508531033
+          ],
+          "draw_rho_mean": 0.46960111651046155,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.05476190476190476,
+          "p_two_sided": 0.10952380952380952,
+          "rho": 0.6785714285714285,
+          "valid_joint_draws": 200
+        },
+        "Spread_rhythm_only": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.4364357804719847,
+            0.9274260335029676
+          ],
+          "draw_rho_mean": 0.6983347891701647,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.06944444444444445,
+          "p_two_sided": 0.1388888888888889,
+          "rho": 0.6428571428571428,
+          "valid_joint_draws": 200
+        },
+        "mean_MPD": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.21821789023599236,
+            0.9179984420944014
+          ],
+          "draw_rho_mean": 0.46343221909543003,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.06944444444444445,
+          "p_two_sided": 0.1388888888888889,
+          "rho": 0.6428571428571428,
+          "valid_joint_draws": 200
+        },
+        "mean_NND": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.5091750772173156,
+            0.34576208216602405
+          ],
+          "draw_rho_mean": -0.03595166788963672,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.702579365079365,
+          "p_two_sided": 0.6615079365079365,
+          "rho": 0.21428571428571425,
+          "valid_joint_draws": 200
+        },
+        "mean_Spread": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.0900937462695559,
+            0.9552094704873461
+          ],
+          "draw_rho_mean": 0.6558783805762398,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.011904761904761904,
+          "p_two_sided": 0.023809523809523808,
+          "rho": 0.857142857142857,
+          "valid_joint_draws": 200
+        }
+      },
+      "excluded_clans": {},
+      "loco": {
+        "mean_NND": {
+          "max_rho": 0.6,
+          "min_rho": -0.2571428571428571,
+          "n_predicted_sign": 1,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.37142857142857144
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.2571428571428571
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.2571428571428571
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.2
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.02857142857142857
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.6
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": -0.2571428571428571
+            }
+          ]
+        },
+        "mean_Spread": {
+          "max_rho": 0.9428571428571428,
+          "min_rho": 0.7714285714285715,
+          "n_predicted_sign": 7,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.7714285714285715
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.9428571428571428
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.8857142857142857
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.8857142857142857
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.8285714285714286
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.8285714285714286
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.7714285714285715
+            }
+          ]
+        }
+      },
+      "min_type_n": 5,
+      "n_draws": 200,
+      "n_eff": 300,
+      "per_clan": {
+        "FP": {
+          "K": 17.665,
+          "K_paired": 17.03,
+          "NND_dur_overall": 0.06732011226031638,
+          "NND_dur_within_k": 0.14514606367346397,
+          "NND_rhythm_only": 0.12064473527210487,
+          "Range_dur_overall": 1.6020888731208602,
+          "Spread_dur_overall": 0.35699204583217997,
+          "Spread_dur_within_k": 0.20100204524267565,
+          "Spread_rhythm_only": 0.12588500214741458,
+          "mean_MPD": 0.4075099006058871,
+          "mean_NND": 0.2610688109782543,
+          "mean_Spread": 0.25092022070169717,
+          "valid_draws": 200
+        },
+        "PALI": {
+          "K": 15.145,
+          "K_paired": 12.845,
+          "NND_dur_overall": 0.03940238226134791,
+          "NND_dur_within_k": 0.2721524803897683,
+          "NND_rhythm_only": 0.09330649346112571,
+          "Range_dur_overall": 0.8537138255651897,
+          "Spread_dur_overall": 0.17800381183194133,
+          "Spread_dur_within_k": 0.1841418773658826,
+          "Spread_rhythm_only": 0.06527882552954732,
+          "mean_MPD": 0.37262576267965064,
+          "mean_NND": 0.30614194288628244,
+          "mean_Spread": 0.2000197439418279,
+          "valid_draws": 200
+        },
+        "PO": {
+          "K": 13.235,
+          "K_paired": 11.59,
+          "NND_dur_overall": 0.04512624259916079,
+          "NND_dur_within_k": 0.33789931541028345,
+          "NND_rhythm_only": 0.07375816049305209,
+          "Range_dur_overall": 0.9212778102210636,
+          "Spread_dur_overall": 0.24789658869963627,
+          "Spread_dur_within_k": 0.22074095593758372,
+          "Spread_rhythm_only": 0.050716828083882316,
+          "mean_MPD": 0.4315887195147197,
+          "mean_NND": 0.35473738028080765,
+          "mean_Spread": 0.23092339759554295,
+          "valid_draws": 200
+        },
+        "REG": {
+          "K": 13.125,
+          "K_paired": 12.115,
+          "NND_dur_overall": 0.09769714678401285,
+          "NND_dur_within_k": 0.27332727538644724,
+          "NND_rhythm_only": 0.01595837037742738,
+          "Range_dur_overall": 1.5860840271643024,
+          "Spread_dur_overall": 0.35906325512871645,
+          "Spread_dur_within_k": 0.21743843279498093,
+          "Spread_rhythm_only": 0.012153144734219546,
+          "mean_MPD": 0.39556788756777833,
+          "mean_NND": 0.2762126714889034,
+          "mean_Spread": 0.21838223224582726,
+          "valid_draws": 200
+        },
+        "RI": {
+          "K": 18.235,
+          "K_paired": 16.91,
+          "NND_dur_overall": 0.06868614423625051,
+          "NND_dur_within_k": 0.28909500746868344,
+          "NND_rhythm_only": 0.13084102283651103,
+          "Range_dur_overall": 1.7582461806477994,
+          "Spread_dur_overall": 0.31020002482672404,
+          "Spread_dur_within_k": 0.2641233149174472,
+          "Spread_rhythm_only": 0.10772528196251473,
+          "mean_MPD": 0.5270504153535831,
+          "mean_NND": 0.3659260380994268,
+          "mean_Spread": 0.3031870530082864,
+          "valid_draws": 200
+        },
+        "SH": {
+          "K": 21.37,
+          "K_paired": 19.665,
+          "NND_dur_overall": 0.03981370362131037,
+          "NND_dur_within_k": 0.14444484219951692,
+          "NND_rhythm_only": 0.06156063568500402,
+          "Range_dur_overall": 1.3550745152968762,
+          "Spread_dur_overall": 0.32903738026126755,
+          "Spread_dur_within_k": 0.239857194070928,
+          "Spread_rhythm_only": 0.09682089161911506,
+          "mean_MPD": 0.4281905387429943,
+          "mean_NND": 0.2196310569842319,
+          "mean_Spread": 0.2702518317406489,
+          "valid_draws": 200
+        },
+        "SI": {
+          "K": 12.23,
+          "K_paired": 10.66,
+          "NND_dur_overall": 0.0909491416675258,
+          "NND_dur_within_k": 0.16663149164223437,
+          "NND_rhythm_only": 0.09964551997647857,
+          "Range_dur_overall": 1.5464834102992695,
+          "Spread_dur_overall": 0.3449991689051414,
+          "Spread_dur_within_k": 0.14550365780379884,
+          "Spread_rhythm_only": 0.0716090825317004,
+          "mean_MPD": 0.2945627794168115,
+          "mean_NND": 0.21043804401638755,
+          "mean_Spread": 0.16796558953533813,
+          "valid_draws": 200
+        }
+      },
+      "seed": 20261228,
+      "target_n": 300
+    },
+    "rarefaction_n500_min10": {
+      "clan_counts": {
+        "FP": 2477,
+        "PALI": 2042,
+        "PO": 1982,
+        "REG": 8100,
+        "RI": 1726,
+        "SH": 4555,
+        "SI": 1131
+      },
+      "clans": [
+        "FP",
+        "PALI",
+        "PO",
+        "REG",
+        "RI",
+        "SH",
+        "SI"
+      ],
+      "correlations": {
+        "NND_dur_overall": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.6666937223947136,
+            0.3256888927644449
+          ],
+          "draw_rho_mean": -0.24709809273596814,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.11785714285714285,
+          "p_two_sided": 0.2357142857142857,
+          "rho": -0.5357142857142857,
+          "valid_joint_draws": 200
+        },
+        "NND_dur_within_k": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.709496688939212,
+            0.14863520219083967
+          ],
+          "draw_rho_mean": -0.2922572263167075,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.1767857142857143,
+          "p_two_sided": 0.3535714285714286,
+          "rho": -0.4285714285714285,
+          "valid_joint_draws": 200
+        },
+        "NND_rhythm_only": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.3742433904995852,
+            0.46624479297131466
+          ],
+          "draw_rho_mean": 0.0912423927133097,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.6692460317460317,
+          "p_two_sided": 0.7130952380952381,
+          "rho": 0.17857142857142855,
+          "valid_joint_draws": 200
+        },
+        "Range_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.11246193114381603,
+            0.702731220902536
+          ],
+          "draw_rho_mean": 0.34186268280889065,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.2222222222222222,
+          "p_two_sided": 0.4444444444444444,
+          "rho": 0.3571428571428571,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_overall": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            -0.36063122690953175,
+            0.5243456032888157
+          ],
+          "draw_rho_mean": 0.08208007286583494,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.6087301587301587,
+          "p_two_sided": 0.8396825396825397,
+          "rho": -0.10714285714285712,
+          "valid_joint_draws": 200
+        },
+        "Spread_dur_within_k": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.0,
+            0.8473316836651733
+          ],
+          "draw_rho_mean": 0.47536208052060563,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.2779761904761905,
+          "p_two_sided": 0.555952380952381,
+          "rho": 0.2857142857142857,
+          "valid_joint_draws": 200
+        },
+        "Spread_rhythm_only": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.1853123291652753,
+            0.8183170883849714
+          ],
+          "draw_rho_mean": 0.608476914271289,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.05476190476190476,
+          "p_two_sided": 0.10952380952380952,
+          "rho": 0.6785714285714285,
+          "valid_joint_draws": 200
+        },
+        "mean_MPD": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.017568280522563408,
+            0.8111083378010674
+          ],
+          "draw_rho_mean": 0.4577288275171331,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.15119047619047618,
+          "p_two_sided": 0.30238095238095236,
+          "rho": 0.46428571428571425,
+          "valid_joint_draws": 200
+        },
+        "mean_NND": {
+          "direction": "less",
+          "draw_rho_ci95": [
+            -0.4521788761056542,
+            0.39669434960048494
+          ],
+          "draw_rho_mean": -0.008579957668443891,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.5182539682539683,
+          "p_two_sided": 1.0,
+          "rho": 0.0,
+          "valid_joint_draws": 200
+        },
+        "mean_Spread": {
+          "direction": "greater",
+          "draw_rho_ci95": [
+            0.19792909317672938,
+            0.919406680680818
+          ],
+          "draw_rho_mean": 0.670080421735633,
+          "n": 7,
+          "n_perms": 5040,
+          "p_one_sided": 0.04404761904761905,
+          "p_two_sided": 0.0880952380952381,
+          "rho": 0.7142857142857142,
+          "valid_joint_draws": 200
+        }
+      },
+      "excluded_clans": {},
+      "loco": {
+        "mean_NND": {
+          "max_rho": 0.2571428571428571,
+          "min_rho": -0.6,
+          "n_predicted_sign": 2,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.2571428571428571
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.02857142857142857
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.08571428571428572
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": -0.08571428571428572
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.02857142857142857
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.2571428571428571
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": -0.6
+            }
+          ]
+        },
+        "mean_Spread": {
+          "max_rho": 0.9428571428571428,
+          "min_rho": 0.5428571428571428,
+          "n_predicted_sign": 7,
+          "n_subsets": 7,
+          "subsets": [
+            {
+              "dropped_clan": "FP",
+              "rho": 0.7142857142857143
+            },
+            {
+              "dropped_clan": "PALI",
+              "rho": 0.8285714285714286
+            },
+            {
+              "dropped_clan": "PO",
+              "rho": 0.9428571428571428
+            },
+            {
+              "dropped_clan": "REG",
+              "rho": 0.6571428571428571
+            },
+            {
+              "dropped_clan": "RI",
+              "rho": 0.7142857142857143
+            },
+            {
+              "dropped_clan": "SH",
+              "rho": 0.5428571428571428
+            },
+            {
+              "dropped_clan": "SI",
+              "rho": 0.5428571428571428
+            }
+          ]
+        }
+      },
+      "min_type_n": 10,
+      "n_draws": 200,
+      "n_eff": 500,
+      "per_clan": {
+        "FP": {
+          "K": 14.78,
+          "K_paired": 13.58,
+          "NND_dur_overall": 0.08387060709465849,
+          "NND_dur_within_k": 0.14940923791766045,
+          "NND_rhythm_only": 0.12174546510681278,
+          "Range_dur_overall": 1.5585521493846075,
+          "Spread_dur_overall": 0.35506649034331983,
+          "Spread_dur_within_k": 0.19432704387137714,
+          "Spread_rhythm_only": 0.12521443358085346,
+          "mean_MPD": 0.3975235713649057,
+          "mean_NND": 0.2677931596339859,
+          "mean_Spread": 0.24236508078538027,
+          "valid_draws": 200
+        },
+        "PALI": {
+          "K": 12.28,
+          "K_paired": 9.01,
+          "NND_dur_overall": 0.045126134634452815,
+          "NND_dur_within_k": 0.26442896859141557,
+          "NND_rhythm_only": 0.08036147641906281,
+          "Range_dur_overall": 0.7215029095034166,
+          "Spread_dur_overall": 0.14905289933091553,
+          "Spread_dur_within_k": 0.16879303785152938,
+          "Spread_rhythm_only": 0.05151581633040665,
+          "mean_MPD": 0.3358511108331062,
+          "mean_NND": 0.292958311188366,
+          "mean_Spread": 0.17925922681146328,
+          "valid_draws": 200
+        },
+        "PO": {
+          "K": 11.73,
+          "K_paired": 9.81,
+          "NND_dur_overall": 0.04860324696048176,
+          "NND_dur_within_k": 0.3919393975549278,
+          "NND_rhythm_only": 0.07282259443685925,
+          "Range_dur_overall": 0.8834588685198581,
+          "Spread_dur_overall": 0.24804967159106903,
+          "Spread_dur_within_k": 0.235460192179287,
+          "Spread_rhythm_only": 0.04757006081380516,
+          "mean_MPD": 0.4624930874914714,
+          "mean_NND": 0.40222622192396634,
+          "mean_Spread": 0.24274654048644456,
+          "valid_draws": 200
+        },
+        "REG": {
+          "K": 11.64,
+          "K_paired": 10.82,
+          "NND_dur_overall": 0.09800481969574293,
+          "NND_dur_within_k": 0.28081930344301187,
+          "NND_rhythm_only": 0.015243610357385577,
+          "Range_dur_overall": 1.398477496327326,
+          "Spread_dur_overall": 0.33290050256174714,
+          "Spread_dur_within_k": 0.20588313745177764,
+          "Spread_rhythm_only": 0.01082798878876342,
+          "mean_MPD": 0.382568745679338,
+          "mean_NND": 0.28285347914947795,
+          "mean_Spread": 0.2065834429751922,
+          "valid_draws": 200
+        },
+        "RI": {
+          "K": 14.105,
+          "K_paired": 12.22,
+          "NND_dur_overall": 0.06899215516775666,
+          "NND_dur_within_k": 0.25047166711100155,
+          "NND_rhythm_only": 0.13949801213636495,
+          "Range_dur_overall": 1.2615256930498828,
+          "Spread_dur_overall": 0.24643463316755265,
+          "Spread_dur_within_k": 0.19724618166706456,
+          "Spread_rhythm_only": 0.10168916294828108,
+          "mean_MPD": 0.4280090038811926,
+          "mean_NND": 0.33078443244560435,
+          "mean_Spread": 0.23903692308958382,
+          "valid_draws": 200
+        },
+        "SH": {
+          "K": 17.51,
+          "K_paired": 15.725,
+          "NND_dur_overall": 0.047511048134772124,
+          "NND_dur_within_k": 0.14842030213613144,
+          "NND_rhythm_only": 0.05398258450095215,
+          "Range_dur_overall": 1.2642196607354514,
+          "Spread_dur_overall": 0.31608670966511054,
+          "Spread_dur_within_k": 0.23151151281332225,
+          "Spread_rhythm_only": 0.0934991236105909,
+          "mean_MPD": 0.4172732949812263,
+          "mean_NND": 0.2207584206778311,
+          "mean_Spread": 0.26120894136801337,
+          "valid_draws": 200
+        },
+        "SI": {
+          "K": 9.955,
+          "K_paired": 9.425,
+          "NND_dur_overall": 0.086697259451464,
+          "NND_dur_within_k": 0.14884627706755654,
+          "NND_rhythm_only": 0.10794266142712146,
+          "Range_dur_overall": 1.253129109219091,
+          "Spread_dur_overall": 0.3444152056818548,
+          "Spread_dur_within_k": 0.12075276752111953,
+          "Spread_rhythm_only": 0.06815306619855996,
+          "mean_MPD": 0.25863770687630444,
+          "mean_NND": 0.19407867678036328,
+          "mean_Spread": 0.14463501510203747,
+          "valid_draws": 200
+        }
+      },
+      "seed": 20261228,
+      "target_n": 500
+    }
+  }
+}

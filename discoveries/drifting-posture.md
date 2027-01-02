@@ -122,6 +122,8 @@ We take the nose from dives. So a stay after the first begins only where its fir
 
 [The rules](../experiments/nose-axis/plan.md#ninth-part-27-december-2026-0304-utc-between-two-stays-written-before-its-check) were written before the run, but we had seen a third of these gaps before. [Every gap](../experiments/nose-axis/gaps.csv) · [Output](../experiments/nose-axis/gaps.txt)
 
+**Using the two readings as an interval.** If the nose can lie anywhere on the shorter great-circle arc between the two fitted directions, an interior pitch can exceed both endpoint readings in magnitude. A [geometry audit](../experiments/between-stay-pitch-envelope/README.md) constructed such a crossing of the ±5° gate in 7 of 18 retained gaps using synthetic gravity directions. When both endpoint readings pass the same directional gate, the whole arc passes it. To rule out a gate from intermediate positions, use the arc extremum or leave it open.
+
 ## Limits
 
 - All 27 files have been used here before. The first run was planned before we looked at 23 of them. Each later step was decided after the one before it and made public before its own run. Only the second program came after all results. [The plan](../experiments/nose-axis/plan.md) has them all, with the repair that failed and the two checks made after the review.
@@ -129,5 +131,13 @@ We take the nose from dives. So a stay after the first begins only where its fir
 - An error of the roll alone does not show in the pressure.
 - Of 19.4 marked hours in T-1632 our nose is within 10 degrees in 5.8. So a mark there does not prove that the tag moved.
 - **Which published results change** is a study of its own. [T-2669](../experiments/posture-audit/README.md) ran 496 programs again, and six verdicts change ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)). On 27 December we compared every line of 667 commands: no further verdict changes, but 107 sentences on 70 pages no longer hold ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)).
+
+## An independent re-check
+
+*Added on 26 December 2026 by @aklto with a Claude Code agent ([#3486](https://github.com/DenisSergeevitch/whales2human/pull/3486)).* @DenisSergeevitch had recounted the first row of the slide table in the review of [#2647](https://github.com/DenisSergeevitch/whales2human/pull/2647). [Another program](../experiments/recheck-drifting-posture/README.md), written from the text of the plan and not from the programs, comes to the same. It finds the same ten drifting files. In the readable dives the nose moves **−0.002 (−0.061 to +0.042)** degrees per degree that the file claims, over 44 dives on 8 tags, where the file claims at most 19° between halves. If these tags had slid as filed, the same program would have shown +0.72 (0.65 to 0.79), worked out after the result.
+
+Three attempts to break the result were planned. Two did not break it: thirds instead of halves with and without the tags that set the rules, and sliding windows through the 177° dive of 133a (which did not reach the support planned for them either). The third, the side axis from tail beats in the accelerometer, is undecided, which by the plan of the re-check weakens the finding.
+
+The two dives in which the file turns by about 180° cannot be read there either. They are not in the slope and stay open. On 133a the nose of the next dive lies 3.6° from that of the dive before, so a slip that lasted is not supported, but one out and back within minutes is not excluded. On 106b it lies 74° away, as in the [slide table](../experiments/nose-axis/slide.txt), so there the tag may have moved. The recordings are the same, so this reproduces the finding and does not replicate it.
 
 [Commands](../experiments/README.md#posture-that-drifts) · [Plan](../experiments/nose-axis/plan.md) · Outputs: [first run](../experiments/nose-axis/output.txt), [slides](../experiments/nose-axis/slide.txt), [second program](../experiments/nose-axis/second.txt), [repair](../experiments/nose-axis/frame.txt), [heading](../experiments/nose-axis/heading.txt), [mixed angles](../experiments/nose-axis/mix.txt), [between two stays](../experiments/nose-axis/gaps.txt) · Source: [S06](../SOURCES.md#s06-depth-and-posture)

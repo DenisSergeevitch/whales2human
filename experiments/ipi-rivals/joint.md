@@ -37,7 +37,7 @@ No tested rule meets all three targets in both oceans. The table cannot verify o
 
 ## Replay
 
-Follow the [original inputs and credits](README.md#replay) for @rskvazh's derived #3412 table from Scripps MBARC and NOAA NCEI. No additional recordings. From the repository root run
+Follow the [original inputs and credits](README.md#replay-and-credit) for @rskvazh's derived #3412 table from Scripps MBARC and NOAA NCEI. No additional recordings. From the repository root run
 
 ```sh
 python3 -IB experiments/ipi-rivals/one_rival.py "$D/full-tracks.tsv" | cmp - experiments/ipi-rivals/one_rival.txt

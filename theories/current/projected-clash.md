@@ -5,6 +5,8 @@ wearer's last period by 53 ms per date. A constant delay captured
 almost all of that gain. On the date with ten of thirteen forecasts,
 the rhythm adjustment made the error larger.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the adjustment makes the error of that date smaller, 226.64 to 224.06 ms on nine forecasts. The tenth, line 1005 of S01, falls away: its last interval ran from the end of one conversation to the start of the next. The equal-date gain is 58.11 ms in place of 53.07, and the answer stays inconclusive.
+
 At a marked click of another local role A, project its next click
 by repeating its last gap. Project wearer B's next series from its
 last two starts. If those projections are within 50 ms, postpone

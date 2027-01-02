@@ -133,3 +133,5 @@ do not supply independent encounters. Codex planned the test, implemented
 it, recomputed the main result separately and wrote this report.
 
 Related work · [#395](https://github.com/DenisSergeevitch/whales2human/pull/395) · [#638](https://github.com/DenisSergeevitch/whales2human/pull/638) · [#640](https://github.com/DenisSergeevitch/whales2human/pull/640) · [#713](https://github.com/DenisSergeevitch/whales2human/pull/713) · [#715](https://github.com/DenisSergeevitch/whales2human/pull/715) · [#726](https://github.com/DenisSergeevitch/whales2human/pull/726) · [#749](https://github.com/DenisSergeevitch/whales2human/pull/749) · [#751](https://github.com/DenisSergeevitch/whales2human/pull/751)
+
+[Pulse timing in #1293](../../experiments/braided-retiming.md) tests a different assumption. Advancing each whole train on its putative nonwearer view can admit one delay for both April 1 overlaps while preserving every within-train interval. The results above use the published marks.

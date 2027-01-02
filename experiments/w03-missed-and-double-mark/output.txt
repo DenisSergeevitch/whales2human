@@ -1,0 +1,38 @@
+Rows 1784/1785 (history [1779, 1783]):
+  published at zero: infeasible
+  published at primary 13.456340 ms: infeasible
+  published at wide 24.974523 ms: infeasible
+  published minimum delay: >24.974523 ms
+  distinct at zero: feasible; A marks=(1, 2, 4, 6, 8) B marks=(3, 5, 7, 9, 10); omitted=- parent=-; A=[-2.000000, 233.800000, 488.175000, 682.693300, 802.570300] B=[286.451600, 531.913700, 767.266600, 929.216600, 1071.000000]; margin=52.651600 ms
+  distinct at primary 13.456340 ms: feasible; A marks=(1, 2, 4, 6, 7) B marks=(3, 5, 8, 9, 10); omitted=- parent=-; A=[-15.456340, 220.343660, 474.718660, 669.236960, 769.236960] B=[286.451600, 518.457360, 789.113960, 915.760260, 1057.543660]; margin=66.107940 ms
+  distinct at wide 24.974523 ms: feasible; A marks=(1, 2, 4, 6, 7) B marks=(3, 5, 8, 9, 10); omitted=- parent=-; A=[-26.974523, 208.825477, 463.200477, 657.718777, 757.718777] B=[286.451600, 506.939177, 777.595777, 904.242077, 1046.025477]; margin=77.626123 ms
+  distinct minimum delay: 0 ms
+  double at zero: infeasible
+  double at primary 13.456340 ms: infeasible
+  double at wide 24.974523 ms: infeasible
+  double minimum delay: >24.974523 ms
+  surplus at zero: feasible; A marks=('-', 2, 4, 6, 8) B marks=(3, 5, 7, 9, 10); omitted=1 parent=-; A=[-86.200000, 233.800000, 488.175000, 682.693300, 802.570300] B=[286.451600, 531.913700, 767.266600, 929.216600, 1071.000000]; margin=52.651600 ms
+  surplus at primary 13.456340 ms: feasible; A marks=('-', 2, 4, 6, 7) B marks=(3, 5, 8, 9, 10); omitted=1 parent=-; A=[-99.656340, 220.343660, 474.718660, 669.236960, 769.236960] B=[286.451600, 518.457360, 789.113960, 915.760260, 1057.543660]; margin=66.107940 ms
+  surplus at wide 24.974523 ms: feasible; A marks=('-', 2, 4, 6, 7) B marks=(3, 5, 8, 9, 10); omitted=1 parent=-; A=[-111.174523, 208.825477, 463.200477, 657.718777, 757.718777] B=[286.451600, 506.939177, 777.595777, 904.242077, 1046.025477]; margin=77.626123 ms
+  surplus minimum delay: 0 ms
+Rows 1917/1918 (history [1915, 1916]):
+  published at zero: infeasible
+  published at primary 17.179221 ms: infeasible
+  published at wide 30.010321 ms: infeasible
+  published minimum delay: >30.010321 ms
+  distinct at zero: infeasible
+  distinct at primary 17.179221 ms: infeasible
+  distinct at wide 30.010321 ms: infeasible
+  distinct minimum delay: >30.010321 ms
+  double at zero: infeasible
+  double at primary 17.179221 ms: infeasible
+  double at wide 30.010321 ms: infeasible
+  double minimum delay: >30.010321 ms
+  surplus at zero: infeasible
+  surplus at primary 17.179221 ms: infeasible
+  surplus at wide 30.010321 ms: feasible; A marks=(1, 3, 5, 7, 8) B marks=(4, 6, 9, 10, '-'); omitted=2 parent=-; A=[-32.010321, 222.481279, 491.347979, 636.464679, 744.979779] B=[403.835900, 603.835900, 803.835900, 912.864079, 1012.864079]; margin=181.354621 ms
+  surplus minimum delay: (20.839076051, 20.839991893] ms
+  surplus upper bracket: feasible; A marks=(1, 3, 5, 7, 8) B marks=(4, 6, 9, 10, '-'); omitted=2 parent=-; A=[-22.839992, 231.651608, 500.518308, 645.635008, 754.150108] B=[403.835900, 607.782408, 807.782408, 922.034408, 1022.034408]; margin=172.184292 ms
+Rows 1784/1785 primary/wide: published infeasible/infeasible; distinct feasible/feasible; double infeasible/infeasible; surplus feasible/feasible
+Rows 1917/1918 primary/wide: published infeasible/infeasible; distinct infeasible/infeasible; double infeasible/infeasible; surplus infeasible/feasible
+Independent assignment agrees at all scored endpoints.

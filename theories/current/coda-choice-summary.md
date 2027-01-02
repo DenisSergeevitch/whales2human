@@ -6,19 +6,48 @@
 
 **Does B switch to five after A reaches five?** [T-3883](../failed/visible-five.md) saw 10 switches in 24 returns after five and 10 in 29 after other visible counts. At the same prior count in the same section, all eight comparisons tied. Restoring section names left five ties.
 
+**Does B leave five after a mismatch?** The [reverse test](../failed/leave-five.md) saw 13 changes in 99 returns after other counts and 13 in 153 after five. Matching within sections left a 0.19 percentage point difference, which reversed after two prior fives.
+
+**Will B go longer once A passes B’s previous count?** [T-5573](../failed/visible-overrun.md) saw 7 longer returns in 39 against 42 in 466. Within recorder, section and prior count, only 14 pairs favored the forecast and 28 went against it. Three flagged returns supplied every win. New recordings need comparable opportunities across more prior counts. [Two returns alone](../failed/visible-overrun.md#why-march-2-changes-the-sign) supplied 14 losses. Seven disappear after recounting the other role’s clicks.
+
 **How much can those 156 disagreements tell us?** [T-3092](../failed/count-roles.md) found that always guessing five got 104 right. When the same two counts traded places between A and B within recording sections, only 18 returns belonged to groups where the lead could change. In a stricter comparison just four did, all on one day. A common local count can favour whichever role usually offers it.
+
+**Which side matches?** [Including agreements](../failed/count-sides.md) and keeping one intervening call gave 42 matches to the following call and 43 to the previous one in 72 exchanges. All 18 focal calls shared by adjacent exchanges had the same count class on either side, so those comparisons could not distinguish direction.
+
+[Keeping each shared call at one count](shared-answers.md) still lets the strict repeat lead vary from 25 to 29 hits. Also hold fixed the answers to the excluded disagreements and the lead can only be 29. The one comparison that changes it depends on treating an excluded answer as free to change later. Keeping every focal call fixed and shifting only the other counts within the same section and previous class gave nine matches on average, exactly the observed nine.
 
 **Which count was available?** On the same dates [T-3378](../failed/count-at-entry.md) hid clicks from B’s first return click onward. The other role’s count class changed on 82 returns, appeared on 142 and disappeared on one. Giving the visible class 10% weight cost 0.0172 bits per return against B’s own recent calls.
 
 These tests copy only the class of A’s clicks visible strictly before B starts. Later clicks change 220 of 339 recent classes. [Testing every fixed weight](../failed/copy-weight.md) puts the best gain at zero on those seven dates and below .000031 bits even without March 2. [Timing and repetition](../failed/copy-weight.md#does-context-rescue-the-forecast) cost .0156 bits per return. Recent agreement rose from 63/339 to 218/339 when later clicks were revealed.
 
+**What if the last call was the wrong one?** [Choosing among all visible rows](../../experiments/any-visible/README.md) with the answer in hand allowed 261 matches instead of 196 on 547 cued returns. Copying at the best common weight gained at most .000286 bits per return across the 991 returns. Favouring five on the same cues gained .065477 at its own best weight. Selective copying remains open.
+
+[Estimating the ending before B’s first click](../failed/unfinished-count.md) improved the estimate of A’s own count. For B’s count it gained .0094 bits per return over B’s recent history. Giving the same weight to five on those same cued returns gained .0293. Both scores average over all 991 returns by date.
+
+[A comparison with the same donors given the visible count alone](../../experiments/recheck-count-before-wait/README.md) isolated the elapsed wait. It further improved A’s ending estimate but cost 0.00275 bits per cued return for B across the seven reused dates. Both estimates lost to five.
+
+[Learning the weights separately](../failed/count-blend.md) for history and common counts, then allowing three predictions from A’s visible clicks, raised loss from 0.91691 to 0.92101 bits per return. Even fitting one blend to the answers could add at most 0.00317 bits over the best simpler blend. One 19 March section accounted for the small lead over displaced calls.
+
 [Row repair sensitivity](../../experiments/count-repair/README.md) · On the same seven dates, the proposed S19A repairs leave the best constant copying weight at zero and reduce the context loss to .00229 bits with S01 starts.
+
+[T-4576](../failed/ordered-rhythm.md) used the most recent eligible nonfocal prefix. Only clicks before the focal onset counted, with a required gap of 0.35 to 5 seconds since the last visible click. Adding its ordered interval shares to count, duration and recency cost 0.025 bits per focal onset on 595 pairs across 14 reused dates.
 
 A *coda* is a short sequence of clicks. Some studies group codas by count alone. Others distinguish rhythms within a count. A and B are labels in recordings. They can pool animals, and the recorder picking up A does not establish that B heard A. Most tests below ask **which coda B made, given a recorded return**. For whether or when B calls, see [pauses](pause-summary.md) and [joint starts](joining-summary.md).
 
+**Does the earlier shape match more than the later shape?** The [#4673 timing comparison](../../experiments/t4511-s01-mirrored-shape/README.md) holds the target, flanking source label and flanking click count fixed. Only 2 of 23 triples offered different shape predictions. Each side matched once. This comparison needs more contrast across independently localized encounters before it can resolve temporal specificity.
+
 **Does a match last?** A [follow-up to T-3092](retained-count.md) traced the next call too. Of 19 exact matches with follow-up, 15 repeated, 13 of those at five. Only one change could be compared with and without a match in the same section. B went from five to four and repeated four both times. The stricter screen left no matches.
 
+**If A changes pace more than the gap ratio, does B do the same?** On [483 listed openings in T-4986](../failed/opening-axis.md), no positive fraction of the final correction improved on the uncorrected forecast with equal date weights. In the subgroup where A’s last two changes disagreed, removing two overlapping examples together reversed the gain. Count distinct histories before treating a subgroup as support.
+
+**Does the direction of A’s count change matter?** A [directional follow-up](directional-count-change.md) added A’s earlier count change to a rival using B’s own recent calls and A’s latest count. All 14 scored role 1 returns kept their count, and none of the 27 windows could exchange cue direction under the matched rotations. The reused sample leaves the question open.
+
 **What if B kept its count?** In a [follow-up to T-1887](../failed/rhythm-at-fixed-count.md), moving towards the latest opening raised date-balanced error for the relative length of the middle gap from .06019 to .06712 on 129 returns. The increase was 11.5% with equal weight per date and 2.6% with equal weight per return. A stricter sample reversed the result. Without its single 16 April example the gain over repeating B was 0.48%.
+
+**Which gap came first?** At A’s third click, A’s observed order raised error from .04396 to .04691 against B’s own earlier order with the same cue magnitude. This [T-1887 follow-up](../failed/uneven-opening-order.md) used 65 listed returns on seven reused dates, with no final count required. The earlier unsigned forecast is identical under either order.
+
+**Is a published link between the two types an answer?** *Added 1 January 2027 ([#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543)).* [T-5543](../failed/own-last-type.md) repeats a preprint that found the type of one whale's call to go with the next whale's. With the next caller's own last type held fixed, and each whale kept apart, it is undecided (exact p .049, limit .05), on only 61 pairs that can decide. Where its own last type and the other's differed it repeated its own 99 times and took the other's 14 times. Copies in up to about one call in ten stay possible. Caller numbers begin again in each conversation. A shuffle over a whole file mixed whales and gave p .0006.
+**Which type follows?** On the [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) Dominica pairs, requiring a [single type for every use of a call](coherent-dialogues.md) leaves only eight answers that can move the association while cues and histories stay fixed. Moving whole sequences at fixed within-role transitions gives 953.46 matches against 955 observed. With [strictly ordered returns and an earlier catalogue](../../experiments/coherent-dialogues/direction.md), requiring a future cue removes four of five switches toward the previous cue. The two sides differ on just three of 100 returns, all own repeats.
 
 ## Which prediction are you testing?
 
@@ -43,6 +72,8 @@ A different cue is [entry during the first five clicks](../failed/fifth-window.m
 | A’s earlier type helps after a switch | [Delayed type](https://github.com/DenisSergeevitch/whales2human/pull/3730) raised exact-form Brier loss from .538286 to .545699 on 36 returns. | Half the returns also scored in [third form](https://github.com/DenisSergeevitch/whales2human/pull/3684). [One return](../../experiments/return-reuse/README.md) carries the gain over history on that subset. |
 
 **Was the form new to B?** The [foreign-type test](../failed/foreign-type.md) counted four matches in 162 returns after a form absent from B’s last two to five calls. [Looking further back](../../experiments/foreign-history/README.md) found earlier B marks in three. The fourth had only two prior B calls on record. On the sole match with an alternative in that minute, the form also appeared first in a third role within the bout. Seek cases where the roles offer different predictions.
+
+The [#5066 boundary audit](../../experiments/foreign-boundary/README.md) retains the four original matches. The repaired table adds one on mixed tag sw061b. Hiding either assigned label removes that match.
 
 **How much a "no" is worth** *(added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806))*. With an extra copied rhythm hidden in about every eleventh coda, 0 of 16 tests of this kind noticed it, among them T-251, T-252, T-298 and T-1111 ([T-2806](planted-answer.md)). A single "not shown" therefore says little about rare copying.
 

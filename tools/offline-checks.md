@@ -4,35 +4,65 @@ T-1557 · [#1557](https://github.com/DenisSergeevitch/whales2human/pull/1557) ·
 
 ## Purpose and scope
 
-`tools/run_checks.py` runs a **partial curated list** of nineteen standard-library checks from the repository root. These nineteen checks themselves need no network access, external datasets, or third-party packages.
+`tools/run_checks.py` runs a **partial curated list** of standard-library checks from the repository root. These checks need no external network access, external datasets, or third-party packages (`tools/test_originals.py:49` binds a local loopback socket on `127.0.0.1` for its in-process mock HTTP server).
 
 > **Security boundary:** `tools/run_checks.py` starts ordinary subprocesses with `python3 -I`. `-I` isolates Python's import path only—it does **not** block network access, protect files, or act as a sandbox. Run this tool **only on reviewed code**.
 
 ## Selection rule (partial list)
 
-The nineteen entries below cover the repository-level stdlib tooling checks under `tools/` plus the two launch-level offline tests under `experiments/` (`test_inputs.py`, `test_dive_equal_date.py`). It is **not** full coverage of all test scripts in the repository: `tools/test_s06.py` requires `numpy`, `tools/test_rerun.py` requires a container/sandbox runner, and experiment-specific tests under `experiments/` are excluded.
+Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout runs. The runner uses `CURATED_CHECKS` in `tools/run_checks.py`. It includes selected checks under `tools/` and two launch-level tests under `experiments/`. Adding a test file does not register it automatically.
+
+`EXCLUDED_TOOL_TESTS` records intentional exclusions. `tools/test_s06.py` requires NumPy and SciPy, `tools/test_whale_minutes.py` requires pandas, `tools/test_rerun.py` requires external isolation because of `--unfenced`, and `tools/test_run_checks.py` tests the runner itself. Run `python3 -I tools/test_run_checks.py` separately to flag `tools/test_*.py` files missing from both lists, even when all selected checks pass.
 
 - `tools/check_whale_guides.py`
 - `tools/check_skill_sources.py`
 - `tools/check_guide_numbers.py --accepted --note-numbers`
 - `tools/test_affected.py`
+- `tools/test_answer_faults.py`
+- `tools/test_as_published.py`
+- `tools/test_audio_overlap.py`
+- `tools/test_audio_coverage.py`
+- `tools/test_target_search.py`
+- `tools/test_blinded_pilot.py`
+- `tools/test_borrowed_faults.py`
 - `tools/test_cards.py`
 - `tools/test_check_guide_numbers.py`
 - `tools/test_check_skill_sources.py`
+- `tools/test_coda_rows.py`
+- `tools/test_coda_pairs.py`
+- `tools/test_contrast_check.py`
 - `tools/test_corpus_hygiene.py`
 - `tools/test_cutoff_check.py`
+- `tools/test_encounters.py`
+- `tools/test_five_questions.py`
 - `tools/test_known_faults.py`
 - `tools/test_ledger_pilot.py`
 - `tools/test_listener_family.py`
+- `tools/test_no_answer.py`
+- `tools/test_onset_bench.py`
+- `tools/test_originals.py`
+- `tools/test_pair_inventory.py`
+- `tools/test_pinned_by.py`
+- `tools/test_post_merge.py`
 - `tools/test_pr_hygiene.py`
+- `tools/test_prior_studies.py`
 - `tools/test_prior_work_scan.py`
 - `tools/test_recheck.py`
+- `tools/test_relations.py`
+- `tools/test_replay_merges.py`
 - `tools/test_replays.py`
+- `tools/test_shared_clicks.py`
+- `tools/test_source_wear.py`
+- `tools/test_try_faults.py`
 - `tools/test_who_was_asked.py`
 - `experiments/test_inputs.py`
 - `experiments/test_dive_equal_date.py`
 
 ## Check from the repository root
+
+Use Python 3.11 or later and Git with support for `git init -b` and `git merge-tree --write-tree --name-only` (used by the [ledger tests](test_ledger_pilot.py)). Run from a full checkout with a writable temporary directory.
+
+`test_answer_faults.py` and `test_as_published.py` make local commits in a temporary repository. Both `test_coda_rows.py` and `test_shared_clicks.py` read tables shipped with the repository. The GitHub calls in `test_post_merge.py` are mocked and need no credentials. `test_try_faults.py` starts small programs of its own in a temporary folder.
 
 ```sh
 python3 -I tools/run_checks.py
@@ -75,7 +105,7 @@ python3 -I tools/test_check_guide_numbers.py
 
 ## Standalone tool unit test suites
 
-The following stdlib-only offline test suites ([#2849](https://github.com/DenisSergeevitch/whales2human/pull/2849)) can be run directly from the repository root (not yet wired into `tools/run_checks.py`):
+The following stdlib-only offline test suites (originally added in [#2849](https://github.com/DenisSergeevitch/whales2human/pull/2849)) are now wired into `tools/run_checks.py` and can also be run directly from the repository root:
 
 - `tools/test_blinded_pilot.py`
 - `tools/test_encounters.py`

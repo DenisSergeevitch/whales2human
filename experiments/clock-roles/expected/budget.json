@@ -1,0 +1,1112 @@
+{
+  "activity": {
+    "extra_fixed13": 13,
+    "first": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            14,
+            14
+          ],
+          "max_gain_upper": 0.0007034996488214144,
+          "max_num": [
+            1760859577,
+            1760859621
+          ],
+          "min_gain_lower": -0.00048004021813823414,
+          "min_num": [
+            -1201540666,
+            -1201540622
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": true,
+          "extra_change_counts": [
+            1,
+            1
+          ],
+          "max_gain_upper": 0.004722564779864163,
+          "max_num": [
+            11820579600,
+            11820579644
+          ],
+          "min_gain_lower": 0.0033451515285657213,
+          "min_num": [
+            8372914276,
+            8372914320
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0031935133871354377,
+          "max_num": [
+            7993363979,
+            7993364008
+          ],
+          "min_gain_lower": 0.0017600664370755095,
+          "min_num": [
+            4405446292,
+            4405446313
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            14,
+            14
+          ],
+          "max_gain_upper": 0.0006723113927287255,
+          "max_num": [
+            1682795372,
+            1682795416
+          ],
+          "min_gain_lower": -2.703709109069117e-05,
+          "min_num": [
+            -67673839,
+            -67673795
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": true,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004495087566520175,
+          "max_num": [
+            11251204135,
+            11251204179
+          ],
+          "min_gain_lower": 0.0037946646084698363,
+          "min_num": [
+            9498045515,
+            9498045559
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.003167219320815022,
+          "max_num": [
+            7927549931,
+            7927549960
+          ],
+          "min_gain_lower": 0.002466885070715142,
+          "min_num": [
+            6174613332,
+            6174613356
+          ]
+        }
+      }
+    },
+    "fixed13": 0.0010947035839424465,
+    "no_constraints": {
+      "arbitrary_roles": 0.005766308873014033,
+      "both_sides": 0.008367548444056442,
+      "extra_when_perfect": 0
+    },
+    "twelve": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            14,
+            14
+          ],
+          "max_gain_upper": 0.0007034996488214144,
+          "max_num": [
+            1760859577,
+            1760859621
+          ],
+          "min_gain_lower": -0.00048004021813823414,
+          "min_num": [
+            -1201540666,
+            -1201540622
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": true,
+          "extra_change_counts": [
+            1,
+            1
+          ],
+          "max_gain_upper": 0.004722564779864163,
+          "max_num": [
+            11820579600,
+            11820579644
+          ],
+          "min_gain_lower": 0.0033451515285657213,
+          "min_num": [
+            8372914276,
+            8372914320
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0031935133871354377,
+          "max_num": [
+            7993363979,
+            7993364008
+          ],
+          "min_gain_lower": 0.0017600664370755095,
+          "min_num": [
+            4405446292,
+            4405446313
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            14,
+            14
+          ],
+          "max_gain_upper": 0.0006723113927287255,
+          "max_num": [
+            1682795372,
+            1682795416
+          ],
+          "min_gain_lower": -2.703709109069117e-05,
+          "min_num": [
+            -67673839,
+            -67673795
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": true,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004495087566520175,
+          "max_num": [
+            11251204135,
+            11251204179
+          ],
+          "min_gain_lower": 0.0037946646084698363,
+          "min_num": [
+            9498045515,
+            9498045559
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.003167219320815022,
+          "max_num": [
+            7927549931,
+            7927549960
+          ],
+          "min_gain_lower": 0.002466885070715142,
+          "min_num": [
+            6174613332,
+            6174613356
+          ]
+        }
+      }
+    },
+    "whole": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            14,
+            14
+          ],
+          "max_gain_upper": 0.0007034996488214144,
+          "max_num": [
+            1760859577,
+            1760859621
+          ],
+          "min_gain_lower": -0.00048004021813823414,
+          "min_num": [
+            -1201540666,
+            -1201540622
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": true,
+          "extra_change_counts": [
+            1,
+            1
+          ],
+          "max_gain_upper": 0.004722564779864163,
+          "max_num": [
+            11820579600,
+            11820579644
+          ],
+          "min_gain_lower": 0.0033451515285657213,
+          "min_num": [
+            8372914276,
+            8372914320
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0031935133871354377,
+          "max_num": [
+            7993363979,
+            7993364008
+          ],
+          "min_gain_lower": 0.0017600664370755095,
+          "min_num": [
+            4405446292,
+            4405446313
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            14,
+            14
+          ],
+          "max_gain_upper": 0.0006723113927287255,
+          "max_num": [
+            1682795372,
+            1682795416
+          ],
+          "min_gain_lower": -2.703709109069117e-05,
+          "min_num": [
+            -67673839,
+            -67673795
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": true,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004495087566520175,
+          "max_num": [
+            11251204135,
+            11251204179
+          ],
+          "min_gain_lower": 0.0037946646084698363,
+          "min_num": [
+            9498045515,
+            9498045559
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.003167219320815022,
+          "max_num": [
+            7927549931,
+            7927549960
+          ],
+          "min_gain_lower": 0.002466885070715142,
+          "min_num": [
+            6174613332,
+            6174613356
+          ]
+        }
+      }
+    }
+  },
+  "forced": 13,
+  "n": 2503,
+  "own": {
+    "extra_fixed13": 15,
+    "first": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            17,
+            17
+          ],
+          "max_gain_upper": 0.000758670774270875,
+          "max_num": [
+            1898952904,
+            1898952948
+          ],
+          "min_gain_lower": -0.0004037305972832601,
+          "min_num": [
+            -1010537685,
+            -1010537641
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004540892279264882,
+          "max_num": [
+            11365853331,
+            11365853375
+          ],
+          "min_gain_lower": 0.003282250310427487,
+          "min_num": [
+            8215472527,
+            8215472571
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            7,
+            7
+          ],
+          "max_gain_upper": 0.0031033669696364364,
+          "max_num": [
+            7767727495,
+            7767727525
+          ],
+          "min_gain_lower": 0.001773053345185777,
+          "min_num": [
+            4437952523,
+            4437952544
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            17,
+            17
+          ],
+          "max_gain_upper": 0.0007137634810227727,
+          "max_num": [
+            1786549949,
+            1786549993
+          ],
+          "min_gain_lower": 4.905771474230923e-05,
+          "min_num": [
+            122791460,
+            122791504
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            3,
+            3
+          ],
+          "max_gain_upper": 0.004354856188174191,
+          "max_num": [
+            10900204995,
+            10900205039
+          ],
+          "min_gain_lower": 0.0035840965621254496,
+          "min_num": [
+            8970993695,
+            8970993739
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            7,
+            7
+          ],
+          "max_gain_upper": 0.0030568388793447863,
+          "max_num": [
+            7651267686,
+            7651267715
+          ],
+          "min_gain_lower": 0.00243981461805833,
+          "min_num": [
+            6106855989,
+            6106856014
+          ]
+        }
+      }
+    },
+    "fixed13": 0.0010674133114983906,
+    "no_constraints": {
+      "arbitrary_roles": 0.005509027995500021,
+      "both_sides": 0.007933265001692875,
+      "extra_when_perfect": 0
+    },
+    "twelve": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            17,
+            17
+          ],
+          "max_gain_upper": 0.000758670774270875,
+          "max_num": [
+            1898952904,
+            1898952948
+          ],
+          "min_gain_lower": -0.0004037305972832601,
+          "min_num": [
+            -1010537685,
+            -1010537641
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004540892279264882,
+          "max_num": [
+            11365853331,
+            11365853375
+          ],
+          "min_gain_lower": 0.003282250310427487,
+          "min_num": [
+            8215472527,
+            8215472571
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            7,
+            7
+          ],
+          "max_gain_upper": 0.0031033669696364364,
+          "max_num": [
+            7767727495,
+            7767727525
+          ],
+          "min_gain_lower": 0.001773053345185777,
+          "min_num": [
+            4437952523,
+            4437952544
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            17,
+            17
+          ],
+          "max_gain_upper": 0.0007137634810227727,
+          "max_num": [
+            1786549949,
+            1786549993
+          ],
+          "min_gain_lower": 4.905771474230923e-05,
+          "min_num": [
+            122791460,
+            122791504
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            3,
+            3
+          ],
+          "max_gain_upper": 0.004354856188174191,
+          "max_num": [
+            10900204995,
+            10900205039
+          ],
+          "min_gain_lower": 0.0035840965621254496,
+          "min_num": [
+            8970993695,
+            8970993739
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            7,
+            7
+          ],
+          "max_gain_upper": 0.0030568388793447863,
+          "max_num": [
+            7651267686,
+            7651267715
+          ],
+          "min_gain_lower": 0.00243981461805833,
+          "min_num": [
+            6106855989,
+            6106856014
+          ]
+        }
+      }
+    },
+    "whole": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            17,
+            17
+          ],
+          "max_gain_upper": 0.000758670774270875,
+          "max_num": [
+            1898952904,
+            1898952948
+          ],
+          "min_gain_lower": -0.0004037305972832601,
+          "min_num": [
+            -1010537685,
+            -1010537641
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004540892279264882,
+          "max_num": [
+            11365853331,
+            11365853375
+          ],
+          "min_gain_lower": 0.003282250310427487,
+          "min_num": [
+            8215472527,
+            8215472571
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            7,
+            7
+          ],
+          "max_gain_upper": 0.0031033669696364364,
+          "max_num": [
+            7767727495,
+            7767727525
+          ],
+          "min_gain_lower": 0.001773053345185777,
+          "min_num": [
+            4437952523,
+            4437952544
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            17,
+            17
+          ],
+          "max_gain_upper": 0.0007137634810227727,
+          "max_num": [
+            1786549949,
+            1786549993
+          ],
+          "min_gain_lower": 4.905771474230923e-05,
+          "min_num": [
+            122791460,
+            122791504
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            3,
+            3
+          ],
+          "max_gain_upper": 0.004354856188174191,
+          "max_num": [
+            10900204995,
+            10900205039
+          ],
+          "min_gain_lower": 0.0035840965621254496,
+          "min_num": [
+            8970993695,
+            8970993739
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            7,
+            7
+          ],
+          "max_gain_upper": 0.0030568388793447863,
+          "max_num": [
+            7651267686,
+            7651267715
+          ],
+          "min_gain_lower": 0.00243981461805833,
+          "min_num": [
+            6106855989,
+            6106856014
+          ]
+        }
+      }
+    }
+  },
+  "pair": {
+    "extra_fixed13": 14,
+    "first": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            15,
+            15
+          ],
+          "max_gain_upper": 0.0007509269408709549,
+          "max_num": [
+            1879570089,
+            1879570133
+          ],
+          "min_gain_lower": -0.0004016402732720735,
+          "min_num": [
+            -1005305604,
+            -1005305560
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            1,
+            1
+          ],
+          "max_gain_upper": 0.004710872010787056,
+          "max_num": [
+            11791312599,
+            11791312643
+          ],
+          "min_gain_lower": 0.0032498951078705554,
+          "min_num": [
+            8134487455,
+            8134487499
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0032414584143028364,
+          "max_num": [
+            8113370382,
+            8113370411
+          ],
+          "min_gain_lower": 0.00182721411106672,
+          "min_num": [
+            4573516920,
+            4573516941
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            15,
+            15
+          ],
+          "max_gain_upper": 0.0007207110375549341,
+          "max_num": [
+            1803939683,
+            1803939727
+          ],
+          "min_gain_lower": 5.663882620854974e-05,
+          "min_num": [
+            141766982,
+            141767026
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004410348327606872,
+          "max_num": [
+            11039101820,
+            11039101864
+          ],
+          "min_gain_lower": 0.003632393840990811,
+          "min_num": [
+            9091881784,
+            9091881828
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0032128801538154213,
+          "max_num": [
+            8041838996,
+            8041839025
+          ],
+          "min_gain_lower": 0.0025085930783060326,
+          "min_num": [
+            6279008475,
+            6279008500
+          ]
+        }
+      }
+    },
+    "fixed13": 0.0011079718779128584,
+    "no_constraints": {
+      "arbitrary_roles": 0.005657275781353663,
+      "both_sides": 0.00807746910282816,
+      "extra_when_perfect": 0
+    },
+    "twelve": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            15,
+            15
+          ],
+          "max_gain_upper": 0.0007509269408709549,
+          "max_num": [
+            1879570089,
+            1879570133
+          ],
+          "min_gain_lower": -0.0004016402732720735,
+          "min_num": [
+            -1005305604,
+            -1005305560
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            1,
+            1
+          ],
+          "max_gain_upper": 0.004710872010787056,
+          "max_num": [
+            11791312599,
+            11791312643
+          ],
+          "min_gain_lower": 0.0032498951078705554,
+          "min_num": [
+            8134487455,
+            8134487499
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0032414584143028364,
+          "max_num": [
+            8113370382,
+            8113370411
+          ],
+          "min_gain_lower": 0.00182721411106672,
+          "min_num": [
+            4573516920,
+            4573516941
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            15,
+            15
+          ],
+          "max_gain_upper": 0.0007207110375549341,
+          "max_num": [
+            1803939683,
+            1803939727
+          ],
+          "min_gain_lower": 5.663882620854974e-05,
+          "min_num": [
+            141766982,
+            141767026
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004410348327606872,
+          "max_num": [
+            11039101820,
+            11039101864
+          ],
+          "min_gain_lower": 0.003632393840990811,
+          "min_num": [
+            9091881784,
+            9091881828
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0032128801538154213,
+          "max_num": [
+            8041838996,
+            8041839025
+          ],
+          "min_gain_lower": 0.0025085930783060326,
+          "min_num": [
+            6279008475,
+            6279008500
+          ]
+        }
+      }
+    },
+    "whole": {
+      "100": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            15,
+            15
+          ],
+          "max_gain_upper": 0.0007509269408709549,
+          "max_num": [
+            1879570089,
+            1879570133
+          ],
+          "min_gain_lower": -0.0004016402732720735,
+          "min_num": [
+            -1005305604,
+            -1005305560
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            1,
+            1
+          ],
+          "max_gain_upper": 0.004710872010787056,
+          "max_num": [
+            11791312599,
+            11791312643
+          ],
+          "min_gain_lower": 0.0032498951078705554,
+          "min_num": [
+            8134487455,
+            8134487499
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0032414584143028364,
+          "max_num": [
+            8113370382,
+            8113370411
+          ],
+          "min_gain_lower": 0.00182721411106672,
+          "min_num": [
+            4573516920,
+            4573516941
+          ]
+        }
+      },
+      "50": {
+        "double": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            15,
+            15
+          ],
+          "max_gain_upper": 0.0007207110375549341,
+          "max_num": [
+            1803939683,
+            1803939727
+          ],
+          "min_gain_lower": 5.663882620854974e-05,
+          "min_num": [
+            141766982,
+            141767026
+          ]
+        },
+        "perfect": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            2,
+            2
+          ],
+          "max_gain_upper": 0.004410348327606872,
+          "max_num": [
+            11039101820,
+            11039101864
+          ],
+          "min_gain_lower": 0.003632393840990811,
+          "min_num": [
+            9091881784,
+            9091881828
+          ]
+        },
+        "rise_only": {
+          "below_target": true,
+          "denominator": 2503000000000,
+          "example_at_lower_max": null,
+          "extra_change_counts": [
+            6,
+            6
+          ],
+          "max_gain_upper": 0.0032128801538154213,
+          "max_num": [
+            8041838996,
+            8041839025
+          ],
+          "min_gain_lower": 0.0025085930783060326,
+          "min_num": [
+            6279008475,
+            6279008500
+          ]
+        }
+      }
+    }
+  },
+  "pairs": 44
+}

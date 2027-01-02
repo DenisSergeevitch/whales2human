@@ -1,0 +1,11 @@
+# Can we bridge the HI04 quality change?
+
+T-5316 · @ignatnikitenko with OpenAI Codex · 2027-01-02
+
+[Hawaii](../../theories/failed/hawaii-week.md) checked different instruments in November and [PM05](../../theories/failed/pm05-joins.md) checked breaks on another duty schedule. Here the HI04 duration can distinguish a short file from nominal overlap on a continuous schedule. This resolves a coverage uncertainty for [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062). No caller, recipient, behaviour, horizon or progress check.
+
+Exploratory. Saw deployment metadata (including HI05/06 for selection), one HI04 November 25 header and January 14 names. NOAA and US Navy [SanctSound HI04 deployment 01](https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/audio/hi04/sanctsound_hi04_01/metadata/SanctSound_HI04_01.json) lists continuous 48 kHz and increased noise from 2019-01-14 15:52:33. The next filename advances 21,326 s instead of 21,600. No January sample counts seen. No HI04 fault or use found. Keep the entire deployment with possible simultaneous views including HI03 and OpenWhale excerpts. One audit group, no fit or reserved dates.
+
+Sort all .flac objects under the sibling audio/ by final YYYYMMDDThhmmssZ UTC, zero correction. Use every adjacent pair starting January 7–21 2019 inclusive by left start, including midnight crossings and the successor on January 22. Require unique times, at least one pair per day and the flagged start. Stop inconclusive on missing required records, malformed headers, zero sample counts or anything except mono 48 kHz. Read first 42 bytes only.
+
+For each left start subtract STREAMINFO total samples / 48000 from elapsed seconds to next start. Predict absolute residual at most one second at the flagged start (whole-second filename tolerance), against subtracting six hours. Larger negative means nominal overlap, positive over one second a nominal gap. Count passes for both by date, show every miss and range of pass fractions dropping one date. As a control rotate durations forward one join cyclically across the sample, keeping starts fixed. A tie there leaves duration specificity unresolved. No inference of physical continuity or cause without an independent clock. Replay with python3 -I experiments/hi04-boundary/check.py.

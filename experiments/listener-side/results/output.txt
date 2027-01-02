@@ -1,0 +1,77 @@
+codas credited to the wearer of a paired tag: 1107
+caller codas: 925
+- companion's tag not on: 189
+- under five clicks or a click entered twice: 49
+- caller's record too short: 31
+- credited to both wearers: 102
+caller-listener cases: 818
+
+DECIDES: mean gain +0.3370 bits over 7 dates, whole-date p 0.0703, without the best date +0.2404, rotated flags p 0.0010 (their mean -0.0077)
+companion's state alone 0.9134 bits, a coin 1
+  061: state 0.888 bits, gain +0.2913
+  078: state 1.092 bits, gain +0.6117
+  090: state 0.787 bits, gain +0.3738
+  091: state 0.721 bits, gain +0.5371
+  100: state 1.060 bits, gain -0.6845
+  114: state 1.441 bits, gain +0.9163
+  119: state 0.404 bits, gain +0.3132
+VERDICT: not shown
+
+All cases
+  061: fast 38/62 cases in 9 blocks; slower 12/287 cases in 15 blocks
+  078: fast 12/22 cases in 3 blocks; slower 0/104 cases in 4 blocks
+  090: fast 39/39 cases in 6 blocks; slower 5/75 cases in 9 blocks
+  091: fast 72/78 cases in 7 blocks; slower 0/18 cases in 3 blocks
+  100: fast 7/10 cases in 2 blocks; slower 24/59 cases in 5 blocks
+  114: fast 7/7 cases in 1 blocks; slower 0/20 cases in 3 blocks
+  119: fast 0/0 cases in 0 blocks; slower 0/37 cases in 5 blocks
+  all: fast 175/218 cases in 28 blocks; slower 41/600 cases in 44 blocks
+
+The companion was not sinking at 0.5 m/s: here the two explanations part
+  061: fast 1/24 cases in 5 blocks; slower 0/224 cases in 12 blocks
+  078: fast 12/22 cases in 3 blocks; slower 0/104 cases in 4 blocks
+  090: fast 1/1 cases in 1 blocks; slower 0/70 cases in 7 blocks
+  091: fast 0/6 cases in 2 blocks; slower 0/18 cases in 3 blocks
+  100: fast 7/10 cases in 2 blocks; slower 24/47 cases in 4 blocks
+  114: fast 7/7 cases in 1 blocks; slower 0/12 cases in 2 blocks
+  119: fast 0/0 cases in 0 blocks; slower 0/36 cases in 5 blocks
+  all: fast 28/70 cases in 14 blocks; slower 24/511 cases in 37 blocks
+
+The companion was at 10 m or less
+  061: fast 0/20 cases in 3 blocks; slower 0/110 cases in 6 blocks
+  078: fast 4/9 cases in 2 blocks; slower 0/97 cases in 3 blocks
+  090: fast 0/0 cases in 0 blocks; slower 0/38 cases in 5 blocks
+  091: fast 0/6 cases in 2 blocks; slower 0/18 cases in 3 blocks
+  100: fast 0/3 cases in 1 blocks; slower 0/23 cases in 1 blocks
+  114: fast 0/0 cases in 0 blocks; slower 0/12 cases in 1 blocks
+  119: fast 0/0 cases in 0 blocks; slower 0/16 cases in 4 blocks
+  all: fast 4/38 cases in 8 blocks; slower 0/314 cases in 23 blocks
+
+The companion was sinking
+  061: fast 37/38 cases in 5 blocks; slower 12/63 cases in 6 blocks
+  090: fast 38/38 cases in 5 blocks; slower 5/5 cases in 2 blocks
+  091: fast 72/72 cases in 5 blocks; slower 0/0 cases in 0 blocks
+  100: fast 0/0 cases in 0 blocks; slower 0/12 cases in 2 blocks
+  114: fast 0/0 cases in 0 blocks; slower 0/8 cases in 3 blocks
+  119: fast 0/0 cases in 0 blocks; slower 0/1 cases in 1 blocks
+  all: fast 147/148 cases in 15 blocks; slower 17/89 cases in 14 blocks
+
+Attempts to break it (none decides alone)
+companion not sinking: 581 cases, 7 dates, mean gain +0.035 bits, 5 dates above zero, p 0.4844, without the best date -0.063
+state with squares and products: 818 cases, 7 dates, mean gain +0.308 bits, 6 dates above zero, p 0.0859, without the best date +0.215
+state and the caller's coda before: 818 cases, 7 dates, mean gain +0.032 bits, 6 dates above zero, p 0.3594, without the best date +0.003
+measured clocks only: 722 cases, 5 dates, mean gain +0.332 bits, 5 dates above zero, p 0.0312, without the best date +0.239
+without 061, the date with most cases: 469 cases, 6 dates, mean gain +0.369 bits, 5 dates above zero, p 0.0938, without the best date +0.262
+codas listed on the companion's tag too: 207 cases, 4 dates, mean gain +0.042 bits, 3 dates above zero, p 0.1250, without the best date +0.022
+first coda of each ten-minute block: 67 cases, 7 dates, mean gain +0.400 bits, 7 dates above zero, p 0.0078, without the best date +0.349
+ridge 0.1: 818 cases, 7 dates, mean gain +0.253 bits, 6 dates above zero, p 0.2344, without the best date +0.137
+ridge 10: 818 cases, 7 dates, mean gain +0.269 bits, 6 dates above zero, p 0.0156, without the best date +0.227
+fast means under 0.4 s: 818 cases, 7 dates, mean gain +0.297 bits, 6 dates above zero, p 0.0781, without the best date +0.210
+fast means under 0.6 s: 818 cases, 7 dates, mean gain +0.352 bits, 6 dates above zero, p 0.0625, without the best date +0.244
+cue: type 5R1: 818 cases, 7 dates, mean gain +0.228 bits, 5 dates above zero, p 0.0469, without the best date +0.145
+without type 10i: 776 cases, 7 dates, mean gain +0.384 bits, 6 dates above zero, p 0.0781, without the best date +0.273
+the caller's depth and speed known too (no listener has them): 818 cases, 7 dates, mean gain -0.017 bits, 6 dates above zero, p 0.5078, without the best date -0.034
+gone from 0 s for 20 min: 818 cases, 7 dates, mean gain +0.337 bits, 6 dates above zero, p 0.0703, without the best date +0.240
+gone from 30 s for 20 min: 818 cases, 7 dates, mean gain +0.337 bits, 6 dates above zero, p 0.0703, without the best date +0.240
+gone from 120 s for 20 min: 818 cases, 7 dates, mean gain +0.337 bits, 6 dates above zero, p 0.0703, without the best date +0.240
+gone from 60 s for 10 min: 818 cases, 7 dates, mean gain +0.319 bits, 6 dates above zero, p 0.0703, without the best date +0.219

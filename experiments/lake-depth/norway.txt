@@ -1,0 +1,76 @@
+Drive RMS in mV. Level, whole interval, original min max, shifted min max
+10 10.15917 10.03856 10.33326 10.06926 10.26947
+50 51.04506 50.84088 51.72409 50.68335 51.37411
+200 204.36921 202.08372 207.51800 201.42475 205.17753
+Each row totals eight
+mV method channel target next far other early_gate one_peak no_peak drive
+10 main A1 0 8 0 0 0 0 0 0
+10 main A2 1 0 0 0 0 7 0 0
+10 main A3 0 0 0 0 0 8 0 0
+10 main A4 1 0 0 7 0 0 0 0
+10 shift A1 0 0 0 0 0 1 7 0
+10 shift A2 0 0 0 0 0 1 7 0
+10 shift A3 0 0 0 0 0 0 8 0
+10 shift A4 0 0 0 0 0 1 7 0
+10 single single 0 0 0 0 0 8 0 0
+10 wide A1 4 4 0 0 0 0 0 0
+10 wide A2 0 0 0 8 0 0 0 0
+10 wide A3 0 0 0 0 0 8 0 0
+10 wide A4 0 0 0 8 0 0 0 0
+10 narrow A1 0 8 0 0 0 0 0 0
+10 narrow A2 0 0 0 4 0 4 0 0
+10 narrow A3 0 0 0 8 0 0 0 0
+10 narrow A4 0 0 0 8 0 0 0 0
+50 main A1 0 6 0 2 0 0 0 0
+50 main A2 5 0 0 0 0 3 0 0
+50 main A3 0 0 0 1 0 7 0 0
+50 main A4 2 0 0 6 0 0 0 0
+50 shift A1 0 0 0 0 0 0 8 0
+50 shift A2 0 0 0 0 0 0 8 0
+50 shift A3 0 0 0 0 0 1 7 0
+50 shift A4 0 0 0 0 0 0 8 0
+50 single single 0 0 0 0 0 8 0 0
+50 wide A1 1 2 0 5 0 0 0 0
+50 wide A2 0 0 0 8 0 0 0 0
+50 wide A3 0 0 0 0 0 8 0 0
+50 wide A4 0 0 0 8 0 0 0 0
+50 narrow A1 0 2 0 6 0 0 0 0
+50 narrow A2 0 0 0 7 0 1 0 0
+50 narrow A3 0 0 0 8 0 0 0 0
+50 narrow A4 0 0 0 8 0 0 0 0
+200 main A1 0 6 0 2 0 0 0 0
+200 main A2 5 0 0 0 0 3 0 0
+200 main A3 1 0 0 0 0 7 0 0
+200 main A4 1 0 0 7 0 0 0 0
+200 shift A1 0 0 0 0 0 1 7 0
+200 shift A2 0 0 0 0 0 0 8 0
+200 shift A3 0 0 0 0 0 0 8 0
+200 shift A4 0 0 0 0 0 0 8 0
+200 single single 0 0 0 0 0 8 0 0
+200 wide A1 0 6 0 2 0 0 0 0
+200 wide A2 0 0 0 8 0 0 0 0
+200 wide A3 0 0 0 0 0 8 0 0
+200 wide A4 0 0 0 8 0 0 0 0
+200 narrow A1 0 4 0 4 0 0 0 0
+200 narrow A2 0 0 0 8 0 0 0 0
+200 narrow A3 0 0 0 8 0 0 0 0
+200 narrow A4 0 0 0 8 0 0 0 0
+Recurrent channels at both 10 and 50 mV, then without A1
+main target - -
+main next A1 -
+main far - -
+shift target - -
+single target - -
+wide target - -
+narrow target - -
+10 mV main hits in 32, in 24 excluding A1 2 2
+50 mV main hits in 32, in 24 excluding A1 7 7
+200 mV main hits in 32, in 24 excluding A1 7 7
+Primary gap matches only. Keep earliest two, same early gate in other band
+mV band hits retained omitted within2 fixed scaled tie still_target
+10 wide 2 2 0 2 0 2 0 0
+10 narrow 2 2 0 2 2 0 0 0
+50 wide 7 7 0 7 0 7 0 0
+50 narrow 7 7 0 7 7 0 0 0
+200 wide 7 6 1 5 0 6 0 0
+200 narrow 7 7 0 6 7 0 0 0

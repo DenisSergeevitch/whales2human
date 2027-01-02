@@ -38,6 +38,6 @@ The published beginning list was rebuilt from the click file before scoring. Bot
 
 It does not show that a whale at Savannah Deep had already been clicking before it became audible. The search did not pass the check that would let that share be counted. It does not rescue the Virginia Canyons repeat. It says nothing about a listener, and it moves no check of the progress bar.
 
-The next useful test is the same search at another deep recorder where the planted check can be read before the share, or a frozen check of why one planted train in 146 was missed here. Changing the 80% line after this score would not be that test.
+The next useful test named here was the same search at another deep recorder where the planted check can be read before the share, or a frozen check of why one planted train in 146 was missed here. Changing the 80% line after this score would not be that test. That later-recorder search is on [the page for `SAV2019-679`](beginnings-savannah-later.md). This page is unchanged: the planted check here still missed by one train, and these votes are still not counted.
 
 Sound: [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO Applied Sciences, kept by NOAA. Single clicks: @lemonleks, [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986). No sound is published here.

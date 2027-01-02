@@ -118,3 +118,21 @@ For the [listener question](../current/listener-summary.md), the
 both stimuli in comparable pre-playback states within each group,
 balanced exemplar and bout length, recorded exposure and a control
 without the coda. Use new groups and fix that design before playback.
+
+## Does the match help forecast an omitted group?
+
+The [transfer audit](../../experiments/restart-transfer/README.md)
+([#5037](https://github.com/DenisSergeevitch/whales2human/pull/5037))
+used all 31 quiet Short or Regular bouts. Adding clan match to recent
+group activity raised mean squared error from .124349 to .162297,
+with higher error in all four groups. The stimulus type scored .084013
+with history, but lost its advantage when the group with five of six
+restarts was removed. The forecast failed on these reused groups.
+New groups need both stimuli in both prior states and independent
+recipient tracking to distinguish type, match and prior behavior.
+
+In the [stimulus audit](../../experiments/restart-transfer/README.md#two-starts-decide-the-sign) ([#5137](https://github.com/DenisSergeevitch/whales2human/pull/5137)), only two starts could change stimulus within day and prior activity. Moving either from Short to Regular erased the advantage at [all five settings where it occurred](../../experiments/restart-transfer/README.md#sensitivity-to-smoothing).
+
+## Did the stimulus help during an active exchange?
+
+[Continued calling](../../experiments/playback-continuation/README.md) · [#5571](https://github.com/DenisSergeevitch/whales2human/pull/5571). The forecast failed on a different subset of the same experiment. In 18 of 25 Short or Regular bouts with a natural coda start in the preceding 15 seconds, the group had another recorded start in the next 15 seconds. Adding the played type to recent activity raised mean squared error from .236040 to .251356 across three omitted groups. Removing group 2 reversed the loss. The groups and broadcast schedules differ between states, so this does not establish that whales respond differently after quiet.

@@ -1,0 +1,58 @@
+1 AS RELIABLE AS THE OLD ONE, more half-minutes of 100
+  4,000 draws, as in count.txt: +50.0 (+7.9 to +101.8)
+  10,000 draws, start 0: +50.0 (+8.1 to +101.8)
+  10,000 draws, start 1: +50.0 (+7.8 to +103.8)
+  10,000 draws, start 2: +50.0 (+7.7 to +102.1)
+2 WHAT THE JUDGE SAYS
+  version 3: 2680 lines in 2093 half-minutes; too few sounds to be asked 0; confirmed 953; follows, but as much at twice the delay 1418; does not follow 309
+  mended: 5294 lines in 1966 half-minutes; too few sounds to be asked 0; confirmed 2130; follows, but as much at twice the delay 234; does not follow 2930
+3 FLAGGED FOR A STEADY TICK, all lines in the recording
+  version 3: 8 recordings, 653 lines
+    p_socal02_c_20051207_050345: 24 lines, together on the steps 0.99, 9.54 a second; confirmed 0
+    p_socal27_a2_20080811_123116: 276 lines, together on the steps 0.98, 26.80 a second; confirmed 16
+    p_socal27_a2_20080823_000618: 15 lines, together on the steps 0.99, 29.30 a second; confirmed 6
+    p_socal29_a2_20081029_035846: 88 lines, together on the steps 0.99, 18.68 a second; confirmed 1
+    p_socal29_a2_20081105_023118: 71 lines, together on the steps 0.99, 9.66 a second; confirmed 2
+    p_socal29_h_20081124_040845: 27 lines, together on the steps 1.00, 10.58 a second; confirmed 1
+    p_socal31_h_20090112_193400: 15 lines, together on the steps 0.99, 13.90 a second; confirmed 3
+    p_socal31_n_20090227_224509: 137 lines, together on the steps 0.93, 40.62 a second; confirmed 5
+  mended: 9 recordings, 241 lines
+    p_socal02_c_20051207_050345: 13 lines, together on the steps 0.92, 19.72 a second; confirmed 3
+    p_socal05_e_20060904_083000: 39 lines, together on the steps 0.93, 99.62 a second; confirmed 0
+    p_socal18_h_20070824_041000: 16 lines, together on the steps 0.98, 85.48 a second; confirmed 9
+    p_socal27_a2_20080811_123116: 82 lines, together on the steps 0.98, 26.62 a second; confirmed 33
+    p_socal29_a2_20081024_045615: 35 lines, together on the steps 0.93, 50.00 a second; confirmed 0
+    p_socal29_a2_20081105_023118: 19 lines, together on the steps 0.94, 50.10 a second; confirmed 7
+    p_socal31_e_20090115_222845: 13 lines, together on the steps 0.91, 29.76 a second; confirmed 1
+    p_socal31_h_20090112_193400: 12 lines, together on the steps 0.99, 13.86 a second; confirmed 12
+    p_socal31_n_20090130_163348: 12 lines, together on the steps 1.00, 16.56 a second; confirmed 8
+  not flagged, looked at: p_socal26_a2_20080617_173232: 688 lines of the mended one, together on the steps 0.83, 49.84 a second; confirmed 6; version 3: 0 lines
+  not flagged, looked at: p_socal26_a2_20080617_193347: 340 lines of the mended one, together on the steps 0.79, 49.78 a second; confirmed 1; version 3: 0 lines
+4 THE FIND STEP, old and mended
+  all: half-minutes 874 and 1311, more +58.9 (+18.6 to +135.7) of 100; lines confirmed 953 of 2680 and 2130 of 5294 = 40.2 (25.8 to 56.2); as reliable +50.0
+  without the flagged ones: half-minutes 852 and 1264, more +47.6 (+11.7 to +103.4) of 100; lines confirmed 930 of 2232 and 2057 of 5053 = 40.7 (25.6 to 57.9); as reliable +46.6 (-0.9 to +100.6)
+  without the two looked at: half-minutes 874 and 1304, more +58.0 (+17.9 to +134.1) of 100; lines confirmed 953 of 2680 and 2123 of 4266 = 49.8 (41.2 to 58.3); as reliable +49.2 (+14.5 to +100.9)
+  without SOCAL A2: half-minutes 795 and 1070, more +34.1 (+0.8 to +85.6) of 100; lines confirmed 868 of 1841 and 1595 of 2840 = 56.2 (47.0 to 64.1); as reliable +34.6
+  without SOCAL C: half-minutes 795 and 1222, more +64.1 (+19.5 to +152.2) of 100; lines confirmed 861 of 2472 and 1992 of 5039 = 39.5 (24.7 to 56.5); as reliable +53.7
+  without SOCAL D: half-minutes 841 and 1281, more +61.9 (+19.4 to +149.1) of 100; lines confirmed 920 of 2602 and 2093 of 5184 = 40.4 (25.4 to 57.2); as reliable +52.3
+  without SOCAL E: half-minutes 457 and 612, more +54.3 (-1.6 to +292.3) of 100; lines confirmed 529 of 2019 and 1146 of 3709 = 30.9 (16.5 to 51.0); as reliable +33.9
+  without SOCAL G2: half-minutes 825 and 1251, more +61.2 (+18.1 to +145.4) of 100; lines confirmed 903 of 2581 and 2006 of 5146 = 39.0 (24.2 to 54.8); as reliable +51.6
+  without SOCAL H: half-minutes 809 and 1247, more +64.1 (+21.2 to +151.4) of 100; lines confirmed 879 of 2414 and 2046 of 5107 = 40.1 (24.9 to 56.8); as reliable +54.1
+  without SOCAL M: half-minutes 738 and 1249, more +81.8 (+36.2 to +176.6) of 100; lines confirmed 774 of 2492 and 2026 of 5158 = 39.3 (24.7 to 55.6); as reliable +69.2
+  without SOCAL N: half-minutes 858 and 1245, more +51.7 (+12.6 to +122.8) of 100; lines confirmed 937 of 2339 and 2006 of 4875 = 41.1 (25.4 to 58.3); as reliable +45.1
+  without one recorder, more half-minutes: from +49.1 (without socal27_a2) to +81.8 (without socal31_m)
+  without one recorder, lower end of that: from +11.3 (without socal29_a2) to +36.2 (without socal31_m)
+  without one recorder, lines confirmed: from +34.4 (without socal31_e) to +49.8 (without socal26_a2)
+  without one recorder, more, as reliable: from +40.5 (without socal29_a2) to +69.2 (without socal31_m)
+  without one recording, more half-minutes: from +49.7 (without p_socal27_a2_20080811_123116) to +71.6 (without p_socal31_m_20090207_023730)
+  without one recording, lower end of that: from +13.6 (without p_socal27_a2_20080811_123116) to +30.0 (without p_socal31_m_20090207_023730)
+  without one recording, lines confirmed: from +39.0 (without p_socal29_a2_20081102_000002) to +46.1 (without p_socal26_a2_20080617_173232)
+  without one recording, more, as reliable: from +45.5 (without p_socal29_a2_20081025_025730) to +61.1 (without p_socal31_m_20090207_023730)
+5 WAVES, days in their order
+  old: 40 days of 10 recorders; steepness +0.28, chance 0.0649 by lot, 0.0763 in order; height +0.22, chance 0.1175 by lot, 0.1125 in order
+  new: 34 days of 10 recorders; steepness +0.33, chance 0.0512 by lot, 0.0840 in order; height +0.60, chance 0.0013 by lot, 0.0007 in order
+6 THE KNOWN LINES AT THE PACIFIC ISLANDS, version 3 and the version with three mends
+  all, 187 recordings: half-minutes 2330 and 3053, more +28.4 (+16.7 to +42.6) of 100; lines confirmed 2556 of 4069 and 4239 of 8999 = 47.1 (35.7 to 59.7); as reliable -0.9 (-16.5 to +26.4)
+    version 3: 2556 of 4069 lines confirmed = 62.8; follows, but as much at twice the delay 211
+  without the six flagged ones, 181 recordings: half-minutes 2295 and 3017, more +30.3 (+18.6 to +44.7) of 100; lines confirmed 2520 of 4017 and 4193 of 7090 = 59.1 (54.0 to 64.1); as reliable +20.8 (+4.7 to +39.5)
+    version 3: 2520 of 4017 lines confirmed = 62.7; follows, but as much at twice the delay 199

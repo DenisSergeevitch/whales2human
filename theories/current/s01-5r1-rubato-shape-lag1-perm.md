@@ -29,6 +29,10 @@ Strictly within `5R1` codas in `S01`, does final-to-opening ratio `ln(ICI4 / ICI
 
 **Date normalization, `G2` unit-date grouping, one-copy sensitivity, and catalogue-order scope:** Both `score.py` and `check.py` normalize `/` and `-` date separators (`48` calendar dates, `1364` pairs, `P1 = 0.2436`) and compute `G2` within each `(unit, calendar_date)` before averaging across dates within unit (`10` units, `1360` pairs, `G2 = 0.2817`, `p = 0.0013`). Keeping one copy per linked call in `tools/coda-pairs.csv` (`100` later-listed duplicate rows dropped) yields `P1 = 0.2438` across `1264` pairs (`48` calendar dates, `p = 0.0001`). Because `codaNUM2018` need not follow acoustic onset order, all lag-1 findings are strictly bounded to adjacency in the filtered catalogue.
 
+**By the clock (added 29 December 2026, [#4716](https://github.com/DenisSergeevitch/whales2human/pull/4716)).** `S01` is not in time order. Its rows of 2005 to 2010 are sorted by number of clicks ([T-1459](../failed/session-trend.md)), those of 2014 to 2016 by whale inside a bout ([#4681](https://github.com/DenisSergeevitch/whales2human/pull/4681)). On 353 matched `5R1` calls of 2014 to 2016 (10 dates, one tag per date) the date-level score `P1` is **`0.321` by the clock of `S19A`** and `0.413` in list order. It stays above zero by the clock (exact sign flips, p = 0.0020). On 10 dates the difference between the two orders is less sure (p = 0.0605). We have no clock for the earlier years. `G2` was not repeated. [Check](../../experiments/s01-clock-neighbors/README.md)
+
+**Within the same wearer and minute (31 December 2026, [#5399](https://github.com/DenisSergeevitch/whales2human/pull/5399)).** The [local-control follow-up](../failed/wearer-5r1-shape.md) found a mean shape difference of 0.145371 for 93 adjacent wearer pairs and 0.140058 when ratios were reassigned within the same wearer's one-minute bout blocks. The improvement was −0.005313 (95% date interval −0.016861 to +0.003738), below the frozen +0.02 target. This estimates excess similarity over a local control on eight reused S19A dates.
+
 ## Reproduction
 
 ```bash

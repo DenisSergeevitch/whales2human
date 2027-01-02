@@ -10,7 +10,11 @@ You hear one sperm whale hunt. What can you say about the next minutes of anothe
 
 So the clicks of one hunting whale tell something about *where* others hunt, and nothing we could find about what one of them does next.
 
+> **Timing check, 29 December 2026.** On these same 3,439 rows (1,611 target minutes), even the most damaging rearrangement of the companion's estimates within each ordered pair leaves **20.41% of squared error saved**, against 21.28% in recorded order. Keeping only the first estimate changes the distribution and saves 17.03%. With the target's depth and vertical speed included, the gain from updating over remembering is uncertain. [Calculation and limits](depth-order.md) · @ivan-magda, [#5065](https://github.com/DenisSergeevitch/whales2human/pull/5065).
+
 > **Added on 28 December 2026.** The 21% is not shown to be about the same minutes. On the 1,551 forecasts that have both comparisons, a whale heard 20 to 90 minutes earlier takes away 12.5% and the companion 19.5%, a difference of +7.0% (-2.5 to +16.8) ([T-4486](../theories/current/depth-companion-hour.md), @cheack).
+
+> Keeping the [same pair and its measured depths](../theories/current/same-pair-clock.md), independent assignment of minutes saved 19.32% against 19.47% at the original times on those 1,551 targets. The earlier-track comparison above still leaves the lead uncertain.
 
 > **Corrected twice on 27 December 2026.** The program averaged directions as plain numbers, which goes wrong across 180 degrees. Mended, no score of the straight lines moves by more than two points, none of the learner by more than three, and no verdict changes. It also left out part of the whales heard [exactly 20 minutes earlier](#exactly-20-minutes). That touches only the rows on earlier whales. **One of them is withdrawn: an earlier whale is not shown to foretell the pace alone.** The summary, the figure, the first table and the table on earlier whales show the mended numbers, the [first ones are kept below](#directions-averaged-wrongly). The other tables above that section are as first published.
 
@@ -47,7 +51,9 @@ Rule 2 asked about a whale that moves a fifth of the way to what its companion j
 | Speed up or down | 5.1% | 0.1% |
 | Click pace | 10.5% | 0.7% |
 
-**Excluded for all four, but only by this straight-line test.** The learner below was tried on the same reaction and leaves it open for both speeds: up or down reaches +5.4% against a planted 4.1%, and for the sideways speed we took the exclusion back. For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
+> **Corrected on 1 January 2027: the sideways speed is no longer excluded.** The planted whales moved towards the *measured* value of their companion, errors included, and a real whale can only follow the true one. Two recorders that heard the same whales show how large the errors are. A whale that closes a fifth of the **true** gap would have added 3.0% (2.5 to 4.4) in the sideways speed, not 9.0%, where up to 3.9% was found: **we cannot tell.** One that closes a tenth **could have hidden**, 2.5% (2.2 to 3.1). For the speed up or down (3.0%), the depth (7.6%) and the click pace (9.6%) a fifth is still excluded. A tenth is for depth and pace, and not for the speed up or down. No forecast above changes, and no whale is shown to follow. [T-5544](../theories/current/true-gap.md), @rashevskiivv, [#5544](https://github.com/DenisSergeevitch/whales2human/pull/5544).
+
+**First published: excluded for all four, but only by this straight-line test.** *Corrected above.* The learner below was tried on the same reaction and leaves it open for both speeds: up or down reaches +5.4% against a planted 4.1%, and for the sideways speed we took the exclusion back. For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
 
 ## A learner finds no more than a straight line
 
@@ -110,6 +116,9 @@ What is usual at the place came from recordings that had ended before, as it sho
 - **The learner:** depth +0.1% (-0.1 to 0.4) and pace -0.3% (-1.1 to 0.6), excluded as before. **Sideways speed +3.7% (-3.2 to 11.3)** against 12.0% for a planted reaction. A number that moves by four points when details change cannot carry a verdict that hangs on less than one. We take this exclusion back. Speed up or down +3.0% (-1.2 to 8.5), open as before.
 
 **On the days:** a day here is a day of one recorder, 239 of them for the pace. The two parts share no recording. But 14 of the 225 dates of the pace test are also dates of other recorders that gave the strengths. Without them one other whale tells -0.2% (-4.4 to 3.6) of the pace.
+
+A [later comparison at 5–<15°](../experiments/t2331-near-bearing-sideways/README.md) found only 12 fitting issues on six dates and 67 evaluation issues on 13 dates. It could not establish that recent sideways motion adds more than an older trace from the same candidate.
+
 
 ## Directions averaged wrongly
 

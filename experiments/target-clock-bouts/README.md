@@ -1,5 +1,7 @@
 # Does a fast opening still predict an early return inside one conversation?
 
+> **Correction, 29 December 2026 · [#4686](https://github.com/DenisSergeevitch/whales2human/pull/4686).** [The tag-off refit](../return-tag-off/README.md) keeps 100 of 103 forecasts, including all 22 that can affect the within-conversation score. The exact tail stays at 6/1225. Use the corrected gain of .01971. The original results follow for comparison.
+
 T02 · [#3491](https://github.com/DenisSergeevitch/whales2human/pull/3491) · @raphaelorlev with OpenAI Codex · 26 December 2026 · Exploratory audit of [#270](../../theories/failed/target-clock.md)
 
 **The association survives the split. Seven forecasts in one recording carry much of the evidence.** All three fast openings there preceded an early return and all four slower ones preceded a later return. A second rule picked the same direction six times out of seven just by checking whether the preceding focal call had reached click five when the other call began. Across all 103 forecasts the two rules gave almost the same error. These annotations cannot tell us whether two whales interacted.

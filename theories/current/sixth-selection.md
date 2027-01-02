@@ -45,6 +45,8 @@ Hold the original call boundaries fixed. The following comparison changes only w
 
 Each added view gets zero probability from both forecasts. On the original 189, refitting with both changes eight augmented probabilities. **One view already reverses the sign.** Counting the second changes the gain by only .000008. This is a training sensitivity, as in the [separate movement audit](../failed/prefix-veto.md). The disputed attribution remains unresolved. We cannot treat both views as independent evidence.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the original gain is a loss already, −0.000475 on 185 returns in place of +0.000165 on 189. Both disputed views make it larger, −0.001569. The attribution stays open.
+
 ### One recorder at a time
 
 On one recorder, hide every later mark and use the latest visible A ending before B starts, even if it is only a fragment. Four more returns enter (45, 121, 123 and 3229), all continuations. Of the original 189, only 1804 changes its A indicator. Line 1802 lists six clicks but the fifth interval is zero, so the visible series stops at five. With refitting, 45 of 189 augmented probabilities change. On line 1804 the probability drops from 2/15 to 1/15. B continued, so both forecasts missed. Across 1,074 usable prefixes, changing B's suffix and inserting starts at and after decision changed zero local selections or feature vectors. This grants the supplied labels up to that point.

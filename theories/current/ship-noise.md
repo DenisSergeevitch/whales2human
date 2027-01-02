@@ -70,6 +70,8 @@ The bootstrap intervals exclude zero and the label rotation does not. The
 rotation is the planned test. It keeps ship passes as runs, and with 26
 noise bouts in a handful of runs it has little room.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) both bootstrap intervals include zero: −0.048 to +0.006 for overlaps, with a difference of −0.013 in place of −0.029, and −0.048 to +0.123 for turns, with +0.019 in place of +0.066. A rotation does as much in 36% and 57% of draws, in place of 18% and 15%. Cuts at other codas of the same recordings do so less often: on 20 such copies the interval for overlaps includes zero in 4 and the one for turns in 7. The answer stays inconclusive.
+
 ## By date
 
 Seven dates have both conditions.

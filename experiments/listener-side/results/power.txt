@@ -1,0 +1,25 @@
+codas credited to the wearer of a paired tag: 1107
+caller codas: 925
+- companion's tag not on: 189
+- under five clicks or a click entered twice: 49
+- caller's record too short: 31
+- credited to both wearers: 102
+caller-listener cases: 818
+
+date  cases caller codas blocks | fast: B shallow, sinking, other deep | slower: the same | measured clock, listed on B
+061   349   349   18 | 20 38 4 110 63 114 | 349 0
+078   126    63    6 | 9 0 13 97 0 7 | 126 10
+090   114   114   14 | 0 38 1 38 5 32 | 114 100
+091    96    96    9 | 6 72 0 18 0 0 | 96 61
+100    69    69    5 | 3 0 7 23 12 24 | 0 0
+114    27    27    4 | 0 0 7 12 7 1 | 0 0
+119    37    37    5 | 0 0 0 16 0 21 | 37 36
+
+THREE OF THE FOUR REQUIREMENTS: size, whole dates, without the best date. Rotated flags are not run. 2000 rounds
+11 of 61 blocks hold fast and slower openings
+nothing; B's sinking moves the log odds by 0: three requirements met 0.01, gain above zero 0.22, rounds with both outcomes in a block 0
+nothing; B's sinking moves the log odds by 1.5: three requirements met 0.01, gain above zero 0.21, rounds with both outcomes in a block 1973
+half of W02; B's sinking moves the log odds by 0: three requirements met 0.13, gain above zero 0.70, rounds with both outcomes in a block 1980
+half of W02; B's sinking moves the log odds by 1.5: three requirements met 0.17, gain above zero 0.74, rounds with both outcomes in a block 1999
+W02 as published for deep first calls; B's sinking moves the log odds by 0: three requirements met 0.93, gain above zero 1.00, rounds with both outcomes in a block 2000
+W02 as published for deep first calls; B's sinking moves the log odds by 1.5: three requirements met 0.91, gain above zero 1.00, rounds with both outcomes in a block 2000

@@ -2,7 +2,7 @@
 
 **We still do not know.** At three recorders on the sea floor at Blake Escarpment, off the south-eastern United States, we looked for codas in a table of clicks. We found 112 coda-like runs, against 16 when the same clicks run backwards in time. But the plan asked for more: more forwards than backwards in clearly most encounters. It was 16 encounters against 9 (p = .23). So by the plan we did not score what the hunting whales there did, and **we have not looked at it**.
 
-26 December 2026 · @sergey-nechaev with Claude Code (Claude Opus 5.6) · [#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090) · [Plan](../../experiments/coda-hunters/plan.md), [public before the clicks of these recorders were opened](https://github.com/sergey-nechaev/whales2human/tree/78e1cb3fe8cdd0554001bb83345b4940ebb2d8dc/experiments/coda-hunters) · [Every run found](../../experiments/coda-hunters/codas.csv) · [Outputs](../../experiments/coda-hunters/results) · [Replay](../../experiments/README.md#t-3090-hunting-whales-and-codas) · No person has checked it.
+26 December 2026 · @sergey-nechaev with Claude Code (Claude Opus 5.6) · [#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090) · [Plan](../../experiments/coda-hunters/plan.md), [public before the clicks of these recorders were opened](https://github.com/sergey-nechaev/whales2human/tree/78e1cb3fe8cdd0554001bb83345b4940ebb2d8dc/experiments/coda-hunters) · [Every run found](../../experiments/coda-hunters/codas.csv) · [Outputs](../../experiments/coda-hunters/results) · [Replay](../../experiments/README.md#t-3090--hunting-whales-and-codas) · No person has checked it.
 
 ## What was counted
 

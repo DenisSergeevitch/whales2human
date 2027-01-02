@@ -56,27 +56,27 @@ Pooling a single slope `beta` does not imply uniform scaling across every whale 
 
 | Category | Cell | `n` | Dates | `beta_c` | Pearson `r_c` |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Largest | `5586|1+1+3` | 275 | 1 | +0.5617 | +0.7797 |
-| Largest | `5151|1+1+3` | 213 | 3 | +0.5307 | +0.8826 |
-| Largest | `5560|1+1+3` | 105 | 1 | +0.6126 | +0.5755 |
-| Largest | `5759|5R1` | 45 | 2 | +0.5289 | +0.2720 |
-| Largest | `5586|5R1` | 42 | 1 | +0.6624 | +0.5802 |
-| Lowest slope | `5720|5R1` | 12 | 1 | −1.2923 | −0.5871 |
-| Lowest slope | `5987|5R1` | 25 | 2 | −0.9548 | −0.3710 |
-| Lowest slope | `5560|5R1` | 23 | 1 | −0.5271 | −0.4202 |
+| Largest | `5586\|1+1+3` | 275 | 1 | +0.5617 | +0.7797 |
+| Largest | `5151\|1+1+3` | 213 | 3 | +0.5307 | +0.8826 |
+| Largest | `5560\|1+1+3` | 105 | 1 | +0.6126 | +0.5755 |
+| Largest | `5759\|5R1` | 45 | 2 | +0.5289 | +0.2720 |
+| Largest | `5586\|5R1` | 42 | 1 | +0.6624 | +0.5802 |
+| Lowest slope | `5720\|5R1` | 12 | 1 | −1.2923 | −0.5871 |
+| Lowest slope | `5987\|5R1` | 25 | 2 | −0.9548 | −0.3710 |
+| Lowest slope | `5560\|5R1` | 23 | 1 | −0.5271 | −0.4202 |
 
 ### S01 Primary (`(IDN, CodaType)`): Largest Cells and Negative-Slope Counterexamples
 
 | Category | Cell | `n` | Dates | `beta_c` | Pearson `r_c` |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Largest | `5586|1+1+3` | 270 | 1 | +0.5681 | +0.7959 |
-| Largest | `5151|1+1+3` | 217 | 3 | +0.5360 | +0.8803 |
-| Largest | `5722|4D` | 169 | 13 | +0.2390 | +0.1562 |
-| Largest | `5560|1+1+3` | 156 | 8 | +0.5764 | +0.7689 |
-| Largest | `5978|1+1+3` | 130 | 6 | +0.4359 | +0.8164 |
-| Lowest slope | `5720|5R1` | 12 | 1 | −1.2923 | −0.5871 |
-| Lowest slope | `5987|5R1` | 58 | 6 | −0.7741 | −0.3081 |
-| Lowest slope | `5562|5R1` | 66 | 5 | −0.6993 | −0.3846 |
+| Largest | `5586\|1+1+3` | 270 | 1 | +0.5681 | +0.7959 |
+| Largest | `5151\|1+1+3` | 217 | 3 | +0.5360 | +0.8803 |
+| Largest | `5722\|4D` | 169 | 13 | +0.2390 | +0.1562 |
+| Largest | `5560\|1+1+3` | 156 | 8 | +0.5764 | +0.7689 |
+| Largest | `5978\|1+1+3` | 130 | 6 | +0.4359 | +0.8164 |
+| Lowest slope | `5720\|5R1` | 12 | 1 | −1.2923 | −0.5871 |
+| Lowest slope | `5987\|5R1` | 58 | 6 | −0.7741 | −0.3081 |
+| Lowest slope | `5562\|5R1` | 66 | 5 | −0.6993 | −0.3846 |
 
 **Counterexample note:** In `S19A_FOCAL_BY_IDN_TYPE`, the steepest negative slopes occur in `5R1` cells (`5720|5R1`, `5987|5R1`, `5560|5R1`), whereas `1+1+3` cells show consistently strong positive slopes (`+0.45` to `+1.73`). Similar type-specific heterogeneity appears in `S01_NAMED_BY_IDN_TYPE` (`36/47` cells positive; `11/47` negative). Thus, the pooled `beta ≈ 0.55–0.61` is an average over genuinely heterogeneous coda-type and individual slopes, not a universal constant.
 

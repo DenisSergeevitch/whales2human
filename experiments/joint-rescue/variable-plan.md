@@ -1,0 +1,20 @@
+# T-4992 · Change the number of loud arrivals
+
+29 December 2026 · @eugeneasib with OpenAI Codex · [First trial and failures](https://github.com/eugeneasib/whales2human/blob/6338e20640d8c12040f516641a35e9ac48516163/experiments/joint-rescue/free.md)
+
+**What motivated this follow-up.** Wide trained on one conspicuous rival. Its hit counts collapsed when the rival was removed or a second one appeared. Trimming five peaks may remove genuine target evidence. A detector can also reject the entire range of scores produced by quiet backgrounds. This second trial changes both training and features. No field inference. The first test remains a failure of both overall criteria.
+
+**One change of training distribution, one change of features.** Use the [same generator](freefield.py). Fit on 4,000 new pairs per panel and arm in arm-major order (Free 60000–63999, Linked 64000–67999, Double 68000–71999, Silent 72000–75999), N before V within each arm. These training indices are disjoint between arms. Keep the [same fitting code](free_test.py) with weight .05 on strong positive windows only. No generator metadata as predictors.
+
+- Wide remains frozen at its prior training and cutoff. Its original 308 features are calculated on the same new examples.
+- Mix82 fits only the 82 new features from the first trial, with the varied training above.
+- Variable fits those same features plus [90 summaries](variable.py). Take the twelve highest separated peaks on a normalized array energy envelope. Scan the remaining window after excluding neighborhoods of peaks above 4.8 or 6 times the channel scale, and also scan the untrimmed window. For each of these three paths retain pooled peak and gap statistics for both total amplitude and a direct beam penalized by off-direction energy. The original fixed trim is still present among the first 82. Variable versus Mix82 holds training fixed.
+- Calibrate Mix82 and Variable on 4,000 pairs at 80000–83999 per panel and arm. Use strict exceedance of each rule's single maximum 21st highest negative over all eight cells. No recalibration on test. We began generating training and calibration features before posting this plan. No scores on the new test range were used in design. The old 40000 range is for development or checks only.
+
+**Fresh evaluation, indices 90000–97999** reused across arms within panel, 4,000 weak and 4,000 strong per cell. All negatives count. Lock these checks before generating those pairs.
+
+1. Can Variable repair both extreme conditions? Compare Variable versus Wide weak hits on Silent and Double in N and V. Require all four paired lower limits to be positive, plus Variable at or below 1% alarms overall and on weak negatives in all eight cells. Use [the previous exact paired difference construction](free-plan.md) with one-sided tail .05/8 per limit. Count strong hits to expose tradeoffs. Also report the best retrospective Wide weak count at Variable's overall alarm budget per cell, with strict thresholding and tied scores kept together. This retrospective diagnostic cannot be used for deployment.
+2. Separately test whether Variable keeps the average weak rate stable under the Linked versus Free timing intervention. Both simultaneous intervals must lie strictly inside ±2 percentage points using the same two-panel procedure as before. Report the number of changed decisions to guard against offsetting gains and losses.
+3. Describe the minimum and maximum weak rate over all four arms per panel, the fraction of weak targets detected under every arm and the number found under at least one. Also test Side and Same at the first 2,000 indices per panel descriptively. No success claim about all interference from a pass on one contrast. A small timing difference can still conceal very poor recall, and the original goal remains 50%.
+
+Intervals are conditional on fixed fitted rules and independent artificial pairs within cell. Limits refer to two separate families. Empirical alarm caps do not guarantee future alarm rates. No animal recordings or project status change.

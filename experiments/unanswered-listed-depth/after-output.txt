@@ -1,0 +1,12 @@
+time on the whale, 21 tags: shallower than 2 m 0.209, 2 to 200 m 0.182, deeper 0.609 (154.2 h)
+her first codas of the pairs, by depth at their start: 0.057, 0.880, 0.063 (1148 codas)
+the same with the depth record moved by 10 to 60 minutes, 200 draws: 0.215, 0.215, 0.571; share at 2 to 200 m at most 0.240
+missing 7.5% of single codas, planted +0.00: beyond chance 0.060, called no 0.940
+missing 7.5% of single codas, planted +0.10: beyond chance 0.983, called no 0.018
+missing 7.5% of single codas, planted -0.10: beyond chance 0.980, called no 0.020
+missing 9% of whole exchanges, planted +0.00: beyond chance 0.065, called no 0.935
+missing 9% of whole exchanges, planted +0.10: beyond chance 0.975, called no 0.025
+missing 9% of whole exchanges, planted -0.10: beyond chance 0.980, called no 0.020
+missing 20% of single codas, planted +0.00: beyond chance 0.062, called no 0.938
+missing 20% of single codas, planted +0.10: beyond chance 0.938, called no 0.062
+missing 20% of single codas, planted -0.10: beyond chance 0.965, called no 0.035

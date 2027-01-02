@@ -33,6 +33,8 @@ Does each overlapping coda sound like the whale it is credited to when that whal
 
 **Single clicks:** 22 of 1,043 read like the partner, against 3.1 expected. The excess is 1.8% (0.1 to 3.7%), against a limit of 1.5%. **Undecided.**
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) it is 16 of 950, an excess of 1.4% (0.1 to 3.4%). The estimate is below the limit of 1.5% now and its range is not, so the test stays undecided. It is 81 of 304 pairs with at least 3 lone codas, 49 of 200 with 5, 22 of 70 with 10 and none with 20, because a conversation holds fewer lone codas than the whole file. 27%, 24% and 31% show neither a fall nor the steady rise of before. On twenty copies cut at other codas of that day the share is higher with 10 than with 3 in 19, as it was.
+
 Two things to know about these numbers:
 
 - **One small date carries the other nine.** Six of the ten pairs that sound like one whale are from 12 April 2016, which has 8 pairs. The measure breaks down there: it gives a "false share" of 436%. Without that date the share is 3% (−5 to 17%), 4 of 94 pairs. We chose this cut after the score, and it does not change the verdict.
@@ -170,6 +172,8 @@ would also suffice, narrowly. This assumes every previous protection
 holds. An echo can come from a different direction. The count concerns
 a fixed benchmark, not proof of an answer, anticipation or two
 animals. The original failed transfer to other years stands.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) it takes any seven, and with the joined codas cut apart too any nine.
 
 ## Limits
 

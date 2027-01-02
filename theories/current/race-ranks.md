@@ -9,6 +9,24 @@ observed counts to numerical precision, even if neither side changes
 its own clock. The rule must treat the two sides differently. And it
 cannot also match the number of early wins.**
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+all three sentences hold. With the joined codas cut apart too the last
+one no longer follows: the marginal-only bound, now 40.03, does not
+exclude the 41 early wins that are seen. A narrower model, which keeps
+each starter's delay the same with or without the other, may still do
+so. @weals-theater checks that in
+[#4977](https://github.com/DenisSergeevitch/whales2human/pull/4977).
+The planned 64-bin fit, which missed by 0.185 points, then matches
+both counts too. Two different sides stay necessary: a rule that
+treats them alike gives C at least 43.9% of the joined cases, and
+37.6% are seen.
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the first sentence no longer holds on the published rows. No rule of this kind comes closer than 0.80 points to both rates, now 98 of 262 and 321 of 540, and the finest grid of 4,096 intervals misses by 0.84. The cut of the recordings does it, not the numbers of the whales. Cuts at other codas of the same recordings mostly leave a match: on 16 of 20 such copies a rule meets both rates, and on the other four the finest grid misses by 0.005 to 0.52 points. With the joined codas cut apart as well both counts are matched again, at 128 intervals. The planned 64-interval fit misses in the first case and matches in the second, as before.
+
+*A correction of our note of 29 December:* with every click listed once the first sentence holds only nearly. The [finer fit](../../experiments/race-ranks/refine.py) has the two published rates written in, and we had compared with those. Against the rates of the repaired rows, 98 of 263 and 325 of 547, the finest grid misses by 0.04 points, and no rule of this kind meets both exactly.
+
 ## What changes when two waits are paired?
 
 In [@venglov’s T-1806](after-overlap.md) a coda marked as coming from

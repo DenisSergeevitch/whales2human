@@ -1,0 +1,6 @@
+ALL FOUR REQUIREMENTS, 200 rounds, 99 rotations · nothing; B's sinking moves the log odds by 0: three met 0.005, all four met 0.005
+ALL FOUR REQUIREMENTS, 200 rounds, 99 rotations · nothing; B's sinking moves the log odds by 1.5: three met 0.010, all four met 0.005
+ALL FOUR REQUIREMENTS, 200 rounds, 99 rotations · half of W02; B's sinking moves the log odds by 0: three met 0.170, all four met 0.165
+ALL FOUR REQUIREMENTS, 200 rounds, 99 rotations · half of W02; B's sinking moves the log odds by 1.5: three met 0.165, all four met 0.165
+ALL FOUR REQUIREMENTS, 200 rounds, 99 rotations · W02 as published for deep first calls; B's sinking moves the log odds by 0: three met 0.945, all four met 0.945
+ALL FOUR REQUIREMENTS, 200 rounds, 99 rotations · W02 as published for deep first calls; B's sinking moves the log odds by 1.5: three met 0.925, all four met 0.925

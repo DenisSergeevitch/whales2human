@@ -119,10 +119,10 @@ Splitting Primary A at `4.0°` (post hoc, raised at review of `#1475`) shows tha
 | --- | --- | --- | --- | --- |
 | **2A. Own-cycle stratified Cox (455 intervals, 375 starts)** | **`(0.20, 1.00] s`** | `O = 14`, `E_own = 17.38` (`HR_lag = 0.741`) | `O = 20`, `E_own = 22.10` (`HR_lead = 0.850`) | **`HR_lag / HR_lead = 0.871` (LOLO CI `0.135–5.621`; uninformative)** |
 | 2A. Own-cycle stratified Cox (secondary) | `(0.05, 1.00] s` | `O = 19`, `E_own = 22.56` (`HR_lag = 0.777`) | `O = 23`, `E_own = 25.89` (`HR_lead = 0.817`) | `HR_lag / HR_lead = 0.950` (LOLO CI `0.205–4.403`; uninformative) |
-| **2B. Size-ordered IPI (`|ΔIPI| ≥ 0.25 ms`)** | `0.05–1.00 s` | Small-after-Large: **5** | Large-after-Small: **5** | Exact `p = 1.0000` (uninformative, `n = 10`) |
-| 2B. Size-ordered IPI (`|ΔIPI| ≥ 0.25 ms`) | `0.20–1.00 s` | Small-after-Large: **4** | Large-after-Small: **4** | Exact `p = 1.0000` (uninformative, `n = 8`) |
-| **2C. Loudness-ordered (`|Δlevel| ≥ 3 dB`, `#748`/`#1033`)** | `0.05–1.00 s` | Loud-after-Quiet: **14** | Quiet-after-Loud: **8** | Exact `p = 0.2863` (uninformative, `n = 22`) |
-| 2C. Loudness-ordered (`|Δlevel| ≥ 3 dB`) | `0.20–1.00 s` | Loud-after-Quiet: **13** | Quiet-after-Loud: **5** | Exact `p = 0.0963` (uninformative, `n = 18`) |
+| **2B. Size-ordered IPI (`\|ΔIPI\| ≥ 0.25 ms`)** | `0.05–1.00 s` | Small-after-Large: **5** | Large-after-Small: **5** | Exact `p = 1.0000` (uninformative, `n = 10`) |
+| 2B. Size-ordered IPI (`\|ΔIPI\| ≥ 0.25 ms`) | `0.20–1.00 s` | Small-after-Large: **4** | Large-after-Small: **4** | Exact `p = 1.0000` (uninformative, `n = 8`) |
+| **2C. Loudness-ordered (`\|Δlevel\| ≥ 3 dB`, `#748`/`#1033`)** | `0.05–1.00 s` | Loud-after-Quiet: **14** | Quiet-after-Loud: **8** | Exact `p = 0.2863` (uninformative, `n = 22`) |
+| 2C. Loudness-ordered (`\|Δlevel\| ≥ 3 dB`) | `0.20–1.00 s` | Loud-after-Quiet: **13** | Quiet-after-Loud: **5** | Exact `p = 0.0963` (uninformative, `n = 18`) |
 
 ---
 

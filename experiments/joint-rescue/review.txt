@@ -1,0 +1,42 @@
+N add S X M 38c3dd67d6cb024c f9b420bc59e93d7e 727823e0cf498567
+miss gain weak baseline_FP added_FP total_FP 2117 587 51 2640 4 2644
+V add S X M c60c34889248d555 e2b569908ac930a1 becd6f90cfaadc6b
+miss gain weak baseline_FP added_FP total_FP 960 157 12 3975 3 3978
+SX common cutoff 0.9950054070386335 limit 40
+N FP weak_FP weak_hits strong_hits 39 16 16 32
+V FP weak_FP weak_hits strong_hits 5 1 3 9
+SX common cutoff 0.9925296328428322 limit 20
+N FP weak_FP weak_hits strong_hits 53 20 19 54
+V FP weak_FP weak_hits strong_hits 37 16 17 23
+M common cutoff 0.8762359465326037 limit 40
+N FP weak_FP weak_hits strong_hits 40 23 226 1490
+V FP weak_FP weak_hits strong_hits 37 15 114 1096
+M common cutoff 0.8801238516112493 limit 20
+N FP weak_FP weak_hits strong_hits 37 20 221 1481
+V FP weak_FP weak_hits strong_hits 34 14 112 1087
+N SX at .5 FP weak_FP weak_hits strong_hits 2146 989 979 1359
+N M at 0.27717120184885374 FP weak_FP weak_hits strong_hits 2146 1221 1700 1979
+N matched on 4000 backgrounds, weak gain 162.58916
+N matched on 2000 backgrounds, weak gain 83.62883
+V SX at .5 FP weak_FP weak_hits strong_hits 3177 1561 1583 1694
+V M at 0.20410185489786797 FP weak_FP weak_hits strong_hits 3177 1788 1923 1974
+V matched on 4000 backgrounds, weak gain 18.60115
+V matched on 2000 backgrounds, weak gain -7.49124
+S training alerts changed fixed refit 0 93
+X training alerts changed fixed refit 0 75
+Strict first 40 pairs per panel reproduced
+N transfer SX FP weak_FP weak_hits strong_hits 33 13 12 32
+N transfer M FP weak_FP weak_hits strong_hits 37 16 198 1480
+background SX 00 01 10 11 3967 33 0 0
+target SX 00 01 10 11 3956 44 0 0
+weak SX 00 01 10 11 1988 12 0 0
+V transfer SX FP weak_FP weak_hits strong_hits 1 1 3 7
+V transfer M FP weak_FP weak_hits strong_hits 41 18 130 1143
+background SX 00 01 10 11 3999 1 0 0
+target SX 00 01 10 11 3990 10 0 0
+weak SX 00 01 10 11 1997 3 0 0
+N level n excluded 1191 809 median_dB -26.45285
+FP half base twice gains losses 8 10 123 940 818 1 lower 0.607272
+V level n excluded 1186 814 median_dB -26.29073
+FP half base twice gains losses 8 14 69 734 667 2 lower 0.481837
+Level test passed in both panels: True

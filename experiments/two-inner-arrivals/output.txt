@@ -1,0 +1,10 @@
+continuous guard 0.694595 refined 0.26735
+n=0 3 (-7, 0) (-7, 0) rejected 42 of 64
+w 0.5 quarter 7753 three_quarters 7758 baseline 50515 limit 3 rejected 27235 fraction 0.539147
+post-plan limit 3 rejected 27235 survived controls 8040
+at least one in five rejected True
+n=0 4 (-7, 1) (-7, 1) rejected 42 of 81
+n=0 3 (-7, 1) (-7, 1) rejected 56 of 81
+w 0.6 quarter 8335 three_quarters 8342 baseline 57746 limit 4 rejected 26692 fraction 0.462231
+post-plan limit 3 rejected 32580 survived controls 8040
+post-plan strict witness (0, -90, -264, -345) residual -3

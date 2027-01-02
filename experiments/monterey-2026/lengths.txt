@@ -1,0 +1,16 @@
+6,819 trains on 454 days in 101 visits, 5,377 with 16 loud clicks, 1763 of them with a spacing
+a whale is measured on 168 days in 48 visits, one with 7 ms or more on 146 days in 44 visits
+winter: 473 trains with 7 ms or more. Two of one day are alike in 59% (93 days). With the spacings changing places between the days 25%, at most 30% in 97.5% of the drawings
+   20 visits, spacing 8.30 ms, 7.6 to 8.9, length 16.2 or 16.1 m, from 15.3 or 15.4 m to 16.9 or 16.6 m
+summer: 574 trains with 7 ms or more. Two of one day are alike in 59% (118 days). With the spacings changing places between the days 27%, at most 31% in 97.5% of the drawings
+   24 visits, spacing 8.42 ms, 7.0 to 9.1, length 16.3 or 16.2 m, from 14.6 or 14.9 m to 17.2 or 16.8 m
+BY THE RULE: large whales are measured again, in winter and in summer
+winter less summer -0.13 ms (95% limits -0.41 to +0.18). BY THE RULE: open
+all days. Trains with loud clicks, and those with a large spacing: fast 563 and 60, middle 1432 and 290, slow 3382 and 697
+   under 0.6 s a large spacing is 0.52 times as common as over 0.8 s (95% limits 0.34 to 0.71)
+   BY THE RULE: less often in fast trains
+   33% of the trains with a large spacing have a pace of 0.8 s or less (95% limits 28 to 39%). BY THE RULE: often
+   drawings without an answer: 0.0% and 0.0%. COUNTED AGAINST THE CLAIM: less often in fast trains, often
+days on which the OTHER trains measure a large whale, told beside it. Trains with loud clicks, and those with a large spacing: fast 141 and 36, middle 728 and 197, slow 1892 and 484
+   under 0.6 s a large spacing is 1.00 times as common as over 0.8 s (95% limits 0.74 to 1.25)
+other days with a measured spacing: {'2023-01-31': 2.3, '2023-02-17': 2.0, '2024-03-28': 2.7, '2024-04-15': 3.1, '2025-06-01': 6.7, '2025-06-28': 6.9, '2025-10-04': 2.4, '2025-11-20': 2.2, '2025-11-21': 2.5, '2025-11-25': 2.1, '2025-12-05': 3.8, '2025-12-18': 3.6, '2026-01-31': 5.1, '2026-02-01': 2.1, '2026-05-29': 5.5, '2026-08-24': 2.2, '2026-11-01': 2.8, '2026-11-07': 6.3, '2026-11-08': 1.9, '2026-11-09': 6.9, '2026-11-14': 7.0, '2026-11-21': 2.1}

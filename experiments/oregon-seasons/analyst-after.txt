@@ -1,0 +1,27 @@
+---- trains, by what the person marked
+                       all  with_16_loud_clicks  with_a_spacing  of_5_ms_or_more
+label                                                                           
+dolphins                51                    4               3                1
+humpback or fin whale   95                    7               3                2
+nothing                507                  126              83               77
+ship                    14                    6               4                4
+sperm whale            561                  382             266              242
+---- the 40 loudest sounds of files without a train
+                       all  with_16_loud_clicks  with_a_spacing  of_5_ms_or_more
+label                                                                           
+dolphins                15                    0               0                0
+humpback or fin whale   15                    0               0                0
+nothing                 60                    0               0                0
+ship                    10                    2               0                0
+of 326 trains with a spacing of 5 ms or more the first and the last half of the clicks agree, too, in 199
+weighted to all files of the table: of 100 with such a spacing the person marked about 39 with sperm whales (156 of an estimated 399)
+files with a train of 5 ms or more: {'sperm whale': 156, 'nothing': 51, 'ship': 3, 'humpback or fin whale': 2, 'dolphins': 1} of {'nothing': 287, 'sperm whale': 213, 'humpback or fin whale': 56, 'dolphins': 39, 'ship': 9}
+---- files marked with nothing, by the hours to the nearest file that the person marked with sperm whales
+               files  flagged  with_16_loud_clicks  of_5_ms_or_more
+hours                                                              
+(-0.001, 0.5]     74       50                   32               24
+(0.5, 2.0]       117       62                   30               19
+(2.0, 6.0]       176       43                    6                5
+(6.0, 24.0]      320       71                    3                0
+(24.0, 999.0]    213       61                   11                3
+unmarked trains on 9 days on which the person marked sperm whales, too: 66 of 74 lie within 0.05 ms of a marked train of the same day. Of a day drawn at random: 40%, as many or more in 0 of 10,000 drawings

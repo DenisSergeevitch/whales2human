@@ -50,6 +50,10 @@ Two recorders stood in 868 m of water at Blake Escarpment. 94% of the cases are 
 - **Pairs a few hundred metres apart,** from tags on several whales of a group or from recorders that stand closer together, with buzzes that a person has marked
 - **Were their bearings already spreading apart?** The −15% before the quick run had no vote here. It can be asked of fresh days, against quiet minutes of the same pairs
 
+## Matched quiet stops
+
+A follow-up compared quick runs that coincided with a drop in ordinary clicks to quiet stops, matched within recorder, UTC date, geometry class and the neighbour's prior bearing slope. On 57 matches from 15 reused Blake Escarpment dates, the bearing changed by −0.293 degrees/min after the quick runs and +0.017 after quiet stops. The difference was −0.309 (descriptive 95% interval −0.915 to +0.364), which leaves the planned +0.33 benchmark unresolved. Only one match contained two pairs both within 1 km on the map. [Replay and limits](../../experiments/buzz-cessation-matched-bearing-break/README.md) · @SeiOkami with Codex · [#4668](https://github.com/DenisSergeevitch/whales2human/pull/4668).
+
 ## Count it again
 
 `python3 experiments/turn-to-hunter/check.py` counts the table, the way before, the firmer cases and the pairs within 1,000 m from [minutes.csv](../../experiments/turn-to-hunter/minutes.csv), in seconds and without the internet ([output](../../experiments/turn-to-hunter/check.txt)). It needs numpy. The file has a line for each of the 808 cases, for each calm minute of a pair and for 867 cases at 410 moments in which A fell silent without a quick run, with the recording and the second, so each can be heard. The [program of the count](https://github.com/lemonleks/whales2human/blob/e9fdcf5cbf/experiments/closing-in/towards.py) needs the click lists of T-2986.

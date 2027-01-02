@@ -1,0 +1,225 @@
+thresholds F0 F1 F2 F3 R
+0 0.66603513626538413 0.66549734636976587 0.68271127213870164 0.70607572952938213 0.74637543809236973
+1 0.70167330827079766 0.75108451460133185 0.74331529752139047 0.67866379838544411 0.71553407948442005
+2 0.68606055473026095 0.76691373407586105 0.74171328522031565 0.69958502960776925 0.70780793930420405
+3 0.71798163159200901 0.76476312481348896 0.76630252722164538 0.67847784275682399 0.77411882434797585
+cal NF max single 2 union 5
+cal ND max single 1 union 2
+cal VF max single 2 union 7
+cal VD max single 2 union 4
+dev
+panel-arm label phase n F0 F1 F2 F3 R
+NF background 0 250 2 3 1 2 0
+NF background 1 250 1 0 1 1 1
+NF background 2 250 1 0 1 1 1
+NF background 3 250 1 0 0 1 1
+NF background votes >= 1 2 5 10 15 20 3 2 1 1 1 0
+NF weak 0 125 5 3 4 3 3
+NF weak 1 125 3 3 4 3 5
+NF weak 2 125 3 3 2 4 5
+NF weak 3 125 3 2 0 4 3
+NF weak votes >= 1 2 5 10 15 20 7 6 6 2 2 0
+NF strong 0 125 17 15 14 12 4
+NF strong 1 125 8 7 7 18 10
+NF strong 2 125 13 4 6 17 12
+NF strong 3 125 12 5 7 20 5
+NF strong votes >= 1 2 5 10 15 20 37 27 14 7 6 0
+ND background 0 250 1 2 0 0 0
+ND background 1 250 0 0 0 1 0
+ND background 2 250 0 0 0 2 0
+ND background 3 250 0 0 0 2 0
+ND background votes >= 1 2 5 10 15 20 6 2 0 0 0 0
+ND weak 0 125 1 1 0 0 0
+ND weak 1 125 0 1 0 2 1
+ND weak 2 125 1 0 0 1 0
+ND weak 3 125 0 1 0 1 0
+ND weak votes >= 1 2 5 10 15 20 3 1 1 0 0 0
+ND strong 0 125 2 0 1 1 0
+ND strong 1 125 2 2 0 6 1
+ND strong 2 125 2 2 2 2 3
+ND strong 3 125 2 0 0 4 0
+ND strong votes >= 1 2 5 10 15 20 10 5 2 1 0 0
+VF background 0 250 2 2 1 0 0
+VF background 1 250 0 0 0 0 2
+VF background 2 250 4 0 0 2 2
+VF background 3 250 1 0 0 0 0
+VF background votes >= 1 2 5 10 15 20 7 4 1 0 0 0
+VF weak 0 125 4 2 1 3 1
+VF weak 1 125 3 1 3 2 3
+VF weak 2 125 3 0 1 1 3
+VF weak 3 125 3 2 1 2 1
+VF weak votes >= 1 2 5 10 15 20 8 5 3 2 1 0
+VF strong 0 125 8 9 9 4 5
+VF strong 1 125 7 4 3 7 8
+VF strong 2 125 8 2 5 6 7
+VF strong 3 125 4 2 3 6 3
+VF strong votes >= 1 2 5 10 15 20 23 15 6 4 3 0
+VD background 0 250 1 0 0 0 0
+VD background 1 250 0 0 0 0 0
+VD background 2 250 0 0 0 0 0
+VD background 3 250 0 0 0 0 0
+VD background votes >= 1 2 5 10 15 20 1 0 0 0 0 0
+VD weak 0 125 1 2 1 1 1
+VD weak 1 125 0 0 0 0 0
+VD weak 2 125 0 0 0 0 0
+VD weak 3 125 0 0 0 1 1
+VD weak votes >= 1 2 5 10 15 20 3 1 1 0 0 0
+VD strong 0 125 0 3 3 1 1
+VD strong 1 125 0 0 1 2 2
+VD strong 2 125 2 1 1 3 2
+VD strong 3 125 0 1 2 2 0
+VD strong votes >= 1 2 5 10 15 20 4 4 3 1 0 0
+cell label lost gained (F0 phase 0 to 1), union extras, unchanged extras, erased
+NF background 1 0 1 - -
+NF weak 2 0 2 2 2
+NF strong 9 0 20 11 11
+ND background 1 0 5 - -
+ND weak 1 0 2 2 0
+ND strong 1 1 8 4 2
+VF background 2 0 5 - -
+VF weak 2 1 4 1 1
+VF strong 2 1 15 10 9
+VD background 1 0 0 - -
+VD weak 1 0 2 0 0
+VD strong 0 0 4 2 2
+weak n 125 cell missed observed product difference
+NF 118 0.94400000 0.58993410 0.35406590
+ND 122 0.97600000 0.92275940 0.05324060
+VF 117 0.93600000 0.72374601 0.21225399
+VD 122 0.97600000 0.93770262 0.03829738
+equal mean 0.95800000 0.79353553 0.16446447
+strong n 125 cell missed observed product difference
+NF 88 0.70400000 0.16534812 0.53865188
+ND 115 0.92000000 0.77171675 0.14828325
+VF 102 0.81600000 0.40515534 0.41084466
+VD 121 0.96800000 0.80424816 0.16375184
+equal mean 0.85200000 0.53661709 0.31538291
+census: background, target counts within negative / mixed / positive
+NF 247 206 3 44 0 0
+ND 244 237 6 13 0 0
+VF 243 219 7 31 0 0
+VD 249 243 1 7 0 0
+budget: units missed P1 P5 P10 P25 first95
+NF 1 453 206 0.454746 0.952693 0.997866 1.000000 5
+NF 19 4899 206 0.042049 0.193366 0.349487 0.659273 70
+ND 1 481 237 0.492723 0.967087 0.998972 1.000000 5
+ND 19 4873 237 0.048635 0.220727 0.392894 0.713382 60
+VF 1 462 219 0.474026 0.960530 0.998518 1.000000 5
+VF 19 4836 219 0.045285 0.206905 0.371155 0.686991 65
+VD 1 492 243 0.493902 0.967455 0.998993 1.000000 5
+VD 19 4974 243 0.048854 0.221621 0.394283 0.715010 60
+N group 248 239 0.963710 1.000000 1.000000 1.000000 1
+V group 250 244 0.976000 1.000000 1.000000 1.000000 1
+check
+panel-arm label phase n F0 F1 F2 F3 R
+NF background 0 1000 11 10 9 7 4
+NF background 1 1000 6 3 1 12 7
+NF background 2 1000 8 3 2 8 6
+NF background 3 1000 3 1 2 11 2
+NF background votes >= 1 2 5 10 15 20 28 21 9 3 0 0
+NF weak 0 500 33 36 28 20 16
+NF weak 1 500 25 13 13 29 23
+NF weak 2 500 33 11 17 23 30
+NF weak 3 500 22 14 9 31 16
+NF weak votes >= 1 2 5 10 15 20 60 48 35 18 11 2
+NF strong 0 500 53 56 53 43 29
+NF strong 1 500 32 15 20 51 35
+NF strong 2 500 37 10 24 48 35
+NF strong 3 500 26 15 17 53 15
+NF strong votes >= 1 2 5 10 15 20 129 85 49 23 11 2
+ND background 0 1000 1 5 5 2 0
+ND background 1 1000 0 0 2 3 4
+ND background 2 1000 0 0 2 0 2
+ND background 3 1000 0 0 0 1 0
+ND background votes >= 1 2 5 10 15 20 10 5 3 0 0 0
+ND weak 0 500 3 7 6 2 2
+ND weak 1 500 3 1 2 6 8
+ND weak 2 500 2 0 4 4 4
+ND weak 3 500 0 0 0 5 0
+ND weak votes >= 1 2 5 10 15 20 16 11 6 1 0 0
+ND strong 0 500 6 18 12 11 2
+ND strong 1 500 5 2 2 12 3
+ND strong 2 500 6 2 3 4 3
+ND strong 3 500 1 2 1 10 1
+ND strong votes >= 1 2 5 10 15 20 39 18 6 2 0 0
+VF background 0 1000 7 6 4 3 3
+VF background 1 1000 1 0 0 4 3
+VF background 2 1000 0 0 0 1 5
+VF background 3 1000 1 0 0 4 0
+VF background votes >= 1 2 5 10 15 20 18 11 3 0 0 0
+VF weak 0 500 6 7 9 7 4
+VF weak 1 500 2 1 2 6 6
+VF weak 2 500 2 2 3 4 9
+VF weak 3 500 5 3 4 7 6
+VF weak votes >= 1 2 5 10 15 20 20 12 6 4 1 0
+VF strong 0 500 30 28 27 25 15
+VF strong 1 500 24 18 19 31 31
+VF strong 2 500 22 10 13 23 23
+VF strong 3 500 15 10 11 24 9
+VF strong votes >= 1 2 5 10 15 20 63 44 33 17 8 4
+VD background 0 1000 0 3 2 2 0
+VD background 1 1000 1 0 0 2 0
+VD background 2 1000 0 0 0 2 1
+VD background 3 1000 0 0 0 3 0
+VD background votes >= 1 2 5 10 15 20 10 3 1 0 0 0
+VD weak 0 500 0 3 2 0 1
+VD weak 1 500 0 0 2 2 0
+VD weak 2 500 0 0 0 1 1
+VD weak 3 500 0 0 1 2 0
+VD weak votes >= 1 2 5 10 15 20 5 4 1 0 0 0
+VD strong 0 500 1 7 4 2 1
+VD strong 1 500 2 2 2 7 1
+VD strong 2 500 2 2 2 3 3
+VD strong 3 500 0 0 0 2 0
+VD strong votes >= 1 2 5 10 15 20 15 8 3 1 0 0
+cell label lost gained (F0 phase 0 to 1), union extras, unchanged extras, erased
+NF background 7 2 17 - -
+NF weak 11 3 27 19 16
+NF strong 30 9 76 48 45
+ND background 1 0 9 - -
+ND weak 2 2 13 4 1
+ND strong 2 1 33 21 21
+VF background 6 0 11 - -
+VF weak 4 0 14 7 4
+VF strong 12 6 33 20 19
+VD background 0 1 10 - -
+VD weak 0 0 5 2 2
+VD strong 0 1 14 9 8
+weak n 500 cell missed observed product difference
+NF 440 0.88000000 0.40374500 0.47625500
+ND 484 0.96800000 0.88817139 0.07982861
+VF 480 0.96000000 0.82602344 0.13397656
+VD 495 0.99000000 0.97038909 0.01961091
+equal mean 0.94950000 0.77208223 0.17741777
+bootstrap 0.13787578 0.21554708 material True
+copied 0.49999905 shuffled mean -0.00020973 sd 0.00376108
+arm gaps Free Double 0.30511578 0.04971976
+index half 1 250 0.18446097
+index half 2 250 0.16951238
+without F0 0.14404345
+without F1 0.15434693
+without F2 0.14814998
+without F3 0.13674429
+without R 0.14225368
+strong n 500 cell missed observed product difference
+NF 371 0.74200000 0.24885997 0.49314003
+ND 461 0.92200000 0.80732765 0.11467235
+VF 437 0.87400000 0.43371639 0.44028361
+VD 485 0.97000000 0.91728566 0.05271434
+equal mean 0.87700000 0.60179741 0.27520259
+census: background, target counts within negative / mixed / positive
+NF 972 811 28 185 0 4
+ND 990 945 10 55 0 0
+VF 982 917 18 79 0 4
+VD 990 980 10 20 0 0
+budget: units missed P1 P5 P10 P25 first95
+NF 1 1783 811 0.454851 0.952078 0.997730 1.000000 5
+NF 19 19279 811 0.042066 0.193384 0.349407 0.658739 70
+ND 1 1935 945 0.488372 0.965116 0.998798 1.000000 5
+ND 19 19755 945 0.047836 0.217386 0.387554 0.706598 62
+VF 1 1899 917 0.482886 0.963205 0.998663 1.000000 5
+VF 19 19575 917 0.046845 0.213306 0.381152 0.698869 63
+VD 1 1970 980 0.497462 0.968110 0.998996 1.000000 5
+VD 19 19790 980 0.049520 0.224283 0.398302 0.719307 59
+N group 997 960 0.962889 1.000000 1.000000 1.000000 1
+V group 999 985 0.985986 1.000000 1.000000 1.000000 1

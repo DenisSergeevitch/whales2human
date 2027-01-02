@@ -6,7 +6,7 @@ Across every one of the 8,192 distinct minimum 13-clip exclusions,
 all 20 occupied label-by-day cells survive. For each of the 144
 natural #2221 query slots, its own label retains its original
 enrollment, two-date and robust two-date status. This reproduces
-[markcoverage](../../research-id-markcoverage/experiments/id-markcoverage.md)
+[markcoverage](id-markcoverage.md)
 on the intact panel and checks every admissible reduced history.
 One historical component can remove at most one date because none
 crosses dates. The worst remaining date count varies for 5727 on

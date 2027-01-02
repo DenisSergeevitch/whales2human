@@ -82,6 +82,17 @@ the comparison gave gains of −.001053 (398) and −.000905 (395).
 Scoring B a minute early gave −.003259 (397). These are sensitivity
 checks on changing samples. The shifts do not measure clock errors.
 
+## Does the cue predict a transition to a buzz?
+
+The [three-outcome follow-up](../../experiments/brief-chase-transition/README.md)
+scored the same 398 opportunities and distinguished 74 buzz-marked transitions
+from 55 other endings and 269 continuing trains. The current short-buzz cue
+reduced Brier loss from .41136421 to .41136153 on average, improving on two
+of six groups. The preceding-buzz comparison did better at .41074166. Raising
+the probability of another marked ending gave .41476652. Specificity remained
+unresolved, and both five-second clock shifts made the current cue worse than
+the history forecast. More precise arrival and detection evidence is needed.
+
 ## Replay
 
 From the repository root with Python 3.11+ and the standard library:

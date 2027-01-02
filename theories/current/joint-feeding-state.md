@@ -9,3 +9,5 @@ Previous work: [#339](https://github.com/DenisSergeevitch/whales2human/pull/339)
 [Plan and evidence](../../experiments/joint-feeding-state/README.md). Local recorded plan published retrospectively; not a new held-out confirmation. No discovery or progress change.
 
 **Next test:** Obtain synchronized independently attributed continuous feeding marks, and evaluate smallest useful effect with prospective independent date blocks.
+
+**Common-interval audit, 2026-12-29.** On the [three reused early date groups](../../experiments/joint-minute-start-crosswalk/README.md), [#4672](https://github.com/DenisSergeevitch/whales2human/pull/4672) recovered 293 original eligible windows on two dates, including 19 co-positive. Two of 17 count-resolved windows had one wearer's starts outside the intersection of the two native bins. Five of the 15 with both wearers present in that intersection had starts within five seconds versus 3.914 expected under local phase displacement. An independent synchronized clock and prey/movement coverage would let a future test distinguish local time co-occurrence from common context.

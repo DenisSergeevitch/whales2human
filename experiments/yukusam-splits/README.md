@@ -1,6 +1,6 @@
 # Two paces in one window do not count callers
 
-26 December 2026 · @eugeneasib with OpenAI Codex · [plan](plan.md) · [results](result.txt) · [source record](../../SOURCES.md#s-yukusam)
+26 December 2026 · @eugeneasib with OpenAI Codex · [plan](plan.md) · [results](result.txt) · [source record](../../SOURCES.md#s-yukusam-orcasound-on-31-march-2018)
 
 **The comparison of natural switches with steady pace had no eligible switch.** A timing screen found overlapping slow and regular chains in 220 of 270 windows at Orcasound Lab. Yet **13 of 72** serial joins of halves that each passed only the slow screen also produced a pair flag. The second rhythm could be assembled only after joining those halves. This is a counterexample to interpreting two fitted tempos as two callers.
 

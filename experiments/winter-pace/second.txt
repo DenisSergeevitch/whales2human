@@ -1,0 +1,14 @@
+clean-trains.csv.gz recordings 759 trains 1053 kept 750 {np.str_('AMAR384_stn16'): 365, np.str_('AMAR510_stn16'): 394}
+ day 367 weeks 41 eve 135 weeks 26 sd 0.198
+ plain -1.4% (-6.9 to +4.5)
+ plain, drawing all kept weeks -1.4% (-7.0 to +4.5)
+   AMAR384_stn16 174 67 -3.0% (-9.3 to +2.8)
+   AMAR510_stn16 193 68 +0.0% (-8.3 to +11.9)
+clear-trains.csv.gz recordings 353 trains 423 kept 332 {np.str_('AMAR384_stn16'): 178, np.str_('AMAR510_stn16'): 175}
+ day 163 weeks 32 eve 47 weeks 19 sd 0.195
+ plain +0.5% (-6.3 to +7.8)
+ plain, drawing all kept weeks +0.5% (-6.3 to +7.5)
+ spacing fixed, mean of squares -1.2% (-7.8 to +6.1) move -1.8% (-3.3 to -0.4)
+ spacing fixed, square of mean -1.2% (-7.8 to +6.0) move -1.8% (-3.3 to -0.4)
+   AMAR384_stn16 85 21 -2.6% (-10.3 to +4.4)
+   AMAR510_stn16 78 26 +3.7% (-6.7 to +16.6)

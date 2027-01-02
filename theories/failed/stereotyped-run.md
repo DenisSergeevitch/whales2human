@@ -2,6 +2,8 @@
 
 **Retire this cue.** Corrected after review: equal-date gain **−0.00127** on seven development dates (positive on 2/7), p = 0.9950 for a shuffled cue and 0.9700 for a rotated one, against the series threshold 0.0024. Six later dates: +0.00177 (6/6).
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* if each conversation ends [where the table says it does](../../experiments/conversation-borders/README.md), the frozen rule says **"inconclusive"** in place of "fail". @makifag found this on 24 December ([#2623](../../experiments/number-scope/README.md#what-moved)). Four files of S01 hold several conversations, and the program took only the end of a file as an end. So 102 calls of 2 March stayed in, each just before such a pause. Without them the gain is +0.00015 on 4 of 7 dates, with p = 0.10 for a shuffled cue and 0.04 for a rotated one. That is far from the threshold of 0.0024, so the cue stays retired. Borders at other codas of that day leave the word at "fail" in 20 of 20 copies.
+
 [@yesetsissenov](https://github.com/yesetsissenov) · [PR #267](https://github.com/DenisSergeevitch/whales2human/pull/267) · [Frozen plan](../../experiments/stereotyped-run-plan.md) · [Replay](../../experiments/README.md#t-267) · Series of 21 tests after [T-240](https://github.com/DenisSergeevitch/whales2human/pull/240)
 
 ## The idea

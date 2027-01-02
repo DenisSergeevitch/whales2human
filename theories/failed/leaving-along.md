@@ -43,6 +43,8 @@
 
 **A plan for new days should take one minute as its rule and hold company alike.**
 
+**Without the faults found since (29 December 2026, [#4990](https://github.com/DenisSergeevitch/whales2human/pull/4990)).** Still not shown: 7 against 6.2, p .41, with the same mends as in [T-2892](untagged-listeners.md). In the row that points the other way, one minute stays at p .037, but on 4 seconds in the clock of `078c`: p is .088 in 21 of 99 combinations of what that clock may have skipped and how far it may be off. 75 seconds goes from .05 to .12, since one more pair then counts as joint. A call in the ten minutes before leaving goes from .12 to .08. [Page](../../experiments/faults-since/README.md), [output](../../experiments/faults-since/output.txt).
+
 ## Limits
 
 - 18 departures with a call. Odds of 4 would be missed in about half of all tries.

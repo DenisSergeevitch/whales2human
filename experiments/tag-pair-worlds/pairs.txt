@@ -1,0 +1,392 @@
+census rows=37663 rc=27606 buzz=10057 tags=44 ge50=41 dates=33 years=7 hours=701.53 hmin=4.12 hmax=31.84 pairs=15 components=31 qualifying=29 hunts=686 buzz_in=10038 buzz_out=19
+pair sw05_199a sw05_199b encounter=sw05_199c shared_s=49442.600 hunts=11,12 kept=93,201 marks=clock-fault:norway-attachment,clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw05_199a sw05_199c encounter=sw05_199c shared_s=47828.200 hunts=12,11 kept=87,243 marks=clock-fault:norway-attachment,clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw05_199b sw05_199c encounter=sw05_199c shared_s=41381.800 hunts=10,9 kept=173,240 marks=clock-fault:norway-attachment,clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw17_182a sw17_182b encounter=sw17_182a shared_s=46334.400 hunts=12,3 kept=79,88 marks=clock-fault:norway-attachment,clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw17_186a sw17_186b encounter=sw17_186b shared_s=43409.000 hunts=13,13 kept=150,250 marks=clock-fault:norway-attachment,clock-fault:norway-minutes-apart
+pair sw19_241a sw19_241b encounter=sw19_241a shared_s=75298.680 hunts=23,20 kept=399,387 marks=clock-fault:norway-minutes-apart
+pair sw19_244a sw19_245a encounter=sw19_244a shared_s=28004.200 hunts=8,6 kept=208,80 marks=clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw19_253a sw19_253b encounter=sw19_253c shared_s=2274.320 hunts=1,1 kept=35,35 marks=one-whale:theories/failed/buzz-cap.md:106-108,too-short
+pair sw19_254a sw19_255b encounter=sw19_254a shared_s=24190.080 hunts=8,7 kept=182,219 marks=clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw19_254a sw19_255c encounter=sw19_254a shared_s=21130.000 hunts=7,7 kept=159,207 marks=clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw19_254a sw19_255d encounter=sw19_254a shared_s=19374.570 hunts=6,5 kept=146,190 marks=clock-fault:norway-minutes-apart
+pair sw19_255b sw19_255c encounter=sw19_254a shared_s=29554.660 hunts=9,9 kept=246,296 marks=clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw19_255b sw19_255d encounter=sw19_254a shared_s=58830.300 hunts=14,11 kept=308,404 marks=clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw19_255c sw19_255d encounter=sw19_254a shared_s=27799.230 hunts=9,7 kept=275,261 marks=clock-fault:norway-minutes-apart,exposure-before-cut
+pair sw19_259a sw19_259b encounter=sw19_259b shared_s=13393.150 hunts=4,4 kept=111,117 marks=clock-fault:norway-minutes-apart
+
+ordered sw05_199a -> sw05_199b kept=93 in_hunt=0.677419 shifts=154 shift_mean=0.661360 shift_min=0.451613 shift_max=0.827957 shifts_at_or_above=73
+worlds sw05_199b strangers=38 skip_w0=1 skip_w1=0 w0_mean=0.667463 w0_min=0.400000 w0_max=0.956522 w1=1.000000 w1_not_1=0
+ordered sw05_199b -> sw05_199a kept=201 in_hunt=0.830846 shifts=154 shift_mean=0.880597 shift_min=0.731343 shift_max=0.975124 shifts_at_or_above=128
+worlds sw05_199a strangers=38 skip_w0=0 skip_w1=0 w0_mean=0.881632 w0_min=0.631579 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw05_199a -> sw05_199c kept=87 in_hunt=0.540230 shifts=148 shift_mean=0.407735 shift_min=0.195402 shift_max=0.689655 shifts_at_or_above=22
+worlds sw05_199c strangers=38 skip_w0=1 skip_w1=0 w0_mean=0.442133 w0_min=0.089431 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw05_199c -> sw05_199a kept=243 in_hunt=0.934156 shifts=148 shift_mean=0.865143 shift_min=0.720165 shift_max=1.000000 shifts_at_or_above=22
+ordered sw05_199b -> sw05_199c kept=173 in_hunt=0.219653 shifts=126 shift_mean=0.448390 shift_min=0.161850 shift_max=0.722543 shifts_at_or_above=122
+ordered sw05_199c -> sw05_199b kept=240 in_hunt=0.712500 shifts=126 shift_mean=0.617097 shift_min=0.395833 shift_max=0.837500 shifts_at_or_above=25
+ordered sw17_182a -> sw17_182b kept=79 in_hunt=0.987342 shifts=144 shift_mean=0.972310 shift_min=0.848101 shift_max=1.000000 shifts_at_or_above=80
+worlds sw17_182b strangers=39 skip_w0=2 skip_w1=0 w0_mean=0.977765 w0_min=0.652174 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw17_182b -> sw17_182a kept=88 in_hunt=0.590909 shifts=144 shift_mean=0.498895 shift_min=0.329545 shift_max=0.681818 shifts_at_or_above=14
+worlds sw17_182a strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.607539 w0_min=0.187135 w0_max=0.836066 w1=1.000000 w1_not_1=0
+ordered sw17_186a -> sw17_186b kept=150 in_hunt=0.546667 shifts=134 shift_mean=0.575970 shift_min=0.393333 shift_max=0.733333 shifts_at_or_above=91
+worlds sw17_186b strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.581787 w0_min=0.315789 w0_max=0.810526 w1=1.000000 w1_not_1=0
+ordered sw17_186b -> sw17_186a kept=250 in_hunt=0.740000 shifts=134 shift_mean=0.715075 shift_min=0.540000 shift_max=0.864000 shifts_at_or_above=51
+worlds sw17_186a strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.756453 w0_min=0.418750 w0_max=0.961538 w1=1.000000 w1_not_1=0
+ordered sw19_241a -> sw19_241b kept=399 in_hunt=0.837093 shifts=240 shift_mean=0.627987 shift_min=0.436090 shift_max=0.867168 shifts_at_or_above=2
+worlds sw19_241b strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.607971 w0_min=0.304511 w0_max=0.966102 w1=1.000000 w1_not_1=0
+ordered sw19_241b -> sw19_241a kept=387 in_hunt=0.826873 shifts=240 shift_mean=0.603122 shift_min=0.459948 shift_max=0.852713 shifts_at_or_above=1
+worlds sw19_241a strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.614631 w0_min=0.361290 w0_max=0.982456 w1=1.000000 w1_not_1=0
+ordered sw19_244a -> sw19_245a kept=208 in_hunt=0.783654 shifts=82 shift_mean=0.822995 shift_min=0.625000 shift_max=0.971154 shifts_at_or_above=55
+worlds sw19_245a strangers=39 skip_w0=3 skip_w1=0 w0_mean=0.799718 w0_min=0.478261 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw19_245a -> sw19_244a kept=80 in_hunt=0.812500 shifts=82 shift_mean=0.685976 shift_min=0.462500 shift_max=0.912500 shifts_at_or_above=10
+worlds sw19_244a strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.499605 w0_min=0.236686 w0_max=0.752101 w1=1.000000 w1_not_1=0
+ordered sw19_253a -> sw19_253b kept=35 in_hunt=1.000000 shifts=0 shift_mean=none shift_min=none shift_max=none shifts_at_or_above=none
+worlds sw19_253b strangers=38 skip_w0=3 skip_w1=0 w0_mean=0.655944 w0_min=0.325000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw19_253b -> sw19_253a kept=35 in_hunt=1.000000 shifts=0 shift_mean=none shift_min=none shift_max=none shifts_at_or_above=none
+worlds sw19_253a strangers=38 skip_w0=9 skip_w1=0 w0_mean=0.833088 w0_min=0.200000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw19_254a -> sw19_255b kept=182 in_hunt=0.318681 shifts=70 shift_mean=0.624254 shift_min=0.252747 shift_max=0.994505 shifts_at_or_above=61
+worlds sw19_255b strangers=37 skip_w0=0 skip_w1=0 w0_mean=0.564398 w0_min=0.295858 w0_max=0.984127 w1=1.000000 w1_not_1=0
+ordered sw19_255b -> sw19_254a kept=219 in_hunt=0.237443 shifts=70 shift_mean=0.568232 shift_min=0.105023 shift_max=0.954338 shifts_at_or_above=57
+worlds sw19_254a strangers=37 skip_w0=0 skip_w1=0 w0_mean=0.651832 w0_min=0.178571 w0_max=0.875969 w1=1.000000 w1_not_1=0
+ordered sw19_254a -> sw19_255c kept=159 in_hunt=0.547170 shifts=60 shift_mean=0.577254 shift_min=0.232704 shift_max=0.918239 shifts_at_or_above=30
+worlds sw19_255c strangers=37 skip_w0=3 skip_w1=0 w0_mean=0.619573 w0_min=0.263158 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw19_255c -> sw19_254a kept=207 in_hunt=0.400966 shifts=60 shift_mean=0.574960 shift_min=0.144928 shift_max=0.971014 shifts_at_or_above=40
+ordered sw19_254a -> sw19_255d kept=146 in_hunt=0.575342 shifts=54 shift_mean=0.728945 shift_min=0.568493 shift_max=0.876712 shifts_at_or_above=53
+worlds sw19_255d strangers=37 skip_w0=0 skip_w1=0 w0_mean=0.601387 w0_min=0.283333 w0_max=1.000000 w1=1.000000 w1_not_1=0
+ordered sw19_255d -> sw19_254a kept=190 in_hunt=0.452632 shifts=54 shift_mean=0.585088 shift_min=0.389474 shift_max=0.768421 shifts_at_or_above=49
+ordered sw19_255b -> sw19_255c kept=246 in_hunt=0.369919 shifts=88 shift_mean=0.601210 shift_min=0.174797 shift_max=0.971545 shifts_at_or_above=74
+ordered sw19_255c -> sw19_255b kept=296 in_hunt=0.557432 shifts=88 shift_mean=0.614327 shift_min=0.260135 shift_max=0.949324 shifts_at_or_above=53
+ordered sw19_255b -> sw19_255d kept=308 in_hunt=0.694805 shifts=186 shift_mean=0.593632 shift_min=0.386364 shift_max=0.922078 shifts_at_or_above=42
+ordered sw19_255d -> sw19_255b kept=404 in_hunt=0.534653 shifts=186 shift_mean=0.562746 shift_min=0.423267 shift_max=0.794554 shifts_at_or_above=107
+ordered sw19_255c -> sw19_255d kept=275 in_hunt=0.632727 shifts=82 shift_mean=0.690732 shift_min=0.538182 shift_max=0.847273 shifts_at_or_above=60
+ordered sw19_255d -> sw19_255c kept=261 in_hunt=0.452107 shifts=82 shift_mean=0.573124 shift_min=0.436782 shift_max=0.701149 shifts_at_or_above=79
+ordered sw19_259a -> sw19_259b kept=111 in_hunt=0.945946 shifts=34 shift_mean=0.702438 shift_min=0.522523 shift_max=0.882883 shifts_at_or_above=0
+worlds sw19_259b strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.681848 w0_min=0.536364 w0_max=0.870000 w1=1.000000 w1_not_1=0
+ordered sw19_259b -> sw19_259a kept=117 in_hunt=0.948718 shifts=34 shift_mean=0.674208 shift_min=0.435897 shift_max=0.863248 shifts_at_or_above=0
+worlds sw19_259a strangers=39 skip_w0=5 skip_w1=0 w0_mean=0.659172 w0_min=0.300000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw05_199a -> sw05_199b 0.029940
+position sw05_199b -> sw05_199a -0.429051
+position sw05_199a -> sw05_199c 0.175842
+position sw05_199c -> sw05_199a 0.443739
+position sw05_199b -> sw05_199c -0.398805
+position sw05_199c -> sw05_199b 0.135434
+position sw17_182a -> sw17_182b undefined denominator=0.022235
+position sw17_182b -> sw17_182a -0.042372
+position sw17_186a -> sw17_186b -0.083978
+position sw17_186b -> sw17_186a -0.067556
+position sw19_241a -> sw19_241b 0.584451
+position sw19_241b -> sw19_241a 0.550752
+position sw19_244a -> sw19_245a -0.080208
+position sw19_245a -> sw19_244a 0.625296
+position sw19_253a -> sw19_253b 1.000000
+position sw19_253b -> sw19_253a 1.000000
+position sw19_254a -> sw19_255b -0.564086
+position sw19_255b -> sw19_254a -1.190198
+position sw19_254a -> sw19_255c -0.190319
+position sw19_255c -> sw19_254a -0.720531
+position sw19_254a -> sw19_255d -0.065339
+position sw19_255d -> sw19_254a -0.572139
+position sw19_255b -> sw19_255c -0.656246
+position sw19_255c -> sw19_255b -0.015991
+position sw19_255b -> sw19_255d 0.234357
+position sw19_255d -> sw19_255b -0.068284
+position sw19_255c -> sw19_255d 0.078623
+position sw19_255d -> sw19_255c -0.440203
+position sw19_259a -> sw19_259b 0.830100
+position sw19_259b -> sw19_259a 0.849537
+encounter sw19_253c abstain
+summary
+encounter sw05_199c mean=-0.007150
+encounter sw17_182a mean=-0.042372
+encounter sw17_186b mean=-0.075767
+encounter sw19_241a mean=0.567601
+encounter sw19_244a mean=0.272544
+encounter sw19_254a mean=-0.347530
+encounter sw19_259b mean=0.839818
+median=-0.007150
+leave-out sw05_199c median=0.115086
+leave-out sw17_182a median=0.132697
+leave-out sw17_186b median=0.132697
+leave-out sw19_241a median=-0.024761
+leave-out sw19_244a median=-0.024761
+leave-out sw19_254a median=0.132697
+leave-out sw19_259b median=-0.024761
+reading=Nearer the clock world
+above_w0=2 sw19_245a->sw19_244a sw19_259a->sw19_259b
+shifts_under_5pct=4 sw19_241a->sw19_241b sw19_241b->sw19_241a sw19_259a->sw19_259b sw19_259b->sw19_259a
+encounters_kept=7
+T-5655 Rf, nominal p <= .05, a planted silence, of 1000 made-up studies
+one cue in ten, 7 encounters: W0 141, W1 291
+one cue in five, 7 encounters: W0 384, W1 683
+one cue in five, 10 encounters: W0 479, W1 830
+one cue in two, 7 encounters: W0 839, W1 994
+the bar on that page was 800 of 1000
+encounters_with_a_kept_pair=7
+this count is a size T-5655 ran: 7
+
+clock=-300
+ordered sw05_199a -> sw05_199b kept=91 in_hunt=0.659341 shifts=154 shift_mean=0.661339 shift_min=0.461538 shift_max=0.835165 shifts_at_or_above=83
+position sw05_199a -> sw05_199b -0.024426
+ordered sw05_199b -> sw05_199a kept=201 in_hunt=0.890547 shifts=154 shift_mean=0.879789 shift_min=0.716418 shift_max=0.975124 shifts_at_or_above=76
+position sw05_199b -> sw05_199a 0.075320
+ordered sw05_199a -> sw05_199c kept=87 in_hunt=0.528736 shifts=148 shift_mean=0.410143 shift_min=0.195402 shift_max=0.712644 shifts_at_or_above=24
+position sw05_199a -> sw05_199c 0.155238
+ordered sw05_199c -> sw05_199a kept=244 in_hunt=0.946721 shifts=148 shift_mean=0.865253 shift_min=0.704918 shift_max=1.000000 shifts_at_or_above=13
+position sw05_199c -> sw05_199a 0.549890
+ordered sw05_199b -> sw05_199c kept=173 in_hunt=0.219653 shifts=126 shift_mean=0.448849 shift_min=0.144509 shift_max=0.745665 shifts_at_or_above=120
+position sw05_199b -> sw05_199c -0.398805
+ordered sw05_199c -> sw05_199b kept=239 in_hunt=0.677824 shifts=126 shift_mean=0.617852 shift_min=0.401674 shift_max=0.828452 shifts_at_or_above=33
+position sw05_199c -> sw05_199b 0.031157
+ordered sw17_182a -> sw17_182b kept=80 in_hunt=0.987500 shifts=144 shift_mean=0.972396 shift_min=0.875000 shift_max=1.000000 shifts_at_or_above=75
+position sw17_182a -> sw17_182b undefined denominator=0.022235
+ordered sw17_182b -> sw17_182a kept=88 in_hunt=0.647727 shifts=144 shift_mean=0.500158 shift_min=0.352273 shift_max=0.681818 shifts_at_or_above=3
+position sw17_182b -> sw17_182a 0.102401
+ordered sw17_186a -> sw17_186b kept=151 in_hunt=0.609272 shifts=134 shift_mean=0.574429 shift_min=0.390728 shift_max=0.735099 shifts_at_or_above=51
+position sw17_186a -> sw17_186b 0.065718
+ordered sw17_186b -> sw17_186a kept=250 in_hunt=0.680000 shifts=134 shift_mean=0.715403 shift_min=0.564000 shift_max=0.864000 shifts_at_or_above=89
+position sw17_186b -> sw17_186a -0.313916
+ordered sw19_241a -> sw19_241b kept=401 in_hunt=0.845387 shifts=240 shift_mean=0.628003 shift_min=0.438903 shift_max=0.867830 shifts_at_or_above=2
+position sw19_241a -> sw19_241b 0.605607
+ordered sw19_241b -> sw19_241a kept=388 in_hunt=0.796392 shifts=240 shift_mean=0.602717 shift_min=0.458763 shift_max=0.853093 shifts_at_or_above=5
+position sw19_241b -> sw19_241a 0.471654
+ordered sw19_244a -> sw19_245a kept=209 in_hunt=0.866029 shifts=82 shift_mean=0.822150 shift_min=0.631579 shift_max=0.966507 shifts_at_or_above=31
+position sw19_244a -> sw19_245a 0.331086
+ordered sw19_245a -> sw19_244a kept=82 in_hunt=0.731707 shifts=82 shift_mean=0.684860 shift_min=0.487805 shift_max=0.865854 shifts_at_or_above=30
+position sw19_245a -> sw19_244a 0.463839
+ordered sw19_253a -> sw19_253b kept=33 in_hunt=1.000000 shifts=0 shift_mean=none shift_min=none shift_max=none shifts_at_or_above=none
+position sw19_253a -> sw19_253b 1.000000
+ordered sw19_253b -> sw19_253a kept=33 in_hunt=1.000000 shifts=0 shift_mean=none shift_min=none shift_max=none shifts_at_or_above=none
+position sw19_253b -> sw19_253a 1.000000
+ordered sw19_254a -> sw19_255b kept=178 in_hunt=0.426966 shifts=70 shift_mean=0.621830 shift_min=0.241573 shift_max=0.994382 shifts_at_or_above=50
+position sw19_254a -> sw19_255b -0.315499
+ordered sw19_255b -> sw19_254a kept=219 in_hunt=0.150685 shifts=70 shift_mean=0.569472 shift_min=0.114155 shift_max=0.963470 shifts_at_or_above=68
+position sw19_255b -> sw19_254a -1.439383
+ordered sw19_254a -> sw19_255c kept=156 in_hunt=0.397436 shifts=60 shift_mean=0.578739 shift_min=0.217949 shift_max=0.961538 shifts_at_or_above=40
+position sw19_254a -> sw19_255c -0.583913
+ordered sw19_255c -> sw19_254a kept=207 in_hunt=0.618357 shifts=60 shift_mean=0.573591 shift_min=0.149758 shift_max=0.932367 shifts_at_or_above=29
+position sw19_255c -> sw19_254a -0.096145
+ordered sw19_254a -> sw19_255d kept=149 in_hunt=0.624161 shifts=54 shift_mean=0.728934 shift_min=0.577181 shift_max=0.879195 shifts_at_or_above=46
+position sw19_254a -> sw19_255d 0.057133
+ordered sw19_255d -> sw19_254a kept=190 in_hunt=0.447368 shifts=54 shift_mean=0.585380 shift_min=0.400000 shift_max=0.757895 shifts_at_or_above=45
+position sw19_255d -> sw19_254a -0.587255
+ordered sw19_255b -> sw19_255c kept=249 in_hunt=0.590361 shifts=88 shift_mean=0.598759 shift_min=0.184739 shift_max=0.967871 shifts_at_or_above=45
+position sw19_255b -> sw19_255c -0.076785
+ordered sw19_255c -> sw19_255b kept=293 in_hunt=0.344710 shifts=88 shift_mean=0.618523 shift_min=0.269625 shift_max=0.924915 shifts_at_or_above=80
+position sw19_255c -> sw19_255b -0.504333
+ordered sw19_255b -> sw19_255d kept=301 in_hunt=0.697674 shifts=186 shift_mean=0.592112 shift_min=0.368771 shift_max=0.903654 shifts_at_or_above=44
+position sw19_255b -> sw19_255d 0.241556
+ordered sw19_255d -> sw19_255b kept=404 in_hunt=0.532178 shifts=186 shift_mean=0.562081 shift_min=0.428218 shift_max=0.804455 shifts_at_or_above=114
+position sw19_255d -> sw19_255b -0.073967
+ordered sw19_255c -> sw19_255d kept=275 in_hunt=0.581818 shifts=82 shift_mean=0.691929 shift_min=0.538182 shift_max=0.850909 shifts_at_or_above=75
+position sw19_255c -> sw19_255d -0.049093
+ordered sw19_255d -> sw19_255c kept=261 in_hunt=0.505747 shifts=82 shift_mean=0.572330 shift_min=0.432950 shift_max=0.704981 shifts_at_or_above=64
+position sw19_255d -> sw19_255c -0.299204
+ordered sw19_259a -> sw19_259b kept=111 in_hunt=0.990991 shifts=34 shift_mean=0.697933 shift_min=0.504505 shift_max=0.882883 shifts_at_or_above=0
+position sw19_259a -> sw19_259b 0.971683
+ordered sw19_259b -> sw19_259a kept=114 in_hunt=0.912281 shifts=34 shift_mean=0.680341 shift_min=0.456140 shift_max=0.868421 shifts_at_or_above=0
+position sw19_259b -> sw19_259a 0.742629
+clock=-300 summary
+encounter sw05_199c mean=0.064729
+encounter sw17_182a mean=0.102401
+encounter sw17_186b mean=-0.124099
+encounter sw19_241a mean=0.538631
+encounter sw19_244a mean=0.397463
+encounter sw19_254a mean=-0.310574
+encounter sw19_259b mean=0.857156
+median=0.102401
+leave-out sw05_199c median=0.249932
+leave-out sw17_182a median=0.231096
+leave-out sw17_186b median=0.249932
+leave-out sw19_241a median=0.083565
+leave-out sw19_244a median=0.083565
+leave-out sw19_254a median=0.249932
+leave-out sw19_259b median=0.083565
+reading=Nearer the clock world
+above_w0=1 sw19_259a->sw19_259b
+shifts_under_5pct=5 sw17_182b->sw17_182a sw19_241a->sw19_241b sw19_241b->sw19_241a sw19_259a->sw19_259b sw19_259b->sw19_259a
+encounters_kept=7
+
+clock=+300
+ordered sw05_199a -> sw05_199b kept=96 in_hunt=0.739583 shifts=154 shift_mean=0.657603 shift_min=0.468750 shift_max=0.822917 shifts_at_or_above=33
+position sw05_199a -> sw05_199b 0.216878
+ordered sw05_199b -> sw05_199a kept=200 in_hunt=0.780000 shifts=154 shift_mean=0.879448 shift_min=0.715000 shift_max=0.975000 shifts_at_or_above=146
+position sw05_199b -> sw05_199a -0.858607
+ordered sw05_199a -> sw05_199c kept=88 in_hunt=0.534091 shifts=148 shift_mean=0.408553 shift_min=0.204545 shift_max=0.704545 shifts_at_or_above=23
+position sw05_199a -> sw05_199c 0.164838
+ordered sw05_199c -> sw05_199a kept=241 in_hunt=0.892116 shifts=148 shift_mean=0.865229 shift_min=0.701245 shift_max=1.000000 shifts_at_or_above=63
+position sw05_199c -> sw05_199a 0.088574
+ordered sw05_199b -> sw05_199c kept=172 in_hunt=0.255814 shifts=126 shift_mean=0.449612 shift_min=0.145349 shift_max=0.744186 shifts_at_or_above=112
+position sw05_199b -> sw05_199c -0.333986
+ordered sw05_199c -> sw05_199b kept=240 in_hunt=0.691667 shifts=126 shift_mean=0.616468 shift_min=0.404167 shift_max=0.829167 shifts_at_or_above=29
+position sw05_199c -> sw05_199b 0.072784
+ordered sw17_182a -> sw17_182b kept=78 in_hunt=1.000000 shifts=144 shift_mean=0.972934 shift_min=0.871795 shift_max=1.000000 shifts_at_or_above=49
+position sw17_182a -> sw17_182b undefined denominator=0.022235
+ordered sw17_182b -> sw17_182a kept=88 in_hunt=0.556818 shifts=144 shift_mean=0.498816 shift_min=0.352273 shift_max=0.681818 shifts_at_or_above=23
+position sw17_182b -> sw17_182a -0.129237
+ordered sw17_186a -> sw17_186b kept=150 in_hunt=0.466667 shifts=134 shift_mean=0.575473 shift_min=0.393333 shift_max=0.733333 shifts_at_or_above=123
+position sw17_186a -> sw17_186b -0.275268
+ordered sw17_186b -> sw17_186a kept=248 in_hunt=0.806452 shifts=134 shift_mean=0.713198 shift_min=0.564516 shift_max=0.862903 shifts_at_or_above=24
+position sw17_186b -> sw17_186a 0.205293
+ordered sw19_241a -> sw19_241b kept=394 in_hunt=0.824873 shifts=240 shift_mean=0.627538 shift_min=0.434010 shift_max=0.865482 shifts_at_or_above=4
+position sw19_241a -> sw19_241b 0.553280
+ordered sw19_241b -> sw19_241a kept=382 in_hunt=0.832461 shifts=240 shift_mean=0.603032 shift_min=0.455497 shift_max=0.850785 shifts_at_or_above=1
+position sw19_241b -> sw19_241a 0.565250
+ordered sw19_244a -> sw19_245a kept=206 in_hunt=0.728155 shifts=82 shift_mean=0.822638 shift_min=0.626214 shift_max=0.966019 shifts_at_or_above=66
+position sw19_244a -> sw19_245a -0.357310
+ordered sw19_245a -> sw19_244a kept=79 in_hunt=0.911392 shifts=82 shift_mean=0.683236 shift_min=0.468354 shift_max=0.898734 shifts_at_or_above=0
+position sw19_245a -> sw19_244a 0.822925
+ordered sw19_253a -> sw19_253b kept=33 in_hunt=1.000000 shifts=0 shift_mean=none shift_min=none shift_max=none shifts_at_or_above=none
+position sw19_253a -> sw19_253b 1.000000
+ordered sw19_253b -> sw19_253a kept=33 in_hunt=1.000000 shifts=0 shift_mean=none shift_min=none shift_max=none shifts_at_or_above=none
+position sw19_253b -> sw19_253a 1.000000
+ordered sw19_254a -> sw19_255b kept=183 in_hunt=0.316940 shifts=70 shift_mean=0.623263 shift_min=0.267760 shift_max=0.994536 shifts_at_or_above=62
+position sw19_254a -> sw19_255b -0.568084
+ordered sw19_255b -> sw19_254a kept=219 in_hunt=0.438356 shifts=70 shift_mean=0.565884 shift_min=0.114155 shift_max=0.963470 shifts_at_or_above=44
+position sw19_255b -> sw19_254a -0.613140
+ordered sw19_254a -> sw19_255c kept=157 in_hunt=0.757962 shifts=60 shift_mean=0.571125 shift_min=0.216561 shift_max=0.961783 shifts_at_or_above=19
+position sw19_254a -> sw19_255c 0.363773
+ordered sw19_255c -> sw19_254a kept=207 in_hunt=0.227053 shifts=60 shift_mean=0.580193 shift_min=0.149758 shift_max=0.937198 shifts_at_or_above=51
+position sw19_255c -> sw19_254a -1.220040
+ordered sw19_254a -> sw19_255d kept=141 in_hunt=0.588652 shifts=54 shift_mean=0.730234 shift_min=0.588652 shift_max=0.872340 shifts_at_or_above=54
+position sw19_254a -> sw19_255d -0.031948
+ordered sw19_255d -> sw19_254a kept=185 in_hunt=0.508108 shifts=54 shift_mean=0.584184 shift_min=0.394595 shift_max=0.767568 shifts_at_or_above=37
+position sw19_255d -> sw19_254a -0.412800
+ordered sw19_255b -> sw19_255c kept=245 in_hunt=0.195918 shifts=88 shift_mean=0.604360 shift_min=0.171429 shift_max=0.983673 shifts_at_or_above=87
+position sw19_255b -> sw19_255c -1.113627
+ordered sw19_255c -> sw19_255b kept=293 in_hunt=0.771331 shifts=88 shift_mean=0.613016 shift_min=0.262799 shift_max=0.924915 shifts_at_or_above=26
+position sw19_255c -> sw19_255b 0.475050
+ordered sw19_255b -> sw19_255d kept=315 in_hunt=0.663492 shifts=186 shift_mean=0.591466 shift_min=0.396825 shift_max=0.907937 shifts_at_or_above=50
+position sw19_255b -> sw19_255d 0.155802
+ordered sw19_255d -> sw19_255b kept=403 in_hunt=0.488834 shifts=186 shift_mean=0.562608 shift_min=0.444169 shift_max=0.803970 shifts_at_or_above=153
+position sw19_255d -> sw19_255b -0.173472
+ordered sw19_255c -> sw19_255d kept=274 in_hunt=0.704380 shifts=82 shift_mean=0.688757 shift_min=0.536496 shift_max=0.850365 shifts_at_or_above=38
+position sw19_255c -> sw19_255d 0.258377
+ordered sw19_255d -> sw19_255c kept=261 in_hunt=0.432950 shifts=82 shift_mean=0.573778 shift_min=0.432950 shift_max=0.712644 shifts_at_or_above=82
+position sw19_255d -> sw19_255c -0.490560
+ordered sw19_259a -> sw19_259b kept=106 in_hunt=0.886792 shifts=34 shift_mean=0.704772 shift_min=0.490566 shift_max=0.905660 shifts_at_or_above=5
+position sw19_259a -> sw19_259b 0.644171
+ordered sw19_259b -> sw19_259a kept=115 in_hunt=0.895652 shifts=34 shift_mean=0.671867 shift_min=0.417391 shift_max=0.886957 shifts_at_or_above=0
+position sw19_259b -> sw19_259a 0.693840
+clock=+300 summary
+encounter sw05_199c mean=-0.108253
+encounter sw17_182a mean=-0.129237
+encounter sw17_186b mean=-0.034987
+encounter sw19_241a mean=0.559265
+encounter sw19_244a mean=0.232807
+encounter sw19_254a mean=-0.280889
+encounter sw19_259b mean=0.669006
+median=-0.034987
+leave-out sw05_199c median=0.098910
+leave-out sw17_182a median=0.098910
+leave-out sw17_186b median=0.062277
+leave-out sw19_241a median=-0.071620
+leave-out sw19_244a median=-0.071620
+leave-out sw19_254a median=0.098910
+leave-out sw19_259b median=-0.071620
+reading=Nearer the clock world
+above_w0=2 sw19_245a->sw19_244a sw19_259a->sw19_259b
+shifts_under_5pct=4 sw19_241a->sw19_241b sw19_241b->sw19_241a sw19_245a->sw19_244a sw19_259b->sw19_259a
+encounters_kept=7
+
+sonar
+prefix sw05_199a sw05_199b shared_s=49442.600 cut=False
+prefix sw05_199a sw05_199c shared_s=47828.200 cut=False
+prefix sw05_199b sw05_199c shared_s=41381.800 cut=False
+prefix sw17_182a sw17_182b shared_s=27363.800 cut=True
+prefix sw17_186a sw17_186b shared_s=16134.600 cut=True
+prefix sw19_241a sw19_241b shared_s=25127.260 cut=True
+prefix sw19_244a sw19_245a shared_s=12762.500 cut=True
+no-such-part sw19_253a sw19_253b
+no-such-part sw19_254a sw19_255b
+no-such-part sw19_254a sw19_255c
+no-such-part sw19_254a sw19_255d
+prefix sw19_255b sw19_255c shared_s=26473.190 cut=True
+prefix sw19_255b sw19_255d shared_s=58830.300 cut=False
+prefix sw19_255c sw19_255d shared_s=24717.760 cut=True
+prefix sw19_259a sw19_259b shared_s=13393.150 cut=False
+ordered sw05_199a -> sw05_199b kept=93 in_hunt=0.677419 shifts=154 shift_mean=0.661360 shift_min=0.451613 shift_max=0.827957 shifts_at_or_above=73
+worlds sw05_199b prefix strangers=38 skip_w0=1 skip_w1=0 w0_mean=0.667463 w0_min=0.400000 w0_max=0.956522 w1=1.000000 w1_not_1=0
+position sw05_199a -> sw05_199b 0.029940
+ordered sw05_199b -> sw05_199a kept=201 in_hunt=0.830846 shifts=154 shift_mean=0.880597 shift_min=0.731343 shift_max=0.975124 shifts_at_or_above=128
+worlds sw05_199a prefix strangers=38 skip_w0=0 skip_w1=0 w0_mean=0.881632 w0_min=0.631579 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw05_199b -> sw05_199a -0.429051
+ordered sw05_199a -> sw05_199c kept=87 in_hunt=0.540230 shifts=148 shift_mean=0.407735 shift_min=0.195402 shift_max=0.689655 shifts_at_or_above=22
+worlds sw05_199c prefix strangers=38 skip_w0=1 skip_w1=0 w0_mean=0.442133 w0_min=0.089431 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw05_199a -> sw05_199c 0.175842
+ordered sw05_199c -> sw05_199a kept=243 in_hunt=0.934156 shifts=148 shift_mean=0.865143 shift_min=0.720165 shift_max=1.000000 shifts_at_or_above=22
+worlds sw05_199a prefix strangers=38 skip_w0=0 skip_w1=0 w0_mean=0.881632 w0_min=0.631579 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw05_199c -> sw05_199a 0.443739
+ordered sw05_199b -> sw05_199c kept=173 in_hunt=0.219653 shifts=126 shift_mean=0.448390 shift_min=0.161850 shift_max=0.722543 shifts_at_or_above=122
+worlds sw05_199c prefix strangers=38 skip_w0=1 skip_w1=0 w0_mean=0.442133 w0_min=0.089431 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw05_199b -> sw05_199c -0.398805
+ordered sw05_199c -> sw05_199b kept=240 in_hunt=0.712500 shifts=126 shift_mean=0.617097 shift_min=0.395833 shift_max=0.837500 shifts_at_or_above=25
+worlds sw05_199b prefix strangers=38 skip_w0=1 skip_w1=0 w0_mean=0.667463 w0_min=0.400000 w0_max=0.956522 w1=1.000000 w1_not_1=0
+position sw05_199c -> sw05_199b 0.135434
+ordered sw17_182a -> sw17_182b kept=52 in_hunt=1.000000 shifts=80 shift_mean=1.000000 shift_min=1.000000 shift_max=1.000000 shifts_at_or_above=80
+worlds sw17_182b prefix strangers=39 skip_w0=4 skip_w1=2 w0_mean=1.000000 w0_min=1.000000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw17_182a -> sw17_182b undefined denominator=0.000000
+ordered sw17_182b -> sw17_182a kept=52 in_hunt=0.500000 shifts=80 shift_mean=0.418510 shift_min=0.211538 shift_max=0.634615 shifts_at_or_above=22
+worlds sw17_182a prefix strangers=39 skip_w0=4 skip_w1=0 w0_mean=0.421095 w0_min=0.000000 w0_max=0.777778 w1=1.000000 w1_not_1=0
+position sw17_182b -> sw17_182a 0.136300
+ordered sw17_186a -> sw17_186b kept=41 in_hunt=0.390244 shifts=42 shift_mean=0.576655 shift_min=0.390244 shift_max=0.780488 shifts_at_or_above=42
+worlds sw17_186b prefix strangers=39 skip_w0=7 skip_w1=0 w0_mean=0.596799 w0_min=0.000000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw17_186a -> sw17_186b -0.512290
+ordered sw17_186b -> sw17_186a kept=123 in_hunt=0.723577 shifts=42 shift_mean=0.663569 shift_min=0.569106 shift_max=0.780488 shifts_at_or_above=11
+worlds sw17_186a prefix strangers=39 skip_w0=3 skip_w1=0 w0_mean=0.784684 w0_min=0.000000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw17_186b -> sw17_186a -0.283802
+ordered sw19_241a -> sw19_241b kept=55 in_hunt=0.781818 shifts=72 shift_mean=0.306818 shift_min=0.000000 shift_max=0.890909 shifts_at_or_above=4
+worlds sw19_241b prefix strangers=39 skip_w0=5 skip_w1=0 w0_mean=0.326120 w0_min=0.030303 w0_max=0.729167 w1=1.000000 w1_not_1=0
+position sw19_241a -> sw19_241b 0.676231
+ordered sw19_241b -> sw19_241a kept=56 in_hunt=0.910714 shifts=72 shift_mean=0.363839 shift_min=0.017857 shift_max=0.910714 shifts_at_or_above=1
+worlds sw19_241a prefix strangers=39 skip_w0=4 skip_w1=0 w0_mean=0.468361 w0_min=0.184211 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_241b -> sw19_241a 0.832056
+ordered sw19_244a -> sw19_245a kept=96 in_hunt=0.604167 shifts=32 shift_mean=0.730469 shift_min=0.562500 shift_max=0.937500 shifts_at_or_above=26
+worlds sw19_245a prefix strangers=39 skip_w0=6 skip_w1=0 w0_mean=0.747601 w0_min=0.291667 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_244a -> sw19_245a -0.568283
+ordered sw19_245a -> sw19_244a kept=49 in_hunt=0.755102 shifts=32 shift_mean=0.650510 shift_min=0.469388 shift_max=0.836735 shifts_at_or_above=5
+worlds sw19_244a prefix strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.494778 w0_min=0.234637 w0_max=0.782787 w1=1.000000 w1_not_1=0
+position sw19_245a -> sw19_244a 0.515267
+ordered sw19_255b -> sw19_255c kept=229 in_hunt=0.393013 shifts=78 shift_mean=0.601108 shift_min=0.227074 shift_max=0.956332 shifts_at_or_above=69
+worlds sw19_255c prefix strangers=37 skip_w0=3 skip_w1=0 w0_mean=0.634104 w0_min=0.228571 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_255b -> sw19_255c -0.658908
+ordered sw19_255c -> sw19_255b kept=266 in_hunt=0.593985 shifts=78 shift_mean=0.620156 shift_min=0.293233 shift_max=0.936090 shifts_at_or_above=45
+worlds sw19_255b prefix strangers=37 skip_w0=2 skip_w1=0 w0_mean=0.643284 w0_min=0.295858 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_255c -> sw19_255b -0.138204
+ordered sw19_255b -> sw19_255d kept=308 in_hunt=0.694805 shifts=186 shift_mean=0.593632 shift_min=0.386364 shift_max=0.922078 shifts_at_or_above=42
+worlds sw19_255d prefix strangers=37 skip_w0=0 skip_w1=0 w0_mean=0.601387 w0_min=0.283333 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_255b -> sw19_255d 0.234357
+ordered sw19_255d -> sw19_255b kept=404 in_hunt=0.534653 shifts=186 shift_mean=0.562746 shift_min=0.423267 shift_max=0.794554 shifts_at_or_above=107
+worlds sw19_255b prefix strangers=37 skip_w0=0 skip_w1=0 w0_mean=0.564398 w0_min=0.295858 w0_max=0.984127 w1=1.000000 w1_not_1=0
+position sw19_255d -> sw19_255b -0.068284
+ordered sw19_255c -> sw19_255d kept=245 in_hunt=0.665306 shifts=72 shift_mean=0.691213 shift_min=0.522449 shift_max=0.914286 shifts_at_or_above=42
+worlds sw19_255d prefix strangers=37 skip_w0=4 skip_w1=0 w0_mean=0.673414 w0_min=0.342857 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_255c -> sw19_255d -0.024825
+ordered sw19_255d -> sw19_255c kept=228 in_hunt=0.473684 shifts=72 shift_mean=0.570724 shift_min=0.372807 shift_max=0.728070 shifts_at_or_above=66
+worlds sw19_255c prefix strangers=37 skip_w0=3 skip_w1=0 w0_mean=0.634104 w0_min=0.228571 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_255d -> sw19_255c -0.438432
+ordered sw19_259a -> sw19_259b kept=111 in_hunt=0.945946 shifts=34 shift_mean=0.702438 shift_min=0.522523 shift_max=0.882883 shifts_at_or_above=0
+worlds sw19_259b prefix strangers=39 skip_w0=0 skip_w1=0 w0_mean=0.681848 w0_min=0.536364 w0_max=0.870000 w1=1.000000 w1_not_1=0
+position sw19_259a -> sw19_259b 0.830100
+ordered sw19_259b -> sw19_259a kept=117 in_hunt=0.948718 shifts=34 shift_mean=0.674208 shift_min=0.435897 shift_max=0.863248 shifts_at_or_above=0
+worlds sw19_259a prefix strangers=39 skip_w0=5 skip_w1=0 w0_mean=0.659172 w0_min=0.300000 w0_max=1.000000 w1=1.000000 w1_not_1=0
+position sw19_259b -> sw19_259a 0.849537
+sonar summary
+encounter sw05_199c mean=-0.007150
+encounter sw17_182a mean=0.136300
+encounter sw17_186b mean=-0.398046
+encounter sw19_241a mean=0.754143
+encounter sw19_244a mean=-0.026508
+encounter sw19_254a mean=-0.182383
+encounter sw19_259b mean=0.839818
+median=-0.007150
+leave-out sw05_199c median=0.054896
+leave-out sw17_182a median=-0.016829
+leave-out sw17_186b median=0.064575
+leave-out sw19_241a median=-0.016829
+leave-out sw19_244a median=0.064575
+leave-out sw19_254a median=0.064575
+leave-out sw19_259b median=-0.016829
+reading=Nearer the clock world
+above_w0=2 sw19_241a->sw19_241b sw19_259a->sw19_259b
+shifts_under_5pct=3 sw19_241b->sw19_241a sw19_259a->sw19_259b sw19_259b->sw19_259a
+encounters_kept=7

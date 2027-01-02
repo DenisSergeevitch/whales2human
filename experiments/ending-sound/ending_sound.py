@@ -18,6 +18,7 @@ OTHERS = {1257: 52, 1335: 129}
 SILENT = {1258: 56, 1357: 155}   # calls that pass the opening rule of W01 and get no forecast
 MOVED = {1219: 28}               # the call whose marks also fitted at +25 ms in #1450
 ALIKE_TOO = {1399: 212}          # another whale from almost the same side is as much alike as the limit allows
+SHARED = {1315: 91, 1278: 69}    # a row of another whale marks one of the clicks of the call as well (@vivogf in #2698)
 RATE, LEAD = 120000, .5          # a clip runs from half a second before the first mark to half a second after the last
 LOW, HIGH = 4000., 30000.        # Hz, zero phase, the gain of a fourth-order Butterworth filter at both ends
 A, B = 72, 108                   # samples before and after the loudest point of a click: 0.6 and 0.9 ms
@@ -80,9 +81,12 @@ def study(clip, row, calls, clips):
     zero = t[0] - LEAD
     y = sound(clips / f"{clip}.wav")
     n = y.shape[1]
-    foreign = [(q - zero, k) for k, (r, w, c) in calls.items() if r == rec and w != whale for q in c if .01 < q - zero < n / RATE - .01]
+    others = [(q - zero, k, i) for k, (r, w, c) in calls.items() if r == rec and w != whale for i, q in enumerate(c, 1) if .01 < q - zero < n / RATE - .01]
+    foreign = [(q, k) for q, k, _ in others]
     t = t - zero
     at = np.array([loudest(y, q) for q in t])
+    shared = [(m, k, i) for m, a in enumerate(at, 1) for q, k, i in others if abs(loudest(y, q) - a) <= MARK * RATE]          # click m of the call is click i of row k as well
+    sole = [m for m in range(len(at)) if m + 1 not in [s[0] for s in shared]]
     pieces = [y[:, i - A:i + B] for i in at]
     like, energy = compare(y, pieces)
     call = np.median([10 * np.log10((p * p).sum()) for p in pieces])
@@ -91,7 +95,7 @@ def study(clip, row, calls, clips):
 
     gaps = np.diff(t)
     k = next((i for i in range(7, len(gaps)) if gaps[i] >= .1), len(gaps)) + 1          # the click that ends the long gap
-    out = dict(marks=len(t), after=len(t) - k, t=t, k=k, gaps=gaps,
+    out = dict(marks=len(t), after=len(t) - k, t=t, k=k, gaps=gaps, shared=shared,
                own=[np.delete(around(like, q), i).max() for i, q in enumerate(t)],      # each mark against the other clicks of its call
                tail=[around(like[:k], q).max() for q in t[k:]],                         # clicks after the gap against those before
                foreign=[around(top, q) for q, _ in foreign])
@@ -108,7 +112,7 @@ def study(clip, row, calls, clips):
         near = min(foreign, key=lambda q: abs(q[0] - i / RATE), default=(np.inf, 0))
         before = at[at < i][-1]
         behind = at[at > i][:1]
-        out["unmarked"].append(dict(at=i / RATE, like=v[i], level=energy[i] - call, near=1000 * (near[0] - i / RATE), row=near[1], delay=delay(y, i),
+        out["unmarked"].append(dict(at=i / RATE, like=v[i], sole=like[sole, i].max(initial=0), late=i > at[-1], level=energy[i] - call, near=1000 * (near[0] - i / RATE), row=near[1], delay=delay(y, i),
                                     around=[delay(y, before)] + [delay(y, j) for j in behind], loud=[delay(y, loudest(y, q)) for q, k_ in foreign if k_ == near[1]]))
         v[max(0, i - int(PULSES * RATE)):i + int(PULSES * RATE)] = 0
 
@@ -176,8 +180,16 @@ def main(rows, clips):
     print(f"last four gaps each longer than the one before: by the marks {sum(steady(r['t']) for r in everything[:16])} of 16, with the unmarked clicks {sum(steady(r.get('all', r['t'])) for r in everything[:16])}")
     r = study(1219, MOVED[1219], calls, clips)
     print("\nclip 1219, row 28, the control of #1450: {} marks, in place {}, 25 ms earlier {}, 25 ms later {}, 50 ms earlier {}, 50 ms later {}, gaps reversed {}".format(r["marks"], *r["moved"]))
+    everything.append(r)
     r = study(1399, ALIKE_TOO[1399], calls, clips)
     print(f"clip 1399, row 212, where the likeness does not tell two whales apart: marks {min(r['own']):.2f} or more, marks of others " + ", ".join(f"{v:.2f}" for v in r["foreign"]))
+    everything.append(r)
+    print(f"\nClicks that a row of another whale marks as well: {sum(len(r['shared']) for r in everything)} of {sum(r['marks'] for r in everything)} in the {len(everything)} calls above. Two calls that have some (@vivogf):")
+    for clip, row in SHARED.items():
+        r = study(clip, row, calls, clips)
+        u = r["unmarked"]
+        print(f"clip {clip}, row {row}: " + ", ".join(f"click {m} is click {i} of row {k}" for m, k, i in r["shared"]) + f". Unmarked clicks {len(u)}, {sum(q['late'] for q in u)} of them after the last mark. "
+              f"Without the shared clicks as a pattern {sum(q['sole'] >= ALIKE for q in u)} of them reach {ALIKE:.2f}, the likeness falls from {min(q['like'] for q in u):.2f} or more to {max(q['sole'] for q in u):.2f} or less")
 
 
 if __name__ == "__main__":
