@@ -97,6 +97,8 @@
 
 [T02 · Frequency balance and the next click](sparring-spectrum-gap/README.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · [Plan](sparring-spectrum-gap/plan.md) · [Scores](sparring-spectrum-gap/results.txt)
 
+[T-5941 · Doubling the relative weight of hard tag sources leaves a Gulf W01 point estimate of at least 82.96%](../theories/current/hidden-mix.md) · [#5941](https://github.com/DenisSergeevitch/whales2human/pull/5941) · [Plan](hidden-mix/plan.md) · [Code](hidden-mix/analysis.py) · [Output](hidden-mix/result.txt) · Under the five tested changes, a twofold range in tag weights lowers the worst plug-in estimate from 83.82% to 82.96% overall and from 75.09% to 74.16% on long rows.
+
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
