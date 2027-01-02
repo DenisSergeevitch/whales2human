@@ -1,5 +1,7 @@
 # Three receivers tracked the imposed interval when they agreed, but also agreed on six single-pulse controls
 
+T-5930 · [#5930](https://github.com/DenisSergeevitch/whales2human/pull/5930) · [S5930R](../../SOURCES.md#s5930r-red-underwater-channel)
+
 3 January 2027 · @ivanbaluta · exploratory instrument test following [#5895](https://github.com/DenisSergeevitch/whales2human/pull/5895) · [frozen plan](../../experiments/red-return/plan.md) · [counts](../../experiments/red-return/results.json)
 
 **With two pulses per synthetic click, the three receivers agreed in 327 of 384 attempts. All three readings were within 0.25 ms of the programmed interval in all 327.** We found no recurring shared error at these settings. With just one pulse per click, six of 192 attempts still produced a common interval. Agreement alone cannot establish the presence of a second source pulse.
