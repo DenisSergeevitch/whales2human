@@ -141,6 +141,8 @@
 
 [T-5503 · Why are the Norway side delays missing?](../theories/current/side-loss.md) · [Plan](side-loss/plan.md) · [Replay](../theories/current/side-loss.md#replay) · [Results](side-loss/results.txt) · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503)
 
+[T-5884 · One minute across three tag studies](../theories/failed/dive-calibration.md) · [#5884](https://github.com/DenisSergeevitch/whales2human/pull/5884) · [Plan](dive-calibration/plan.md) · [Program](dive-calibration/analysis.py) · [Output](dive-calibration/result.txt). Squared loss fell in all three but absolute loss rose .00076 in Norway. Only 7/15 Norwegian days improved and dropping sw17_186 leaves both losses higher.
+
 [T-5541 · Recover both interleaved click trains](interleaved-tracks/README.md) · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · Reconstruct groups with supplied times and with a detector, then check on single rows, collisions and echoes.
 
 [T-5355 · Gulf burst recurrence](gulf-cycle/README.md) · [#5355](https://github.com/DenisSergeevitch/whales2human/pull/5355) · [Frozen plan](gulf-cycle/plan.md) · [Result](../theories/current/gulf-cycle.md)
