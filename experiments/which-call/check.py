@@ -1,14 +1,14 @@
 """Second fit, from a date dictionary and an augmented design including intercept."""
 from collections import Counter, defaultdict
-import csv
+from pathlib import Path
 from datetime import datetime, timezone
-import gzip
 import numpy as np
 import sys
 
-with gzip.open(sys.argv[1], "rt") as f:
-    r = list(csv.DictReader(f))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from tables import load
 
+r = load(sys.argv[1:])
 def date(i):
     return datetime.fromtimestamp(float(r[i]["clock"]), timezone.utc).date()
 

@@ -1,20 +1,15 @@
 """All dates have been used. This is a transport check between call lists."""
 from pathlib import Path
-import csv
-import gzip
-import hashlib
 from datetime import date, timedelta
 import sys
 import numpy as np
 
-path = Path(sys.argv[1])
-assert hashlib.sha256(path.read_bytes()).hexdigest() == "e2de622fd77dd2d123978aeb384e0769a561b36bf0e8911fc2fc8612e6b9aaf4"
-with gzip.open(path, "rt") as handle:
-    rows = list(csv.DictReader(handle))
-assert len({(r["kind"], r["number"]) for r in rows}) == 226
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from tables import load
+
+rows = load(sys.argv[1:])
 old = np.array([r["kind"] == "old" for r in rows])
 fresh = ~old
-assert old.sum() == 160 and sum(r["kind"]=="fresh" for r in rows) == 66
 site = np.array([v["place"] for v in rows])
 t = np.array([float(v["clock"]) for v in rows])
 day = (t//86400).astype(int)
