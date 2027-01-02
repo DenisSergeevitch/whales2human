@@ -10,7 +10,7 @@
 
 > **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals far whales give +0.68 (0.32 to 1.11) for course and +0.27 (0.14 to 0.44) for pace over all three seasons, not +0.70 and +0.30. In the [table of depths](#depth-for-the-record) 2018-2019 becomes +0.26 (0.06 to 0.50) and not +0.38. The planned test had other landers and does not change.
 
-**How far it reaches is open.** Inside the Gulf of Maine whales at two stations 85 km apart or more show no common pace, +0.03 (-0.03 to +0.10). But two whales heard together there are not shown to share one either, [+0.22 (-0.15 to +0.58)](#the-same-question-inside-one-sea-basin), so no drop is shown. Off the coast they do, +0.33 against +0.05, but [that difference hangs on how days are weighed](#how-far-at-most-the-next-station). Between 5 and 85 km we know nothing.
+**How far it reaches is open.** Inside the Gulf of Maine whales at two stations 85 km apart or more show no common pace, +0.03 (-0.03 to +0.10). But two whales heard together there are not shown to share one either, [+0.22 (-0.15 to +0.58)](#the-same-question-inside-one-sea-basin), so no drop is shown here. (*Later:* three other recorders there [do show a common pace](gulf-second-look.md), +0.40 (0.25 to 0.52). They were not compared with stations 85 km away.) Off the coast they do, +0.33 against +0.05, but [that difference hangs on how days are weighed](#how-far-at-most-the-next-station). Between 5 and 85 km we know nothing.
 
 **It shows no contact between whales**, and rules none out.
 
@@ -41,6 +41,8 @@ With the [right range](#the-range-was-slightly-wrong) ([output](../experiments/m
 2018-2019, where the plan was made, gave the same: pace +0.18 near and +0.21 far ([output](../experiments/moves-together/reach-development.txt), [test](../experiments/moves-together/reach-test.txt)). Whales of other days at the same distances give -0.04 to +0.01.
 
 **The test can see closeness in pace, hardly in course.** We gave a shared part of 40% to close whales only, [200 times](../experiments/moves-together/reach-plants.txt). For pace near less far is then +0.35 on average (+0.16 to +0.54 in 90% of runs), and the test sees it in **84%** of them. @DenisSergeevitch finds +0.33 and 75% in 60 runs of their own. For course it sees it in **30%** only. With nothing planted it is seen in 2 to 3%. An earlier version of this page showed one planted run with +0.45, which was a lucky draw.
+
+**Each season by itself** *(added 2 January 2027, after the score, no vote)*. For pace at 3 km or more, at the three stations together (424 of 425 pairs are from Blake Escarpment), 2017-2018 gives +0.20 (+0.02 to +0.43) and 2019-2020 +0.65 (+0.14 to +1.89). The table counts pace from the mean of both seasons, and the seasons differ in pace. With each season counted from its own mean it is +0.33 (+0.11 to +0.76) together, +0.15 (-0.02 to +0.43) and +0.53 (+0.09 to +1.53) apart. So the far pairs hold together. Alone, only 2019-2020 stays clear of zero, the season that [T-1978](shared-pace.md#the-tests) had used for development. A difference between the seasons is not shown, +0.38 (-0.12 to +1.39) ([recount](../experiments/blake-pace-seasons/README.md)).
 
 ## The range was slightly wrong
 
