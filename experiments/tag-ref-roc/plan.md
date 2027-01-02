@@ -257,3 +257,10 @@ In the session that writes this plan only the tests and `--smoke 10` are run.
 ## Notes
 
 A rule settled while the program is written goes here, with the date, before the full command is run.
+
+Note of 2 January 2027, written with the program, after the tests and `--smoke 10` and before the full command. No rule, seed or prediction above changed.
+
+- The `HEADLINE` lines are the hunt-number pairs only. The clock pairs are in the `D` lines of their groups. The `LEVEL` lines cover both references and both shares at size 7.
+- Each `D` line also gives the nominal pair of T-5741, made from the kept p. It is not held to `power.txt` as a pair. Check P holds the two counts in it.
+- The smoke prints, for each cell, how many of its first N studies have `t ≤ 5`.
+- In the test where one reference is the other shifted by one step, `D` and both ends of its interval are exactly 0, because both curves have the same points under other steps.
