@@ -10211,6 +10211,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [T-5759 · Intervening starts on two peak lists](theories/current/paired-openings.md). No discovery changed. The check recovers two interrupted links on one reused date and neither after excluding rail hits. It assigns no caller or listener. Progress unchanged.
+
 
 2027-01-02 · @lari4 with Grok and Claude Code · [#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690) · No discovery changed and the progress bar is unchanged. [T-5690 · Tag bench between the clock and locked hunts](experiments/tag-world-between/README.md) runs the null cells of [T-5605](tools/tag-onset-bench.md) in made-up worlds where a quarter, a half or three quarters of a stranger's hunts are locked to the listener's: at 29 encounters, at a half and at three quarters, nine of the eleven control comparisons give too many false alarms in both draws of the locks, a tenth in one draw, and the stranger reference holds because its strangers carry the same locks. A check of methods on made-up studies with two draws per level; it claims nothing about whales and passes no check of the progress bar.
 
