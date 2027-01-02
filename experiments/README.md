@@ -69382,6 +69382,12 @@ and stale cue flags, braking, turn underway, reversal, four prior
 depths (−60, −30, −5, 0 s) and next travel in the prior direction.
 Fixed sample suppresses the extra risk during ongoing turns.
 
+## T-3329 Earlier coda matches and reversal timing
+
+[Report, inputs and commands](../theories/failed/reversal-past-clocks.md#reproduce) · [Plan](reversal-past-clocks/PLAN.md) · [Replay](reversal-past-clocks/replay.py)
+
+Python 3.12 standard library, S19A, S429C and eight S06 pressure files. At 100 ms and 20 ppm expect 775 forecasts and upper gain −0.000261.
+
 ## T-3329 Before the eleventh click
 
 [Timing audit](../theories/failed/reversal-clock.md) · [Plan](reversal-clock-plan.md) · [Later prefix check](reversal-clock-prefix.md)
