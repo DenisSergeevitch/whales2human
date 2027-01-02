@@ -1,0 +1,99 @@
+# turn-reversal-placebo [both-mag] S06_REPAIR=compass,posture S06_COMPASS=mag
+# exit 0, 28.9 s
+
+## stdout
+sw106a marks 105 truncated 1 incoming 55 excluded {'steep': 19, 'collision': 1, 'followup': 34} kept 1
+sw114b marks 50 truncated 0 incoming 22 excluded {'steep': 22} kept 0
+sw119b marks 94 truncated 1 incoming 40 excluded {'steep': 1, 'no_turn': 36} kept 3
+sw061b marks 1270 truncated 6 incoming 863 excluded {'invalid': 1, 'no_turn': 374, 'steep': 157, 'collision': 58, 'spacing': 87, 'echo': 2} kept 184
+sw078a marks 182 truncated 0 incoming 112 excluded {'no_turn': 64, 'spacing': 6, 'collision': 12} kept 30
+sw085a marks 427 truncated 4 incoming 228 excluded {'no_turn': 134, 'spacing': 24, 'collision': 5, 'steep': 7} kept 58
+sw090b marks 295 truncated 0 incoming 255 excluded {'no_turn': 101, 'collision': 23, 'spacing': 14, 'steep': 81} kept 36
+{
+  "id": "T-103 state-matched pseudo-issue audit / PR #1918",
+  "n_pairs": 81,
+  "n_original_T103": 312,
+  "n_unmatched_real": 231,
+  "n_dates": 5,
+  "real_reversals": 6,
+  "pseudo_reversals": 11,
+  "real_with_prior_annotated_coda_10s": 75,
+  "pseudo_with_prior_annotated_coda_10s": 0,
+  "C_without_each_date": {
+    "sw119b": -0.0005985207394393777,
+    "sw061b": -0.02878995584869343,
+    "sw078a": -0.028342268740531848,
+    "sw085a": -0.02860057601320667,
+    "sw090b": -0.028786271827701326
+  },
+  "supported": false,
+  "verdict": "inconclusive: matched sample lacks 10 cases of each outcome on both sides",
+  "by_date": {
+    "sw119b": {
+      "n": 1,
+      "real_reversals": 1,
+      "pseudo_reversals": 0,
+      "G_real": -0.0989230142391514,
+      "G_pseudo": 0.013800495972663756,
+      "C": -0.11272351021181515
+    },
+    "sw061b": {
+      "n": 24,
+      "real_reversals": 2,
+      "pseudo_reversals": 0,
+      "G_real": 0.010084220504286161,
+      "G_pseudo": 0.010041990279085092,
+      "C": 4.2230225201070046e-05
+    },
+    "sw078a": {
+      "n": 16,
+      "real_reversals": 1,
+      "pseudo_reversals": 2,
+      "G_real": -0.0020256803759699615,
+      "G_pseudo": -0.0002771621685246957,
+      "C": -0.0017485182074452655
+    },
+    "sw085a": {
+      "n": 36,
+      "real_reversals": 1,
+      "pseudo_reversals": 9,
+      "G_real": 0.0010055032759267125,
+      "G_pseudo": 0.0017207923926726868,
+      "C": -0.0007152891167459745
+    },
+    "sw090b": {
+      "n": 4,
+      "real_reversals": 1,
+      "pseudo_reversals": 0,
+      "G_real": 0.0020832106638020527,
+      "G_pseudo": 0.002055716522569394,
+      "C": 2.7494141232658684e-05
+    }
+  },
+  "L_real": 0.2302164157092789,
+  "A_real": 0.24777156774350018,
+  "G_real": -0.017555152034221286,
+  "L_pseudo": 0.08263326016477307,
+  "A_pseudo": 0.07716489356507983,
+  "G_pseudo": 0.005468366599693247,
+  "relative_G_real": -0.07625499676091832,
+  "C": -0.023023518633914532,
+  "C_without_2014-04-16": -0.023023518633914532
+}
+
+## stderr
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_114b: posture put right from 0 to 3784 s, from 4309 to 21962 s, from 22396 to 23339 s, it jumps there; wrong sign turned, magnetometer blamed
+s06.py: sw14_119b: wrong sign turned, magnetometer blamed
+s06.py: sw15_061b: posture put right from 0 to 7323 s, from 7972 to 13990 s, from 18783 to 26738 s, it jumps there
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090b: posture put right from 28329 to 32423 s, it jumps there
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_114b: posture put right from 0 to 3784 s, from 4309 to 21962 s, from 22396 to 23339 s, it jumps there; wrong sign turned, magnetometer blamed
+s06.py: sw14_119b: wrong sign turned, magnetometer blamed
+s06.py: sw15_061b: posture put right from 0 to 7323 s, from 7972 to 13990 s, from 18783 to 26738 s, it jumps there
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090b: posture put right from 28329 to 32423 s, it jumps there
+

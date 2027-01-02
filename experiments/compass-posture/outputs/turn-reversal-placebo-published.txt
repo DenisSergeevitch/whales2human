@@ -1,0 +1,99 @@
+# turn-reversal-placebo [published] S06_REPAIR=none
+# exit 0, 30.1 s
+
+## stdout
+sw106a marks 105 truncated 1 incoming 55 excluded {'steep': 19, 'collision': 1, 'followup': 34} kept 1
+sw114b marks 50 truncated 0 incoming 22 excluded {'steep': 21, 'no_turn': 1} kept 0
+sw119b marks 94 truncated 1 incoming 40 excluded {'steep': 1, 'no_turn': 27, 'spacing': 1} kept 11
+sw061b marks 1270 truncated 6 incoming 863 excluded {'invalid': 1, 'no_turn': 373, 'steep': 173, 'collision': 58, 'spacing': 84, 'echo': 2} kept 172
+sw078a marks 182 truncated 0 incoming 112 excluded {'no_turn': 64, 'spacing': 6, 'collision': 12} kept 30
+sw085a marks 427 truncated 4 incoming 228 excluded {'no_turn': 134, 'spacing': 24, 'collision': 5, 'steep': 7} kept 58
+sw090b marks 295 truncated 0 incoming 255 excluded {'no_turn': 123, 'collision': 23, 'spacing': 17, 'steep': 42} kept 50
+{
+  "id": "T-103 state-matched pseudo-issue audit / PR #1918",
+  "n_pairs": 77,
+  "n_original_T103": 322,
+  "n_unmatched_real": 245,
+  "n_dates": 5,
+  "real_reversals": 7,
+  "pseudo_reversals": 16,
+  "real_with_prior_annotated_coda_10s": 72,
+  "pseudo_with_prior_annotated_coda_10s": 0,
+  "C_without_each_date": {
+    "sw119b": 0.00016906044805693849,
+    "sw061b": 0.0004398759789962317,
+    "sw078a": 7.503073174032742e-05,
+    "sw085a": -0.0001355891966263413,
+    "sw090b": 0.00012786383006059768
+  },
+  "supported": false,
+  "verdict": "inconclusive: matched sample lacks 10 cases of each outcome on both sides",
+  "by_date": {
+    "sw119b": {
+      "n": 2,
+      "real_reversals": 1,
+      "pseudo_reversals": 1,
+      "G_real": 0.010544115561889635,
+      "G_pseudo": 0.010544115561889635,
+      "C": 0.0
+    },
+    "sw061b": {
+      "n": 19,
+      "real_reversals": 3,
+      "pseudo_reversals": 4,
+      "G_real": -0.0018071039013074475,
+      "G_pseudo": -0.000723841777550275,
+      "C": -0.0010832621237571727
+    },
+    "sw078a": {
+      "n": 16,
+      "real_reversals": 1,
+      "pseudo_reversals": 2,
+      "G_real": 0.0002948547473317508,
+      "G_pseudo": -8.126411793469348e-05,
+      "C": 0.00037611886526644426
+    },
+    "sw085a": {
+      "n": 36,
+      "real_reversals": 1,
+      "pseudo_reversals": 9,
+      "G_real": -0.00307890919537198,
+      "G_pseudo": -0.0042975077741051,
+      "C": 0.0012185985787331191
+    },
+    "sw090b": {
+      "n": 4,
+      "real_reversals": 1,
+      "pseudo_reversals": 0,
+      "G_real": -0.01209851135460631,
+      "G_pseudo": -0.012263297826591675,
+      "C": 0.00016478647198536322
+    }
+  },
+  "L_real": 0.15175692206262564,
+  "A_real": 0.15298603289103851,
+  "G_real": -0.0012291108284128705,
+  "L_pseudo": 0.16618584424350752,
+  "A_pseudo": 0.16755020343036595,
+  "G_pseudo": -0.0013643591868584218,
+  "relative_G_real": -0.008099207678353232,
+  "C": 0.00013524835844555078,
+  "C_without_2014-04-16": 0.00013524835844555078
+}
+
+## stderr
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_114b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw14_119b: nothing to repair
+s06.py: sw15_061b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_114b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw14_119b: nothing to repair
+s06.py: sw15_061b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+

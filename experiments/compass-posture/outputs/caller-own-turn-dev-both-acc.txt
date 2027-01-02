@@ -1,0 +1,57 @@
+# caller-own-turn-dev [both-acc] S06_REPAIR=compass,posture S06_COMPASS=acc
+# exit 0, 4.0 s
+
+## stdout
+## Development dates
+sw061b 2015-03-02 sw15_061bprh10.mat sha256 ok codas=1270 own=407 ownfast=91 points=651 C1+=225 C2+=23 skipped={'steep': 370} names(own)=ATWOOD:407
+sw078a 2015-03-19 sw15_078aprh10.mat sha256 ok codas=182 own=70 ownfast=9 points=176 C1+=54 C2+=4 skipped={'steep': 11} names(own)=FORK:70
+sw078b 2015-03-19 sw15_078bprh10.mat sha256 ok codas=14 own=9 ownfast=2 points=17 C1+=0 C2+=0 skipped={'steep': 29} names(own)=NALGENE:9
+sw078c 2015-03-19 sw15_078cprh10.mat sha256 ok codas=58 own=22 ownfast=10 points=26 C1+=0 C2+=0 skipped={'steep': 71} names(own)=TWEAK:22
+sw085a 2015-03-26 sw15_085aprh10.mat sha256 ok codas=427 own=199 ownfast=29 points=375 C1+=156 C2+=11 skipped={'steep': 73} names(own)=FORK:199
+sw090a 2015-03-31 sw15_090aprh10.mat sha256 ok codas=333 own=142 ownfast=32 points=276 C1+=96 C2+=3 skipped={'steep': 169} names(own)=PINCHY:142
+sw090b 2015-03-31 sw15_090bprh10.mat sha256 ok codas=295 own=40 ownfast=17 points=232 C1+=16 C2+=0 skipped={'steep': 159} names(own)=FORK:40
+sw106a 2014-04-16 sw14_106aprh10.mat sha256 ok codas=105 own=50 ownfast=21 points=2 C1+=1 C2+=0 skipped={'steep': 54, 'edge': 93} names(own)=FRUIT:50
+sw106b 2014-04-16 sw14_106bprh10.mat sha256 ok codas=68 own=35 ownfast=11 points=52 C1+=21 C2+=1 skipped={'steep': 37} names(own)=SOURSOP:35
+sw114a 2014-04-24 sw14_114aprh10.mat sha256 ok codas=1 own=1 ownfast=0 points=12 C1+=1 C2+=0 skipped={} names(own)=SOPH:1
+sw114b 2014-04-24 sw14_114bprh10.mat sha256 ok codas=50 own=28 ownfast=7 points=29 C1+=3 C2+=0 skipped={'steep': 65} names(own)=JOCASTA:28
+sw119a 2014-04-29 sw14_119aprh10.mat sha256 ok codas=95 own=59 ownfast=17 points=127 C1+=38 C2+=0 skipped={'steep': 25} names(own)=SALLY:59
+sw119b 2014-04-29 sw14_119bprh10.mat sha256 ok codas=94 own=54 ownfast=17 points=122 C1+=26 C2+=0 skipped={'steep': 30} names(own)=TBB:54
+total points 2097; C1+ 637; C2+ 42; mean Y 7.99 deg
+
+## Development selection (leave one development date out)
+ C1
+  2014-04-16: n=54 cue+=22 rival=93.748 cue=98.315 gain=-4.5667 scored
+  2014-04-24: n=41 cue+=4 rival=79.089 cue=73.191 gain=+5.8976 not scored
+  2014-04-29: n=249 cue+=64 rival=36.451 cue=36.724 gain=-0.2731 scored
+  2015-03-02: n=651 cue+=225 rival=120.391 cue=119.145 gain=+1.2459 scored
+  2015-03-19: n=219 cue+=54 rival=42.765 cue=43.450 gain=-0.6859 scored
+  2015-03-26: n=375 cue+=156 rival=99.457 cue=98.069 gain=+1.3876 scored
+  2015-03-31: n=508 cue+=112 rival=52.432 cue=51.752 gain=+0.6801 scored
+  C1: equal-date mean gain -0.3687; positive on 3/6 scored dates
+ C2
+  2014-04-16: n=54 cue+=1 rival=93.748 cue=94.903 gain=-1.1554 not scored
+  2014-04-24: n=41 cue+=0 rival=79.089 cue=77.898 gain=+1.1905 not scored
+  2014-04-29: n=249 cue+=0 rival=36.451 cue=34.995 gain=+1.4554 not scored
+  2015-03-02: n=651 cue+=23 rival=120.391 cue=135.207 gain=-14.8162 scored
+  2015-03-19: n=219 cue+=4 rival=42.765 cue=45.722 gain=-2.9574 not scored
+  2015-03-26: n=375 cue+=11 rival=99.457 cue=94.875 gain=+4.5824 scored
+  2015-03-31: n=508 cue+=3 rival=52.432 cue=50.954 gain=+1.4779 not scored
+  C2: equal-date mean gain -5.1169; positive on 1/2 scored dates
+selection: C1 -0.3687, C2 -5.1169 -> chosen C1 (default: neither positive)
+frozen cue model on all 2097 development points: cue coefficient (per unit cue, deg) +1.826; standardized weights const=+7.995 turn0=+2.323 turn1=+0.304 depth=-0.385 vspeed=-1.566 pitch=-1.392 absroll=+1.201 rollsd=+0.262 activity=+1.023 ownhist=-1.069 elapsed=-0.602 C1=+0.840
+
+## stderr
+s06.py: sw15_061b: posture put right from 0 to 7323 s, from 7972 to 13990 s, from 18783 to 26738 s, it jumps there
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_078b: nothing to repair
+s06.py: sw15_078c: NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090a: posture put right from 0 to 4719 s, from 5765 to 28608 s, from 29779 to 33079 s, from 33596 to 36851 s, it jumps there
+s06.py: sw15_090b: posture put right from 28329 to 32423 s, it jumps there
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_106b: posture put right from 0 to 16754 s, from 19904 to 32117 s, it jumps there; wrong sign turned, accelerometer blamed
+s06.py: sw14_114a: nothing to repair
+s06.py: sw14_114b: posture put right from 0 to 3784 s, from 4309 to 21962 s, from 22396 to 23339 s, it jumps there; wrong sign turned, accelerometer blamed
+s06.py: sw14_119a: nothing to repair
+s06.py: sw14_119b: wrong sign turned, accelerometer blamed
+

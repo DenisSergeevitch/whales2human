@@ -1,0 +1,57 @@
+# caller-own-turn-dev [compass-mag] S06_REPAIR=compass S06_COMPASS=mag
+# exit 0, 2.6 s
+
+## stdout
+## Development dates
+sw061b 2015-03-02 sw15_061bprh10.mat sha256 ok codas=1270 own=407 ownfast=91 points=638 C1+=215 C2+=22 skipped={'steep': 383} names(own)=ATWOOD:407
+sw078a 2015-03-19 sw15_078aprh10.mat sha256 ok codas=182 own=70 ownfast=9 points=176 C1+=54 C2+=4 skipped={'steep': 11} names(own)=FORK:70
+sw078b 2015-03-19 sw15_078bprh10.mat sha256 ok codas=14 own=9 ownfast=2 points=17 C1+=0 C2+=0 skipped={'steep': 29} names(own)=NALGENE:9
+sw078c 2015-03-19 sw15_078cprh10.mat sha256 ok codas=58 own=22 ownfast=10 points=26 C1+=0 C2+=0 skipped={'steep': 71} names(own)=TWEAK:22
+sw085a 2015-03-26 sw15_085aprh10.mat sha256 ok codas=427 own=199 ownfast=29 points=375 C1+=156 C2+=11 skipped={'steep': 73} names(own)=FORK:199
+sw090a 2015-03-31 sw15_090aprh10.mat sha256 ok codas=333 own=142 ownfast=32 points=276 C1+=94 C2+=1 skipped={'steep': 169} names(own)=PINCHY:142
+sw090b 2015-03-31 sw15_090bprh10.mat sha256 ok codas=295 own=40 ownfast=17 points=288 C1+=21 C2+=3 skipped={'steep': 103} names(own)=FORK:40
+sw106a 2014-04-16 sw14_106aprh10.mat sha256 ok codas=105 own=50 ownfast=21 points=2 C1+=1 C2+=0 skipped={'steep': 54, 'edge': 93} names(own)=FRUIT:50
+sw106b 2014-04-16 sw14_106bprh10.mat sha256 ok codas=68 own=35 ownfast=11 points=62 C1+=22 C2+=1 skipped={'steep': 27} names(own)=SOURSOP:35
+sw114a 2014-04-24 sw14_114aprh10.mat sha256 ok codas=1 own=1 ownfast=0 points=12 C1+=1 C2+=0 skipped={} names(own)=SOPH:1
+sw114b 2014-04-24 sw14_114bprh10.mat sha256 ok codas=50 own=28 ownfast=7 points=28 C1+=5 C2+=0 skipped={'steep': 66} names(own)=JOCASTA:28
+sw119a 2014-04-29 sw14_119aprh10.mat sha256 ok codas=95 own=59 ownfast=17 points=127 C1+=38 C2+=0 skipped={'steep': 25} names(own)=SALLY:59
+sw119b 2014-04-29 sw14_119bprh10.mat sha256 ok codas=94 own=54 ownfast=17 points=122 C1+=26 C2+=0 skipped={'steep': 30} names(own)=TBB:54
+total points 2149; C1+ 633; C2+ 42; mean Y 8.47 deg
+
+## Development selection (leave one development date out)
+ C1
+  2014-04-16: n=64 cue+=23 rival=143.249 cue=147.591 gain=-4.3421 scored
+  2014-04-24: n=40 cue+=6 rival=19.947 cue=19.682 gain=+0.2655 scored
+  2014-04-29: n=249 cue+=64 rival=43.015 cue=43.285 gain=-0.2705 scored
+  2015-03-02: n=638 cue+=215 rival=116.282 cue=116.271 gain=+0.0115 scored
+  2015-03-19: n=219 cue+=54 rival=42.263 cue=42.237 gain=+0.0263 scored
+  2015-03-26: n=375 cue+=156 rival=99.109 cue=98.357 gain=+0.7525 scored
+  2015-03-31: n=564 cue+=115 rival=99.848 cue=100.194 gain=-0.3462 scored
+  C1: equal-date mean gain -0.5576; positive on 4/7 scored dates
+ C2
+  2014-04-16: n=64 cue+=1 rival=143.249 cue=148.337 gain=-5.0884 not scored
+  2014-04-24: n=40 cue+=0 rival=19.947 cue=20.277 gain=-0.3292 not scored
+  2014-04-29: n=249 cue+=0 rival=43.015 cue=41.407 gain=+1.6074 not scored
+  2015-03-02: n=638 cue+=22 rival=116.282 cue=128.131 gain=-11.8490 scored
+  2015-03-19: n=219 cue+=4 rival=42.263 cue=44.222 gain=-1.9590 not scored
+  2015-03-26: n=375 cue+=11 rival=99.109 cue=97.565 gain=+1.5448 scored
+  2015-03-31: n=564 cue+=4 rival=99.848 cue=100.160 gain=-0.3123 not scored
+  C2: equal-date mean gain -5.1521; positive on 1/2 scored dates
+selection: C1 -0.5576, C2 -5.1521 -> chosen C1 (default: neither positive)
+frozen cue model on all 2149 development points: cue coefficient (per unit cue, deg) +1.289; standardized weights const=+8.469 turn0=+2.486 turn1=+0.683 depth=+0.217 vspeed=-0.559 pitch=-1.256 absroll=+1.332 rollsd=+0.242 activity=+0.742 ownhist=-1.026 elapsed=-0.711 C1=+0.588
+
+## stderr
+s06.py: sw15_061b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_078b: nothing to repair
+s06.py: sw15_078c: NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090a: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw15_090b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_106b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR; wrong sign turned, magnetometer blamed
+s06.py: sw14_114a: nothing to repair
+s06.py: sw14_114b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR; wrong sign turned, magnetometer blamed
+s06.py: sw14_119a: nothing to repair
+s06.py: sw14_119b: wrong sign turned, magnetometer blamed
+
