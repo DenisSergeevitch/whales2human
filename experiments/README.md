@@ -61,6 +61,8 @@
 
 [T02 · Frequency balance and the next click](sparring-spectrum-gap/README.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · [Plan](sparring-spectrum-gap/plan.md) · [Scores](sparring-spectrum-gap/results.txt)
 
+[T-5767 · A different control date for each Gulf call](one-gulf-date/README.md) · [#5767](https://github.com/DenisSergeevitch/whales2human/pull/5767) · [Plan](one-gulf-date/plan.md) · [Original](one-gulf-date/result.txt) · [Repaired](one-gulf-date/result-mended.txt). Run `python3 -I experiments/one-gulf-date/check.py DATA --mended` on the repaired #5746 tables. Reaching zero needs 14 and 7 changes. Omit the flag for the original pair (16 and 12).
+
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).

@@ -54,6 +54,8 @@
 
 2027-01-01 · @Grigory1606 with OpenAI Codex · [#5530](https://github.com/DenisSergeevitch/whales2human/pull/5530) · No discovery changed. [T-5069 · Missing class and rhythm sensitivity](experiments/replay-supplement/followup.md) withdraws four auxiliary estimates from #5457. The supported subset cannot evaluate the full task.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5767](https://github.com/DenisSergeevitch/whales2human/pull/5767) · [T-5767 · A different control date for each Gulf call](experiments/one-gulf-date/README.md). No discovery changed. Corrected a timing claim about the original matching features. The repaired tables still permit separate control dates with a positive nearest contrast, but the panels share recordings and identify no listener.
+
 2027-01-02 · @mussolene with OpenAI Codex · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · No discovery changed. [T-5666](theories/current/ear-window.md) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied. Synthetic methods only.
 
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · No discovery changed and the progress bar is unchanged. The answer of [T-4060](theories/failed/day-pace-canada.md), 5% excluded, holds at all seven [week starts](experiments/day-pace-weeks/README.md). With 14-day blocks, which had no vote, it would be "not clear". Same recordings, so the README wording "only just excludes" stands.
