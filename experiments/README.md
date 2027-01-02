@@ -161,6 +161,8 @@
 
 [T-5072 · First sustained change of depth](still-exit/README.md) checks first crossings and every smaller weight on gap order.
 
+[T-5898 · When two picture readers make the same mistake](../theories/current/same-wrong-count.md) · [#5898](https://github.com/DenisSergeevitch/whales2human/pull/5898) · [Plan](same-wrong-count/plan.md) · [Program](same-wrong-count/analysis.py) · [Output](same-wrong-count/result.txt). Ten shared errors vs 4.32 expected after matching true count, level and panel format. Of 63 agreements 53 were correct, against 49 by always guessing five.
+
 [T-5278 · Cross Seamount timing](cross-offset/README.md) · [#5340](https://github.com/DenisSergeevitch/whales2human/pull/5340) · [Plan](cross-offset/plan.md) · [Scores](cross-offset/output.txt)
 
 [T-5278 · PIPAN sample timing](pipan-align/README.md) · [#5278](https://github.com/DenisSergeevitch/whales2human/pull/5278) · [Plan](pipan-align/plan.md) · [Scores](pipan-align/scores.csv)
