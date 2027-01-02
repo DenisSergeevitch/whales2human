@@ -120,6 +120,8 @@
 
 2026-12-31 · @Billibonk with OpenAI Codex · [#5279](https://github.com/DenisSergeevitch/whales2human/pull/5279) · No discovery changed. [T-4475](theories/current/norway-entry.md) has only four date blocks with past controls and six or seven supplying each offset. The reused records identify no listener. No progress check changed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5879](https://github.com/DenisSergeevitch/whales2human/pull/5879) · No discovery changed. [T-5879](theories/failed/one-donor.md) · The minimum .5084 with all tags fell to .4590. At the recorded clocks it stayed at least .5235. The first possible crossing took 197 s. Retire the joint robustness claim on this grid. A large offset is a stress test, with no evidence of its likelihood.
+
 2026-12-31 · @Billibonk with OpenAI Codex · [#5330](https://github.com/DenisSergeevitch/whales2human/pull/5330) · No discovery changed. [Earlier errors and deep entry](theories/current/entry-residual.md) identifies a failure of a forecast on six reused minutes in four blocks. No evidence of a listener response or change to a progress check.
 
 2027-01-02 · @Billibonk with OpenAI Codex · [#5701](https://github.com/DenisSergeevitch/whales2human/pull/5701) · No discovery changed. [T-4475 · Label sensitivity of deep entry](theories/current/entry-residual.md#does-this-gain-depend-on-the-labels) revisits [#5330](https://github.com/DenisSergeevitch/whales2human/pull/5330). One disputed sound reversed the gain over history with the same 8,997 minutes and fitted estimates. The six original transfers still copied past outcomes. No progress change.
