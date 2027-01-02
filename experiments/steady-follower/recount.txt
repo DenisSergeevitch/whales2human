@@ -1,0 +1,36 @@
+DEPTH
+  no plant                                                            +0.72% (-0.28 to +1.52), 1449 forecasts, 23 days
+  published plant 10%                                                 +3.53% (+1.15 to +5.67), 1449 forecasts, 23 days
+  steady follower 10%                                                 +1.97% (+0.42 to +3.43), 1449 forecasts, 23 days
+  published plant 20%                                                 +8.77% (+4.55 to +13.07), 1449 forecasts, 23 days
+  steady follower 20%                                                 +3.74% (+1.77 to +6.21), 1449 forecasts, 23 days
+RATE
+  no plant                                                            -0.58% (-1.19 to +0.00), 1468 forecasts, 25 days
+  published plant 10%                                                 +0.94% (-1.57 to +3.52), 1468 forecasts, 25 days
+  steady follower 10%                                                 -0.14% (-1.34 to +0.99), 1468 forecasts, 25 days
+  published plant 20%                                                 +5.08% (+0.06 to +10.38), 1468 forecasts, 25 days
+  steady follower 20%                                                 +0.89% (-1.40 to +3.14), 1468 forecasts, 25 days
+SIDE
+  no plant                                                            +1.98% (+0.15 to +4.22), 1565 forecasts, 26 days
+  published plant 20%                                                 +8.98% (+4.71 to +14.29), 1565 forecasts, 26 days
+  steady follower 20%                                                 +3.96% (+0.94 to +7.42), 1565 forecasts, 26 days
+DEPTH BESIDE OWN DEPTH AND OWN SPEED
+  no plant                                                            -0.02% (-0.12 to +0.04), 1449 forecasts, 23 days
+  published plant 10%                                                 +0.99% (+0.25 to +1.74), 1449 forecasts, 23 days
+  steady 10%, speed (u(t+1)-u(t-1))/2 of each own minute t            +0.02% (-0.18 to +0.19), 1449 forecasts, 23 days
+  steady 10%, speed by the letter, u(m+1)-u(m-1) of the forecast m    +0.06% (-0.21 to +0.30), 1449 forecasts, 23 days
+  steady 10%, speed u(t)-u(t-1), nothing after m-1                    +0.01% (-0.18 to +0.18), 1449 forecasts, 23 days
+  steady 10%, own speed left as recorded                              +0.27% (-0.14 to +0.70), 1449 forecasts, 23 days
+  published plant 20%                                                 +4.10% (+2.47 to +6.21), 1449 forecasts, 23 days
+  steady 20%, speed (u(t+1)-u(t-1))/2 of each own minute t            +0.07% (-0.22 to +0.38), 1449 forecasts, 23 days
+  steady 20%, speed by the letter, u(m+1)-u(m-1) of the forecast m    +0.23% (-0.24 to +0.70), 1449 forecasts, 23 days
+  steady 20%, speed u(t)-u(t-1), nothing after m-1                    +0.05% (-0.23 to +0.35), 1449 forecasts, 23 days
+  steady 20%, own speed left as recorded                              +1.03% (+0.23 to +2.18), 1449 forecasts, 23 days
+LEARNER, DEPTH, companions against strangers
+  no plant                  -0.4% (-0.7 to -0.2, 99%: -0.9 to -0.1), 445 forecasts, 20 days
+  published 20% always      +3.2% (+1.6 to +5.2, 99%: +1.2 to +6.0), 445 forecasts, 20 days
+  steady    20% always      -0.2% (-0.7 to +0.2, 99%: -0.8 to +0.3), 445 forecasts, 20 days
+  published 40% close       +2.7% (+0.2 to +5.7, 99%: -0.6 to +6.8), 445 forecasts, 20 days
+  steady    40% close       -0.5% (-1.0 to -0.2, 99%: -1.2 to -0.2), 445 forecasts, 20 days
+  published 40% above       +4.6% (+2.8 to +7.8, 99%: +2.5 to +9.1), 445 forecasts, 20 days
+  steady    40% above       -0.3% (-0.7 to -0.1, 99%: -0.8 to +0.0), 445 forecasts, 20 days

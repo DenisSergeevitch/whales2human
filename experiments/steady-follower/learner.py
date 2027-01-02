@@ -22,10 +22,13 @@ FOUND = {"depth": 0.1, "pace": 1.0}                                         # up
 PLANTS = ((.2, "always"), (.4, "close"), (.4, "above"))
 
 
+HELD = False                                                                # after the score: follow a silent companion to its last value
+
+
 def steady(lines, angle, share, rule):
     """what following adds to every minute of a whale. lines: own value, then those of its companions, filled between measured minutes.
     The nearest companion that can be followed in a minute is followed"""
-    x, C = lines[0], lines[1:]
+    x, C = lines[0], [W.hold(c) for c in lines[1:]] if HELD else lines[1:]
     rate, u, now = W.per_minute(share, SPAN), np.zeros(len(x)), 0.0
     for m in range(len(x)):
         u[m] = now
@@ -39,8 +42,8 @@ def steady(lines, angle, share, rule):
     return u
 
 
-def cases(kind, names, plant=None, how="published"):
-    """learn.cases with one change: with how="steady" the planted whale has followed since the first minute, in all that is known of it"""
+def cases(kind, names, plant=None, how="published", seed=2):
+    """learn.cases with one change (and another seed for the strangers, if asked): with how="steady" the planted whale has followed since the first minute, in all that is known of it"""
     rows = []
     for name in names:
         tab = [F.table(k, name) for k in L.KINDS[kind]]
@@ -55,7 +58,7 @@ def cases(kind, names, plant=None, how="published"):
             nxt, last = F.window(V[0], 1, 2), F.window(V[0], -2, -1)
         day = np.array([s + r.split(".")[1][:8] for s, r in zip(site, rec)])
         P = {m: np.concatenate([L.past(v, m) for v in V], 1) for m in range(1, 28)}
-        rng, again = np.random.default_rng(2), np.random.default_rng(12)
+        rng, again = np.random.default_rng(seed), np.random.default_rng(12)
         for s in np.unique(site):
             S = np.flatnonzero(site == s)
             for i in S:
@@ -66,7 +69,7 @@ def cases(kind, names, plant=None, how="published"):
                 strange = S[rec[S] == rng.choice(other)] if len(other) else here[:0]
                 F.draw(rng, again, hour[i] - hour[S], lambda k: np.unique(rec[S[k]]))      # keeps the draws of learn.py in step
                 mine, came, before = {m: P[m][i] for m in P}, nxt[i], last[i]
-                if plant and how == "steady" and np.isfinite(V[0][i]).any():
+                if plant and how in ("steady", "full") and np.isfinite(V[0][i]).any():
                     see = [j for j in here if np.isfinite(V[0][j]).any()]
                     u = steady([W.fill(V[0][i])] + [W.fill(V[0][j]) for j in see], abs(F.turn(mid[see] - mid[i])), *plant)
                     own = [V[0][i] + u] + [v[i] for v in V[1:]]
@@ -91,7 +94,9 @@ def cases(kind, names, plant=None, how="published"):
                     if len(got) < 2:
                         continue
                     y, gap = came[m], got[0][0] - mine[m][0]
-                    if plant and how == "published" and np.isfinite(gap):
+                    if plant and how == "full":                                            # own past as steady, then the whole share as published
+                        y = nxt[i, m] + before[m] - last[i, m]
+                    if plant and how in ("published", "full") and np.isfinite(gap):
                         y = y + plant[0] * gap * {"always": 1, "close": got[0][3 * len(V) * 4] < 40, "above": gap > 0}[plant[1]]
                     rows.append((name, rec[i], day[i], hour[i], y, before[m], np.r_[mine[m], m], got[0], got[1]))
     c = {a: np.array(x) for a, x in zip("name rec day hour y last own true strange".split(), zip(*rows))}

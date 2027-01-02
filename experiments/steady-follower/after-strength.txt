@@ -1,0 +1,46 @@
+DEPTH, companions against strangers. Found in the test seasons: at most 0.1%
+  steady, 20% always                                          -0.1% (-0.6 to +0.5, 99%: -0.8 to +0.8), 445 forecasts, 20 days
+  steady, 40% close                                           -0.5% (-1.1 to -0.0, 99%: -1.4 to +0.1), 445 forecasts, 20 days
+  steady, 40% above                                           -0.1% (-0.6 to +0.3, 99%: -0.7 to +0.5), 445 forecasts, 20 days
+  steady, held, 20% always                                    -0.0% (-0.6 to +0.5, 99%: -0.8 to +0.8), 445 forecasts, 20 days
+  steady, held, 40% close                                     -0.6% (-1.2 to -0.2, 99%: -1.4 to +0.1), 445 forecasts, 20 days
+  steady, held, 40% above                                     -0.0% (-0.5 to +0.4, 99%: -0.6 to +0.6), 445 forecasts, 20 days
+  full, 20% always                                            -0.0% (-0.7 to +0.7, 99%: -1.0 to +1.0), 445 forecasts, 20 days
+  full, 40% close                                             -0.3% (-0.9 to +0.1, 99%: -1.1 to +0.3), 445 forecasts, 20 days
+  full, 40% above                                             -0.0% (-0.5 to +0.5, 99%: -0.6 to +0.7), 445 forecasts, 20 days
+  full, held, 20% always                                      +0.3% (-0.5 to +1.1, 99%: -0.7 to +1.5), 445 forecasts, 20 days
+  full, held, 40% close                                       -0.0% (-0.7 to +0.6, 99%: -1.0 to +0.9), 445 forecasts, 20 days
+  full, held, 40% above                                       +0.3% (-0.3 to +1.1, 99%: -0.5 to +1.5), 445 forecasts, 20 days
+STRAIGHT LINES, closed: share of the gap left that the whale closes between the own and the foretold minutes
+  side   10% published  closed 0.100  HELD BY THE LETTER  +4.9% (+1.9 to +8.6)
+  side   10% steady     closed 0.041  LOST                +3.0% (+0.6 to +5.9)
+  side   10% held       closed 0.054  LOST                +3.6% (+1.0 to +6.7)
+  side   10% full       closed 0.100  HELD BY THE LETTER  +5.0% (+2.0 to +8.8)
+  side   20% published  closed 0.200  HELD FIRMLY         +9.0% (+4.7 to +14.3)
+  side   20% steady     closed 0.082  HELD BY THE LETTER  +4.3% (+1.2 to +7.8)
+  side   20% held       closed 0.107  HELD BY THE LETTER  +5.6% (+2.0 to +9.7)
+  side   20% full       closed 0.200  HELD FIRMLY         +9.3% (+4.9 to +14.7)
+  depth  10% published  closed 0.100  HELD BY THE LETTER  +3.5% (+1.2 to +5.7)   beside the own speed +0.99% (+0.25 to +1.74)
+  depth  10% steady     closed 0.060  LOST                +2.2% (+0.5 to +3.8)   beside the own speed +0.07% (-0.21 to +0.33)
+  depth  10% held       closed 0.077  HELD BY THE LETTER  +2.8% (+0.7 to +4.6)   beside the own speed +0.17% (-0.21 to +0.51)
+  depth  10% full       closed 0.100  HELD BY THE LETTER  +3.6% (+1.1 to +5.8)   beside the own speed +0.37% (-0.16 to +0.85)
+  depth  20% published  closed 0.200  HELD FIRMLY         +8.8% (+4.5 to +13.1)   beside the own speed +4.10% (+2.47 to +6.21)
+  depth  20% steady     closed 0.121  HELD BY THE LETTER  +4.6% (+2.2 to +7.4)   beside the own speed +0.28% (-0.21 to +0.80)
+  depth  20% held       closed 0.154  HELD FIRMLY         +6.3% (+3.0 to +9.6)   beside the own speed +0.65% (-0.09 to +1.38)
+  depth  20% full       closed 0.200  HELD FIRMLY         +8.8% (+4.5 to +13.3)   beside the own speed +1.31% (+0.26 to +2.44)
+  rate   10% published  closed 0.100  HELD BY THE LETTER  +0.9% (-1.6 to +3.5)
+  rate   10% steady     closed 0.047  LOST                -0.0% (-1.4 to +1.3)
+  rate   10% held       closed 0.066  HELD BY THE LETTER  +0.4% (-1.5 to +2.3)
+  rate   10% full       closed 0.100  HELD BY THE LETTER  +1.1% (-1.5 to +3.8)
+  rate   20% published  closed 0.200  HELD BY THE LETTER  +5.1% (+0.1 to +10.4)
+  rate   20% steady     closed 0.096  HELD BY THE LETTER  +1.3% (-1.3 to +4.0)
+  rate   20% held       closed 0.132  HELD BY THE LETTER  +3.0% (-0.8 to +6.9)
+  rate   20% full       closed 0.200  HELD FIRMLY         +5.7% (+0.6 to +11.1)
+  pace   10% published  closed 0.100  HELD FIRMLY         +4.6% (+3.0 to +6.1)
+  pace   10% steady     closed 0.057  HELD FIRMLY         +3.1% (+1.8 to +4.4)
+  pace   10% held       closed 0.066  HELD FIRMLY         +3.6% (+2.2 to +4.9)
+  pace   10% full       closed 0.100  HELD FIRMLY         +5.0% (+3.3 to +6.6)
+  pace   20% published  closed 0.200  HELD FIRMLY        +10.5% (+8.2 to +12.8)
+  pace   20% steady     closed 0.114  HELD FIRMLY         +6.3% (+4.6 to +8.1)
+  pace   20% held       closed 0.131  HELD FIRMLY         +7.6% (+5.7 to +9.4)
+  pace   20% full       closed 0.200  HELD FIRMLY        +11.5% (+9.2 to +13.8)

@@ -1,0 +1,24 @@
+DEVELOPMENT SEASON
+DEPTH, companions against strangers. Found in the test seasons: at most 0.1%
+  as recorded                              mean of 20 draws -0.01% (-0.13 to +0.11), single draws -0.40 to +0.22
+  published, 20% of the gap, always        mean of 20 draws +2.92% (+1.73 to +4.44), single draws +1.54 to +3.85; less as recorded +2.93 (+1.79 to +4.43)
+  published, 40% of the gap, close         mean of 20 draws +3.23% (+1.15 to +5.23), single draws +1.56 to +5.63; less as recorded +3.24 (+1.21 to +5.23)
+  published, 40% of the gap, above         mean of 20 draws +3.93% (+2.90 to +5.52), single draws +2.43 to +5.06; less as recorded +3.94 (+2.96 to +5.52)
+  steady, 20% of the gap, always           mean of 20 draws +0.32% (-0.10 to +0.68), single draws -0.08 to +0.81; less as recorded +0.33 (-0.03 to +0.64)
+  steady, 40% of the gap, close            mean of 20 draws +0.19% (-0.21 to +0.48), single draws -0.47 to +0.92; less as recorded +0.20 (-0.15 to +0.47)
+  steady, 40% of the gap, above            mean of 20 draws +0.23% (-0.02 to +0.48), single draws -0.14 to +0.70; less as recorded +0.24 (+0.07 to +0.42)
+  full, held, 20% of the gap, always       mean of 20 draws +0.43% (-0.13 to +0.94), single draws -0.17 to +0.80; less as recorded +0.44 (-0.04 to +0.91)
+  full, held, 40% of the gap, close        mean of 20 draws +0.38% (-0.13 to +0.76), single draws -0.11 to +1.06; less as recorded +0.39 (-0.07 to +0.76)
+  full, held, 40% of the gap, above        mean of 20 draws +0.54% (+0.16 to +1.03), single draws -0.01 to +1.01; less as recorded +0.55 (+0.26 to +0.99)
+TEST SEASONS
+DEPTH, companions against strangers. Found in the test seasons: at most 0.1%
+  as recorded                              mean of 20 draws +0.25% (+0.13 to +0.44), single draws -0.09 to +0.64
+  published, 20% of the gap, always        mean of 20 draws +4.32% (+3.27 to +5.64), single draws +3.73 to +5.25; less as recorded +4.07 (+3.05 to +5.28)
+  published, 40% of the gap, close         mean of 20 draws +6.70% (+4.65 to +8.83), single draws +4.80 to +8.02; less as recorded +6.45 (+4.39 to +8.55)
+  published, 40% of the gap, above         mean of 20 draws +5.99% (+4.33 to +8.20), single draws +5.01 to +7.70; less as recorded +5.74 (+4.10 to +7.85)
+  steady, 20% of the gap, always           mean of 20 draws +0.89% (+0.61 to +1.27), single draws +0.25 to +1.25; less as recorded +0.63 (+0.40 to +0.89)
+  steady, 40% of the gap, close            mean of 20 draws +0.70% (+0.45 to +1.00), single draws +0.12 to +1.07; less as recorded +0.45 (+0.21 to +0.68)
+  steady, 40% of the gap, above            mean of 20 draws +0.56% (+0.32 to +0.91), single draws +0.14 to +1.02; less as recorded +0.31 (+0.14 to +0.53)
+  full, held, 20% of the gap, always       mean of 20 draws +1.30% (+0.88 to +1.78), single draws +0.86 to +1.78; less as recorded +1.05 (+0.64 to +1.45)
+  full, held, 40% of the gap, close        mean of 20 draws +1.32% (+0.80 to +1.96), single draws +0.50 to +2.11; less as recorded +1.07 (+0.54 to +1.66)
+  full, held, 40% of the gap, above        mean of 20 draws +1.21% (+0.80 to +1.75), single draws +0.60 to +2.34; less as recorded +0.96 (+0.56 to +1.39)

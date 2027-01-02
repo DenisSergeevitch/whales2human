@@ -107,6 +107,12 @@ def fill(x):
     return np.where((m >= k[0]) & (m <= k[-1]), np.interp(m, k, x[k]), np.nan)
 
 
+def hold(x):
+    """the same, and after the last measured minute the last value"""
+    k = np.flatnonzero(np.isfinite(x))
+    return np.where(np.arange(len(x)) > k[-1], x[k[-1]], x) if len(k) else x
+
+
 def per_minute(share, span=SPAN):
     """share of the gap closed each minute, so that a companion that stays put is approached by share within span minutes"""
     return 1 - (1 - share) ** (1 / span)
@@ -144,7 +150,9 @@ def both_follow(x, z, rate):
 def pairs(kind, names, share=0.0, how="steady", seed=5):
     """One row per target minute and companion: what came, the companion's two minutes, the own two minutes.
     how: recorded, published (reaction in the outcome only), steady, head (ten minutes of following before), mutual, stranger (follows a whale
-    of another day, and the companion is asked)"""
+    of another day, and the companion is asked).
+    Added after the score, see after.py: held (the companion is followed to its last value when it falls silent), full (own past as held, and then
+    the whole share of the gap that is left, as published)"""
     rows = []
     rate = per_minute(share)
     rng = np.random.default_rng(seed)
@@ -178,6 +186,8 @@ def pairs(kind, names, share=0.0, how="steady", seed=5):
                     u = np.zeros(MINUTES)
                     if how in ("steady", "stranger"):
                         u = follow(mine, a, rate)
+                    elif how in ("held", "full"):
+                        u = follow(mine, hold(a), rate)
                     elif how == "head":
                         u = follow(mine, a, rate, 10)
                     elif how == "mutual":
@@ -193,8 +203,12 @@ def pairs(kind, names, share=0.0, how="steady", seed=5):
                         own, y = mean(x[max(m - 2, 0):m]), mean(x[m + 1:m + 3])
                         if how == "published":
                             y = y + share * (s[m] - own)
-                        rows.append((t.rec, t.day, f"{name} {int(t.hour // 168)}", 1 / len(J), y, s[m], own, mean(v[max(m - 2, 0):m]), own + t.base))
-    c = dict(zip(("rec", "day", "week", "share", "y", "other", "own", "speed", "deep"), map(np.array, zip(*rows))))
+                        before, after = own - mean(t.x[max(m - 2, 0):m]), y - mean(t.x[m + 1:m + 3])
+                        if how == "full":
+                            y = mean(t.x[m + 1:m + 3]) + before + share * (s[m] - own)
+                            after = before + share * (s[m] - own)
+                        rows.append((t.rec, t.day, f"{name} {int(t.hour // 168)}", 1 / len(J), y, s[m], own, mean(v[max(m - 2, 0):m]), own + t.base, after - before))
+    c = dict(zip(("rec", "day", "week", "share", "y", "other", "own", "speed", "deep", "closed"), map(np.array, zip(*rows))))
     k = np.isfinite(c["y"] + c["other"] + c["own"])
     return {a: v[k] for a, v in c.items()}
 
