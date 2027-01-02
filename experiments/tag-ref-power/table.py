@@ -4,8 +4,9 @@
 Reads power.txt, checks.txt and recount.txt. Writes tables.md. Standard library only.
 No study is run. The same bytes on every run.
 
-Every line of power.txt is made again from its counts by the rule of plan.md and
-compared with the printed line. The first line that does not follow stops the program.
+Every CELL, PAIR, HEADLINE and LEVEL line of power.txt is made again from its counts
+by the rule of plan.md and compared with the printed line. The first line that does
+not follow stops the program. The mean= of a GROUP line is checked for its form only.
 
     python3 -I experiments/tag-ref-power/test_table.py
     python3 -I experiments/tag-ref-power/table.py

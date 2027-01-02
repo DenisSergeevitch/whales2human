@@ -8,7 +8,7 @@
 
 **Wrong predictions.** 10 of 27 rows were wrong, 16 right, and 1 cannot be told. The loss in `L75b` was larger than predicted (−68, predicted −40). Three of the four clock predictions at the headline were wrong, and so was the sentence that the clock finds more only in `L50b`: it finds more in `L75a`. The clock on W1 cues was predicted to find more and is not told apart. With W0 cues, hunt number was predicted to stay within 10 of 944 at 29 encounters and to lose about 15 at 7 encounters with share 0.5; it found 958, and 865 against 839. At share 0.5 and 7 encounters, four cells fell below the predicted 940, and the largest difference was 22, not at most 15.
 
-**Limits.** The shares are nominal, at p ≤ .05, and no cut was matched between the references. A reference with a lower null count finds fewer planted studies for that reason alone. The null counts of hunt number and matched are 87 and 93 of 2,000 in `L50a`, 97 and 109 in `L50b`, 100 and 86 in `L75a`, 83 and 85 in `L75b`. So "fewer" means fewer at the nominal cut, not less able at an equal false-alarm rate. The unit is the made-up study. All studies draw from the same 29 encounters, so the cells are not independent samples of whales. The program plants the silence: nothing here says whether whales fall silent. This is a check of methods. It cannot move the progress bar, and no row of the discovery table changes.
+**Limits.** The shares are nominal, at p ≤ .05, and no cut was matched between the references. A reference that is stricter with nothing planted can find fewer planted studies for that reason alone, and this run cannot say how much of a difference that is. The null counts of hunt number and matched are 87 and 93 of 2,000 in `L50a`, 97 and 109 in `L50b`, 100 and 86 in `L75a`, 83 and 85 in `L75b`. The null counts do not sort the results either: in `L75a` the reference with the higher null count finds fewer. So "fewer" means fewer at the nominal cut, and whether a reference is less able at an equal false-alarm rate is open. The unit is the made-up study. All studies draw from the same 29 encounters, so the cells are not independent samples of whales. The program plants the silence: nothing here says whether whales fall silent. This is a check of methods. It cannot move the progress bar, and no row of the discovery table changes.
 
 ## Key
 
@@ -281,7 +281,7 @@ Check A and check B are part of the run. [`recount.py`](recount.py) is a second 
 | Check B, records compared | 1,120,000, 0 differ |
 | recount.txt, counts of Rf | 64 of 64 cells the same |
 
-`table.py` makes every line of `power.txt` again from its counts and stops if one does not follow.
+`table.py` makes every `CELL`, `PAIR`, `HEADLINE` and `LEVEL` line of `power.txt` again from its counts and stops if one does not follow. The `mean=` at the end of a `GROUP` line is the mean list score of the planted studies; it cannot be remade from counts, no table uses it, and `table.py` checks only its form.
 
 ## How to repeat it
 

@@ -227,7 +227,13 @@ def test_cells_and_seeds():
     check("silence, no gap, buzz, full tag, 1,000 studies, 200 sets", settings, {("silence", None, "buzz", False, 1000, 200)})
     published = power.published_groups()
     check("check A runs the matched reference only", [g["refs"] for g in published], [(g["world"],) for g in published])
-    check("check A runs the eight published cells", [(g["world"], g["share"], g["size"]) for g in published], list(power.PUBLISHED))
+    # The plan's eight published counts, written out here and not read from the program.
+    plan_counts = {
+        ("W0", 0.2, 7): 384, ("W0", 0.2, 29): 944, ("W1", 0.2, 7): 683, ("W1", 0.2, 29): 1000,
+        ("W0", 0.5, 7): 839, ("W0", 0.5, 29): 1000, ("W1", 0.5, 7): 994, ("W1", 0.5, 29): 1000,
+    }
+    check("the program holds the plan's eight published counts", power.PUBLISHED, plan_counts)
+    check("check A runs the eight published cells", [(g["world"], g["share"], g["size"]) for g in published], list(plan_counts))
 
 
 def payloads_of(group, counts, plan_counts=None):
@@ -301,7 +307,7 @@ def test_reading():
 def test_full_command_stops():
     """A failed check: an error, no later group, no result file, not even an older one."""
     nulls = power.load_nulls()
-    before = [path.exists() for path in (power.CHECKS_TXT, power.POWER_TXT)]
+    before = [path.read_bytes() if path.exists() else None for path in (power.CHECKS_TXT, power.POWER_TXT)]
 
     def runner_of(calls, wrong=None):
         def runner(group, jobs):
@@ -362,7 +368,7 @@ def test_full_command_stops():
         check("smoke runs the first studies of every group", seen, [(g["base"], 10) for g in power.groups()])
         check("smoke writes only its own files", sorted(p.name for p in smoke.iterdir()), ["smoke.txt", "time.txt"])
         check("smoke has every cell", (smoke / "smoke.txt").read_text().count("\nSMOKE "), 64)
-    check("no test wrote into the task folder", [path.exists() for path in (power.CHECKS_TXT, power.POWER_TXT)], before)
+    check("no test changed the outputs in the task folder", [path.read_bytes() if path.exists() else None for path in (power.CHECKS_TXT, power.POWER_TXT)], before)
 
 
 def test_arguments():
