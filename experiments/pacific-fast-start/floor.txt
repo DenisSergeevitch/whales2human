@@ -1,0 +1,17 @@
+1. The head of the file is off by more than 100 m from NOAA's list and from the ships' soundings:
+   recorder    head  list  ships
+   hawaii_22   1280   716    716
+   hawaii_27    330   630    733
+   hawaii_30   1000   730    702
+   phr_a_04     880   550    776
+   phr_b_08    1280   945    975
+   phr_b_09    1280   945    970
+
+2. Strong lines that come later than an echo off the surface can (5% allowed):
+   head of the file: 195 of 3800, 5%
+   ships' soundings: 185 of 4177, 4%
+
+3. The whale of PHR_B_09_160706_073000, 218.9 s, echoes of 232 and 992 ms that change by -0.3 and +0.3 ms/s:
+   head of the file, 1280 m: 423 m deep, 2.8 km away, rises by 0.60 m/s
+   ships' soundings, 970 m: 285 m deep, 1.2 km away, rises by 0.45 m/s
+   NOAA's list, 945 m: 274 m deep, 1.1 km away, rises by 0.45 m/s

@@ -49,7 +49,9 @@ So we wrote a [second reader](../../experiments/pacific-fast-start/surface.py) f
 
 ### One counted dive was probably a rise
 
-At Pearl and Hermes on 6 July 2016 (`PHR_B_09_160706_073000`, 218.9 s) we had followed an echo 992 ms after the click that came 0.3 ms later every second. The same clicks have a louder echo after 233 ms, and that one comes 0.3 ms sooner every second. Together they fit one whale, 420 m deep and 2.8 km away, that comes up at 0.6 m/s. Our reader had left out the louder echo, because it takes everything nearly as loud as the click for another click. The second program follows the same rule and made the same mistake.
+At Pearl and Hermes on 6 July 2016 (`PHR_B_09_160706_073000`, 218.9 s) we had followed an echo 992 ms after the click that came 0.3 ms later every second. The same clicks have a louder echo after 233 ms, and that one comes 0.3 ms sooner every second. Together they fit one whale, some 285 m deep and 1.2 km away, that comes up at 0.45 m/s. Our reader had left out the louder echo, because it takes everything nearly as loud as the click for another click. The second program follows the same rule and made the same mistake.
+
+*Corrected on 2 January 2027 by @buftio ([#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN)): we first wrote 420 m deep, 2.8 km away and 0.6 m/s. That came from 1,280 m of water, the depth in the head of the file. Ships' soundings give 970 m there, as [T-3987](rocky-islands.md) already uses, and NOAA's list 945 m. The head is off by more than 100 m at five more recorders. With the soundings at all of them 185 of 4,177 strong lines come too late for an echo off the surface, 4% and not 5% ([program](../../experiments/pacific-fast-start/floor.py), [output](../../experiments/pacific-fast-start/floor.txt)). No planned count uses the depth, so the verdict stays. We did not work out the other depths from angles again.*
 
 ![Delay of the echoes against time around the call. The echo off the surface near 233 ms comes sooner and sooner, the second bounce near 992 ms later and later](../../experiments/pacific-fast-start/rising-caller.png)
 
