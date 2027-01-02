@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5798 · Pursuit spacing and the next start](../theories/failed/pursuit-order.md) · [#5798](https://github.com/DenisSergeevitch/whales2human/pull/5798) · [Plan](pursuit-order/plan.md) · Run `python3 -I experiments/pursuit-order/wait.py`, `check.py` and `size.py` with NumPy. The second reader agrees on 541 forward opportunities and the five errors per group.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
