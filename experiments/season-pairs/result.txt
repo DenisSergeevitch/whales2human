@@ -1,0 +1,12 @@
+subset pinniped humpback target within-0 7 30 any minimum-days
+all 82 199 41 0 2 3 82 135
+CI02 82 85 41 0 2 3 82 135
+omit-CI02 0 114 0 0 0 0 0 NA
+MB01 0 66 0 0 0 0 0 NA
+omit-MB01 82 133 41 0 2 3 82 135
+MB02 0 48 0 0 0 0 0 NA
+omit-MB02 82 151 41 0 2 3 82 135
+omit-2018 82 157 41 0 2 3 61 135
+omit-2019 82 160 41 0 2 3 80 135
+omit-2020 32 134 16 0 0 0 32 162
+omit-2021 50 146 25 0 2 3 50 114
