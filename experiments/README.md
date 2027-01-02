@@ -95,6 +95,8 @@
 
 [F04 and W02 · Tag 133a on the right clock](dive-state-clock/README.md) · [#5693](https://github.com/DenisSergeevitch/whales2human/pull/5693) · Two finished tests with a known clock fault put right. [Rebuild](dive-state-clock/rebuild.py) · [Output](dive-state-clock/result.txt). Expect .395 against .084 bits for F04 and 16 of 20 for W02.
 
+[T-5976 · Turn judgements differ at 5 of 261 shared Gulf starts and 3 of 143 Pacific starts](../theories/current/reader-intersection.md) · [#5976](https://github.com/DenisSergeevitch/whales2human/pull/5976) · [Plan](reader-intersection/plan.md) · [Code](reader-intersection/analysis.py) · [Output](reader-intersection/result.txt) · Two readers disagree on turn presence for 5/261 Gulf pairs and 3/143 Pacific pairs. With equal click counts, the discrepancies fall to 1/251 and 0/119.
+
 [T02 · Frequency balance and the next click](sparring-spectrum-gap/README.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · [Plan](sparring-spectrum-gap/plan.md) · [Scores](sparring-spectrum-gap/results.txt)
 
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
