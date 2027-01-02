@@ -1,0 +1,3 @@
+Extra draws 100000 above or at zero 2603
+97.5th percentile and 95% Monte Carlo bracket for that percentile
+0.0002874 [0.0000221, 0.0005569]
