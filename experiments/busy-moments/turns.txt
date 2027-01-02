@@ -1,0 +1,44 @@
+3. Number of turns
+
+2014-16
+  blocks of 2 s. Recorded, exact 0.6594. Turned 24 times for each offset, 2000 times over: 0.6593, spread 0.0161, smaller p from 0.245 to 0.558
+    readings: busy moments not needed 100.0%
+    made up, one start: 50 of 50 tables rebuilt to the last digit; exact 0.636 (0.521 to 0.802), few turns 0.637 (0.515 to 0.798); p 0.3736, with few turns on the same tables 0.3716
+    made up, rest of the series: 50 of 50 tables rebuilt to the last digit; exact 0.650 (0.529 to 0.810), few turns 0.650 (0.527 to 0.818); p 0.4466, with few turns on the same tables 0.4436
+    reading with exact shares: busy moments not needed
+  blocks of 8 s. Recorded, exact 0.2236. Turned 12 times for each offset, 2000 times over: 0.2243, spread 0.0165, smaller p from 0.009 to 0.183
+    readings: not shown 62.8%, undecided 35.4%, busy moments needed 1.8%
+    made up, one start: 50 of 50 tables rebuilt to the last digit; exact 0.159 (0.109 to 0.222), few turns 0.158 (0.101 to 0.228); p 0.0250, with few turns on the same tables 0.0370
+    made up, rest of the series: 50 of 50 tables rebuilt to the last digit; exact 0.174 (0.119 to 0.244), few turns 0.174 (0.112 to 0.254); p 0.0749, with few turns on the same tables 0.1009
+    reading with exact shares: undecided
+
+May 2018
+  blocks of 2 s. Recorded, exact 0.3647. Turned 24 times for each offset, 2000 times over: 0.3645, spread 0.0255, smaller p from 0.280 to 0.784
+    readings: busy moments not needed 100.0%
+    made up, one start: 50 of 50 tables rebuilt to the last digit; exact 0.371 (0.249 to 0.537), few turns 0.371 (0.249 to 0.556); p 0.5405, with few turns on the same tables 0.5435
+    made up, rest of the series: 50 of 50 tables rebuilt to the last digit; exact 0.368 (0.240 to 0.551), few turns 0.367 (0.233 to 0.560); p 0.5145, with few turns on the same tables 0.5055
+    reading with exact shares: busy moments not needed
+
+2014-16 without sw061b
+  blocks of 2 s. Recorded, exact 0.7306. Turned 24 times for each offset, 2000 times over: 0.7305, spread 0.0251, smaller p from 0.329 to 0.646
+    readings: busy moments not needed 100.0%
+    made up, one start: 50 of 50 tables rebuilt to the last digit; exact 0.725 (0.548 to 1.080), few turns 0.727 (0.542 to 1.091); p 0.4845, with few turns on the same tables 0.4855
+    made up, rest of the series: 50 of 50 tables rebuilt to the last digit; exact 0.724 (0.542 to 1.111), few turns 0.725 (0.532 to 1.133); p 0.4795, with few turns on the same tables 0.4845
+    reading with exact shares: busy moments not needed
+  blocks of 8 s. Recorded, exact 0.2210. Turned 12 times for each offset, 2000 times over: 0.2213, spread 0.0265, smaller p from 0.033 to 0.430
+    readings: not shown 98.2%, undecided 1.8%
+    made up, one start: 50 of 50 tables rebuilt to the last digit; exact 0.160 (0.089 to 0.276), few turns 0.160 (0.076 to 0.292); p 0.1259, with few turns on the same tables 0.1489
+    made up, rest of the series: 50 of 50 tables rebuilt to the last digit; exact 0.182 (0.099 to 0.303), few turns 0.178 (0.088 to 0.321); p 0.2158, with few turns on the same tables 0.2358
+    reading with exact shares: not shown
+
+4. Each half of the dates with the chances set on its own ages, blocks of 2 s
+[load] 3933 rows, 23 tags, 14 dates
+  half 1: 07-04-2015, 12-04-2016, 12-05-2016, 16-04-2014, 19-03-2015, 29-04-2014, 31-03-2015, 265 starts
+  half 2: 01-04-2015, 02-03-2015, 10-04-2015, 13-05-2016, 24-04-2014, 24-04-2016, 26-03-2015, 694 starts
+  half 1, one start: recorded by age +4.5 +4.1 +0.9 -3.2 -3.4 +5.8 +5.6 -2.8, not met
+  half 1, rest of the series: recorded by age +4.5 +4.1 +0.9 -3.2 -3.4 +5.8 +5.6 -2.8, made up +4.3 +4.0 +1.0 -3.1 -3.9 +5.8 +5.7 -2.8
+    recorded 0.893, made up 0.895 (0.509 to 2.552), as high 0.504, as low 0.497
+  half 2, one start: recorded by age +4.5 +3.7 +6.8 -0.4 -2.8 +3.8 +5.2 -2.1, made up +4.4 +3.6 +6.8 -0.5 -2.7 +3.7 +5.3 -2.2
+    recorded 0.617, made up 0.602 (0.482 to 0.775), as high 0.409, as low 0.592
+  half 2, rest of the series: recorded by age +4.5 +3.7 +6.8 -0.4 -2.8 +3.8 +5.2 -2.1, made up +4.6 +3.8 +6.6 -0.5 -2.7 +3.7 +5.1 -2.2
+    recorded 0.617, made up 0.609 (0.489 to 0.764), as high 0.461, as low 0.540

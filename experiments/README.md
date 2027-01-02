@@ -24853,6 +24853,23 @@ In the local report, `pair` lists target, competing or actual origin, both A lin
 `score` lists target line, N, any double in the risk set, then log probabilities for base,
 P, C, X, age, extra, rotation, cleaned P, cleaned C, roles and fixed cap. No manual scoring.
 
+## T-5723 Does the two-second control measure shared busy moments?
+
+[Result](../theories/current/busy-moments.md) · [plan](busy-moments/plan.md) · [#5723](https://github.com/DenisSergeevitch/whales2human/pull/5723). `$D` holds `S19A/dswp-2014-2016-retagged-maor-2025.csv`, `S01/DominicaCodas.csv` and the 27 launch sheets in `S04/`, as for [May wearer joining](#may-wearer-joining). Python 3.11 or later with NumPy and `xlrd==2.0.2`. Every program checks the SHA-256 of its inputs. Times are for one core.
+
+```sh
+python3 -s -E experiments/busy-moments/score.py "$D" --gate    # 8 s: the published 8.74, 5.49, 6.03 and 9.97, 4.23, 3.07 come back
+python3 -s -E experiments/busy-moments/score.py "$D" --power   # as power.txt, 15 minutes, made-up tables only
+python3 -s -E experiments/busy-moments/score.py "$D" --score   # as output.txt, half an hour: the planned score
+python3 -s -E experiments/busy-moments/check.py "$D"           # as check.txt, 10 minutes: second program
+python3 -s -E experiments/busy-moments/attack.py "$D"          # as attack.txt, 20 minutes: extra checks
+python3 -s -E experiments/busy-moments/score.py "$D" --score --tables 40 --only "May 2018" --method spawn   # as small.txt, with fork and forkserver too
+python3 -s -E experiments/busy-moments/score.py "$D" --score --keep "$D/keep"   # output.txt again, saves the shares of all tables
+python3 -s -E experiments/busy-moments/turns.py "$D" "$D/keep"  # as turns.txt, 10 minutes: number of turns, and each half of the dates
+```
+
+`turns.txt` turns reading 2 into `undecided`. In `output.txt` expect `share of the excess kept by turning inside blocks of 2, 4, 8 s: 0.660 0.265 0.224` for 2014–2016 and `0.364 0.165 0.150` for May 2018, medians of 0.640, 0.652, 0.370 and 0.371 for joining alone in blocks of 2 s, `READING 1 (2 s blocks): busy moments not needed` for both and `READING 2 (8 s blocks): not shown`. The second program gives 0.6594 and 0.3647, and 0.649, 0.652, 0.374 and 0.374. Seeds are fixed. No manual steps. The sheets of S04 are downloaded by hand from the folder in [SOURCES.md](../SOURCES.md#s04-may-recordings).
+
 ## Wearer joining beyond its own cycle
 
 **[Correction and independent replays](join-correction/README.md).**

@@ -94,6 +94,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-5723 · Do shared busy moments carry a part of the joining?](busy-moments.md) · [#5723](https://github.com/DenisSergeevitch/whales2human/pull/5723) · @rashevskiivv · Open. The control that said so leaves 66% of the excess, and made-up whales with the same starts close to the wearer's on both sides, and no such moments, leave 64 to 65%. An audit, no new claim about whales.
+
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.
 
 [T-5356 · Missing five clicks together](train-loss.md) · @AlexandrYZ · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · A loud control failed in Hawaii. Test natural templates with independent arrival labels. [SB02 joins](../../experiments/sb02-pcm/README.md) · @ignatnikitenko · No exact repeat at 56 boundaries. [Smooth joins](../../experiments/sb02-jump/README.md) can hide gaps.

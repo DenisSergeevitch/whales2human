@@ -109,7 +109,7 @@ All chosen after the score ([program](../../experiments/double-marks/after.py), 
 
 ## Limits
 
-- **This does not show that one whale answers another.** In the repaired table codas begun just *after* the tagged whale's start, which it cannot have heard, go with it too (1.87, against 2.81 for those begun before). Shared busy moments explain a good part of the ratio (T-737). Our made-up worlds have none, so they answer for this fault only.
+- **This does not show that one whale answers another.** In the repaired table codas begun just *after* the tagged whale's start, which it cannot have heard, go with it too (1.87, against 2.81 for those begun before). Shared busy moments explain a good part of the ratio (T-737). *Corrected 2 January 2027 by @rashevskiivv ([#5723](https://github.com/DenisSergeevitch/whales2human/pull/5723)): [that is open](busy-moments.md). The control behind it gives no more than the ages of the starts on both sides of hers.* Our made-up worlds have none, so they answer for this fault only.
 - The verdict needed the dropped range too, and its middle, 1.99, was known. The new parts are the repair, the near misses, the made-up worlds and the fit of the clicks.
 - The hint about size is weak: it finds the worst case in 63% of made-up worlds.
 - 42 of 376 doubled clicks stand in codas we could not compare. Tag sw133b names no wearer and is out.
