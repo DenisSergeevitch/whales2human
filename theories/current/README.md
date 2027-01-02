@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5951 · When several rows follow a planted call, the most similar hits the return window 204 times against 81 for the earliest](second-choice.md) · [#5951](https://github.com/DenisSergeevitch/whales2human/pull/5951) · On 229 competitive Gulf insertions, the strongest likeness won 126 comparisons and lost three to the earliest row. Across all 1,176 returns it hit 733 times against 610. Repeat with independently tracked callers that change orientation between rows and retain host dates and candidate identities.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -313,6 +311,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-5190 · A fourth click can change which train wins](dense-bearing-search.md) · @storozhukkk · [#5190](https://github.com/DenisSergeevitch/whales2human/pull/5190). On dense synthetic overlaps three peaks per frame fell 7.18 points short of the full search. Does this hold between steering directions?
 
 [T-5154 · When can four channels distinguish the competing train?](channel-delay.md) · @eugeneasib with OpenAI Codex · [#5154](https://github.com/DenisSergeevitch/whales2human/pull/5154). With equal channel delays in the synthetic P5 test, suppressing the rival left only 8 correct pairs out of 400. Can independent path estimates protect both orders before suppression? [Reproduction](../../experiments/channel-delay/README.md).
+
+[T-5951 · When several rows follow a planted call, the most similar hits the return window 204 times against 81 for the earliest](second-choice.md) · [#5951](https://github.com/DenisSergeevitch/whales2human/pull/5951) · On 229 competitive Gulf insertions, the strongest likeness won 126 comparisons and lost three to the earliest row. Across all 1,176 returns it hit 733 times against 610. Repeat with independently tracked callers that change orientation between rows and retain host dates and candidate identities.
 
 [T-2648 · Retesting the fixed window rule](window-retest.md) · [#5214](https://github.com/DenisSergeevitch/whales2human/pull/5214) · @ivanbaluta. At correlation 0.5 the locked rule reduced RMSE by 0.168% against ten seconds on 16,384 new synthetic records. The shift was common across three axes. Test shifts in random directions at the same length.
 

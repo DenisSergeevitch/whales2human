@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5951 · When several rows follow a planted call, the most similar hits the return window 204 times against 81 for the earliest](../theories/current/second-choice.md) · [#5951](https://github.com/DenisSergeevitch/whales2human/pull/5951) · [Plan](second-choice/plan.md) · [Code](second-choice/analysis.py) · [Output](second-choice/result.txt) · On 229 competitive Gulf insertions, the strongest likeness won 126 comparisons and lost three to the earliest row. Across all 1,176 returns it hit 733 times against 610.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -112,6 +110,8 @@
 [T-4060 · Clock of station 16](quake-clock/README.md) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · [Plan](quake-clock/plan.md) · Run `python3 -I experiments/quake-clock/clock.py LEVELS score` with numpy and twelve files of sound levels. Expect `-> UTC` six times.
 
 [T-5543 · Early rhythm at click four](fast-entries/README.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Rebuild caller histories, [predict from four clicks](fast-entries/README.md#replay-the-four-click-test) and [test the order against a blind forecast](fast-entries/order.md#replay) without selecting on the ending.
+
+[T-5951 · When several rows follow a planted call, the most similar hits the return window 204 times against 81 for the earliest](../theories/current/second-choice.md) · [#5951](https://github.com/DenisSergeevitch/whales2human/pull/5951) · [Plan](second-choice/plan.md) · [Code](second-choice/analysis.py) · [Output](second-choice/result.txt) · On 229 competitive Gulf insertions, the strongest likeness won 126 comparisons and lost three to the earliest row. Across all 1,176 returns it hit 733 times against 610.
 
 [T-5543 follow-up · One type per coda](coherent-dialogues/README.md) · [Plan](coherent-dialogues/plan.md) · [Exact and simulated counts](coherent-dialogues/result.txt). Expect 955 matches against 953.46 at fixed within-role transitions. [Direction check](coherent-dialogues/direction.md#replay): 97 ties and three own repeats in 100 comparisons. Same Dominica recordings.
 
