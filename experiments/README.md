@@ -129,6 +129,8 @@
 
 [T02 · Relative tightening](relative-close/README.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · [Plan](relative-close/plan.md) · [Retired forecast](../theories/failed/relative-close.md). On 804 held-block forecasts, a 10% adjustment for the change in the fourth-to-third gap ratio raised mean squared displacement error from 0.1909 to 0.3758 m².
 
+[T-5966 · A companion buzz beats both ascent controls only if a deployment can carry over 39.35% of the weight](../theories/failed/ascent-weight-cap.md) · [#5966](https://github.com/DenisSergeevitch/whales2human/pull/5966) · [Plan](ascent-weight-cap/plan.md) · [Code](ascent-weight-cap/analysis.py) · [Output](ascent-weight-cap/result.txt) · Even the best one-third cap loses 0.00009851 Brier units to at least one control. Break-even requires a cap of 0.393533.
+
 [T-5627 · OC02 spectral step](../theories/failed/oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
 [T-5597 · OC01 background](../theories/failed/oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.

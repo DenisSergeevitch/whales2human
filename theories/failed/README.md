@@ -105,6 +105,8 @@
 
 [T-4566 · After a track first appears, no demonstrated extra closing towards it](resident-turn-newcomer.md)
 
+[T-5966 · A companion buzz beats both ascent controls only if a deployment can carry over 39.35% of the weight](ascent-weight-cap.md) · [#5966](https://github.com/DenisSergeevitch/whales2human/pull/5966) · Even the best one-third cap loses 0.00009851 Brier units to at least one control. Break-even requires a cap of 0.393533. Evaluate fixed deployment weights on more synchronized pairs with verified buzz timing and measured prior movement.
+
 [T-1522 · Recent neighbour course and focal turns](adeon-neighbour-course-bend-retention.md) · [#5403](https://github.com/DenisSergeevitch/whales2human/pull/5403). The fixed forecast lost to both controls on 54 cases.
 
 [T-2748 · Overlap after a slow series](slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · Among 766 pairs only 133 could change overlap by rotating one train. The fixed increase worsened the forecast.
