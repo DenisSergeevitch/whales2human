@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
@@ -383,6 +385,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-3889 · Which returns enter a type comparison?](return-composition.md) On 12 supported dates the net interval is −6.81 to +0.54 points at minimum turnover. Pooling all 319 requires 7.58 additional turnover points to admit zero. Record three outcomes and justify restrictions on who would return.
 
 [T-3886 · Post-coda surface departures across two oceans](postcoda-departures.md) · @rskvazh · [#3886](https://github.com/DenisSergeevitch/whales2human/pull/3886). Pre-registered 6–12 min surface-departure test across 22 continuous/near-continuous 200 kHz NOAA HARPs (`87,530` files indexed, `0` tile/cache errors) found `N = 16` verified whole encounters (`2` Atlantic, `14` Pacific; `12` strict zero-gap): `2` vs `0.93` all-moments (`2.14×`, `p = 0.264`), `2` vs `1.57` frozen surfacing-matched (`p = 0.488`, non-overlapping `1.91`, `p = 0.663`), blind-eye `3` vs `0` (`p = 0.251`), **undecided** (`N < 40`, Stage-B recount `19/19` parity). Needs new continuous 200 kHz shelf-break/Gulf HARP releases ([#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062)).
+
+[T01 · Earlier surface controls](surface-controls.md) · @maximlafe with Codex · [#5740](https://github.com/DenisSergeevitch/whales2human/pull/5740). In the Gulf, 14 starts against four after one earlier phase match per encounter. Matching activity too leaves 27 of the planned 40 encounters. Which whale left remains open.
 
 
 [T-3840 · Two views of the same cue](paired-view-next-coda.md) · All three conditional forecasts fail frozen gates on 23 targets; both views lose to simple history, and only two reused encounters score. Next: synchronized independently attributed tagged pairs and power planning.
