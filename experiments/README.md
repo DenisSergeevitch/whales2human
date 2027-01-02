@@ -121,6 +121,8 @@
 
 [T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
 
+[T-5954 · Two nominally timely alerts on one insertion require different W01 truth labels in 41 of 1,141 pairs](../theories/failed/trigger-drift.md) · [#5954](https://github.com/DenisSergeevitch/whales2human/pull/5954) · [Plan](trigger-drift/plan.md) · [Code](trigger-drift/analysis.py) · [Output](trigger-drift/result.txt) · The Gulf second reader leads by eight hits against reconstructed rows but trails by 18 against the inserted clicks. The binary target itself differs in 26 Gulf and 15 Pacific pairs.
+
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.

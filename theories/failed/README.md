@@ -111,6 +111,8 @@
 
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
 
+[T-5954 · Two nominally timely alerts on one insertion require different W01 truth labels in 41 of 1,141 pairs](trigger-drift.md) · [#5954](https://github.com/DenisSergeevitch/whales2human/pull/5954) · The Gulf second reader leads by eight hits against reconstructed rows but trails by 18 against the inserted clicks. The binary target itself differs in 26 Gulf and 15 Pacific pairs. Log actual issue times and evaluate both algorithms against the same external click path at a common decision instant.
+
 [T-5354 · Are quiet clicks marked late?](quiet-midpoint.md) · [#5354](https://github.com/DenisSergeevitch/whales2human/pull/5354) · Neither array supported a 2 ms delay.
 
 [T-5034 · Bearing scatter](bearing-scatter.md) · [#5034](https://github.com/DenisSergeevitch/whales2human/pull/5034). Extra deviations of 0.082° and 0.034° fell short of 0.2° at two arrays.
