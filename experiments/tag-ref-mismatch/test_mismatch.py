@@ -634,6 +634,41 @@ def test_commands():
                         path.write_bytes(was)
 
 
+def test_execute_swaps_the_reference():
+    """The real run path: every study spec carries the reference world, and the builder is this file's."""
+    cells = mismatch._trimmed(mismatch.new_cells(), 3)
+    for cell in cells:
+        specs = mismatch.specs_of(cell)
+        if [spec["ref"] for spec in specs] != [cell["ref"]] * 3 or [spec["world"] for spec in specs] != [cell["world"]] * 3:
+            raise SystemExit(f"FAIL specs_of lost the worlds of {cell['group']} {cell['world']}")
+        if [spec["seed"] for spec in specs] != [cell["base"] + i for i in range(3)]:
+            raise SystemExit(f"FAIL specs_of seeds of {cell['group']} {cell['world']}")
+    check("every new cell has a reference other than its cue world", all(cell["ref"] != cell["world"] for cell in cells), True)
+
+    seen = {}
+    real_list, real_accumulate, real_build = runs.run_list, runs._accumulate, tb.build_study
+    try:
+        tb.build_study = real_build if real_build is not mismatch._wrapped_build else mismatch._ORIG_BUILD
+
+        def run_list(specs, jobs):
+            seen["builder"] = tb.build_study
+            seen["specs"] = specs
+            seen["jobs"] = jobs
+            return ["payloads"]
+
+        def accumulate(got_cells, payloads):
+            seen["cells"] = got_cells
+            return payloads
+
+        runs.run_list, runs._accumulate = run_list, accumulate
+        out = mismatch.execute(cells[:2], 5)
+    finally:
+        runs.run_list, runs._accumulate, tb.build_study = real_list, real_accumulate, real_build
+    check("execute installs this file's builder before a study runs", seen["builder"] is mismatch._wrapped_build, True)
+    check("execute hands on the reference of every study", [spec["ref"] for spec in seen["specs"]], [cells[0]["ref"]] * 3 + [cells[1]["ref"]] * 3)
+    check("execute keeps the cells, the jobs and the result", (seen["cells"], seen["jobs"], out), (cells[:2], 5, ["payloads"]))
+
+
 def test_reading_and_words():
     check("80 of 2000", mismatch.word_of(80, 2000), "too-strict")
     check("81 of 2000", mismatch.word_of(81, 2000), "holds")
@@ -770,6 +805,7 @@ def main():
     test_cells()
     test_check_c()
     test_commands()
+    test_execute_swaps_the_reference()
     test_reading_and_words()
     test_published_files()
     test_score_shape()

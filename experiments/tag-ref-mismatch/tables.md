@@ -179,16 +179,16 @@ The plan's word here is the bench's word of the cell. The mark was added after t
 
 ## Gap and spread
 
-Explanation only, not a cause. Gap is the cue world's exposure-false mean minus the reference world's. Spread ratio is the cue world's mean sd across strangers divided by the reference world's. A positive gap suggests more studies found under the other reference. A spread ratio above 1 suggests more, because the reference strangers spread less. When the two agree, that is the suggested direction.
+Explanation only, not a cause. Gap is the cue world's exposure-false mean minus the reference world's. Spread ratio is the cue world's mean sd across strangers divided by the reference world's. The count is two-sided, so a gap of either sign suggests more studies found under the other reference. A spread ratio above 1 suggests more, because the reference strangers spread less, and a ratio below 1 suggests fewer. When the two agree, that is the suggested direction. With a ratio below 1 they oppose each other and the column says disagree.
 
-Of 13 marked cells, 9 have the paired direction that the gap and the spread ratio both suggest. 4 marked cells have the gap and the ratio pointing opposite ways: other-locks L25a size 29, other-locks L25b size 7, other-locks L25b size 29, other-locks L50b size 29. The gap and the spread ratio do not sort the cells. L75b against the clock: size 7 gap +0.003121 ratio 1.0188 suggested more direction more 53 against 37 no mark holds; size 29 gap +0.003121 ratio 1.0188 suggested more direction more 38 against 33 no mark holds.
+Of 13 marked cells, 10 have the paired direction that the gap and the spread ratio both suggest. 3 marked cells have the gap and the ratio pointing opposite ways: hunt-number L25a size 29, other-locks L25a size 29, other-locks L75b size 29. The spread ratio alone gives the paired direction in 13 of 13 marked cells and in 34 of 40 cells. A ratio belongs to a cue world and a reference world and not to a size: the 40 cells are 20 such pairs of worlds, and the marked cells are 9 of them. The gap and the spread ratio do not sort the cells. L75b against the clock: size 7 gap +0.003121 ratio 1.0188 suggested more direction more 53 against 37 no mark holds; size 29 gap +0.003121 ratio 1.0188 suggested more direction more 38 against 33 no mark holds.
 
 | Group | Cue | Reference | Size | Gap | Spread ratio | Paired direction | Suggested | Mark |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | clock | L25a | W0 | 7 | +0.000931 | 0.9974 | fewer | disagree | no mark |
 | clock | L25a | W0 | 29 | +0.000931 | 0.9974 | fewer | disagree | no mark |
-| clock | L25b | W0 | 7 | -0.000863 | 1.0258 | more | disagree | no mark |
-| clock | L25b | W0 | 29 | -0.000863 | 1.0258 | more | disagree | no mark |
+| clock | L25b | W0 | 7 | -0.000863 | 1.0258 | more | more | no mark |
+| clock | L25b | W0 | 29 | -0.000863 | 1.0258 | more | more | no mark |
 | clock | L50a | W0 | 7 | +0.004375 | 1.0271 | more | more | no mark |
 | clock | L50a | W0 | 29 | +0.004375 | 1.0271 | more | more | marked-at-.05/40 |
 | clock | L50b | W0 | 7 | +0.000361 | 1.0358 | more | more | no mark |
@@ -199,32 +199,32 @@ Of 13 marked cells, 9 have the paired direction that the gap and the spread rati
 | clock | L75b | W0 | 29 | +0.003121 | 1.0188 | more | more | no mark |
 | clock | W1 | W0 | 7 | +0.002927 | 1.0744 | more | more | marked-at-.05/40 |
 | clock | W1 | W0 | 29 | +0.002927 | 1.0744 | more | more | marked-at-.05/40 |
-| hunt-number | W0 | W1 | 7 | -0.002927 | 0.9307 | more | fewer | no mark |
-| hunt-number | W0 | W1 | 29 | -0.002927 | 0.9307 | fewer | fewer | no mark |
-| hunt-number | L25a | W1 | 7 | -0.001996 | 0.9283 | fewer | fewer | no mark |
-| hunt-number | L25a | W1 | 29 | -0.001996 | 0.9283 | fewer | fewer | marked-at-.05/40 |
-| hunt-number | L25b | W1 | 7 | -0.003790 | 0.9547 | more | fewer | no mark |
-| hunt-number | L25b | W1 | 29 | -0.003790 | 0.9547 | fewer | fewer | no mark |
+| hunt-number | W0 | W1 | 7 | -0.002927 | 0.9307 | more | disagree | no mark |
+| hunt-number | W0 | W1 | 29 | -0.002927 | 0.9307 | fewer | disagree | no mark |
+| hunt-number | L25a | W1 | 7 | -0.001996 | 0.9283 | fewer | disagree | no mark |
+| hunt-number | L25a | W1 | 29 | -0.001996 | 0.9283 | fewer | disagree | marked-at-.05/40 |
+| hunt-number | L25b | W1 | 7 | -0.003790 | 0.9547 | more | disagree | no mark |
+| hunt-number | L25b | W1 | 29 | -0.003790 | 0.9547 | fewer | disagree | no mark |
 | hunt-number | L50a | W1 | 7 | +0.001448 | 0.9560 | fewer | disagree | no mark |
 | hunt-number | L50a | W1 | 29 | +0.001448 | 0.9560 | fewer | disagree | no mark |
-| hunt-number | L50b | W1 | 7 | -0.002566 | 0.9641 | fewer | fewer | no mark |
-| hunt-number | L50b | W1 | 29 | -0.002566 | 0.9641 | fewer | fewer | no mark |
+| hunt-number | L50b | W1 | 7 | -0.002566 | 0.9641 | fewer | disagree | no mark |
+| hunt-number | L50b | W1 | 29 | -0.002566 | 0.9641 | fewer | disagree | no mark |
 | hunt-number | L75a | W1 | 7 | +0.000903 | 0.9714 | more | disagree | no mark |
 | hunt-number | L75a | W1 | 29 | +0.000903 | 0.9714 | more | disagree | no mark |
 | hunt-number | L75b | W1 | 7 | +0.000194 | 0.9483 | fewer | disagree | no mark |
 | hunt-number | L75b | W1 | 29 | +0.000194 | 0.9483 | fewer | disagree | no mark |
 | other-locks | L25a | L25b | 7 | +0.001794 | 0.9724 | fewer | disagree | no mark |
 | other-locks | L25a | L25b | 29 | +0.001794 | 0.9724 | fewer | disagree | marked-at-.05 |
-| other-locks | L25b | L25a | 7 | -0.001794 | 1.0284 | more | disagree | marked-at-.05 |
-| other-locks | L25b | L25a | 29 | -0.001794 | 1.0284 | more | disagree | marked-at-.05 |
+| other-locks | L25b | L25a | 7 | -0.001794 | 1.0284 | more | more | marked-at-.05 |
+| other-locks | L25b | L25a | 29 | -0.001794 | 1.0284 | more | more | marked-at-.05 |
 | other-locks | L50a | L50b | 7 | +0.004014 | 0.9916 | more | disagree | no mark |
 | other-locks | L50a | L50b | 29 | +0.004014 | 0.9916 | more | disagree | no mark |
-| other-locks | L50b | L50a | 7 | -0.004014 | 1.0085 | more | disagree | no mark |
-| other-locks | L50b | L50a | 29 | -0.004014 | 1.0085 | more | disagree | marked-at-.05 |
+| other-locks | L50b | L50a | 7 | -0.004014 | 1.0085 | more | more | no mark |
+| other-locks | L50b | L50a | 29 | -0.004014 | 1.0085 | more | more | marked-at-.05 |
 | other-locks | L75a | L75b | 7 | +0.000709 | 1.0244 | more | more | marked-at-.05/40 |
 | other-locks | L75a | L75b | 29 | +0.000709 | 1.0244 | more | more | marked-at-.05 |
-| other-locks | L75b | L75a | 7 | -0.000709 | 0.9762 | fewer | fewer | no mark |
-| other-locks | L75b | L75a | 29 | -0.000709 | 0.9762 | fewer | fewer | marked-at-.05 |
+| other-locks | L75b | L75a | 7 | -0.000709 | 0.9762 | fewer | disagree | no mark |
+| other-locks | L75b | L75a | 29 | -0.000709 | 0.9762 | fewer | disagree | marked-at-.05 |
 
 ## Predictions
 

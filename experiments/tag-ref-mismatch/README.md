@@ -157,7 +157,9 @@ The hunt-number reference has one marked cell, at .05 / 40, in the other directi
 
 The other locks have one cell at .05 / 40 and six at .05 only. L75a at size 7 is 50 against 20, marked at .05 / 40, and the count is 116 of 2,000, which holds. At .05 only, and with more studies under the other locks: L25b at size 7 is 54 against 25 (131 of 2,000, too generous), L25b at size 29 is 41 against 16 (127 of 2,000, too generous), L50b at size 29 is 45 against 22 (126 of 2,000, too generous), and L75a at size 29 is 33 against 13 (122 of 2,000, too generous). At .05 only, and with fewer studies under the other locks: L25a at size 29 is 18 against 37 (92 of 2,000, which holds), and L75b at size 29 is 13 against 28 (81 of 2,000, which holds).
 
-Where the plan's word and the paired mark disagree, both stay on the page. The clock reference on L50b at size 7 is 124 of 2,000, too generous by the plan's rule, with a split of 49 against 34 and no mark. The clock reference on W1 at size 29 is 117 of 2,000, which holds, with 44 against 17 and a mark at .05 / 40. The same split of readings shows up elsewhere in this run. The other locks on L50b at size 7 are 123 of 2,000, too generous, with 48 against 34 and no mark. The other locks on L75a at size 7 hold, at 116 of 2,000, and are marked at .05 / 40, 50 against 20. The other locks on L25a at size 29 hold, at 92 of 2,000, and are marked at .05, 18 against 37. The other locks on L75b at size 29 hold, at 81 of 2,000, and are marked at .05, 13 against 28. The hunt-number reference on L25a at size 29 is too strict, at 77 of 2,000, and is marked at .05 / 40, 16 against 50.
+Where the plan's word and the paired mark disagree, both stay on the page. The clock reference on L50b at size 7 is 124 of 2,000, too generous by the plan's rule, with a split of 49 against 34 and no mark. The clock reference on W1 at size 29 is 117 of 2,000, which holds, with 44 against 17 and a mark at .05 / 40. The same split of readings shows up elsewhere in this run. The other locks on L50b at size 7 are 123 of 2,000, too generous, with 48 against 34 and no mark. The other locks on L75a at size 7 hold, at 116 of 2,000, and are marked at .05 / 40, 50 against 20. The other locks on L25a at size 29 hold, at 92 of 2,000, and are marked at .05, 18 against 37. The other locks on L75b at size 29 hold, at 81 of 2,000, and are marked at .05, 13 against 28.
+
+One cell is off 5% on the low side by both readings: the hunt-number reference on L25a at size 29 is too strict, at 77 of 2,000, and is marked at .05 / 40, 16 against 50.
 
 The pairing isolates the reference: the cues and the studies are the same. It does not isolate why a reference fails.
 
@@ -229,18 +231,18 @@ Mean is the `SCORE` line at exposure no, over 29 listeners. Mean sd is the `SPRE
 | L75b | 29 | +0.002966 | -0.035286 | +0.079444 | 0.088655 | 0.057783 | 0.176770 |
 | W1 | 29 | +0.002772 | -0.034289 | +0.090017 | 0.093493 | 0.052359 | 0.153654 |
 
-**(c) Explanation only.** Gap is the cue world's exposure-false mean minus the reference world's. Spread ratio is the cue world's mean sd divided by the reference world's. A positive gap, and a spread ratio above 1, would each suggest more studies found under the other reference. When the two agree, that is the suggested direction. These are guesses about counts on made-up studies. They are not a cause. The remark that sets them beside the paired marks was added after the results.
+**(c) Explanation only.** Gap is the cue world's exposure-false mean minus the reference world's. Spread ratio is the cue world's mean sd divided by the reference world's. A study is found on either side of the reference sets, so a gap of either sign would suggest more studies found under the other reference. A spread ratio above 1 would suggest more, because the reference strangers spread less, and a ratio below 1 fewer. When the two agree, that is the suggested direction. With a ratio below 1 they oppose each other, and the column says disagree. These are guesses about counts on made-up studies. They are not a cause. The remark that sets them beside the paired marks was added after the results. A first version of this column gave the gap a sign, as if a negative gap suggested fewer; a review of this pull request pointed out that the count is two-sided, and the column, the sentence below and the count for the ratio alone are the corrected ones.
 
-Of 13 marked cells, 9 have the paired direction that the gap and the spread ratio both suggest. 4 marked cells have the gap and the ratio pointing opposite ways: other-locks L25a size 29, other-locks L25b size 7, other-locks L25b size 29, other-locks L50b size 29. The gap and the spread ratio do not sort the cells. L75b against the clock: size 7 gap +0.003121 ratio 1.0188 suggested more direction more 53 against 37 no mark holds; size 29 gap +0.003121 ratio 1.0188 suggested more direction more 38 against 33 no mark holds.
+Of 13 marked cells, 10 have the paired direction that the gap and the spread ratio both suggest. 3 marked cells have the gap and the ratio pointing opposite ways: hunt-number L25a size 29, other-locks L25a size 29, other-locks L75b size 29. The spread ratio alone gives the paired direction in 13 of 13 marked cells and in 34 of 40 cells. A ratio belongs to a cue world and a reference world and not to a size: the 40 cells are 20 such pairs of worlds, and the marked cells are 9 of them. The gap and the spread ratio do not sort the cells. L75b against the clock: size 7 gap +0.003121 ratio 1.0188 suggested more direction more 53 against 37 no mark holds; size 29 gap +0.003121 ratio 1.0188 suggested more direction more 38 against 33 no mark holds.
 
-L75b against the clock is one place they miss. The gap is positive and the spread ratio is above 1 at both sizes, the suggested direction is more, and neither cell is marked. Both counts are 101 of 2,000, which holds. L75a against the same clock has a larger gap and a larger ratio, and both of those cells are marked and too generous. The same suggestion, more, also sits on clock cells that are not marked: L50a at size 7, and L50b at size 7 and at size 29. The reason is not established.
+L75b against the clock is one place they miss. The gap is positive and the spread ratio is above 1 at both sizes, the suggested direction is more, and neither cell is marked. Both counts are 101 of 2,000, which holds. L75a against the same clock has a larger gap and a larger ratio, and both of those cells are marked and too generous. The same suggestion, more, also sits on clock cells that are not marked: L25b at both sizes, L50a at size 7, and L50b at both sizes. The spread ratio alone gives the direction of the split in all 13 marked cells, which are 9 pairs of worlds, two of them the reverse of two others (L25a with L25b, L75a with L75b). It gives the direction in 34 of all 40 cells. It does not say which cells are marked. The reason is not established.
 
 | Group | Cue | Reference | Size | Gap | Spread ratio | Paired direction | Suggested | Mark |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | clock | L25a | W0 | 7 | +0.000931 | 0.9974 | fewer | disagree | no mark |
 | clock | L25a | W0 | 29 | +0.000931 | 0.9974 | fewer | disagree | no mark |
-| clock | L25b | W0 | 7 | -0.000863 | 1.0258 | more | disagree | no mark |
-| clock | L25b | W0 | 29 | -0.000863 | 1.0258 | more | disagree | no mark |
+| clock | L25b | W0 | 7 | -0.000863 | 1.0258 | more | more | no mark |
+| clock | L25b | W0 | 29 | -0.000863 | 1.0258 | more | more | no mark |
 | clock | L50a | W0 | 7 | +0.004375 | 1.0271 | more | more | no mark |
 | clock | L50a | W0 | 29 | +0.004375 | 1.0271 | more | more | marked-at-.05/40 |
 | clock | L50b | W0 | 7 | +0.000361 | 1.0358 | more | more | no mark |
@@ -251,32 +253,32 @@ L75b against the clock is one place they miss. The gap is positive and the sprea
 | clock | L75b | W0 | 29 | +0.003121 | 1.0188 | more | more | no mark |
 | clock | W1 | W0 | 7 | +0.002927 | 1.0744 | more | more | marked-at-.05/40 |
 | clock | W1 | W0 | 29 | +0.002927 | 1.0744 | more | more | marked-at-.05/40 |
-| hunt-number | W0 | W1 | 7 | -0.002927 | 0.9307 | more | fewer | no mark |
-| hunt-number | W0 | W1 | 29 | -0.002927 | 0.9307 | fewer | fewer | no mark |
-| hunt-number | L25a | W1 | 7 | -0.001996 | 0.9283 | fewer | fewer | no mark |
-| hunt-number | L25a | W1 | 29 | -0.001996 | 0.9283 | fewer | fewer | marked-at-.05/40 |
-| hunt-number | L25b | W1 | 7 | -0.003790 | 0.9547 | more | fewer | no mark |
-| hunt-number | L25b | W1 | 29 | -0.003790 | 0.9547 | fewer | fewer | no mark |
+| hunt-number | W0 | W1 | 7 | -0.002927 | 0.9307 | more | disagree | no mark |
+| hunt-number | W0 | W1 | 29 | -0.002927 | 0.9307 | fewer | disagree | no mark |
+| hunt-number | L25a | W1 | 7 | -0.001996 | 0.9283 | fewer | disagree | no mark |
+| hunt-number | L25a | W1 | 29 | -0.001996 | 0.9283 | fewer | disagree | marked-at-.05/40 |
+| hunt-number | L25b | W1 | 7 | -0.003790 | 0.9547 | more | disagree | no mark |
+| hunt-number | L25b | W1 | 29 | -0.003790 | 0.9547 | fewer | disagree | no mark |
 | hunt-number | L50a | W1 | 7 | +0.001448 | 0.9560 | fewer | disagree | no mark |
 | hunt-number | L50a | W1 | 29 | +0.001448 | 0.9560 | fewer | disagree | no mark |
-| hunt-number | L50b | W1 | 7 | -0.002566 | 0.9641 | fewer | fewer | no mark |
-| hunt-number | L50b | W1 | 29 | -0.002566 | 0.9641 | fewer | fewer | no mark |
+| hunt-number | L50b | W1 | 7 | -0.002566 | 0.9641 | fewer | disagree | no mark |
+| hunt-number | L50b | W1 | 29 | -0.002566 | 0.9641 | fewer | disagree | no mark |
 | hunt-number | L75a | W1 | 7 | +0.000903 | 0.9714 | more | disagree | no mark |
 | hunt-number | L75a | W1 | 29 | +0.000903 | 0.9714 | more | disagree | no mark |
 | hunt-number | L75b | W1 | 7 | +0.000194 | 0.9483 | fewer | disagree | no mark |
 | hunt-number | L75b | W1 | 29 | +0.000194 | 0.9483 | fewer | disagree | no mark |
 | other-locks | L25a | L25b | 7 | +0.001794 | 0.9724 | fewer | disagree | no mark |
 | other-locks | L25a | L25b | 29 | +0.001794 | 0.9724 | fewer | disagree | marked-at-.05 |
-| other-locks | L25b | L25a | 7 | -0.001794 | 1.0284 | more | disagree | marked-at-.05 |
-| other-locks | L25b | L25a | 29 | -0.001794 | 1.0284 | more | disagree | marked-at-.05 |
+| other-locks | L25b | L25a | 7 | -0.001794 | 1.0284 | more | more | marked-at-.05 |
+| other-locks | L25b | L25a | 29 | -0.001794 | 1.0284 | more | more | marked-at-.05 |
 | other-locks | L50a | L50b | 7 | +0.004014 | 0.9916 | more | disagree | no mark |
 | other-locks | L50a | L50b | 29 | +0.004014 | 0.9916 | more | disagree | no mark |
-| other-locks | L50b | L50a | 7 | -0.004014 | 1.0085 | more | disagree | no mark |
-| other-locks | L50b | L50a | 29 | -0.004014 | 1.0085 | more | disagree | marked-at-.05 |
+| other-locks | L50b | L50a | 7 | -0.004014 | 1.0085 | more | more | no mark |
+| other-locks | L50b | L50a | 29 | -0.004014 | 1.0085 | more | more | marked-at-.05 |
 | other-locks | L75a | L75b | 7 | +0.000709 | 1.0244 | more | more | marked-at-.05/40 |
 | other-locks | L75a | L75b | 29 | +0.000709 | 1.0244 | more | more | marked-at-.05 |
-| other-locks | L75b | L75a | 7 | -0.000709 | 0.9762 | fewer | fewer | no mark |
-| other-locks | L75b | L75a | 29 | -0.000709 | 0.9762 | fewer | fewer | marked-at-.05 |
+| other-locks | L75b | L75a | 7 | -0.000709 | 0.9762 | fewer | disagree | no mark |
+| other-locks | L75b | L75a | 29 | -0.000709 | 0.9762 | fewer | disagree | marked-at-.05 |
 
 ## The two draws
 
@@ -324,7 +326,7 @@ Each line is one prediction, in the plan's words, judged as written. A line is r
 
 ## What this shows and does not show
 
-T-5605, T-5655 and T-5690 found that `Rf` holds when the reference strangers are placed as the cues are. On a real pair the analyst cannot do that. In these made-up worlds, placing the reference by hunt number was not too generous in any of the 14 cells that were run. Placing it by the clock was too generous where the cue world shared half or more of its hunts, in some draws: at size 29, draw a at 50 and at 75; at size 7, draw b at 50, draw a at 75, and W1 at 144 of 2,000. W1 at size 29 is 117 of 2,000, which holds, and level 25 holds in both draws at both sizes. This is one extract, one way of sharing hunts, and null cells only. It says nothing about how often the hunt-number reference finds a real response. T-5655's power counts were made with a matched reference.
+With the reference strangers placed as the cues are, `Rf` holds in all 16 matched cells this page compares against ([T-5632](../tag-bench-runs/README.md) for W0 and W1, [T-5690](../tag-world-between/README.md) for the six `Lq` worlds). On a real pair the analyst cannot do that. In these made-up worlds, placing the reference by hunt number was not too generous in any of the 14 cells that were run. Placing it by the clock was too generous where the cue world shared half or more of its hunts, in some draws: at size 29, draw a at 50 and at 75; at size 7, draw b at 50, draw a at 75, and W1 at 144 of 2,000. W1 at size 29 is 117 of 2,000, which holds, and level 25 holds in both draws at both sizes. This is one extract, one way of sharing hunts, and null cells only. It says nothing about how often the hunt-number reference finds a real response. The only power counts for `Rf` so far, those of T-5655 (#5655, open, not on this branch), were made with a matched reference.
 
 The plan's limit, in its words: "Locking whole hunts is one way of many for two whales to share hunts. The worlds are made-up, and the strangers never shared a sea hour with the listener. Two real encounters set the target levels. A reference that holds here is not shown to be safe on a real pair. One that fails here at a level real pairs reach has a named reason to be distrusted there. The cells are null cells: nothing here says how often any reference finds a real response. The three reference choices are read on the same studies."
 

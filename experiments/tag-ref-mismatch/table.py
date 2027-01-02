@@ -518,10 +518,9 @@ def parse_paired(text):
             continue
         if line.startswith("SUMMARY "):
             summary = line
-    if summary != "SUMMARY cells=40 marked-at-.05=13 of-which-at-.05/40=7":
-        # The summary is checked against the marks below. A missing line still stops.
-        if summary is None:
-            fail("missing paired summary")
+    # The summary is checked against the marks below. A missing line stops here.
+    if summary is None:
+        fail("missing paired summary")
     for key in expected_cells():
         if key not in found:
             group, cue, ref, size = key
@@ -871,8 +870,11 @@ def _direction(more, fewer):
 
 
 def _suggest(gap, ratio):
-    """Explanation only. Positive gap suggests more. A tighter reference suggests more."""
-    by_gap = "more" if gap > 0 else "fewer" if gap < 0 else "flat"
+    """Explanation only. The count is two-sided: a gap of either sign suggests more.
+
+    A tighter reference (ratio above 1) suggests more and a wider one suggests fewer.
+    """
+    by_gap = "more" if gap != 0 else "flat"
     by_ratio = "more" if ratio > 1 else "fewer" if ratio < 1 else "flat"
     if by_gap == by_ratio and by_gap != "flat":
         return by_gap
@@ -929,10 +931,20 @@ def gap_summary(rows):
         f"{row['more']} against {row['fewer']} {row['mark']} {row['word']}"
         for row in watched
     )
+    def by_ratio(row):
+        return "more" if row["ratio"] > 1 else "fewer" if row["ratio"] < 1 else "flat"
+
+    ratio_marked = sum(1 for row in marked if by_ratio(row) == row["direction"])
+    ratio_all = sum(1 for row in rows if by_ratio(row) == row["direction"])
+    pairs = len({(row["cue"], row["ref"]) for row in rows})
+    marked_pairs = len({(row["cue"], row["ref"]) for row in marked})
     return (
         f"Of {len(marked)} marked cells, {len(agreed)} have the paired direction "
         f"that the gap and the spread ratio both suggest. "
         f"{len(split)} marked cells have the gap and the ratio pointing opposite ways: {names}. "
+        f"The spread ratio alone gives the paired direction in {ratio_marked} of {len(marked)} marked cells "
+        f"and in {ratio_all} of {len(rows)} cells. A ratio belongs to a cue world and a reference world and not to a size: "
+        f"the {len(rows)} cells are {pairs} such pairs of worlds, and the marked cells are {marked_pairs} of them. "
         f"{sort_line} L75b against the clock: {watch}."
     )
 
@@ -1078,9 +1090,9 @@ def render(assembled):
         "Explanation only, not a cause. "
         "Gap is the cue world's exposure-false mean minus the reference world's. "
         "Spread ratio is the cue world's mean sd across strangers divided by the reference world's. "
-        "A positive gap suggests more studies found under the other reference. "
-        "A spread ratio above 1 suggests more, because the reference strangers spread less. "
-        "When the two agree, that is the suggested direction."
+        "The count is two-sided, so a gap of either sign suggests more studies found under the other reference. "
+        "A spread ratio above 1 suggests more, because the reference strangers spread less, and a ratio below 1 suggests fewer. "
+        "When the two agree, that is the suggested direction. With a ratio below 1 they oppose each other and the column says disagree."
     )
     parts.append("")
     parts.append(gap_summary(assembled["gaps"]))

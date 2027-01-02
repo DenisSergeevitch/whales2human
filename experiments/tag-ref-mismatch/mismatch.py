@@ -2,7 +2,7 @@
 
 The rules are in experiments/tag-ref-mismatch/plan.md. This file imports the bench,
 experiments/tag-bench-runs/runs.py and experiments/tag-world-between/between.py.
-It calls their functions. It does not copy their bodies.
+It calls their functions. One body is repeated: format_cell is between.py's with this file's banner.
 
     python3 -I experiments/tag-ref-mismatch/test_mismatch.py
     python3 -I experiments/tag-ref-mismatch/mismatch.py --smoke N DIR [--jobs K]
@@ -391,23 +391,10 @@ def _draw_counts(group, size, level, by_key, runs_pub, between_pub, matched):
     return draws
 
 
-def _level_line(prefix, draws):
-    words = [word_of(k, runs.NULL_N) for _world, k in draws]
-    level, disagree = level_word(words)
-    if len(draws) == 2:
-        mean = (draws[0][1] + draws[1][1]) / 2.0
-    else:
-        mean = float(draws[0][1])
-    detail = " ".join(f"{world} {k}/{runs.NULL_N} {word}" for (world, k), word in zip(draws, words))
-    mark = " the draws disagree" if disagree else ""
-    return level, mean, f"{prefix}{mark} mean={mean:.1f} {detail}"
-
-
 def format_reading(results, runs_pub, between_pub):
     by_key = {(result.cell["group"], result.cell["world"], result.cell["size"]): result for result in results}
     lines = []
     headlines = []
-    firsts = []
     for size in (29, 7):
         for group in ("clock", "hunt", "other"):
             lines.append(f"READ group={group} size={size}")
@@ -416,48 +403,36 @@ def format_reading(results, runs_pub, between_pub):
             for level in GROUP_LEVELS[group]:
                 new_draws = _draw_counts(group, size, level, by_key, runs_pub, between_pub, False)
                 old_draws = _draw_counts(group, size, level, by_key, runs_pub, between_pub, True)
-                new_word, new_mean, new_detail = _level_line("word=" , new_draws)
-                # _level_line already starts with the word. Rebuild with both sides visible.
-                old_word, _old_mean, old_detail = _level_line("", old_draws)
+                new_words = [word_of(k, runs.NULL_N) for _world, k in new_draws]
+                old_words = [word_of(k, runs.NULL_N) for _world, k in old_draws]
+                new_word, disagree = level_word(new_words)
+                old_word, _old_disagree = level_word(old_words)
                 words.append(new_word)
-                count_by_level[level] = new_mean
-                mark = " the draws disagree" if "the draws disagree" in new_detail else ""
-                # new_detail is "word=holds mean=... detail" or with the mark inside from _level_line.
-                # Print a stable line instead of reparsing that string.
+                count_by_level[level] = sum(k for _world, k in new_draws) / float(len(new_draws))
                 new_body = " ".join(
-                    f"{world} {k}/{runs.NULL_N} {word_of(k, runs.NULL_N)}" for world, k in new_draws
+                    f"{world} {k}/{runs.NULL_N} {word}" for (world, k), word in zip(new_draws, new_words)
                 )
                 old_body = " ".join(
-                    f"{world} {k}/{runs.NULL_N} {word_of(k, runs.NULL_N)}" for world, k in old_draws
+                    f"{world} {k}/{runs.NULL_N} {word}" for (world, k), word in zip(old_draws, old_words)
                 )
-                new_mark = " the draws disagree" if level_word(
-                    [word_of(k, runs.NULL_N) for _w, k in new_draws]
-                )[1] else ""
+                mark = " the draws disagree" if disagree else ""
                 lines.append(
-                    f"LEVEL {level} word={new_word}{new_mark} matched={old_word} "
+                    f"LEVEL {level} word={new_word}{mark} matched={old_word} "
                     f"{new_body} | matched {old_body}"
                 )
             lines.append(f"FIRST group={group} size={size} {first_too_generous(GROUP_LEVELS[group], words)}")
             lines.append(f"MOVE group={group} size={size} {move_of(group, count_by_level)}")
-            firsts.append((group, size, words))
-            if size == 29 and group == "clock":
+            if size == 29:
+                # The plan's headline is size 29, levels 50 and 75, clock first, then hunt, then other.
                 for level in (50, 75):
                     headlines.append((group, level, words[GROUP_LEVELS[group].index(level)]))
-            if size == 29 and group in ("hunt", "other"):
-                for level in (50, 75):
-                    headlines.append((group, level, words[GROUP_LEVELS[group].index(level)]))
-    # Headlines after both sizes, clock first, as the plan reads them.
-    # The loop above appended clock's size-29 headlines first, then hunt, then other,
-    # because group order is clock, hunt, other and size 29 is first. Size 7 is not a headline.
     for group, level, word in headlines:
         flag = "yes" if word == "too-generous" else "no"
-        # matched word is on the LEVEL line. Repeat it here from a fresh combine.
         lines.append(f"HEADLINE size=29 group={group} at={level} word={word} too-generous={flag}")
     return lines
 
 
-def _write(path, lines):
-    path.write_text("\n".join(lines) + "\n")
+_write = between._write
 
 
 def _remove(path):
@@ -465,13 +440,7 @@ def _remove(path):
         path.unlink()
 
 
-def _trimmed(cells, n):
-    out = []
-    for cell in cells:
-        copied = dict(cell)
-        copied["count"] = n
-        out.append(copied)
-    return out
+_trimmed = between._trimmed
 
 
 def load_published(runs_text, between_text):
