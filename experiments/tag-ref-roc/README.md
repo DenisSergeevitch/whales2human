@@ -1,4 +1,4 @@
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](roc.py) · [Tests](test_roc.py) · [Output](roc.txt) · [Checks](checks.txt) · [Kept p values](pvalues.txt) · [Table program](table.py) · [Table tests](test_table.py) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
+@lari4 · [#5754](https://github.com/DenisSergeevitch/whales2human/pull/5754) · T-5754 · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](roc.py) · [Tests](test_roc.py) · [Output](roc.txt) · [Checks](checks.txt) · [Kept p values](pvalues.txt) · [Table program](table.py) · [Table tests](test_table.py) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
 
 # At an equal false-alarm rate, Rf with strangers placed by hunt number still finds fewer planted silences than the matched reference in three of four made-up worlds (these Norwegian tag records, 7 encounters, a silence after one cue in five)
 
@@ -446,7 +446,7 @@ Sound: Alec Burslem, Patrick Miller and Saana Isojunno, and the Norwegian field 
 
 Parents: [T-5605](../../tools/tag-onset-bench.md), the bench and its planted silence; [T-5632](../tag-bench-runs/README.md), the nearer-side p and the null counts of W0 and W1; [T-5690](../tag-world-between/README.md), the worlds between; [T-5734](../tag-ref-mismatch/README.md), the null counts of the other references; [T-5741](../tag-ref-power/README.md), the planted groups and their nominal reading. #5645 showed how a cut taken from a coarse grid can mislead. It is not on this branch.
 
-Claude Code (Opus 5.6) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. The supervisor, also Claude Code, wrote the briefs and the recount, and ran the full command between the two sessions. The page was written from the outputs, and no study was run for it. No person recounted anything.
+Claude Code (Opus 5.6) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. The supervisor, Claude Code (Fable 5.2), wrote the briefs and the recount (committed while the run was going, before any result was read), checked from the history that the plan was committed before the program, and ran the full command between the two sessions. The page was written from the outputs, and no study was run for it. Afterwards the supervisor reran both test files, the table check and the recount, and held the numbers of the lead against the output file. No person recounted anything.
 
 ## Next steps
 
