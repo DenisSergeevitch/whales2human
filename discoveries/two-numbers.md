@@ -59,6 +59,8 @@ One recording says little about its place. It lies within 11 dB and .50 of the t
 
 **The course of the echo goes with the place and not with the box.** Two recorders at one place are alike (.65), any others less (.25, chance .0001). Two places with one box are no more alike than others (.27 and .28). This is our best sign that the ground does it, but we asked it after the count.
 
+In a [follow-up on the same recordings](../theories/current/returning-sites.md) each of six deployments had four possible matches in a neighbouring campaign, all with different boxes. The time profile picked the right site six times. Reversing the search gave five of six. Requiring the first return to come at least 6.5 ms after the click left only three cases, two right. This uses the full profile, beyond the two numbers above.
+
 ## What books expect of mud and sand
 
 @Tenischev said that we should already know both numbers for mud and sand. We worked them out from what books say about the grains, for a flat ground without layers ([how](../experiments/two-numbers/details.md#what-books-expect-of-mud-sand-and-gravel)).
