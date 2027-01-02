@@ -8,14 +8,14 @@
 
 **The result, by the plan's rule.** *Clock reference, level 50:* too generous on both seed sets in 3 of 8 lock draws, on one in 2, on neither in 3. F is 4.783, over the line of 3.787. The mean difference between the seed sets is −2.500 with a standard error of 4.351. The answer is **the lock draw**. *Level 75:* 5 of 8 on both, 2 on one, 1 on neither. F is 9.384, and the mean difference is +8.500 with a standard error of 3.459. The answer is **both**, the locks and the seeds. In all 16 cells of each level the clock reference finds more false alarms than the matched reference does in the same studies. *Hunt-number reference:* of its 32 cells 2 are too generous, 4 are too strict and 26 hold. F is 7.329 at 50 and 8.561 at 75, both over the line. The headline word is "mostly not too generous" at both levels.
 
-**Wrong predictions: 13 of 31.** The plan said that no hunt-number cell would be too generous and that F would cross at neither level for that reference, on the counts or on the excess. All three are wrong. For the clock reference it was wrong that F does not cross at 50, on both answers ("not separated" at 50, "the lock draw" at 75), and on the mean difference at 75 being within two standard errors. It was wrong on the number of draws on both sets, on one and on neither at each level, on the number of draws on set B at 50 and on set A at 75, and on which draws those are.
+**Wrong predictions: 13 of 31.** The plan said that no hunt-number cell would be too generous and that F would cross at neither level for that reference, on the counts or on the excess. All three are wrong. For the clock reference it was wrong that F does not cross at 50, on both answers ("not separated" at 50, "the lock draw" at 75), and on the mean difference at 75 being within two standard errors. It was wrong on the three numbers of draws on both sets, on one and on neither taken together at each level (2, 2, 4 predicted and 3, 2, 3 found at 50; 5, 1, 2 predicted and 5, 2, 1 found at 75; the 2 on one set at 50 and the 5 on both sets at 75 were right), on the number of draws on set B at 50 and on set A at 75, and on which draws those are.
 
 **The limits.** F over the line says that a count differs between lock draws by more than the seeds account for. It does not say which property of a lock draw does it. These are eight lock draws, two seed sets, one extract, 29 encounters, and whole hunts locked. The unit is the made-up study, and all studies draw from the same 29 encounters. This is a check of methods. It claims nothing about whales.
 
 ## Key
 
 - **The made-up study.** Each of 29 listeners gets a stranger, a tag of another encounter, whose buzz starts are the cues. The listener cannot have heard it. Nothing is planted, so every study that is found is a false alarm.
-- **`Rf`** draws, for each listener, other strangers of the same list, 200 times, and asks whether the observed score lies outside those 200.
+- **`Rf`** draws, for each listener, other strangers of the same list, 200 times, and asks where the observed score lies among those 200 scores. With `k` of them at or beyond it on the nearer side, p = 2(k + 1)/201, and the study is found at p ≤ .05, which is 4 or fewer of 200 on the nearer side. The score need not lie outside all 200.
 - **W0** places a stranger's buzz by the clock. **W1** puts a buzz of the stranger's hunt `k` at the same fraction of the listener's hunt `k`.
 - **`Lq`**, here `L50` and `L75`: each hunt of a stranger is locked with chance q of 100. A buzz of a locked hunt is placed as in W1, any other as in W0.
 - **A lock draw** is one choice of which hunts are locked, for all pairs. There are eight per level, `a` to `h`. The same draws serve both levels.
@@ -30,7 +30,7 @@ On this page **(a)** marks the plan's reading, **(b)** what was read after the r
 
 ## What was run
 
-Eight lock draws by two seed sets by two levels is 32 cue cells of 2,000 studies, size 29. Each study was built once and read under three references. Two of them are new here, so there are 64 new readings of `Rf`, eight of which T-5734 had published. Size 7, level 25 and the other-locks reference of T-5734 were not run.
+Eight lock draws by two seed sets by two levels is 32 cue cells of 2,000 studies, size 29. Each study was built once and read under three references. Two of the references are placed another way than the cues, which makes 64 readings of `Rf` under them. T-5734 had published eight of those, and 56 are new. Both references are T-5734's. Size 7, level 25 and the other-locks reference of T-5734 were not run.
 
 | Level | Seed set | Seeds | Lock draws | Published in T-5734 |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ The work sits on three open pull requests: [#5690](https://github.com/DenisSerge
 They were fixed before the run. The table, `D`, F, its line and the headline are [T-5737's rules](../tag-lock-draws/plan.md#how-it-is-read). The standard error, the answer and the excess are this plan's.
 
 - **The locks.** F at or over 3.787: "the locks move this count". Below it: "not shown", never "the locks do nothing". The line is the upper 5% point of F with 7 and 7 degrees of freedom.
-- **What the line assumes.** The noise of a count is normal and of one size. Once the part shared by a seed set is out, it is also independent between the eight lock draws. T-5737 named that last one in a later note. It is not given, because the eight draws of a seed set share their strangers. **The share of orders** does not need it. It puts the lock draws of set B in each of the 40,320 orders and counts how often F is at least the observed one. It is printed beside every F and decides nothing.
+- **What the line assumes.** The noise of a count is normal and of one size. Once the part shared by a seed set is out, it is also independent between the eight lock draws. T-5737 named that last one in a later note. It is not given, because the eight draws of a seed set share their strangers. **The share of orders** puts the lock draws of set B in each of the 40,320 orders and counts how often F is at least the observed one. It needs neither normal noise nor one size of noise. It does need a weaker form of the third assumption: with no effect of the locks, the noise must be exchangeable between the lock draws. If some lock draws resembled each other more than others, their counts would run together on both seed sets, and the true order would give a large F more often than its share says. *Changed after review: the plan and the first version of this page said the share needs none of this.* What speaks for exchangeable noise here is the design and not a count: the eight draws were drawn independently by one rule, so any two of them are expected to agree on the same share of hunts (a half at level 50, five eighths at level 75). How far the realized draws depart from that was not measured. The share is printed beside every F and decides nothing.
 - **The seeds.** The mean of the eight `D` against its standard error, the standard deviation over the root of 8. That takes the eight differences as independent once their shared shift is out. With no shared shift the mean is more than two standard errors from 0 with chance 8.6%.
 - **The answer**, for the clock reference only. F crosses and the mean is within two standard errors: "the lock draw". F does not cross and the mean is beyond two: "the seeds". Both: "both". Neither: "not separated".
 - **The headline.** At least five of eight draws too generous on both seed sets: "mostly too generous". At least five on neither: "mostly not too generous". Otherwise "split".
@@ -255,7 +255,7 @@ At 50 the two views of the clock reference differ. The locks move its count (F =
 | hunt-number | 50 | 85, holds | 93, holds | 65 to 126 | 1 of 16 |
 | hunt-number | 75 | 110, holds | 87, holds | 76 to 134 | 1 of 16 |
 
-T-5734 found the hunt-number reference "not too generous in any of its 14 cells": 13 held and one was too strict. Its partly locked cells had two lock draws, each on its own seeds. Four of its 14 cells are cells here, and all four counts came again. What is now known beyond them, at 29 encounters and levels 50 and 75: with other lock draws the same reference is too generous in 2 of 32 cells and too strict in 4 of 32. Which draw it meets moves its count.
+T-5734 found the hunt-number reference "not too generous in any of its 14 cells": 13 held and one was too strict. Its partly locked cells had two lock draws, each on its own seeds. Four of its 14 cells are cells here, and all four counts came again. What is now known beyond them, at 29 encounters and levels 50 and 75: all 8 cells of T-5734's own draws `a` and `b` hold here, on either seed set, and in the 24 cells of the six other lock draws the same reference is too generous in 2 and too strict in 4. Of all 32 cells that is 2 and 4. Which draw it meets moves its count.
 
 T-5734 found the clock reference too generous in two of the four cells it shares with this run. Here it is too generous in 8 of 16 cells at 50 and in 12 of 16 at 75, and too strict in none. Its counts run from 96 to 153.
 
@@ -265,7 +265,7 @@ T-5734 found the clock reference too generous in two of the four cells it shares
 - Over the line, F says that the lock draws that run high on one batch of studies run high on the other. The two batches share no study.
 - It does not say what it is about a lock draw that does it.
 - F on draws `c` to `h` alone, which T-5734 had not seen, is over its own line of 5.050 in all four readings of counts and in three of the four of the excess. It decides nothing.
-- One of the assumptions looks strained. Under the hunt-number reference at 50 the eight counts spread by 21.448 on set A and by 11.300 on set B. This run does not explain that.
+- **(b)** One of the assumptions looks strained. This was read after the results, and the plan has no rule for it: it prints the spread of each seed set and does not compare them. Under the hunt-number reference at 50 the eight counts spread by 21.448 on set A and by 11.300 on set B. This run does not explain that.
 
 **(c) Explanations, not tested.**
 
@@ -327,12 +327,12 @@ It is exploratory: the question came from four of the 32 clock counts. It cannot
 ## Counted once more
 
 - **The checks:** W, M, S and A passed, as above.
-- **The recount.** The supervisor wrote [`recount.py`](recount.py) from the plan while the run was going. It builds the lock worlds with its own placement and lock rule, and makes the score, the draw of strangers, the reference sets, the nearer-side count and the paired split again. `recount.txt` ends "recount: 96 of 96 readings the same". `Rf` is the one comparison recounted.
+- **The recount.** The supervisor wrote [`recount.py`](recount.py) from the plan while the run was going. It builds the lock worlds with its own placement and lock rule, and makes the draw of strangers, the reference sets, the nearer-side count and the paired split again. Two things it takes from the bench and does not make again: the per-second buzz score of each listener, which it only averages at the cue seconds, and the finished W0 and W1 cue lists behind the clock and the hunt-number reference. A fault in the bench's score or in its W0 or W1 placement would be in the run and in the recount alike. The recount is independent of `reflocks.py`, `locks.py` and `mismatch.py`, not of the bench. *The first version of this page said it makes the score again.* `recount.txt` ends "recount: 96 of 96 readings the same". `Rf` is the one comparison recounted.
 - **The reading.** `table.py` works out every line of `reflocks.txt` again from the counts and the splits, the share of the 40,320 orders included, and stops at the first line that does not follow. None did. It takes the counts and the splits themselves as given.
 
 ## How to repeat it
 
-No manual step. `reflocks.py`, its tests and `recount.py` need `numpy` and `scipy`. `table.py` and its tests need neither. The full run was made once, in about 58 minutes on 12 processes. `checks.txt` and `reflocks.txt` hold no time and no job count. Only the first 10 studies of each cell were compared between two job counts.
+No manual step. `reflocks.py` and its tests need `numpy` and `scipy`. `recount.py` needs `numpy` only. `table.py` and its tests need neither. The full run was made once, in about 58 minutes on 12 processes. `checks.txt` and `reflocks.txt` hold no time and no job count. Only the first 10 studies of each cell were compared between two job counts.
 
 ```sh
 python3 -I experiments/tag-ref-locks/test_reflocks.py

@@ -171,9 +171,8 @@ def signs(splits, level, ref):
 
 
 def gap(a, b):
-    lock = ((a[0] + b[0]) - (a[1] + b[1])) / 2
-    seed = ((a[0] - b[0]) + (a[1] - b[1])) / 2
-    return a[0] - b[1], lock, seed
+    """T-5737's split of the published gap, called from its table program."""
+    return rules.split_gap(a, b)
 
 
 def expected_cells(counts):
