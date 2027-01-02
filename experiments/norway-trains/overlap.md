@@ -6,16 +6,32 @@
 
 ## What to do before counting a return to search
 
-On the 15 tags shared with [S299R](../../SOURCES.md#s299r-regular-search-trains), **899 of the 1,955 RC rows immediately after a buzz in the S2648R extract (46%)** fail the S299R authors' train filter. The other table alone has no click count for applying that rule. Its original label does not resolve it either. Both 1,349 fragments and 5,956 other trains carry `soc`.
+On the 15 tags shared with [S299R](../../SOURCES.md#s299r-regular-search-trains), **899 of the 1,955 RC rows next in sequence after a buzz in the S2648R extract (46%)** fail the S299R authors' train filter. The other table alone has no click count for applying that rule. Its original label does not resolve it either. Both 1,349 fragments and 5,956 other trains carry `soc`.
 
 | S2648R on the shared tags | Total RC | Fragment in S299R | Passes train filter | No matching row |
 | --- | ---: | ---: | ---: | ---: |
 | All distinct starts | 7,785 | 1,462 | 5,967 | 356 |
-| Immediately after a buzz | 1,955 | 899 | 997 | 59 |
+| Next row after a buzz | 1,955 | 899 | 997 | 59 |
 
-This reverse count was added after the planned comparison. “Immediately” means next in the **RC/BUZZ extract**, with no bound on elapsed time. Other sound categories are absent from this extract. All 1,896 matched returns also share the preceding buzz's two boundaries. The 59 unmatched cases stay unknown. We cannot extend these fractions to other tags.
+This reverse count was added after the planned comparison. The preceding row in the **RC/BUZZ extract** must be a buzz. There is no time limit. Other sound categories are absent from this extract. All 1,896 matched returns also share the preceding buzz's two boundaries. The 59 unmatched cases stay unknown. We cannot extend these fractions to other tags.
 
 If reproducing the authors' train rule, keep RC with more than five clicks and at most five clicks per second. For a timing study, decide in advance whether a fragment breaks observation or may be skipped. Skipping it can change which train comes next. A fragment could be real sound. A blind review of raw audio would be needed to distinguish a short search from the end of a buzz.
+
+### Does skipping those rows matter?
+
+**Exploratory, after seeing the scores.** Of the 899 intervals, **843** start within 5 ms of the buzz end in the extract. The remaining **56** start over a second later, up to 19.5 s. Three intervals have a second row in S299R. We changed all 902 rows, leaving the other 576 fragment rows in place. Marking changes only the label to `weak`. Skipping removes the rows before the scorer decides who is next. Neither rewrites the published `nextLabel` or pause fields.
+
+Two examples selected for sensitivity from @kviz781's studies use the same five-check rule. Each cell gives the primary sample size and the **largest** of five day-level p values. The signs agreed in every run. All five p values must be below .01.
+
+| S299R score | Original | Mark 899 | Skip 899 | Skip all 1,478 rows |
+| --- | ---: | ---: | ---: | ---: |
+| [T-4069](../../theories/failed/s299r-post-buzz-rc-duration-vs-pre-buzz.md) · train duration after vs before a buzz | 495 / .35742 | 491 / .10156 | **823 / .00391** | **831 / .00146** |
+| [T-4062](../../theories/failed/s299r-buzz-fluke-rate-vs-rc-fluke-rate.md) · fluke rate during a buzz vs the preceding train | 917 / .11035 | **916 / .00928** | **916 / .00928** | 912 / .01025 |
+
+- T-4069 gains eligible comparisons by skipping a row. Its sample expands from 10 deployment dates and 12 tags to 11 dates and 14 tags. Skipping just the 843 nearest intervals also passes (825 comparisons). Skipping only the 56 later ones fails (493).
+- T-4062 accepts five clicks, whereas the S299R rule requires more than five. Skipping only the 17 five-click rows in the subset reproduces the 916-case result. Skipping the 843 nearest intervals leaves the original score unchanged. The full filter misses the cutoff on G3.
+
+These are checks of selection on reused recordings. Neither result warrants changing the original verdict. [Replay](after_buzz.py) uses the original loaders and scoring functions on temporary copies. Run `python3 -I after_buzz.py "$DATA/Supplement_data.csv"` here with NumPy installed. It also reports the complementary removal of just the other 576 rows. Both examples then fail.
 
 ## Which counts agree
 
