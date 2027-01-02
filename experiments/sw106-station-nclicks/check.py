@@ -12,6 +12,11 @@ Standard library only is enough for the headline counts and the exact Fisher tes
 (math.comb) and the permutation test (random). scipy is used, when present, for
 the chi-square and two-sample KS p-values; an asymptotic fallback is printed when
 scipy is absent. Run:  python3 -I experiments/sw106-station-nclicks/check.py --data-dir "$D"
+
+Review-response checks (2027-01-02, @DenisSergeevitch): the tag-level split of sw106
+(FRUIt vs SOURSOP, same-call/output.txt:4,20), the known-faults coda-after-tag-off counts
+at 30,625 s (tools/known-faults.csv line 18), equal-count TsTo deciles, and the
+station-rank structure-preserving null are printed and self-checked below.
 """
 import argparse, csv, hashlib, math, random, re, statistics, sys
 from collections import Counter, defaultdict
@@ -28,6 +33,12 @@ EXPECTED = {
     "perm_p": 0.0,  # 0 of 20000 permutations reach the observed sw106 share
     "sw106_mean_nclicks": 6.33,
     "sw106_dur4": 1.063, "sw106_dur5": 0.805,
+    # --- review 2027-01-02 @DenisSergeevitch: new self-checks ---
+    "tag_a_5": 43, "tag_a_n": 107, "tag_b_5": 25, "tag_b_n": 68,
+    "tagoff_pre_role1": 25, "tagoff_pre_role1_5": 7,
+    "tagoff_post_role1": 25, "tagoff_post_role1_5": 15,
+    "decile_min": 64.1, "decile_max": 88.0, "decile_top": 82.3,
+    "rank_p_one": 0.0769,
 }
 
 
@@ -167,6 +178,33 @@ def main():
     perm_p = cnt / B
     print(f"permutation ({B}): P(random {len(sw)}-row subset has 5-click share <= {100*sw_share:.1f}%) = {perm_p:.5f}  (expected {EXPECTED['perm_p']})")
 
+    # --- review 2027-01-02 @DenisSergeevitch, points 1 & 6: tag-level split of sw106 ---
+    tagA = [r for r in sw if r["REC"].strip()[5:6] == "a"]
+    tagB = [r for r in sw if r["REC"].strip()[5:6] == "b"]
+    a5 = sum(1 for r in tagA if r["nClicks"] == 5); b5 = sum(1 for r in tagB if r["nClicks"] == 5)
+    print(f"tag split of sw106 (same-call/output.txt:4,20 — two different tags, one date 2014-04-16): a {a5}/{len(tagA)} = {100*a5/len(tagA):.1f}%  b {b5}/{len(tagB)} = {100*b5/len(tagB):.1f}%")
+
+    # --- review point 3: known-faults coda-after-tag-off (tools/known-faults.csv line 18) ---
+    thr = 30625.0
+    r1 = [r for r in sw if r["REC"].strip()[5:6] == "a" and r["Whale"] == 1]
+    pre = [r for r in r1 if r["TsTo"] <= thr]; post = [r for r in r1 if r["TsTo"] > thr]
+    pre5 = sum(1 for r in pre if r["nClicks"] == 5); post5 = sum(1 for r in post if r["nClicks"] == 5)
+    print(f"known-faults tag-off (TsTo > {thr:.0f} s), sw106a role 1: total {len(r1)}; post-threshold {len(post)} (5-click {post5} = {100*post5/len(post):.1f}%); pre-threshold {len(pre)} (5-click {pre5} = {100*pre5/len(pre):.1f}%)")
+
+    # --- review point 4: equal-count TsTo deciles, all rows ---
+    ts_sorted = sorted(rows, key=lambda r: r["TsTo"])
+    dec = []
+    for i in range(10):
+        chunk = ts_sorted[i * len(rows) // 10:(i + 1) * len(rows) // 10]
+        dec.append(100 * sum(1 for r in chunk if r["nClicks"] == 5) / len(chunk))
+    print("equal-count TsTo deciles (all rows), 5-click share: " + ", ".join(f"{s:.1f}%" for s in dec))
+    print(f"  range {min(dec):.1f}-{max(dec):.1f}%, highest-TsTo decile {dec[-1]:.1f}%")
+
+    # --- review points 6-7: structure-preserving station-rank null ---
+    rank_one = sum(1 for _, _, f in shares if f <= sw_share + 1e-12) / len(shares)
+    print(f"station-rank null (structure-preserving): P(random station share <= {100*sw_share:.1f}%) one-sided = {rank_one:.4f}, two-sided = {min(1.0, 2*rank_one):.4f}")
+    print("  NOTE: the row-level permutation above assumes i.i.d. rows and severs date/tag clustering; 0 of 20000 draws does not imply p = 0. The rank p is the structure-preserving headline.")
+
     # --- the internal inconsistency that points at an annotation artifact ---
     dur4 = [r["Duration"] for r in sw if r["nClicks"] == 4]
     dur5 = [r["Duration"] for r in sw if r["nClicks"] == 5]
@@ -188,6 +226,18 @@ def main():
     chk("oth_n", len(oth), EXPECTED["oth_n"], 0)
     chk("oth_5", o5, EXPECTED["oth_5"], 0)
     if chi2 is not None: chk("chi2", chi2, EXPECTED["chi2"], 0.5)
+    chk("tag_a_5", a5, EXPECTED["tag_a_5"], 0)
+    chk("tag_a_n", len(tagA), EXPECTED["tag_a_n"], 0)
+    chk("tag_b_5", b5, EXPECTED["tag_b_5"], 0)
+    chk("tag_b_n", len(tagB), EXPECTED["tag_b_n"], 0)
+    chk("tagoff_pre_role1", len(pre), EXPECTED["tagoff_pre_role1"], 0)
+    chk("tagoff_pre_role1_5", pre5, EXPECTED["tagoff_pre_role1_5"], 0)
+    chk("tagoff_post_role1", len(post), EXPECTED["tagoff_post_role1"], 0)
+    chk("tagoff_post_role1_5", post5, EXPECTED["tagoff_post_role1_5"], 0)
+    chk("decile_min", round(min(dec), 1), EXPECTED["decile_min"], 0.05)
+    chk("decile_max", round(max(dec), 1), EXPECTED["decile_max"], 0.05)
+    chk("decile_top", round(dec[-1], 1), EXPECTED["decile_top"], 0.05)
+    chk("rank_p_one", round(rank_one, 4), EXPECTED["rank_p_one"], 0.0002)
     print("\n" + ("CHECK_PASS" if not fails else "CHECK_FAIL"))
     for f in fails: print("  MISMATCH:", f)
     if args.json_out:
@@ -196,7 +246,10 @@ def main():
                    "oth_n": len(oth), "oth_5": o5, "pooled_fisher_p": p_pool,
                    "per_whale": {str(k): v for k, v in per_whale.items()},
                    "perm_p": perm_p, "chi2": chi2, "chi2_p": chi2_p,
-                   "sw106_is_min": sw106_is_min, "mean_nclicks_sw106": mean_nc_sw},
+                   "sw106_is_min": sw106_is_min, "mean_nclicks_sw106": mean_nc_sw,
+                   "tag_a_5": a5, "tag_b_5": b5, "rank_p_one": rank_one,
+                   "decile_min_pct": round(min(dec), 1), "decile_max_pct": round(max(dec), 1),
+                   "decile_top_pct": round(dec[-1], 1)},
                   open(args.json_out, "w"), indent=2)
     sys.exit(0 if not fails else 1)
 
