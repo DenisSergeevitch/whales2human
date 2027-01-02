@@ -1,0 +1,142 @@
+1985-02-23 block 1985-02-23 rows, missing, links, strict and closed survivors 103 0 45 45 45
+1985-02-24 block 1985-02-23 rows, missing, links, strict and closed survivors 44 0 24 24 24
+1985-02-25 block 1985-02-23 rows, missing, links, strict and closed survivors 24 0 13 13 13
+1985-03-08 block 1985-03-08 rows, missing, links, strict and closed survivors 82 0 46 46 46
+1985-03-09 block 1985-03-08 rows, missing, links, strict and closed survivors 82 0 37 37 37
+1985-03-10 block 1985-03-08 rows, missing, links, strict and closed survivors 33 0 15 15 15
+1985-03-11 block 1985-03-08 rows, missing, links, strict and closed survivors 21 99 11 0 0
+1985-03-21 block 1985-03-21 rows, missing, links, strict and closed survivors 75 0 40 40 40
+1985-03-22 block 1985-03-21 rows, missing, links, strict and closed survivors 5 0 1 1 1
+1985-03-23 block 1985-03-21 rows, missing, links, strict and closed survivors 66 0 29 29 29
+1985-03-24 block 1985-03-21 rows, missing, links, strict and closed survivors 65 1 36 35 34
+1985-03-25 block 1985-03-21 rows, missing, links, strict and closed survivors 27 10 11 1 0
+1985-03-29 block 1985-03-29 rows, missing, links, strict and closed survivors 154 2 67 65 63
+1985-03-30 block 1985-03-29 rows, missing, links, strict and closed survivors 54 0 24 24 24
+1985-03-31 block 1985-03-29 rows, missing, links, strict and closed survivors 136 0 60 60 60
+1985-04-12 block 1985-04-12 rows, missing, links, strict and closed survivors 50 0 15 15 15
+1985-04-14 block 1985-04-14 rows, missing, links, strict and closed survivors 231 0 73 73 73
+1987-01-06 block 1987-01-06 rows, missing, links, strict and closed survivors 230 0 95 95 95
+1987-01-07 block 1987-01-06 rows, missing, links, strict and closed survivors 62 0 24 24 24
+1987-01-08 block 1987-01-06 rows, missing, links, strict and closed survivors 23 0 17 17 17
+1987-01-09 block 1987-01-06 rows, missing, links, strict and closed survivors 110 0 42 42 42
+1987-01-18 block 1987-01-18 rows, missing, links, strict and closed survivors 4 0 2 2 2
+1987-01-23 block 1987-01-23 rows, missing, links, strict and closed survivors 25 0 10 10 10
+1987-02-07 block 1987-02-07 rows, missing, links, strict and closed survivors 93 0 46 46 46
+1987-02-08 block 1987-02-07 rows, missing, links, strict and closed survivors 6 0 4 4 4
+1987-02-09 block 1987-02-07 rows, missing, links, strict and closed survivors 19 0 13 13 13
+1987-02-11 block 1987-02-11 rows, missing, links, strict and closed survivors 138 0 74 74 74
+1987-03-09 block 1987-03-09 rows, missing, links, strict and closed survivors 21 4 11 7 4
+1987-03-22 block 1987-03-22 rows, missing, links, strict and closed survivors 72 0 32 32 32
+1987-04-16 block 1987-04-16 rows, missing, links, strict and closed survivors 461 10 219 209 199
+1987-04-18 block 1987-04-18 rows, missing, links, strict and closed survivors 323 13 168 155 142
+1987-05-02 block 1987-05-02 rows, missing, links, strict and closed survivors 41 0 20 20 20
+1987-05-12 block 1987-05-12 rows, missing, links, strict and closed survivors 41 0 14 14 14
+1987-05-30 block 1987-05-30 rows, missing, links, strict and closed survivors 9 24 4 0 0
+1987-06-02 block 1987-06-02 rows, missing, links, strict and closed survivors 19 0 11 11 11
+1987-06-03 block 1987-06-02 rows, missing, links, strict and closed survivors 104 14 57 43 29
+1987-06-04 block 1987-06-02 rows, missing, links, strict and closed survivors 121 12 78 66 54
+1989-05-03 block 1989-05-03 rows, missing, links, strict and closed survivors 3 34 1 0 0
+1989-05-05 block 1989-05-05 rows, missing, links, strict and closed survivors 75 2 46 44 42
+1989-05-06 block 1989-05-05 rows, missing, links, strict and closed survivors 23 2 13 11 9
+1991-01-30 block 1991-01-30 rows, missing, links, strict and closed survivors 128 0 72 72 72
+1991-02-03 block 1991-02-03 rows, missing, links, strict and closed survivors 73 0 40 40 40
+1991-02-15 block 1991-02-15 rows, missing, links, strict and closed survivors 97 0 47 47 47
+1991-02-22 block 1991-02-22 rows, missing, links, strict and closed survivors 61 0 37 37 37
+1991-03-08 block 1991-03-08 rows, missing, links, strict and closed survivors 54 0 28 28 28
+1995-04-27 block 1995-04-27 rows, missing, links, strict and closed survivors 68 0 22 22 22
+1995-04-28 block 1995-04-27 rows, missing, links, strict and closed survivors 52 0 10 10 10
+1995-04-29 block 1995-04-27 rows, missing, links, strict and closed survivors 80 57 35 0 0
+1995-04-30 block 1995-04-27 rows, missing, links, strict and closed survivors 8 42 2 0 0
+1995-05-28 block 1995-05-28 rows, missing, links, strict and closed survivors 133 0 40 40 40
+1995-05-30 block 1995-05-30 rows, missing, links, strict and closed survivors 184 4 50 46 42
+1995-06-01 block 1995-06-01 rows, missing, links, strict and closed survivors 60 0 11 11 11
+1995-06-02 block 1995-06-01 rows, missing, links, strict and closed survivors 72 0 26 26 26
+1999-03-10 block 1999-03-10 rows, missing, links, strict and closed survivors 69 0 19 19 19
+1999-03-13 block 1999-03-13 rows, missing, links, strict and closed survivors 79 0 16 16 16
+1999-03-14 block 1999-03-13 rows, missing, links, strict and closed survivors 105 0 30 30 30
+1999-03-15 block 1999-03-13 rows, missing, links, strict and closed survivors 194 0 66 66 66
+1999-03-16 block 1999-03-13 rows, missing, links, strict and closed survivors 42 0 5 5 5
+1999-03-18 block 1999-03-18 rows, missing, links, strict and closed survivors 125 0 50 50 50
+1999-03-19 block 1999-03-18 rows, missing, links, strict and closed survivors 94 0 31 31 31
+1999-03-20 block 1999-03-18 rows, missing, links, strict and closed survivors 68 0 22 22 22
+1999-03-28 block 1999-03-28 rows, missing, links, strict and closed survivors 30 0 10 10 10
+1999-04-06 block 1999-04-06 rows, missing, links, strict and closed survivors 59 0 19 19 19
+1999-04-10 block 1999-04-10 rows, missing, links, strict and closed survivors 14 0 2 2 2
+2000-03-31 block 2000-03-31 rows, missing, links, strict and closed survivors 25 0 12 12 12
+2000-04-09 block 2000-04-09 rows, missing, links, strict and closed survivors 1963 0 725 725 725
+2000-04-10 block 2000-04-09 rows, missing, links, strict and closed survivors 629 0 288 288 288
+2000-06-26 block 2000-06-26 rows, missing, links, strict and closed survivors 188 0 61 61 61
+2000-07-02 block 2000-07-02 rows, missing, links, strict and closed survivors 75 0 36 36 36
+2000-07-06 block 2000-07-06 rows, missing, links, strict and closed survivors 101 0 55 55 55
+2000-07-21 block 2000-07-21 rows, missing, links, strict and closed survivors 691 0 334 334 334
+2000-08-24 block 2000-08-24 rows, missing, links, strict and closed survivors 158 46 76 30 6
+2000-10-03 block 2000-10-03 rows, missing, links, strict and closed survivors 803 1 298 297 296
+2000-11-07 block 2000-11-07 rows, missing, links, strict and closed survivors 650 0 322 322 322
+2000-11-28 block 2000-11-28 rows, missing, links, strict and closed survivors 54 0 28 28 28
+calendar 150 excluded {'no matches': 13, 'doubled': 10, 'excluded year or coarse date': 52}
+days, rows, missing, links, strict survivors, closed survivors, closed share
+excluded flagged rows {'1987-06-03': 1, '1995-05-30': 2, '2000-11-07': 3}
+all (75, 10561, 377, 4473, 4299, 4210, 0.941203)
+incomplete (18, 2640, 377, 1183, 1009, 920, 0.777684)
+omit 1985 (58, 9309, 265, 3926, 3776, 3691, 0.940143)
+omit 1987 (55, 8639, 300, 3532, 3415, 3378, 0.956399)
+omit 1989 (72, 10460, 339, 4413, 4244, 4159, 0.942443)
+omit 1991 (70, 10148, 377, 4249, 4075, 3986, 0.938103)
+omit 1995 (67, 9904, 274, 4277, 4144, 4059, 0.94903)
+omit 1999 (64, 9682, 377, 4203, 4029, 3940, 0.937426)
+omit 2000 (64, 5224, 330, 2238, 2111, 2047, 0.914656)
+omit 1985-02-23 (72, 10390, 377, 4391, 4217, 4128, 0.940105)
+omit 1985-03-08 (71, 10343, 278, 4364, 4201, 4112, 0.942255)
+omit 1985-03-21 (70, 10323, 366, 4356, 4193, 4106, 0.942608)
+omit 1985-03-29 (72, 10217, 375, 4322, 4150, 4063, 0.940074)
+omit 1985-04-12 (74, 10511, 377, 4458, 4284, 4195, 0.941005)
+omit 1985-04-14 (74, 10330, 377, 4400, 4226, 4137, 0.940227)
+omit 1987-01-06 (71, 10136, 377, 4295, 4121, 4032, 0.938766)
+omit 1987-01-18 (74, 10557, 377, 4471, 4297, 4208, 0.941176)
+omit 1987-01-23 (74, 10536, 377, 4463, 4289, 4200, 0.941071)
+omit 1987-02-07 (72, 10443, 377, 4410, 4236, 4147, 0.940363)
+omit 1987-02-11 (74, 10423, 377, 4399, 4225, 4136, 0.940214)
+omit 1987-03-09 (74, 10540, 373, 4462, 4292, 4206, 0.942627)
+omit 1987-03-22 (74, 10489, 377, 4441, 4267, 4178, 0.940779)
+omit 1987-04-16 (74, 10100, 367, 4254, 4090, 4011, 0.942877)
+omit 1987-04-18 (74, 10238, 364, 4305, 4144, 4068, 0.944948)
+omit 1987-05-02 (74, 10520, 377, 4453, 4279, 4190, 0.940939)
+omit 1987-05-12 (74, 10520, 377, 4459, 4285, 4196, 0.941018)
+omit 1987-05-30 (74, 10552, 353, 4469, 4299, 4210, 0.942045)
+omit 1987-06-02 (72, 10317, 351, 4327, 4179, 4116, 0.951236)
+omit 1989-05-03 (74, 10558, 343, 4472, 4299, 4210, 0.941413)
+omit 1989-05-05 (73, 10463, 373, 4414, 4244, 4159, 0.942229)
+omit 1991-01-30 (74, 10433, 377, 4401, 4227, 4138, 0.940241)
+omit 1991-02-03 (74, 10488, 377, 4433, 4259, 4170, 0.940672)
+omit 1991-02-15 (74, 10464, 377, 4426, 4252, 4163, 0.940578)
+omit 1991-02-22 (74, 10500, 377, 4436, 4262, 4173, 0.940712)
+omit 1991-03-08 (74, 10507, 377, 4445, 4271, 4182, 0.940832)
+omit 1995-04-27 (71, 10353, 278, 4404, 4267, 4178, 0.948683)
+omit 1995-05-28 (74, 10428, 377, 4433, 4259, 4170, 0.940672)
+omit 1995-05-30 (74, 10377, 373, 4423, 4253, 4168, 0.942347)
+omit 1995-06-01 (73, 10429, 377, 4436, 4262, 4173, 0.940712)
+omit 1999-03-10 (74, 10492, 377, 4454, 4280, 4191, 0.940952)
+omit 1999-03-13 (71, 10141, 377, 4356, 4182, 4093, 0.939624)
+omit 1999-03-18 (72, 10274, 377, 4370, 4196, 4107, 0.939817)
+omit 1999-03-28 (74, 10531, 377, 4463, 4289, 4200, 0.941071)
+omit 1999-04-06 (74, 10502, 377, 4454, 4280, 4191, 0.940952)
+omit 1999-04-10 (74, 10547, 377, 4471, 4297, 4208, 0.941176)
+omit 2000-03-31 (74, 10536, 377, 4461, 4287, 4198, 0.941045)
+omit 2000-04-09 (73, 7969, 377, 3460, 3286, 3197, 0.923988)
+omit 2000-06-26 (74, 10373, 377, 4412, 4238, 4149, 0.94039)
+omit 2000-07-02 (74, 10486, 377, 4437, 4263, 4174, 0.940726)
+omit 2000-07-06 (74, 10460, 377, 4418, 4244, 4155, 0.940471)
+omit 2000-07-21 (74, 9870, 377, 4139, 3965, 3876, 0.936458)
+omit 2000-08-24 (74, 10403, 331, 4397, 4269, 4204, 0.956106)
+omit 2000-10-03 (74, 9758, 376, 4175, 4002, 3914, 0.937485)
+omit 2000-11-07 (74, 9911, 377, 4151, 3977, 3888, 0.936642)
+omit 2000-11-28 (74, 10507, 377, 4445, 4271, 4182, 0.940832)
+omit every flagged day (72, 9623, 359, 4044, 3888, 3817, 0.943867)
+remaining incomplete (16, 2352, 359, 1076, 920, 849, 0.789033)
+strict omit 1985 (55, 8371, 247, 3497, 3365, 3298, 0.943094)
+strict omit 1987 (53, 7805, 296, 3160, 3047, 3014, 0.953797)
+strict omit 1989 (69, 9522, 321, 3984, 3833, 3766, 0.945281)
+strict omit 1991 (67, 9210, 359, 3820, 3664, 3593, 0.940576)
+strict omit 1995 (65, 9150, 260, 3898, 3779, 3708, 0.951257)
+strict omit 1999 (61, 8744, 359, 3774, 3618, 3547, 0.939852)
+strict omit 2000 (62, 4936, 312, 2131, 2022, 1976, 0.927264)

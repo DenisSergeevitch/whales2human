@@ -24,6 +24,8 @@
 
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5680](https://github.com/DenisSergeevitch/whales2human/pull/5680) · No discovery changed. [T-3615 · Disjoint six-click histories](experiments/six-disjoint-bounds/README.md) confirms the training comparison across all maximum selections on the same nine mixtures. A hindsight clip mean can reverse the result.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5991](https://github.com/DenisSergeevitch/whales2human/pull/5991) · [T-5991 · Missing Pacific timestamps can disrupt 263 of 4,473 singleton links when ties count](theories/current/missing-stamps.md) · No discovery changed. At least 4,210 of 4,473 unique Pacific time links survive any placement of the missing rows within their recorded day. On incomplete dates alone the guarantee falls to 920 of 1,183. The guarantee applies only to the specified annotation table. Untimed dates, duplicate detections and genuinely unobserved calls remain outside the bound. Reused evidence. No progress check changes.
+
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5682](https://github.com/DenisSergeevitch/whales2human/pull/5682) · No discovery changed. [T-1079 · Movement rotations](experiments/bout-rotations/README.md) finds 39 of 76 exchanges in which every nonzero rotation crosses a recorded boundary. The original movement test remains retired.
 
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5683](https://github.com/DenisSergeevitch/whales2human/pull/5683) · No discovery changed. [T-5209 · Paired annotations](tools/coda-library/README.md) distinguishes two omitted source rows from available library entries.
