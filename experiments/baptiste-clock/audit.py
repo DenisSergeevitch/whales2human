@@ -65,7 +65,24 @@ def diary(root):
             for page, anchors in markers.items():
                 text = key(doc[page-1].get_text())
                 check(all(key(s) in text for s in anchors), (page, anchors))
+            # The Friday heading on p. 8 is below both columns of the
+            # preceding entry. Text extraction order alone is ambiguous.
+            def top(page, term):
+                return min(box.y0 for box in doc[page-1].search_for(term))
+
+            check(top(7, "Jeudi") < top(7, "9h20") < top(7, "Jason"), "Thursday block")
+            check(top(8, "Jason") < top(8, "allaiter") < top(8, "9h50") < top(8, "Vendredi"),
+                  "group and nursing before Friday")
+            check(top(8, "11h25") < top(8, "Vendredi"), "hull before Friday")
+            x_mid = doc[7].rect.width / 2
+            check(doc[7].search_for("9h50")[0].x0 < x_mid < doc[7].search_for("11h25")[0].x0,
+                  "read left column first")
+            page6 = key(doc[5].get_text())
+            check(page6.count("30clics") >= 2 and "baptisteseulemet" in page6
+                  and "contrairelerappel" in page6 and "2couples" in page6,
+                  "body, caption and other pair passage")
     print("both editions have diary anchors on pages", *markers)
+    print("both editions: two mentions of the train on p6, nursing and 11:25 above Friday on p8")
 
 
 def film_check(path):

@@ -10,7 +10,7 @@ On [14 March, pp. 5–6](https://www.longitude181.org/pdf/Rapport_mission_cachal
 
 A caption attributes the regular clicks to Baptiste. **The main account explicitly considers both animals.** Three people filmed the scene and JASON recorded it in stereo. The observers say that identifying the caller would take further analysis. The change to codas may have occurred during a reunion already in progress. The report gives no common second for the first coda click and the start of Germine's approach. The 11:50 and 12:35 entries are landmarks in the diary.
 
-Later in the same account JASON recorded codas as two mother–calf pairs passed. Baptiste was with Dos Calleux, with Issa and Miss Tautou behind them. Even if the one file was made on this day, either scene could supply a Baptiste annotation. There may be other takes.
+The same diary entry also describes JASON recording codas as two mother–calf pairs passed. Baptiste was with Dos Calleux, with Issa and Miss Tautou behind them. Even if the one file was made on this day, either scene could supply a Baptiste annotation. There may be other takes.
 
 ## Why look on the 14th?
 
