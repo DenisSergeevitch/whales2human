@@ -1,0 +1,51 @@
+2014-16: 1002 silences, 959 starts, 2313 other starts, 1368 wearer starts, 147 stretches, 101524 moments, 10 exactly on an edge of a bin
+  excess 8.7371, published 8.74; after turning in blocks of 2 s 5.500 (error 0.007) and 6.030 (error 0.007), published 5.49 and 6.03
+  starts seen and expected by age: largest difference from the published tables 0.000 points
+  gate passed
+May 2018: 258 silences, 248 starts, 241 other starts, 274 wearer starts, 28 stretches, 13065 moments, 1 exactly on an edge of a bin
+  excess 9.9785, published 9.97; after turning in blocks of 2 s 4.212 (error 0.012) and 3.062 (error 0.012), published 4.23 and 3.07
+  starts seen and expected by age: largest difference from the published tables 0.002 points
+  1 to 2 s, not published: 21 seen, 21.59 expected
+  2 to 3 s, not published: 18 seen, 25.93 expected
+  gate passed
+2014-16 without sw061b: 609 silences, 581 starts, 1450 other starts, 961 wearer starts, 124 stretches, 25394 moments, 8 exactly on an edge of a bin
+  excess 6.4886, published 6.49; after turning in blocks of 2 s 4.541 (error 0.008) and 4.924 (error 0.008), published 4.55 and 4.94
+  0 to 0.2 s, not published: 43 seen, 21.15 expected
+  0.2 to 0.5 s, not published: 43 seen, 20.73 expected
+  0.5 to 1 s, not published: 41 seen, 25.78 expected
+  1 to 2 s, not published: 20 seen, 35.30 expected
+  2 to 3 s, not published: 24 seen, 37.08 expected
+  -0.2 to 0 s, not published: 46 seen, 21.54 expected
+  -0.5 to -0.2 s, not published: 70 seen, 35.21 expected
+  -1 to -0.5 s, not published: 46 seen, 53.01 expected
+  gate passed
+
+2014-16: share of the excess kept by turning inside blocks of 2, 4, 8 s: 0.660 0.265 0.224
+  moments of 0 s make 0%, one start: 2 s 0.640 (0.520 to 0.812), as high 0.3903, as low 0.6099; 4 s 0.255 (0.186 to 0.347), as high 0.4131, as low 0.5871; 8 s 0.159 (0.101 to 0.234), as high 0.0406, as low 0.9596
+  moments of 0 s make 0%, rest of the series: 2 s 0.652 (0.529 to 0.828), as high 0.4537, as low 0.5465; 4 s 0.256 (0.183 to 0.352), as high 0.4231, as low 0.5771; 8 s 0.176 (0.114 to 0.254), as high 0.1068, as low 0.8934
+  moments of 4 s make 50%, one start: 2 s 0.686 (0.556 to 0.879), as high 0.6434, as low 0.3576; 4 s 0.360 (0.275 to 0.474), as high 0.9850, as low 0.0160; 8 s 0.252 (0.180 to 0.349), as high 0.7832, as low 0.2178
+  moments of 4 s make 50%, rest of the series: 2 s 0.697 (0.559 to 0.880), as high 0.6743, as low 0.3267; 4 s 0.367 (0.278 to 0.491), as high 0.9900, as low 0.0110; 8 s 0.260 (0.190 to 0.368), as high 0.8292, as low 0.1718
+  moments of 8 s make 25%, one start: 2 s 0.669 (0.548 to 0.862), as high 0.5465, as low 0.4545; 4 s 0.329 (0.248 to 0.434), as high 0.9351, as low 0.0659; 8 s 0.247 (0.175 to 0.341), as high 0.7253, as low 0.2757
+  moments of 8 s make 25%, rest of the series: 2 s 0.666 (0.540 to 0.833), as high 0.5355, as low 0.4655; 4 s 0.332 (0.252 to 0.439), as high 0.9451, as low 0.0559; 8 s 0.260 (0.191 to 0.361), as high 0.8252, as low 0.1758
+  READING 1 (2 s blocks): busy moments not needed
+  READING 2 (8 s blocks): not shown
+
+May 2018: share of the excess kept by turning inside blocks of 2, 4, 8 s: 0.364 0.165 0.150
+  moments of 0 s make 0%, one start: 2 s 0.370 (0.235 to 0.554), as high 0.5299, as low 0.4703; 4 s 0.164 (0.058 to 0.300), as high 0.4897, as low 0.5105; 8 s 0.121 (0.024 to 0.246), as high 0.2873, as low 0.7129
+  moments of 0 s make 0%, rest of the series: 2 s 0.371 (0.237 to 0.560), as high 0.5323, as low 0.4679; 4 s 0.164 (0.052 to 0.304), as high 0.4907, as low 0.5095; 8 s 0.126 (0.023 to 0.255), as high 0.3223, as low 0.6779
+  moments of 4 s make 50%, one start: 2 s 0.397 (0.260 to 0.578), as high 0.6913, as low 0.3097; 4 s 0.238 (0.117 to 0.405), as high 0.8681, as low 0.1329; 8 s 0.181 (0.074 to 0.327), as high 0.7113, as low 0.2897
+  moments of 4 s make 50%, rest of the series: 2 s 0.397 (0.257 to 0.609), as high 0.6913, as low 0.3097; 4 s 0.239 (0.127 to 0.402), as high 0.8941, as low 0.1069; 8 s 0.184 (0.076 to 0.327), as high 0.7353, as low 0.2657
+  moments of 8 s make 25%, one start: 2 s 0.393 (0.254 to 0.568), as high 0.6533, as low 0.3477; 4 s 0.224 (0.094 to 0.390), as high 0.8232, as low 0.1778; 8 s 0.189 (0.079 to 0.350), as high 0.7502, as low 0.2507
+  moments of 8 s make 25%, rest of the series: 2 s 0.385 (0.232 to 0.600), as high 0.6014, as low 0.3996; 4 s 0.213 (0.091 to 0.389), as high 0.7752, as low 0.2258; 8 s 0.179 (0.080 to 0.344), as high 0.6983, as low 0.3027
+  READING 1 (2 s blocks): busy moments not needed
+  READING 2: no reading, this collection could not show it
+
+2014-16 without sw061b: share of the excess kept by turning inside blocks of 2, 4, 8 s: 0.731 0.291 0.222
+  moments of 0 s make 0%, one start: 2 s 0.722 (0.540 to 1.070), as high 0.4703, as low 0.5299; 4 s 0.282 (0.175 to 0.444), as high 0.4409, as low 0.5593; 8 s 0.162 (0.073 to 0.282), as high 0.1350, as low 0.8652
+  moments of 0 s make 0%, rest of the series: 2 s 0.726 (0.535 to 1.110), as high 0.4827, as low 0.5175; 4 s 0.282 (0.167 to 0.469), as high 0.4485, as low 0.5517; 8 s 0.178 (0.086 to 0.319), as high 0.2368, as low 0.7634
+  moments of 4 s make 50%, one start: does not meet the recorded table
+  moments of 4 s make 50%, rest of the series: does not meet the recorded table
+  moments of 8 s make 25%, one start: does not meet the recorded table
+  moments of 8 s make 25%, rest of the series: 2 s 0.735 (0.542 to 1.074), as high 0.5105, as low 0.4905; 4 s 0.345 (0.217 to 0.541), as high 0.7692, as low 0.2318; 8 s 0.248 (0.146 to 0.405), as high 0.6474, as low 0.3536
+  READING 1, side (2 s blocks): busy moments not needed
+  READING 2, side (8 s blocks): not shown
