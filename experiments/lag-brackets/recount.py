@@ -1,14 +1,20 @@
 """Rebuild the primary comparison with Decimal milliseconds and a separate join."""
+import argparse
 import csv
 import hashlib
 from collections import defaultdict
 from decimal import Decimal as D
 from pathlib import Path
-import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-folder = Path(sys.argv[1])
+parser = argparse.ArgumentParser()
+parser.add_argument("folder", type=Path)
+axis = parser.add_mutually_exclusive_group()
+axis.add_argument("--original", action="store_true")
+axis.add_argument("--median-x", action="store_true")
+args = parser.parse_args()
+folder = args.folder
 for base, name in [(ROOT, "repo"), (folder, "input")]:
     for row in (HERE/(name+".sha256")).read_text().splitlines():
         digest, path = row.split()
@@ -82,7 +88,12 @@ for (pair, role, _), group in files.items():
         assert sum(u[2][0] == l[2][0] for u in pre) == 1
         fast, slow = (2, 3) if role == "1.0" else (3, 2)
         x = (span(m[slow])/span(m[fast])-1)*1000
-        y = (lag(h)-lag(l))*5000/sum(end-start for start, end in zip(l[2][:5], h[2][:5]))
+        if args.original:
+            elapsed = sum(end-start for start, end in zip(l[2][:5], h[2][:5]))/5
+        else:
+            clock = 2 if args.median_x else fast
+            elapsed = h[clock][2]-l[clock][2]
+        y = (lag(h)-lag(l))*1000/elapsed
         if role == "0.0":
             y = -y
         same = D(1) if x*y > 0 else D(0) if x*y < 0 else D(".5")
@@ -92,7 +103,9 @@ for (pair, role, _), group in files.items():
 daily = {k: average(v) for k, v in scores.items()}
 out = average([daily["119ab"], daily["078ac"], average([daily["090ab"], daily["091ab"]])])
 print("middles", total, "zero, literal, sign", *(f"{v:.7f}" for v in out))
-assert total == 88 and [round(x, 7) for x in out] == list(map(D, (".1101530", ".1858371", ".7306548")))
+expected = (".1101530", ".1858371") if args.original else (
+    (".1101328", ".1857250") if args.median_x else (".1101324", ".1857246"))
+assert total == 88 and [round(x, 7) for x in out] == list(map(D, (*expected, ".7306548")))
 
 # Grow components one linked call at a time. Exhibit feasible constant delays
 # and a lower bound from the most distant two marked differences.

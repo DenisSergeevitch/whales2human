@@ -1,0 +1,51 @@
+S19A 3933 links 461 listed faults 76
+2014-04-29 {'links': 94, 'credit': 51, 'clicks': 2, 'gaps': 18, 'kept': 22, 'marks': 110, 'fault': 1}
+2015-03-19 {'links': 21, 'gaps': 9, 'fault': 3, 'kept': 8, 'marks': 46, 'credit': 1}
+2015-03-31 {'links': 256, 'gaps': 69, 'kept': 78, 'marks': 412, 'fault': 11, 'credit': 98}
+2015-04-01 {'links': 70, 'kept': 52, 'marks': 266, 'fault': 1, 'gaps': 9, 'credit': 8}
+order: constant, separate, outer, shared. Tolerance per mark in ms
+2014-04-29 14 median 0.1000125 0.0423327 0.0454625 0.0587811 max 0.3062500 0.1713910 0.3046556 0.3046556
+at 0.1 ms 7 12 13 11 lost adding middle 2 lost sharing one line 1
+at 1.0 ms 14 14 14 14 lost adding middle 0 lost sharing one line 0
+2015-03-19 2 median 0.5987750 0.0660754 0.0747272 0.0959847 max 0.9634500 0.1256166 0.1342565 0.1500783
+at 0.1 ms 0 1 1 1 lost adding middle 0 lost sharing one line 0
+at 1.0 ms 2 2 2 2 lost adding middle 0 lost sharing one line 0
+2015-03-31 40 median 0.1180500 0.0358016 0.0430248 0.0579675 max 0.6166500 0.3438677 0.3494540 0.3816671
+at 0.1 ms 15 34 36 31 lost adding middle 5 lost sharing one line 3
+at 1.0 ms 40 40 40 40 lost adding middle 0 lost sharing one line 0
+2015-04-01 32 median 0.1393375 0.0618472 0.0767475 0.1081232 max 0.6250000 0.3837970 0.4873415 0.5229774
+at 0.1 ms 8 21 20 14 lost adding middle 6 lost sharing one line 7
+at 1.0 ms 32 32 32 32 lost adding middle 0 lost sharing one line 0
+all 88 median 0.1270750 0.0423327 0.0465129 0.0767107 max 0.9634500 0.3837970 0.4873415 0.5229774
+at 0.1 ms 30 68 70 57 lost adding middle 13 lost sharing one line 11
+at 1.0 ms 88 88 88 88 lost adding middle 0 lost sharing one line 0
+example (2618, 2709) (2620, 2711) (2621, 2712) 0.0516750 0.0032573 0.0059439 0.0076569
+example (2685, 2755) (2686, 2756) (2688, 2758) 0.5763000 0.3837970 0.0127996 0.5229774
+separate 88 components
+minimum common mark tolerance for one constant per component 0.9634500
+0.1 infeasible, zero possible, positive only, negative only 31 30 19 8 triples 31 30 19 8
+1.0 infeasible, zero possible, positive only, negative only 0 88 0 0 triples 0 88 0 0
+no reuse 41 components
+minimum common mark tolerance for one constant per component 0.9634500
+0.1 infeasible, zero possible, positive only, negative only 15 14 10 2 triples 15 14 10 2
+1.0 infeasible, zero possible, positive only, negative only 0 41 0 0 triples 0 41 0 0
+connected 27 components
+sizes 13 1 1 1 5 3 4 3 1 1 3 5 2 2 3 2 1 1 4 7 1 2 4 3 3 5 7
+minimum common mark tolerance for one constant per component 0.9634500
+0.1 infeasible, zero possible, positive only, negative only 18 3 5 1 triples 70 6 9 3
+1.0 infeasible, zero possible, positive only, negative only 0 27 0 0 triples 0 88 0 0
+calls with competing marks 17
+
+no competing mark middles 67 unique calls 115
+date middles unique zero literal opposite gain sign
+2014-04-29 11 17 0.0330139 0.1419356 0.1582726 -0.1089217 0.5000000
+2015-03-19 1 3 0.0523356 0.1276373 0.2323086 -0.0753017 1.0000000
+2015-03-31 28 54 0.0595347 0.1277998 0.2205651 -0.0682650 0.7142857
+2015-04-01 27 41 0.0345609 0.7170449 0.7581594 -0.6824840 0.6296296
+equal groups 0.0441324 0.2306651 0.2933145 -0.1865327 0.7239859
+gains by group -0.1089217 -0.0753017 -0.3753745
+omit one group -0.2253381 -0.2421481 -0.0921117
+connected clean 24 components
+minimum common mark tolerance for one constant per component 0.6430500
+0.1 infeasible, zero possible, positive only, negative only 14 5 4 1 triples 45 8 11 3
+1.0 infeasible, zero possible, positive only, negative only 0 24 0 0 triples 0 67 0 0

@@ -1,8 +1,8 @@
 """Reused S19A links. Exact rational arithmetic until display."""
+import argparse
 import csv
 import hashlib
 import itertools
-import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from fractions import Fraction as Q
@@ -43,6 +43,7 @@ class Call:
     ids: tuple
     X: tuple
     Y: tuple
+    axis: str = "credited"
 
     @property
     def d(self):
@@ -50,7 +51,11 @@ class Call:
 
     @property
     def time(self):
-        return mean(self.X[:5])
+        if self.axis == "original":
+            return mean(self.X[:5])
+        if self.axis == "median-x" or self.sign == 1:
+            return median(self.X[:5])
+        return median(self.Y[:5])
 
     @property
     def spans(self):
@@ -86,7 +91,7 @@ class Triple:
                 and abs(a-b)*1000 > 4*e and abs(self.right.d-self.left.d) > 4*e)
 
 
-def select(folder):
+def select(folder, axis="credited"):
     verify(folder)
     bad = {int(r["line"]) for r in read(ROOT/"experiments/s19a-rows/rows.csv")}
     source = {i: r for i, r in enumerate(read(folder/"retag.csv"), 2)}
@@ -127,7 +132,7 @@ def select(folder):
             continue
         c["kept"] += 1
         c["marks"] += len(a)
-        calls.append(Call(day, tags[0] == "sw091a" and a[0] >= 6432, 1 if f[0] == "1.0" else -1, ids, a, b))
+        calls.append(Call(day, tags[0] == "sw091a" and a[0] >= 6432, 1 if f[0] == "1.0" else -1, ids, a, b, axis))
     for day in sorted(counts):
         print(day, dict(counts[day]))
     assert len(set(i for m in calls for i in m.ids)) == 2*len(calls)
@@ -236,23 +241,42 @@ def reciprocal(calls, days):
 
 def synthetic():
     # Y-X = 3 s + t * rate, with X on its own time axis.
-    def make(start, rate, sign=1):
+    def make(start, rate, sign=1, axis="credited"):
         a = tuple(Q(start)+Q(i, 4) for i in range(5))
         b = tuple(v+3+v*rate for v in a)
-        return Call("test", False, sign, (start, -start), a, b)
+        return Call("test", False, sign, (start, -start), a, b, axis)
     for sign, rate in itertools.product((1, -1), map(Q, ("-.001", "0", ".001"))):
         t = Triple(*(make(j, rate, sign) for j in (0, 3, 6)))
-        assert t.y == sign*1000*rate
-        assert t.x == t.y/(1 if sign == 1 else 1+rate)
+        target = sign*1000*rate/(1 if sign == 1 else 1+rate)
+        assert t.x == t.y == target
+        # The review example has exact 200 ms X gaps. Leave 10 ms
+        # extra per gap for a contracting Y clock.
+        marks = [(0, 184, 186, 188, 190), (210, 212, 214, 216, 218),
+                 (238, 240, 242, 244, 428)]
+        def uneven(i, row, axis):
+            a = tuple(Q(v+i*(rate < 0), 100) for v in row)
+            b = tuple(3+v*(1+rate) for v in a)
+            return Call("test", False, sign, (i, -i), a, b, axis)
+        for axis in ("original", "median-x", "credited"):
+            q, = bracket([uneven(i, row, axis) for i, row in enumerate(marks)])
+            assert q.x == target
+            if axis == "original" and sign == 1 and rate > 0:
+                assert q.y == Q(10, 23) and abs(q.x-q.y) > abs(q.y)
+            if axis == "median-x":
+                assert q.y == sign*1000*rate
+            if axis == "credited":
+                assert q.x == q.y
     a, b, c = [make(i, Q(0)) for i in (0, 3, 6)]
     late = Call(b.day, b.side, b.sign, b.ids, b.X, b.Y[:-1]+(b.Y[-1]+Q(".001"),))
     assert Triple(a, late, c).x == 1 and Triple(a, late, c).y == 0
     print("synthetic offsets, rates and fifth-click error OK")
 
 
-def run(folder):
+def run(folder, axis):
     synthetic()
-    calls = select(folder)
+    if axis != "original":
+        print("unequal spacing OK, reference axis", axis)
+    calls = select(folder, axis)
     main = bracket(calls)
     days = by_day(main)
     overall, gains = report("main", main)
@@ -282,5 +306,15 @@ def run(folder):
     print("decision", "insufficient" if len(gains) < 3 or len(main) < 30 else "passes" if ok else "retire")
 
 
+def options():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("folder", type=Path)
+    axis = parser.add_mutually_exclusive_group()
+    for name in ("original", "median-x"):
+        axis.add_argument("--"+name, dest="axis", action="store_const", const=name)
+    args = parser.parse_args()
+    return args.folder, args.axis or "credited"
+
+
 if __name__ == "__main__":
-    run(Path(sys.argv[1]))
+    run(*options())

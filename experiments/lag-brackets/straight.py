@@ -4,7 +4,6 @@ from itertools import combinations
 from pathlib import Path
 from statistics import median
 import runpy
-import sys
 
 r = runpy.run_path(str(Path(__file__).with_name("rates.py")))
 
@@ -76,7 +75,8 @@ def report(label, pairs):
 if __name__ == "__main__":
     assert tolerance([(Q(1), Q(2)), (Q(2), Q(3)), (Q(3), Q(4))]) == 0
     assert tolerance([(Q(1), Q(2)), (Q(2), Q(4)), (Q(3), Q(4))]) == Q(1, 4)
-    triples = r["bracket"](r["select"](Path(sys.argv[1])))
+    folder, axis = r["options"]()
+    triples = r["bracket"](r["select"](folder, axis))
     sample = [(z, audit(z)) for z in triples]
     print("order: constant, separate, outer, shared. Tolerance per mark in ms")
     for day in sorted({z.mid.day for z in triples}):
@@ -155,6 +155,6 @@ def separated(folder, triples):
 
 
 if __name__ == "__main__":
-    clean = separated(Path(sys.argv[1]), triples)
+    clean = separated(folder, triples)
     r["report"]("no competing mark", clean)
     joint("connected clean", connected(clean))

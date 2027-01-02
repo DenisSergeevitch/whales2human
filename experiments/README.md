@@ -13991,7 +13991,7 @@ Expect a corrected equal-date gain of **−0.00532** (2/6 dates), p = 0.7562 (sh
 
 ## T-212 Stretch and neighboring delays
 
-[#5807](https://github.com/DenisSergeevitch/whales2human/pull/5807) · [Result and replay](../theories/failed/lag-brackets.md#replay) · [Plan](lag-brackets/PLAN.md) · [Rates](lag-brackets/results.txt) · [Tolerances](lag-brackets/straight.txt) · [Recount](lag-brackets/recount.txt). Run python3 -I -B experiments/lag-brackets/rates.py "$D" with retag.csv. Five-click stretch raised error against zero in two of three groups.
+[#5807](https://github.com/DenisSergeevitch/whales2human/pull/5807) · [Result and replay](../theories/failed/lag-brackets.md#replay) · [Plan](lag-brackets/PLAN.md) · [Rates](lag-brackets/results.txt) · [Tolerances](lag-brackets/straight.txt) · [Recount](lag-brackets/recount.txt). Run `python3 -I -B experiments/lag-brackets/rates.py "$D"` with `retag.csv`. See the [timing correction](lag-brackets/REVIEW.md). Five-click stretch raised error against zero in two of three groups.
 
 ## Two-tag stretch
 
