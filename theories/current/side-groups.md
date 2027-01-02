@@ -1,6 +1,6 @@
 # A second buoy favored the original tracks in 159 of 164 complete comparisons
 
-2 January 2027 · @ivanbaluta · exploratory measurement check · [Plan before selection](https://github.com/ivanbaluta/whales2human/blob/143d1db96c1688d48a7992c8a83c66b0e663834f/experiments/side-groups/plan.md) · [Counts and cases](../../experiments/side-groups/results.txt)
+2 January 2027 · @ivanbaluta · T-5812 · [#5812](https://github.com/DenisSergeevitch/whales2human/pull/5812) · exploratory measurement check · [Plan before selection](https://github.com/ivanbaluta/whales2human/blob/143d1db96c1688d48a7992c8a83c66b0e663834f/experiments/side-groups/plan.md) · [Counts and cases](../../experiments/side-groups/results.txt)
 
 **In short overlapping sequences, three side channels on a second buoy usually grouped four pulses the same way as the reference buoy.** The score was **95.49%** with equal weight per date and half credit for ties, against 50% for random pairing. Relative level scored 82.72%. This result is conditional on having measurable delays. Only 168 of 279 quartets had all four measurements, and one date with four complete quartets missed the five-case minimum.
 
@@ -45,7 +45,7 @@ For each click use the three signed delays AB, AC and BC at the second buoy. Cor
 
 The [measured spacing](../../experiments/layered-clock/direction-plan.md) is 38.5 cm. The [recording guide](https://libdrive.ethz.ch/public.php/dav/files/teraP2NGnZWWSAi/WhaleSonic_Data_README.md) reports GPS timing within 1 microsecond. Each local lag is in 10 microsecond samples. We checked channel start, rates, units and distinct sensors, without measuring residual clock error. Unknown heading prevents absolute bearings. Short intervals reduce exposure to buoy rotation. Reflections, similar paths, persistent differences in level or spectrum, and track selection can all mimic or obscure separation. A second path from one animal can look like a separate track. No claim about a recipient, direct arrival or identity.
 
-A stronger check would ask whether delays separate the tracks when **both competing links are also plausible under the original cross-buoy timing rule**. A swap here can break that rule. This test establishes agreement with selected tracks, leaving source identity open.
+**Could either late mark have matched the same reference click?** A check after scoring rules this out for the present quartets. [#2110](../../experiments/s09_wideband_hear.py) searches from 8 ms before to 8 ms after the predicted arrival for that click, using a fixed track delay. At 100 kHz the interval spans 1,600 samples. Our two late partner marks are at least 8,000 samples apart. Keeping the original timing estimate fixed, at most one can qualify. The swap challenges the grouping of the measured signals. It cannot show that the sides resolve two timing-compatible candidates. That question needs a different sample.
 
 ## Replay
 

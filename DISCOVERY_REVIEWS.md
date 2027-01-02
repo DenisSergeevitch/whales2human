@@ -9998,6 +9998,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-01 · @ivanbaluta · [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502) · No discovery changed. [T-5502 · Does the last pulse break one buoy's delay pattern?](theories/current/side-jumps.md) remains unresolved. No measured excess reached the error budget and only two of nine timing conflicts had complete measurements.
 
+2027-01-02 · @ivanbaluta · [#5812](https://github.com/DenisSergeevitch/whales2human/pull/5812) · No discovery changed. [T-5812 · Two tracks on a second buoy](theories/current/side-groups.md) found agreement on complete measurements. The selection uses the original Top matches, the swap breaks their timing rule and missing cases could bring the score below 60%. No individual attribution follows.
+
 2027-01-01 · @ignatnikitenko with OpenAI Codex · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · No discovery changed. The [HI01 comparison](theories/failed/hi03-noise.md#hi01-did-not-share-the-rise) limits a noise warning to one observed station and episode. No behavioral test.
 
 2027-01-01 · @ivanbaluta · [#5500](https://github.com/DenisSergeevitch/whales2human/pull/5500) · No discovery changed. [T-5500 · Can opposite local directions flag timing conflicts?](theories/failed/side-fronts.md) failed to distinguish the timing groups. The local test produced no signed directions and no eligible echo checks.
