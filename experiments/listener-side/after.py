@@ -133,3 +133,22 @@ for f in (1, 0):
 for s.DELAY in (300.0, 600.0):
     line(f"gone from {s.DELAY:.0f} s for 20 min", s.cases(data, tags, collections.Counter()))
 s.DELAY = 60.0
+
+print("13. Codas that the companion's tag lists too, by date, and the companion not sinking")
+for d in sorted({c["date"] for c in cs}):
+    print(f"  {d}: {sum(c['listed'] for c in cs if c['date'] == d)} of {sum(c['date'] == d for c in cs)} cases")
+q = [c for c in cs if c["speed"] < .5 and c["listed"]]
+print(f"  not sinking: {len(q)} listed, {sum(c['fast'] for c in q)} of them fast, {sum(c['gone'] for c in q)} gone")
+
+print("14. A plainer state of the companion: at 10 m or less, and its speed over 60 s from 0.9 m/s down or up")
+for c in cs:
+    c["down"], c["rise"] = int(c["change60"] >= .9), int(c["change60"] <= -.9)
+plain = ["shallow", "down", "rise"]
+g, base = s.gain(cs, state=plain)
+v = np.array(list(g.values()))
+print(f"  state {np.mean(list(s.by_date(cs, base).values())):.3f} bits, saved by the opening {v.mean():+.3f}, dates above zero {(v > 0).sum()} of {len(v)}, p {s.flips(v):.4f}")
+
+print("15. Ten slower calls of 100a, 10 April 2015, all followed by an absence")
+k = [i for i, c in enumerate(cs) if c["caller"] == "100a" and c["block"] == 17]
+for name, names in (("state", s.STATE), ("state and opening", s.STATE + ["fast"])):
+    print(f"  {name}: mean forecast that the caller is gone {s.forecast(cs, s.matrix(cs, names), y)[k].mean():.3f} over {len(k)} calls")

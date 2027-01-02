@@ -1,0 +1,62 @@
+15 rows of three sheets, checksums as pinned, the same as drops.csv
+
+The listed place is 98 km from the right one, the right one 2 m from the drop sheet
+Straight from S1 to the next drop, S9: 19.9 knots from the listed place, 10.1 from the right one
+positions.csv: stations of one period 31 to 120 km apart, moved in May 2019 by S1 45, S3 45, S9 53 km
+positions-corrected.csv: stations of one period 39 to 121 km apart, moved in May 2019 by S1 74, S3 45, S9 53 km
+Listed against the crew's sheets
+dep03_s1 longitude: listed -89.5604, DEP3.xlsx row 10 -88.560394, corrected -88.5604
+dep02_s7 longitude: listed -82.257, DEP2.xlsx row 12 -89.256950, corrected -89.257
+dep04_s7 instrument: listed RH404, DEP4.xlsx row 13 RH410, corrected RH410
+
+DEP3.xlsx, each new recorder against the old one of DEP2.xlsx
+  S01: 243 min dropped after the old one was on deck, 74.1 km apart in the sheets, at least  9.6 knots
+  S03: 157 min dropped after the old one was on deck, 44.8 km apart in the sheets, at least  8.9 knots
+  S06:  18 min dropped before the old one was on deck,  0.4 km apart in the sheets, at least  0.5 knots
+  S07:  10 min dropped before the old one was on deck,  0.2 km apart in the sheets, at least  0.5 knots
+  S09: 206 min dropped before the old one was on deck, 53.4 km apart in the sheets, at least  8.1 knots
+DEP4.xlsx, each new recorder against the old one of DEP3.xlsx
+  S01:  50 min dropped before the old one was on deck, 19.4 km apart in the sheets, at least 11.3 knots
+  S03:  34 min dropped before the old one was on deck, 29.8 km apart in the sheets, at least 24.1 knots
+  S06:  15 min dropped before the old one was on deck, 22.7 km apart in the sheets, at least 35.0 knots
+  S07:  11 min dropped before the old one was on deck, 17.4 km apart in the sheets, at least 33.2 knots
+  S09:  40 min dropped before the old one was on deck, 28.8 km apart in the sheets, at least 20.3 knots
+dep04_s3: the sheet is 29.7 km from the table
+dep04_s6: the sheet is 22.7 km from the table
+dep04_s7: the sheet is 17.4 km from the table
+dep04_s9: the sheet is 28.8 km from the table
+Stations of one period by the table: 39 to 121 km apart
+Stations of one period by the four places of the sheet: 39 to 121 km apart
+The fourth sheet with the slip of typing undone, nearest place to the old recorder
+  S01: 288 m away, 27 55.502 N, 88 33.519 W
+  S03: 366 m away, 27 48.562 N, 89 16.954 W
+  S06: 366 m away, 28 23.123 N, 89 40.892 W
+  S07: 246 m away, 28 29.374 N, 89 15.538 W
+  S09: 354 m away, 28 10.977 N, 88 50.084 W
+  entries that are whole seconds of arc, of ten: 0, 0, 10 in DEP2, DEP3 and DEP4
+  an entry made up at random, up to 15 minutes north and west, comes as near in 16% of cases, so all five in about 1 of 10,000
+
+83 encounters, 78 days on 14 recorders. Wind 0.6 to 9.7 m/s, middle 3.9
+
+How well they go together within a recorder (1 = the same order, 0 = nothing)
+1. smear of the echo and wind: +0.67 (95% limits +0.49 to +0.79), p = 1e-05
+VERDICT: the smear follows the wind 
+
+2. smear of the echo and height of the waves: +0.78 (95% limits +0.65 to +0.86), p = 1e-05
+3. control: smear of the click itself and wind: -0.72 (95% limits -0.82 to -0.58), p = 1
+   the echo less the click: +1.39 (+1.13 to +1.58)
+4. check of the weather record: noise in the recording and wind: +0.78 (95% limits +0.65 to +0.87), p = 1e-05
+   smear and wind on days of the same noise, without a vote: +0.41
+
+The equation: smear in proportion to the steepness, m = .008 + .00156 wind
+5. when the steepness by the equation doubles, the smear grows 1.92 times (1.53 to 2.39); the equation says 2
+6. wind read from the smear, one number for each recorder taken from its other days: off by 1.3 m/s in the middle. Without the sound, the usual wind of the other days: 1.5
+
+As published, wind of point D
+  gales from 12.5 m/s at dep03_s1: 35
+  three days before, 2018 to 2020: +19.3% (1014 hours with whales, usual 849.9)
+  three days before, dep03_s1 alone: +25.4% (33 hours with whales, usual 26.3)
+Wind at 27.9271 N, 88.5604 W
+  gales from 12.5 m/s at dep03_s1: 31
+  three days before, 2018 to 2020: +17.4% (997 hours with whales, usual 849.2)
+  three days before, dep03_s1 alone: -37.6% (16 hours with whales, usual 25.6)
