@@ -62,6 +62,8 @@
 
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · **No discovery changed.** [Fast entries](theories/current/fast-entries.md) constrain recorded order, not a reaction. The [four-click wager](theories/failed/fast-four.md) lost; [the apparent May gain](experiments/fast-entries/order.md) was identical with gap order hidden. No progress check.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5853](https://github.com/DenisSergeevitch/whales2human/pull/5853) · No discovery changed. [T-5853](theories/current/phase-turn.md) · On 1,629 long even calls the lag 1 minus lag 5 contrast stays above +.02033 for all phases. Lag 1 minus lag 2 can move from +.00232 to −.00392. The additional-rounding question is settled for this fixed panel. Original timing, marking quality and any biological clock remain open.
+
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5615](https://github.com/DenisSergeevitch/whales2human/pull/5615) · **No discovery changed.** [One type per coda](experiments/coherent-dialogues/README.md) audits T-5543 on the same recordings. Eight answer slots can move the score at fixed cues and histories. [Past and future types](experiments/coherent-dialogues/direction.md) differ in three of 100 ordered comparisons, all own repeats. No new listener evidence or progress check.
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5533](https://github.com/DenisSergeevitch/whales2human/pull/5533) · No discovery changed. [Same-day tag attempts](experiments/tag-coverage/README.md) leave common coverage unresolved. Only synthetic intervals were tested.
@@ -10226,4 +10228,12 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2027-01-02 · @weals-theater with OpenAI Codex · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [T-5765 · Role changes on both sides of a long call](theories/failed/turn-boundaries.md). No discovery changed. The directional contrast failed on shared recordings. No biological absence or progress change.
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [T-5766 · Two W02 checks together](experiments/w02-combined/README.md). No discovery changed. All eight computed conditions can pass while a joint check weakens, on a synthetic inventory with warnings. The existing instructions ask for no warnings. No effect on published W02 evidence or progress.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [T-5768 · One clock origin at a time](theories/current/clock-origin.md). No discovery changed. A phase sensitivity of a pooled statistic supplies no caller-identity or progress check.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [T-5769 · Choosing a later pulse](theories/current/pulse-choice.md). No discovery changed. The printed spacings did not beat either control. Four conflicts remain even with free 0–10 ms advances under a conditional propagation model. No actual losses or identities established. Progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [T-5770 · Same halves across frequency bands](theories/current/path-band.md). Clarified the [alternate-band row](discoveries/dual-viewpoint-ipi.md). Both match rates reproduce, but only 115 tracks count toward both and 100 of 172 primary matches remain readable on the same halves. Primary discovery, README and progress unchanged.
+
+2027-01-02 · @weals-theater with OpenAI Codex · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [T-5771 · First surface departure mark in the Gulf](experiments/gulf-first-start/README.md). No discovery changed. The 15 fitted starts against 6.3 are reproduced. The narrower question of the first start gives 10 in minutes 6–12 and no clear lead over the next six. No independent replication or progress change.
 
