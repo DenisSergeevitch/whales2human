@@ -1,0 +1,40 @@
+file views long_pass below_threshold decoy_veto
+short first_failure: peaks gap drive side spread complete
+1 68 64 4 0
+listed 13 19 0 4 9 19
+shift 64 0 0 0 0 0
+next 64 0 0 0 0 0
+2 68 62 6 0
+listed 44 3 0 6 5 4
+shift 62 0 0 0 0 0
+next 62 0 0 0 0 0
+3 68 64 4 0
+listed 33 5 0 3 5 18
+shift 64 0 0 0 0 0
+next 64 0 0 0 0 0
+transmissions by file 14 4 9
+listed views 41 starts 27
+shift views 0 starts 0
+next views 0 starts 0
+coverage True controls True
+scope wins ties losses mean_per_start
+all 23 11 7 0.694444
+file 1 11 5 3 0.660714 omit 0.730769
+file 2 3 1 0 0.875000 omit 0.663043
+file 3 9 5 4 0.666667 omit 0.708333
+buoy A 6 1 1 0.812500
+buoy B 8 2 2 0.750000
+buoy C 5 6 3 0.571429
+buoy D 4 2 1 0.714286
+margin_four 14 26 1 0.660494
+omit_final 0.694444
+loss example 13 2 0
+loss example 17 13 12
+loss example 19 30 25
+loss example 24 20 19
+loss example 29 2 1
+loss example 30 2 1
+loss example 36 32 30
+tie example 1 2 2
+win example 2 0 2
+prediction pass

@@ -145,8 +145,9 @@ def rate(rows, margin=0):
     return mean(mean(x) for x in by_start.values()) if by_start else None
 
 
-def outcomes(rows):
-    return tuple(sum(np.sign(b-a) == sign for a, b in rows.values()) for sign in (1, 0, -1))
+def outcomes(rows, margin=0):
+    signs = [0 if abs(b-a) <= margin else np.sign(b-a) for a, b in rows.values()]
+    return tuple(signs.count(sign) for sign in (1, 0, -1))
 
 
 def display(x):
@@ -165,14 +166,15 @@ def compare(chosen):
     for buoy in "ABCD":
         sub = {k: r for k, r in rows.items() if k[2] == buoy}
         print("buoy", buoy, *outcomes(sub), display(rate(sub)))
-    print("margin_four", display(rate(rows, 4)))
+    print("margin_four", *outcomes(rows, 4), display(rate(rows, 4)))
     print("omit_final", display(rate({k: r for k, r in rows.items() if k[1] != 16})))
     # Anonymous ordinal in file, start and buoy order among eligible views.
     for sign, name in ((-1, "loss"), (0, "tie"), (1, "win")):
         for j, (a, b) in enumerate(rows.values(), 1):
             if np.sign(b-a) == sign:
                 print(name, "example", j, a, b)
-                break
+                if sign != -1:
+                    break
     passed = rate(rows) >= .60 and min(omit) > .50 and rate(rows, 4) > .50
     print("prediction", "pass" if passed else "fail")
 
