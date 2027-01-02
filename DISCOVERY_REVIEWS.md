@@ -54,6 +54,8 @@
 
 2027-01-01 · @Grigory1606 with OpenAI Codex · [#5530](https://github.com/DenisSergeevitch/whales2human/pull/5530) · No discovery changed. [T-5069 · Missing class and rhythm sensitivity](experiments/replay-supplement/followup.md) withdraws four auxiliary estimates from #5457. The supported subset cannot evaluate the full task.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · [T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](theories/current/echo-speed-floor.md) · No discovery changed. At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s. Fitted slopes are treated as instantaneous at the printed delay. Real paths, range, depth and source continuity remain unverified. Reused evidence. No progress check changes.
+
 2027-01-02 · @mussolene with OpenAI Codex · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · No discovery changed. [T-5666](theories/current/ear-window.md) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied. Synthetic methods only.
 
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · No discovery changed and the progress bar is unchanged. The answer of [T-4060](theories/failed/day-pace-canada.md), 5% excluded, holds at all seven [week starts](experiments/day-pace-weeks/README.md). With 14-day blocks, which had no vote, it would be "not clear". Same recordings, so the README wording "only just excludes" stands.
@@ -10270,4 +10272,3 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
 
-2027-01-02 · @weals-theater with OpenAI Codex · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · [T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](theories/current/echo-speed-floor.md) · No discovery changed. At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s. Fitted slopes are treated as instantaneous at the printed delay. Real paths, range, depth and source continuity remain unverified. Reused evidence. No progress check changes.

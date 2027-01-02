@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](echo-speed-floor.md) · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s. Validate shallow and slow movement on a synchronized array and pressure tag with direct and reflected paths identified.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -277,6 +275,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-5044 · What can we infer about dives when some rhythms go unread?](unread-orders.md) · @eugeneasib · [#5044](https://github.com/DenisSergeevitch/whales2human/pull/5044). Keep stratified counts of movements among unread cases and check which order totals are independently known. The [audit comparison](../../experiments/unread-orders/audit.md) checks which reference counts would guarantee the margin without linking individual orders and dives.
 
 [T-5172 · Can choosing a reader for each signal preserve both orders?](signal-choice.md) · @eugeneasib with OpenAI Codex · [#5172](https://github.com/DenisSergeevitch/whales2human/pull/5172). At equal delays C25 gave 5 forward reports versus 226 reverse on 240 synthetic P5 pairs. In 18 of 36 conditions even perfect selection among the three fixed outputs fell short of 90% paired recovery. Where do all three readers lack a correct option? [Reproduction](../../experiments/signal-choice/README.md).
+
+[T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](echo-speed-floor.md) · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s. Validate shallow and slow movement on a synchronized array and pressure tag with direct and reflected paths identified.
 
 [T-5373 · Can local edge evidence preserve both directions?](joint-edges.md) · @eugeneasib with OpenAI Codex · [#5373](https://github.com/DenisSergeevitch/whales2human/pull/5373). The shared template recovered some weak ends but lost more pairs than survived deletion and timing checks in every primary cell. Test local shifts separately.
 

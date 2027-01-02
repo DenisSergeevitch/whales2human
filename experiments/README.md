@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](../theories/current/echo-speed-floor.md) · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · [Plan](echo-speed-floor/plan.md) · [Code](echo-speed-floor/analysis.py) · [Output](echo-speed-floor/result.txt) · At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -13,6 +11,8 @@
 [T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.
 
 [T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
+
+[T-5943 · All 95 Gulf echo directions admit a local vertical speed below the tag check’s 0.3 m/s](../theories/current/echo-speed-floor.md) · [#5943](https://github.com/DenisSergeevitch/whales2human/pull/5943) · [Plan](echo-speed-floor/plan.md) · [Code](echo-speed-floor/analysis.py) · [Output](echo-speed-floor/result.txt) · At 2 m/s total speed, 69 of 95 lines require a vertical component by the bound. All 95 admit a local speed below 0.3 m/s.
 
 [T-5783 · Missing next depths](../theories/current/missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · [Plan](missing-minute/plan.md) · [Bounds](missing-minute/bounds.py) · [Recount](missing-minute/check.py). Two independent constructions give −4.87 to +9.50 m for the corrected point coefficient at a 30 m cap.
 
