@@ -35,6 +35,8 @@
 
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
+[T-5661 · How accurate can an ambiguous proxy be?](proxy-limit/README.md) · [#5820](https://github.com/DenisSergeevitch/whales2human/pull/5820). Run `python3 -I -B experiments/proxy-limit/bounds.py` and `python3 -I -B experiments/proxy-limit/calibration.py` to check the error limits and stratified examples.
+
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)

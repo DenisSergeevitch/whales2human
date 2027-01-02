@@ -20,3 +20,9 @@ For [shared rhythm](shared-rhythm.md) studies, test the same score on both world
 ## Replay
 
 Run `python3 -I -B experiments/shared-event/table.py` from the repository root. Tested on Python 3.14.3 using the standard library. Synthetic only. Original exact probability tables, no external inputs. Measure a common cue independently and bound its errors.
+
+## What if errors depend on the outcome?
+
+2 January 2027 · [#5820](https://github.com/DenisSergeevitch/whales2human/pull/5820) · @ComradeLV with OpenAI Codex
+
+[An exact comparison](../../experiments/proxy-limit/README.md) keeps both laws above. A proxy can be 92% accurate in every H,U,A stratum yet give identical visible tables if errors can depend on Y differently in the two worlds. The smallest error permitting agreement rises to 20% if W and Y are independent given H,U,A, and 50% if the proxy depends only on H and U. These are limits for the specified examples. They do not measure sensor performance in the field.
