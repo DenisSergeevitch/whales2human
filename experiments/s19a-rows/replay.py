@@ -10,9 +10,12 @@ and can be used again. Options: --tables clicks,both,exact,without,linked   --mo
 run, or five times what the run took us if that is more, and 300 where we have no time)   --late (with --lot: draw from commands-late.csv)
 
 The tables come from mend.py: clicks = every click once. both = the joined codas cut apart too. exact = both, with every cut-off part
-at its time in S01 (--s01). without = no row that the repair changes. linked = both in the order of time, with the columns that point
-from one coda to others worked out again by links.py. commands.csv has no results for linked, README.md says what came of it, and
-commands-late.csv has none for without. A program that reads a list by line, such as tools/coda-pairs.csv, finds other rows in linked.
+at its time in S01 (--s01). without = the published table without the 77 rows that the repair changes. linked = both in the order of time.
+commands.csv has no results for linked, README.md says what came of it, and commands-late.csv has none for without.
+In without and linked the rows stand on other lines. links.py works out the columns again that point from one coda to others, and the lists
+of this repository that name rows by line, such as tools/coda-pairs.csv, get the new lines (renumber.py). A program that goes by line numbers in
+its own text or in a stored result is not compared on these two tables. If only one part of its output hangs on them, that part is named
+(own-lines.csv). We looked through the programs that have a word for one of the two tables in our lists. For any other the line says that we did not.
 The words: other = another output or another exit code, also where the program gives up with a message of its own. stops = it breaks off with
 an error of Python or a signal. slow = out of time. same = none of these.
 A star in the lists: the program stops because a count is no longer the published one, so its own checks are left out. Such a run
@@ -100,17 +103,36 @@ def again(log, hashes, program, *arguments):
 
 # ---- the tables, the commands
 
+renumber = load(HERE.with_name("renumber.py"))
+MOVED = "without", "linked"                                        # here rows of the published table stand on other lines
+
+
 def rows(name):
     with open(HERE.with_name(name), encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
+def own_lines(programs):
+    """For programs that go by line numbers of S19A in their own text or in a stored result: why there is nothing to compare, and the part of the output
+    that names other rows."""
+    found = [r for r in rows("own-lines.csv") if r["program"] in programs]
+    return "; ".join(f"{r['program']} goes by line ({r['where']})" for r in found if not r["part"]), "; ".join(f"{r['part']} ({r['where']})" for r in found if r["part"])
+
+
 def prepare(tool, originals, work):
     """The inputs under all names that the pages use, once with each table, and two copies of the repository. Returns the names of the repaired files of
     each table."""
-    top, copies = HERE.parents[2], (work / "repo", work / "w/repo")
+    top, copies, real = HERE.parents[2], (work / "repo", work / "w/repo"), tool.answers
+
+    def answers(root, files):
+        """The checksums for the corrected inputs, and for the lists of the checkout that have other lines on this table."""
+        lists = {f: (work / "repo" / f, work / "lists" / root.name / f) for f in renumber.LISTS if root.name in MOVED and (work / "repo" / f).exists()}
+        return real(root, files) | (real(work / "w/repo", lists) if lists else {})
+    tool.answers = answers
     trees = lambda: tool.trees(work / "names", {t: work / "fix" / t for t in ("clicks", "both", "exact", "without", "linked") if (work / "fix" / t).exists()}, work)[1]
     if (work / "made-by-replay").exists():
+        if not (work / "lists").exists():
+            sys.exit("WORK was made before 2 January 2027. On the tables without and linked its lists by line name other codas. Take a new folder.")
         for to in copies:
             if (to / ".git").is_file():                            # until 1 January 2027 it led to the checkout, which the fence of tools/rerun.py had closed
                 (to / ".git").unlink()
@@ -139,9 +161,9 @@ def prepare(tool, originals, work):
     subprocess.run([sys.executable, "-I", "-B", str(HERE.with_name("links.py")), str(work / "fix/both/S19A.csv"), str(work / "fix/linked/S19A.csv")], check=True)
     old, new = (Path(p).read_text(encoding="utf-8").splitlines(keepends=True) for p in (s19a, work / "fix/both/S19A.csv"))
     (work / "fix/without").mkdir()
-    (work / "fix/without/S19A.csv").write_text("".join(a for a, b in zip(old, new) if a == b), encoding="utf-8")
+    (work / "kept.csv").write_text("".join(a for a, b in zip(old, new) if a == b), encoding="utf-8")
+    subprocess.run([sys.executable, "-I", "-B", str(HERE.with_name("links.py")), str(work / "kept.csv"), str(work / "fix/without/S19A.csv")], check=True)
     (work / "names/S19A.csv").exists() or (work / "names/S19A.csv").symlink_to(s19a)
-    repaired = trees()
     for to in copies:
         to.mkdir(parents=True)
         with subprocess.Popen(["git", "archive", "HEAD"], cwd=top, stdout=subprocess.PIPE) as head:        # 0.9 GB, straight on to tar
@@ -149,6 +171,13 @@ def prepare(tool, originals, work):
         if head.returncode:
             sys.exit("git archive failed")
         tool.history(to, work, top)                                # some programs read an older file with git show or git cat-file
+    for table in MOVED:
+        lines = renumber.numbers(s19a), renumber.numbers(work / "fix" / table / "S19A.csv")
+        older = [r["name"] for r in rows("names.csv") if r["source"].split(":")[-1] in renumber.LISTS and (work / "names" / r["name"]).exists()]
+        for f, to in [(work / "repo" / f, work / "lists" / table / f) for f in renumber.LISTS] + [(work / "names" / n, work / "fix" / table / n) for n in older]:
+            to.parent.mkdir(parents=True, exist_ok=True)
+            to.write_bytes(renumber.renumber(f.read_bytes().decode("utf-8"), *lines)[0].encode("utf-8"))
+    repaired = trees()
     (work / "w/home").mkdir()
     (work / "made-by-replay").write_text("\n".join(sorted(missing)))
     print(f"inputs under {len(rows('names.csv')) - len(missing)} names" + (f", {len(missing)} names lack their file, see {work / 'made-by-replay'}" if missing else ""))
@@ -211,6 +240,10 @@ def broken(tool, r, c, where="on the published table"):
 def run(tool, work, commands, c, table, limit, past):
     """What the command gives on a table, after the commands whose files or print it needs. If one of these fails, nothing more runs and its run is
     given back in place of the other. The files that they opened count with those of the command."""
+    for f in renumber.LISTS:                                       # the lists by line, with the lines of this table
+        first = work / "repo" / f
+        if first.exists():
+            shutil.copyfile(work / "lists" / table / f if table in MOVED else first, work / "w/repo" / f)
     shutil.rmtree(work / "w/OUT", ignore_errors=True)
     (work / "w/OUT").mkdir()
     tool.put = lambda given, root, out, names: [re.sub(r"\{(\w{12}:.+?)\}", lambda m: str(earlier(m[1], work, text)), a).replace("$D", str(root)).replace("$O", str(out)).replace("{REPO}", str(work / "w/repo")) for a in given]
@@ -273,6 +306,7 @@ def main():
     todo = random.Random(a.seed).sample([c for c in (late if a.late else all_rows) if any(c.get(t) for t in named)], a.lot) if a.lot else [c for c in all_rows + late if c["program"] in programs]
     if not todo:
         sys.exit("no such command in commands.csv or commands-late.csv")
+    looked = {c["program"] for c in all_rows + late if c.get("without") or c.get("linked")}
     count, idle = collections.Counter(), set()                     # results of the list: given again, not given again, and without a run to compare with
     for c in todo:
         @functools.cache
@@ -303,6 +337,12 @@ def main():
                 print(f"  {t}: not compared. Without its checks {unfit(past)[0]}", flush=True)
                 count["none"] += bool(said)
                 continue
+            started = [c, *(commands[i] for i in c["needs"].split() + c["reads"].split())]          # some programs start the one that they are given
+            whole, part = own_lines({p for s in started for p in (s["program"], *re.findall(r"experiments/[\w./-]+\.py", s["arguments"]))}) if t in MOVED else ("", "")
+            if whole:
+                print(f"  {t}: not compared. {whole}, and here other rows stand there", flush=True)
+                count["none"] += bool(said)
+                continue
             plain, b = published(past), run(tool, work, commands, c, t, a.limit, past)
             got, why = result(tool, plain, b, c, lambda: published(past, True), repaired[t])
             if not got:
@@ -317,7 +357,8 @@ def main():
                 why = "it gives no text, only its exit code and last words are compared"
             got += "*" * past
             count["right" if got == said else "wrong"] += bool(said)
-            print(f"  {t}: {got}" + f", the list says {said}" * bool(said and got != said) + f"  {why}" * bool(why), flush=True)
+            print(f"  {t}: {got}" + f", the list says {said}" * bool(said and got != said) + f"  {why}" * bool(why) + f"  Goes by line and names other rows here: {part}" * bool(part)
+                  + "  We have not looked whether it goes by line" * (t in MOVED and not part and c["program"] not in looked), flush=True)
             if not a.lot and b["id"] == c["id"]:
                 x, y = tool.lines(plain["out"]), tool.lines(b["out"])
                 pairs = [(p, q) for p, q in zip(x, y) if p != q] if len(x) == len(y) else [(l, "") for l in tool.difflib.unified_diff(x, y, n=0, lineterm="")][2:]

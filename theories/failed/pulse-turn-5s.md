@@ -66,6 +66,14 @@ Holding both dates of the same named wearer out together raised error
 0.177%. Requiring matching marks in [S01](../../SOURCES.md#s01-dominica-dialogues)
 left 467 cases and saved only 0.025%.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click of S19A listed
+once](../../experiments/s19a-rows/README.md) the cue raises the error
+there by 0.065% (469 cases). With the joined codas cut apart too it
+raises it by 0.154% (467), or by 0.138% (469) with the starts that S01
+has.
+
 *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
 ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
 with the [drifting posture put

@@ -52,6 +52,12 @@ as B rose from 1.058 to 1.523. Error grew from .189 to .456.
   That saved only .011 vs .203 after. Shifting labels forward one
   call per B cost 2.981 after. Lowering only on the opposite class
   cost 3.008. Hiding future sensor samples preserved predictions.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [every click of S19A listed
+  once](../../experiments/s19a-rows/README.md) the later labels cost
+  .021 before the first mark, against .168 saved after it.
 * Omitting each date in order saved .327, .102 and .181 vs history.
   Two of eight date sign flips matched or exceeded the gain. Four
   calls carry a third of the weight and individuals may recur.

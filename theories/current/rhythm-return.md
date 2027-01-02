@@ -142,6 +142,14 @@ gain changes from +.079849 to −.243056. In a diagnostic substitution
 only, putting back that one reference span restores +.010360 on
 the shared sample. Both published tables remain unchanged.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click of S19A listed
+once](../../experiments/s19a-rows/README.md) the two tables agree. Both
+gain +.008947 on seven shared returns, −.018647 to +.034409 without one
+date. With the joined codas cut apart at the starts that S01 has both
+gain +.018114 on eight, +.002775 to +.038145.
+
 Across the 13 selected tag streams, 3,045 S01 rows gave 3,002 unique
 tag/start pairs and 2,989 with valid intervals and at least three
 clicks in each table. Eleven opening spans differ. On 21 rows a

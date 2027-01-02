@@ -74,6 +74,13 @@ so these signs are not independent evidence that whales do the opposite.
   without this date gave a 0.62% gain. Dropping each date in turn
   gave gains from −6.10% to +0.62%. Dropping the busiest, 2 March
   2015, raised error by 4.25%.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [the joined codas of S19A cut
+  apart](../../experiments/s19a-rows/README.md) every omission is a
+  loss, −6.66% to −0.43%, or −6.67% to −0.22% with the starts that S01
+  has. With every click listed once the range stays as published.
 * **Identity and timing.** Removing four dates with double wearer
   credits or clock skips left 51 cases on eight dates and raised error
   by 7.32% with the cue. Requiring a return more than 1.5 s after

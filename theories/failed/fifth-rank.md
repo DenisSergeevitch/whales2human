@@ -8,6 +8,14 @@ into a **0.28% gain**, still short of the planned 2%. The evidence
 rules out success by this rule on these dates. It leaves open whether
 whales respond to unexpected timing.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click of S19A listed
+once](../../experiments/s19a-rows/README.md) leaving out both dates no
+longer gives a gain (−0.05%). With the joined codas cut apart too it
+gives 0.12%. On the early dates a refit without 061b then gains 0.20%
+and 0.19%, where it had lost 0.12%.
+
 [@Waland2](https://github.com/Waland2) with OpenAI Codex ·
 [#1044](https://github.com/DenisSergeevitch/whales2human/pull/1044) ·
 [plan before scoring](https://github.com/Waland2/whales2human/blob/708d466bc0fa004869a3d7102b8d44a48c985e9d/experiments/fifth-rank-plan.md) ·

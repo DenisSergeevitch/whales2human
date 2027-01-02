@@ -74951,7 +74951,7 @@ Expect the same ten drifting files as `nose-axis/corners.txt` and a side slope o
 
 ## Two faults in the rows of S19A
 
-[Result](s19a-rows/README.md) · [Plan with dated notes](s19a-rows/plan.md) · [The 76 rows](s19a-rows/rows.csv) · [What no longer holds](s19a-rows/sentences.csv) · [Every program](s19a-rows/programs.csv) · [Every command](s19a-rows/commands.csv). 53 rows of [S19A](../SOURCES.md#s19a-retagged-deployment) hold a click twice, and 24 hold two or three codas. [mend.py](s19a-rows/mend.py) writes a repaired copy. `$D` holds the published inputs under any names. Standard library, but for `openers.py`, which needs NumPy, and `replay.py`, which starts published programs and needs what they need.
+[Result](s19a-rows/README.md) · [Plan with dated notes](s19a-rows/plan.md) · [The 76 rows](s19a-rows/rows.csv) · [What no longer holds](s19a-rows/sentences.csv) · [Every program](s19a-rows/programs.csv) · [Every command](s19a-rows/commands.csv) · [Programs that go by line](s19a-rows/own-lines.csv). 53 rows of [S19A](../SOURCES.md#s19a-retagged-deployment) hold a click twice, and 24 hold two or three codas. [mend.py](s19a-rows/mend.py) writes a repaired copy. `$D` holds the published inputs under any names. Standard library, but for `openers.py`, which needs NumPy, and `replay.py`, which starts published programs and needs what they need.
 
 ```sh
 A=experiments/s19a-rows
@@ -74964,6 +74964,7 @@ python3 -I $A/mend.py "$D/dswp-2014-2016-retagged-maor-2025.csv" clicks.csv --cl
 python3 -I $A/mend.py "$D/dswp-2014-2016-retagged-maor-2025.csv" exact.csv --s01 "$D/sperm-whale-dialogues.csv"
 python3 -I $A/links.py both.csv linked.csv
 shasum -a 256 both.csv clicks.csv exact.csv linked.csv
+python3 -I $A/renumber.py "$D/dswp-2014-2016-retagged-maor-2025.csv" linked.csv tools/coda-pairs.csv pairs.csv
 python3 -I $A/links.py "$D/dswp-2014-2016-retagged-maor-2025.csv" same.csv
 cmp same.csv "$D/dswp-2014-2016-retagged-maor-2025.csv"
 python3 -I $A/check.py
@@ -74971,7 +74972,7 @@ python3 -I $A/openers.py clicks.csv
 python3 $A/replay.py "$D" WORK --page theories/failed/axis-memory.md
 ```
 
-Expect `3933 rows, 77 changed: 24 cut, 27 new` for the first repair and `54 changed` for the second. `links.py` says `3960 rows, 3785 on another line, 3438 with another link` for the repaired table and gives the published one back byte for byte. The four sums begin with `8351d107d0d365eb`, `58f7b080d641f9a0`, `d8b266bf68c2402c` and `c0d4a56941e9c25c`. `check.py` prints the counts of the page. `openers.py` prints a gain of +17.65% for T-2937, and +42.04% for the published table. `WORK` is a new folder outside the checkout and takes about 2 GB. `replay.py` needs a git checkout, because some pages run a program as it stood at an earlier commit. [choose.py](s19a-rows/choose.py) drew the list of programs, in a clean checkout of `c311eadb09`. Fixed seeds. Which sentences no longer hold was decided by reading.
+Expect `3933 rows, 77 changed: 24 cut, 27 new` for the first repair and `54 changed` for the second. `links.py` says `3960 rows, 3785 on another line, 3438 with another link` for the repaired table and gives the published one back byte for byte. The four sums begin with `8351d107d0d365eb`, `58f7b080d641f9a0`, `d8b266bf68c2402c` and `c0d4a56941e9c25c`. `renumber.py` says `461 entries with another line, 0 gone`. `check.py` prints the counts of the page. `openers.py` prints a gain of +17.65% for T-2937, and +42.04% for the published table. `WORK` is a new folder outside the checkout and takes about 4 GB. `replay.py` needs a git checkout, because some pages run a program as it stood at an earlier commit. [choose.py](s19a-rows/choose.py) drew the list of programs, in a clean checkout of `c311eadb09`. Fixed seeds. Which sentences no longer hold was decided by reading.
 
 ## Which known faults change what your program says?
 

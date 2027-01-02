@@ -36,6 +36,8 @@ A gap is the time from the end of one `Focal` coda to the start of the next one 
 
 Of 10 whales with at least 30 codas, 5 have a positive and 5 a negative difference. Leaving out 2015-03-02 moves the raw difference most (to -0.093). Leaving out 2015-03-26 moves the partial one most (to -0.024).
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [the joined codas of S19A cut apart](../../experiments/s19a-rows/README.md) the interval of the main run for the click count takes in zero (+0.019, −0.076 to +0.045). Of the runs on S19A only two leave zero out: gaps up to 5 s (−0.045, −0.138 to −0.023) and the one centred within coda type (−0.205, −0.265 to −0.089). The partial difference then moves most without 2 March 2015 (to −0.007). Without `sw091a` and `sw078c` the difference is +0.018 (−0.100 to +0.088).
+
 ## Other explanations
 
 - **Arithmetic, the strongest one.** A gap is the time from start to start minus the length of a coda. Neighbouring lengths are close to each other (r +0.92). If starts come at a steady pace, long codas leave short gaps on both sides, and no whale has to plan or recover. From start to start the two correlations are -0.047 and +0.059, from end to end -0.002 and +0.012, against -0.300 and -0.242 for the gaps. These two measures have their own arithmetic: each contains the coda on one side.

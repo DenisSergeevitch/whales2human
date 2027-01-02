@@ -1,0 +1,157 @@
+program,where,part
+experiments/age_spectrum.py,experiments/age_spectrum.py:91,the example with row 1379
+experiments/arrival_time_check.py,experiments/arrival_time_check.py:13,
+experiments/attached-source/turn.py,experiments/attached-source/sample.py:90,
+experiments/atwood-cadence/check.py,experiments/atwood-cadence/check.py:105,
+experiments/atwood-cadence/run.py,experiments/atwood-cadence/run.py:164,the list of one episode at the end
+experiments/before-third/audit.py,experiments/before-third/audit.py:58,"the line on one changed outcome, row 1238"
+experiments/blind-gap-tracks/check.py,experiments/blind-gap-tracks/check.py:17,the lines on seven rows named beforehand
+experiments/blind-gap-tracks/run.py,experiments/blind-gap-tracks/run.py:17,the lines on seven rows named beforehand
+experiments/braided_offsets.py,experiments/braided_offsets.py:106,
+experiments/braided_retiming.py,experiments/braided_retiming.py:248,
+experiments/braided_retiming_check.py,experiments/braided_retiming_check.py:110,
+experiments/caller-repairs/repair.py,experiments/caller-repairs/repair.py:121,"its part ""original minus flagged lines"""
+experiments/caller_deep_stay_review.py,experiments/caller_deep_stay_review.py:42,
+experiments/clock-flanks/flanks.py,experiments/clock-flanks/flanks.py:153,
+experiments/clock-flanks/locator.py,experiments/clock-flanks/locator.py:76,
+experiments/coda-in-progress/audit.py,"experiments/coda-in-progress/results/cases.tsv, column recipient",
+experiments/coda-in-progress/run.py,"experiments/coda-in-progress/results/cases.tsv, column recipient, and experiments/coda-in-progress/results/news_cases.tsv, column C",the steps audit and verify_news
+experiments/coda-in-progress/verify_news.py,"experiments/coda-in-progress/results/news_cases.tsv, column C",
+experiments/common-tag-clock/audit.py,experiments/common-tag-clock/audit.py:144,
+experiments/continuation_clearance.py,experiments/continuation_clearance.py:349,"the run without row 3901, the one on row 2980, the fifth-only bound and the constructed endings"
+experiments/continuous-range/check.py,experiments/continuous-range/check.py:127,
+experiments/continuous-range/score.py,experiments/continuous-range/score.py:15,
+experiments/deep-coda-gap-attribution/check.py,experiments/deep-coda-gap-attribution/settings.py:32,
+experiments/deep-coda-gap-attribution/followup.py,experiments/deep-coda-gap-attribution/settings.py:32,
+experiments/deep-coda-gap-attribution/score.py,experiments/deep-coda-gap-attribution/settings.py:32,
+experiments/delayed-type/check.py,experiments/delayed-type/check.py:145,the three cases that it prints in full
+experiments/descent-coordination/enlarged.py,experiments/descent-coordination/enlarged.py:122,the five cases that it prints one by one
+experiments/descent-coordination/verify.py,experiments/descent-coordination/verify.py:217,the calls that it moves by hand
+experiments/disjoint-clicks/check.py,experiments/disjoint-clicks/check.py:69,
+experiments/disjoint_arrivals.py,experiments/disjoint_arrivals.py:208,"one line, on row 2279"
+experiments/dive-call-labels/check.py,"experiments/dive-call-labels/calls.csv, column row",
+experiments/duration-traps/screen.py,experiments/duration-traps/screen.py:15,
+experiments/duration_boundaries.py,experiments/duration_boundaries.py:219,the run without row 3608 and its end point
+experiments/emission-schedule/transfer.py,experiments/emission-schedule/sample.py:88,
+experiments/finish-for-me/challenge.py,experiments/finish-for-me/run.py:21,
+experiments/first-or-back/audit.py,experiments/first-or-back/audit.py:136,
+experiments/first_voice_check.py,experiments/first_voice_check.py:184,the run without the calls near row 396
+experiments/first_voice_gaps.py,experiments/first_voice_gaps.py:49,the comparison of row 396
+experiments/five-switch/check.py,experiments/five-switch/check.py:93,the two lines that begin with alternate
+experiments/foreign-boundary/recount.py,experiments/foreign-boundary/recount.py:125,
+experiments/free-echo/free.py,experiments/free-echo/marks.py:11,
+experiments/free-path/upper.py,experiments/free-path/upper.py:69,
+experiments/free-path/verify_free.py,experiments/free-path/verify_free.py:243,
+experiments/hidden_beat_posthoc.py,experiments/hidden_beat_posthoc.py:335,"the last table, six codas of sw061b"
+experiments/id_bandnull_wearer.py,experiments/id_bandnull_wearer.py:41,the count of the rows up to line 219
+experiments/id_bandstereo_portable.py,"experiments/id-audiopauses-members.csv, column s19a_line",
+experiments/id_rankhold.py,experiments/paired-profiles/views.py:12,
+experiments/id_rankmin.py,experiments/paired-profiles/views.py:12,
+experiments/image-source/fit.py,experiments/image-source/marks.py:11,
+experiments/image-source/intervals.py,experiments/image-source/marks.py:11,
+experiments/join_margin.py,experiments/join_margin.py:340,three examples
+experiments/joint-paths/joint.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/last.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/part.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/prices.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/single.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/three.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/tight.py,experiments/joint-paths/joint.py:56,
+experiments/joint-paths/triple/audit.py,experiments/joint-paths/triple/audit.py:54,
+experiments/joint-paths/triple/triple.py,experiments/joint-paths/triple/triple.py:133,
+experiments/joint_quiet_posthoc3.py,experiments/joint_quiet_posthoc3.py:177,the example with row 2315
+experiments/keep-beat/run.py,experiments/keep-beat/run.py:39,
+experiments/late-turn/run.py,experiments/late-turn/run.py:41,
+experiments/lead-runs/checks/challenge.py,experiments/lead-runs/checks/challenge.py:77,
+experiments/listener_clock.py,experiments/listener_clock.py:177,
+experiments/near-start-bound/run.py,experiments/stereo_caller_label.py:28,"the comparison with the clips of S07, where that folder is at hand"
+experiments/obs403.py,experiments/obs403.py:85,the placement of the first 218 rows and the list of counterexamples
+experiments/offbeat-reply/run.py,experiments/offbeat-reply/run.py:57,"its strict screen, without ten rows that it flags by hand"
+experiments/one_sided_range.py,experiments/one_sided_range.py:359,"one line, on row 2279"
+experiments/online_pace.py,experiments/online_pace.py:316,the example with row 2484 and what follows it
+experiments/overdue-repeat/recount.py,experiments/overdue-repeat/recount.py:124,the flag of rows 52 and 129
+experiments/overdue-repeat/score.py,experiments/overdue-repeat/score.py:171,the flag of rows 52 and 129
+experiments/overlap-packing/check.py,"experiments/quorum-descent-rows.tsv, column anchor_line",
+experiments/overlap-packing/score.py,"experiments/quorum-descent-rows.tsv, column anchor_line",
+experiments/overlap_boundaries.py,experiments/overlap_boundaries.py:23,
+experiments/pair-narrowing/check.py,experiments/pair-narrowing/check.py:21,
+experiments/pair-narrowing/score.py,experiments/pair-narrowing/score.py:16,
+experiments/pair-stress/cap.py,experiments/attached-source/sample.py:90,
+experiments/pair-stress/cap_check.py,experiments/attached-source/sample.py:90,
+experiments/pair-stress/jump_verify.py,experiments/pair-stress/offset_check.py:85,
+experiments/pair-stress/offset_check.py,experiments/pair-stress/offset_check.py:85,
+experiments/pair-stress/offset_early.py,experiments/pair-stress/offset_early.py:36,
+experiments/pair-stress/offset_metadata.py,experiments/pair-stress/offset_metadata.py:42,
+experiments/paired-profiles/check.py,experiments/paired-profiles/check.py:57,
+experiments/partner_ending_controls.py,experiments/partner_ending_controls.py:211,two examples
+experiments/path-count/check.py,experiments/path-count/check.py:52,
+experiments/pending-beat/run.py,experiments/pending-beat/run.py:41,
+experiments/phase-echo/margin.py,experiments/phase-echo/margin.py:165,
+experiments/phase-forecast.py,experiments/phase-forecast.py:281,the four calls looked at afterwards
+experiments/pre-coda-closure/audit.py,experiments/deep-coda-gap-attribution/settings.py:32,
+experiments/pre-coda-closure/clocks.py,experiments/deep-coda-gap-attribution/settings.py:32,
+experiments/pre-coda-closure/forecast.py,experiments/deep-coda-gap-attribution/settings.py:32,
+experiments/predictive-text/run.py,experiments/predictive-text/run.py:21,
+experiments/pulse-anchor/check.py,experiments/pulse-anchor/check.py:12,the three rows shown in detail
+experiments/quorum-overlap-witness/audit.py,"experiments/quorum-descent-rows.tsv, column anchor_line",
+experiments/receiver-motion/audit.py,experiments/receiver-motion/audit.py:95,
+experiments/recheck-count-before-wait/check.py,experiments/recheck-count-before-wait/check.py:89,the trials without flagged rows
+experiments/recheck-onset-anchored-echo/score.py,experiments/recheck-onset-anchored-echo/score.py:203,the two pairs of rows 901 to 904
+experiments/recheck-s07-click-compactness/annotation_coverage.py,experiments/recheck-s07-click-compactness/score.py:73,
+experiments/repeat-lines/verify.py,experiments/repeat-lines/verify.py:14,the run without ten rows taken for echoes
+experiments/return-reuse/audit.py,"experiments/third-form/result.txt, the lines that begin with case",the check against stored cases
+experiments/return-reuse/check.py,"experiments/third-form/result.txt, the lines that begin with case",
+experiments/section_forecast.py,"experiments/section_motion.py:177, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/shared-pressure/audit.py,experiments/shared-pressure/audit.py:245,its checks of the roster and of three rows
+experiments/shared-pressure/check.py,experiments/shared-pressure/audit.py:245,
+experiments/shared-tempo-audit/field_challenge.py,experiments/shared-tempo-audit/field_challenge.py:53,
+experiments/single-tag-edits/check.py,experiments/single-tag-edits/edit.py:90,
+experiments/sixth-after-six/prefix.py,experiments/sixth-after-six/prefix.py:225,the runs without row 2229 and without row 2516
+experiments/still-rank/score.py,"experiments/still-bouts/result.txt, the lines that begin with case",
+experiments/stretch-change/score.py,experiments/stretch-change/score.py:17,
+experiments/stroke-turnover/case.py,experiments/stroke-turnover/case.py:1,
+experiments/surface-ceiling/surface.py,experiments/surface-ceiling/marks.py:11,
+experiments/surface-order/dates.py,experiments/surface-order/dates.py:42,
+experiments/surface_opening_posthoc.py,experiments/surface_opening_posthoc.py:226,the case on sw085a
+experiments/tempo_census.py,"experiments/tempo_reader.py:301, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/tempo_window.py,experiments/tempo_window.py:337,the share of row 3232 and the runs without it and without row 3906
+experiments/tempo_window_check.py,experiments/tempo_window_check.py:80,rows 2774 and 3172
+experiments/third-coda/credit.py,experiments/third-coda/credit.py:16,the six triples named beforehand
+experiments/third-coda/first_interval.py,experiments/third-coda/first_interval.py:127,the run without rows 558 and 582
+experiments/third-coda/opening.py,experiments/third-coda/opening.py:76,
+experiments/third-coda/verify.py,"experiments/third-coda/results/cases.tsv, column A_line",
+experiments/third-coda/verify_causal_path.py,experiments/third-coda/verify_paths061.py:18,
+experiments/third-coda/verify_delivery.py,"experiments/third-coda/results/delivery_windows.tsv, column A",
+experiments/third-coda/verify_first.py,experiments/third-coda/verify_first.py:162,
+experiments/third-coda/verify_forecasts.py,"experiments/third-coda/results/predictions.tsv, column A_line",
+experiments/third-coda/verify_limits.py,experiments/third-coda/verify_first.py:162,
+experiments/third-coda/verify_opening.py,"experiments/third-coda/credit-checks/opening.txt, column A",
+experiments/third-coda/verify_pair_path.py,"experiments/third-coda/pair-path.txt, column A",
+experiments/third-coda/verify_three.py,"experiments/third-coda/results/triple_cases.tsv, column A",
+experiments/third-fingerprint/checks.py,experiments/third-fingerprint/run.py:14,
+experiments/third-phase/credit.py,experiments/third-phase/credit.py:55,
+experiments/three-endings/half.py,experiments/three-endings/half.py:33,
+experiments/track_clock.py,"experiments/track_input.py:55, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/track_credit.py,"experiments/track_input.py:55, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/track_input.py,"experiments/track_input.py:55, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/track_refit.py,"experiments/track_input.py:55, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/track_roles.py,"experiments/track_input.py:55, by place: after the 74th and the 798th row of recording sw061b00",
+experiments/translation-floor/test_rigid.py,experiments/translation-floor/overlaps.py:27,
+experiments/turn-clock/audit.py,experiments/turn-clock/audit.py:117,
+experiments/turn-clock/check.py,experiments/turn-clock/check.py:250,six examples
+experiments/turn-paths/check.py,"experiments/turn-paths/output.txt, the line after witness",
+experiments/turn-reversal-placebo/check.py,experiments/turn-reversal-placebo/check.py:133,
+experiments/turns_boundaries_check.py,experiments/turns_boundaries_check.py:77,
+experiments/turns_long.py,experiments/turns_long.py:96,
+experiments/turns_long_check.py,experiments/turns_long.py:96,
+experiments/turns_onset.py,experiments/turns_onset.py:113,the longer run of depths after row 2177
+experiments/turns_onset_check.py,experiments/turns_onset_check.py:51,the longer run of depths after row 2177
+experiments/turns_rhythm.py,experiments/turns_rhythm.py:147,
+experiments/turns_rhythm_check.py,experiments/turns_rhythm_check.py:101,
+experiments/two_listeners_check.py,experiments/two_listeners_check.py:143,the pair of rows 2218 and 2505
+experiments/w01-entry/run.py,experiments/w01-entry/run.py:228,the run without rows 52 and 129
+experiments/w01-next-role-transfer/check.py,experiments/w01-next-role-transfer/score.py:27,
+experiments/w01-next-role-transfer/score.py,experiments/w01-next-role-transfer/score.py:27,
+experiments/w01-single-use/analyze.py,experiments/w01-single-use/analyze.py:331,the counts without suspect rows
+experiments/w01-single-use/recount.py,experiments/w01-single-use/recount.py:344,the counts without suspect rows
+experiments/w01_overlap.py,experiments/w01_overlap.py:323,rows 396 and 3228

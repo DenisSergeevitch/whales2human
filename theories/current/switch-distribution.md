@@ -93,6 +93,8 @@ a shortage of 9.309 to 13.010 by summing each day's extremes. This
 bounds the count difference only. With all tags, 259/415 against
 272.413 gives a scan tail of .033.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* with [the joined codas of S19A cut apart](../../experiments/s19a-rows/README.md) each of the 13 other omissions gives a tail above .05 (.059 to .206, or .052 to .181 with the starts that S01 has). Only without 2 March it stays below (.029 and .024).
+
 *Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) four do: 19 and 26 March 2015, 12 April and 13 May 2016, .053 to .065. On all dates 18 of 999 rearrangements lie as far off in place of 29.
 
 ## More very short pauses, too

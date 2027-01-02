@@ -78,6 +78,17 @@ Only dropping 106a made the gain positive. Without the largest date,
 2 March, the gain was −0.005911. Six groups with shared training data
 give limited precision.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [the joined codas of S19A cut apart at the starts that S01
+has](../../experiments/s19a-rows/README.md) no omission makes it a loss:
++0.002401 without 106a to +0.018069, and +0.002990 without 2 March.
+Pairs with the same local role then gain 0.14%, and the rotations below
+give a tail of .051 where .05 was planned. With the starts that the gaps
+of S19A give, only dropping 106a makes it positive (−0.005827 to
++0.002401), as published. Every slope keeps the wrong sign, and a saving
+of 0.58% is far below the 2%.
+
 ## Could the earlier situation explain the prediction?
 
 - Rotate patterns within excerpt, previous pattern and role-switch status.

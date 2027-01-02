@@ -166,6 +166,13 @@ absent from training, excluding unknown IDs, left 1,024 decisions on
 one of four dates. Immediately, 63 starts remained and error fell
 from 0.058729 to 0.057372. This check is exploratory.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click of S19A listed
+once](../../experiments/s19a-rows/README.md) that one-second gain is a
+loss of 0.000009, and with the joined codas cut apart too one of
+0.000013. One of the four dates still gains.
+
 | Overlapping label view | Later dates | Decisions | One second, context to full | Immediate, context to full |
 | --- | ---: | ---: | ---: | ---: |
 | [S01](../../SOURCES.md#s01-dominica-dialogues) | 6 | 3,394 | 0.054549 → 0.054675 | 0.044605 → 0.042513 |

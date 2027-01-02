@@ -139,6 +139,15 @@ S19A](../../experiments/s19a-rows/README.md) repaired B loses .0023 on
 because no gap is below 1 ms any more. With the cut it agrees with S01
 there (+.0011).
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+in the shared subset the three numbers keep their signs with the starts
+that the gaps of S19A give (S01 −.002061, S19A −.001974, with the q of
+S01 −.001979, 319 pairs). [With the starts that S01
+has](../../experiments/s19a-rows/README.md) for the codas that were cut
+apart it has 329 pairs, and all three gain: +.000930, +.000997 and
++.001011.
+
 Four of the five changed cues can be explained by one extra gap as
 in [#506](https://github.com/DenisSergeevitch/whales2human/pull/506).
 For the fifth, removing two gaps restores the vector. Extending

@@ -3,10 +3,10 @@ experiments/acceleration.py,another route,page,1,,,,,does not open the table
 experiments/acceleration_lull.py,rest,page,1,other,other,,,another output
 experiments/accepted-again/course/after.py,another route,loop,1,,,,,does not run here
 experiments/accepted-again/course/score.py,another route,loop,7,,,,,does not run here
-experiments/acoustic-compass/check_social.py,sample,page,1,other,stops,stops,other*,another output
+experiments/acoustic-compass/check_social.py,sample,page,1,other,stops,stops,other,another output
 experiments/acoustic-compass/diagnostics.py,another route,"page, own words",1,,,,,does not run here
 experiments/acoustic-compass/influence.py,another route,"page, own words",1,,,,,does not run here
-experiments/acoustic-compass/social.py,likely,page,1,other,other*,stops,other*,another output
+experiments/acoustic-compass/social.py,likely,page,1,other,other*,stops,other,another output
 experiments/acoustic_id.py,likely,page,4,other,other,,,another output
 experiments/activity_clock.py,another route,,,,,,,needs a big list or sound
 experiments/activity_switch.py,rest,page,2,,,,,does not open the table
@@ -52,7 +52,7 @@ experiments/approach_check.py,another route,,,,,,,needs a big list or sound
 experiments/approach_click.py,another route,"page, loop",4,other*,other*,,other*,another output
 experiments/approach_independent.py,sample,"page, own words",1,,,,,does not run here
 experiments/approach_three.py,sample,page,2,same,same,,,the same output
-experiments/approval-notes/recount.py,likely,"page, by hand",2,other*,stops,,stops*,another output
+experiments/approval-notes/recount.py,likely,"page, by hand",2,other*,stops,,other*,another output
 experiments/april_marks.py,likely,page,1,other,other,,,another output
 experiments/april_training.py,another route,page,1,other,other,,,another output
 experiments/array-shadow/all_refs.py,another route,"page, own words",1,,,,,does not run here
@@ -73,7 +73,7 @@ experiments/arrival_repeat.py,another route,"page, own words",2,,,,,does not run
 experiments/arrival_scene.py,another route,page,1,,,,,does not run here
 experiments/arrival_time.py,another route,"page, own words",2,other*,other*,other*,other*,another output
 experiments/arrival_time_body.py,likely,"page, usual arguments",2,same,same,,,the same output
-experiments/arrival_time_check.py,rest,"page, usual arguments",2,other*,other*,,stops,another output
+experiments/arrival_time_check.py,rest,"page, usual arguments",2,other*,other*,,,another output
 experiments/arrive-leave/check.py,likely,page,1,other,other,,,another output
 experiments/arrive-leave/posthoc.py,on the way,page,1,other,other,,,another output
 experiments/arrive-leave/score.py,on the way,page,4,other,other,,,another output
@@ -92,9 +92,9 @@ experiments/attached-source/bounds.py,another route,page,1,other*,other*,,,anoth
 experiments/attached-source/draw.py,another route,page,1,other*,other*,,,another output
 experiments/attached-source/dual.py,another route,page,1,stops,stops,,,stops on a repaired table
 experiments/attached-source/search.py,another route,page,1,stops,stops,,,stops on a repaired table
-experiments/attached-source/turn.py,another route,page,1,stops,stops,stops,stops,stops on a repaired table
+experiments/attached-source/turn.py,another route,page,1,stops,stops,stops,,stops on a repaired table
 experiments/attached-source/verify.py,another route,page,1,stops,stops,,,stops on a repaired table
-experiments/atwood-cadence/check.py,rest,page,1,other,stops,other,other,another output
+experiments/atwood-cadence/check.py,rest,page,1,other,stops,other,,another output
 experiments/atwood-cadence/run.py,rest,page,1,other,stops,other,other,another output
 experiments/atwood-return-level/clock_shift.py,rest,,,,,,,no command that starts it
 experiments/atwood-return-level/inputs.py,added,,,,,,,no command that starts it
@@ -211,10 +211,10 @@ experiments/body-axis/rigid.py,another route,loop,1,other*,other*,,,another outp
 experiments/body-axis/robust.py,another route,loop,1,other*,other*,,,another output
 experiments/body-axis/speed.py,another route,loop,1,other*,other*,,,another output
 experiments/body-axis/strip.py,another route,loop,1,same*,same*,,,the same output
-experiments/body-clocks/check.py,sample,"page, own words, handed over",1,other*,stops,stops,stops,another output
-experiments/body-clocks/detail.py,another route,"page, loop, own words, handed over",1,other,stops,,stops*,another output
-experiments/body-clocks/repeats.py,likely,"page, own words, handed over",1,same,stops,stops,stops,the same output
-experiments/body-clocks/run.py,another route,"page, loop, handed over",1,same,stops,,stops*,the same output
+experiments/body-clocks/check.py,sample,"page, own words, handed over",1,other*,stops,stops,other*,another output
+experiments/body-clocks/detail.py,another route,"page, loop, own words, handed over",1,other,stops,,other*,another output
+experiments/body-clocks/repeats.py,likely,"page, own words, handed over",1,same,stops,stops,other*,the same output
+experiments/body-clocks/run.py,another route,"page, loop, handed over",1,same,stops,,other*,the same output
 experiments/boing-answer/after.py,another route,loop,2,,,,,does not run here
 experiments/boing-answer/after_review.py,another route,loop,2,,,,,does not run here
 experiments/boing-answer/profile.py,another route,loop,2,,,,,does not run here
@@ -344,7 +344,7 @@ experiments/caller-click-ascent/recount.py,another route,,,,,,,needs a big list 
 experiments/caller-click-ascent/review_checks.py,another route,,,,,,,needs a big list or sound
 experiments/caller-click-ascent/robust.py,another route,,,,,,,needs a big list or sound
 experiments/caller-click-ascent/score.py,another route,,,,,,,needs a big list or sound
-experiments/caller-depth/score.py,rest,page,1,other,stops,,other*,another output
+experiments/caller-depth/score.py,rest,page,1,other,stops,,other,another output
 experiments/caller-descent-hunt-length/posthoc2.py,another route,,,,,,,needs a big list or sound
 experiments/caller-descent-hunt-length/posthoc3.py,another route,"page, own words",1,,,,,does not run here
 experiments/caller-descent-hunt-length/recount.py,not run,,,,,,,needs a big list or sound
@@ -557,7 +557,7 @@ experiments/coda-copies-recount/check.py,likely,page,1,,,,,does not run here
 experiments/coda-copies-recount/recount.py,on the way,page,2,slow,slow,,,too slow
 experiments/coda-delay/check.py,rest,page,1,same,other,,,another output
 experiments/coda-delay/network.py,on the way,page,3,,,,,does not run here
-experiments/coda-delay/posthoc.py,on the way,page,1,same,other*,,stops*,another output
+experiments/coda-delay/posthoc.py,on the way,page,1,same,other*,,other*,another output
 experiments/coda-delay/score.py,rest,page,5,other,other*,,,another output
 experiments/coda-echolocation-pause/check.py,not run,,,,,,,see commands-late.csv
 experiments/coda-echolocation-pause/score.py,not run,,,,,,,see commands-late.csv
@@ -567,64 +567,64 @@ experiments/coda-hush/check.py,another route,"loop, own words",1,,,,,does not ru
 experiments/coda-hush/score.py,another route,loop,3,,,,,does not open the table
 experiments/coda-hush/tables.py,another route,loop,1,,,,,does not run here
 experiments/coda-imprint/score.py,not run,,,,,,,see commands-late.csv
-experiments/coda-in-progress/after_two.py,rest,by hand,1,same,same,same,other,the same output
-experiments/coda-in-progress/audit.py,sample,"page, own words, by hand, handed over",3,other,other,other,other,another output
-experiments/coda-in-progress/budget.py,added,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/capacity.py,sample,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/check_history.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/check_math.py,no such command,by hand,1,other,other,other,stops,another output
+experiments/coda-in-progress/after_two.py,rest,by hand,1,same,same,same,,the same output
+experiments/coda-in-progress/audit.py,sample,"page, own words, by hand, handed over",3,other,other,other,,another output
+experiments/coda-in-progress/budget.py,added,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/capacity.py,sample,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/check_history.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/check_math.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/choice.py,no such command,by hand,1,,,,,not started
-experiments/coda-in-progress/clock.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/coincidence.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/context.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/continuum.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/credit.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/early.py,no such command,by hand,1,other,other,other,other,another output
+experiments/coda-in-progress/clock.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/coincidence.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/context.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/continuum.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/credit.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/early.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/early_shifts.py,no such command,by hand,1,,,,,not started
-experiments/coda-in-progress/expected.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/extension.py,added,by hand,1,other,other,other,stops,another output
+experiments/coda-in-progress/expected.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/extension.py,added,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/extension_checks.py,added,by hand,1,,,,,not started
 experiments/coda-in-progress/extension_shifts.py,no such command,by hand,1,,,,,not started
-experiments/coda-in-progress/familiar.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/feedback.py,no such command,by hand,1,other,other,other,other,another output
+experiments/coda-in-progress/familiar.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/feedback.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/fetch.py,added,page,4,,,,,does not run here
-experiments/coda-in-progress/inside_parts.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/inside_score.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/joint_time.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/later.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/local_path.py,no such command,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/news.py,no such command,by hand,1,other,other,other,other,another output
+experiments/coda-in-progress/inside_parts.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/inside_score.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/joint_time.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/later.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/local_path.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/news.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/power.py,no such command,by hand,1,,,,,not started
-experiments/coda-in-progress/prefixes.py,no such command,by hand,1,same,same,same,other,the same output
+experiments/coda-in-progress/prefixes.py,no such command,by hand,1,same,same,same,,the same output
 experiments/coda-in-progress/replay.py,no such command,by hand,1,,,,,not started
 experiments/coda-in-progress/rivals.py,no such command,by hand,1,,,,,not started
 experiments/coda-in-progress/run.py,another route,"page, own words, handed over",3,other*,other*,other*,other*,another output
-experiments/coda-in-progress/score.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/separable.py,added,"page, by hand",4,same,same,same,other,the same output
-experiments/coda-in-progress/spectra.py,no such command,by hand,1,other,other,other,stops,another output
+experiments/coda-in-progress/score.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/separable.py,added,"page, by hand",4,same,same,same,,the same output
+experiments/coda-in-progress/spectra.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/spectrum_shifts.py,no such command,by hand,1,,,,,not started
-experiments/coda-in-progress/tail_time.py,added,by hand,1,same,same,same,other,the same output
-experiments/coda-in-progress/three.py,no such command,by hand,1,same,other,other,other,another output
+experiments/coda-in-progress/tail_time.py,added,by hand,1,same,same,same,,the same output
+experiments/coda-in-progress/three.py,no such command,by hand,1,same,other,other,,another output
 experiments/coda-in-progress/tiny.py,added,,,,,,,no command that starts it
-experiments/coda-in-progress/tiny_effects.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/tiny_review.py,rest,by hand,1,other,other,other,other,another output
+experiments/coda-in-progress/tiny_effects.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/tiny_review.py,rest,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/usual.py,no such command,by hand,1,,,,,not started
-experiments/coda-in-progress/verify_after.py,rest,by hand,1,same,same,same,other,the same output
-experiments/coda-in-progress/verify_capacity.py,added,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/verify_clock.py,no such command,by hand,1,other,other,other,stops,another output
+experiments/coda-in-progress/verify_after.py,rest,by hand,1,same,same,same,,the same output
+experiments/coda-in-progress/verify_capacity.py,added,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/verify_clock.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/verify_collision.py,rest,,,,,,,no command that starts it
 experiments/coda-in-progress/verify_direction.py,rest,,,,,,,no command that starts it
-experiments/coda-in-progress/verify_early.py,no such command,by hand,1,same,other,other,other,another output
-experiments/coda-in-progress/verify_expected.py,no such command,by hand,1,other,other,other,other,another output
+experiments/coda-in-progress/verify_early.py,no such command,by hand,1,same,other,other,,another output
+experiments/coda-in-progress/verify_expected.py,no such command,by hand,1,other,other,other,,another output
 experiments/coda-in-progress/verify_extension.py,sample,,,,,,,no command that starts it
-experiments/coda-in-progress/verify_feedback.py,no such command,by hand,1,other,other,other,other,another output
-experiments/coda-in-progress/verify_inside.py,sample,by hand,1,same,other,other,stops,another output
-experiments/coda-in-progress/verify_joint.py,rest,by hand,1,same,same,same,other,the same output
-experiments/coda-in-progress/verify_later.py,rest,by hand,1,other,other,other,stops,another output
-experiments/coda-in-progress/verify_news.py,another route,"page, own words, by hand, handed over",3,same,other,other,other,another output
-experiments/coda-in-progress/verify_separable.py,no such command,by hand,1,same,same,same,other,the same output
-experiments/coda-in-progress/verify_spectra.py,rest,by hand,1,stops,stops,stops,stops,stops on a repaired table
-experiments/coda-in-progress/verify_tail.py,rest,by hand,1,same,same,same,stops,the same output
+experiments/coda-in-progress/verify_feedback.py,no such command,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/verify_inside.py,sample,by hand,1,same,other,other,,another output
+experiments/coda-in-progress/verify_joint.py,rest,by hand,1,same,same,same,,the same output
+experiments/coda-in-progress/verify_later.py,rest,by hand,1,other,other,other,,another output
+experiments/coda-in-progress/verify_news.py,another route,"page, own words, by hand, handed over",3,same,other,other,,another output
+experiments/coda-in-progress/verify_separable.py,no such command,by hand,1,same,same,same,,the same output
+experiments/coda-in-progress/verify_spectra.py,rest,by hand,1,stops,stops,stops,,stops on a repaired table
+experiments/coda-in-progress/verify_tail.py,rest,by hand,1,same,same,same,,the same output
 experiments/coda-in-progress/verify_tiny.py,rest,,,,,,,no command that starts it
 experiments/coda-jerk-corroboration/check.py,on the way,"page, own words",2,other,other,,,another output
 experiments/coda-jerk-corroboration/rotation_failures.py,added,"page, own words",2,,,,,does not run here
@@ -911,8 +911,8 @@ experiments/cycle-gap/audit.py,another route,loop,1,same,other,,,another output
 experiments/cycle-gap/check.py,sample,"loop, usual arguments",1,same,other,,other,another output
 experiments/cycle-gap/envelope.py,added,"loop, usual arguments",1,same,same,,,the same output
 experiments/cycle-gap/score.py,rest,"loop, usual arguments",1,same,other,,other,another output
-experiments/cycle-surprise/check.py,rest,page,1,other,stops,stops,other*,another output
-experiments/cycle-surprise/run.py,rest,page,1,other,stops,stops,other*,another output
+experiments/cycle-surprise/check.py,rest,page,1,other,stops,stops,other,another output
+experiments/cycle-surprise/run.py,rest,page,1,other,stops,stops,other,another output
 experiments/date-roster/check.py,another route,loop,1,,,,,does not run here
 experiments/date-weights/after.py,another route,page,1,other,other,,,another output
 experiments/date-weights/check.py,sample,page,1,other,other*,,other*,another output
@@ -942,7 +942,7 @@ experiments/delay-order/__main__.py,added,,,,,,,no command that starts it
 experiments/delayed-roles/check.py,likely,page,1,,,,,does not run here
 experiments/delayed-roles/run.py,on the way,page,1,,,,,does not run here
 experiments/delayed-type/check.py,sample,"page, usual arguments",2,other*,other*,,other*,another output
-experiments/delayed-type/score.py,likely,"page, by hand",2,other,other,,stops,another output
+experiments/delayed-type/score.py,likely,"page, by hand",2,other,other,,other,another output
 experiments/delayed_inputs.py,on the way,"page, own words",1,,,,,does not run here
 experiments/delayed_motion.py,rest,page,1,other,other,other,,another output
 experiments/delayed_motion_check.py,likely,page,1,other,other,other,,another output
@@ -1024,7 +1024,7 @@ experiments/direct-worlds/proof.py,another route,page,1,other*,other*,,,another 
 experiments/direct-worlds/search.py,another route,"page, own words",1,,,,,does not run here
 experiments/discovery-numbers/recount.py,likely,page,1,other,other,other,,another output
 experiments/discovery-numbers/smooth_starts.py,another route,page,1,slow,slow,,,too slow
-experiments/disjoint-clicks/check.py,likely,"loop, usual arguments",1,other,other,,stops,another output
+experiments/disjoint-clicks/check.py,likely,"loop, usual arguments",1,other,other,,,another output
 experiments/disjoint-clicks/enumerate_sets.py,another route,loop,1,same,same,,,the same output
 experiments/disjoint-clicks/margin.py,another route,loop,1,same,same,,,the same output
 experiments/disjoint-clicks/repeat.py,another route,loop,1,other,other,,,another output
@@ -1152,7 +1152,7 @@ experiments/eight-onsets/score.py,another route,page,1,same,other,,,another outp
 experiments/elastic-return/check.py,rest,page,1,other,other,other,,another output
 experiments/elastic-return/score.py,sample,page,2,other,other,other,,another output
 experiments/emission-schedule/audit.py,rest,page,1,slow*,slow*,,,too slow
-experiments/emission-schedule/transfer.py,another route,"page, own words, handed over",2,other*,other*,other*,other*,another output
+experiments/emission-schedule/transfer.py,another route,"page, own words, handed over",2,other*,other*,other*,,another output
 experiments/emission-schedule/verify.py,another route,page,1,stops,stops,,,stops on a repaired table
 experiments/empty-draw/rational.py,rest,page,1,other*,other*,,other,another output
 experiments/empty-draw/replay.py,on the way,page,1,other*,other*,,other*,another output
@@ -1218,8 +1218,8 @@ experiments/expected_turn.py,rest,page,6,other,other,other,,another output
 experiments/expected_turn_check.py,rest,page,1,same,stops,other,other,another output
 experiments/export-runs/check.py,another route,"page, own words",2,,,,,does not open the table
 experiments/export-runs/run.py,another route,"page, own words",2,,,,,does not open the table
-experiments/export-views/audit.py,likely,page,5,other,other,,stops,another output
-experiments/export-views/check.py,likely,page,3,other,other,,stops,another output
+experiments/export-views/audit.py,likely,page,5,other,other,,other,another output
+experiments/export-views/check.py,likely,page,3,other,other,,other,another output
 experiments/export-views/test_guard.py,rest,page,1,,,,,does not open the table
 experiments/external_clock.py,another route,page,2,,,,,does not open the table
 experiments/external_clock_association.py,another route,page,1,,,,,does not run here
@@ -1277,7 +1277,7 @@ experiments/final-gap-bend/audit.py,sample,page,1,other,other,,,another output
 experiments/final-gap-bend/check.py,rest,page,1,same,other,,,another output
 experiments/final-gap-latency/check.py,sample,page,1,other*,other*,,,another output
 experiments/final-gap-latency/score.py,rest,page,1,other,other,other,,another output
-experiments/finish-for-me/challenge.py,likely,"page, usual arguments",2,other,other,,other,another output
+experiments/finish-for-me/challenge.py,likely,"page, usual arguments",2,other,other,,,another output
 experiments/finish-for-me/run.py,likely,"page, by hand",2,other,other,,,another output
 experiments/finish_lead.py,rest,page,1,other,other,,,another output
 experiments/finish_order.py,rest,page,1,other,other,,,another output
@@ -1287,7 +1287,7 @@ experiments/first-click-transfer/score.py,another route,,,,,,,needs a big list o
 experiments/first-down/recount.py,another route,"loop, own words",2,,,,,does not run here
 experiments/first-gap-correction/context.py,another route,page,1,other,other,other,,another output
 experiments/first-gap-correction/recount.py,added,page,1,other,other,other,,another output
-experiments/first-or-back/audit.py,rest,"loop, usual arguments",1,same,other,,stops,another output
+experiments/first-or-back/audit.py,rest,"loop, usual arguments",1,same,other,,,another output
 experiments/first-or-back/check.py,sample,"loop, usual arguments",1,same,other,,other,another output
 experiments/first-or-back/score.py,added,"loop, usual arguments",1,same,other,,other,another output
 experiments/first-slot/forecast.py,added,page,1,other*,other*,,other*,another output
@@ -1385,10 +1385,10 @@ experiments/fourth_library.py,another route,"page, own words",2,other,other,,,an
 experiments/fourth_pulse_screen.py,rest,page,1,other,other,,,another output
 experiments/fourth_return.py,sample,page,1,,,,,does not run here
 experiments/fourth_tail.py,another route,"page, own words",2,other,other,,,another output
-experiments/free-echo/free.py,another route,"page, loop",1,other*,other*,,stops*,another output
+experiments/free-echo/free.py,another route,"page, loop",1,other*,other*,,,another output
 experiments/free-path/pooled_dp.py,another route,loop,1,other,other,,,another output
-experiments/free-path/upper.py,sample,"page, loop, usual arguments",1,other*,other*,,stops,another output
-experiments/free-path/verify_free.py,rest,"page, loop, usual arguments",1,other*,other*,,stops,another output
+experiments/free-path/upper.py,sample,"page, loop, usual arguments",1,other*,other*,,,another output
+experiments/free-path/verify_free.py,rest,"page, loop, usual arguments",1,other*,other*,,,another output
 experiments/from-words/two_views.py,likely,page,1,other,other,,,another output
 experiments/frozen-directions/after.py,another route,"page, own words",1,,,,,does not run here
 experiments/frozen-directions/move.py,another route,page,1,,,,,does not run here
@@ -1411,7 +1411,7 @@ experiments/gap-listener/score.py,another route,"page, loop",1,other*,other*,,ot
 experiments/gap-order-motion/cohort.py,likely,page,1,other,other,,,another output
 experiments/gap-order-motion/fetch.py,on the way,page,1,same,same,,,the same output
 experiments/gap-order-motion/recount.py,likely,page,1,other,other,,,another output
-experiments/gap-order-motion/redundancy.py,another route,"page, loop",1,other*,other*,,stops*,another output
+experiments/gap-order-motion/redundancy.py,another route,"page, loop",1,other*,other*,,other,another output
 experiments/gap-order-motion/score.py,on the way,page,1,other,other,,,another output
 experiments/gap-order/audit.py,on the way,"page, own words",2,other,other,,,another output
 experiments/gap-order/check.py,sample,"page, own words",2,other,other,,,another output
@@ -1703,7 +1703,7 @@ experiments/id_bandnull_transfer.py,added,,,,,,,no command that starts it
 experiments/id_bandnull_wearer.py,rest,page,1,other*,other*,,other*,another output
 experiments/id_bandstereo.py,another route,,,,,,,needs a big list or sound
 experiments/id_bandstereo_exports.py,rest,page,1,,,,,does not run here
-experiments/id_bandstereo_portable.py,rest,page,1,other*,other*,,other*,another output
+experiments/id_bandstereo_portable.py,rest,page,1,other*,other*,,,another output
 experiments/id_bearingpool.py,added,page,2,,,,,does not run here
 experiments/id_block.py,another route,page,1,,,,,does not run here
 experiments/id_calfupdate.py,another route,"page, own words",1,,,,,does not run here
@@ -1792,16 +1792,16 @@ experiments/id_pulseshape.py,another route,loop,1,,,,,does not run here
 experiments/id_rangebuild.py,another route,loop,1,slow,slow,,,too slow
 experiments/id_rankaudit.py,rest,"page, loop, own words, by hand",1,other,other,,,another output
 experiments/id_rankcoverage.py,another route,"loop, by hand",1,same,same,,,the same output
-experiments/id_rankhold.py,added,"loop, by hand",1,other*,other*,other*,other*,another output
+experiments/id_rankhold.py,added,"loop, by hand",1,other*,other*,other*,,another output
 experiments/id_rankind.py,added,"page, loop, own words, by hand",1,same,same,,,the same output
-experiments/id_rankmask.py,rest,"loop, by hand",1,other,other,other,stops*,another output
-experiments/id_rankmin.py,added,"loop, by hand",1,other*,other*,other*,stops*,another output
+experiments/id_rankmask.py,rest,"loop, by hand",1,other,other,other,other,another output
+experiments/id_rankmin.py,added,"loop, by hand",1,other*,other*,other*,,another output
 experiments/id_ranknull.py,another route,"page, loop, own words, by hand",1,same,same,,,the same output
 experiments/id_rankoffset.py,another route,"page, loop, own words, by hand",1,other,other,,,another output
-experiments/id_rankshift.py,another route,"page, by hand",1,other*,other*,other*,stops*,another output
+experiments/id_rankshift.py,another route,"page, by hand",1,other*,other*,other*,other*,another output
 experiments/id_rankstress.py,added,"page, loop, own words, by hand",1,same,same,,,the same output
 experiments/id_ranktransfer.py,added,"loop, by hand",1,other,other,,,another output
-experiments/id_ranktruncate.py,rest,"loop, by hand",1,other*,other*,,stops*,another output
+experiments/id_ranktruncate.py,rest,"loop, by hand",1,other*,other*,,other,another output
 experiments/id_remote.py,another route,,,,,,,needs a big list or sound
 experiments/id_remotetransfer.py,another route,page,1,,,,,does not run here
 experiments/id_remotetransfer_control.py,another route,page,1,,,,,does not run here
@@ -1853,8 +1853,8 @@ experiments/identity_reply.py,likely,page,1,other,other,,other,another output
 experiments/identity_reply_check.py,likely,page,1,other,other,,other,another output
 experiments/idle_roles.py,rest,page,1,other,other,,other,another output
 experiments/image-source/boundary.py,another route,loop,1,other,other,,,another output
-experiments/image-source/fit.py,another route,"page, loop",1,other*,other*,,stops*,another output
-experiments/image-source/intervals.py,another route,"page, loop",1,other*,other*,,stops*,another output
+experiments/image-source/fit.py,another route,"page, loop",1,other*,other*,,,another output
+experiments/image-source/intervals.py,another route,"page, loop",1,other*,other*,,,another output
 experiments/image-source/obstructions.py,another route,loop,1,other,other,,,another output
 experiments/image-source/roof.py,another route,loop,1,other,other,,,another output
 experiments/image-source/weight_audit.py,another route,loop,1,other,other,,,another output
@@ -1900,7 +1900,7 @@ experiments/ipi-bandlimit/verify.py,another route,loop,1,,,,,does not run here
 experiments/ipi-mirror/check.py,sample,page,2,other,other,,,another output
 experiments/ipi-mirror/score.py,likely,page,5,other,other,,,another output
 experiments/ipi-order/challenge.py,another route,loop,1,other,other,,,another output
-experiments/ipi-order/guards.py,added,"page, loop, usual arguments",2,other*,other*,,stops,another output
+experiments/ipi-order/guards.py,added,"page, loop, usual arguments",2,other*,other*,,other*,another output
 experiments/ipi-order/match.py,rest,,,,,,,no command that starts it
 experiments/ipi-order/motion.py,added,,,,,,,no command that starts it
 experiments/ipi-order/release.py,rest,"loop, usual arguments",2,other,other,,other,another output
@@ -1913,15 +1913,15 @@ experiments/ipi-reference-date/score.py,rest,"page, by hand",2,other,other,,,ano
 experiments/ipi-stereo-return/recount.py,rest,"page, own words",2,,,,,does not run here
 experiments/ipi-trace/exact.py,added,"page, loop, own words, by hand",3,same,same,,,the same output
 experiments/ipi-trace/fusion.py,another route,"loop, by hand",2,same,same,,,the same output
-experiments/ipi-trace/ind.py,rest,"loop, by hand",2,same,other,other,stops*,another output
+experiments/ipi-trace/ind.py,rest,"loop, by hand",2,same,other,other,other*,another output
 experiments/ipi-trace/local.py,another route,"loop, by hand",2,same,same,,,the same output
 experiments/ipi-trace/prechance.py,another route,"loop, by hand",2,same,same,,,the same output
 experiments/ipi-trace/prefix.py,another route,"loop, by hand",2,same,same,,,the same output
 experiments/ipi-trace/preind.py,another route,"loop, by hand",2,same,same,,,the same output
-experiments/ipi-trace/prepool.py,another route,"loop, by hand",2,other,other,other,stops*,another output
+experiments/ipi-trace/prepool.py,another route,"loop, by hand",2,other,other,other,other*,another output
 experiments/ipi-trace/presuffix.py,rest,"page, loop, own words, by hand",3,same,same,,,the same output
 experiments/ipi-trace/search.py,another route,"loop, by hand",2,same,same,,,the same output
-experiments/ipi-trace/trace.py,rest,"loop, by hand",2,same,other,other,stops*,another output
+experiments/ipi-trace/trace.py,rest,"loop, by hand",2,same,other,other,other*,another output
 experiments/ipi-trace/trend.py,another route,"loop, by hand",2,same,same,,,the same output
 experiments/ipi_clarity.py,sample,page,4,slow,slow,,,too slow
 experiments/ipi_clarity_check.py,likely,page,1,slow,slow,,,too slow
@@ -1965,15 +1965,15 @@ experiments/joiner_tempo_check.py,rest,page,1,other,other,,,another output
 experiments/joining_when_busy.py,on the way,page,4,other,other,,other*,another output
 experiments/joining_when_busy_check.py,rest,page,1,other,other,,,another output
 experiments/joint-paths/find_joint.py,another route,page,1,slow,slow,,,too slow
-experiments/joint-paths/joint.py,rest,page,2,stops,stops,,stops*,stops on a repaired table
-experiments/joint-paths/last.py,another route,"page, loop",1,stops,stops,,stops*,stops on a repaired table
-experiments/joint-paths/part.py,another route,"page, loop",1,stops,stops,,stops*,stops on a repaired table
-experiments/joint-paths/prices.py,another route,"page, loop",1,stops,stops,,stops*,stops on a repaired table
-experiments/joint-paths/single.py,another route,"page, loop",1,other*,other*,,stops*,another output
-experiments/joint-paths/three.py,another route,"page, loop",1,stops,stops,,stops*,stops on a repaired table
-experiments/joint-paths/tight.py,another route,"page, loop",1,stops,stops,,stops*,stops on a repaired table
-experiments/joint-paths/triple/audit.py,rest,page,1,other*,other*,,other*,another output
-experiments/joint-paths/triple/triple.py,rest,page,1,stops,stops,,stops*,stops on a repaired table
+experiments/joint-paths/joint.py,rest,page,2,stops,stops,,,stops on a repaired table
+experiments/joint-paths/last.py,another route,"page, loop",1,stops,stops,,,stops on a repaired table
+experiments/joint-paths/part.py,another route,"page, loop",1,stops,stops,,,stops on a repaired table
+experiments/joint-paths/prices.py,another route,"page, loop",1,stops,stops,,,stops on a repaired table
+experiments/joint-paths/single.py,another route,"page, loop",1,other*,other*,,,another output
+experiments/joint-paths/three.py,another route,"page, loop",1,stops,stops,,,stops on a repaired table
+experiments/joint-paths/tight.py,another route,"page, loop",1,stops,stops,,,stops on a repaired table
+experiments/joint-paths/triple/audit.py,rest,page,1,other*,other*,,,another output
+experiments/joint-paths/triple/triple.py,rest,page,1,stops,stops,,,stops on a repaired table
 experiments/joint-pause/annotation.py,another route,loop,1,,,,,does not run here
 experiments/joint-pause/check.py,another route,loop,1,,,,,does not run here
 experiments/joint-pause/second.py,another route,,,,,,,needs a big list or sound
@@ -1986,7 +1986,7 @@ experiments/joint_quiet_posthoc2.py,on the way,page,1,other*,other*,,other,anoth
 experiments/joint_quiet_posthoc3.py,on the way,page,1,other*,other*,,other*,another output
 experiments/joint_quiet_recheck.py,rest,page,2,other*,other*,,other,another output
 experiments/joint_quiet_thirdparty.py,rest,usual arguments,1,other*,other*,,other,another output
-experiments/keep-beat/run.py,rest,"page, usual arguments",2,same,other,,other,another output
+experiments/keep-beat/run.py,rest,"page, usual arguments",2,same,other,,,another output
 experiments/keep-five/check.py,rest,page,1,other,other,,,another output
 experiments/keep-five/score.py,rest,page,1,other,other,,,another output
 experiments/killer-whale-visits/check.py,another route,loop,2,,,,,does not run here
@@ -2013,8 +2013,8 @@ experiments/lag-parity/check.py,rest,"page, own words",1,other,other,,,another o
 experiments/lag-parity/score.py,rest,"page, own words",1,other,other,,,another output
 experiments/lag-runs/check.py,rest,"page, own words, by hand",1,other*,other*,,,another output
 experiments/lag-runs/run.py,another route,"loop, by hand",1,other*,other*,,,another output
-experiments/lag-triangles/audit.py,rest,"page, own words, usual arguments",6,other*,other*,,stops,another output
-experiments/lag-triangles/check.py,rest,"page, own words, usual arguments",5,other,other,,stops,another output
+experiments/lag-triangles/audit.py,rest,"page, own words, usual arguments",6,other*,other*,,other,another output
+experiments/lag-triangles/check.py,rest,"page, own words, usual arguments",5,other,other,,other,another output
 experiments/lag-triangles/compare.py,on the way,"page, own words",1,,,,,does not run here
 experiments/lag_switch.py,another route,loop,6,,,,,does not run here
 experiments/lag_window.py,rest,page,1,other,other,other,,another output
@@ -2047,7 +2047,7 @@ experiments/last_buzz_review.py,another route,"page, own words",1,,,,,does not r
 experiments/last_voice.py,sample,page,1,other,other,,other,another output
 experiments/late-flanks/check.py,another route,"page, own words",2,other,other,,,another output
 experiments/late-flanks/run.py,rest,"page, own words, usual arguments",2,other,other,,other,another output
-experiments/late-turn/run.py,rest,"page, usual arguments",2,same,other,,other,another output
+experiments/late-turn/run.py,rest,"page, usual arguments",2,same,other,,,another output
 experiments/late_click_load.py,rest,"page, usual arguments",2,other,other,,other,another output
 experiments/late_surprise.py,another route,page,1,other,other,,,another output
 experiments/later-returns/check.py,likely,page,1,same,same,,,the same output
@@ -2059,7 +2059,7 @@ experiments/lead-runs/audio.py,added,,,,,,,no command that starts it
 experiments/lead-runs/before.py,added,,,,,,,no command that starts it
 experiments/lead-runs/calibration.py,added,,,,,,,no command that starts it
 experiments/lead-runs/chain.py,added,,,,,,,no command that starts it
-experiments/lead-runs/checks/challenge.py,sample,usual arguments,1,same,same,same,other*,the same output
+experiments/lead-runs/checks/challenge.py,sample,usual arguments,1,same,same,same,,the same output
 experiments/lead-runs/checks/grid.py,added,,,,,,,no command that starts it
 experiments/lead-runs/checks/recount.py,rest,usual arguments,1,other,other,,other,another output
 experiments/lead-runs/clocks.py,added,,,,,,,no command that starts it
@@ -2137,7 +2137,7 @@ experiments/listener-shift/run.py,rest,page,2,other,other,,other,another output
 experiments/listener-shift/test_shift.py,rest,page,1,other,other*,,other*,another output
 experiments/listener.py,another route,page,1,,,,,does not open the table
 experiments/listener_ceiling_review.py,added,page,1,,,,,does not open the table
-experiments/listener_clock.py,sample,page,1,other,stops,stops,stops*,another output
+experiments/listener_clock.py,sample,page,1,other,stops,stops,,another output
 experiments/listener_cycle.py,rest,page,1,other*,other*,,other*,another output
 experiments/listener_cycle_limits.py,on the way,page,1,other,other,,,another output
 experiments/listener_cycle_stop.py,another route,page,1,same,same,,,the same output
@@ -2330,7 +2330,7 @@ experiments/motion-axis/check.py,another route,page,1,other,other,,,another outp
 experiments/motion-axis/run.py,rest,page,1,other,other,,,another output
 experiments/motion-donor/run.py,another route,"page, own words, handed over",2,other*,other*,other*,other*,another output
 experiments/motion-donor/test_donor.py,another route,"page, own words, handed over",2,other*,other*,other*,other*,another output
-experiments/motion-replay/check.py,rest,page,1,other,stops,,stops*,another output
+experiments/motion-replay/check.py,rest,page,1,other,stops,,other,another output
 experiments/motion-support/run.py,another route,handed over,2,other*,other*,other*,other*,another output
 experiments/motion_context.py,another route,"page, by hand",1,other,other,,,another output
 experiments/motion_context_check.py,another route,page,1,other,other,,,another output
@@ -2502,7 +2502,7 @@ experiments/one_whale_ranges_check.py,sample,page,1,other,other,,,another output
 experiments/ongoing_rhythm.py,rest,page,1,,,,,does not run here
 experiments/online_pace.py,rest,"page, by hand",2,other*,other*,,other*,another output
 experiments/online_pace_check.py,rest,"page, by hand",2,other,other,,,another output
-experiments/onset-and-form.py,rest,page,3,other*,stops,stops,stops*,another output
+experiments/onset-and-form.py,rest,page,3,other*,stops,stops,other*,another output
 experiments/onset-order/advance.py,added,page,1,other,other,,,another output
 experiments/onset-order/check.py,rest,page,2,same,same,,,the same output
 experiments/onset-order/lead.py,added,page,1,other,other,,,another output
@@ -2587,8 +2587,8 @@ experiments/overhang.py,sample,page,2,other,other,,,another output
 experiments/overhang_audit.py,rest,page,1,,,,,does not run here
 experiments/overlap-gap-repair/analysis.py,sample,"page, own words, handed over",3,other,other,other,other,another output
 experiments/overlap-gap-repair/check.py,rest,page,1,same,same,,,the same output
-experiments/overlap-packing/check.py,rest,"page, usual arguments",2,same,other*,,stops,another output
-experiments/overlap-packing/score.py,rest,page,2,same,other*,,stops,another output
+experiments/overlap-packing/check.py,rest,"page, usual arguments",2,same,other*,,,another output
+experiments/overlap-packing/score.py,rest,page,2,same,other*,,,another output
 experiments/overlap-suite/core.py,rest,page,1,,,,,does not open the table
 experiments/overlap-suite/iter02/check.py,sample,"page, loop",1,other*,other*,,other*,another output
 experiments/overlap-suite/iter02/score.py,sample,page,2,other,other,other,,another output
@@ -2663,7 +2663,7 @@ experiments/overlap-suite/tasks/t49.py,added,usual arguments,1,slow,slow,,,too s
 experiments/overlap-suite/verify_50.py,likely,page,1,other*,other*,,other*,another output
 experiments/overlap.py,another route,page,5,,,,,does not open the table
 experiments/overlap_audit.py,another route,page,2,,,,,does not open the table
-experiments/overlap_boundaries.py,rest,page,9,stops,stops,,stops*,stops on a repaired table
+experiments/overlap_boundaries.py,rest,page,9,stops,stops,,,stops on a repaired table
 experiments/overlap_phase_reset.py,sample,page,1,other,other,,,another output
 experiments/overlap_phase_reset_check.py,likely,page,1,other,other,,,another output
 experiments/overlap_pulse.py,another route,,,,,,,needs a big list or sound
@@ -2705,10 +2705,10 @@ experiments/pace-before-tilt/posture.py,another route,loop,1,,,,,does not open t
 experiments/pace-change-warning/check.py,another route,"page, own words",1,,,,,does not run here
 experiments/pace-change-warning/run.py,another route,"page, own words",1,,,,,does not run here
 experiments/pace-on-new-nights/extract.py,another route,loop,1,,,,,does not run here
-experiments/pace-reset/check.py,likely,page,1,other,stops,stops,other*,another output
-experiments/pace-reset/run.py,sample,page,1,other,stops,stops,other*,another output
+experiments/pace-reset/check.py,likely,page,1,other,stops,stops,other,another output
+experiments/pace-reset/run.py,sample,page,1,other,stops,stops,other,another output
 experiments/pace-stability/check.py,likely,page,1,other,stops,stops,,another output
-experiments/pace-stability/run.py,likely,page,1,other,stops,stops,stops,another output
+experiments/pace-stability/run.py,likely,page,1,other,stops,stops,other,another output
 experiments/pace-triangles/check.py,likely,page,1,other,stops,other,,another output
 experiments/pace-triangles/run.py,likely,page,1,other,other,other,other,another output
 experiments/pace-turns/check.py,likely,page,1,other,other,,other,another output
@@ -2724,8 +2724,8 @@ experiments/pacific-fast-start/cards.py,another route,"loop, own words",2,,,,,do
 experiments/pacific-fast-start/figure.py,another route,"loop, own words",1,,,,,does not run here
 experiments/pacific-steps/again.py,another route,"page, own words",1,same,same,,,the same output
 experiments/pacific-steps/draws.py,another route,page,1,slow,slow,,,too slow
-experiments/pair-narrowing/check.py,rest,"page, usual arguments",3,same,other,,other,another output
-experiments/pair-narrowing/score.py,rest,"page, usual arguments",3,same,other,,other,another output
+experiments/pair-narrowing/check.py,rest,"page, usual arguments",3,same,other,,,another output
+experiments/pair-narrowing/score.py,rest,"page, usual arguments",3,same,other,,,another output
 experiments/pair-span/check.py,another route,handed over,1,other,other*,other*,other,another output
 experiments/pair-span/clocks.py,another route,handed over,1,other,stops,stops,other,another output
 experiments/pair-span/contrasts.py,another route,handed over,1,other,other*,other*,other,another output
@@ -2751,7 +2751,7 @@ experiments/paired-forecast/check.py,rest,page,2,other,other,,,another output
 experiments/paired-forecast/envelope.py,on the way,page,2,other,other,,,another output
 experiments/paired-forecast/forecast.py,on the way,page,2,other,other,,,another output
 experiments/paired-forecast/threshold.py,added,page,1,other,other*,,other*,another output
-experiments/paired-profiles/check.py,rest,"loop, usual arguments",1,other,other,,stops,another output
+experiments/paired-profiles/check.py,rest,"loop, usual arguments",1,other,other,,,another output
 experiments/paired-profiles/score.py,another route,loop,1,other,other,,,another output
 experiments/paired-profiles/verify.py,another route,loop,1,other,other,,,another output
 experiments/paired-thinning/check.py,another route,loop,1,,,,,does not run here
@@ -2871,7 +2871,7 @@ experiments/past-pace/score.py,likely,page,1,other*,other*,,,another output
 experiments/past-phase/moved.py,another route,loop,1,,,,,does not run here
 experiments/path-check/run.py,another route,"page, own words, handed over",2,other*,other*,other*,other*,another output
 experiments/path-count/bounds.py,another route,loop,1,other,other,,,another output
-experiments/path-count/check.py,rest,"loop, usual arguments",1,other,other,,stops,another output
+experiments/path-count/check.py,rest,"loop, usual arguments",1,other,other,,,another output
 experiments/path-count/erase.py,another route,loop,1,other,other,,,another output
 experiments/path-count/verify.py,another route,loop,1,same,same,,,the same output
 experiments/path_profile.py,another route,"loop, own words",4,,,,,does not run here
@@ -2883,12 +2883,12 @@ experiments/path_rivals.py,rest,page,1,other,other,,,another output
 experiments/path_rivals_check.py,rest,page,1,other*,other,,other,another output
 experiments/pause-age/check.py,added,"page, usual arguments",3,same,same,same,other,the same output
 experiments/pause-age/score.py,added,"page, usual arguments",5,other,other,,other,another output
-experiments/pause-and-role.py,rest,page,3,other*,stops,,stops*,another output
+experiments/pause-and-role.py,rest,page,3,other*,stops,,other*,another output
 experiments/pause-budget/check.py,another route,"page, loop",2,other*,other*,,other*,another output
 experiments/pause-budget/run.py,another route,"page, loop",2,other*,other*,,other*,another output
 experiments/pause-coverage/check.py,rest,,,,,,,no command that starts it
 experiments/pause-coverage/next.py,another route,,,,,,,needs a big list or sound
-experiments/pause-exchange/role_order.py,no such command,handed over,1,other*,other*,other*,other*,another output
+experiments/pause-exchange/role_order.py,no such command,handed over,1,other*,other*,other*,,another output
 experiments/pause-follow-through/check.py,no such command,handed over,1,,,,,does not open the table
 experiments/pause-prefix/check.py,another route,page,1,other,other,,,another output
 experiments/pause-prefix/run.py,added,"page, own words",1,other*,other*,,other*,another output
@@ -2907,7 +2907,7 @@ experiments/peak_choice.py,another route,page,1,,,,,does not run here
 experiments/peak_choice_check.py,another route,page,1,,,,,does not run here
 experiments/peak_returns.py,rest,page,1,,,,,does not run here
 experiments/peak_returns_check.py,sample,page,1,,,,,does not run here
-experiments/pending-beat/run.py,rest,"page, usual arguments",2,same,other,,other,another output
+experiments/pending-beat/run.py,rest,"page, usual arguments",2,same,other,,,another output
 experiments/pending-copy/check.py,rest,"page, usual arguments",3,other,other,,other,another output
 experiments/pending-copy/path_check.py,another route,"page, own words",2,other,other,,,another output
 experiments/pending-copy/paths.py,another route,"page, own words",2,other,other,,,another output
@@ -2917,11 +2917,11 @@ experiments/pending-stop/check.py,rest,page,2,other,other,,,another output
 experiments/period-change/check.py,sample of others,page,1,same,stops,other,,another output
 experiments/period-change/review.py,another route,page,1,same,other,,,another output
 experiments/period-change/run.py,rest,page,1,same,other,other,,another output
-experiments/personal-cycle/check.py,sample,page,1,other,stops,stops,other*,another output
-experiments/personal-cycle/run.py,sample,page,1,other,stops,stops,other*,another output
+experiments/personal-cycle/check.py,sample,page,1,other,stops,stops,other,another output
+experiments/personal-cycle/run.py,sample,page,1,other,stops,stops,other,another output
 experiments/phase-echo/echo.py,added,page,1,other,other*,stops,other*,another output
 experiments/phase-echo/grid.py,another route,page,1,,,,,does not open the table
-experiments/phase-echo/margin.py,added,page,1,other,other*,stops,stops*,another output
+experiments/phase-echo/margin.py,added,page,1,other,other*,stops,,another output
 experiments/phase-echo/scope.py,another route,"page, loop",1,other,other*,,other*,another output
 experiments/phase-echo/verify.py,another route,"page, loop",1,other,other*,,other*,another output
 experiments/phase-forecast.py,rest,"page, by hand",2,other,other,other,other,another output
@@ -2971,7 +2971,7 @@ experiments/plan-gaps/readers_packets.py,not run,,,,,,,needs a big list or sound
 experiments/plan-only/blind/01.py,rest,usual arguments,1,other,other,,other,another output
 experiments/plan-only/blind/02.py,rest,usual arguments,1,other,other,,other,another output
 experiments/plan-only/blind/04.py,rest,,,,,,,no command that starts it
-experiments/plan-only/blind/06.py,rest,usual arguments,1,other*,stops,,other*,another output
+experiments/plan-only/blind/06.py,rest,usual arguments,1,other*,stops,,other,another output
 experiments/plan-only/blind/18.py,sample,usual arguments,1,same,same,same,other,the same output
 experiments/plan-only/blind/20.py,sample,,,,,,,no command that starts it
 experiments/plan-only/blind/26.py,rest,usual arguments,1,same,same,,,the same output
@@ -3007,8 +3007,8 @@ experiments/precall-roll-frame/check.py,rest,page,1,other,other,other,,another o
 experiments/precall-roll-frame/check_pair_omission.py,added,page,1,other,other,other,,another output
 experiments/precall-roll-frame/score.py,rest,"page, own words",1,,,,,does not run here
 experiments/predictive-text/checks.py,on the way,"page, own words",2,other,other,,,another output
-experiments/predictive-text/run.py,rest,"page, usual arguments",2,other,other,,other,another output
-experiments/prefix-limit/check.py,likely,"page, usual arguments",6,other,other,,stops,another output
+experiments/predictive-text/run.py,rest,"page, usual arguments",2,other,other,,,another output
+experiments/prefix-limit/check.py,likely,"page, usual arguments",6,other,other,,other,another output
 experiments/prefix-limit/fixed.py,added,"page, usual arguments",3,other,other,,other,another output
 experiments/prefix-limit/grid-check.py,rest,"page, usual arguments",3,other,other,,other,another output
 experiments/prefix-limit/grid.py,rest,"page, usual arguments",3,other,other,,other,another output
@@ -3043,7 +3043,7 @@ experiments/prior-orientation/audit.py,rest,"page, own words, handed over",3,oth
 experiments/prior-orientation/cone.py,no such command,handed over,1,other*,other*,other*,other*,another output
 experiments/prior-orientation/rebuild.py,no such command,handed over,1,same,same,same,same,the same output
 experiments/prior_delay.py,another route,page,1,same,same,,,the same output
-experiments/projected-beat.py,rest,page,3,other*,stops,,stops*,another output
+experiments/projected-beat.py,rest,page,3,other*,stops,,other*,another output
 experiments/prolong.py,likely,page,2,other,other,other,,another output
 experiments/prolong_check.py,likely,page,1,other,other,other,,another output
 experiments/prolong_review.py,likely,page,4,other,other,other,,another output
@@ -3166,7 +3166,7 @@ experiments/received_run.py,another route,,,,,,,needs a big list or sound
 experiments/received_run_check.py,another route,,,,,,,needs a big list or sound
 experiments/receiver-listing/check.py,rest,page,2,other*,other*,,other*,another output
 experiments/receiver-listing/score.py,rest,page,2,other,other,,,another output
-experiments/receiver-motion/audit.py,another route,"page, loop",1,other*,other*,,stops*,another output
+experiments/receiver-motion/audit.py,another route,"page, loop",1,other*,other*,,,another output
 experiments/receiver-motion/search.py,another route,"page, loop",1,stops,stops,,,stops on a repaired table
 experiments/receiver-motion/verify.py,another route,"page, own words",1,,,,,does not run here
 experiments/receiver-overlap/pairs.py,sample,,,,,,,no command that starts it
@@ -3247,7 +3247,7 @@ experiments/recheck-s01-pair-order-restoration/check.py,rest,"page, usual argume
 experiments/recheck-s01-pair-order-restoration/score.py,rest,"page, usual arguments",3,same,other,,other,another output
 experiments/recheck-s01-two-mark-participation/check.py,rest,"page, usual arguments",3,same,other,,other,another output
 experiments/recheck-s01-two-mark-participation/score.py,sample,"page, usual arguments",3,same,other,,other,another output
-experiments/recheck-s07-click-compactness/annotation_coverage.py,added,usual arguments,1,other,other,,other,another output
+experiments/recheck-s07-click-compactness/annotation_coverage.py,added,usual arguments,1,other,other,,,another output
 experiments/recheck-s07-click-compactness/check.py,rest,,,,,,,no command that starts it
 experiments/recheck-s07-click-compactness/score.py,likely,,,,,,,no command that starts it
 experiments/recheck-s07-forward-first-click-cross-phase-attribution/score.py,rest,"page, own words",4,,,,,does not run here
@@ -3402,8 +3402,8 @@ experiments/return-horizon/listen.py,another route,,,,,,,needs a big list or sou
 experiments/return-horizon/replay.py,added,"page, own words",2,,,,,does not run here
 experiments/return-rate/audit.py,another route,page,4,same,other,,,another output
 experiments/return-rate/check.py,another route,page,1,same,other,,,another output
-experiments/return-reuse/audit.py,likely,"page, own words, handed over",3,other*,other*,other*,stops,another output
-experiments/return-reuse/check.py,likely,"page, own words, handed over",3,other,other,other,stops,another output
+experiments/return-reuse/audit.py,likely,"page, own words, handed over",3,other*,other*,other*,other,another output
+experiments/return-reuse/check.py,likely,"page, own words, handed over",3,other,other,other,,another output
 experiments/return-screen/check.py,another route,"page, loop",1,other*,other*,,other*,another output
 experiments/return-screen/score.py,another route,"page, loop",1,other*,other*,,other*,another output
 experiments/return-shape/bound.py,rest,"page, usual arguments",2,other,other,,other,another output
@@ -3486,23 +3486,23 @@ experiments/role-budget/refine.py,on the way,page,1,same,other*,,other*,another 
 experiments/role-budget/supported.py,on the way,page,1,same,other*,,other*,another output
 experiments/role-envelope/check.py,another route,page,2,other,stops,,stops,another output
 experiments/role-intervals/__main__.py,added,,,,,,,no command that starts it
-experiments/role-jump/check.py,sample of others,page,3,other,other,,other*,another output
+experiments/role-jump/check.py,sample of others,page,3,other,other,,other,another output
 experiments/role-jump/context.py,rest,page,1,other,other,,,another output
-experiments/role-jump/decide.py,another route,loop,1,other,other,,other*,another output
+experiments/role-jump/decide.py,another route,loop,1,other,other,,other,another output
 experiments/role-jump/guard.py,rest,usual arguments,1,other,other,,other,another output
-experiments/role-jump/model.py,another route,loop,1,other,other,,other*,another output
-experiments/role-jump/null.py,another route,loop,1,other,other,,other*,another output
+experiments/role-jump/model.py,another route,loop,1,other,other,,other,another output
+experiments/role-jump/null.py,another route,loop,1,other,other,,other,another output
 experiments/role-jump/refit.py,rest,page,1,other,other,,,another output
-experiments/role-jump/rotate.py,another route,"page, loop",1,other,other,,other*,another output
-experiments/role-jump/support.py,another route,loop,1,other,other,,other*,another output
+experiments/role-jump/rotate.py,another route,"page, loop",1,other,other,,other,another output
+experiments/role-jump/support.py,another route,loop,1,other,other,,other,another output
 experiments/role-jump/tight.py,another route,"page, loop",1,other*,other*,,other*,another output
 experiments/role-jump/transfer.py,rest,,,,,,,no command that starts it
-experiments/role-jump/weight.py,another route,loop,1,other,other,,other*,another output
+experiments/role-jump/weight.py,another route,loop,1,other,other,,other,another output
 experiments/role-ranks/check.py,likely,page,1,other,other,,other,another output
 experiments/role-ranks/run.py,likely,page,1,other,other,,other,another output
-experiments/role_clocks.py,rest,page,2,other*,stops,,stops*,another output
+experiments/role_clocks.py,rest,page,2,other*,stops,,other*,another output
 experiments/role_clocks_check.py,rest,page,1,other*,stops,,other*,another output
-experiments/role_delta/compare.py,likely,page,1,other,stops,stops,stops*,another output
+experiments/role_delta/compare.py,likely,page,1,other,stops,stops,other*,another output
 experiments/role_history.py,rest,page,1,other,other,,,another output
 experiments/role_history_check.py,rest,page,1,other,other,,,another output
 experiments/role_holdout.py,rest,"page, by hand",2,other,other,,,another output
@@ -3512,9 +3512,9 @@ experiments/role_horizon_check.py,rest,page,1,other,other,,,another output
 experiments/role_neighbours.py,rest,page,1,other,other,,,another output
 experiments/role_neighbours_check.py,another route,page,1,other,other,,,another output
 experiments/role_permutation.py,sample,page,1,other,other,,,another output
-experiments/role_recovery.py,rest,page,2,other*,stops,,stops*,another output
-experiments/role_recovery_views.py,rest,page,2,other*,stops,,stops*,another output
-experiments/role_recovery_views_check.py,likely,page,1,other*,stops,stops,stops*,another output
+experiments/role_recovery.py,rest,page,2,other*,stops,,other*,another output
+experiments/role_recovery_views.py,rest,page,2,other*,stops,,other*,another output
+experiments/role_recovery_views_check.py,likely,page,1,other*,stops,stops,other*,another output
 experiments/role_renaming.py,rest,page,1,other,other,,,another output
 experiments/role_transfer.py,rest,page,1,other,other,,,another output
 experiments/role_transfer_check.py,rest,page,1,other,other,,,another output
@@ -3532,8 +3532,8 @@ experiments/row_splice.py,rest,page,1,other,other,,,another output
 experiments/rubato.py,rest,page,3,other,other,,other,another output
 experiments/rubato_check.py,rest,page,1,other,other,,other,another output
 experiments/rubato_overlap.py,sample,page,3,,,,,does not open the table
-experiments/run-boundaries/check.py,likely,page,1,other,stops,stops,other*,another output
-experiments/run-boundaries/run.py,likely,page,1,other,stops,stops,other*,another output
+experiments/run-boundaries/check.py,likely,page,1,other,stops,stops,other,another output
+experiments/run-boundaries/run.py,likely,page,1,other,stops,stops,other,another output
 experiments/runs/2026-12-20-spectral-selection/audit.py,rest,page,1,other,other,,,another output
 experiments/runs/2026-12-20-spectral-selection/source.py,rest,page,1,same,same,,,the same output
 experiments/runs/2026-12-20-spectral-selection/verify.py,rest,page,1,same,other,,,another output
@@ -3638,7 +3638,7 @@ experiments/second_return_marks.py,another route,page,1,other,other,,,another ou
 experiments/second_sensor.py,rest,page,2,other,other,,,another output
 experiments/second_sensor_check.py,rest,page,1,other,other,,,another output
 experiments/second_table.py,another route,page,1,,,,,does not run here
-experiments/section_forecast.py,another route,"page, loop",2,other,other*,,other*,another output
+experiments/section_forecast.py,another route,"page, loop",2,other,other*,,,another output
 experiments/section_limit.py,another route,"page, loop",2,same,same*,,other*,the same output
 experiments/section_roster.py,rest,page,2,same,same*,,,the same output
 experiments/seed-audit/many.py,not run,,,,,,,needs a big list or sound
@@ -3676,13 +3676,13 @@ experiments/shape-risk/other.py,rest,,,,,,,no command that starts it
 experiments/shared-activity/check.py,rest,page,1,other,stops,other,,another output
 experiments/shared-activity/review.py,another route,page,1,same,other,,,another output
 experiments/shared-activity/run.py,rest,page,1,other,other,other,other,another output
-experiments/shared-script/local.py,on the way,page,1,same,same*,,stops*,the same output
+experiments/shared-script/local.py,on the way,page,1,same,same*,,other*,the same output
 experiments/shared-script/script.py,sample of others,page,1,same,same*,,,the same output
-experiments/shared-script/tolerance.py,likely,usual arguments,1,same,same*,,stops,the same output
+experiments/shared-script/tolerance.py,likely,usual arguments,1,same,same*,,other*,the same output
 experiments/shared-search/check.py,another route,,,,,,,needs a big list or sound
 experiments/shared-search/score.py,another route,,,,,,,needs a big list or sound
 experiments/shared-tempo-audit/field.py,rest,page,1,other,other,other,,another output
-experiments/shared-tempo-audit/field_challenge.py,rest,page,1,other*,other*,stops,other*,another output
+experiments/shared-tempo-audit/field_challenge.py,rest,page,1,other*,other*,stops,,another output
 experiments/shared-tempo-audit/field_check.py,rest,page,1,other,other,other,,another output
 experiments/shared_drift.py,rest,page,1,other,other,,,another output
 experiments/shared_error.py,rest,page,2,other*,other*,,other*,another output
@@ -3714,7 +3714,7 @@ experiments/silent-companion/score.py,rest,page,1,same,other,,,another output
 experiments/silent-sleep/check.py,rest,page,1,same,other,,,another output
 experiments/silent-sleep/score.py,rest,page,1,same,other,,,another output
 experiments/silent_repeat.py,rest,page,1,other,other,other,,another output
-experiments/single-tag-edits/check.py,another route,"page, loop",1,other*,other*,,other*,another output
+experiments/single-tag-edits/check.py,another route,"page, loop",1,other*,other*,,,another output
 experiments/single-tag-edits/edit.py,sample,"page, loop",2,other*,other*,,,another output
 experiments/single_mark.py,another route,,,,,,,needs a big list or sound
 experiments/six-in-mixtures/choose.py,another route,page,1,,,,,does not run here
@@ -3870,10 +3870,10 @@ experiments/stillness_check.py,likely,page,1,other,other,,,another output
 experiments/stop-other-sea/far.py,another route,"page, own words",2,,,,,does not run here
 experiments/stop-schedules/check.py,another route,loop,1,,,,,does not open the table
 experiments/stretch-change/recount.py,sample,page,1,other,other,,,another output
-experiments/stretch-change/score.py,likely,page,1,other,other,,stops,another output
+experiments/stretch-change/score.py,likely,page,1,other,other,,,another output
 experiments/stretch.py,rest,page,1,other,other,,,another output
 experiments/stroke-clock/anchors.py,another route,page,1,other,other,,,another output
-experiments/stroke-clock/artifact.py,another route,"page, loop",1,other*,other*,,stops*,another output
+experiments/stroke-clock/artifact.py,another route,"page, loop",1,other*,other*,,other*,another output
 experiments/stroke-clock/mask.py,rest,page,1,other,other,,,another output
 experiments/stroke-clock/score.py,sample,page,1,other,other,,,another output
 experiments/stroke-clock/verify.py,rest,page,1,other,other,,,another output
@@ -3898,9 +3898,9 @@ experiments/sun-clock/sunclock.py,another route,page,8,,,,,does not run here
 experiments/superposed_lead.py,another route,,,,,,,needs a big list or sound
 experiments/surely-other/after.py,another route,loop,1,,,,,does not run here
 experiments/surface-ceiling/check.py,another route,loop,1,other,other,,,another output
-experiments/surface-ceiling/surface.py,another route,"page, loop",1,other*,other*,,stops*,another output
+experiments/surface-ceiling/surface.py,another route,"page, loop",1,other*,other*,,,another output
 experiments/surface-order/check.py,likely,page,2,other*,other*,,,another output
-experiments/surface-order/dates.py,likely,usual arguments,1,other,other,,other,another output
+experiments/surface-order/dates.py,likely,usual arguments,1,other,other,,,another output
 experiments/surface-order/score.py,likely,page,4,other,other,,,another output
 experiments/surface_chorus.py,rest,page,1,same,other,,,another output
 experiments/surface_chorus_check.py,rest,page,1,same,other,,,another output
@@ -3915,11 +3915,11 @@ experiments/swim-rhythm/bouts.py,on the way,page,1,same,other,,,another output
 experiments/swim-rhythm/check.py,sample of others,page,1,same,other,,,another output
 experiments/swim-rhythm/score.py,rest,page,2,same,other,,,another output
 experiments/swing.py,sample,page,1,other,other,,,another output
-experiments/switch-cuts/anchor_posthoc.py,no such command,by hand,1,other*,other*,other*,other*,another output
-experiments/switch-cuts/compare.py,no such command,by hand,1,other*,other*,other*,other*,another output
+experiments/switch-cuts/anchor_posthoc.py,no such command,by hand,1,other*,other*,other*,,another output
+experiments/switch-cuts/compare.py,no such command,by hand,1,other*,other*,other*,,another output
 experiments/switch-cuts/score.py,likely,"page, by hand",2,other*,other*,,other*,another output
 experiments/switch-cuts/support.py,no such command,handed over,1,other,other,other,other,another output
-experiments/switch-cuts/verification.py,no such command,by hand,1,other*,other*,other*,other*,another output
+experiments/switch-cuts/verification.py,no such command,by hand,1,other*,other*,other*,,another output
 experiments/switch-keys/check.py,rest,page,1,same,other*,,other*,another output
 experiments/switch-keys/run.py,rest,page,1,other,other,,,another output
 experiments/switch_distribution.py,another route,"page, loop",1,other,other*,other*,other*,another output
@@ -3967,12 +3967,12 @@ experiments/tempo-agreement-windows/score.py,likely,page,1,other,other,slow,,ano
 experiments/tempo-class/after_review.py,on the way,page,1,other,other,,,another output
 experiments/tempo-class/check.py,likely,page,1,slow,slow,,,too slow
 experiments/tempo-class/score.py,likely,"page, by hand",2,same,same,,,the same output
-experiments/tempo-merge/check.py,rest,"page, usual arguments",3,same,same,same,other*,the same output
-experiments/tempo-merge/coarse.py,another route,page,1,other,other,,other*,another output
-experiments/tempo-merge/coarse_check.py,another route,page,1,same,same,,other*,the same output
-experiments/tempo-merge/run.py,rest,"page, usual arguments",5,other,other,,other*,another output
-experiments/tempo-merge/time_check.py,another route,page,1,same,same,,other*,the same output
-experiments/tempo-merge/uncertainty.py,another route,page,1,other,other,,other*,another output
+experiments/tempo-merge/check.py,rest,"page, usual arguments",3,same,same,same,same,the same output
+experiments/tempo-merge/coarse.py,another route,page,1,other,other,,other,another output
+experiments/tempo-merge/coarse_check.py,another route,page,1,same,same,,same,the same output
+experiments/tempo-merge/run.py,rest,"page, usual arguments",5,other,other,,other,another output
+experiments/tempo-merge/time_check.py,another route,page,1,same,same,,same,the same output
+experiments/tempo-merge/uncertainty.py,another route,page,1,other,other,,other,another output
 experiments/tempo-momentum/posthoc_recount.py,likely,page,1,other,other,,other,another output
 experiments/tempo-momentum/recount.py,likely,page,1,other,other,,,another output
 experiments/tempo-momentum/review_fix.py,on the way,page,1,other,other,,,another output
@@ -3992,7 +3992,7 @@ experiments/tempo-roles/run.py,likely,page,1,other,other,other,other,another out
 experiments/tempo-weights/check.py,likely,page,1,other,other,other,,another output
 experiments/tempo-weights/extra.py,on the way,page,1,other,other,other,,another output
 experiments/tempo-weights/run.py,sample,page,1,other,other,,,another output
-experiments/tempo_census.py,another route,"page, loop",3,other*,other*,,other*,another output
+experiments/tempo_census.py,another route,"page, loop",3,other*,other*,,,another output
 experiments/tempo_following.py,rest,page,2,same,same,,,the same output
 experiments/tempo_midpoint.py,sample,page,1,other,other,,,another output
 experiments/tempo_midpoint_check.py,sample,page,1,other,other,,,another output
@@ -4032,26 +4032,26 @@ experiments/third-coda/credit.py,added,"page, own words, handed over",2,other,ot
 experiments/third-coda/fetch.py,on the way,page,7,same,same,,,the same output
 experiments/third-coda/first_interval.py,added,"page, own words, handed over",2,other,other,other,other,another output
 experiments/third-coda/joint_credit.py,added,"page, own words",1,,,,,does not run here
-experiments/third-coda/opening.py,added,"page, own words, handed over",2,other,other,other,other,another output
+experiments/third-coda/opening.py,added,"page, own words, handed over",2,other,other,other,,another output
 experiments/third-coda/pair_path.py,on the way,page,1,other,other,other,,another output
 experiments/third-coda/paths061.py,on the way,page,1,other,other,other,,another output
 experiments/third-coda/quick.py,likely,"page, by hand",2,other,other,,,another output
 experiments/third-coda/replay.py,on the way,,,,,,,not started
-experiments/third-coda/verify.py,sample,page,1,same*,same*,same*,same*,the same output
-experiments/third-coda/verify_causal_path.py,on the way,page,1,other*,other*,stops,other*,another output
+experiments/third-coda/verify.py,sample,page,1,same*,same*,same*,,the same output
+experiments/third-coda/verify_causal_path.py,on the way,page,1,other*,other*,stops,,another output
 experiments/third-coda/verify_credit.py,on the way,page,1,slow,slow,,,too slow
-experiments/third-coda/verify_delivery.py,another route,"page, loop",1,stops,stops,stops,stops*,stops on a repaired table
+experiments/third-coda/verify_delivery.py,another route,"page, loop",1,stops,stops,stops,,stops on a repaired table
 experiments/third-coda/verify_depth.py,rest,page,1,same,same,,,the same output
-experiments/third-coda/verify_first.py,on the way,page,1,stops,stops,stops,stops*,stops on a repaired table
-experiments/third-coda/verify_forecasts.py,on the way,page,1,other*,other*,stops,stops*,another output
+experiments/third-coda/verify_first.py,on the way,page,1,stops,stops,stops,,stops on a repaired table
+experiments/third-coda/verify_forecasts.py,on the way,page,1,other*,other*,stops,,another output
 experiments/third-coda/verify_geometry.py,likely,page,1,same,same,,,the same output
-experiments/third-coda/verify_limits.py,on the way,page,1,other*,other*,stops,stops*,another output
-experiments/third-coda/verify_opening.py,on the way,page,1,other*,other*,stops,other*,another output
-experiments/third-coda/verify_pair_path.py,on the way,page,1,other*,other*,stops,other*,another output
+experiments/third-coda/verify_limits.py,on the way,page,1,other*,other*,stops,,another output
+experiments/third-coda/verify_opening.py,on the way,page,1,other*,other*,stops,,another output
+experiments/third-coda/verify_pair_path.py,on the way,page,1,other*,other*,stops,,another output
 experiments/third-coda/verify_paths061.py,likely,page,1,stops,stops,stops,,stops on a repaired table
 experiments/third-coda/verify_spectrum.py,likely,page,1,same,same,,,the same output
 experiments/third-coda/verify_stretch.py,likely,page,1,stops,stops,stops,,stops on a repaired table
-experiments/third-coda/verify_three.py,on the way,page,1,stops,stops,stops,stops*,stops on a repaired table
+experiments/third-coda/verify_three.py,on the way,page,1,stops,stops,stops,,stops on a repaired table
 experiments/third-coda/verify_voices.py,sample,page,1,same,same,,,the same output
 experiments/third-coda/weight_limits.py,added,"page, own words, handed over",2,other,other,other,other,another output
 experiments/third-entry/boundaries.py,likely,page,1,other,other*,stops,,another output
@@ -4071,11 +4071,11 @@ experiments/third-extension/bounds.py,another route,"page, own words",2,,,,,does
 experiments/third-extension/controls.py,another route,"page, own words",2,,,,,does not run here
 experiments/third-fingerprint/run.py,likely,"page, by hand",2,other,other*,,,another output
 experiments/third-form/check.py,sample,"page, usual arguments",2,other*,other*,,other*,another output
-experiments/third-form/score.py,rest,"page, usual arguments",2,other,other,,stops,another output
+experiments/third-form/score.py,rest,"page, usual arguments",2,other,other,,other,another output
 experiments/third-listener/social.py,rest,,,,,,,no command that starts it
 experiments/third-listener/sources.py,added,,,,,,,no command that starts it
 experiments/third-phase/check.py,likely,"loop, usual arguments",1,same,other,,other,another output
-experiments/third-phase/credit.py,likely,"loop, usual arguments",1,same,other,,other,another output
+experiments/third-phase/credit.py,likely,"loop, usual arguments",1,same,other,,,another output
 experiments/third-phase/depth.py,another route,loop,1,other,other,,,another output
 experiments/third-phase/score.py,added,"loop, usual arguments",1,other,other,,other,another output
 experiments/third-phase/threshold.py,another route,loop,1,other,other,,,another output
@@ -4171,13 +4171,13 @@ experiments/timing_collisions.py,rest,page,1,other,other,,,another output
 experiments/together-again/recount.py,another route,"loop, own words",1,,,,,does not run here
 experiments/towards-buzz/recount.py,another route,,,,,,,needs a big list or sound
 experiments/track-persistence/evaluate.py,another route,"page, own words",3,,,,,does not run here
-experiments/track_clock.py,another route,"page, loop",2,same,other*,,other*,another output
-experiments/track_credit.py,rest,page,1,other,other*,,other*,another output
+experiments/track_clock.py,another route,"page, loop",2,same,other*,,,another output
+experiments/track_credit.py,rest,page,1,other,other*,,,another output
 experiments/track_drift.py,another route,page,1,,,,,does not run here
-experiments/track_input.py,rest,page,1,same,other*,,other*,another output
-experiments/track_refit.py,another route,"page, loop",3,same,other*,,other*,another output
+experiments/track_input.py,rest,page,1,same,other*,,,another output
+experiments/track_refit.py,another route,"page, loop",3,same,other*,,,another output
 experiments/track_rejection.py,another route,,,,,,,needs a big list or sound
-experiments/track_roles.py,another route,"page, loop",2,same,other*,,other*,another output
+experiments/track_roles.py,another route,"page, loop",2,same,other*,,,another output
 experiments/train-clock/audit.py,not run,,,,,,,see commands-late.csv
 experiments/transfer_check.py,likely,usual arguments,1,same,same,,other,the same output
 experiments/transit-dive-boundaries/depth.py,another route,loop,1,,,,,does not run here
@@ -4202,7 +4202,7 @@ experiments/turn-ceiling/minimum.py,another route,"page, own words, handed over"
 experiments/turn-clock-race/check.py,another route,"page, own words",2,same,same,,,the same output
 experiments/turn-clock-race/review_check.py,rest,"page, by hand",2,same,same,,,the same output
 experiments/turn-clock-race/score.py,another route,"page, own words",2,same,same,,,the same output
-experiments/turn-clock/audit.py,added,"page, loop, usual arguments",1,other,stops,,stops,another output
+experiments/turn-clock/audit.py,added,"page, loop, usual arguments",1,other,stops,,,another output
 experiments/turn-clock/check.py,rest,"loop, usual arguments",1,other,other,,other,another output
 experiments/turn-clock/comparison.py,added,"loop, usual arguments",1,other,other,,other,another output
 experiments/turn-clock/fork.py,rest,"loop, usual arguments",1,other,other,,other,another output
@@ -4220,7 +4220,7 @@ experiments/turn-excess/check.py,rest,page,1,other,other,,,another output
 experiments/turn-excess/score.py,another route,"page, loop",2,other,other,,,another output
 experiments/turn-mirror/check.py,another route,,,,,,,needs a big list or sound
 experiments/turn-mirror/run.py,another route,page,1,,,,,does not run here
-experiments/turn-reversal-placebo/check.py,rest,page,1,same*,same*,,stops*,the same output
+experiments/turn-reversal-placebo/check.py,rest,page,1,same*,same*,,,the same output
 experiments/turn-reversal-placebo/score.py,on the way,page,2,other,other,,,another output
 experiments/turn_clock.py,added,"page, own words",1,,,,,does not run here
 experiments/turn_credit.py,added,"page, own words",1,,,,,does not run here
@@ -4246,15 +4246,15 @@ experiments/turns-elsewhere/elsewhere.py,another route,page,6,,,,,does not run h
 experiments/turns-elsewhere/later.py,another route,page,1,,,,,does not run here
 experiments/turns-elsewhere/twins.py,another route,"page, own words",1,,,,,does not run here
 experiments/turns_boundaries.py,sample,page,1,other,other,other,,another output
-experiments/turns_boundaries_check.py,likely,page,1,same*,same*,,same*,the same output
-experiments/turns_long.py,rest,page,1,other,stops,stops,stops*,another output
-experiments/turns_long_check.py,rest,page,1,other,stops,stops,stops*,another output
-experiments/turns_motion.py,sample,page,1,other,stops,stops,stops*,another output
-experiments/turns_motion_check.py,rest,page,1,other,stops,,stops*,another output
-experiments/turns_onset.py,on the way,page,1,stops,stops,,stops*,stops on a repaired table
-experiments/turns_onset_check.py,rest,page,1,stops,stops,stops,stops,stops on a repaired table
-experiments/turns_rhythm.py,on the way,page,1,other,stops,,stops*,another output
-experiments/turns_rhythm_check.py,rest,page,1,other,stops,,stops*,another output
+experiments/turns_boundaries_check.py,likely,page,1,same*,same*,,,the same output
+experiments/turns_long.py,rest,page,1,other,stops,stops,,another output
+experiments/turns_long_check.py,rest,page,1,other,stops,stops,,another output
+experiments/turns_motion.py,sample,page,1,other,stops,stops,other,another output
+experiments/turns_motion_check.py,rest,page,1,other,stops,,other,another output
+experiments/turns_onset.py,on the way,page,1,stops,stops,,other,stops on a repaired table
+experiments/turns_onset_check.py,rest,page,1,stops,stops,stops,same,stops on a repaired table
+experiments/turns_rhythm.py,on the way,page,1,other,stops,,,another output
+experiments/turns_rhythm_check.py,rest,page,1,other,stops,,,another output
 experiments/twin_start.py,rest,page,2,other,other,,,another output
 experiments/twin_start_check.py,sample,page,2,other*,other*,,,another output
 experiments/two-animals-tempo/check.py,likely,page,1,other,other,other,,another output
@@ -4370,8 +4370,8 @@ experiments/vowel_move.py,sample,page,5,other,other,other,other,another output
 experiments/vowel_move_check.py,sample,page,2,other,other,,other,another output
 experiments/vowel_switch.py,rest,page,1,slow,slow,slow,,too slow
 experiments/vowel_switch_check.py,rest,page,1,other,other,other,other,another output
-experiments/w01-single-use/analyze.py,rest,page,1,other*,other*,stops,stops*,another output
-experiments/w01-single-use/recount.py,rest,page,1,other*,other*,stops,stops*,another output
+experiments/w01-single-use/analyze.py,rest,page,1,other*,other*,stops,other*,another output
+experiments/w01-single-use/recount.py,rest,page,1,other*,other*,stops,other*,another output
 experiments/w01_birth_rival.py,another route,page,2,,,,,does not open the table
 experiments/w01_birth_rival_check.py,another route,"page, own words",3,,,,,does not open the table
 experiments/w01_birth_rival_diag.py,another route,"page, own words",2,,,,,does not open the table

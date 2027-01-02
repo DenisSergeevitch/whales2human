@@ -108,6 +108,13 @@ with 4 and 26 movable. Beating displaced calls can coexist with
 predicting worse than the focal history. P was already nearer A than
 Q was in 81 of 147 cases, though P sometimes overlapped A.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with [every click of S19A listed
+once](../../experiments/s19a-rows/README.md) 125 of the 1,999 shifts do
+as well (tail .063), above the .05 of the plan. With the joined codas
+cut apart too 97 do (.049).
+
 [Post hoc check](../../experiments/coda-midpoint/shift-check.md).
 Average over every possible offset in each run. Positive savings favor
 the true order. For the last two rows rebuild the shifts on the same

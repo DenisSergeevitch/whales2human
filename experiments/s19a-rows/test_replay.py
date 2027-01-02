@@ -1,7 +1,8 @@
 """Checks on a small made-up repository that replay.py compares only what ends well on the published table, with the same
-commands in the first list and in the one of January. Run from anywhere with Python 3.11 or
-later: python3 experiments/s19a-rows/test_replay.py"""
+commands in the first list and in the one of January, and that a list by line names the same codas where rows have gone or are sorted
+anew. Run from anywhere with Python 3.11 or later: python3 experiments/s19a-rows/test_replay.py"""
 import csv
+import hashlib
 import importlib.util
 import re
 import shutil
@@ -74,6 +75,21 @@ ROWS = {
 OWN = {"keeps": "import sys\nfrom pathlib import Path\nkept=Path.home()/'kept'\nif not kept.exists(): kept.write_text(open(sys.argv[1]).read())\nprint(kept.read_text())\n",
        "given": "import sys\nprint(open(sys.argv[2]).read())\n"}                                                        # the first reads the table once, in its first run
 ID = {name: str(i) for i, name in enumerate(ROWS, 1)}
+# a table of six codas, line 2 to 7, a list that names two pairs of them by line, and tables where codas 12 and 14 have gone or where all stand the other way round
+CODAS = {"names": "11 12 13 14 15 16", "fix/without": "11 13 15 16", "fix/linked": "16 15 14 13 12 11"}
+PAIRS = "table,line,other_line,click_twice\nS19A,4,6,\nS19A,5,7,\ndialogues,4,6,\n"
+LISTED = """import csv, hashlib, sys
+from pathlib import Path
+pairs = Path(__file__).parents[1] / 'tools/coda-pairs.csv'
+if hashlib.sha256(pairs.read_bytes()).hexdigest() != '{}': sys.exit('another list')
+rows = list(csv.DictReader(open(sys.argv[1], newline='')))
+for p in csv.DictReader(open(pairs, newline='')):
+    if p['table'] == 'S19A': print(*(rows[int(p[c]) - 2]['codaNUM2018'] for c in ('line', 'other_line')))
+"""
+PINNED = "import csv, sys\nprint(list(csv.DictReader(open(sys.argv[1], newline='')))[6 - 2]['codaNUM2018'])\n"
+PARTLY = "import csv, sys\nrows = list(csv.DictReader(open(sys.argv[1], newline='')))\nprint(len(rows))\nprint(rows[5 - 2]['codaNUM2018'])\n"
+STARTS = "import runpy, sys\nsys.argv = sys.argv[1:]\nrunpy.run_path(sys.argv[0], run_name='__main__')\n"
+GOES = "program,where,part\nexperiments/pinned.py,experiments/pinned.py:2,\nexperiments/partly.py,experiments/partly.py:4,the coda that it prints\n"
 NEEDS, INTENDED = {"after": ID["first"], "takes": ID["gives"], "behind": ID["late"], "given": ID["hands"]}, {ID["meant"]: 3, ID["ends"]: 1, ID["breaks"]: 1}
 ARGUMENTS = {"words": " 'one tag'"} | dict.fromkeys(("first", "after", "gives", "takes", "file", "hands", "given"), " $O/made.txt")
 
@@ -85,7 +101,7 @@ def row(name):
 
 with tempfile.TemporaryDirectory() as t:
     repo, work, originals = (Path(t).resolve() / n for n in ("repo", "work", "originals"))
-    for p in (repo / "tools", repo / "experiments/s19a-rows", work / "names", work / "fix/clicks", work / "fix/both", work / "w/home", originals):
+    for p in (repo / "tools", repo / "experiments/s19a-rows", *(work / n for n in ("names", "fix/clicks", "fix/both", "fix/without", "fix/linked", "w/home")), originals):
         p.mkdir(parents=True)
     (repo / "tools/rerun.py").write_bytes((ROOT / "tools/rerun.py").read_bytes())
     text = (ROOT / "experiments/s19a-rows/replay.py").read_text()
@@ -93,6 +109,9 @@ with tempfile.TemporaryDirectory() as t:
     (repo / "experiments/s19a-rows/replay.py").write_text(text.replace("\nINTENDED = {}", f"\nINTENDED = {INTENDED}"))
     for name, (body, *_) in ROWS.items():
         (repo / f"experiments/{name}.py").write_text(OWN.get(name, READ + body + "\n"))
+    for name, its in (("renumber.py", (ROOT / "experiments/s19a-rows/renumber.py").read_text()), ("own-lines.csv", GOES), ("../partly.py", PARTLY), ("../unseen.py", PARTLY),
+                      ("../listed.py", LISTED.format(hashlib.sha256(PAIRS.encode()).hexdigest())), ("../pinned.py", PINNED), ("../starts.py", STARTS), ("../../tools/coda-pairs.csv", PAIRS)):
+        (repo / "experiments/s19a-rows" / name).write_text(its)
     for name, more, names in (("commands.csv", ("without",), ROWS), ("commands-late.csv", ("linked", "page", "note"), ())):
         with open(repo / "experiments/s19a-rows" / name, "w", newline="") as f:
             w = csv.DictWriter(f, ("id", "program", "arguments", "how", "seconds", "clicks", "both", "exact", "needs", "prints_to", "reads", *more), restval="")
@@ -108,7 +127,18 @@ with tempfile.TemporaryDirectory() as t:
     spec.loader.exec_module(tool)
     for folder, table in (("names", "1\n2\n3\n"), ("fix/clicks", "1\n2\n4\n"), ("fix/both", "1\n2\n4\n")):
         (work / folder / "S19A.csv").write_text(table)
-    tool.trees(work / "names", {n: work / "fix" / n for n in ("clicks", "both")}, work)
+    spec = importlib.util.spec_from_file_location("renumber", ROOT / "experiments/s19a-rows/renumber.py")
+    renumber = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(renumber)
+    for folder, codas in CODAS.items():
+        (work / folder / "codas.csv").write_text("\n".join(["codaNUM2018", *codas.split()]) + "\n")
+        made = renumber.renumber(PAIRS, *(renumber.numbers(work / f / "codas.csv") for f in ("names", folder)))
+        assert made == {"names": (PAIRS, 0, 0), "fix/without": ("table,line,other_line,click_twice\nS19A,3,4,\ndialogues,4,6,\n", 1, 1),
+                        "fix/linked": ("table,line,other_line,click_twice\nS19A,5,3,\nS19A,4,2,\ndialogues,4,6,\n", 2, 0)}[folder], made
+        if folder != "names":
+            (work / "lists" / folder[4:] / "tools").mkdir(parents=True)
+            (work / "lists" / folder[4:] / "tools/coda-pairs.csv").write_text(made[0])
+    tool.trees(work / "names", {n: work / "fix" / n for n in ("clicks", "both")}, work)                                # replay.py makes the other two, with their lists
     for copy in (work / "repo", work / "w/repo"):
         subprocess.run(["git", "clone", "-q", repo, copy], check=True)
     (work / "made-by-replay").write_text("")
@@ -137,4 +167,17 @@ with tempfile.TemporaryDirectory() as t:
             w.writeheader()
             w.writerows(keep)
     check("commands-late.csv", "--late")
+    with open(first, "w", newline="") as f:
+        w = csv.DictWriter(f, ("id", "program", "arguments", "how", "seconds", "clicks", "both", "exact", "needs", "prints_to", "reads", "without"), restval="")
+        w.writeheader()
+        w.writerows({"id": i, "program": f"experiments/{name}.py", "arguments": f"{given}$D/codas.csv", "seconds": 9, "without": "other" if name == "listed" else ""}
+                    for i, (name, given) in enumerate((("listed", ""), ("pinned", ""), ("partly", ""), ("starts", "experiments/pinned.py "), ("unseen", "")), 1))
+    away, part = "not compared. experiments/pinned.py goes by line (experiments/pinned.py:2), and here other rows stand there", \
+                 "other  Goes by line and names other rows here: the coda that it prints (experiments/partly.py:4)"
+    unseen = "other  We have not looked whether it goes by line"                       # no word for these two tables in the lists, and not in own-lines.csv
+    for name, given, expected in (("listed", "", "  without: other\n    @@ -2 +1,0 @@\n    -14 16\n  linked: same\n"), ("pinned", "", f"  without: {away}\n  linked: {away}\n"),
+                                  ("starts", "experiments/pinned.py ", f"  without: {away}\n  linked: {away}\n"),
+                                  *((name, "", f"  without: {said}\n    6\n    4\n    14\n    16\n  linked: {said}\n    14\n    13\n") for name, said in (("partly", part), ("unseen", unseen)))):
+        r = subprocess.run([sys.executable, repo / "experiments/s19a-rows/replay.py", originals, work, f"experiments/{name}.py", "--tables", "without,linked"], cwd=t, capture_output=True, text=True)
+        assert r.returncode == 0 and r.stdout.endswith(f"experiments/{name}.py {given}$D/codas.csv\n" + expected), r.stdout + r.stderr
 print("ok")

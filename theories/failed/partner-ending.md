@@ -131,6 +131,13 @@ A helps now, 117.77 to 113.88 ms (94.24 to 90.47 ms), where it had cost
 1.72 ms. That is still worse than the context alone (84.07 and 80.79
 ms), so the answer stays.
 
+*Added 2 January 2027 by @sergey-nechaev
+([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+with a weight of .05 A saves 1.44 ms with every click listed once, and
+4.32 ms with the joined codas cut apart at the starts from the gaps, but
+costs 1.92 ms with [the starts that S01
+has](../../experiments/s19a-rows/README.md). The answer stays.
+
 For 232 cases, we could substitute another opening from the same
 section and ordered role pair while respecting the 50 ms budget.
 Averaging 901 such substitutions first within target, then date,

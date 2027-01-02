@@ -23,6 +23,8 @@ In start order within REC, pair rows 1–2, 3–4 and so on. Require one mark pe
 
 For switches, error rose 5.2% vs equal pace. Excluding 061b turned this into a 1.5% gain. As DenisSergeevitch noted in review, excluding 106a instead gives a 3.9% gain. The direction is unstable with only 12 switches. Keeping only one per REC raised error 6.5%. Starting one row later raised error 47.4% (14/28 ranks correct). Without overlap inside pairs it rose 31.7% on four cases. At sw061b001_3872 rows 102,101 to 104,103 the ratio even reversed. With unchanged types the 70.3% reduction fell to 9.3% one row later (54/64). The fixed grouping matters.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):* leaving out 106a no longer gives a gain with [the rows of S19A repaired](../../experiments/s19a-rows/README.md): the error rises by 2.3% with every click listed once, and by 6.2% with the joined codas cut apart too. Only without 061b a gain is left (0.8% and 7.7%). On all switches the error rises by 9.6% (10 switches) and 9.7% (13).
+
 Shuffle normalized values within REC, role, type and count, holding boundaries fixed and rebuilding exposures (499 draws, seed 1701). Each primary case had at least one row in a nonsingleton group. Relative error reduction averaged −32.0% on switches (central 95% −76.1 to +2.5%) and −3.8% without switches (−50.2 to +33.4%). This destroys within-role continuity too. These are conditional comparisons, not confidence intervals.
 
 ## Reversals and transitions

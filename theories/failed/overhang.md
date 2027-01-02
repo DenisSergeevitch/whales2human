@@ -94,6 +94,14 @@ together but can break their alignment with movement.
   Weighting each return equally saved 0.0151 later and lost 0.0869
   early. Removing disputed May sheets 140b/27 and 143a/8 saved
   0.0053 on 77 later returns, still worse than B alone.
+
+  *Added 2 January 2027 by @sergey-nechaev
+  ([#5696](https://github.com/DenisSergeevitch/whales2human/pull/5696)):*
+  with [the joined codas of S19A cut
+  apart](../../experiments/s19a-rows/README.md) the largest gain comes
+  from dropping 26 March (+0.1238), and dropping only the scores of 2
+  March leaves a gain of 0.0687. With the starts that S01 has these are
+  0.1405 and 0.0804.
 - **One long wait.** In [S19A](../../SOURCES.md#s19a-retagged-deployment)
   lines 3125, 3126 and 3128, A’s last mark preceded B’s. The reset shortened
   the forecast from 3.567 to 3.358 s. B returned after 8.985 s.
