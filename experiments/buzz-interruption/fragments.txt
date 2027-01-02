@@ -1,0 +1,15 @@
+S299R distinct fragments 1462 linked 1462
+sw17_182a distinct RC 504 flagged 83 unlinked 7
+sw17_182b distinct RC 350 flagged 63 unlinked 10
+sw17_186a distinct RC 839 flagged 110 unlinked 75
+sw17_186b distinct RC 618 flagged 174 unlinked 0
+mode groups n recent neg H C F H-F C-F old-F future-F old-both
+linked removed 35 changed target 152
+linked     7 3820 1009  0 448.16836 448.83343 449.01854 -0.85018 -0.185108 +0.35421 -0.11447 -0.19073
+recent coefficients +1.2537 +0.3023 +0.2704 +0.5624 +0.7274 +0.5390 +1.1153
+original   7 3820 1009  0 445.50635 446.13724 446.32070 -0.81435 -0.183458 +0.36048 -0.11520 -0.18856
+short removed 1 changed target 1483
+short      7 3854 1010  0 450.41022 451.15696 451.35394 -0.94372 -0.196980 +0.35774 -0.10458 -0.19585
+recent coefficients +1.3259 +0.3614 +0.2895 +0.6344 +0.8471 +0.6351 +1.2043
+original   7 3854 1010  0 449.25331 450.01815 450.21837 -0.96506 -0.200222 +0.34942 -0.10913 -0.19897
+interval scans and QR agree.
