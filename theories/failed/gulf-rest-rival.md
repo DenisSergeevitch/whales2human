@@ -8,6 +8,6 @@ T-4386 held that more echo lines sink 6 to 18 minutes after a call than after ot
 
 This test used Gulf marks at least 6 hours from every T-4386 scored encounter, on UTC dates those encounters did not use. The primary comparison was fixed before scoring: other moments whose echo lines had come up in the previous 15 minutes and that were as quiet or quieter in the previous 6.
 
-The difference is small and its interval includes zero. The unmatched side count is also small, +.028. None of the 53 chosen marks was reviewed by eye. T-4386 had already seen little after marks the eye struck out. So this failure does not by itself retire the unmatched finding on eye-checked calls. It does retire the claim that these leftover marks add to a like moment of rest.
+The difference is small and its interval includes zero. The unmatched side count is +.028 on the 53 eligible encounters and +.009 on the same 50 encounters as the primary score. None of the 53 chosen marks was reviewed by eye. T-4386 had already seen little after marks the eye struck out. So this failure does not by itself retire the unmatched finding on eye-checked calls. It does retire the claim that these leftover marks add to a like moment of rest.
 
 **Still open.** A blind look at these 53 marks, then the same score on marks the eye takes for calls. Tags that separate caller from listener. The cross-ocean test in draft [#5023](https://github.com/DenisSergeevitch/whales2human/pull/5023).

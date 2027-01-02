@@ -1,6 +1,6 @@
 # Reproduce the findings
 
-[T-5546 · Leftover Gulf marks and rest-and-quiet moments](gulf-phase-rival/README.md) · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · +.019 (−.050 to +.089) on 50 encounters. From the tables, `python3 experiments/gulf-phase-rival/hold.py experiments/gulf-phase-rival/tables` and `python3 experiments/gulf-phase-rival/recount_pieces.py`.
+[T-5546 · Leftover Gulf marks and rest-and-quiet moments](gulf-phase-rival/README.md) · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · +.019 (−.050 to +.089) on 50 encounters. From the tables, `python3 experiments/gulf-phase-rival/hold.py experiments/gulf-phase-rival/tables`, `python3 experiments/gulf-phase-rival/recount_pieces.py` and `python3 experiments/gulf-phase-rival/describe.py`.
 
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
