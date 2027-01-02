@@ -8,8 +8,6 @@
 
 [T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
 
-[T-5844 · Third-role opportunities counted once](third-once.md) · [#5844](https://github.com/DenisSergeevitch/whales2human/pull/5844) · At most 45 of 188 coexist, below 30 per class. With 15 close and 30 farther, 99.906% of selections favor close starts but the range is −10.00 to +56.67 points.
-
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
@@ -18,6 +16,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [T-5595 · Does the form of a coda tell who calls next?](next-caller-form.md) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · A published score of .607 comes back at .600, and at .602 with the other whales' calls moved. Inside one caller and recording .542 is left, undecided.
 [How much of a rapid series could precede the next voice?](fast-entries.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Two of three remaining starts predate the ending. [Short gaps and their order lost as forecasts](../failed/fast-four.md); no near-reversal at comparable wearer timing.
+
+[T-5844 · Third-role opportunities counted once](third-once.md) · [#5844](https://github.com/DenisSergeevitch/whales2human/pull/5844) · At most 45 of 188 coexist, below 30 per class. With 15 close and 30 farther, 99.906% of selections favor close starts but the range is −10.00 to +56.67 points.
 
 [T-5598 · Would our widest listener test have shown a whale that answers?](own-minute.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598) · About half of an answer of 10 m a minute. Of the 21 limits of T-1667, 8 hold for it, 11 fall and 2 could not be tried. Planned verdict undecided. An audit, no claim about whales.
 
