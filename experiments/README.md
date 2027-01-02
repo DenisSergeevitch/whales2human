@@ -83,6 +83,8 @@
 
 [T-5662 · Two waveform scores on the same path changes](../theories/failed/path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · [Plan](path-scores/plan.md) · [Replay](../theories/failed/path-scores.md#replay).
 
+[T-5859 · Two delays removed together](../theories/current/echo-deletion.md) · [#5859](https://github.com/DenisSergeevitch/whales2human/pull/5859) · [Plan](echo-deletion/plan.md) · [Program](echo-deletion/analysis.py) · [Output](echo-deletion/result.txt). In 13 of 25 positive call windows it removed both members of a pair, eight by connectivity alone. The same happened in 8 of 37 positive matched windows.
+
 [T-4060 · Clock of station 16](quake-clock/README.md) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · [Plan](quake-clock/plan.md) · Run `python3 -I experiments/quake-clock/clock.py LEVELS score` with numpy and twelve files of sound levels. Expect `-> UTC` six times.
 
 [T-5543 · Early rhythm at click four](fast-entries/README.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Rebuild caller histories, [predict from four clicks](fast-entries/README.md#replay-the-four-click-test) and [test the order against a blind forecast](fast-entries/order.md#replay) without selecting on the ending.

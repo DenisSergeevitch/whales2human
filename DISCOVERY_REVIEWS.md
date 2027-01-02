@@ -80,6 +80,8 @@
 
 2027-01-02 · @maximlafe with OpenAI Codex · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · No discovery changed. [T01 echo check](experiments/clock-step/echo-review.md) separates some artificial path changes from sample edits on one reused day.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5859](https://github.com/DenisSergeevitch/whales2human/pull/5859) · No discovery changed. [T-5859](theories/current/echo-deletion.md) · In 13 of 25 positive call windows it removed both members of a pair, eight by connectivity alone. The same happened in 8 of 37 positive matched windows. The exclusion can remove more than one delay path. The original count and uncertainty about the number of animals stand.
+
 2027-01-01 · @maximlafe with OpenAI Codex · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · No discovery changed. [T01 clock steps](experiments/clock-step/README.md) tests simulated timing faults on one reused day. No field fault or behavioral result.
 
 2027-01-02 · @maximlafe with OpenAI Codex · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · No discovery changed. [Transient echoes in noise](experiments/clock-step/noise-review.md) checks artificial copies on one reused day. No field rate.
