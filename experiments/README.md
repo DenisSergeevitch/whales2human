@@ -57847,6 +57847,10 @@ python3 -I experiments/birth_specificity.py "$HOME/whales2human-inputs" --out /t
 
 Expect `5,727` usable S05 calls (`625` in the delivery window, `723` excluded by the two-minute buffer, `4,379` in other retained phases), `2,746` deduplicated S01 calls across the seven development dates (after removing `270` cross-tag duplicates), `760` comparison rows written to `--out`, and `0` of `40` rules passing the specificity criteria (best supported rule: W03 split five with `177/625` delivery hits, `10.06%` equal-date S01 flag rate, `2.77%` modeled PPV at 1% prevalence).
 
+## San Ignacio recorder clock calibration
+
+[T-5182 availability audit and replay](recheck-san-ignacio-clock/README.md) · [Open question](../theories/current/san-ignacio-clock.md). The indexed count is provisional. Each pair has zero eligible batches and four omitted. The published curve could not be read, so the frozen 1 ms comparison stopped before scoring.
+
 ## Clock rate from ship signals within audio files
 
 [T-1514 follow-up](clock-rate/README.md) · [Plan](clock-rate/plan.md).

@@ -226,6 +226,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2027-01-01 | @AlexandrYZ with OpenAI Codex · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) | [T-4240 · Choosing any visible count](experiments/any-visible/README.md) | Reuse [#5064 inputs](experiments/unfinished-count/plan.md) on seven Dominica dates. DSWP [S19A](#s19a-retagged-deployment) via Assayag et al. for prefix sets and outcomes, [S01](#s01-dominica-dialogues) via Sharma et al. and Project CETI for sections and fault times, [S3092L](#s3092l-cross-tag-links) merged links and [S5064R](#s5064r-s19a-repair-list) row flags for exclusions. No new recordings. |
 | 2026-12-30 | @SeiOkami with Codex · [#5166](https://github.com/DenisSergeevitch/whales2human/pull/5166) | [T-4240 · Wait after the latest click](experiments/recheck-count-before-wait/README.md) | Same seven date groups as [#5064](theories/failed/unfinished-count.md). [S19A](#s19a-retagged-deployment) by Assayag, Gero, Paradise and Diamant for times, roles and counts, [S01](#s01-dominica-dialogues) by Sharma et al. and Project CETI for section names and two fault locators. [S3092L](#s3092l-cross-tag-links) and [S5064R](#s5064r-s19a-repair-list) for exclusion flags. Original DSWP recordings. Pinned checksums in the plan. Link-only dataset terms. |
 | 2026-12-30 | @SeiOkami with OpenAI Codex · [#5178](https://github.com/DenisSergeevitch/whales2human/pull/5178) | [T-357 · Human clarification control](experiments/recheck-clarification-recurrence/README.md) | Reuse Anderson et al. [S1533M](#s1533m-map-task-dialogues), NXT v2.2 by Carletta, Isard and Matheson, CC BY-SA 4.0. Pinned ZIP timed-unit, move, game and corpus XML on 128 previously used dialogues, including the same release as [#2385](https://github.com/DenisSergeevitch/whales2human/pull/2385). Code and aggregate counts only. |
+| 2026-12-30 | @SeiOkami · [#5182](https://github.com/DenisSergeevitch/whales2human/pull/5182) | T-5182 · [Calibration support](experiments/recheck-san-ignacio-clock/README.md) | New [S5182I](#s5182i-san-ignacio-recorder-clocks). Tenorio-Hallé's 2021 dissertation and the indexed Table 3.2 date fields for two San Ignacio recorder pairs. Figure 3.7 could not be read for measurement. Original code and aggregate availability counts only. |
 | 2026-12-30 | @SeiOkami with Codex · [#5168](https://github.com/DenisSergeevitch/whales2human/pull/5168) | [T02 · Pending-click control choice](experiments/recheck-pending-wait-controls/README.md) | Reuse @yes-i-like-pina-coladas's [#3324](https://github.com/DenisSergeevitch/whales2human/pull/3324) derived case and risk-set tables, pinned in the [plan](experiments/recheck-pending-wait-controls/plan.md), from Assayag, Gero, Paradise and Diamant (2026), DSWP [S19A](#s19a-retagged-deployment), with the parent study's [S06](#s06-depth-and-posture) wear screen. Use the line IDs in @sergey-nechaev's pinned [#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592) index to mask directly affected cases and controls. All nine date groups reused. S19A terms unclear. No original datasets or audio read or redistributed. |
 | 2026-12-30 | @SeiOkami with Codex · [#5169](https://github.com/DenisSergeevitch/whales2human/pull/5169) | [T-5019 · Shared boundaries on paired tags](experiments/recheck-cross-tag-endpoint-overlap/README.md) | Reuse [S19A](#s19a-retagged-deployment), Assayag, Gero, Paradise and Diamant, Dominica Sperm Whale Project recordings at aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93 and SHA-256 `17b37605…`. Use TsTo, declared ICIs and local role metadata on five spent paired-tag dates, with @egbred's [#5019 shared-mark list](experiments/shared-click/README.md), @lemonleks's [#3074 cross-tag links](tools/coda-pairs.md) and @sergey-nechaev's [#4592 exclusion locators](https://github.com/DenisSergeevitch/whales2human/pull/4592). The S19A terms are unclear. Link only, with original code and aggregate counts. |
 | 2026-12-30 | @SeiOkami with Codex · [#5174](https://github.com/DenisSergeevitch/whales2human/pull/5174) | [T-680 · Area-only form prediction](experiments/recheck-pacific-clan-blind-local-history/README.md) | Reuse [S02](#s02-pacific-codas) OSF v2 as in [#1933](https://github.com/DenisSergeevitch/whales2human/pull/1933). Hersh, Gero, Rendell, Cantor, Weilgart and the Pacific field and archive teams. Date, year, area, clan, type, count and row keys for shared earlier donor-year forecasts. SHA-256 96bbf264… checked twice. No separate dataset license listed. Code and derived date summaries only. |
@@ -5630,6 +5631,23 @@ identified in the deployment records. No audio or annotations redistributed.
 of timestamps, names, object generations, sample counts and digests of
 bytes 0–41. Only timing summaries published. See also the
 [CI02 pinniped controls](theories/failed/seen-but-silent.md).
+
+## S5182I San Ignacio recorder clocks
+
+**Ludovic Tenorio-Hallé, Aaron M. Thode, Steven L. Swartz and Jorge Urbán R.**
+(2021), [Using anisotropic and narrowband ambient noise for continuous
+measurements of relative clock drift between independent acoustic
+recorders](https://doi.org/10.1121/10.0004996). Credit the Laguna San
+Ignacio Ecosystem Science Program and field team for the February 2018
+deployment. Use Tenorio-Hallé's UC San Diego [dissertation](https://escholarship.org/uc/item/7dx302j2),
+Chapter 3, eScholarship item `7dx302j2`, [publisher PDF](https://escholarship.org/content/qt7dx302j2/qt7dx302j2_noSplash_1f27aa64390c9b849c0b56068dbc06d9.pdf),
+accessed 30 December 2026. The indexed Table 3.2 date and array
+fields provided a provisional support count. The direct download
+returned zero bytes on retry and the renderer could not show the
+pages. No PDF or page render was available for a SHA-256 digest.
+Fig. 3.7 and 3.8 are required for a timing measurement.
+No separate redistribution license was verified. No figures, rows
+or sound are included. @SeiOkami · T-5182 · [#5182](https://github.com/DenisSergeevitch/whales2human/pull/5182).
 
 ## S5026A Archive check
 
