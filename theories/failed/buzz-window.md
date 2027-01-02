@@ -8,6 +8,8 @@
 
 The failed prediction here is that the gain travels across timing conventions. The [original 2019 comparison](../current/repeat-search-history.md) stands. The observations cannot tell us whether B heard A or responded to it.
 
+A [sighting and surface check](sight-times.md) in [#5830](https://github.com/DenisSergeevitch/whales2human/pull/5830) gave a positive native gain at all 68 relative offsets under a 15 s allowance. Only 20 passed every requirement. Both signs returned with 30 s allowed for sightings.
+
 ## How can the same start change the answer?
 
 A buzz is a rapid series of echolocation clicks associated with prey pursuit. A marked start is a proxy for foraging activity. It leaves capture success and any intended recipient unknown ([Fais et al.](../../SOURCES.md#a-second-analysis-of-delaware-tags), [Isojunno and Miller](../../SOURCES.md#s101b-buzz-tables)). The letters A and B identify two tag deployments in an encounter. Each can play either role. The sound labels come from the archive's assignment to each wearer.
