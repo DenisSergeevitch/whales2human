@@ -65,6 +65,8 @@
 
 [T-5316 · HI04 joins](hi04-boundary.md) · [#5643](https://github.com/DenisSergeevitch/whales2human/pull/5643) · 18 of 61 file durations fit the next start within one second.
 
+[T-5938 · Four Blake buzz candidates disappear and return as attenuation increases](faint-ladder.md) · [#5938](https://github.com/DenisSergeevitch/whales2human/pull/5938) · Four of 316 traces violate a fixed threshold. Repairing them takes at least five changes among 1,264 recovery flags. Repeat each attenuation with different background draws and retain candidate identities before and after beam selection.
+
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
 [T01 · A fast opening ends the exchange](turn-exit.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · Two gains and three losses. Both tags recorded two later series on one descent.
