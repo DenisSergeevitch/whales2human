@@ -206,6 +206,8 @@
 
 [T-5555 · Joint depth changes with disjoint controls](paired-bits/README.md) · [#5555](https://github.com/DenisSergeevitch/whales2human/pull/5555) · Adding the cue cost 0.05581 bits across 51 starts. Removing shared main and placebo samples left 7 triplets in one block. See the [original protocol](paired-bits-plan.md). [Sensitivity check](../experiments/paired-bits/offsets.md). All 41 symmetric distances from 8 to 12 seconds leave only one or two grouped date blocks and 7–11 disjoint triplets. Neither 19 March candidate ever qualifies, so per-cue symmetric choices cannot restore three blocks either, and no new prediction effect was scored.
 
+[T-5912 · Can one order per view explain all four matches?](../theories/failed/four-orders.md) · [#5912](https://github.com/DenisSergeevitch/whales2human/pull/5912) · [Plan](four-orders/plan.md) · [Program](four-orders/analysis.py) · [Output](four-orders/result.txt). 49/82 compatible pulse minutes vs 46.46 expected within dates, upper tail 0.3425. Spectral profiles give 68/82 vs 53.12.
+
 [T-2830 · Older trio transitions](recheck-stale-trio-transitions/README.md) · [#5180](https://github.com/DenisSergeevitch/whales2human/pull/5180). Replay the two pinned Dominica workbooks for three exclusive cases, ordered Brier 0.250000 and pooled 0.222908, with an independent exact recount.
 
 [T-5261 · Nearest listed coda](../theories/current/s782m-subtype-adjacency.md#replay) · [Plan](recheck-s782m-subtype-adjacency/plan.md) · [Independent replay](recheck-s782m-subtype-adjacency/check.py). Expect 105 primary decisions, 43 dates and losses 1.023057, 0.930061 and 1.023057 on pinned S782M.

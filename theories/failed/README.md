@@ -59,6 +59,8 @@
 
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
+[T-5912 · Can one order per view explain all four matches?](four-orders.md) · [#5912](https://github.com/DenisSergeevitch/whales2human/pull/5912) · 49/82 compatible pulse minutes vs 46.46 expected within dates, upper tail 0.3425. Spectral profiles give 68/82 vs 53.12.
+
 [T01 · A fast opening ends the exchange](turn-exit.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · Two gains and three losses. Both tags recorded two later series on one descent.
 
 [T-5316 · Two stations](hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
