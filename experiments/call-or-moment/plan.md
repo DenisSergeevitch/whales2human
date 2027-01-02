@@ -17,7 +17,7 @@ The marks of codas are found by the finder of T-4386 on purpose, so that "no cal
 
 **Dated note, 06:00 UTC, 2 January, blind:** after the first 39 blocks we compared the pool with the calls in the eight numbers from before the moment, and in nothing else of the calls. Whales at the calls are nearer: loud clicks in the last 3 minutes were .9 spreads more. So every case keeps its first block and the 45 blocks drawn first stay. In place of the others come two blocks for each case whose middle recording has a train of 22 dB or more and 450 clicks or more in the table of T-2666. This gives 431 blocks and not 478. Threshold of a ridge 7, chosen on made-up noise and on the moments of T-4386 that are no calls.
 
-**Second dated note, 09:40 UTC, blind.** All sound is read, nothing after a call was looked at ([output](blind.txt), [trials](trial.txt)). What changed before the count:
+**Second dated note, 09:19 UTC, blind.** All sound is read, nothing after a call was looked at ([output](blind.txt), [trials](trial.txt)). What changed before the count:
 
 - A like moment now also has a heard ascent if the call has one, and none if not. Without that rule the like moments had come up less than the calls (.4 spreads). To keep enough cases the limits became 4 hours of the clock and 60 days of the season in place of 3 and 45. Now no number differs by more than .21 spreads.
 - Units: theirs spread 1.28 times as wide as ours. So TARGET is .094, and half of it .047.
@@ -66,3 +66,13 @@ All calls, calls without a heard ascent, known and new, fast and slower calls, o
 ## Limits known now
 
 One microphone. It names no caller and no listener. A whale that rests in silence is not heard, so like moments may still differ in what nobody hears. The controls lie in other hours and maybe among other whales. Whatever comes out, the listener stage does not move.
+
+# Second part: calls that nobody had read
+
+**Written 09:45 UTC, 2 January, after the count above ([output](count.txt)) and before anything that follows these calls was looked at.** In the count the call added (+.100, +.035 to +.165). But its 160 encounters were spent. Reading the pool whole gave marks of codas by the same finder in blocks that lie 6 hours and more from every mark published before. We counted only how many: 333 in 119 of 431 blocks, in 95 blocks with whole sound around one. They are fresh for this question.
+
+1. **Candidates:** in every block the first four marks of the kinds "fast" or "slower" that have whole sound from 36.5 minutes before to 18.5 after.
+2. **A blind look.** Two agents (Claude Opus 5.6), apart from each other, see a picture of 14 s around each mark, in random order, without place, date, echo or anything that follows. Among them are 15 marks that the eye of T-4386 took for calls and 15 that it struck out. The word is "call" if a short row of 4 to 9 like clicks stands by itself, and "not" if clicks of the same kind go on at the same pace before or after it, if the row is part of a longer one, or if it cannot be told.
+3. **Case:** the first mark of the block that both take for a call. One case a block.
+4. **The same count** as for all calls in the first part: like moments of other dates, the same eight numbers, ascent with ascent, the same limits. **It held if the lower 95% limit is above 0.** With a standard error near .03 and a true +.072 it holds in about two of three tries, so a miss alone does not refute. The difference with the null of +.016 taken off is given beside it.
+5. **Without a vote:** cases with and without an ascent, all marks without the look, the marks that were struck out.
