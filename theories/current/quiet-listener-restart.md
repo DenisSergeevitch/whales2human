@@ -38,6 +38,8 @@ A [fixed schedule](../../experiments/quiet-listener-restart/fixed.md) separates 
 
 [Scoring only the final window in independent records](../../experiments/quiet-listener-restart/past.md) removes this selection effect under the specified laws. It gives up within-listener matching. A latent state can reproduce all observed histories of the planted increase, even the rejected ones, without a cue effect. The count calibration does not establish field power or identify a listener response.
 
+A [two-clock calibration](../../experiments/quiet-two-clocks/README.md) isolated stopping after randomized, outcome-blind entry. When outside arrivals shared the listener's activity state, equal seconds did not imply equal joint winner rates under identical within-state restart laws. Keeping both arms' own first event would identify the probability of restarting before the next outsider, not what would happen without it. Even in two populations with doubled restart rates, the latter direction remained unidentified from those ledgers alone. This was not a replay of the full shifted-pair decision.
+
 ## Evidence and next step
 
 No eligible new encounter or outcome is available. The leads in [data request #1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) remain pending; no data partner, permitted access, or delivery is confirmed. Require the revised design above and new permitted synchronized recordings and independently supported identities. Stop if any identity, arrival, coverage, or power gate fails. No discovery or progress check changes.

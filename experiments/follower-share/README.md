@@ -207,7 +207,7 @@ Assumption A is the steadiness the estimate needs. Where nobody follows, and the
 
 An exclusion leans on that assumption. In the fading world the estimate sits lower, and a fifth that is there is called still excluded more often once the fade is strong: 12 of 400 on the 22 days at correlation 0.90, and 25 and 23 of 400 on the 88 days at 0.95 and 0.90, against 9 when the course is steady.
 
-Found does not get the same help from a fade. The estimate moves down, so a lower end above zero becomes rarer or stays level: 10, 9 and 11 of 400 on the 22 days, against 22 with a steady course, and 10, 10 and 3 of 400 on the 88 days. The steady 22 days already find a follower in 22 of 400 studies where nobody follows, over the cap of 20. A "found" claim on these rows is not one the gate would have carried.
+Found does not get the same help from a fade. All three counts are below the steady baseline on the 22 days, though they do not decrease at every step: 10, 9 and 11 of 400 on the 22 days, against 22 with a steady course, and 10, 10 and 3 of 400 on the 88 days. The steady 22 days already find a follower in 22 of 400 studies where nobody follows, over the cap of 20. A "found" claim on these rows is not one the gate would have carried.
 
 A shared cue that reaches the companion first would push the estimate the other way. No passive record can tell that from following. This trial does not build that world.
 
@@ -219,7 +219,9 @@ The counts support leaving the 539 near forecasts unscored. The gate is shut: a 
 
 It cannot show what real whales do. Every speed that enters the estimate is made up. The real rows are used to say which minutes, ranges, bearings and days exist. Building those rows reads the committed forecast tables, so the windows of real speeds are formed, as in T-5622. The real outcome fields are dropped before any study. No product of a real later speed with a companion is formed, and the estimate is never computed on the real speeds.
 
-"Excluded" here would be an average share, over these forecasts, for the next two minutes of sideways speed. It would not be a turn in one minute, and it would not say that one whale heard the other. Two whales each 1.2 km from the recorder are not known to be near each other: the cut is the companion's range from the recorder.
+"Excluded" here refers to a common share for the next two minutes of sideways speed, as simulated. If shares vary across forecasts the estimate need not recover their average. For example, take two equally weighted forecasts without measurement error. Let the companion speeds be 1 and 1, and let the whale keep its past speeds of 0 and 1.5 unless it follows. Shares of 0 and 0.4 give future speeds of 0 and 1.3. The two contributions to the gap are 1 and −0.5 before averaging. The ratio is (1.3 − 1.5) / (2 − 1.5) = −0.4 even though the mean share is +0.2.
+
+An exclusion would concern the two-minute window. It would not be a turn in one minute, and it would not say that one whale heard the other. Two whales each 1.2 km from the recorder are not known to be near each other: the cut is the companion's range from the recorder.
 
 Copied days are the same geometry again. The 1 km cut decides nothing. The whole test layout decides nothing. The made-up speeds are independent of the kept bearings, as in T-5622. The course variances were fitted there to the development season's turned product, not to the near subset. The three correlations are a ruler for assumption A, not a measurement of how fast a real shared course fades. Days between 22 and 88, other than the copied 44, were not tried.
 
