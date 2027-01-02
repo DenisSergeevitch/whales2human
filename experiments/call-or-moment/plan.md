@@ -1,0 +1,59 @@
+# Plan: does the call tell more than the moment? The Gulf finding from the sound again, held against hours without a call
+
+@solucas1 with Claude Code (Claude Opus 5.6, design and check by Claude Fable 5.2) · 2 January 2027 · public before we looked at anything that follows a call
+
+## The question
+
+[T-4386](../../discoveries/down-after-a-call.md) by @Tenischev found in the Gulf of Mexico that 6 to 18 minutes after a coda, a short call of sperm whales, more echo lines sink than at other moments of the same hours. We read a sinking line as a whale going down. The page leaves open **whether the call tells more than the moment at which it comes**: whales call near the surface, and whales at the surface dive soon anyway.
+
+**Closest result:** T-4386 itself, and [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546), which asked the same of 53 leftover marks (+.019, −.050 to +.089). **Shared encounters:** all 160 of T-4386. They are spent and their result is public, so this is a check and no confirmation. **What would tell the two explanations apart:** hours without any marked call in which the whales had behaved alike before. If lines sink as much after such moments, the moment is enough.
+
+## What is new
+
+- **Lines from our own program.** All recounts so far start from the clicks, levels or lines of T-4386, or run its extractor. We start from the recordings. No list of clicks is made for the lines: whatever is loud leads, we add up what sounds 20 ms and more later in columns of 2.5 s, and add one minute of it along slanted lines ([flow.py](flow.py)).
+- **Controls from other hours.** So far every call was held against at most 26 moments of its own encounter. Few of them are like the call in what came before. We draw 478 blocks of three hours with whales, at least 6 hours from every mark of a coda that this project has published ([draw.py](draw.py)).
+
+The marks of codas are found by the finder of T-4386 on purpose, so that "no call" means the same for both sides. It misses calls. So the controls are moments without a *marked* call.
+
+## Cases, pool and controls
+
+1. **Cases:** the 160 encounters, at the published clock of the call.
+2. **Pool:** for every case three blocks by lot. Same place, middle hour within 2 hours of the clock and 45 days of the season, a train of clicks in the table of [T-2666](../../discoveries/pace-hours-apart.md), never the same recording twice. A moment every 3 minutes. It counts if no mark of a coda, not even a doubtful one, lies between 40 minutes before and 20 after it.
+3. **Net way**, as in T-4386: ridges that sink (+.3 ms/s or more) less those that rise (−.3 or less), over all ridges and 12, from 6 to 18 minutes after the moment. We take a ridge every 15 s and not every minute, so 12 stands for their 3.
+4. **Like moments:** eight of the pool, from eight blocks, of another date, at the same place, within 3 hours of the clock and 45 days of the season, nearest in eight numbers (Mahalanobis). All eight are known 30 s before the moment: net way in the last 15 minutes and in 15 to 36 before, number of lines in the last 6 minutes and in 6 to 12 before, rising lines of 120 ms or less in the last 15, loud clicks in the last 3, clicks in 3 to 15 before, noise in the last 3. A case needs five such moments.
+5. **What is still unlike** is taken off with a linear forecast from the same eight numbers and the place, learned from the pool only.
+6. **Limits:** 95%, the dates of the cases and the dates of the pool drawn anew 10,000 times.
+
+## The count
+
+**Primary:** calls after a heard ascent (four or more rising ridges in the last 15 minutes). A coda proves that a whale is near the surface. A like moment proves it only if a whale was heard coming up. So without this limit the call would win by showing what nobody could hear, and not by foretelling more.
+
+TARGET is the published difference, +.12, in our units (blind gate 3 gives the factor).
+
+| Verdict | Needs |
+| --- | --- |
+| **the call adds** | difference at least half of TARGET, lower limit above 0 |
+| **the moment is enough** | upper limit below half of TARGET, and the finding comes back from our sound (call less other moments of its encounter, lower limit above 0), and in the pool lines sink more after a whale came up and it grew quiet than otherwise (lower limit above 0) |
+| **undecided** | anything else |
+
+"The moment is enough" means: whatever the call adds is less than half of the published difference. It does not mean nothing.
+
+If the null gate (4) is off by more than .025, the verdict must also hold with the null difference taken off, else it is undecided.
+
+## Blind gates, before the count
+
+1. Made-up whales that sink, rise or swim level, added to real sound and read by the same program.
+2. Time turned round in the pool: no way up or down.
+3. At the other moments of T-4386, which are no calls, our net way and the published one agree (Spearman at least .4). The ratio of the spreads is the factor between the units.
+4. **Null:** moments of the cases' own encounters 36 to 48 minutes before and 42 to 54 after the call, held against the pool in the same way. Should be near 0.
+5. What is still unlike before the moment, for every number.
+6. 300 trials with moments of the pool in place of calls: how often the rule speaks falsely, and how often it finds an addition of a quarter, a half and all of TARGET.
+7. At least 60 cases after an ascent, each with five like moments.
+
+## Without a vote
+
+All calls, calls without a heard ascent, known and new, fast and slower calls, only steep lines, time turned round, every place left out once, without the ten cases that weigh most. First calls that our finder marks in the pool, if a blind look takes enough of them for calls.
+
+## Limits known now
+
+One microphone. It names no caller and no listener. A whale that rests in silence is not heard, so like moments may still differ in what nobody hears. The controls lie in other hours and maybe among other whales. Whatever comes out, the listener stage does not move.
