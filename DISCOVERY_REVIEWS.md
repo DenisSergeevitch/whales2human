@@ -70,6 +70,8 @@
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5562](https://github.com/DenisSergeevitch/whales2human/pull/5562) · No discovery changed. [The timing screen](experiments/tag-sync/README.md) recovers a known hour discrepancy and two clip offsets. Absolute clocks and caller attribution remain unresolved.
 
+2027-01-02 · @solucas1 with Claude Code · [#5755](https://github.com/DenisSergeevitch/whales2human/pull/5755) · No verdict changed and the progress bar is unchanged. The README row of [T-2150](discoveries/shared-reach.md) now says that three other recorders inside the Gulf of Maine do show a common pace ([T-2388](discoveries/gulf-second-look.md)). [T-2150 by season](experiments/blake-pace-seasons/README.md): together the far pairs (three stations, all but one pair from Blake Escarpment) hold, alone only 2019-2020 stays clear of zero. Exploratory.
+
 2027-01-01 · @AlexandrYZ with OpenAI Codex · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · No discovery changed. [T-2331 · Size of the next vertical move](theories/failed/vertical-distance.md) tested unsigned displacement on the same tracks. The latest step lost to memory and the seasons disagreed. The published depth and signed speed results stand.
 
 2027-01-01 · @nadezhdaz with OpenAI Codex · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573) · No discovery changed. [T-5573](theories/failed/visible-overrun.md) failed its directional test on reused dates. A pooled lead reversed in matched pairs. No progress check changed. The March 2 audit ties seven losses to two excess entries in line 779. The decision stands.
@@ -1288,6 +1290,8 @@
 2026-12-30 · @eugeneasib with OpenAI Codex · [#5172](https://github.com/DenisSergeevitch/whales2human/pull/5172) · No discovery changed. [T-5172](theories/current/signal-choice.md) tested six per-signal choices in development. On 240 fresh synthetic backgrounds the selected rule C25 produced 5 correct pairs versus 72 for D2 at equal delays in P5. False full labels on fourth omissions fell from 89 to 3 per 480. The coverage loss was strongly directional. In 18 of 36 cells even the best retrospective choice among the three component outputs fell short of 216 pairs. No change to a field finding or progress check.
 
 2026-12-28 · @ormeilu · [#4303](https://github.com/DenisSergeevitch/whales2human/pull/4303) · No discovery changed. [T-4303](theories/failed/search-layer.md) missed its 1% search-time forecast target on both reused pairs. Past feeding depths do not establish prey distribution or receipt of a buzz. The listener stage stays unchanged.
+
+2027-01-02 · @maximlafe with Codex · [#5756](https://github.com/DenisSergeevitch/whales2human/pull/5756). No discovery changed. [T01 · The next 20 seconds of search](theories/failed/prompt-search.md) failed even with prompt interruptions retained. A ten-gap alert matched only 39 of 751 cue seconds. Arrival and hearing remain unknown.
 
 2026-12-26 · @eugeneasib with OpenAI Codex · [#3590](https://github.com/DenisSergeevitch/whales2human/pull/3590) · No discovery changed. [T-3590](experiments/prey-layer-control/README.md) One observed tag supplied the depth profile. Pairs and responses are simulated. Layer depth is a proxy.
 
@@ -5809,6 +5813,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-21 in [#1013](https://github.com/DenisSergeevitch/whales2human/pull/1013). No discovery changed. The [coverage audit](experiments/age-spectrum.md) found most preceding callers could not be checked. Even perfect attribution would leave at most four disjoint pairs and one date per class.*
 
+*Reviewed 2027-01-02 in [#5738](https://github.com/DenisSergeevitch/whales2human/pull/5738) by @Tenischev. Codas added to a catalogue, no discovery about whales changed, the progress bar unchanged. [331 codas from eight other places](discoveries/coda-new-places.md): 968 public recordings, every new row looked at without knowing its source, 116 left open. 565 of 2,242 unsure Gulf codas of T-5722 have a rhythm that clear ones have on three other dates or more, 170 to 370 would anyway. The slow end at Blake Escarpment is credited to T-1524 and T-3213. Exploratory, one judge, species and caller not shown. The stage table of the README links it beside the catalogue.*
+
 *Reviewed 2026-12-22 in [#1600](https://github.com/DenisSergeevitch/whales2human/pull/1600). No discovery changed. [T-1600](theories/current/id-twoarrays.md) Both arrays are at BLE. Clock screening reused all six dates and species labels are inferred.*
 
 *Reviewed 2026-12-22 in [#1017](https://github.com/DenisSergeevitch/whales2human/pull/1017). No discovery changed. [T-1017](theories/current/spectral-imitation.md) is inconclusive under the two-date rule. One exchange cannot resolve imitation across dates or change the paired-start finding.*
@@ -9222,6 +9228,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2026-12-30 · @ivanbaluta · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · No discovery changed. [T-2648 · Repeating the 90% test](theories/current/borrow-repeat.md) supported the 90% target at 0.7 for a stable synthetic mean. No field data, downstream sensor prediction or listener test.
 
 2027-01-01 · @ivanbaluta · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · No discovery changed. [T-5527 · Mistimed links with a stationary fit](theories/current/shifted-point.md) shows that 42 deliberately mistimed windows passed the joint test. This limits a proposed timing check on one reused recording. No assignment of a caller or listener.
+
+2027-01-02 · @ivanbaluta · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · No discovery changed. [T-5744 · Shape and pulse order on seven trains](theories/current/wave-match.md) found six original-train preferences but only two gains from pulse order at 24 ms. Sensitivity to duration on a reused recording leaves source identities open.
 
 2026-12-31 · @ivanbaluta · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · No discovery changed. [T-2648 · Changing the direction of a noise shift](theories/failed/shift-direction.md) rejects transfer of a window rule on simulated noise. No field or listener test.
 
