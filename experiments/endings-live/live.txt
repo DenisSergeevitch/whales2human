@@ -16,6 +16,8 @@ Gulf of Mexico: 3280 rows in 94 encounters and 88 dates, 148 more that the table
     of these the call went on after W01's word in 381: W01 right 231, silence 288; it was over in 529: 529 and 515
   on the 2370 rows where W01 is silent: 200 ms of silence right 2162
   200 ms with the rows that the table does not have: 3094 of 3428 = 90.3; and if all lost rows were wrong 3094 of 3622 = 85.4
+  on the 185 rows where clicks still come after both words: W01 right 91, 200 ms of silence 92, difference 0.5 (-5.5 to 4.9)
+  lost rows that start with the same click as a row that was found again: 20 of 194; without them, if all other lost rows were wrong 3094 of 3602 = 85.9
   without the three richest encounters (1453 rows): 200 ms right 91.3 (88.5 to 93.8), minus W01 on the same rows 3.3 (0.8 to 5.9)
   each encounter one vote: 91.4
   chance that a later test of this size shows silence above W01, if the truth is as here, of 100: 150 rows (15 encounters) 25; 300 rows (27 encounters) 52; 600 rows (49 encounters) 84; 900 rows (70 encounters) 95
@@ -37,6 +39,8 @@ Pacific Islands: 1958 rows in 60 encounters and 61 dates, 139 more that the tabl
     of these the call went on after W01's word in 513: W01 right 318, silence 423; it was over in 390: 390 and 383
   on the 1055 rows where W01 is silent: 200 ms of silence right 918
   200 ms with the rows that the table does not have: 1847 of 2097 = 88.1; and if all lost rows were wrong 1847 of 2203 = 83.8
+  on the 298 rows where clicks still come after both words: W01 right 172, 200 ms of silence 208, difference 12.1 (4.5 to 21.9)
+  lost rows that start with the same click as a row that was found again: 13 of 106; without them, if all other lost rows were wrong 1847 of 2190 = 84.3
   without the three richest encounters (824 rows): 200 ms right 88.6 (85.6 to 91.2), minus W01 on the same rows 5.0 (2.3 to 8.2)
   each encounter one vote: 83.2
   chance that a later test of this size shows silence above W01, if the truth is as here, of 100: 150 rows (8 encounters) 55; 300 rows (15 encounters) 84; 600 rows (29 encounters) 100; 900 rows (43 encounters) 100
