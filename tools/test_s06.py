@@ -177,6 +177,14 @@ class Repairs(unittest.TestCase):
         self.assertEqual({k for k in s06.loadmat(f, variable_names=["head", "fs"]) if k[:2] != "__"}, {"head", "fs"})
         self.assertEqual(s06.loadmat(f, variable_names="p", squeeze_me=True)["p"].shape, (12000,))
 
+    def test_single_numbers_come_back_as_from_scipy(self):
+        m = record(1200) | {"fs": np.array([[10]], np.uint8), "TAG": np.array(["sw14_106b"])}
+        f = self.save(m, "sw14_106b")
+        new, old = s06.loadmat(f, squeeze_me=True), plain(f, squeeze_me=True)
+        self.assertEqual(30 * new["fs"], 300)
+        for k in ("fs", "TAG"):
+            self.assertEqual((type(new[k]), new[k]), (type(old[k]), old[k]))
+
     def test_other_files_and_none_stay_as_they_are(self):
         m = record(1200)
         for name, choice in (("sw17_001a", None), ("sw14_106b", ())):
@@ -184,6 +192,34 @@ class Repairs(unittest.TestCase):
             for k in m:
                 np.testing.assert_array_equal(got[k], m[k])
         self.assertIsNone(s06.tag_of("other.mat"))
+
+    def test_offsets_that_move_with_depth(self):
+        want = record(4200, 12.5)
+        m = {k: v.copy() for k, v in want.items()}
+        m["p"] *= 290 / m["p"].max()
+        field = want["M"] / 45
+        m["M"] = field / s06.GAIN + s06.OFFSET + m["p"] * s06.PER_M
+        turn = s06.turn_of(want)[0]
+        m["Mw"] = m["M"] @ turn.T
+        m["head"] = s06.angles(m["Aw"], m["Mw"])[2][:, None]
+        for a, b in s06.FAULTS["sw16_133b"]:
+            m["p"][round(a * 12.5):round(b * 12.5) + 1] += 900
+        f = self.save(m, "sw16_133b", "prh13.mat")
+        left = s06.loadmat(f)
+        np.testing.assert_array_equal(left["head"], m["head"])
+        self.assertIn("add offsets", " ".join(s06.notes(left)))
+        got = s06.loadmat(f, repair=("faults", "offsets"))
+        ok = np.isfinite(got["head"]).ravel()
+        self.assertGreater(ok.mean(), .99)
+        true = angles(want)[2]
+        self.assertLess(np.abs(np.angle(np.exp(1j * (got["head"].ravel() - true))))[ok].max(), .02)
+        self.assertGreater(np.abs(np.angle(np.exp(1j * (left["head"].ravel() - true)))).max(), .5)
+        np.testing.assert_allclose(got["M"][ok], field[ok], atol=.02)
+        np.testing.assert_array_equal(got["pitch"], m["pitch"])
+        again = s06.fix({k: v for k, v in got.items() if k[:2] != "__"}, "sw16_133b", ("offsets",))
+        self.assertIn("already repaired", " ".join(s06.notes(again)))
+        few = s06.loadmat(f, variable_names=["head"], repair=("offsets",))
+        np.testing.assert_array_equal(few["head"][ok], s06.loadmat(f, repair=("offsets",))["head"][ok])
 
     def test_what_is_not_repaired_is_said(self):
         self.assertIn("NOT repaired", " ".join(s06.notes(s06.loadmat(self.save(record(1200), "sw16_133b", "prh13.mat")))))

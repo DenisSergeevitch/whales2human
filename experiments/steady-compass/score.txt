@@ -1,0 +1,10 @@
+repaired
+  turn, 30 and 30 min: -0.29, other alignments +0.04 (95% up to +0.39), p 0.927, 34 moments, 40 alignments
+  turn, 20 and 20 min: +0.42, other alignments -0.02 (95% up to +0.22), p 0.019, 38 moments, 52 alignments
+  turn, 10 and 10 min: +0.51, other alignments +0.00 (95% up to +0.29), p 0.016, 42 moments, 60 alignments
+  news, 10 min (T-2421's planned score): +0.59, other alignments +0.03 (95% up to +0.23), p 0.018, 38 moments, 56 alignments
+as stored
+  turn, 30 and 30 min: +0.79, other alignments -0.07 (95% up to +0.65), p 0.024, 34 moments, 40 alignments
+  turn, 20 and 20 min: +0.68, other alignments -0.02 (95% up to +0.38), p 0.019, 38 moments, 52 alignments
+  turn, 10 and 10 min: +0.30, other alignments +0.00 (95% up to +0.35), p 0.082, 42 moments, 60 alignments
+  news, 10 min (T-2421's planned score): +0.48, other alignments +0.06 (95% up to +0.29), p 0.018, 38 moments, 56 alignments

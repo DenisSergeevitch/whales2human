@@ -1,0 +1,55 @@
+offset [-43.215   0.606  -9.726] gain [0.0797  0.04451 0.02226] slope per m [-0.01899 -0.02019  0.03717]
+  the numbers in tools/s06.py give headings 0.0 degrees in the middle, 0.0 at the 95% point away
+
+On the whale
+  as stored  dip +34.3, middle half 16.3 degrees, strength varies by 11.1% 
+  repaired   dip +36.1, middle half  1.4 degrees, strength varies by  2.1%
+  the stored heading is off by 22.2 degrees in the middle, 148.4 at the 95% point 
+
+Fitted on one half of the record, scored on the other
+  on the first half, offsets that stay
+    all     dip +35.5, middle half  2.3 degrees, strength varies by  6.8% 
+    >50 m   dip +36.4, middle half  6.4 degrees, strength varies by 11.2%
+  on the first half, offsets that move with depth
+    all     dip +36.6, middle half  1.2 degrees, strength varies by  2.3% 
+    >50 m   dip +36.9, middle half  2.9 degrees, strength varies by  3.5%
+  on the second half, offsets that stay
+    all     dip +33.4, middle half  4.7 degrees, strength varies by 11.8% 
+    >50 m   dip +38.0, middle half 15.0 degrees, strength varies by 23.5%
+  on the second half, offsets that move with depth
+    all     dip +35.6, middle half  2.2 degrees, strength varies by  3.0% 
+    >50 m   dip +34.8, middle half  4.0 degrees, strength varies by  4.0%
+  the two headings differ by 1.4 degrees in the middle, 2.7 at the 95% point
+  a full matrix in place of three gains moves it by 3.9 degrees in the middle, 5.4 at the 95% point 
+
+The wrong depth, below 50 m. Depth moved round the record by
+    0 min  dip +36.1, middle half  3.1 degrees, strength varies by  2.8%
+   20 min  dip +36.9, middle half  9.0 degrees, strength varies by 15.7%
+   60 min  dip +36.9, middle half  8.9 degrees, strength varies by 15.7%
+  100 min  dip +37.0, middle half  8.7 degrees, strength varies by 15.8%
+
+Sound tags, their compass spoiled by the reverse of the repair, cut to as many minutes above 290 m, and repaired blind
+  sw14_106a: spoiled 145 degrees off, repaired 0.2 (95% point 0.5); own slope 0.4% of the field in 100 m
+  sw14_114a: spoiled  99 degrees off, repaired 0.3 (95% point 0.5); own slope 0.7% of the field in 100 m
+  sw14_119a: spoiled  65 degrees off, repaired 0.3 (95% point 0.8); own slope 0.7% of the field in 100 m
+  sw15_061a: spoiled  38 degrees off, repaired 0.6 (95% point 1.4); own slope 0.1% of the field in 100 m
+  sw15_061b: spoiled 111 degrees off, repaired 0.2 (95% point 0.5); own slope 0.3% of the field in 100 m
+  sw15_061c: spoiled  19 degrees off, repaired 0.1 (95% point 0.3); own slope 0.3% of the field in 100 m
+  sw15_078a: spoiled  93 degrees off, repaired 0.3 (95% point 0.4); own slope 0.4% of the field in 100 m
+  sw15_078b: spoiled 119 degrees off, repaired 0.5 (95% point 0.9); own slope 1.1% of the field in 100 m
+  sw15_078c: spoiled  89 degrees off, repaired 0.2 (95% point 0.7); own slope 0.3% of the field in 100 m
+  sw15_085a: spoiled  95 degrees off, repaired 0.5 (95% point 0.8); own slope 0.8% of the field in 100 m
+  sw15_090a: spoiled 111 degrees off, repaired 0.3 (95% point 1.1); own slope 1.6% of the field in 100 m
+  sw15_090b: spoiled  62 degrees off, repaired 0.2 (95% point 1.0); own slope 0.7% of the field in 100 m
+  sw15_090c: spoiled  61 degrees off, repaired 0.6 (95% point 0.9); own slope 0.7% of the field in 100 m
+  sw15_091a: spoiled 105 degrees off, repaired 0.5 (95% point 1.3); own slope 1.1% of the field in 100 m
+  sw15_091b: spoiled  64 degrees off, repaired 0.4 (95% point 0.5); own slope 0.2% of the field in 100 m
+  sw15_097a: spoiled  59 degrees off, repaired 0.4 (95% point 0.9); own slope 0.4% of the field in 100 m
+  sw15_100a: spoiled  29 degrees off, repaired 0.5 (95% point 1.2); own slope 0.7% of the field in 100 m
+  sw15_100b: spoiled  22 degrees off, repaired 0.2 (95% point 0.4); own slope 1.0% of the field in 100 m
+  sw16_103a: spoiled  29 degrees off, repaired 0.6 (95% point 1.8); own slope 1.0% of the field in 100 m
+  sw16_115a: spoiled  26 degrees off, repaired 0.6 (95% point 1.9); own slope 0.9% of the field in 100 m
+  sw16_133a: spoiled  13 degrees off, repaired 1.9 (95% point 3.6); own slope 0.2% of the field in 100 m
+  sw16_134a: spoiled  59 degrees off, repaired 0.9 (95% point 4.4); own slope 0.6% of the field in 100 m
+  22 tags: repaired 0.4 (95% point 0.9), the worst 1.9 (4.4)
+  slopes of 133b: 15.1, 9.0, 8.3% of the field in 100 m, of the sound tags at most 1.6%

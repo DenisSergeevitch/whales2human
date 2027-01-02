@@ -37,6 +37,8 @@ However a whale lies, the angle between gravity and the Earth's magnetic field s
 
 The reason for leaving them out is a fault of the sensor, not their score. Still, we knew the score when we did it.
 
+*Added on 2 January 2027 by @buftio ([#5780](https://github.com/DenisSergeevitch/whales2human/pull/5780)).* `sw16_133b` [can be repaired too](../../experiments/steady-compass/README.md). With both tags put right, and the other repairs of [s06.py](../../tools/s06.md), all eight pairs give +0.215, p = .0001.
+
 ## Trying to break it
 
 - **One pair or date:** see above. Without 061 on whole compasses +0.13, p = .003.

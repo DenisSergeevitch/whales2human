@@ -1,0 +1,4 @@
+turn, 30 and 30 min: 35 moments, 39 other alignments, smallest possible p 0.025; found if the whales share 0% in 13%, 20% in 25%, 40% in 39%, 60% in 70%
+turn, 20 and 20 min: 39 moments, 52 other alignments, smallest possible p 0.019; found if the whales share 0% in 4%, 20% in 15%, 40% in 45%, 60% in 84%
+turn, 10 and 10 min: 43 moments, 60 other alignments, smallest possible p 0.016; found if the whales share 0% in 3%, 20% in 33%, 40% in 74%, 60% in 99%
+news, 10 min (T-2421's planned score): 39 moments, 56 other alignments, smallest possible p 0.018; found if the whales share 0% in 4%, 20% in 39%, 40% in 89%, 60% in 100%
