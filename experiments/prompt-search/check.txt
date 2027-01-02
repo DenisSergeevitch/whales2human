@@ -1,0 +1,10 @@
+S299R distinct fragments 1462 linked 1462
+sw17_182a distinct RC 504 flagged 83 unlinked 7
+sw17_182b distinct RC 350 flagged 63 unlinked 10
+sw17_186a distinct RC 839 flagged 110 unlinked 75
+sw17_186b distinct RC 618 flagged 174 unlinked 0
+verified complete rows 95518
+main 95518 QR H Hcue C Ccue F Fcue 21.382612 20.889228 21.466942 20.919250 21.467966 20.913946
+same 1834 QR H Hcue C Ccue F Fcue 20.924462 20.826180 21.009095 20.936503 21.093745 20.944937
+verified all erased one-second bins 2
+verified all erased one-second bins 5
