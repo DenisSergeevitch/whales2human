@@ -18952,6 +18952,10 @@ marks and rebuilding history. Shifting 259b forward 6 s cost .001227.
 
 [Result](../theories/current/repeat-search-history.md) · [Plan](recheck-repeat-search-history/plan.md) · [Commands and checks](recheck-repeat-search-history/README.md). On the same 392 forecasts, adding the fixed repeat cue to the earlier-search model saves .006497 nats against .003069 after rotations.
 
+## T-5276 · A repeat prediction without a known clock difference
+
+[Replay](safe-minute/README.md) · [#5833](https://github.com/DenisSergeevitch/whales2human/pull/5833) · [Result](../theories/failed/safe-minute.md). One cutoff worked at the narrower clock range. Two starts carried most of the difference in savings on common minutes.
+
 ## T-5276 · Whose minute predicts the other whale’s next buzz?
 
 [Result](../theories/failed/buzz-window.md) · [Plan](buzz-window/plan.md) · [Inputs and replay](buzz-window/README.md#reproduction). A common 30 s buffer reversed the log-loss gain on the same 372 decisions. Check aggregates from the repository root with `python3 -ISB -Werror experiments/buzz-window/validate.py`. A source replay also tests both directions across years.
