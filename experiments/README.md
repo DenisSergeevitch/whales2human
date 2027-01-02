@@ -352,7 +352,7 @@ python3 -IB experiments/last-turn/attack.py limit "$D"     # as attack-limit.txt
 python3 -IB experiments/last-turn/attack.py gain "$D"      # as attack-gain.txt, 15 minutes
 ```
 
-`score.py worlds` writes the made-up worlds anew in a quarter of an hour and gives the same file.
+`score.py worlds` writes the made-up worlds anew in a quarter of an hour. 18 of its 1,400 rows were made again and came out the same.
 
 ## T-5598 Would the listener map show a whale that answers?
 

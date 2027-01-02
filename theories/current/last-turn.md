@@ -45,7 +45,7 @@ Here we only ask how near in length two neighbouring codas are, and count every 
 | **copies miss by 20%** | **nothing is excluded up to 30%** |
 | the local move takes blocks of two, of eight | 5%, 10% |
 
-- **Without the cut the height is 3.5, which 5 to 10% of worlds without an answer reach.** So large differences in length may shrink a little at the last turn. That is no tidy copy, and it is not nothing.
+- **Without the cut the height is 3.5, which 5 to 10% of worlds without an answer reach, and 14 to 29% of those with a faster drift.** So large differences in length may shrink a little at the last turn. That is no tidy copy, and it is not nothing.
 - A pull of half the way towards the other's length, in codas of one rhythm, is excluded as planned. We did not try that limit under other settings.
 - The limit counts codas that began up to 10 s after the other whale's coda had ended, and holds for copies spread evenly over them. Copies by one whale, or at rare moments, may be missed.
 ## Trying to break it
@@ -64,6 +64,6 @@ Here we only ask how near in length two neighbouring codas are, and count every 
 - 51 codas are credited to the tagged whale on both tags of a pair. One credit is wrong, which can look like a likeness.
 - The thresholds were set after the table of made-up worlds and before the score.
 ## Next test
-Two whales with known callers on a day with many exchanges other than 2 March 2015. Does the last coda still tell more about the length of the next than one a few turns away? About a thousand pairs on such days would be needed: in our worlds 1,736 pairs find copies in half of the codas in 84 to 90% of tries by this measure, and 992 pairs in 49%. The nearness measure needs fewer.
+Two whales with known callers on a day with many exchanges other than 2 March 2015. Does the last coda still tell more about the length of the next than one a few turns away? The public measure needs more than we have: in our worlds 992 pairs find copies in half of all codas in only 49% of tries. Nearness needs fewer: the same 992 pairs show copies in one coda of ten in 96%.
 
 Data: Sharma, Gero, Payne, Gruber, Rus, Torralba and Andreas ([S01](../../SOURCES.md#s01-dominica-dialogues)), Assayag, Gero, Paradise and Diamant ([S19A](../../SOURCES.md#s19a-retagged-deployment)), field recordings by the Dominica Sperm Whale Project. Method repeated from CodaLab ([S5829C](../../SOURCES.md#s5829c-codalab)). Codas that stand twice: @lemonleks, [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074).
