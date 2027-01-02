@@ -7,10 +7,17 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check import BIN, FS, alignment, bins
+from modules import supported
 from score import dropout, evaluate, scores, summary
 
 
 class PlaybackTest(unittest.TestCase):
+    def test_module_majority_and_overlapping_failures(self):
+        problems = [[], [], [], ["gap"], [], [], ["drift"], ["gap"],
+                    [], [], ["gap", "drift"], ["quiet"]]
+        self.assertEqual(supported(problems), [1, 0, 0])
+        self.assertEqual(supported(problems, ignore_lag=True), [1, 1, 0])
+
     def test_separate_offsets_and_rejections(self):
         rng = np.random.default_rng(112)
         n = 10 * FS

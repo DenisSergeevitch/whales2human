@@ -9,7 +9,7 @@ import numpy as np
 from scipy.signal.windows import hann
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check import BIN, read, verify
+from check import BIN, dropout, read, verify
 
 LEFT, RIGHT = np.array(list(combinations(range(4), 2))).T
 TAPER = hann(480, sym=False)
@@ -37,14 +37,6 @@ def scores(block):
     phase = np.divide(z, np.abs(z), where=z != 0, out=np.ones_like(z))
     shifted = np.stack([np.roll(phase[:, k], 5*k, axis=1) for k in range(4)], axis=1)
     return np.array([dispersion(phase), entropy, dispersion(shifted)])
-
-
-def dropout(block):
-    for channel in block.T:
-        boundaries = np.flatnonzero(np.r_[True, channel[1:] != channel[:-1], True])
-        if np.max(np.diff(boundaries)) >= 240:
-            return True
-    return False
 
 
 def evaluate(root, gate):

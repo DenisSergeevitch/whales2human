@@ -75,6 +75,14 @@ def alignment(solo, mix, other):
     return dict(start=lag, peak=peak, second=second, decoy=decoy, check=check, failures=flags)
 
 
+def dropout(block):
+    for channel in block.T:
+        boundaries = np.flatnonzero(np.r_[True, channel[1:] != channel[:-1], True])
+        if np.max(np.diff(boundaries)) >= 240:
+            return True
+    return False
+
+
 def half_errors(solos, starts, target):
     chunks = [x[j:j+HALF] for x, j in zip(solos, starts)]
     errors = set()

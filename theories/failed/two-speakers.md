@@ -40,6 +40,26 @@ An independent PCM reader and correlation calculation agreed on all 81 CRCs, 54 
 
 Joint playback always came last. Level normalization and phase-only scoring cannot remove all effects of speech spectra, source balance or recording conditions. Timing labels on module 5 do not guarantee comparable reception on every module. This is a negative test of one fixed score. It leaves open whether both individual replay signatures reach the scored modules.
 
+## Post hoc check of both playbacks at the scoring microphones
+
+The original timing gate used module 5. Could the reference waveforms be verified at the three modules that supplied the phase score? After the main verdict, we [fixed this diagnostic](../../experiments/two-speakers/plan.md#post-hoc-replay-coverage-on-the-scoring-modules) at 96d942432c. Every start and all 229 triples stayed fixed. The check uses waveform matches rather than phase rankings, but shares the same microphone data. It supplies no additional independent source labels.
+
+Both replays had to pass in both halves on at least three of four microphones per module. All three modules met this condition on **79/229 intervals (34.50%)**. The number supported on zero, one, two or three modules was 36, 31, 83 and 79. Shifting both references 750 ms earlier gave **0/229 on each module**. This rules out easy matches at that particular offset only.
+
+| Pair | Intervals | Module 6 | Module 7 | Module 8 | All three | Sets with four or more on all three |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 01 | 30 | 24 | 15 | 26 | 12 | 2 |
+| 02 | 24 | 16 | 13 | 16 | 9 | 1 |
+| 03 | 49 | 36 | 28 | 30 | 14 | 2 |
+| 12 | 64 | 42 | 41 | 36 | 23 | 3 |
+| 13 | 9 | 7 | 7 | 4 | 3 | 0 |
+| 23 | 53 | 37 | 33 | 23 | 18 | 2 |
+| Total | 229 | 162 | 137 | 135 | 79 | 10 |
+
+Only ten sets across five position pairs retained four such intervals. The diagnostic required at least 16 sets in five pairs and 50% of all intervals. Dropping the local lag check alone would give 88/229 and 12 sets in six pairs. In sample 1, all three supported the interval at 4.250 s and none supported the one at 2.000 s, even though that earlier interval gave a spatial win.
+
+Across 2,748 microphone-intervals, 993 failed one or more checks. Overlapping counts were 687 low waveform matches, 664 lag failures, 566 insufficient margins over shifted references, 256 constant runs, 237 similar references and 106 low solo levels. A direct-correlation recount reproduced all support decisions and failure flags. Gaps can make correlations with tiny filter residuals unstable. Missing support could reflect timing, masking, propagation or hardware. It cannot establish silence or explain the negative result by itself. No subset was rescored.
+
 ## Replay
 
 Use Python 3.12, NumPy 2.2.6 and SciPy 1.15.3. From the [v2 archive](https://zenodo.org/records/3688540) keep only info.csv and data/speech_separation/2speakers/sample_1 through sample_27 under INPUT_DIR, preserving original bytes. Each directory contains calib0.wav, calib1.wav and mixture.wav. The combined digest in [check.py](../../experiments/two-speakers/check.py) covers the 81 SHA-256 hex strings in that order, by numeric sample. No audio is bundled.
@@ -47,6 +67,10 @@ Use Python 3.12, NumPy 2.2.6 and SciPy 1.15.3. From the [v2 archive](https://zen
 ```sh
 python -I experiments/two-speakers/check.py INPUT_DIR > coverage.json
 python -I experiments/two-speakers/score.py INPUT_DIR > scores.json
+python -I experiments/two-speakers/modules.py INPUT_DIR > modules.json
+python -I experiments/two-speakers/test_method.py
 ```
 
 The first command should return qualifying=25, pairs=6 and proceed=true. The second repeats that gate, then emits summary, coverage, trials (sample starts, flags, all three scores and wins) and sensitivity. Compare with the [per-set ledger](../../experiments/two-speakers/results.tsv). No threshold search or biological progress claim follows.
+
+The third command reconstructs the frozen triples from the source recordings without reading phase scores. Expect broad=false and aligned multiplicity [36, 31, 83, 79]. The fourth runs synthetic tests.
