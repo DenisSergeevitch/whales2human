@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5982 · Only three fast and slower openings can be matched by date and prior speed on W02 trips](opening-momentum.md) · [#5982](https://github.com/DenisSergeevitch/whales2human/pull/5982) · Three pairs on two dates yield −1.845 to −0.650 m extra downward travel after fast openings. Without speed matching 17 pairs allow either sign. Collect repeated fast and slower openings within independently verified callers at comparable speed, depth and dive stage.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
