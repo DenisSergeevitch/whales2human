@@ -32,6 +32,8 @@
 
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
+[T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
+
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
@@ -198,6 +200,8 @@ T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-
 [T-5072 · Earlier still references](still-reference/README.md) · Six pairs on three dates. A single alternative reference reverses the adjusted depth difference.
 
 [T-5551 · Shared hunting conditions and apparent replies](common-prey/README.md) · [#5551](https://github.com/DenisSergeevitch/whales2human/pull/5551) · With full coverage 189/200 shared-patch null panels had positive gain versus 59/200 separate. Only 39/52 calibrated settings passed. [Field check](common-prey/field.md) · 11,082 forecasts, seven blocks, no verified joint prey measurement. [Sensitivity check](../experiments/common-prey/pairs.md). With no repeated target minutes, five of nine single-pair panels improved without depth and seven with depth. Without 2005 all three remaining panels lost under both readings, and selection still confounds partner, coverage and training sample.
+
+[T01 · Learning regular activity](../theories/failed/regular-activity.md#replay) · [#5733](https://github.com/DenisSergeevitch/whales2human/pull/5733) · [Plan](regular-activity/PLAN.md) · [Results](regular-activity/results.txt). From regular-activity run sh replay.sh with the absolute DATA folder. Most detections lacked a matching annotated restart under the original definition. [Sensitivity to short marks](regular-activity/boundaries.txt).
 
 [Repertoire concentration, Pielou evenness & Zipf slope across three oceans](../theories/failed/clan-repertoire-evenness.md) (`@lebedevilya`, [#5077](https://github.com/DenisSergeevitch/whales2human/pull/5077)) · [Report](clan-repertoire-evenness/report.md) · [Frozen plan](clan-repertoire-evenness/plan.md) (`feee7df2ec`) · [Inputs SHA-256](clan-repertoire-evenness/inputs.sha256) · [Results JSON](clan-repertoire-evenness/results.json). Expect `MIXED_OR_DATE_DEPENDENT`, `11/11` cohorts verified at `tol=1e-12`, `J_sd=0.1222`, `ratio_boot=4.122` in the corrected run (`0.1221`, `4.129` in the frozen run), `rho_KJ=0.8455` (`p_perm=0.0016`; collapses to `+0.1000` under 1/date balancing; within-`S02` `ratio_boot=1.916`).
 
@@ -57883,6 +57887,8 @@ and `42 38 32 26 416` in the first run.
 
 [T-1514 direct-path audit](same-whale-path-bound/README.md) uses the later #4395 aggregate timing results on 248a/b. Replay with `python -I experiments/same-whale-path-bound/check.py`.
 
+[T01 · Two tags on one wearer](../theories/failed/one-wearer.md#replay) · [#5736](https://github.com/DenisSergeevitch/whales2human/pull/5736) · [Plan](one-wearer/PLAN.md) · [Results](one-wearer/results.txt) · [Check](one-wearer/check.txt) · [Timing](one-wearer/timing.txt). From one-wearer run sh replay.sh with the absolute DATA folder. Four updates passed with a single wearer.
+
 [Result](../theories/current/two-tags-one-lag.md) · [Plan](two-tags-one-whale/plan.md) · [Before the score](two-tags-one-whale/development.txt) · [Expected output](two-tags-one-whale/output.txt).
 Python 3.13. In an empty folder D outside the tree put `Supplementary_data.Rdata` ([S160W](../SOURCES.md#s160w-norway-2019-paired-tags)), `clall.txt` ([S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)),
 the [S19A](../SOURCES.md#s19a-retagged-deployment) table as `s19a.csv` and a folder `S06` with **every** 2014 and 2015 file `sw1*prh10.mat` used here ([S06](../SOURCES.md#s06-depth-and-posture)). The scorer checks the [hashes](two-tags-one-whale/inputs.sha256) of all 20 files, and so does `power.py`, which reads all 17 in `S06`: 106a/b, 114a/b, 119a/b, 061b/c, 078a/b/c, 090a/b, 091a/b and 100a/b.
@@ -66733,6 +66739,8 @@ Expect `published recipe, all 12: slope -0.420 (-0.448 to -0.392)`, `TEST 1: und
 [T-4566 · Finite turns through the actual waveform detector](appearance-waveform-turn/README.md) · [plan](appearance-waveform-turn/plan.md) · [replay](appearance-waveform-turn/waveform.py) · [results](appearance-waveform-turn/results/summary.txt). 28 synthetic records and 24 pairs. High controls pass; two 2°/30 s plants retain 0.225 and 0.266° at knots (0.2 and 0.3° at minute export), so the strict 0.25° gate fails. Noisier controls fail; no biological claim.
 
 [T-4566 · Source-seeded short-window transfer](seeded-bearing-transfer/README.md) · [plan](seeded-bearing-transfer/plan.md) · [replay](seeded-bearing-transfer/replay.py) · [aggregate results](seeded-bearing-transfer/results/aggregate.json). Six fixed raw ADEON backgrounds, synthetic signed 2°/30 s turns. Oracle short 10/12 vs long 2/12, seeded alone/far 9/12 vs 2/12; near competitor yields 0/12 strict both windows and 3/6 sham alarm hosts. No animal effect measured.
+
+[T-4566 · Which clock owns the turn?](causal-phase-assignment/README.md) · Four different raw host dates; click-phase assignment improved pre-cue and recent precision on synthetic close sources but failed strict warning ownership (0/8 for each reader). [Frozen plan](causal-phase-assignment/plan.md) · [aggregate results](causal-phase-assignment/aggregate.json).
 
 ## T-3642 The way of the neighbours at other places
 
