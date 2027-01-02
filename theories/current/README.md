@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5976 · Turn judgements differ at 5 of 261 shared Gulf starts and 3 of 143 Pacific starts](reader-intersection.md) · [#5976](https://github.com/DenisSergeevitch/whales2human/pull/5976) · Two readers disagree on turn presence for 5/261 Gulf pairs and 3/143 Pacific pairs. With equal click counts, the discrepancies fall to 1/251 and 0/119. Draw complete shared files, run both readers without grading filters and adjudicate all unmatched and differing boundaries blind to the shape.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
