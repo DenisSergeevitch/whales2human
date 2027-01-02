@@ -75963,3 +75963,16 @@ python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ON
 
 Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
+## Post-coda recovery pause vs. preceding coda duration and click count (`S19A` & `S01`)
+
+[Frozen plan](post-coda-recovery-pause/plan.md) (commit `c7031ea9fc`), [report](post-coda-recovery-pause/report.md), [results](post-coda-recovery-pause/results.json), [scorer](post-coda-recovery-pause/score.py), [independent verifier](post-coda-recovery-pause/check.py), [renderer](post-coda-recovery-pause/render_docs.py), and [theory summary](../theories/failed/post-coda-recovery-pause.md) -> verdict `NULL_OR_CONFOUNDED` (0/6 gates passed; `S19A` `n = 1,003`: `M1_DUR` `beta = -0.111811`, `p_perm_pos = 1.0000`, `p_perm_two = 0.0005`; within-`CodaType_t` `M2_DUR_TYPE` `beta = -0.050083`, `p_perm_two = 0.5402`, LODO `Delta_MSE = -0.000938`; `M1_CLK` `beta = -0.012033`, `p_perm_pos = 0.9975`; `no_intervening_partner` `n = 398` `beta_dur = -0.178107`; `S01_WHALE1` `n = 1,007` `beta_dur = -0.096049`). Standard library only (Python 3.11+). Set `$D` to the external directory containing `S19A/` and `S01/`:
+
+```sh
+python3 -I experiments/post-coda-recovery-pause/score.py --self-test
+python3 -I experiments/post-coda-recovery-pause/score.py --data-dir "$D"
+python3 -I experiments/post-coda-recovery-pause/check.py --data-dir "$D"
+python3 -I experiments/post-coda-recovery-pause/render_docs.py --check
+```
+
+Expect `SELF-TEST PASS`, `VERDICT=NULL_OR_CONFOUNDED`, `CHECK PASS: 100% independent match with results.json`, and `RENDER CHECK PASS`.
+
