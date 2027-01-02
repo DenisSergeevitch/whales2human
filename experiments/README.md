@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5964 · No weighting of four tag groups makes click pace help at both first-buzz lead times](../theories/failed/buzz-site-mixture.md) · [#5964](https://github.com/DenisSergeevitch/whales2human/pull/5964) · [Plan](buzz-site-mixture/plan.md) · [Code](buzz-site-mixture/analysis.py) · [Output](buzz-site-mixture/result.txt) · The best common mix still loses at least 0.000468 nats per point at one lead, versus losses of 0.00235 and 0.00269 at observed weights.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -31,6 +29,8 @@
 [T-5774 · Time left after the slowdown](../experiments/lead-clock/README.md) · [#5774](https://github.com/DenisSergeevitch/whales2human/pull/5774) · [Plan](lead-clock/plan.md) · [Every deadline transition](lead-clock/result.txt). Run `python3 -I experiments/lead-clock/lead.py S01.csv` on the S01 dialogue table. The daily fixed counter first catches up near 192 ms.
 
 [T-5772 · Can stranger similarity settle the Gulf test?](../theories/current/one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · [Plan](one-low-mark/plan.md) · [Continuous bounds and verification](one-low-mark/README.md). No common calibration between the T-5611 marks gives a 10 s upper limit below one with either draw matrix.
+
+[T-5964 · No weighting of four tag groups makes click pace help at both first-buzz lead times](../theories/failed/buzz-site-mixture.md) · [#5964](https://github.com/DenisSergeevitch/whales2human/pull/5964) · [Plan](buzz-site-mixture/plan.md) · [Code](buzz-site-mixture/analysis.py) · [Output](buzz-site-mixture/result.txt) · The best common mix still loses at least 0.000468 nats per point at one lead, versus losses of 0.00235 and 0.00269 at observed weights.
 
 [T-5771 · First surface departure mark in the Gulf](../experiments/gulf-first-start/README.md) · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [Plan](gulf-first-start/plan.md) · Run `python3 -I experiments/gulf-first-start/count.py` with NumPy. Ten of 15 middle starts were first, with an excess over the next six minutes of 1.20 percentage points (−10.15 to +12.15).
 

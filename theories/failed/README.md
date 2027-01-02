@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5964 · No weighting of four tag groups makes click pace help at both first-buzz lead times](buzz-site-mixture.md) · [#5964](https://github.com/DenisSergeevitch/whales2human/pull/5964) · The best common mix still loses at least 0.000468 nats per point at one lead, versus losses of 0.00235 and 0.00269 at observed weights. Test a fixed pace predictor on new tagged hunts with consistent onset annotations and known exposure history.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -82,6 +80,8 @@
 [T-5072 · First change of depth](still-exit.md) · [#5415](https://github.com/DenisSergeevitch/whales2human/pull/5415) · Tightening gaps lost to travel and mean rate for first sustained two-metre crossings.
 
 [T-5523 · Travel times before the fourth pulse](earlier-paths.md) · [#5523](https://github.com/DenisSergeevitch/whales2human/pull/5523) · @ivanbaluta · Among 42 windows with a feasible final pulse, checking three earlier pulses excluded none. Each pulse could use its own source position.
+
+[T-5964 · No weighting of four tag groups makes click pace help at both first-buzz lead times](buzz-site-mixture.md) · [#5964](https://github.com/DenisSergeevitch/whales2human/pull/5964) · The best common mix still loses at least 0.000468 nats per point at one lead, versus losses of 0.00235 and 0.00269 at observed weights. Test a fixed pace predictor on new tagged hunts with consistent onset annotations and known exposure history.
 
 [T-5436 · Synthetic and recorded earlier returns change a fixed timing score](match-coverage.md) · [#5436](https://github.com/DenisSergeevitch/whales2human/pull/5436). Three of 593 synthetic starts reverse the mean sign; restoring a supported cleanup-excluded onset instead makes it more negative. The original prediction remains failed. The [full-history reconstruction](match-coverage.md#full-history-reconstruction) also reproduces nine negative all-score and first-target comparisons; a common-key subset can change sign.
 
