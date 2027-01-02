@@ -1,0 +1,75 @@
+total, positive, censored, positive files, dates 402 72 15 35 28
+necessarily before first or last, by listener file line [] [429]
+both
+  additional equal printed lengths 516 518 7.219 possible True
+  possible BLE2018-384 20181218T204618Z 516 518 7.219 7.219 separation 0.28283 deg time 451.927000..454.098000
+   BLE2018-384 20181218T204618Z joint candidates [[516, 518]] separated [514, 516]
+  additional equal printed lengths 556 557 6.848 possible True
+  possible BLE2018-384 20190416T180618Z 556 557 6.848 6.848 separation 0.19503 deg time 444.494000..447.013000
+   BLE2018-384 20190416T180618Z joint candidates [[556, 557]] separated [548, 550, 556, 564, 566]
+  additional equal printed lengths 601 602 5.154 possible True
+  possible BLE2018-384 20190416T182618Z 601 602 5.154 5.154 separation 0.41230 deg time 74.986000..76.723000
+  additional equal printed lengths 607 609 9.531 possible True
+  possible BLE2018-384 20190416T182618Z 607 609 9.531 9.531 separation 0.28270 deg time 109.271000..112.571000
+  possible BLE2018-384 20190416T182618Z 611 613 inf inf separation 0.56557 deg time 158.903000..161.675000
+   BLE2018-384 20190416T182618Z joint candidates [[601, 602], [607, 609], [611, 613]] separated [597, 598, 599, 600, 601, 604, 607, 610, 611, 612]
+  additional equal printed lengths 841 842 4.523 possible True
+  possible BLE2018-384 20191003T120618Z 841 842 4.523 4.523 separation 0.70700 deg time 434.284000..436.068000
+  possible BLE2018-384 20191003T120618Z 842 843 4.523 4.269 separation 5.02885 deg time 440.056000..440.376000
+   BLE2018-384 20191003T120618Z joint candidates [[841, 842]] separated [841, 843, 845]
+  additional equal printed lengths 893 896 11.387 possible True
+  possible BLE2018-384 20191004T014618Z 893 896 11.387 11.387 separation 0.09699 deg time 432.582000..434.985000
+   BLE2018-384 20191004T014618Z joint candidates [[893, 896]] separated [883, 891, 893, 905]
+  additional equal printed lengths 104 105 4.917 possible True
+  possible BLE2018-508 20180910T174934Z 104 105 4.917 4.917 separation 0.50952 deg time 182.680000..186.769000
+   BLE2018-508 20180910T174934Z joint candidates [[104, 105]] separated [104]
+pairs possible 9 isolated 55 distinct at least 64
+20180625 0/0 omitted 64/72 0.888889
+20180710 1/1 omitted 63/71 0.887324
+20180910 7/8 omitted 57/64 0.890625
+20180911 2/2 omitted 62/70 0.885714
+20180912 0/0 omitted 64/72 0.888889
+20181125 0/0 omitted 64/72 0.888889
+20181126 1/1 omitted 63/71 0.887324
+20181129 5/5 omitted 59/67 0.880597
+20181218 3/4 omitted 61/68 0.897059
+20181219 1/1 omitted 63/71 0.887324
+20190416 18/22 omitted 46/50 0.920000
+20190616 0/0 omitted 64/72 0.888889
+20190617 0/0 omitted 64/72 0.888889
+20190826 2/2 omitted 62/70 0.885714
+20191003 9/10 omitted 55/62 0.887097
+20191004 4/5 omitted 60/67 0.895522
+20191015 0/0 omitted 64/72 0.888889
+20191028 0/0 omitted 64/72 0.888889
+20191030 2/2 omitted 62/70 0.885714
+20191031 1/1 omitted 63/71 0.887324
+20191102 4/4 omitted 60/68 0.882353
+20191105 0/0 omitted 64/72 0.888889
+20200126 1/1 omitted 63/71 0.887324
+20200414 1/1 omitted 63/71 0.887324
+20200415 0/0 omitted 64/72 0.888889
+20200609 0/0 omitted 64/72 0.888889
+20200626 1/1 omitted 63/71 0.887324
+20200706 1/1 omitted 63/71 0.887324
+time
+   BLE2018-384 20181218T204618Z joint candidates [[516, 518]] separated [514, 516]
+   BLE2018-384 20190416T180618Z joint candidates [[556, 557]] separated [548, 550, 556, 564, 566]
+   BLE2018-384 20190416T182618Z joint candidates [[597, 598], [599, 600], [601, 602], [607, 609], [611, 612, 613]] separated [597, 599, 601, 604, 607, 610, 611]
+   BLE2018-384 20191003T120618Z joint candidates [[841, 842]] separated [841, 843, 845]
+   BLE2018-384 20191004T014618Z joint candidates [[891, 893, 896]] separated [883, 891, 905]
+   BLE2018-508 20180910T140934Z joint candidates [[50, 51]] separated [44, 49, 50]
+   BLE2018-508 20180910T162934Z joint candidates [[81, 82]] separated [81]
+   BLE2018-508 20180910T174934Z joint candidates [[104, 105]] separated [104]
+   BLE2018-508 20180911T220934Z joint candidates [[161, 162]] separated [161]
+pairs possible 18 isolated 43 distinct at least 57
+angle
+   BLE2018-384 20181218T204618Z joint candidates [[516, 518]] separated [514, 516]
+   BLE2018-384 20190416T180618Z joint candidates [[550, 566], [556, 557]] separated [548, 550, 556, 564]
+   BLE2018-384 20190416T182618Z joint candidates [[597, 607, 609], [598, 599, 604], [600, 601, 602], [611, 613]] separated [597, 598, 601, 610, 611, 612]
+   BLE2018-384 20190416T184618Z joint candidates [[658, 666]] separated [657, 658]
+   BLE2018-384 20191003T120618Z joint candidates [[841, 842, 843]] separated [843, 845]
+   BLE2018-384 20191004T014618Z joint candidates [[883, 905], [893, 896]] separated [883, 891, 893]
+   BLE2018-508 20180910T140934Z joint candidates [[44, 50]] separated [44, 49, 51]
+   BLE2018-508 20180910T174934Z joint candidates [[104, 105]] separated [104]
+pairs possible 25 isolated 41 distinct at least 55
