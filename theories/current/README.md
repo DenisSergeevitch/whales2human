@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5963 · Directional balance accounts for over half the Gulf net change even where direction is undefined](echo-direction-share.md) · [#5963](https://github.com/DenisSergeevitch/whales2human/pull/5963) · In the 73-call panel direction contributes at least 0.07357 of 0.11542. In the 87 earlier encounters it contributes at least 0.07253 of 0.12672. Check the directional term on independently localized paths with matching depth and coverage measurements.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
