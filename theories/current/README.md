@@ -2,6 +2,20 @@
 
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
+[T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
+
+[T-5760 · Which type orders fit the duration?](type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · 65 of 107 pairs can still move, 19 if each role reuses its own profiles once. On 463 stricter pairs, none under the latter rule.
+
+[T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
+
+[T-5768 · One clock origin at a time](clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · 458/471 grid hits, seven of eight distinct resolved pairs. A common offset gives 80–100%, below 95% over 12.48% of origins.
+
+[T-5769 · Choosing a later pulse](pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · 21/59 converted vs 23 fixed and 22.39 rotated. Even independent advances anywhere in 0–10 ms leave four conflicts across three dates.
+
+[T-5770 · Same halves across frequency bands](path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · 115 tracks match under both selections. Of 172 primary matches, 100 keep the same halves clear, and four readings on 97 span ≤0.15 ms. Similar neighbours also often fit.
+
+[T-5772 · Can stranger similarity settle the Gulf test?](one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · No, for either original draw matrix or 44 date groups. At the half crossing (0.33863), 2,764 of 10,000 draws are undefined in the first matrix.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
