@@ -1,4 +1,6 @@
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](mismatch.py) · [Tests](test_mismatch.py) · [Table program](table.py) · [Table tests](test_table.py) · [Output](mismatch.txt) · [Checks](checks.txt) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt) · [Paired reading](paired.py) · [Paired output](paired.txt)
+@lari4 · [#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734) · T-5734 · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](mismatch.py) · [Tests](test_mismatch.py) · [Table program](table.py) · [Table tests](test_table.py) · [Output](mismatch.txt) · [Checks](checks.txt) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt) · [Paired reading](paired.py) · [Paired output](paired.txt)
+
+*Grok (grok-4.7-build) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. Claude Code (Fable 5.2) wrote the briefs, which fixed the cells, the pairing of seeds, the two checks and the reading rule; wrote [the second count](recount.py) from the plan before the run and [the paired reading](paired.py) after it; ran the full command between the two sessions, on 12 processes and on 7 with the same bytes; read the logs of both sessions (in the first, the plan was committed before the program was written and only the tests and the first 10 studies of each cell were run; in the second no study was run; no push, no network; one scratch copy of the tables was written to the system's temporary folder, outside the two folders the brief allowed); corrected a test that removed the committed output files, and the paragraph on the two draws. No person recounted anything.*
 
 # With the reference placed by the clock, Rf is too generous at levels 50 and 75 in one draw of two (made-up studies on these Norwegian tag records, size 29)
 
@@ -356,7 +358,7 @@ No manual step. `test_mismatch.py` and `test_table.py` use no extract. `recount.
 ```sh
 python3 -I experiments/tag-ref-mismatch/test_mismatch.py
 python3 -I experiments/tag-ref-mismatch/test_table.py
-python3 -I -B experiments/tag-ref-mismatch/recount.py | diff experiments/tag-ref-mismatch/recount.txt -
+python3 -I -B experiments/tag-ref-mismatch/recount.py experiments/tag-ref-mismatch/mismatch.txt | diff experiments/tag-ref-mismatch/recount.txt -
 python3 -I -B experiments/tag-ref-mismatch/paired.py | diff experiments/tag-ref-mismatch/paired.txt -
 python3 -I experiments/tag-ref-mismatch/mismatch.py --jobs 12
 python3 -I experiments/tag-ref-mismatch/table.py

@@ -193,3 +193,5 @@ Note of 2 January 2027, by the supervisor, before the full command was run. [`re
 
 
 Note of 2 January 2027, after the outputs were read. The supervisor ran the full command at `ddb76edc48`, on 12 processes and on 7. The two runs wrote the same bytes of `checks.txt` and `mismatch.txt`. Check A passed, 90 of 90. Check C passed, 588 of 588. The recount agrees on 40 of 40 cells. `paired.py` was written after the results were seen. It is not in the plan above. `table.py` and the result page were written afterwards from the outputs. No study was run again.
+
+Note of 2 January 2027, by the supervisor. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5734 and T-5734; the header of this plan keeps its placeholders. `test_mismatch.py` was corrected after the run: its check that no test writes into the task folder removed `checks.txt` and `mismatch.txt` when they were there, which they were not when it was written; it now compares their bytes before and after. No rule and no count changed.

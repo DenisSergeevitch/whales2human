@@ -61143,6 +61143,21 @@ python3 -I experiments/tag-onset-bench/recount.py | diff experiments/tag-onset-b
 
 No output of `diff` means that every cell came out again. Seeds are fixed and stdout does not depend on the number of processes: the committed output was written on 8 threads and a run on 18 processes gave the same lines. `--quick` does not decide a stopping check. Grok wrote the plan, the program and the page from a brief. Claude Code supervised, added `rank.py` and `recount.py` after the run, and corrected three sentences of the page. `recount.py` was written from the plan alone and recounts the census and the readings against zero for studies of all 29 encounters. No band is recounted and no person recounted.
 
+## Stranger reference placed another way than the cues
+
+[T-5734](tag-ref-mismatch/README.md) · [Plan](tag-ref-mismatch/plan.md), public in `65dab93cea` before any program · [Output](tag-ref-mismatch/mismatch.txt) · [Checks](tag-ref-mismatch/checks.txt) · [Tables](tag-ref-mismatch/tables.md) · [Second count](tag-ref-mismatch/recount.txt) · [Paired reading](tag-ref-mismatch/paired.txt), added after the results · Programs [mismatch.py](tag-ref-mismatch/mismatch.py), [table.py](tag-ref-mismatch/table.py), [recount.py](tag-ref-mismatch/recount.py), [paired.py](tag-ref-mismatch/paired.py) and tests [of the program](tag-ref-mismatch/test_mismatch.py) and [of the tables](tag-ref-mismatch/test_table.py) · @lari4 · [#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). The programs need numpy.
+
+~~~sh
+python3 -I experiments/tag-ref-mismatch/test_mismatch.py                                            # made-up records, no extract
+python3 -I experiments/tag-ref-mismatch/mismatch.py --jobs 12                                       # four published cells again, then the 40 new ones; about 15 minutes
+python3 -I experiments/tag-ref-mismatch/test_table.py
+python3 -I experiments/tag-ref-mismatch/table.py --check                                            # tables.md is the print of the outputs
+python3 -I -B experiments/tag-ref-mismatch/recount.py experiments/tag-ref-mismatch/mismatch.txt | diff experiments/tag-ref-mismatch/recount.txt -
+python3 -I -B experiments/tag-ref-mismatch/paired.py | diff experiments/tag-ref-mismatch/paired.txt -
+~~~
+
+The two last commands print nothing. No manual step.
+
 ## Tag bench between the clock and locked hunts
 
 [T-5690](tag-world-between/README.md) · [Plan](tag-world-between/plan.md), public in `0eaee60544` before any program · [Output](tag-world-between/between.txt) · [Checks](tag-world-between/checks.txt) · [Worlds](tag-world-between/worlds.txt) · [Tables](tag-world-between/tables.md) · [Recount](tag-world-between/recount.txt) · [The two draws](tag-world-between/draws.txt) · Programs [between.py](tag-world-between/between.py), [table.py](tag-world-between/table.py), [recount.py](tag-world-between/recount.py), [draws.py](tag-world-between/draws.py) and tests [of the program](tag-world-between/test_between.py) and [of the tables](tag-world-between/test_table.py) · @lari4 · [#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690). `between.py` and `recount.py` need numpy and read the committed extract through the bench of T-5605; the tables and `draws.py` are the standard library.
