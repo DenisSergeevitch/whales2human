@@ -152,6 +152,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5504 · Central pressure and background at weak marks](side-level.md) · @ivanbaluta · [#5504](https://github.com/DenisSergeevitch/whales2human/pull/5504) · Replacing only the centre worked where replacing the background failed in four of 12 cases. Seven were required. Compare all marks within shared blocks.
 
+[T-5944 · Even the least favourable pairing by tag and count leaves 54 extra descent labels in 160 pairs](matched-openings.md) · [#5944](https://github.com/DenisSergeevitch/whales2human/pull/5944) · Fast minus slower descent ranges from +33.75 to +90.63 percentage points in 160 pairs. Day 085 alone allows either sign. Pair within independently verified dives at comparable prior motion before evaluating a future descent.
+
 [T-4486 · Pair membership and timing](same-pair-clock.md) · Any weight-preserving reassignment within a pair leaves 18.51–20.15% saved against 19.47% observed. The lead over the hour remains uncertain. On independently localized tracks, test new departures from both prior motions at another array.
 
 [T-5506 · Norway pressure in shared blocks](side-blocks.md) · @ivanbaluta · [#5506](https://github.com/DenisSergeevitch/whales2human/pull/5506) · No stable pressure deficit among 87 marks in timing conflicts vs 507 feasible marks. One final mark carried a fifth of the fourth-position comparison.
