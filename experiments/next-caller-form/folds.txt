@@ -1,0 +1,4 @@
+real table, 20 orders: forecast 0.5981 (0.5839 to 0.6040) · inside one caller and recording 0.5467 (0.5373 to 0.5566)
+range of the plan above .5, and without any one day, in 20 of 20 orders
+100 turned tables: mean 0.5219 · as much as the real one, order by order: [4, 3, 5, 0, 14, 2, 8, 4, 0, 2, 6, 4, 0, 8, 1, 2, 5, 2, 2, 5]
+on the mean of the 20 orders: 1 of 100, highest 0.5478
