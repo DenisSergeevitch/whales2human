@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5982 · Only three fast and slower openings can be matched by date and prior speed on W02 trips](../theories/failed/opening-momentum.md) · [#5982](https://github.com/DenisSergeevitch/whales2human/pull/5982) · [Plan](opening-momentum/plan.md) · [Code](opening-momentum/analysis.py) · [Output](opening-momentum/result.txt) · Three pairs on two dates yield −1.845 to −0.650 m extra downward travel after fast openings. Without speed matching 17 pairs allow either sign.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -110,6 +108,8 @@
 [T-5662 · Two waveform scores on the same path changes](../theories/failed/path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · [Plan](path-scores/plan.md) · [Replay](../theories/failed/path-scores.md#replay).
 
 [T-4060 · Clock of station 16](quake-clock/README.md) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · [Plan](quake-clock/plan.md) · Run `python3 -I experiments/quake-clock/clock.py LEVELS score` with numpy and twelve files of sound levels. Expect `-> UTC` six times.
+
+[T-5982 · Only three fast and slower openings can be matched by date and prior speed on W02 trips](../theories/failed/opening-momentum.md) · [#5982](https://github.com/DenisSergeevitch/whales2human/pull/5982) · [Plan](opening-momentum/plan.md) · [Code](opening-momentum/analysis.py) · [Output](opening-momentum/result.txt) · Three pairs on two dates yield −1.845 to −0.650 m extra downward travel after fast openings. Without speed matching 17 pairs allow either sign.
 
 [T-5543 · Early rhythm at click four](fast-entries/README.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Rebuild caller histories, [predict from four clicks](fast-entries/README.md#replay-the-four-click-test) and [test the order against a blind forecast](fast-entries/order.md#replay) without selecting on the ending.
 
