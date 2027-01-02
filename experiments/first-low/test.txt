@@ -1,0 +1,13 @@
+WIL2020-371 listed kept absent 1353 1341 272 ('B', 3174) ('admitted', 1211305) ('alert', 13594) ('candidate', 418842) ('files', 1069) ('label', 2) ('later', 59) ('raw', 1304778) distinct in_margin denominator 2 2 2
+BLE2018-384 listed kept absent 1861 1861 0 ('B', 6536) ('admitted', 4045124) ('alert', 14176) ('candidate', 2237526) ('files', 1861) ('label', 1) ('later', 106) ('raw', 4191580) distinct in_margin denominator 1 1 1
+BLE2019-705 listed kept absent 1784 1784 159 ('B', 4279) ('admitted', 3047814) ('alert', 8015) ('candidate', 1649771) ('files', 1625) ('label', 7) ('later', 83) ('raw', 3141298) distinct in_margin denominator 7 7 10
+CHB2019-706 listed kept absent 978 978 57 ('B', 1968) ('admitted', 662698) ('alert', 9002) ('candidate', 237093) ('files', 921) ('label', 5) ('later', 84) ('raw', 720318) distinct in_margin denominator 5 5 7
+HAT2019-378 listed kept absent 9824 9824 2996 ('B', 2918) ('admitted', 971841) ('alert', 25276) ('candidate', 487499) ('files', 6828) ('label', 9) ('later', 259) ('raw', 1471653) distinct in_margin denominator 9 9 21
+JAX2020-495 listed kept absent 1353 1353 78 ('B', 2833) ('admitted', 1115105) ('alert', 9754) ('candidate', 322314) ('files', 1275) ('label', 10) ('later', 63) ('raw', 1242169) distinct in_margin denominator 10 10 25
+SAV2018-509 listed kept absent 543 543 0 ('B', 1366) ('admitted', 611059) ('alert', 4865) ('candidate', 280524) ('files', 543) ('label', 1) ('later', 38) ('raw', 658104) distinct in_margin denominator 1 1 2
+SAV2019-679 listed kept absent 627 627 55 ('B', 611) ('admitted', 328223) ('alert', 4142) ('candidate', 143433) ('files', 572) ('label', 3) ('later', 32) ('raw', 357958) distinct in_margin denominator 3 3 4
+WIL2018-504 listed kept absent 950 950 0 ('B', 3633) ('admitted', 1190776) ('alert', 15881) ('candidate', 361276) ('files', 950) ('label', 2) ('later', 54) ('raw', 1278480) distinct in_margin denominator 2 2 3
+WIL2019-532 listed kept absent 1263 1263 134 ('B', 2891) ('admitted', 1271060) ('alert', 11070) ('candidate', 447813) ('files', 1129) ('label', 2) ('later', 59) ('raw', 1347379) distinct in_margin denominator 2 2 2
+CHB2018-507 listed kept absent 1074 1074 50 ('B', 2409) ('admitted', 950519) ('alert', 9729) ('candidate', 512359) ('files', 1024) ('label', 4) ('later', 103) ('raw', 1110762) distinct in_margin denominator 4 4 6
+HAT2018-501 listed kept absent 2337 2337 294 ('B', 1867) ('admitted', 776588) ('alert', 13669) ('candidate', 419721) ('files', 2043) ('label', 1) ('later', 123) ('raw', 975408) distinct in_margin denominator 1 1 18
+JAX2018-511 listed kept absent 2358 2358 516 ('B', 2715) ('admitted', 1044235) ('alert', 12167) ('candidate', 299633) ('files', 1842) ('label', 2) ('later', 71) ('raw', 1240354) distinct in_margin denominator 2 2 7
