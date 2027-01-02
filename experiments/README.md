@@ -8,6 +8,8 @@
 
 [T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
 
+[T-5844 · Third-role opportunities counted once](../theories/current/third-once.md) · [#5844](https://github.com/DenisSergeevitch/whales2human/pull/5844) · [Plan](third-once/plan.md) · [Program](third-once/analysis.py) · [Output](third-once/result.txt). At most 45 of 188 coexist, below 30 per class. With 15 close and 30 farther, 99.906% of selections favor close starts but the range is −10.00 to +56.67 points.
+
 [T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
 
 [T-5761 · One clock per tag](../experiments/hunt-clocks/README.md) · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [Plan](hunt-clocks/plan.md) · Run `python3 -I experiments/hunt-clocks/audit.py` with NumPy. The median on 27 directions ranges from −.1582 to +.1486.
