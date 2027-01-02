@@ -251,6 +251,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4485 · North of Cape Hatteras the density map is low in spring, when sperm whale clicks are detected most often](maps-when.md) · @lemonleks · [#4485](https://github.com/DenisSergeevitch/whales2human/pull/4485). The map knows where sperm whales click. When, it knows less well, and least in spring in the north. Next: new years of the same recorders.
 
+[T-5916 · Downward coverage in seconds](downward-seconds.md) · [#5916](https://github.com/DenisSergeevitch/whales2human/pull/5916) · On 59 encounters +50.8 seconds (14.2 to 88.9), of which +21.4 coincide with upward fits. On 61 earlier encounters +24.5 (−12.7 to 62.2).
+
 [Spring detection days and within-day detections](../../experiments/north-atlantic-spring-detection-day-vs-within-day/README.md) · [#4675](https://github.com/DenisSergeevitch/whales2human/pull/4675). Within-day detections rose 1.761× versus 1.113× for detection-day frequency across the seven reused northern windows. Next: compare new years with measured noise and audited detections.
 
 [T-4124 · Within-whale deepest listed click depth vs. final-click depth fraction (z_last / max_seg_z) in S429C](s429c-final-click-depth-fraction-vs-max-depth.md) · @kviz781 · [#4124](https://github.com/DenisSergeevitch/whales2human/pull/4124). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3321`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test absolute cessation depth `z_last` vs. `max_dive_z` on continuous-pressure DTAGs with independent surface-to-surface dive boundaries.

@@ -214,6 +214,8 @@
 
 [T-5547 · Can linked counting errors imitate predictability?](correlated-codas/README.md) · [#5547](https://github.com/DenisSergeevitch/whales2human/pull/5547) · 7/420 linked counts disagreed. Placed and relocated errors each reached the observed gain in 51/1,000 draws. In a larger sensitivity check the placed rate was 977/20,000. [Sensitivity check](../experiments/correlated-codas/bounds.md). All 64 ways to choose the six disputed counts save 0.056983 to 0.068214 nats with equal date weights. Removing 31 March and 1 April 2015 from both training and testing gives −0.004706 for every assignment, leaving shared errors unmeasured.
 
+[T-5916 · Downward coverage in seconds](../theories/current/downward-seconds.md) · [#5916](https://github.com/DenisSergeevitch/whales2human/pull/5916) · [Plan](downward-seconds/plan.md) · [Program](downward-seconds/analysis.py) · [Output](downward-seconds/result.txt). On 59 encounters +50.8 seconds (14.2 to 88.9), of which +21.4 coincide with upward fits. On 61 earlier encounters +24.5 (−12.7 to 62.2).
+
 [T-5316 · HI04 joins](../theories/failed/hi04-boundary.md) · [#5643](https://github.com/DenisSergeevitch/whales2human/pull/5643) · 18 of 61 file durations fit the next start within one second.
 
 [T-5316 · HI03 pulse recovery](../theories/failed/hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.

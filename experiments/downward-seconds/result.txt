@@ -1,0 +1,64 @@
+new
+all n 73 blocks 59
+down up both any down_only
+mean +51.180 -34.146 +3.788 -7.898 +47.392
+lo +15.734 -61.187 -12.874 -47.608 +16.234
+hi +87.807 -6.469 +22.297 +30.896 +79.124
+leave deployment dep01_s1 +51.57 dep01_s3 +50.58 dep01_s6 +45.12 dep01_s7 +53.90 dep02_s1 +48.95 dep02_s3 +47.33 dep02_s6 +54.84 dep02_s7 +52.03 dep02_s9_2 +47.49 dep03_s1 +62.96 dep03_s3 +56.66 dep03_s6 +48.75 dep03_s9 +45.69 dep04_s3 +52.41 dep04_s6 +50.43 dep04_s9 +50.44
+all on supported encounters n 59 blocks 51
+down up both any down_only
+mean +32.826 -13.338 +7.920 -14.860 +24.905
+lo -2.304 -41.765 -9.070 -58.846 -5.853
+hi +68.830 +16.343 +27.847 +28.437 +55.747
+leave deployment dep01_s1 +35.95 dep01_s3 +29.77 dep01_s6 +19.92 dep01_s7 +35.57 dep02_s1 +29.05 dep02_s3 +38.21 dep02_s6 +35.21 dep02_s7 +33.56 dep02_s9_2 +25.58 dep03_s1 +48.93 dep03_s3 +38.37 dep03_s6 +31.10 dep03_s9 +25.34 dep04_s3 +31.72 dep04_s6 +36.04 dep04_s9 +30.56
+strict n 59 blocks 51
+down up both any down_only
+mean +50.775 +28.916 +21.383 +17.337 +29.392
+lo +14.199 -3.546 +2.757 -32.870 -5.369
+hi +88.885 +62.226 +42.759 +67.642 +65.024
+leave deployment dep01_s1 +54.31 dep01_s3 +46.98 dep01_s6 +44.51 dep01_s7 +53.29 dep02_s1 +42.63 dep02_s3 +53.82 dep02_s6 +52.20 dep02_s7 +51.85 dep02_s9_2 +47.52 dep03_s1 +63.43 dep03_s3 +57.24 dep03_s6 +44.25 dep03_s9 +42.45 dep04_s3 +52.69 dep04_s6 +54.34 dep04_s9 +51.41
+unresolved
+strict with clipped edges n 59 blocks 51
+down up both any down_only
+mean +50.398 +31.056 +22.711 +12.891 +27.687
+lo +12.638 -3.996 +2.493 -39.324 -8.478
+hi +89.369 +67.302 +46.276 +64.744 +64.480
+leave deployment dep01_s1 +53.81 dep01_s3 +46.62 dep01_s6 +44.89 dep01_s7 +52.96 dep02_s1 +42.87 dep02_s3 +52.11 dep02_s6 +52.18 dep02_s7 +51.47 dep02_s9_2 +48.84 dep03_s1 +63.68 dep03_s3 +56.96 dep03_s6 +42.99 dep03_s9 +41.24 dep04_s3 +52.29 dep04_s6 +53.32 dep04_s9 +51.00
+prior 30 seconds earlier n 60 blocks 52
+down up both any down_only
+mean +55.523 +24.815 +20.087 +26.970 +35.436
+lo +20.543 -7.177 +1.907 -20.138 +2.459
+hi +92.825 +57.880 +40.847 +74.195 +69.653
+leave deployment dep01_s1 +58.93 dep01_s3 +51.96 dep01_s6 +50.27 dep01_s7 +58.16 dep02_s1 +47.55 dep02_s3 +58.92 dep02_s6 +59.62 dep02_s7 +56.66 dep02_s9_2 +49.60 dep03_s1 +67.03 dep03_s3 +62.50 dep03_s6 +50.06 dep03_s9 +47.65 dep04_s3 +56.72 dep04_s6 +59.31 dep04_s9 +53.73
+known
+all n 87 blocks 74
+down up both any down_only
+mean +39.909 -40.944 -7.000 -32.646 +46.910
+lo +7.653 -69.834 -19.423 -67.435 +14.786
+hi +72.806 -10.546 +6.602 +0.776 +79.719
+leave deployment dep01_s1 +44.44 dep01_s3 +33.69 dep01_s7 +42.34 dep02_s1 +34.52 dep02_s3 +36.30 dep02_s6 +39.97 dep02_s9_2 +35.65 dep03_s1 +43.64 dep03_s3 +39.76 dep03_s6 +44.85 dep03_s7 +40.15 dep03_s9 +42.32 dep04_s3 +31.75 dep04_s6 +47.05 dep04_s9 +41.72
+all on supported encounters n 61 blocks 55
+down up both any down_only
+mean +13.553 +0.400 +2.380 -1.794 +11.173
+lo -18.677 -29.473 -11.008 -38.874 -19.159
+hi +47.142 +31.847 +17.752 +34.994 +42.338
+leave deployment dep01_s1 +18.75 dep01_s3 +10.96 dep01_s7 +15.71 dep02_s1 +4.92 dep02_s3 +12.15 dep02_s6 +8.96 dep02_s9_2 +15.52 dep03_s1 +17.57 dep03_s3 +6.08 dep03_s6 +14.14 dep03_s7 +13.46 dep03_s9 +16.72 dep04_s3 +11.99 dep04_s6 +21.56 dep04_s9 +15.26
+strict n 61 blocks 55
+down up both any down_only
+mean +24.467 +28.817 +12.288 +31.086 +12.179
+lo -12.681 -6.532 -2.811 -14.367 -23.628
+hi +62.195 +64.871 +28.973 +75.777 +47.678
+leave deployment dep01_s1 +28.50 dep01_s3 +22.25 dep01_s7 +27.36 dep02_s1 +17.59 dep02_s3 +23.26 dep02_s6 +19.97 dep02_s9_2 +23.08 dep03_s1 +30.72 dep03_s3 +14.17 dep03_s6 +23.79 dep03_s7 +24.94 dep03_s9 +24.95 dep04_s3 +26.87 dep04_s6 +33.58 dep04_s9 +26.34
+unresolved
+strict with clipped edges n 61 blocks 55
+down up both any down_only
+mean +26.518 +29.565 +13.529 +33.061 +12.989
+lo -12.371 -6.948 -2.528 -14.155 -23.867
+hi +65.800 +66.561 +31.100 +79.176 +49.126
+leave deployment dep01_s1 +30.70 dep01_s3 +23.97 dep01_s7 +29.65 dep02_s1 +19.58 dep02_s3 +25.43 dep02_s6 +22.41 dep02_s9_2 +24.27 dep03_s1 +32.29 dep03_s3 +16.81 dep03_s6 +25.27 dep03_s7 +27.04 dep03_s9 +27.13 dep04_s3 +29.27 dep04_s6 +36.25 dep04_s9 +27.96
+prior 30 seconds earlier n 63 blocks 55
+down up both any down_only
+mean +21.590 +25.851 +10.565 +26.014 +11.025
+lo -14.405 -8.683 -4.419 -18.005 -23.220
+hi +58.359 +62.268 +27.073 +68.589 +45.041
+leave deployment dep01_s1 +25.27 dep01_s3 +19.71 dep01_s7 +24.33 dep02_s1 +14.37 dep02_s3 +20.00 dep02_s6 +18.21 dep02_s9_2 +20.59 dep03_s1 +28.18 dep03_s3 +13.16 dep03_s6 +20.84 dep03_s7 +21.92 dep03_s9 +22.03 dep04_s3 +21.85 dep04_s6 +30.58 dep04_s9 +23.18
