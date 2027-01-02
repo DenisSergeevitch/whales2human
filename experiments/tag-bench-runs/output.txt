@@ -1,0 +1,380 @@
+tag-bench-runs null
+COUNTS cue lists after mapping and after a window that leaves the record is dropped
+COUNT listener world=W0 listener=sw05_196a strangers=40 cues=214.0 kept240=33.7 kept120=58.2
+COUNT listener world=W0 listener=sw05_199c strangers=38 cues=131.1 kept240=23.3 kept120=39.7
+COUNT listener world=W0 listener=sw09_141a strangers=40 cues=161.3 kept240=24.1 kept120=42.3
+COUNT listener world=W0 listener=sw09_142a strangers=40 cues=146.2 kept240=25.0 kept120=42.5
+COUNT listener world=W0 listener=sw09_153a strangers=40 cues=87.4 kept240=14.8 kept120=25.6
+COUNT listener world=W0 listener=sw09_160a strangers=40 cues=151.1 kept240=22.9 kept120=39.2
+COUNT listener world=W0 listener=sw10_147a strangers=40 cues=160.6 kept240=26.1 kept120=45.1
+COUNT listener world=W0 listener=sw10_149a strangers=40 cues=161.8 kept240=23.4 kept120=41.2
+COUNT listener world=W0 listener=sw10_150a strangers=40 cues=149.4 kept240=25.2 kept120=43.5
+COUNT listener world=W0 listener=sw16_126a strangers=40 cues=171.7 kept240=29.0 kept120=49.9
+COUNT listener world=W0 listener=sw16_130a strangers=40 cues=135.1 kept240=18.6 kept120=33.1
+COUNT listener world=W0 listener=sw16_134b strangers=40 cues=161.3 kept240=24.1 kept120=41.3
+COUNT listener world=W0 listener=sw16_135a strangers=40 cues=155.7 kept240=23.5 kept120=40.1
+COUNT listener world=W0 listener=sw16_136a strangers=40 cues=164.0 kept240=25.0 kept120=42.8
+COUNT listener world=W0 listener=sw17_179a strangers=40 cues=197.0 kept240=29.1 kept120=51.2
+COUNT listener world=W0 listener=sw17_180a strangers=40 cues=192.9 kept240=31.0 kept120=53.5
+COUNT listener world=W0 listener=sw17_182a strangers=39 cues=210.6 kept240=31.6 kept120=55.3
+COUNT listener world=W0 listener=sw17_184a strangers=40 cues=171.5 kept240=25.2 kept120=44.6
+COUNT listener world=W0 listener=sw17_186b strangers=39 cues=132.4 kept240=20.0 kept120=33.9
+COUNT listener world=W0 listener=sw17_188a strangers=40 cues=167.7 kept240=28.6 kept120=48.9
+COUNT listener world=W0 listener=sw17_191a strangers=40 cues=167.1 kept240=28.1 kept120=47.4
+COUNT listener world=W0 listener=sw19_241a strangers=39 cues=226.2 kept240=37.2 kept120=63.0
+COUNT listener world=W0 listener=sw19_243a strangers=40 cues=207.3 kept240=32.9 kept120=56.0
+COUNT listener world=W0 listener=sw19_244a strangers=39 cues=233.2 kept240=38.8 kept120=64.7
+COUNT listener world=W0 listener=sw19_248b strangers=40 cues=234.1 kept240=38.0 kept120=65.0
+COUNT listener world=W0 listener=sw19_250a strangers=40 cues=187.2 kept240=32.3 kept120=55.2
+COUNT listener world=W0 listener=sw19_253c strangers=38 cues=177.8 kept240=29.9 kept120=50.5
+COUNT listener world=W0 listener=sw19_254a strangers=37 cues=213.0 kept240=37.8 kept120=63.8
+COUNT listener world=W0 listener=sw19_259b strangers=39 cues=211.8 kept240=35.7 kept120=60.7
+COUNT gaps world=W0 pairs=1148 gaps=199818 median=65.0 le120=72.91 le240=84.45 zeros=86
+COUNT listener world=W1 listener=sw05_196a strangers=40 cues=241.4 kept240=26.1 kept120=46.6
+COUNT listener world=W1 listener=sw05_199c strangers=38 cues=157.8 kept240=17.4 kept120=30.1
+COUNT listener world=W1 listener=sw09_141a strangers=40 cues=183.6 kept240=18.6 kept120=33.9
+COUNT listener world=W1 listener=sw09_142a strangers=40 cues=139.7 kept240=22.1 kept120=35.5
+COUNT listener world=W1 listener=sw09_153a strangers=40 cues=125.3 kept240=22.6 kept120=39.8
+COUNT listener world=W1 listener=sw09_160a strangers=40 cues=211.3 kept240=28.9 kept120=50.6
+COUNT listener world=W1 listener=sw10_147a strangers=40 cues=217.6 kept240=22.6 kept120=36.8
+COUNT listener world=W1 listener=sw10_149a strangers=40 cues=219.4 kept240=32.1 kept120=55.5
+COUNT listener world=W1 listener=sw10_150a strangers=40 cues=238.8 kept240=23.7 kept120=38.9
+COUNT listener world=W1 listener=sw16_126a strangers=40 cues=245.0 kept240=22.1 kept120=35.9
+COUNT listener world=W1 listener=sw16_130a strangers=40 cues=242.3 kept240=22.5 kept120=36.0
+COUNT listener world=W1 listener=sw16_134b strangers=40 cues=123.5 kept240=42.6 kept120=77.2
+COUNT listener world=W1 listener=sw16_135a strangers=40 cues=190.4 kept240=33.6 kept120=56.8
+COUNT listener world=W1 listener=sw16_136a strangers=40 cues=67.5 kept240=34.9 kept120=45.5
+COUNT listener world=W1 listener=sw17_179a strangers=40 cues=231.2 kept240=28.9 kept120=50.6
+COUNT listener world=W1 listener=sw17_180a strangers=40 cues=232.8 kept240=35.9 kept120=67.6
+COUNT listener world=W1 listener=sw17_182a strangers=39 cues=241.7 kept240=28.5 kept120=49.1
+COUNT listener world=W1 listener=sw17_184a strangers=40 cues=218.6 kept240=30.6 kept120=53.6
+COUNT listener world=W1 listener=sw17_186b strangers=39 cues=195.8 kept240=23.5 kept120=39.5
+COUNT listener world=W1 listener=sw17_188a strangers=40 cues=203.9 kept240=32.0 kept120=54.3
+COUNT listener world=W1 listener=sw17_191a strangers=40 cues=227.2 kept240=27.4 kept120=48.1
+COUNT listener world=W1 listener=sw19_241a strangers=39 cues=226.9 kept240=29.5 kept120=51.8
+COUNT listener world=W1 listener=sw19_243a strangers=40 cues=199.3 kept240=44.6 kept120=81.3
+COUNT listener world=W1 listener=sw19_244a strangers=39 cues=233.0 kept240=32.5 kept120=56.8
+COUNT listener world=W1 listener=sw19_248b strangers=40 cues=224.9 kept240=36.6 kept120=63.6
+COUNT listener world=W1 listener=sw19_250a strangers=40 cues=206.1 kept240=39.0 kept120=70.5
+COUNT listener world=W1 listener=sw19_253c strangers=38 cues=197.9 kept240=32.5 kept120=58.9
+COUNT listener world=W1 listener=sw19_254a strangers=37 cues=223.8 kept240=31.8 kept120=53.8
+COUNT listener world=W1 listener=sw19_259b strangers=39 cues=208.3 kept240=33.5 kept120=53.8
+COUNT gaps world=W1 pairs=1148 gaps=231369 median=53.0 le120=75.30 le240=85.84 zeros=94
+CELL world=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=0-1999 cues=1226.0 runs240=196.9 cross=30.4 mr_cues=1223.4
+SCORE buzz
+Zb 288/2000  14.40% Wilson 12.9295-16.0070 too-generous at10 414/2000  20.70% Wilson 18.9813-22.5310 too-generous mean=-0.000356 entered=6.920
+Zb-read score=buzz size=7 288/2000 Wilson z=1.96 12.9295-16.0070 ref=12.8610% above-reference
+Zf 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 205/2000  10.25% Wilson  8.9960-11.6564 holds mean=-0.000356 entered=6.920
+Zs 48/2000   2.40% Wilson  1.8149- 3.1676 too-strict at10 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict mean=-0.000356 entered=6.920
+Zt 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds mean=-0.000356 entered=6.920
+Ta plan 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 226/2000  11.30% Wilson  9.9860-12.7624 holds | rank 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 221/2000  11.05% Wilson  9.7499-12.4994 holds mean=-0.000356 entered=6.920
+Tn plan 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 229/2000  11.45% Wilson 10.1278-12.9201 too-generous | rank 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 226/2000  11.30% Wilson  9.9860-12.7624 holds mean=-0.000356 entered=6.920
+S2 plan 114/2000   5.70% Wilson  4.7663- 6.8036 holds at10 221/2000  11.05% Wilson  9.7499-12.4994 holds | rank 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous at10 224/2000  11.20% Wilson  9.8916-12.6572 holds mean=-0.000356 entered=6.920
+S20 plan 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous at10 232/2000  11.60% Wilson 10.2696-13.0777 too-generous | rank 119/2000   5.95% Wilson  4.9952- 7.0737 holds at10 228/2000  11.40% Wilson 10.0805-12.8675 too-generous mean=-0.000356 entered=6.920
+Ck plan 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 233/2000  11.65% Wilson 10.3169-13.1302 too-generous | rank 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous at10 253/2000  12.65% Wilson 11.2644-14.1788 too-generous mean=-0.000356 entered=6.920
+In plan 114/2000   5.70% Wilson  4.7663- 6.8036 holds at10 227/2000  11.35% Wilson 10.0333-12.8149 too-generous | rank 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous at10 242/2000  12.10% Wilson 10.7429-13.6025 too-generous mean=-0.000356 entered=6.920
+Me plan 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous at10 235/2000  11.75% Wilson 10.4115-13.2352 too-generous | rank 268/2000  13.40% Wilson 11.9770-14.9634 too-generous at10 417/2000  20.85% Wilson 19.1263-22.6855 too-generous mean=-0.000356 entered=6.920
+Mp plan 65/2000   3.25% Wilson  2.5581- 4.1212 too-strict at10 132/2000   6.60% Wilson  5.5929- 7.7735 too-strict | rank 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous at10 292/2000  14.60% Wilson 13.1203-16.2154 too-generous mean=-0.000172 entered=1226.037
+Oh plan 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous at10 224/2000  11.20% Wilson  9.8916-12.6572 holds | rank 189/2000   9.45% Wilson  8.2446-10.8109 too-generous at10 312/2000  15.60% Wilson 14.0758-17.2561 too-generous mean=+0.021066 entered=6.914
+Rf plan 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds | rank 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 214/2000  10.70% Wilson  9.4198-12.1309 holds mean=-0.000356 entered=6.920
+Mr plan 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous at10 242/2000  12.10% Wilson 10.7429-13.6025 too-generous | rank 256/2000  12.80% Wilson 11.4068-14.3359 too-generous at10 424/2000  21.20% Wilson 19.4648-23.0457 too-generous mean=-0.000280 entered=6.920
+SCORE click
+Zb 265/2000  13.25% Wilson 11.8343-14.8066 too-generous at10 406/2000  20.30% Wilson 18.5948-22.1190 too-generous mean=-0.081270 entered=6.920
+Zb-read score=click size=7 265/2000 Wilson z=1.96 11.8343-14.8066 ref=12.8610% holds-reference
+Zf 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict mean=-0.081270 entered=6.920
+Zs 32/2000   1.60% Wilson  1.1356- 2.2500 too-strict at10 32/2000   1.60% Wilson  1.1356- 2.2500 too-strict mean=-0.081270 entered=6.920
+Zt 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 175/2000   8.75% Wilson  7.5893-10.0688 holds mean=-0.081270 entered=6.920
+Ta plan 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds | rank 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 194/2000   9.70% Wilson  8.4791-11.0754 holds mean=-0.081270 entered=6.920
+Tn plan 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds | rank 100/2000   5.00% Wilson  4.1281- 6.0444 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=-0.081270 entered=6.920
+S2 plan 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds | rank 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=-0.081270 entered=6.920
+S20 plan 96/2000   4.80% Wilson  3.9467- 5.8266 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds | rank 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 201/2000  10.05% Wilson  8.8079-11.4453 holds mean=-0.081270 entered=6.920
+Ck plan 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds | rank 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous at10 278/2000  13.90% Wilson 12.4529-15.4855 too-generous mean=-0.081270 entered=6.920
+In plan 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous at10 283/2000  14.15% Wilson 12.6911-15.7463 too-generous | rank 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous at10 284/2000  14.20% Wilson 12.7388-15.7985 too-generous mean=-0.081270 entered=6.920
+Me plan 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous at10 264/2000  13.20% Wilson 11.7868-14.7543 too-generous | rank 361/2000  18.05% Wilson 16.4262-19.7963 too-generous at10 525/2000  26.25% Wilson 24.3685-28.2226 too-generous mean=-0.081270 entered=6.920
+Mp plan 107/2000   5.35% Wilson  4.4466- 6.4246 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds | rank 279/2000  13.95% Wilson 12.5005-15.5377 too-generous at10 416/2000  20.80% Wilson 19.0780-22.6340 too-generous mean=-0.167146 entered=1226.037
+Oh plan 118/2000   5.90% Wilson  4.9494- 7.0197 holds at10 223/2000  11.15% Wilson  9.8443-12.6046 holds | rank 191/2000   9.55% Wilson  8.3384-10.9167 too-generous at10 306/2000  15.30% Wilson 13.7889-16.9441 too-generous mean=-0.505319 entered=6.914
+Rf plan 110/2000   5.50% Wilson  4.5835- 6.5872 holds at10 204/2000  10.20% Wilson  8.9490-11.6036 holds | rank 104/2000   5.20% Wilson  4.3100- 6.2618 holds at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=-0.081270 entered=6.920
+Mr plan 142/2000   7.10% Wilson  6.0547- 8.3098 too-generous at10 254/2000  12.70% Wilson 11.3118-14.2312 too-generous | rank 296/2000  14.80% Wilson 13.3112-16.4237 too-generous at10 440/2000  22.00% Wilson 20.2391-23.8682 too-generous mean=-0.087190 entered=6.920
+CELL world=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=2000-3999 cues=5091.1 runs240=812.9 cross=126.1 mr_cues=5079.1
+SCORE buzz
+Zb 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous at10 270/2000  13.50% Wilson 12.0721-15.0678 too-generous mean=-0.000696 entered=28.711
+Zb-read score=buzz size=29 150/2000 Wilson z=1.96  6.4253- 8.7376 ref=6.6210% holds-reference
+Zf 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=-0.000696 entered=28.711
+Zs 57/2000   2.85% Wilson  2.2062- 3.6745 too-strict at10 131/2000   6.55% Wilson  5.5468- 7.7198 too-strict mean=-0.000696 entered=28.711
+Zt 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=-0.000696 entered=28.711
+Ta plan 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous at10 229/2000  11.45% Wilson 10.1278-12.9201 too-generous | rank 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous at10 221/2000  11.05% Wilson  9.7499-12.4994 holds mean=-0.000696 entered=28.711
+Tn plan 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 234/2000  11.70% Wilson 10.3642-13.1827 too-generous | rank 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 236/2000  11.80% Wilson 10.4588-13.2877 too-generous mean=-0.000696 entered=28.711
+S2 plan 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous at10 236/2000  11.80% Wilson 10.4588-13.2877 too-generous | rank 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous at10 233/2000  11.65% Wilson 10.3169-13.1302 too-generous mean=-0.000696 entered=28.711
+S20 plan 113/2000   5.65% Wilson  4.7205- 6.7495 holds at10 224/2000  11.20% Wilson  9.8916-12.6572 holds | rank 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 220/2000  11.00% Wilson  9.7027-12.4468 holds mean=-0.000696 entered=28.711
+Ck plan 118/2000   5.90% Wilson  4.9494- 7.0197 holds at10 224/2000  11.20% Wilson  9.8916-12.6572 holds | rank 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous at10 255/2000  12.75% Wilson 11.3593-14.2835 too-generous mean=-0.000696 entered=28.711
+In plan 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous at10 232/2000  11.60% Wilson 10.2696-13.0777 too-generous | rank 114/2000   5.70% Wilson  4.7663- 6.8036 holds at10 234/2000  11.70% Wilson 10.3642-13.1827 too-generous mean=-0.000696 entered=28.711
+Me plan 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous at10 243/2000  12.15% Wilson 10.7902-13.6549 too-generous | rank 270/2000  13.50% Wilson 12.0721-15.0678 too-generous at10 425/2000  21.25% Wilson 19.5131-23.0971 too-generous mean=-0.000696 entered=28.711
+Mp plan 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict at10 138/2000   6.90% Wilson  5.8698- 8.0954 too-strict | rank 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous at10 278/2000  13.90% Wilson 12.4529-15.4855 too-generous mean=-0.000734 entered=5091.128
+Oh plan 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 224/2000  11.20% Wilson  9.8916-12.6572 holds | rank 213/2000  10.65% Wilson  9.3727-12.0782 too-generous at10 349/2000  17.45% Wilson 15.8494-19.1754 too-generous mean=+0.019506 entered=28.684
+Rf plan 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 230/2000  11.50% Wilson 10.1750-12.9726 too-generous | rank 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 224/2000  11.20% Wilson  9.8916-12.6572 holds mean=-0.000696 entered=28.711
+Mr plan 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous at10 237/2000  11.85% Wilson 10.5061-13.3402 too-generous | rank 222/2000  11.10% Wilson  9.7971-12.5520 too-generous at10 363/2000  18.15% Wilson 16.5223-19.8998 too-generous mean=-0.000596 entered=28.711
+SCORE click
+Zb 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous at10 259/2000  12.95% Wilson 11.5492-14.4928 too-generous mean=-0.086542 entered=28.711
+Zb-read score=click size=29 167/2000 Wilson z=1.96  7.2160- 9.6437 ref=6.6210% above-reference
+Zf 108/2000   5.40% Wilson  4.4922- 6.4788 holds at10 210/2000  10.50% Wilson  9.2314-11.9201 holds mean=-0.086542 entered=28.711
+Zs 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict at10 141/2000   7.05% Wilson  6.0085- 8.2562 too-strict mean=-0.086542 entered=28.711
+Zt 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds mean=-0.086542 entered=28.711
+Ta plan 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 178/2000   8.90% Wilson  7.7296-10.2280 holds | rank 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=-0.086542 entered=28.711
+Tn plan 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 174/2000   8.70% Wilson  7.5426-10.0157 holds | rank 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 176/2000   8.80% Wilson  7.6361-10.1219 holds mean=-0.086542 entered=28.711
+S2 plan 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 181/2000   9.05% Wilson  7.8699-10.3871 holds | rank 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 181/2000   9.05% Wilson  7.8699-10.3871 holds mean=-0.086542 entered=28.711
+S20 plan 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict at10 176/2000   8.80% Wilson  7.6361-10.1219 holds | rank 74/2000   3.70% Wilson  2.9575- 4.6200 too-strict at10 174/2000   8.70% Wilson  7.5426-10.0157 holds mean=-0.086542 entered=28.711
+Ck plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds | rank 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous at10 253/2000  12.65% Wilson 11.2644-14.1788 too-generous mean=-0.086542 entered=28.711
+In plan 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous at10 279/2000  13.95% Wilson 12.5005-15.5377 too-generous | rank 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 281/2000  14.05% Wilson 12.5958-15.6420 too-generous mean=-0.086542 entered=28.711
+Me plan 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous at10 274/2000  13.70% Wilson 12.2625-15.2767 too-generous | rank 365/2000  18.25% Wilson 16.6186-20.0032 too-generous at10 528/2000  26.40% Wilson 24.5147-28.3758 too-generous mean=-0.086542 entered=28.711
+Mp plan 112/2000   5.60% Wilson  4.6748- 6.6954 holds at10 232/2000  11.60% Wilson 10.2696-13.0777 too-generous | rank 277/2000  13.85% Wilson 12.4053-15.4333 too-generous at10 427/2000  21.35% Wilson 19.6099-23.2000 too-generous mean=-0.181521 entered=5091.128
+Oh plan 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous at10 231/2000  11.55% Wilson 10.2223-13.0251 too-generous | rank 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous at10 319/2000  15.95% Wilson 14.4108-17.6198 too-generous mean=-0.536854 entered=28.684
+Rf plan 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds | rank 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds mean=-0.086542 entered=28.711
+Mr plan 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous at10 237/2000  11.85% Wilson 10.5061-13.3402 too-generous | rank 269/2000  13.45% Wilson 12.0245-15.0156 too-generous at10 437/2000  21.85% Wilson 20.0938-23.7141 too-generous mean=-0.092734 entered=28.711
+CELL world=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=4000-5999 cues=1414.1 runs240=206.7 cross=0.0 mr_cues=1412.0
+SCORE buzz
+Zb 274/2000  13.70% Wilson 12.2625-15.2767 too-generous at10 393/2000  19.65% Wilson 17.9674-21.4490 too-generous mean=+0.000723 entered=7.000
+Zb-read score=buzz size=7 274/2000 Wilson z=1.96 12.2625-15.2767 ref=12.8610% holds-reference
+Zf 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 198/2000   9.90% Wilson  8.6669-11.2868 holds mean=+0.000723 entered=7.000
+Zs 36/2000   1.80% Wilson  1.3030- 2.4818 too-strict at10 38/2000   1.90% Wilson  1.3874- 2.5971 too-strict mean=+0.000723 entered=7.000
+Zt 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=+0.000723 entered=7.000
+Ta plan 182/2000   9.10% Wilson  7.9167-10.4401 too-generous at10 329/2000  16.45% Wilson 14.8898-18.1388 too-generous | rank 182/2000   9.10% Wilson  7.9167-10.4401 too-generous at10 324/2000  16.20% Wilson 14.6502-17.8794 too-generous mean=+0.000723 entered=7.000
+Tn plan 191/2000   9.55% Wilson  8.3384-10.9167 too-generous at10 334/2000  16.70% Wilson 15.1295-18.3982 too-generous | rank 184/2000   9.20% Wilson  8.0103-10.5461 too-generous at10 331/2000  16.55% Wilson 14.9857-18.2426 too-generous mean=+0.000723 entered=7.000
+S2 plan 189/2000   9.45% Wilson  8.2446-10.8109 too-generous at10 324/2000  16.20% Wilson 14.6502-17.8794 too-generous | rank 188/2000   9.40% Wilson  8.1977-10.7580 too-generous at10 327/2000  16.35% Wilson 14.7940-18.0351 too-generous mean=+0.000723 entered=7.000
+S20 plan 192/2000   9.60% Wilson  8.3853-10.9696 too-generous at10 334/2000  16.70% Wilson 15.1295-18.3982 too-generous | rank 194/2000   9.70% Wilson  8.4791-11.0754 too-generous at10 336/2000  16.80% Wilson 15.2254-18.5019 too-generous mean=+0.000723 entered=7.000
+Ck plan 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 178/2000   8.90% Wilson  7.7296-10.2280 holds | rank 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 206/2000  10.30% Wilson  9.0431-11.7092 holds mean=+0.000723 entered=7.000
+In plan 57/2000   2.85% Wilson  2.2062- 3.6745 too-strict at10 146/2000   7.30% Wilson  6.2399- 8.5238 too-strict | rank 170/2000   8.50% Wilson  7.3559- 9.8032 too-generous at10 305/2000  15.25% Wilson 13.7411-16.8921 too-generous mean=+0.000723 entered=7.000
+Me plan 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 268/2000  13.40% Wilson 11.9770-14.9634 too-generous | rank 284/2000  14.20% Wilson 12.7388-15.7985 too-generous at10 449/2000  22.45% Wilson 20.6751-24.3305 too-generous mean=+0.000723 entered=7.000
+Mp plan 111/2000   5.55% Wilson  4.6291- 6.6413 holds at10 215/2000  10.75% Wilson  9.4669-12.1836 holds | rank 247/2000  12.35% Wilson 10.9798-13.8646 too-generous at10 392/2000  19.60% Wilson 17.9192-21.3974 too-generous mean=+0.003733 entered=1414.128
+Oh plan 112/2000   5.60% Wilson  4.6748- 6.6954 holds at10 225/2000  11.25% Wilson  9.9388-12.7098 holds | rank 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous at10 284/2000  14.20% Wilson 12.7388-15.7985 too-generous mean=+0.000723 entered=7.000
+Rf plan 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds | rank 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=+0.000723 entered=7.000
+Mr plan 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous at10 258/2000  12.90% Wilson 11.5017-14.4405 too-generous | rank 293/2000  14.65% Wilson 13.1680-16.2675 too-generous at10 443/2000  22.15% Wilson 20.3844-24.0224 too-generous mean=+0.000487 entered=7.000
+CELL world=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=6000-7999 cues=5846.6 runs240=856.8 cross=0.0 mr_cues=5837.3
+SCORE buzz
+Zb 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 226/2000  11.30% Wilson  9.9860-12.7624 holds mean=+0.002241 entered=29.000
+Zb-read score=buzz size=29 123/2000 Wilson z=1.96  5.1788- 7.2893 ref=6.6210% holds-reference
+Zf 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 163/2000   8.15% Wilson  7.0296- 9.4309 too-strict mean=+0.002241 entered=29.000
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict at10 119/2000   5.95% Wilson  4.9952- 7.0737 too-strict mean=+0.002241 entered=29.000
+Zt 77/2000   3.85% Wilson  3.0914- 4.7855 too-strict at10 167/2000   8.35% Wilson  7.2160- 9.6437 too-strict mean=+0.002241 entered=29.000
+Ta plan 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous at10 303/2000  15.15% Wilson 13.6455-16.7881 too-generous | rank 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous at10 292/2000  14.60% Wilson 13.1203-16.2154 too-generous mean=+0.002241 entered=29.000
+Tn plan 175/2000   8.75% Wilson  7.5893-10.0688 too-generous at10 311/2000  15.55% Wilson 14.0280-17.2041 too-generous | rank 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous at10 310/2000  15.50% Wilson 13.9802-17.1521 too-generous mean=+0.002241 entered=29.000
+S2 plan 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous at10 313/2000  15.65% Wilson 14.1237-17.3080 too-generous | rank 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous at10 299/2000  14.95% Wilson 13.4545-16.5799 too-generous mean=+0.002241 entered=29.000
+S20 plan 159/2000   7.95% Wilson  6.8434- 9.2178 too-generous at10 313/2000  15.65% Wilson 14.1237-17.3080 too-generous | rank 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous at10 301/2000  15.05% Wilson 13.5500-16.6840 too-generous mean=+0.002241 entered=29.000
+Ck plan 67/2000   3.35% Wilson  2.6465- 4.2324 too-strict at10 152/2000   7.60% Wilson  6.5182- 8.8444 too-strict | rank 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=+0.002241 entered=29.000
+In plan 15/2000   0.75% Wilson  0.4550- 1.2338 too-strict at10 33/2000   1.65% Wilson  1.1773- 2.3081 too-strict | rank 335/2000  16.75% Wilson 15.1775-18.4500 too-generous at10 525/2000  26.25% Wilson 24.3685-28.2226 too-generous mean=+0.002241 entered=29.000
+Me plan 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous at10 226/2000  11.30% Wilson  9.9860-12.7624 holds | rank 261/2000  13.05% Wilson 11.6442-14.5974 too-generous at10 408/2000  20.40% Wilson 18.6914-22.2221 too-generous mean=+0.002241 entered=29.000
+Mp plan 111/2000   5.55% Wilson  4.6291- 6.6413 holds at10 220/2000  11.00% Wilson  9.7027-12.4468 holds | rank 236/2000  11.80% Wilson 10.4588-13.2877 too-generous at10 361/2000  18.05% Wilson 16.4262-19.7963 too-generous mean=+0.004859 entered=5846.646
+Oh plan 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 209/2000  10.45% Wilson  9.1843-11.8674 holds | rank 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous at10 252/2000  12.60% Wilson 11.2169-14.1265 too-generous mean=+0.002241 entered=29.000
+Rf plan 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 201/2000  10.05% Wilson  8.8079-11.4453 holds | rank 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.002241 entered=29.000
+Mr plan 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 237/2000  11.85% Wilson 10.5061-13.3402 too-generous | rank 247/2000  12.35% Wilson 10.9798-13.8646 too-generous at10 410/2000  20.50% Wilson 18.7880-22.3251 too-generous mean=+0.002002 entered=29.000
+CELL world=W0 size=7 gap=240 how=- share=- studies=2000 sets=200 seeds=0-1999 cues=196.9 runs240=196.9 cross=0.0 mr_cues=196.9
+SCORE buzz
+Zb 243/2000  12.15% Wilson 10.7902-13.6549 too-generous at10 355/2000  17.75% Wilson 16.1377-19.4860 too-generous mean=+0.001849 entered=6.920
+Zb-read score=buzz size=7 243/2000 Wilson z=1.96 10.7902-13.6549 ref=12.8610% holds-reference
+Zf 57/2000   2.85% Wilson  2.2062- 3.6745 too-strict at10 158/2000   7.90% Wilson  6.7969- 9.1645 too-strict mean=+0.001849 entered=6.920
+Zs 38/2000   1.90% Wilson  1.3874- 2.5971 too-strict at10 63/2000   3.15% Wilson  2.4698- 4.0098 too-strict mean=+0.001849 entered=6.920
+Zt 70/2000   3.50% Wilson  2.7795- 4.3987 too-strict at10 161/2000   8.05% Wilson  6.9365- 9.3244 too-strict mean=+0.001849 entered=6.920
+Ta plan 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 182/2000   9.10% Wilson  7.9167-10.4401 holds | rank 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 175/2000   8.75% Wilson  7.5893-10.0688 holds mean=+0.001849 entered=6.920
+Tn plan 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 177/2000   8.85% Wilson  7.6828-10.1750 holds | rank 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=+0.001849 entered=6.920
+S2 plan 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds | rank 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=+0.001849 entered=6.920
+S20 plan 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 183/2000   9.15% Wilson  7.9635-10.4931 holds | rank 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 184/2000   9.20% Wilson  8.0103-10.5461 holds mean=+0.001849 entered=6.920
+Ck plan 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 169/2000   8.45% Wilson  7.3092- 9.7501 too-strict | rank 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds mean=+0.001849 entered=6.920
+In plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 173/2000   8.65% Wilson  7.4959- 9.9626 too-strict | rank 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds mean=+0.001849 entered=6.920
+Me plan 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds | rank 199/2000   9.95% Wilson  8.7139-11.3397 too-generous at10 325/2000  16.25% Wilson 14.6981-17.9313 too-generous mean=+0.001849 entered=6.920
+Mp plan 72/2000   3.60% Wilson  2.8684- 4.5095 too-strict at10 155/2000   7.75% Wilson  6.6575- 9.0045 too-strict | rank 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous at10 289/2000  14.45% Wilson 12.9772-16.0591 too-generous mean=+0.002922 entered=196.873
+Oh plan 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 160/2000   8.00% Wilson  6.8899- 9.2711 too-strict | rank 118/2000   5.90% Wilson  4.9494- 7.0197 holds at10 232/2000  11.60% Wilson 10.2696-13.0777 too-generous mean=+0.015851 entered=6.888
+Rf plan 96/2000   4.80% Wilson  3.9467- 5.8266 holds at10 188/2000   9.40% Wilson  8.1977-10.7580 holds | rank 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 187/2000   9.35% Wilson  8.1508-10.7050 holds mean=+0.001849 entered=6.920
+Mr plan 96/2000   4.80% Wilson  3.9467- 5.8266 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds | rank 210/2000  10.50% Wilson  9.2314-11.9201 too-generous at10 330/2000  16.50% Wilson 14.9377-18.1907 too-generous mean=+0.001849 entered=6.920
+SCORE click
+Zb 230/2000  11.50% Wilson 10.1750-12.9726 too-generous at10 356/2000  17.80% Wilson 16.1858-19.5377 too-generous mean=+0.101818 entered=6.920
+Zb-read score=click size=7 230/2000 Wilson z=1.96 10.1750-12.9726 ref=12.8610% holds-reference
+Zf 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict at10 167/2000   8.35% Wilson  7.2160- 9.6437 too-strict mean=+0.101818 entered=6.920
+Zs 30/2000   1.50% Wilson  1.0527- 2.1333 too-strict at10 30/2000   1.50% Wilson  1.0527- 2.1333 too-strict mean=+0.101818 entered=6.920
+Zt 65/2000   3.25% Wilson  2.5581- 4.1212 too-strict at10 164/2000   8.20% Wilson  7.0762- 9.4841 too-strict mean=+0.101818 entered=6.920
+Ta plan 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 167/2000   8.35% Wilson  7.2160- 9.6437 too-strict | rank 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 166/2000   8.30% Wilson  7.1694- 9.5905 too-strict mean=+0.101818 entered=6.920
+Tn plan 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict | rank 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=+0.101818 entered=6.920
+S2 plan 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict at10 174/2000   8.70% Wilson  7.5426-10.0157 holds | rank 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=+0.101818 entered=6.920
+S20 plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 164/2000   8.20% Wilson  7.0762- 9.4841 too-strict | rank 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 163/2000   8.15% Wilson  7.0296- 9.4309 too-strict mean=+0.101818 entered=6.920
+Ck plan 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 177/2000   8.85% Wilson  7.6828-10.1750 holds | rank 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=+0.101818 entered=6.920
+In plan 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 158/2000   7.90% Wilson  6.7969- 9.1645 too-strict | rank 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 155/2000   7.75% Wilson  6.6575- 9.0045 too-strict mean=+0.101818 entered=6.920
+Me plan 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 162/2000   8.10% Wilson  6.9830- 9.3776 too-strict | rank 287/2000  14.35% Wilson 12.8818-15.9549 too-generous at10 431/2000  21.55% Wilson 19.8034-23.4057 too-generous mean=+0.101818 entered=6.920
+Mp plan 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict at10 119/2000   5.95% Wilson  4.9952- 7.0737 too-strict | rank 237/2000  11.85% Wilson 10.5061-13.3402 too-generous at10 371/2000  18.55% Wilson 16.9073-20.3133 too-generous mean=+0.018168 entered=196.873
+Oh plan 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds | rank 132/2000   6.60% Wilson  5.5929- 7.7735 too-generous at10 248/2000  12.40% Wilson 11.0272-13.9170 too-generous mean=-0.430573 entered=6.888
+Rf plan 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 187/2000   9.35% Wilson  8.1508-10.7050 holds | rank 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds mean=+0.101818 entered=6.920
+Mr plan 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 159/2000   7.95% Wilson  6.8434- 9.2178 too-strict | rank 286/2000  14.30% Wilson 12.8341-15.9028 too-generous at10 431/2000  21.55% Wilson 19.8034-23.4057 too-generous mean=+0.101818 entered=6.920
+CELL world=W0 size=29 gap=240 how=- share=- studies=2000 sets=200 seeds=2000-3999 cues=812.9 runs240=812.9 cross=0.0 mr_cues=812.9
+SCORE buzz
+Zb 143/2000   7.15% Wilson  6.1010- 8.3633 too-generous at10 241/2000  12.05% Wilson 10.6955-13.5500 too-generous mean=+0.003233 entered=28.711
+Zb-read score=buzz size=29 143/2000 Wilson z=1.96  6.1010- 8.3633 ref=6.6210% holds-reference
+Zf 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.003233 entered=28.711
+Zs 71/2000   3.55% Wilson  2.8240- 4.4541 too-strict at10 137/2000   6.85% Wilson  5.8236- 8.0418 too-strict mean=+0.003233 entered=28.711
+Zt 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=+0.003233 entered=28.711
+Ta plan 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 182/2000   9.10% Wilson  7.9167-10.4401 holds | rank 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 172/2000   8.60% Wilson  7.4492- 9.9095 too-strict mean=+0.003233 entered=28.711
+Tn plan 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 183/2000   9.15% Wilson  7.9635-10.4931 holds | rank 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 182/2000   9.10% Wilson  7.9167-10.4401 holds mean=+0.003233 entered=28.711
+S2 plan 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 176/2000   8.80% Wilson  7.6361-10.1219 holds | rank 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 175/2000   8.75% Wilson  7.5893-10.0688 holds mean=+0.003233 entered=28.711
+S20 plan 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 181/2000   9.05% Wilson  7.8699-10.3871 holds | rank 84/2000   4.20% Wilson  3.4051- 5.1705 holds at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict mean=+0.003233 entered=28.711
+Ck plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 177/2000   8.85% Wilson  7.6828-10.1750 holds | rank 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 210/2000  10.50% Wilson  9.2314-11.9201 holds mean=+0.003233 entered=28.711
+In plan 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds | rank 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict at10 169/2000   8.45% Wilson  7.3092- 9.7501 too-strict mean=+0.003233 entered=28.711
+Me plan 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds | rank 186/2000   9.30% Wilson  8.1040-10.6521 too-generous at10 340/2000  17.00% Wilson 15.4173-18.7092 too-generous mean=+0.003233 entered=28.711
+Mp plan 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds | rank 178/2000   8.90% Wilson  7.7296-10.2280 too-generous at10 308/2000  15.40% Wilson 13.8845-17.0481 too-generous mean=+0.003295 entered=812.887
+Oh plan 70/2000   3.50% Wilson  2.7795- 4.3987 too-strict at10 150/2000   7.50% Wilson  6.4253- 8.7376 too-strict | rank 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous at10 233/2000  11.65% Wilson 10.3169-13.1302 too-generous mean=+0.018674 entered=28.580
+Rf plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds | rank 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 197/2000   9.85% Wilson  8.6200-11.2340 holds mean=+0.003233 entered=28.711
+Mr plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds | rank 188/2000   9.40% Wilson  8.1977-10.7580 too-generous at10 333/2000  16.65% Wilson 15.0816-18.3463 too-generous mean=+0.003233 entered=28.711
+SCORE click
+Zb 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous at10 263/2000  13.15% Wilson 11.7393-14.7020 too-generous mean=+0.221277 entered=28.711
+Zb-read score=click size=29 152/2000 Wilson z=1.96  6.5182- 8.8444 ref=6.6210% holds-reference
+Zf 107/2000   5.35% Wilson  4.4466- 6.4246 holds at10 203/2000  10.15% Wilson  8.9019-11.5509 holds mean=+0.221277 entered=28.711
+Zs 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict at10 145/2000   7.25% Wilson  6.1936- 8.4703 too-strict mean=+0.221277 entered=28.711
+Zt 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 203/2000  10.15% Wilson  8.9019-11.5509 holds mean=+0.221277 entered=28.711
+Ta plan 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds | rank 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=+0.221277 entered=28.711
+Tn plan 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds | rank 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=+0.221277 entered=28.711
+S2 plan 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 187/2000   9.35% Wilson  8.1508-10.7050 holds | rank 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds mean=+0.221277 entered=28.711
+S20 plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 187/2000   9.35% Wilson  8.1508-10.7050 holds | rank 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=+0.221277 entered=28.711
+Ck plan 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 177/2000   8.85% Wilson  7.6828-10.1750 holds | rank 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=+0.221277 entered=28.711
+In plan 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds | rank 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 198/2000   9.90% Wilson  8.6669-11.2868 holds mean=+0.221277 entered=28.711
+Me plan 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds | rank 290/2000  14.50% Wilson 13.0249-16.1112 too-generous at10 429/2000  21.45% Wilson 19.7066-23.3028 too-generous mean=+0.221277 entered=28.711
+Mp plan 73/2000   3.65% Wilson  2.9130- 4.5648 too-strict at10 147/2000   7.35% Wilson  6.2863- 8.5773 too-strict | rank 238/2000  11.90% Wilson 10.5535-13.3926 too-generous at10 379/2000  18.95% Wilson 17.2925-20.7265 too-generous mean=+0.058273 entered=812.887
+Oh plan 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 226/2000  11.30% Wilson  9.9860-12.7624 holds | rank 153/2000   7.65% Wilson  6.5646- 8.8978 too-generous at10 265/2000  13.25% Wilson 11.8343-14.8066 too-generous mean=-0.386856 entered=28.580
+Rf plan 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 213/2000  10.65% Wilson  9.3727-12.0782 holds | rank 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 207/2000  10.35% Wilson  9.0901-11.7619 holds mean=+0.221277 entered=28.711
+Mr plan 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 187/2000   9.35% Wilson  8.1508-10.7050 holds | rank 287/2000  14.35% Wilson 12.8818-15.9549 too-generous at10 426/2000  21.30% Wilson 19.5615-23.1485 too-generous mean=+0.221277 entered=28.711
+CELL world=W1 size=7 gap=240 how=- share=- studies=2000 sets=200 seeds=4000-5999 cues=206.7 runs240=206.7 cross=0.0 mr_cues=206.7
+SCORE buzz
+Zb 344/2000  17.20% Wilson 15.6093-18.9164 too-generous at10 478/2000  23.90% Wilson 22.0821-25.8180 too-generous mean=+0.042620 entered=7.000
+Zb-read score=buzz size=7 344/2000 Wilson z=1.96 15.6093-18.9164 ref=12.8610% above-reference
+Zf 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 240/2000  12.00% Wilson 10.6481-13.4976 too-generous mean=+0.042620 entered=7.000
+Zs 68/2000   3.40% Wilson  2.6908- 4.2879 too-strict at10 88/2000   4.40% Wilson  3.5852- 5.3897 too-strict mean=+0.042620 entered=7.000
+Zt 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous at10 254/2000  12.70% Wilson 11.3118-14.2312 too-generous mean=+0.042620 entered=7.000
+Ta plan 252/2000  12.60% Wilson 11.2169-14.1265 too-generous at10 398/2000  19.90% Wilson 18.2086-21.7068 too-generous | rank 250/2000  12.50% Wilson 11.1221-14.0217 too-generous at10 390/2000  19.50% Wilson 17.8227-21.2942 too-generous mean=+0.042620 entered=7.000
+Tn plan 254/2000  12.70% Wilson 11.3118-14.2312 too-generous at10 398/2000  19.90% Wilson 18.2086-21.7068 too-generous | rank 249/2000  12.45% Wilson 11.0746-13.9693 too-generous at10 397/2000  19.85% Wilson 18.1604-21.6552 too-generous mean=+0.042620 entered=7.000
+S2 plan 266/2000  13.30% Wilson 11.8819-14.8588 too-generous at10 403/2000  20.15% Wilson 18.4500-21.9645 too-generous | rank 252/2000  12.60% Wilson 11.2169-14.1265 too-generous at10 406/2000  20.30% Wilson 18.5948-22.1190 too-generous mean=+0.042620 entered=7.000
+S20 plan 266/2000  13.30% Wilson 11.8819-14.8588 too-generous at10 407/2000  20.35% Wilson 18.6431-22.1705 too-generous | rank 274/2000  13.70% Wilson 12.2625-15.2767 too-generous at10 407/2000  20.35% Wilson 18.6431-22.1705 too-generous mean=+0.042620 entered=7.000
+Ck plan 204/2000  10.20% Wilson  8.9490-11.6036 too-generous at10 319/2000  15.95% Wilson 14.4108-17.6198 too-generous | rank 209/2000  10.45% Wilson  9.1843-11.8674 too-generous at10 325/2000  16.25% Wilson 14.6981-17.9313 too-generous mean=+0.042620 entered=7.000
+In plan 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous at10 239/2000  11.95% Wilson 10.6008-13.4451 too-generous | rank 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=+0.042620 entered=7.000
+Me plan 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous at10 253/2000  12.65% Wilson 11.2644-14.1788 too-generous | rank 203/2000  10.15% Wilson  8.9019-11.5509 too-generous at10 348/2000  17.40% Wilson 15.8014-19.1236 too-generous mean=+0.042620 entered=7.000
+Mp plan 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 243/2000  12.15% Wilson 10.7902-13.6549 too-generous | rank 203/2000  10.15% Wilson  8.9019-11.5509 too-generous at10 347/2000  17.35% Wilson 15.7534-19.0718 too-generous mean=+0.034291 entered=206.733
+Oh plan 112/2000   5.60% Wilson  4.6748- 6.6954 holds at10 199/2000   9.95% Wilson  8.7139-11.3397 holds | rank 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous at10 229/2000  11.45% Wilson 10.1278-12.9201 too-generous mean=+0.042620 entered=7.000
+Rf plan 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 199/2000   9.95% Wilson  8.7139-11.3397 holds | rank 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 207/2000  10.35% Wilson  9.0901-11.7619 holds mean=+0.042620 entered=7.000
+Mr plan 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous at10 266/2000  13.30% Wilson 11.8819-14.8588 too-generous | rank 209/2000  10.45% Wilson  9.1843-11.8674 too-generous at10 343/2000  17.15% Wilson 15.5613-18.8646 too-generous mean=+0.042620 entered=7.000
+CELL world=W1 size=29 gap=240 how=- share=- studies=2000 sets=200 seeds=6000-7999 cues=856.8 runs240=856.8 cross=0.0 mr_cues=856.8
+SCORE buzz
+Zb 488/2000  24.40% Wilson 22.5679-26.3302 too-generous at10 677/2000  33.85% Wilson 31.8088-35.9531 too-generous mean=+0.044349 entered=29.000
+Zb-read score=buzz size=29 488/2000 Wilson z=1.96 22.5679-26.3302 ref=6.6210% above-reference
+Zf 396/2000  19.80% Wilson 18.1121-21.6037 too-generous at10 587/2000  29.35% Wilson 27.3954-31.3838 too-generous mean=+0.044349 entered=29.000
+Zs 174/2000   8.70% Wilson  7.5426-10.0157 too-generous at10 299/2000  14.95% Wilson 13.4545-16.5799 too-generous mean=+0.044349 entered=29.000
+Zt 394/2000  19.70% Wilson 18.0157-21.5005 too-generous at10 590/2000  29.50% Wilson 27.5421-31.5365 too-generous mean=+0.044349 entered=29.000
+Ta plan 539/2000  26.95% Wilson 25.0510-28.9374 too-generous at10 758/2000  37.90% Wilson 35.7989-40.0475 too-generous | rank 527/2000  26.35% Wilson 24.4659-28.3247 too-generous at10 748/2000  37.40% Wilson 35.3054-39.5429 too-generous mean=+0.044349 entered=29.000
+Tn plan 535/2000  26.75% Wilson 24.8559-28.7332 too-generous at10 762/2000  38.10% Wilson 35.9964-40.2493 too-generous | rank 537/2000  26.85% Wilson 24.9534-28.8353 too-generous at10 764/2000  38.20% Wilson 36.0951-40.3501 too-generous mean=+0.044349 entered=29.000
+S2 plan 552/2000  27.60% Wilson 25.6852-29.6007 too-generous at10 757/2000  37.85% Wilson 35.7495-39.9970 too-generous | rank 544/2000  27.20% Wilson 25.2948-29.1926 too-generous at10 747/2000  37.35% Wilson 35.2561-39.4924 too-generous mean=+0.044349 entered=29.000
+S20 plan 560/2000  28.00% Wilson 26.0758-30.0086 too-generous at10 771/2000  38.55% Wilson 36.4408-40.7031 too-generous | rank 547/2000  27.35% Wilson 25.4412-29.3456 too-generous at10 766/2000  38.30% Wilson 36.1938-40.4510 too-generous mean=+0.044349 entered=29.000
+Ck plan 401/2000  20.05% Wilson 18.3534-21.8614 too-generous at10 605/2000  30.25% Wilson 28.2763-32.2994 too-generous | rank 378/2000  18.90% Wilson 17.2444-20.6749 too-generous at10 588/2000  29.40% Wilson 27.4443-31.4347 too-generous mean=+0.044349 entered=29.000
+In plan 228/2000  11.40% Wilson 10.0805-12.8675 too-generous at10 414/2000  20.70% Wilson 18.9813-22.5310 too-generous | rank 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous at10 256/2000  12.80% Wilson 11.4068-14.3359 too-generous mean=+0.044349 entered=29.000
+Me plan 170/2000   8.50% Wilson  7.3559- 9.8032 too-generous at10 287/2000  14.35% Wilson 12.8818-15.9549 too-generous | rank 188/2000   9.40% Wilson  8.1977-10.7580 too-generous at10 312/2000  15.60% Wilson 14.0758-17.2561 too-generous mean=+0.044349 entered=29.000
+Mp plan 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous at10 284/2000  14.20% Wilson 12.7388-15.7985 too-generous | rank 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous at10 273/2000  13.65% Wilson 12.2149-15.2245 too-generous mean=+0.033305 entered=856.765
+Oh plan 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 201/2000  10.05% Wilson  8.8079-11.4453 holds | rank 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds mean=+0.044349 entered=29.000
+Rf plan 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 184/2000   9.20% Wilson  8.0103-10.5461 holds | rank 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds mean=+0.044349 entered=29.000
+Mr plan 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous at10 278/2000  13.90% Wilson 12.4529-15.4855 too-generous | rank 185/2000   9.25% Wilson  8.0571-10.5991 too-generous at10 313/2000  15.65% Wilson 14.1237-17.3080 too-generous mean=+0.044349 entered=29.000
+CELL world=W0 size=7 gap=120 how=- share=- studies=2000 sets=200 seeds=0-1999 cues=337.7 runs240=262.3 cross=7.5 mr_cues=337.7
+SCORE buzz
+Zb 256/2000  12.80% Wilson 11.4068-14.3359 too-generous at10 369/2000  18.45% Wilson 16.8110-20.2099 too-generous mean=-0.002061 entered=6.920
+Zb-read score=buzz size=7 256/2000 Wilson z=1.96 11.4068-14.3359 ref=12.8610% holds-reference
+Zf 56/2000   2.80% Wilson  2.1625- 3.6185 too-strict at10 160/2000   8.00% Wilson  6.8899- 9.2711 too-strict mean=-0.002061 entered=6.920
+Zs 32/2000   1.60% Wilson  1.1356- 2.2500 too-strict at10 52/2000   2.60% Wilson  1.9882- 3.3935 too-strict mean=-0.002061 entered=6.920
+Zt 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds mean=-0.002061 entered=6.920
+Ta plan 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict at10 159/2000   7.95% Wilson  6.8434- 9.2178 too-strict | rank 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 158/2000   7.90% Wilson  6.7969- 9.1645 too-strict mean=-0.002061 entered=6.920
+Tn plan 73/2000   3.65% Wilson  2.9130- 4.5648 too-strict at10 153/2000   7.65% Wilson  6.5646- 8.8978 too-strict | rank 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 160/2000   8.00% Wilson  6.8899- 9.2711 too-strict mean=-0.002061 entered=6.920
+S2 plan 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 159/2000   7.95% Wilson  6.8434- 9.2178 too-strict | rank 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 151/2000   7.55% Wilson  6.4717- 8.7910 too-strict mean=-0.002061 entered=6.920
+S20 plan 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 143/2000   7.15% Wilson  6.1010- 8.3633 too-strict | rank 77/2000   3.85% Wilson  3.0914- 4.7855 too-strict at10 152/2000   7.60% Wilson  6.5182- 8.8444 too-strict mean=-0.002061 entered=6.920
+Ck plan 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 157/2000   7.85% Wilson  6.7504- 9.1112 too-strict | rank 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 185/2000   9.25% Wilson  8.0571-10.5991 holds mean=-0.002061 entered=6.920
+In plan 72/2000   3.60% Wilson  2.8684- 4.5095 too-strict at10 154/2000   7.70% Wilson  6.6110- 8.9512 too-strict | rank 67/2000   3.35% Wilson  2.6465- 4.2324 too-strict at10 162/2000   8.10% Wilson  6.9830- 9.3776 too-strict mean=-0.002061 entered=6.920
+Me plan 55/2000   2.75% Wilson  2.1188- 3.5623 too-strict at10 139/2000   6.95% Wilson  5.9160- 8.1490 too-strict | rank 143/2000   7.15% Wilson  6.1010- 8.3633 too-generous at10 270/2000  13.50% Wilson 12.0721-15.0678 too-generous mean=-0.002061 entered=6.920
+Mp plan 50/2000   2.50% Wilson  1.9014- 3.2807 too-strict at10 120/2000   6.00% Wilson  5.0411- 7.1276 too-strict | rank 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 239/2000  11.95% Wilson 10.6008-13.4451 too-generous mean=-0.000869 entered=337.701
+Oh plan 77/2000   3.85% Wilson  3.0914- 4.7855 too-strict at10 145/2000   7.25% Wilson  6.1936- 8.4703 too-strict | rank 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds mean=+0.016454 entered=6.914
+Rf plan 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict | rank 96/2000   4.80% Wilson  3.9467- 5.8266 holds at10 172/2000   8.60% Wilson  7.4492- 9.9095 too-strict mean=-0.002061 entered=6.920
+Mr plan 78/2000   3.90% Wilson  3.1361- 4.8406 too-strict at10 160/2000   8.00% Wilson  6.8899- 9.2711 too-strict | rank 176/2000   8.80% Wilson  7.6361-10.1219 too-generous at10 306/2000  15.30% Wilson 13.7889-16.9441 too-generous mean=-0.001980 entered=6.920
+SCORE click
+Zb 236/2000  11.80% Wilson 10.4588-13.2877 too-generous at10 353/2000  17.65% Wilson 16.0416-19.3824 too-generous mean=-0.111548 entered=6.920
+Zb-read score=click size=7 236/2000 Wilson z=1.96 10.4588-13.2877 ref=12.8610% holds-reference
+Zf 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 160/2000   8.00% Wilson  6.8899- 9.2711 too-strict mean=-0.111548 entered=6.920
+Zs 30/2000   1.50% Wilson  1.0527- 2.1333 too-strict at10 30/2000   1.50% Wilson  1.0527- 2.1333 too-strict mean=-0.111548 entered=6.920
+Zt 69/2000   3.45% Wilson  2.7352- 4.3433 too-strict at10 163/2000   8.15% Wilson  7.0296- 9.4309 too-strict mean=-0.111548 entered=6.920
+Ta plan 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds | rank 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 176/2000   8.80% Wilson  7.6361-10.1219 holds mean=-0.111548 entered=6.920
+Tn plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 176/2000   8.80% Wilson  7.6361-10.1219 holds | rank 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=-0.111548 entered=6.920
+S2 plan 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds | rank 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 176/2000   8.80% Wilson  7.6361-10.1219 holds mean=-0.111548 entered=6.920
+S20 plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 167/2000   8.35% Wilson  7.2160- 9.6437 too-strict | rank 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 168/2000   8.40% Wilson  7.2626- 9.6969 too-strict mean=-0.111548 entered=6.920
+Ck plan 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds | rank 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous at10 248/2000  12.40% Wilson 11.0272-13.9170 too-generous mean=-0.111548 entered=6.920
+In plan 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 161/2000   8.05% Wilson  6.9365- 9.3244 too-strict | rank 84/2000   4.20% Wilson  3.4051- 5.1705 holds at10 153/2000   7.65% Wilson  6.5646- 8.8978 too-strict mean=-0.111548 entered=6.920
+Me plan 73/2000   3.65% Wilson  2.9130- 4.5648 too-strict at10 141/2000   7.05% Wilson  6.0085- 8.2562 too-strict | rank 216/2000  10.80% Wilson  9.5141-12.2362 too-generous at10 374/2000  18.70% Wilson 17.0517-20.4683 too-generous mean=-0.111548 entered=6.920
+Mp plan 56/2000   2.80% Wilson  2.1625- 3.6185 too-strict at10 126/2000   6.30% Wilson  5.3167- 7.4509 too-strict | rank 191/2000   9.55% Wilson  8.3384-10.9167 too-generous at10 327/2000  16.35% Wilson 14.7940-18.0351 too-generous mean=-0.088431 entered=337.701
+Oh plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 169/2000   8.45% Wilson  7.3092- 9.7501 too-strict | rank 96/2000   4.80% Wilson  3.9467- 5.8266 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=-0.490585 entered=6.914
+Rf plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds | rank 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 172/2000   8.60% Wilson  7.4492- 9.9095 too-strict mean=-0.111548 entered=6.920
+Mr plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 173/2000   8.65% Wilson  7.4959- 9.9626 too-strict | rank 252/2000  12.60% Wilson 11.2169-14.1265 too-generous at10 393/2000  19.65% Wilson 17.9674-21.4490 too-generous mean=-0.111787 entered=6.920
+CELL world=W0 size=29 gap=120 how=- share=- studies=2000 sets=200 seeds=2000-3999 cues=1396.2 runs240=1084.3 cross=31.0 mr_cues=1396.0
+SCORE buzz
+Zb 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 254/2000  12.70% Wilson 11.3118-14.2312 too-generous mean=-0.002929 entered=28.711
+Zb-read score=buzz size=29 145/2000 Wilson z=1.96  6.1936- 8.4703 ref=6.6210% holds-reference
+Zf 104/2000   5.20% Wilson  4.3100- 6.2618 holds at10 197/2000   9.85% Wilson  8.6200-11.2340 holds mean=-0.002929 entered=28.711
+Zs 56/2000   2.80% Wilson  2.1625- 3.6185 too-strict at10 122/2000   6.10% Wilson  5.1329- 7.2354 too-strict mean=-0.002929 entered=28.711
+Zt 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds mean=-0.002929 entered=28.711
+Ta plan 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds | rank 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds mean=-0.002929 entered=28.711
+Tn plan 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 184/2000   9.20% Wilson  8.0103-10.5461 holds | rank 96/2000   4.80% Wilson  3.9467- 5.8266 holds at10 185/2000   9.25% Wilson  8.0571-10.5991 holds mean=-0.002929 entered=28.711
+S2 plan 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds | rank 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=-0.002929 entered=28.711
+S20 plan 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 181/2000   9.05% Wilson  7.8699-10.3871 holds | rank 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds mean=-0.002929 entered=28.711
+Ck plan 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 197/2000   9.85% Wilson  8.6200-11.2340 holds | rank 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous at10 227/2000  11.35% Wilson 10.0333-12.8149 too-generous mean=-0.002929 entered=28.711
+In plan 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 194/2000   9.70% Wilson  8.4791-11.0754 holds | rank 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 197/2000   9.85% Wilson  8.6200-11.2340 holds mean=-0.002929 entered=28.711
+Me plan 73/2000   3.65% Wilson  2.9130- 4.5648 too-strict at10 167/2000   8.35% Wilson  7.2160- 9.6437 too-strict | rank 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 295/2000  14.75% Wilson 13.2635-16.3717 too-generous mean=-0.002929 entered=28.711
+Mp plan 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict at10 140/2000   7.00% Wilson  5.9622- 8.2026 too-strict | rank 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous at10 227/2000  11.35% Wilson 10.0333-12.8149 too-generous mean=-0.001761 entered=1396.166
+Oh plan 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 149/2000   7.45% Wilson  6.3790- 8.6842 too-strict | rank 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous at10 263/2000  13.15% Wilson 11.7393-14.7020 too-generous mean=+0.014417 entered=28.684
+Rf plan 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 202/2000  10.10% Wilson  8.8549-11.4981 holds | rank 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds mean=-0.002929 entered=28.711
+Mr plan 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 205/2000  10.25% Wilson  8.9960-11.6564 holds | rank 198/2000   9.90% Wilson  8.6669-11.2868 too-generous at10 333/2000  16.65% Wilson 15.0816-18.3463 too-generous mean=-0.002857 entered=28.711
+SCORE click
+Zb 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous at10 220/2000  11.00% Wilson  9.7027-12.4468 holds mean=-0.020482 entered=28.711
+Zb-read score=click size=29 124/2000 Wilson z=1.96  5.2247- 7.3432 ref=6.6210% holds-reference
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 174/2000   8.70% Wilson  7.5426-10.0157 holds mean=-0.020482 entered=28.711
+Zs 39/2000   1.95% Wilson  1.4297- 2.6545 too-strict at10 111/2000   5.55% Wilson  4.6291- 6.6413 too-strict mean=-0.020482 entered=28.711
+Zt 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 173/2000   8.65% Wilson  7.4959- 9.9626 too-strict mean=-0.020482 entered=28.711
+Ta plan 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds | rank 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 177/2000   8.85% Wilson  7.6828-10.1750 holds mean=-0.020482 entered=28.711
+Tn plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds | rank 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=-0.020482 entered=28.711
+S2 plan 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds | rank 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 185/2000   9.25% Wilson  8.0571-10.5991 holds mean=-0.020482 entered=28.711
+S20 plan 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds | rank 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=-0.020482 entered=28.711
+Ck plan 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds | rank 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous at10 229/2000  11.45% Wilson 10.1278-12.9201 too-generous mean=-0.020482 entered=28.711
+In plan 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 175/2000   8.75% Wilson  7.5893-10.0688 holds | rank 84/2000   4.20% Wilson  3.4051- 5.1705 holds at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict mean=-0.020482 entered=28.711
+Me plan 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict at10 150/2000   7.50% Wilson  6.4253- 8.7376 too-strict | rank 231/2000  11.55% Wilson 10.2223-13.0251 too-generous at10 374/2000  18.70% Wilson 17.0517-20.4683 too-generous mean=-0.020482 entered=28.711
+Mp plan 59/2000   2.95% Wilson  2.2939- 3.7865 too-strict at10 126/2000   6.30% Wilson  5.3167- 7.4509 too-strict | rank 209/2000  10.45% Wilson  9.1843-11.8674 too-generous at10 345/2000  17.25% Wilson 15.6573-18.9682 too-generous mean=-0.069707 entered=1396.166
+Oh plan 110/2000   5.50% Wilson  4.5835- 6.5872 holds at10 212/2000  10.60% Wilson  9.3256-12.0255 holds | rank 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous at10 236/2000  11.80% Wilson 10.4588-13.2877 too-generous mean=-0.423086 entered=28.684
+Rf plan 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds | rank 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=-0.020482 entered=28.711
+Mr plan 77/2000   3.85% Wilson  3.0914- 4.7855 too-strict at10 178/2000   8.90% Wilson  7.7296-10.2280 holds | rank 248/2000  12.40% Wilson 11.0272-13.9170 too-generous at10 382/2000  19.10% Wilson 17.4371-20.8814 too-generous mean=-0.020641 entered=28.711
+CELL world=W1 size=7 gap=120 how=- share=- studies=2000 sets=200 seeds=4000-5999 cues=356.4 runs240=267.1 cross=0.0 mr_cues=356.3
+SCORE buzz
+Zb 297/2000  14.85% Wilson 13.3590-16.4758 too-generous at10 428/2000  21.40% Wilson 19.6583-23.2514 too-generous mean=+0.020684 entered=7.000
+Zb-read score=buzz size=7 297/2000 Wilson z=1.96 13.3590-16.4758 ref=12.8610% above-reference
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 217/2000  10.85% Wilson  9.5612-12.2889 holds mean=+0.020684 entered=7.000
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict at10 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict mean=+0.020684 entered=7.000
+Zt 118/2000   5.90% Wilson  4.9494- 7.0197 holds at10 225/2000  11.25% Wilson  9.9388-12.7098 holds mean=+0.020684 entered=7.000
+Ta plan 227/2000  11.35% Wilson 10.0333-12.8149 too-generous at10 376/2000  18.80% Wilson 17.1480-20.5716 too-generous | rank 226/2000  11.30% Wilson  9.9860-12.7624 too-generous at10 368/2000  18.40% Wilson 16.7629-20.1583 too-generous mean=+0.020684 entered=7.000
+Tn plan 228/2000  11.40% Wilson 10.0805-12.8675 too-generous at10 378/2000  18.90% Wilson 17.2444-20.6749 too-generous | rank 223/2000  11.15% Wilson  9.8443-12.6046 too-generous at10 369/2000  18.45% Wilson 16.8110-20.2099 too-generous mean=+0.020684 entered=7.000
+S2 plan 222/2000  11.10% Wilson  9.7971-12.5520 too-generous at10 374/2000  18.70% Wilson 17.0517-20.4683 too-generous | rank 229/2000  11.45% Wilson 10.1278-12.9201 too-generous at10 368/2000  18.40% Wilson 16.7629-20.1583 too-generous mean=+0.020684 entered=7.000
+S20 plan 237/2000  11.85% Wilson 10.5061-13.3402 too-generous at10 384/2000  19.20% Wilson 17.5335-20.9846 too-generous | rank 236/2000  11.80% Wilson 10.4588-13.2877 too-generous at10 382/2000  19.10% Wilson 17.4371-20.8814 too-generous mean=+0.020684 entered=7.000
+Ck plan 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous at10 293/2000  14.65% Wilson 13.1680-16.2675 too-generous | rank 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous at10 302/2000  15.10% Wilson 13.5978-16.7360 too-generous mean=+0.020684 entered=7.000
+In plan 108/2000   5.40% Wilson  4.4922- 6.4788 holds at10 202/2000  10.10% Wilson  8.8549-11.4981 holds | rank 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 204/2000  10.20% Wilson  8.9490-11.6036 holds mean=+0.020684 entered=7.000
+Me plan 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds | rank 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous at10 297/2000  14.85% Wilson 13.3590-16.4758 too-generous mean=+0.020684 entered=7.000
+Mp plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 201/2000  10.05% Wilson  8.8079-11.4453 holds | rank 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous at10 266/2000  13.30% Wilson 11.8819-14.8588 too-generous mean=+0.017344 entered=356.387
+Oh plan 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict | rank 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 177/2000   8.85% Wilson  7.6828-10.1750 holds mean=+0.020684 entered=7.000
+Rf plan 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds | rank 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 209/2000  10.45% Wilson  9.1843-11.8674 holds mean=+0.020684 entered=7.000
+Mr plan 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous at10 226/2000  11.30% Wilson  9.9860-12.7624 holds | rank 214/2000  10.70% Wilson  9.4198-12.1309 too-generous at10 338/2000  16.90% Wilson 15.3214-18.6055 too-generous mean=+0.020698 entered=7.000
+CELL world=W1 size=29 gap=120 how=- share=- studies=2000 sets=200 seeds=6000-7999 cues=1470.3 runs240=1104.7 cross=0.0 mr_cues=1470.1
+SCORE buzz
+Zb 281/2000  14.05% Wilson 12.5958-15.6420 too-generous at10 418/2000  20.90% Wilson 19.1746-22.7369 too-generous mean=+0.020553 entered=29.000
+Zb-read score=buzz size=29 281/2000 Wilson z=1.96 12.5958-15.6420 ref=6.6210% above-reference
+Zf 206/2000  10.30% Wilson  9.0431-11.7092 too-generous at10 368/2000  18.40% Wilson 16.7629-20.1583 too-generous mean=+0.020553 entered=29.000
+Zs 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=+0.020553 entered=29.000
+Zt 195/2000   9.75% Wilson  8.5260-11.1283 too-generous at10 367/2000  18.35% Wilson 16.7148-20.1066 too-generous mean=+0.020553 entered=29.000
+Ta plan 343/2000  17.15% Wilson 15.5613-18.8646 too-generous at10 510/2000  25.50% Wilson 23.6380-27.4560 too-generous | rank 338/2000  16.90% Wilson 15.3214-18.6055 too-generous at10 505/2000  25.25% Wilson 23.3946-27.2003 too-generous mean=+0.020553 entered=29.000
+Tn plan 345/2000  17.25% Wilson 15.6573-18.9682 too-generous at10 506/2000  25.30% Wilson 23.4433-27.2514 too-generous | rank 332/2000  16.60% Wilson 15.0336-18.2944 too-generous at10 507/2000  25.35% Wilson 23.4920-27.3026 too-generous mean=+0.020553 entered=29.000
+S2 plan 337/2000  16.85% Wilson 15.2734-18.5537 too-generous at10 505/2000  25.25% Wilson 23.3946-27.2003 too-generous | rank 324/2000  16.20% Wilson 14.6502-17.8794 too-generous at10 490/2000  24.50% Wilson 22.6651-26.4327 too-generous mean=+0.020553 entered=29.000
+S20 plan 343/2000  17.15% Wilson 15.5613-18.8646 too-generous at10 514/2000  25.70% Wilson 23.8327-27.6605 too-generous | rank 338/2000  16.90% Wilson 15.3214-18.6055 too-generous at10 504/2000  25.20% Wilson 23.3460-27.1491 too-generous mean=+0.020553 entered=29.000
+Ck plan 238/2000  11.90% Wilson 10.5535-13.3926 too-generous at10 394/2000  19.70% Wilson 18.0157-21.5005 too-generous | rank 242/2000  12.10% Wilson 10.7429-13.6025 too-generous at10 395/2000  19.75% Wilson 18.0639-21.5521 too-generous mean=+0.020553 entered=29.000
+In plan 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 188/2000   9.40% Wilson  8.1977-10.7580 holds | rank 68/2000   3.40% Wilson  2.6908- 4.2879 too-strict at10 165/2000   8.25% Wilson  7.1228- 9.5373 too-strict mean=+0.020553 entered=29.000
+Me plan 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 203/2000  10.15% Wilson  8.9019-11.5509 holds | rank 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous at10 242/2000  12.10% Wilson 10.7429-13.6025 too-generous mean=+0.020553 entered=29.000
+Mp plan 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 188/2000   9.40% Wilson  8.1977-10.7580 holds | rank 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous at10 238/2000  11.90% Wilson 10.5535-13.3926 too-generous mean=+0.016071 entered=1470.340
+Oh plan 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict | rank 67/2000   3.35% Wilson  2.6465- 4.2324 too-strict at10 142/2000   7.10% Wilson  6.0547- 8.3098 too-strict mean=+0.020553 entered=29.000
+Rf plan 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 185/2000   9.25% Wilson  8.0571-10.5991 holds | rank 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds mean=+0.020553 entered=29.000
+Mr plan 137/2000   6.85% Wilson  5.8236- 8.0418 too-generous at10 245/2000  12.25% Wilson 10.8850-13.7597 too-generous | rank 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous at10 296/2000  14.80% Wilson 13.3112-16.4237 too-generous mean=+0.020562 entered=29.000

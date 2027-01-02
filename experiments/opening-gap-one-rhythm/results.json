@@ -1,0 +1,492 @@
+{
+ "intake": {
+  "codas": 1269,
+  "strata": 13,
+  "dates": 13,
+  "left": 229,
+  "middle": 26,
+  "right": 604,
+  "outside": 410
+ },
+ "qualifying": {
+  "left": {
+   "dates": 12,
+   "codas": 228,
+   "qualifies": true
+  },
+  "middle": {
+   "dates": 6,
+   "codas": 25,
+   "qualifies": false
+  },
+  "right": {
+   "dates": 13,
+   "codas": 604,
+   "qualifies": true
+  }
+ },
+ "bands": {
+  "left": {
+   "r2": 0.258981,
+   "r": 0.826821,
+   "p": 0.0005,
+   "null_r2_median": 0.157791,
+   "null_r2_p95": 0.208096,
+   "null_r_median": 0.7972,
+   "null_r_p95": 0.807502,
+   "r2_minus_null_median": 0.101191,
+   "swaps_made_of_offered": 0.765111,
+   "share_of_codas_with_other_gaps_moved": 0.898949,
+   "verdict": "HOLDS",
+   "r2_ci95": [
+    -0.492309,
+    0.731043
+   ],
+   "r2_minus_null_ci95": [
+    -0.019327,
+    0.116677
+   ],
+   "r_ci95": [
+    -0.224976,
+    0.972873
+   ],
+   "dates": [
+    {
+     "date": "1981-11-12",
+     "codas": 50,
+     "r": 0.994161,
+     "null_r_median": 0.978905,
+     "r2_held_out": 0.257436
+    },
+    {
+     "date": "1981-11-20",
+     "codas": 13,
+     "r": 0.564002,
+     "null_r_median": 0.402192,
+     "r2_held_out": 0.489782
+    },
+    {
+     "date": "1981-11-23",
+     "codas": 1,
+     "r": null,
+     "null_r_median": null,
+     "r2_held_out": 0.946172
+    },
+    {
+     "date": "1983-11-11",
+     "codas": 12,
+     "r": 0.365809,
+     "null_r_median": 0.255763,
+     "r2_held_out": 0.279202
+    },
+    {
+     "date": "1984-03-20",
+     "codas": 16,
+     "r": 0.722097,
+     "null_r_median": 0.18819,
+     "r2_held_out": 0.624425
+    },
+    {
+     "date": "1984-03-21",
+     "codas": 2,
+     "r": null,
+     "null_r_median": null,
+     "r2_held_out": 0.20083
+    },
+    {
+     "date": "1987-05-02",
+     "codas": 9,
+     "r": 0.26908,
+     "null_r_median": 0.008749,
+     "r2_held_out": 0.838209
+    },
+    {
+     "date": "1990-04-02",
+     "codas": 64,
+     "r": 0.334518,
+     "null_r_median": 0.081677,
+     "r2_held_out": 0.751601
+    },
+    {
+     "date": "1990-10-14",
+     "codas": 29,
+     "r": 0.286431,
+     "null_r_median": 0.222641,
+     "r2_held_out": 0.285919
+    },
+    {
+     "date": "1990-10-15",
+     "codas": 11,
+     "r": -0.969423,
+     "null_r_median": -0.951883,
+     "r2_held_out": -5.651005
+    },
+    {
+     "date": "1994-05-05",
+     "codas": 15,
+     "r": -0.419052,
+     "null_r_median": -0.072508,
+     "r2_held_out": 0.736506
+    },
+    {
+     "date": "1995-04-27",
+     "codas": 3,
+     "r": 0.98706,
+     "null_r_median": 0.998647,
+     "r2_held_out": 0.939584
+    },
+    {
+     "date": "1995-05-01",
+     "codas": 4,
+     "r": 0.814409,
+     "null_r_median": 0.170963,
+     "r2_held_out": 0.901635
+    }
+   ],
+   "sweeps_200": {
+    "p": 0.001,
+    "null_r2_median": 0.158004,
+    "null_r_median": 0.796724,
+    "verdict": "HOLDS"
+   },
+   "without_largest_date": {
+    "date": "1990-04-02",
+    "codas": 64,
+    "r2": 0.250325,
+    "r": 0.8398,
+    "p": 0.0035,
+    "null_r2_median": 0.173591,
+    "verdict": "HOLDS"
+   },
+   "post_hoc_without_each_date": [
+    {
+     "date": "1981-11-12",
+     "r2": -0.225429,
+     "p": 0.2925,
+     "null_r2_median": -0.228667,
+     "verdict": "ONLY_RHYTHM"
+    },
+    {
+     "date": "1981-11-20",
+     "r2": 0.246828,
+     "p": 0.0015,
+     "null_r2_median": 0.151874,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1981-11-23",
+     "r2": 0.259461,
+     "p": 0.001,
+     "null_r2_median": 0.158072,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1983-11-11",
+     "r2": 0.266776,
+     "p": 0.001,
+     "null_r2_median": 0.165933,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1984-03-20",
+     "r2": 0.235976,
+     "p": 0.006,
+     "null_r2_median": 0.167406,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1984-03-21",
+     "r2": 0.258863,
+     "p": 0.0005,
+     "null_r2_median": 0.157075,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1987-05-02",
+     "r2": 0.264339,
+     "p": 0.001,
+     "null_r2_median": 0.164602,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1990-04-02",
+     "r2": 0.250325,
+     "p": 0.0035,
+     "null_r2_median": 0.173591,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1990-10-14",
+     "r2": 0.239588,
+     "p": 0.0045,
+     "null_r2_median": 0.129183,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1990-10-15",
+     "r2": 0.629823,
+     "p": 0.0005,
+     "null_r2_median": 0.514979,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1994-05-05",
+     "r2": 0.280246,
+     "p": 0.0005,
+     "null_r2_median": 0.171295,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1995-04-27",
+     "r2": 0.030693,
+     "p": 0.001,
+     "null_r2_median": -0.107174,
+     "verdict": "CANNOT_TELL"
+    },
+    {
+     "date": "1995-05-01",
+     "r2": 0.257617,
+     "p": 0.001,
+     "null_r2_median": 0.161097,
+     "verdict": "HOLDS"
+    }
+   ]
+  },
+  "middle": {
+   "verdict": "NO_VERDICT"
+  },
+  "right": {
+   "r2": 0.899611,
+   "r": 0.927691,
+   "p": 0.0005,
+   "null_r2_median": 0.461864,
+   "null_r2_p95": 0.500291,
+   "null_r_median": 0.553345,
+   "null_r_p95": 0.589058,
+   "r2_minus_null_median": 0.437747,
+   "swaps_made_of_offered": 0.540333,
+   "share_of_codas_with_other_gaps_moved": 0.958357,
+   "verdict": "HOLDS",
+   "r2_ci95": [
+    0.876097,
+    0.924996
+   ],
+   "r2_minus_null_ci95": [
+    0.33313,
+    0.540286
+   ],
+   "r_ci95": [
+    0.901408,
+    0.945657
+   ],
+   "dates": [
+    {
+     "date": "1981-11-12",
+     "codas": 36,
+     "r": 0.87803,
+     "null_r_median": 0.645785,
+     "r2_held_out": 0.871178
+    },
+    {
+     "date": "1981-11-20",
+     "codas": 41,
+     "r": 0.943076,
+     "null_r_median": 0.608743,
+     "r2_held_out": 0.928271
+    },
+    {
+     "date": "1981-11-23",
+     "codas": 19,
+     "r": 0.959556,
+     "null_r_median": 0.420295,
+     "r2_held_out": 0.921578
+    },
+    {
+     "date": "1983-11-11",
+     "codas": 19,
+     "r": 0.948161,
+     "null_r_median": 0.577708,
+     "r2_held_out": 0.939935
+    },
+    {
+     "date": "1984-03-20",
+     "codas": 109,
+     "r": 0.930018,
+     "null_r_median": 0.479784,
+     "r2_held_out": 0.854824
+    },
+    {
+     "date": "1984-03-21",
+     "codas": 33,
+     "r": 0.599444,
+     "null_r_median": 0.021581,
+     "r2_held_out": 0.966897
+    },
+    {
+     "date": "1987-05-02",
+     "codas": 16,
+     "r": 0.980426,
+     "null_r_median": 0.935024,
+     "r2_held_out": 0.963065
+    },
+    {
+     "date": "1990-04-02",
+     "codas": 152,
+     "r": 0.954271,
+     "null_r_median": 0.662796,
+     "r2_held_out": 0.906487
+    },
+    {
+     "date": "1990-10-14",
+     "codas": 122,
+     "r": 0.923062,
+     "null_r_median": 0.357479,
+     "r2_held_out": 0.892037
+    },
+    {
+     "date": "1990-10-15",
+     "codas": 2,
+     "r": null,
+     "null_r_median": null,
+     "r2_held_out": 0.602284
+    },
+    {
+     "date": "1994-05-05",
+     "codas": 20,
+     "r": 0.85313,
+     "null_r_median": 0.051098,
+     "r2_held_out": 0.578966
+    },
+    {
+     "date": "1995-04-27",
+     "codas": 25,
+     "r": 0.96384,
+     "null_r_median": 0.544039,
+     "r2_held_out": 0.924217
+    },
+    {
+     "date": "1995-05-01",
+     "codas": 10,
+     "r": 0.90228,
+     "null_r_median": 0.642345,
+     "r2_held_out": 0.838781
+    }
+   ],
+   "sweeps_200": {
+    "p": 0.0005,
+    "null_r2_median": 0.464217,
+    "null_r_median": 0.555832,
+    "verdict": "HOLDS"
+   },
+   "without_largest_date": {
+    "date": "1990-04-02",
+    "codas": 152,
+    "r2": 0.900772,
+    "r": 0.91732,
+    "p": 0.0005,
+    "null_r2_median": 0.465943,
+    "verdict": "HOLDS"
+   },
+   "post_hoc_without_each_date": [
+    {
+     "date": "1981-11-12",
+     "r2": 0.905094,
+     "p": 0.0005,
+     "null_r2_median": 0.430834,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1981-11-20",
+     "r2": 0.897525,
+     "p": 0.0005,
+     "null_r2_median": 0.45493,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1981-11-23",
+     "r2": 0.899658,
+     "p": 0.0005,
+     "null_r2_median": 0.467094,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1983-11-11",
+     "r2": 0.897932,
+     "p": 0.0005,
+     "null_r2_median": 0.454945,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1984-03-20",
+     "r2": 0.908138,
+     "p": 0.0005,
+     "null_r2_median": 0.508751,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1984-03-21",
+     "r2": 0.888812,
+     "p": 0.0005,
+     "null_r2_median": 0.420176,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1987-05-02",
+     "r2": 0.89674,
+     "p": 0.0005,
+     "null_r2_median": 0.45082,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1990-04-02",
+     "r2": 0.900772,
+     "p": 0.0005,
+     "null_r2_median": 0.465943,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1990-10-14",
+     "r2": 0.901057,
+     "p": 0.0005,
+     "null_r2_median": 0.507589,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1990-10-15",
+     "r2": 0.899788,
+     "p": 0.0005,
+     "null_r2_median": 0.465139,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1994-05-05",
+     "r2": 0.901981,
+     "p": 0.0005,
+     "null_r2_median": 0.473272,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1995-04-27",
+     "r2": 0.898518,
+     "p": 0.0005,
+     "null_r2_median": 0.472691,
+     "verdict": "HOLDS"
+    },
+    {
+     "date": "1995-05-01",
+     "r2": 0.90197,
+     "p": 0.0005,
+     "null_r2_median": 0.463882,
+     "verdict": "HOLDS"
+    }
+   ]
+  }
+ },
+ "answer": "HOLDS",
+ "band_alone": {
+  "first_gap": 0.663487,
+  "band_mean": 0.357246,
+  "band_mean_plus_first_gap": 0.635896,
+  "first_gap_over_band_mean": 0.433525
+ }
+}

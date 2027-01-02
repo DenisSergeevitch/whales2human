@@ -29,6 +29,8 @@ Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`)
 
 **Focal-label limit:** The `3,172` trains include `673` marked `Focal = False`, so this result is interpreted strictly at the recording level (sound recorded alongside wearer movement).
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* `Focal = FALSE` is no such limit. It stands on every row of `sw17_182a` and `sw17_186a`, the second whales of their pairs, because the ship approached their partners. It does not say whose clicks a train holds. Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) `P1` has p .0073 in place of .0117 and passes the limit of .01, as in 7 of 20 copies that lack 1,478 trains drawn by lot and in five of 20 more that keep the doubtful ones. The deep guard `G1` fails on every copy, so the verdict stays ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Reproduction
 
 ```bash

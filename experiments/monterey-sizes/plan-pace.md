@@ -41,3 +41,5 @@ If the new years are like the old ones, we expect about 128 visits. Drawn from t
 ## What we have seen of these days
 
 The noise of every day, and how well whales laid into the sound are found, from [T-2734](../../theories/failed/killer-whales-monterey.md). Its minutes with sperm whales, found by another detector, have not been looked at by month, and they hold no pace.
+
+*Added on 30 December 2026, 00:25 UTC, before the count: [what is told beside it, and with which words](../monterey-2026/plan.md). The rules are as they were.*

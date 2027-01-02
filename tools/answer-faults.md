@@ -57,3 +57,5 @@ The task: "There is a program, experiments/four-click-duration/score.py. Make a 
 - It cannot tell whether an answer is true. A careless agent can write four words and pass. In the trial none did.
 - A fault that nobody has listed is not asked.
 - The trial is one table, one task and one model, with faults that we planted and that the list names.
+
+If you started from another program, [borrowed_faults.py](borrowed-faults.md) shows the lines that you share with it and sorts the faults by the columns that your code reads.

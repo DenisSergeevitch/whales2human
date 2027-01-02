@@ -64,6 +64,8 @@ the original response coding. The last column is a stress test.
 | [#255 floor](../failed/floor-holding.md) | +.001238 | 838/1496 | 174.1 | 1000 | .714 → .715 |
 | [#267 run](../failed/stereotyped-run.md) | −.001269 | 838/1496 | 175.1 | 1000 | .686 → .565 |
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the gain of #267 is +0.00015, known since #2623, with 793 of 1,394 windows forced. All 1,000 draws of each test still hold answers that cannot happen together. The last table below has this split already.
+
 The first seven use two seconds. They offer **at most one** triple of
 distinct same-role windows each with the required overlap. A zero there
 has little diagnostic value. The last two predict absence over ten

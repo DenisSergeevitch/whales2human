@@ -1,0 +1,11 @@
+near-follower count
+rule: mean of the companion past-minute ranges, in metres, strict
+file 2017-2018 forecasts 1924 matches_forecast_py yes
+file 2019-2020 forecasts 1429 matches_forecast_py yes
+file 2018-2019 forecasts 1565 matches_forecast_py yes
+pool test forecasts 3353
+pool test cut 1200 forecasts 539 days 22 recordings 51 targets 131 companions 102 whales 183 target_minutes 427
+pool test cut 1000 forecasts 341 days 21 recordings 40 targets 101 companions 77 whales 140 target_minutes 301
+pool development forecasts 1565
+pool development cut 1200 forecasts 213 days 16 recordings 34 targets 76 companions 55 whales 106 target_minutes 181
+pool development cut 1000 forecasts 129 days 14 recordings 22 targets 46 companions 34 whales 69 target_minutes 116

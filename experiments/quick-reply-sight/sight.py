@@ -25,6 +25,7 @@ CUT, STEP, SPREAD, SEED = 2.5, 10.0, 0.1, 20261230
 SHIFTS, WORLDS, EMPTY = 99, 400, 1000
 DELAYS = (0.3, 0.6, 1.0, 1.5, 2.3, 3.0)
 SHARES = (0.10, 0.25, 0.50, 1.00)
+SIZES = {(291, 1049)}         # runs and known starts of T-1268. mended.py adds the repaired table
 TESTS = ("fit", "more", "fewer", "scan", "scan-short")
 
 
@@ -81,7 +82,7 @@ class Run:
 
 
 class Sample:
-    """Everything about the 1,049 known starts that does not depend on time."""
+    """Everything about the known starts (1,049 in the published table) that does not depend on time."""
 
     def __init__(self, root):
         groups = floor.read_marks(root)
@@ -90,7 +91,7 @@ class Sample:
         by_line = {t["line"]: t for t in parent.load(root)[0]}
         rows = [(i, j, run.lines[j]) for i, run in enumerate(self.runs)
                 for j in range(2, len(run.lines))]
-        if len(self.runs) != 291 or len(rows) != 1049 or {r[2] for r in rows} != set(by_line):
+        if (len(self.runs), len(rows)) not in SIZES or {r[2] for r in rows} != set(by_line):
             raise ValueError("not the sample of T-1268")
         known = [by_line[line] for _, _, line in rows]
         self.y = np.array([t["y"] for t in known])
@@ -110,7 +111,7 @@ class Sample:
     def table(self, starts):
         """Pause and previous pause at each known start. starts: one array per run, n x calls."""
         n = len(starts[0])
-        now, before = np.empty((n, 1049)), np.empty((n, 1049))
+        now, before = np.empty((n, len(self.y))), np.empty((n, len(self.y)))
         for run, where, t in zip(self.runs, self.place, starts):
             p = np.maximum(t[:, 1:] - t[:, :-1] - run.dur[:-1], 0.0)
             now[:, where], before[:, where] = p[:, 2:], p[:, 1:-1]
@@ -317,11 +318,13 @@ def check(root):
           *(int(v) for v in np.quantile((own[:, sample.y == 1] < CUT).sum(1), [0, .5, 1])))
 
 
-def simulate(root, jobs):
+def simulate(root, jobs, shares=None):
     print("kind", "delay", "share", "worlds", *TESTS, "moved/chosen", "moved/changes", "short",
           "expected", "below-all", sep="\t")
     with ProcessPoolExecutor(jobs) as pool:
         for s, (kind, delay, share, n) in enumerate(settings()):
+            if shares and share not in shares:
+                continue
             work = [(root, kind, delay, share, (SEED, s, w)) for w in range(n)]
             rows = list(pool.map(world, work, chunksize=5))
             fired = np.array([r[0] for r in rows]).sum(0)

@@ -1,0 +1,23 @@
+the program's encounter means in its three readings are rebuilt from these lines: yes
+first tag early by 300 s
+  encounter sw05_199c mean=-0.160874 under 0.5
+  encounter sw17_182a mean=-0.129237 under 0.5
+  encounter sw17_186b mean=0.135506 under 0.5
+  encounter sw19_241a mean=0.585429 over 0.5
+  encounter sw19_244a mean=0.577006 over 0.5
+  encounter sw19_254a mean=-0.263464 under 0.5
+  encounter sw19_259b mean=0.832761 over 0.5
+  over 0.5: 3 of 7
+  median=0.135506 leave-one-out medians from 0.003134 to 0.356256
+  reading=Nearer the clock world
+first tag late by 300 s
+  encounter sw05_199c mean=0.117349 under 0.5
+  encounter sw17_182a mean=0.102401 under 0.5
+  encounter sw17_186b mean=-0.294592 under 0.5
+  encounter sw19_241a mean=0.512467 over 0.5
+  encounter sw19_244a mean=0.053264 under 0.5
+  encounter sw19_254a mean=-0.327999 under 0.5
+  encounter sw19_259b mean=0.693400 over 0.5
+  over 0.5: 2 of 7
+  median=0.102401 leave-one-out medians from 0.077833 to 0.109875
+  reading=Nearer the clock world

@@ -1,0 +1,128 @@
+tag-bench-runs checks
+CHECK Zt n=7 521/10000   5.21% Wilson z=3.29  4.5261- 5.9908 holds target=5% PASS
+CHECK Zt n=29 506/10000   5.06% Wilson z=3.29  4.3862- 5.8309 holds target=5% PASS
+REF boot n=7 12861/100000  12.86% Wilson z=1.96 12.6549-13.0699 first=1348/10000
+REF boot n=29 6621/100000   6.62% Wilson z=1.96  6.4685- 6.7768 first=668/10000
+CHECK reproduce 104/104 PASS
+CHECK reproduce world=W0 size=7 score=buzz Zb plan05 288/288 plan10 414/414 rank05 288/288 rank10 414/414 PASS
+CHECK reproduce world=W0 size=7 score=buzz Zf plan05 79/79 plan10 205/205 rank05 79/79 rank10 205/205 PASS
+CHECK reproduce world=W0 size=7 score=buzz Zs plan05 48/48 plan10 60/60 rank05 48/48 rank10 60/60 PASS
+CHECK reproduce world=W0 size=7 score=buzz Ta plan05 117/117 plan10 226/226 rank05 123/123 rank10 221/221 PASS
+CHECK reproduce world=W0 size=7 score=buzz Tn plan05 123/123 plan10 229/229 rank05 123/123 rank10 226/226 PASS
+CHECK reproduce world=W0 size=7 score=buzz S2 plan05 114/114 plan10 221/221 rank05 125/125 rank10 224/224 PASS
+CHECK reproduce world=W0 size=7 score=buzz S20 plan05 121/121 plan10 232/232 rank05 119/119 rank10 228/228 PASS
+CHECK reproduce world=W0 size=7 score=buzz Ck plan05 123/123 plan10 233/233 rank05 148/148 rank10 253/253 PASS
+CHECK reproduce world=W0 size=7 score=buzz In plan05 114/114 plan10 227/227 rank05 120/120 rank10 242/242 PASS
+CHECK reproduce world=W0 size=7 score=buzz Me plan05 126/126 plan10 235/235 rank05 268/268 rank10 417/417 PASS
+CHECK reproduce world=W0 size=7 score=buzz Mp plan05 65/65 plan10 132/132 rank05 167/167 rank10 292/292 PASS
+CHECK reproduce world=W0 size=7 score=buzz Oh plan05 127/127 plan10 224/224 rank05 189/189 rank10 312/312 PASS
+CHECK reproduce world=W0 size=7 score=buzz Rf plan05 105/105 plan10 193/193 rank05 109/109 rank10 214/214 PASS
+CHECK reproduce world=W0 size=7 score=click Zb plan05 265/265 plan10 406/406 rank05 265/265 rank10 406/406 PASS
+CHECK reproduce world=W0 size=7 score=click Zf plan05 85/85 plan10 170/170 rank05 85/85 rank10 170/170 PASS
+CHECK reproduce world=W0 size=7 score=click Zs plan05 32/32 plan10 32/32 rank05 32/32 rank10 32/32 PASS
+CHECK reproduce world=W0 size=7 score=click Ta plan05 103/103 plan10 196/196 rank05 90/90 rank10 194/194 PASS
+CHECK reproduce world=W0 size=7 score=click Tn plan05 97/97 plan10 190/190 rank05 100/100 rank10 195/195 PASS
+CHECK reproduce world=W0 size=7 score=click S2 plan05 97/97 plan10 191/191 rank05 99/99 rank10 190/190 PASS
+CHECK reproduce world=W0 size=7 score=click S20 plan05 96/96 plan10 195/195 rank05 94/94 rank10 201/201 PASS
+CHECK reproduce world=W0 size=7 score=click Ck plan05 105/105 plan10 195/195 rank05 158/158 rank10 278/278 PASS
+CHECK reproduce world=W0 size=7 score=click In plan05 165/165 plan10 283/283 rank05 162/162 rank10 284/284 PASS
+CHECK reproduce world=W0 size=7 score=click Me plan05 163/163 plan10 264/264 rank05 361/361 rank10 525/525 PASS
+CHECK reproduce world=W0 size=7 score=click Mp plan05 107/107 plan10 192/192 rank05 279/279 rank10 416/416 PASS
+CHECK reproduce world=W0 size=7 score=click Oh plan05 118/118 plan10 223/223 rank05 191/191 rank10 306/306 PASS
+CHECK reproduce world=W0 size=7 score=click Rf plan05 110/110 plan10 204/204 rank05 104/104 rank10 215/215 PASS
+CHECK reproduce world=W0 size=29 score=buzz Zb plan05 150/150 plan10 270/270 rank05 150/150 rank10 270/270 PASS
+CHECK reproduce world=W0 size=29 score=buzz Zf plan05 98/98 plan10 195/195 rank05 98/98 rank10 195/195 PASS
+CHECK reproduce world=W0 size=29 score=buzz Zs plan05 57/57 plan10 131/131 rank05 57/57 rank10 131/131 PASS
+CHECK reproduce world=W0 size=29 score=buzz Ta plan05 124/124 plan10 229/229 rank05 121/121 rank10 221/221 PASS
+CHECK reproduce world=W0 size=29 score=buzz Tn plan05 123/123 plan10 234/234 rank05 117/117 rank10 236/236 PASS
+CHECK reproduce world=W0 size=29 score=buzz S2 plan05 126/126 plan10 236/236 rank05 129/129 rank10 233/233 PASS
+CHECK reproduce world=W0 size=29 score=buzz S20 plan05 113/113 plan10 224/224 rank05 123/123 rank10 220/220 PASS
+CHECK reproduce world=W0 size=29 score=buzz Ck plan05 118/118 plan10 224/224 rank05 149/149 rank10 255/255 PASS
+CHECK reproduce world=W0 size=29 score=buzz In plan05 122/122 plan10 232/232 rank05 114/114 rank10 234/234 PASS
+CHECK reproduce world=W0 size=29 score=buzz Me plan05 131/131 plan10 243/243 rank05 270/270 rank10 425/425 PASS
+CHECK reproduce world=W0 size=29 score=buzz Mp plan05 60/60 plan10 138/138 rank05 171/171 rank10 278/278 PASS
+CHECK reproduce world=W0 size=29 score=buzz Oh plan05 145/145 plan10 224/224 rank05 213/213 rank10 349/349 PASS
+CHECK reproduce world=W0 size=29 score=buzz Rf plan05 106/106 plan10 230/230 rank05 105/105 rank10 224/224 PASS
+CHECK reproduce world=W0 size=29 score=click Zb plan05 167/167 plan10 259/259 rank05 167/167 rank10 259/259 PASS
+CHECK reproduce world=W0 size=29 score=click Zf plan05 108/108 plan10 210/210 rank05 108/108 rank10 210/210 PASS
+CHECK reproduce world=W0 size=29 score=click Zs plan05 60/60 plan10 141/141 rank05 60/60 rank10 141/141 PASS
+CHECK reproduce world=W0 size=29 score=click Ta plan05 79/79 plan10 178/178 rank05 87/87 rank10 186/186 PASS
+CHECK reproduce world=W0 size=29 score=click Tn plan05 80/80 plan10 174/174 rank05 80/80 rank10 176/176 PASS
+CHECK reproduce world=W0 size=29 score=click S2 plan05 85/85 plan10 181/181 rank05 85/85 rank10 181/181 PASS
+CHECK reproduce world=W0 size=29 score=click S20 plan05 76/76 plan10 176/176 rank05 74/74 rank10 174/174 PASS
+CHECK reproduce world=W0 size=29 score=click Ck plan05 88/88 plan10 200/200 rank05 134/134 rank10 253/253 PASS
+CHECK reproduce world=W0 size=29 score=click In plan05 147/147 plan10 279/279 rank05 145/145 rank10 281/281 PASS
+CHECK reproduce world=W0 size=29 score=click Me plan05 157/157 plan10 274/274 rank05 365/365 rank10 528/528 PASS
+CHECK reproduce world=W0 size=29 score=click Mp plan05 112/112 plan10 232/232 rank05 277/277 rank10 427/427 PASS
+CHECK reproduce world=W0 size=29 score=click Oh plan05 126/126 plan10 231/231 rank05 168/168 rank10 319/319 PASS
+CHECK reproduce world=W0 size=29 score=click Rf plan05 102/102 plan10 208/208 rank05 90/90 rank10 208/208 PASS
+CHECK reproduce world=W1 size=7 score=buzz Zb plan05 274/274 plan10 393/393 rank05 274/274 rank10 393/393 PASS
+CHECK reproduce world=W1 size=7 score=buzz Zf plan05 83/83 plan10 198/198 rank05 83/83 rank10 198/198 PASS
+CHECK reproduce world=W1 size=7 score=buzz Zs plan05 36/36 plan10 38/38 rank05 36/36 rank10 38/38 PASS
+CHECK reproduce world=W1 size=7 score=buzz Ta plan05 182/182 plan10 329/329 rank05 182/182 rank10 324/324 PASS
+CHECK reproduce world=W1 size=7 score=buzz Tn plan05 191/191 plan10 334/334 rank05 184/184 rank10 331/331 PASS
+CHECK reproduce world=W1 size=7 score=buzz S2 plan05 189/189 plan10 324/324 rank05 188/188 rank10 327/327 PASS
+CHECK reproduce world=W1 size=7 score=buzz S20 plan05 192/192 plan10 334/334 rank05 194/194 rank10 336/336 PASS
+CHECK reproduce world=W1 size=7 score=buzz Ck plan05 79/79 plan10 178/178 rank05 103/103 rank10 206/206 PASS
+CHECK reproduce world=W1 size=7 score=buzz In plan05 57/57 plan10 146/146 rank05 170/170 rank10 305/305 PASS
+CHECK reproduce world=W1 size=7 score=buzz Me plan05 145/145 plan10 268/268 rank05 284/284 rank10 449/449 PASS
+CHECK reproduce world=W1 size=7 score=buzz Mp plan05 111/111 plan10 215/215 rank05 247/247 rank10 392/392 PASS
+CHECK reproduce world=W1 size=7 score=buzz Oh plan05 112/112 plan10 225/225 rank05 152/152 rank10 284/284 PASS
+CHECK reproduce world=W1 size=7 score=buzz Rf plan05 83/83 plan10 192/192 rank05 83/83 rank10 186/186 PASS
+CHECK reproduce world=W1 size=7 score=click Zb plan05 1616/1616 plan10 1719/1719 rank05 1616/1616 rank10 1719/1719 PASS
+CHECK reproduce world=W1 size=7 score=click Zf plan05 1307/1307 plan10 1540/1540 rank05 1307/1307 rank10 1540/1540 PASS
+CHECK reproduce world=W1 size=7 score=click Zs plan05 824/824 plan10 824/824 rank05 824/824 rank10 824/824 PASS
+CHECK reproduce world=W1 size=7 score=click Ta plan05 1341/1341 plan10 1551/1551 rank05 1301/1301 rank10 1543/1543 PASS
+CHECK reproduce world=W1 size=7 score=click Tn plan05 1333/1333 plan10 1539/1539 rank05 1305/1305 rank10 1529/1529 PASS
+CHECK reproduce world=W1 size=7 score=click S2 plan05 1323/1323 plan10 1533/1533 rank05 1307/1307 rank10 1536/1536 PASS
+CHECK reproduce world=W1 size=7 score=click S20 plan05 1353/1353 plan10 1561/1561 rank05 1348/1348 rank10 1551/1551 PASS
+CHECK reproduce world=W1 size=7 score=click Ck plan05 612/612 plan10 960/960 rank05 630/630 rank10 954/954 PASS
+CHECK reproduce world=W1 size=7 score=click In plan05 1434/1434 plan10 1612/1612 rank05 1281/1281 rank10 1463/1463 PASS
+CHECK reproduce world=W1 size=7 score=click Me plan05 1024/1024 plan10 1201/1201 rank05 904/904 rank10 1055/1055 PASS
+CHECK reproduce world=W1 size=7 score=click Mp plan05 1114/1114 plan10 1330/1330 rank05 948/948 rank10 1123/1123 PASS
+CHECK reproduce world=W1 size=7 score=click Oh plan05 179/179 plan10 289/289 rank05 259/259 rank10 418/418 PASS
+CHECK reproduce world=W1 size=7 score=click Rf plan05 100/100 plan10 208/208 rank05 109/109 rank10 215/215 PASS
+CHECK reproduce world=W1 size=29 score=buzz Zb plan05 123/123 plan10 226/226 rank05 123/123 rank10 226/226 PASS
+CHECK reproduce world=W1 size=29 score=buzz Zf plan05 82/82 plan10 163/163 rank05 82/82 rank10 163/163 PASS
+CHECK reproduce world=W1 size=29 score=buzz Zs plan05 47/47 plan10 119/119 rank05 47/47 rank10 119/119 PASS
+CHECK reproduce world=W1 size=29 score=buzz Ta plan05 163/163 plan10 303/303 rank05 156/156 rank10 292/292 PASS
+CHECK reproduce world=W1 size=29 score=buzz Tn plan05 175/175 plan10 311/311 rank05 163/163 rank10 310/310 PASS
+CHECK reproduce world=W1 size=29 score=buzz S2 plan05 160/160 plan10 313/313 rank05 165/165 rank10 299/299 PASS
+CHECK reproduce world=W1 size=29 score=buzz S20 plan05 159/159 plan10 313/313 rank05 158/158 rank10 301/301 PASS
+CHECK reproduce world=W1 size=29 score=buzz Ck plan05 67/67 plan10 152/152 rank05 81/81 rank10 179/179 PASS
+CHECK reproduce world=W1 size=29 score=buzz In plan05 15/15 plan10 33/33 rank05 335/335 rank10 525/525 PASS
+CHECK reproduce world=W1 size=29 score=buzz Me plan05 121/121 plan10 226/226 rank05 261/261 rank10 408/408 PASS
+CHECK reproduce world=W1 size=29 score=buzz Mp plan05 111/111 plan10 220/220 rank05 236/236 rank10 361/361 PASS
+CHECK reproduce world=W1 size=29 score=buzz Oh plan05 102/102 plan10 209/209 rank05 135/135 rank10 252/252 PASS
+CHECK reproduce world=W1 size=29 score=buzz Rf plan05 89/89 plan10 201/201 rank05 90/90 rank10 200/200 PASS
+CHECK reproduce world=W1 size=29 score=click Zb plan05 1996/1996 plan10 1999/1999 rank05 1996/1996 rank10 1999/1999 PASS
+CHECK reproduce world=W1 size=29 score=click Zf plan05 1996/1996 plan10 1998/1998 rank05 1996/1996 rank10 1998/1998 PASS
+CHECK reproduce world=W1 size=29 score=click Zs plan05 1993/1993 plan10 1998/1998 rank05 1993/1993 rank10 1998/1998 PASS
+CHECK reproduce world=W1 size=29 score=click Ta plan05 1996/1996 plan10 2000/2000 rank05 1996/1996 rank10 2000/2000 PASS
+CHECK reproduce world=W1 size=29 score=click Tn plan05 1996/1996 plan10 1999/1999 rank05 1996/1996 rank10 1999/1999 PASS
+CHECK reproduce world=W1 size=29 score=click S2 plan05 1994/1994 plan10 1999/1999 rank05 1996/1996 rank10 1998/1998 PASS
+CHECK reproduce world=W1 size=29 score=click S20 plan05 1997/1997 plan10 2000/2000 rank05 1997/1997 rank10 2000/2000 PASS
+CHECK reproduce world=W1 size=29 score=click Ck plan05 1962/1962 plan10 1987/1987 rank05 1945/1945 rank10 1983/1983 PASS
+CHECK reproduce world=W1 size=29 score=click In plan05 1989/1989 plan10 1996/1996 rank05 1983/1983 rank10 1989/1989 PASS
+CHECK reproduce world=W1 size=29 score=click Me plan05 1800/1800 plan10 1868/1868 rank05 1722/1722 rank10 1800/1800 PASS
+CHECK reproduce world=W1 size=29 score=click Mp plan05 1902/1902 plan10 1942/1942 rank05 1839/1839 rank10 1902/1902 PASS
+CHECK reproduce world=W1 size=29 score=click Oh plan05 159/159 plan10 250/250 rank05 249/249 rank10 396/396 PASS
+CHECK reproduce world=W1 size=29 score=click Rf plan05 107/107 plan10 189/189 rank05 106/106 rank10 215/215 PASS
+CHECK Rf 16 FAIL
+CHECK Rf world=W0 size=7 gap=240 plan 96/2000   4.80% Wilson  3.9467- 5.8266 holds PASS
+CHECK Rf world=W0 size=7 gap=240 rank 98/2000   4.90% Wilson  4.0373- 5.9356 holds PASS
+CHECK Rf world=W0 size=29 gap=240 plan 90/2000   4.50% Wilson  3.6754- 5.4991 holds PASS
+CHECK Rf world=W0 size=29 gap=240 rank 94/2000   4.70% Wilson  3.8561- 5.7176 holds PASS
+CHECK Rf world=W1 size=7 gap=240 plan 102/2000   5.10% Wilson  4.2190- 6.1532 holds PASS
+CHECK Rf world=W1 size=7 gap=240 rank 109/2000   5.45% Wilson  4.5378- 6.5330 holds PASS
+CHECK Rf world=W1 size=29 gap=240 plan 92/2000   4.60% Wilson  3.7657- 5.6084 holds PASS
+CHECK Rf world=W1 size=29 gap=240 rank 88/2000   4.40% Wilson  3.5852- 5.3897 holds PASS
+CHECK Rf world=W0 size=7 gap=120 plan 93/2000   4.65% Wilson  3.8109- 5.6630 holds PASS
+CHECK Rf world=W0 size=7 gap=120 rank 96/2000   4.80% Wilson  3.9467- 5.8266 holds PASS
+CHECK Rf world=W0 size=29 gap=120 plan 105/2000   5.25% Wilson  4.3555- 6.3161 holds PASS
+CHECK Rf world=W0 size=29 gap=120 rank 103/2000   5.15% Wilson  4.2645- 6.2075 holds PASS
+CHECK Rf world=W1 size=7 gap=120 plan 106/2000   5.30% Wilson  4.4010- 6.3704 holds PASS
+CHECK Rf world=W1 size=7 gap=120 rank 117/2000   5.85% Wilson  4.9036- 6.9657 holds PASS
+CHECK Rf world=W1 size=29 gap=120 plan 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict FAIL
+CHECK Rf world=W1 size=29 gap=120 rank 83/2000   4.15% Wilson  3.3602- 5.1156 holds PASS
+STOP Rf after thinning did not hold; plants were not run

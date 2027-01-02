@@ -13,6 +13,8 @@ the known totals. The maximum required change in delay probability
 from the all-returns distribution is about 6.33 percentage points
 under the stated product overlap model.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the early count alone needs at least 20.6 points in place of 6.33, and 17.5 in place of 5.85 with the S01 onsets. Where the day is cut decides this number. Twenty copies with the borders at other codas give 0 to 13.8 points, and on two of them no freedom is enough. With identical delays the minimum is 42.6 on the 266 joined windows, and 41 early wins stay. So the answer stays too.
+
 Hold conditional delays identical for joint and solo starters instead.
 Then the minimum rises above 42 on the 266 resolved joined windows.
 There are 41 early wins in the annotations. This [discrepancy](../../experiments/early-race/dates.md)

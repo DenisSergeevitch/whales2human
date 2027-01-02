@@ -1,5 +1,7 @@
 # T-1444 · 3D spatial approach toward neighbor feeding buzzes on wide-baseline S09 arrays
 
+[#5296](https://github.com/DenisSergeevitch/whales2human/pull/5296) · [Reference buoy audit](../../experiments/buzz-reference/README.md). P03 and P04 cross the precision threshold when the reference changes. Both still fail earlier movement coverage.
+
 - **Track:** `T-1444` (Stage 4 Listener; parent: [T01 · Dive intentions](dive-intention.md), [T02 · Shared rhythm](shared-rhythm.md))
 - **Owner:** `@meowfield`
 - **Verdict (frozen Cycle 1):** **Inconclusive (underpowered)** — `0` scored buzz-approach pairs across `10` wide-baseline held-out dates (`555.4 min = 9.26 h` of 4-buoy 100 kHz audio, `35.6 GB` streamed across `2,224` locally SHA-256-hashed chunks), below the pre-registered floor of `25` events across `4` qualifying dates.

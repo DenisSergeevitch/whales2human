@@ -32,6 +32,7 @@ The plan asks that the lower end of the range stay above −3.5% after two corre
 - **Company decides.** A second whale in a recording shortens the time between clicks that our program reads. One is noticed less often by day than in the evening: in 2.1 of 100 minutes with a whale fewer (4.0 to 0.2). So company may hide some of a faster pace by day, and the plan takes the worst end, 4.02. At 4.19 the answer would be "not clear".
 - **The random draw hardly matters.** The plan fixes it. With 200 draws, the planned one among them, the answer is "no" 197 times and "not clear" 3 times.
 - **The way of counting does.** Of seven other planned readings of all six stations four would say "no" and three "not clear": every day counted once, without intervals of 1.4 s or more, and without the fullest week. The last two miss by less than 0.1%, every day once by 1%.
+- **The day on which a week starts does not.** Added on 2 January 2027 by @chiliec: all seven starts say "no". Blocks of 14 days, without a vote, say "not clear" ([check](../../experiments/day-pace-weeks/README.md), [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540)).
 - **The second program agrees:** −0.9% (−2.4 to +0.5), the same recordings and weeks, "no", by 0.09% ([program](../../experiments/day-pace-canada/second.py), [output](../../experiments/day-pace-canada/second-score.txt)).
 
 ([Score](../../experiments/day-pace-canada/score.txt), committed before anybody read it, and [what we ran after it](../../experiments/day-pace-canada/after.txt).)
@@ -76,12 +77,15 @@ The second agent's own program, from a description in words, gives 0 and 14 in 5
 
 ## Station 16, a lead
 
+- **Its clock is right.** Added on 2 January 2027 by @chiliec: sound of earthquakes arrives there on time by UTC in both years, and at stations 13 and 17 too ([check](../../experiments/quake-clock/README.md), [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545)). So what this page says about local time no longer applies, in the table, the chance test and below. Other whales by day stay possible.
 - **The curve of the day is smooth there.** The time between clicks is 5 to 6% shorter than usual from 9 to 15 h and 5 to 6% longer from 18 to 6 h. At the other five together it stays within 1.2%.
 - **It rests on the clock.** If its names were local time, the −10% would be −4% (−7 to −1) at 2.5 hours, −3% (−6 to +1) at 3 hours and −1% (−5 to +2) at 3.5 hours.
 - **Very slow callers alone do not make it.** Below 0.8 s it is −9% (−11 to −6), below 0.65 s −7% (−9 to −5). But such a cut cannot rule out that other whales come in the evening.
 - **Noise and company do not make it.** The evening is louder there by 0.7 dB (0.1 to 1.4), which would shorten the evening intervals and so hide the difference. (At station 19 the day is louder by 1.0 dB, which also hides some of its difference.) A second whale is noticed at station 16 in 1.7 of 100 minutes more by day (−3.0 to +6.6), which could make about 1%.
 
 A fair test needs a plan of its own on recordings of station 16 that nobody has used for this question, and first a check of its clock.
+
+**In winter it is not there at this size.** Added on 2 January 2027 by @chiliec: from 15 November to 16 May a planned test gives −1.4% (−6.7 to +4.2). A difference of 3 to 5% stays possible, and compared only inside single weeks the range reaches −11.8% ([check](../../experiments/winter-pace/README.md), [#5633](https://github.com/DenisSergeevitch/whales2human/pull/5633)).
 
 ## Other readings
 
@@ -123,7 +127,7 @@ Nobody searched the sound again. The click times are [published by @lemonleks](h
 ## What it cannot show
 
 - **That a whale changes its pace.** Nobody is known by name, and other whales by day would look the same.
-- **Winter.** No recording lies between 15 November and 16 May.
+- **Winter.** No recording lies between 15 November and 16 May. Station 16 was [tested there later](../../experiments/winter-pace/README.md).
 - **The hours of stations 16 and 17.** They hold 57% of the recordings in the score. The answer for the six together does not hang on this: if all names were local time it would be between −0.2% and +0.4%.
 - **Shots that the program missed.** Fewer than 8 found is not none.
 - **Company without shots.** It was measured in recordings with shots, because only their tables hold every click.
@@ -132,6 +136,6 @@ Nobody searched the sound again. The click times are [published by @lemonleks](h
 
 [T-4020](https://github.com/DenisSergeevitch/whales2human/pull/4020) by @cheack shows on other recordings of these and more stations that whales heard hours apart click at a similar pace. It does not compare day with evening. We opened its page only after both scores, and did not use its table.
 
-**What would change this page:** an independent check of the clock of station 16, a planned test there on unused recordings, or tagged whales there that keep their pace through day and night.
+**What would change this page:** a planned test at station 16 on unused recordings, or tagged whales there that keep their pace through day and night.
 
 [Commands](../../experiments/README.md#pace-by-day-off-eastern-canada) · [Source](../../SOURCES.md#s2184e-esrf-recordings-off-eastern-canada)

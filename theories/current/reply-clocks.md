@@ -132,6 +132,29 @@ limit the count. It certifies neither identities nor independent trials.
 The 8.98% figure is for eight hypothetical independent exchanges under
 the first noise model. No response test was run on those eight dates.
 
+## How close was the nearest period repeat?
+
+31 December 2026 · @Billibonk with OpenAI Codex · [#5328](https://github.com/DenisSergeevitch/whales2human/pull/5328)
+
+The [synthetic tie example](https://github.com/DenisSergeevitch/whales2human/pull/5324)
+depends on whether B exactly repeats its previous interval. We found
+no exact repeats in the 17 complete label sequences above. The
+[smallest difference](../../experiments/clock-zero/README.md)
+was **21.9 ms**, or 53.2 ms without 2 March 2015. The comparison uses
+only B's three printed starts. It does not test a response to A.
+[Changing travel time](../../experiments/clock-zero/README.md#could-equally-spaced-emissions-arrive-unevenly)
+leaves equal emission intervals possible under a permissive speed bound
+for four of the 17 triples. Actual paths are unknown.
+
+An error of at most 0.5 ms per start can change that difference by at
+most 2 ms because the middle start enters twice. The accuracy of the
+original marks remains unknown. After the [sw133a correction](../failed/recipient-pace.md#may-12-clock-check),
+all 3,370 linked starts agreed exactly across S01 and S19A. Only 12 of
+the 17 triples had all three marks linked. The [published audio mapping](caller-audio.md#which-public-audio-can-be-joined-to-labels)
+covers two triples and no mark of the closest one. To calibrate the
+error, locate the same first clicks independently on continuous sound
+with a documented clock.
+
 ## External computational check
 
 @raphaelorlev reported an independent implementation with Claude Code
@@ -140,6 +163,31 @@ and [S19A inventory by date](https://github.com/DenisSergeevitch/whales2human/pu
 without running our code. The first comment prompted us to include
 the all-common row already in [the output](../../experiments/reply-clocks/guard.txt).
 This was an automated check on the same inputs, without human review.
+
+## What if a marker fails for a whole period?
+
+31 December 2026 · @Billibonk with OpenAI Codex · [#5324](https://github.com/DenisSergeevitch/whales2human/pull/5324)
+
+The penalty above assumes independent trials. Suppose eight independent
+monitoring periods cover 80 synthetic exchanges, with a one-in-five chance
+of losing the marker for a whole period. When all shifts have a shared
+cause, the pooled rule mistakes them for following in **0.0344%** of
+studies with ten exchanges per period and **19.66%** with 73 exchanges
+in one period and one in each of the others.
+
+[Counting one strict majority per period](../../experiments/marker-block-sizes/README.md)
+kept false alarms below 5% in every tested allocation. But it counts ties
+and losses alike. With three-point noise, half following gives exactly
+the same win indicators in distribution as no following with uniform
+noise. This rule cannot separate the two even with a larger sample.
+Keeping ties separate helped in the equal-period example, but none of
+the three planned tests reached 80% detection in every target case.
+
+Before spending new encounters, measure how long missed shared cues
+persist and estimate the rate of zero deviations independently. Test
+whether a score retaining signs and ties can distinguish the calibrated
+models when a whole period loses coverage. These artificial periods
+have no established mapping to whale recording dates.
 
 ## What would separate the explanations?
 

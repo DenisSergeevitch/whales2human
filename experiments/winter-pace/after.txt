@@ -1,0 +1,18 @@
+clean-trains.csv.gz 
+  winter, as scored, 367 by day, 135 in the evening, 48 weeks: -1.4% (-6.7% to +4.2%), log -0.01439 (-0.06988 to +0.04106)
+  all other months, 769 by day, 347 in the evening, 50 weeks: -8.8% (-11.5% to -6.2%), log -0.09246 (-0.12271 to -0.06444)
+  the seasons of T-4060 only, 738 by day, 337 in the evening, 47 weeks: -9.1% (-11.9% to -6.4%), log -0.09562 (-0.12706 to -0.06612)
+  winter less all other months: +8.1% (+1.6% to +15.6%), log +0.07807 (+0.01592 to +0.14513)
+  winter less the seasons of T-4060 only: +8.5% (+1.9% to +15.6%), log +0.08124 (+0.01897 to +0.14538)
+clear-trains.csv.gz 
+  winter, as scored, 163 by day, 47 in the evening, 38 weeks: +0.5% (-5.9% to +7.4%), log +0.00538 (-0.06081 to +0.07168)
+  all other months, 326 by day, 161 in the evening, 48 weeks: -9.1% (-12.6% to -5.6%), log -0.09494 (-0.13507 to -0.05790)
+  the seasons of T-4060 only, 313 by day, 160 in the evening, 45 weeks: -9.1% (-12.7% to -5.5%), log -0.09539 (-0.13556 to -0.05671)
+  winter less all other months: +10.6% (+2.5% to +19.3%), log +0.10032 (+0.02518 to +0.17660)
+  winter less the seasons of T-4060 only: +10.6% (+2.1% to +19.6%), log +0.10077 (+0.02042 to +0.17918)
+clear-trains.csv.gz - spacing held fixed
+  winter, as scored, 163 by day, 47 in the evening, 38 weeks: -1.2% (-7.7% to +5.7%), log -0.01205 (-0.08001 to +0.05542)
+  all other months, 326 by day, 161 in the evening, 48 weeks: -8.2% (-11.7% to -4.9%), log -0.08598 (-0.12424 to -0.04990)
+  the seasons of T-4060 only, 313 by day, 160 in the evening, 45 weeks: -8.3% (-11.8% to -4.8%), log -0.08660 (-0.12535 to -0.04919)
+  winter less all other months: +7.7% (-0.2% to +16.2%), log +0.07393 (-0.00178 to +0.15027)
+  winter less the seasons of T-4060 only: +7.7% (-0.5% to +16.5%), log +0.07455 (-0.00549 to +0.15246)

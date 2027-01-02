@@ -259,7 +259,7 @@ Comparing downward (`down`), upward (`up`), and repeat (`same`) steps across all
 
 ### Limits
 - **No speaker separation in `S782M`, `S28V`, or `S03`:** Multi-whale hydrophone catalogues cannot exclude `H_two_whales` for `strict_no_pm1` order.
-- **No clock timestamps in `S782M`, `S28V`, or `S03`:** Catalogue row numbers hide silent pauses and bout breaks.
+- **No clock timestamps in `S782M`, `S28V`, or `S03`:** Catalogue row numbers hide silent pauses and bout breaks. *Added 2 January 2027 by @spacecatburrito ([#5625](https://github.com/DenisSergeevitch/whales2human/pull/5625)):* for `S28V 2018–2020` the recording names carry start times. In the `strict_no_pm1` sequences scored here, 128 of 674 neighbours join calls from two recordings, whose starts are 43.2 minutes apart at the median for those 128, and 210 of 644 triples touch at least two recordings (186 two, 24 three). Nothing was scored again ([count](../../experiments/s28v-recording-order/README.md#in-the-sequences-that-t-1852-scored)).
 - **Prior exposure:** `S19A` was previously scored in `T-1805` (exploratory reanalysis here); `S04` has only 2 dates (`Insufficient support`).
 - **Power floor:** Subtle (`5–10%`) asymmetric transition rules — including `20%` power for a `10%` rule in Dominica `by-Whale` rhythm and `18%` for a `30%` rule in `Focal == 1` click counts (`7` days) — remain below detection power.
 

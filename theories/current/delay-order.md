@@ -7,6 +7,8 @@
 169 more changes than the ordinary comparison. But the number of
 label errors sufficient to erase that excess falls from 104 to 63.**
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) timing alone leaves 176 more changes, and the label errors that suffice fall from 110 to 69. The first reversal by timing alone needs 0.5616 s in place of 0.5580 s.
+
 [Plan](../../experiments/delay-order/plan.md) ·
 [Later tie check](../../experiments/delay-order/strict-plan.md) ·
 [Results and replay](../../experiments/delay-order/README.md) ·

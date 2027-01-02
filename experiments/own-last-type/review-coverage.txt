@@ -1,0 +1,23 @@
+calls without a conversation 12
+PLANNED SHUFFLE. pairs 1095 · it can change 125
+  all: 125, of these in groups over several conversations 103
+  second whale wears the tag: 20, of these in groups over several conversations 12
+  second whale is another: 105, of these in groups over several conversations 91
+    sw061b003 whale 2 own last call 4: 15 pairs, 11 conversations
+    sw061b003 whale 3 own last call 4: 8 pairs, 7 conversations
+    sw061b003 whale 4 own last call 5: 3 pairs, 3 conversations
+    sw085a002 whale 2 own last call 0: 12 pairs, 3 conversations
+    sw085a002 whale 2 own last call 5: 2 pairs, 2 conversations
+    sw090a004 whale 3 own last call 0: 3 pairs, 2 conversations
+    sw090a004 whale 2 own last call 3: 3 pairs, 2 conversations
+    sw091a002 whale 2 own last call 5: 2 pairs, 2 conversations
+    sw100b001 whale 2 own last call 2: 13 pairs, 2 conversations
+    sw133b001 whale 2 own last call 0: 17 pairs, 3 conversations
+    sw133b001 whale 3 own last call 0: 13 pairs, 3 conversations
+THIS CHECK. pairs 1095
+  own, one whale · all: pairs 1095 · can change 61 in 13 groups · by date {'2015-03-19': 5, '2015-03-26': 17, '2015-03-31': 4, '2015-04-01': 2, '2015-04-10': 19, '2016-05-12': 14}
+  own, one whale · second whale wears the tag: pairs 421 · can change 20 in 4 groups · by date {'2015-03-26': 10, '2015-04-01': 2, '2015-04-10': 8}
+  own, one whale · second whale is another: pairs 674 · can change 41 in 9 groups · by date {'2015-03-19': 5, '2015-03-26': 7, '2015-03-31': 4, '2015-04-10': 11, '2016-05-12': 14}
+  own, one conversation · all: pairs 1095 · can change 53 in 11 groups · by date {'2015-03-19': 5, '2015-03-26': 11, '2015-03-31': 4, '2015-04-10': 19, '2016-05-12': 14}
+  own, one conversation · second whale wears the tag: pairs 421 · can change 12 in 2 groups · by date {'2015-03-26': 4, '2015-04-10': 8}
+  own, one conversation · second whale is another: pairs 674 · can change 41 in 9 groups · by date {'2015-03-19': 5, '2015-03-26': 7, '2015-03-31': 4, '2015-04-10': 11, '2016-05-12': 14}
