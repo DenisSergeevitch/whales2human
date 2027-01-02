@@ -25,10 +25,11 @@ Two examples selected for sensitivity from @kviz781's studies use the same five-
 
 | S299R score | Original | Mark 899 | Skip 899 | Skip all 1,478 rows |
 | --- | ---: | ---: | ---: | ---: |
-| [T-4069](../../theories/failed/s299r-post-buzz-rc-duration-vs-pre-buzz.md) · train duration after vs before a buzz | 495 / .35742 | 491 / .10156 | **823 / .00391** | **831 / .00146** |
+| [T-4069](../../theories/failed/s299r-post-buzz-rc-duration-vs-pre-buzz.md) · train duration after vs before a buzz | 495 / .35742 | 491 / .10156 | **823 / .00391** | **831 / .00391** |
 | [T-4062](../../theories/failed/s299r-buzz-fluke-rate-vs-rc-fluke-rate.md) · fluke rate during a buzz vs the preceding train | 917 / .11035 | **916 / .00928** | **916 / .00928** | 912 / .01025 |
 
-- T-4069 gains eligible comparisons by skipping a row. Its sample expands from 10 deployment dates and 12 tags to 11 dates and 14 tags. Skipping just the 843 nearest intervals also passes (825 comparisons). Skipping only the 56 later ones fails (493).
+- In T-4069, skipping the 899 intervals expands the primary sample from 10 deployment dates and 12 tags to 11 dates and 14 tags. Skipping just the 843 nearest intervals also passes (825 comparisons). Skipping only the 56 later ones fails (493).
+  With all 1,478 rows skipped, P1 has 831 comparisons on 12 dates across 15 tags. G1 retains 608 on 10 dates and gives the largest p value (4 of 1,024 sign patterns, .00390625). G2 gives .00146484.
 - T-4062 accepts five clicks, whereas the S299R rule requires more than five. Skipping only the 17 five-click rows in the subset reproduces the 916-case result. Skipping the 843 nearest intervals leaves the original score unchanged. The full filter misses the cutoff on G3.
 
 These are checks of selection on reused recordings. Neither result warrants changing the original verdict. [Replay](after_buzz.py) uses the original loaders and scoring functions on temporary copies. Run `python3 -I after_buzz.py "$DATA/Supplement_data.csv"` here with NumPy installed. It also reports the complementary removal of just the other 576 rows. Both examples then fail.
