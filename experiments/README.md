@@ -24864,6 +24864,7 @@ python3 -s -E experiments/busy-moments/score.py "$D" --score   # as output.txt, 
 python3 -s -E experiments/busy-moments/check.py "$D"           # as check.txt, 10 minutes: second program
 python3 -s -E experiments/busy-moments/attack.py "$D"          # as attack.txt, 20 minutes: extra checks
 python3 -s -E experiments/busy-moments/score.py "$D" --score --tables 40 --only "May 2018" --method spawn   # as small.txt, with fork and forkserver too
+mkdir -p "$D/keep"
 python3 -s -E experiments/busy-moments/score.py "$D" --score --keep "$D/keep"   # output.txt again, saves the shares of all tables
 python3 -s -E experiments/busy-moments/turns.py "$D" "$D/keep"  # as turns.txt, 10 minutes: number of turns, and each half of the dates
 ```
