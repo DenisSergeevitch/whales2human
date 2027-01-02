@@ -36,6 +36,7 @@ In brackets: 95% of draws with whole nights drawn again. p: how often chance alo
 
 - **What each score says.** Question 1 shows that the spacing is in the click and is not made on the way. The pace of the same clicks reaches its 80% too: 771 of 908, 85%. That the spacing stays with the whale rests on question 2.
 - **What stands behind the counts.** The 922 cases are 697 readings at a far place, because one reading can be asked against several other whales. The 2,473 are 1,298 later trains. Three nights hold 95% and 89% of the cases. If each night counts once, it is 95% and 82%.
+- **[When both directions return](../theories/failed/both-bearings.md)** in question 2, with exactly one reading each, 482 of 558 choices are right but only 205 of 279 pairs get both right. In 72 pairs both choose the same earlier train. Requiring a different name for each gives 248 of 279 pairs right, conditional on knowing both directions returned.
 - **How often it answers.** A far place could read the whale in 922 of 4,164 questions, 22%.
 
 ![Four charts. Above, two whales in one minute: their curves peak at 6.54 and 7.38 ms at the near hydrophones and at 6.54 and 7.14 ms at the far ones. Below, all cases near against far and first against later: compared with the whale it came from the voice lies along the diagonal, compared with the other whale it is scattered.](../experiments/who-clicks/voices.png)

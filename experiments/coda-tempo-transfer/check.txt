@@ -1,0 +1,40 @@
+Blake rows 802 excluded {'out': 357, 'inside_bout': 257} candidate dates 43 calls 188 blocks 27
+Gulf rows 280 excluded {} candidate dates 76 calls 280 blocks 52
+Blake after no series 97 calls/days/files/source groups/blocks (91, 27, 65, 65, 17) measured (74, 24, 52, 52, 16) series 150 observed 103 weight 0.700463 over .30 7
+Gulf after no series 82 calls/days/files/source groups/blocks (198, 67, 132, 74, 46) measured (168, 61, 111, 67, 42) series 370 observed 265 weight 0.673689 over .30 9
+Blake earlier no series 97 calls/days/files/source groups/blocks (91, 27, 65, 65, 17) measured (72, 22, 52, 52, 14) series 150 observed 103 weight 0.587772 over .30 6
+Gulf earlier no series 80 calls/days/files/source groups/blocks (200, 64, 126, 70, 45) measured (170, 60, 111, 64, 44) series 357 observed 270 weight 0.763308 over .30 9
+checked Blake H 0.491722116
+checked Blake C 0.501323254
+checked Blake F 0.501354631
+published measured call count 69
+omit test range -0.000469058 0.000440742
+main region class calls measured_calls series measured_series weight gain contribution
+Blake inside 49 41 85 56 0.3268791 0.000462451
+Blake below 0 0 0 0 0.0000000 0.000000000
+Blake above 25 21 42 30 0.1554466 0.000450124
+Blake unseen 17 12 23 17 0.2181373 -0.000943952
+gain with boundary rule 0.000649668
+planted region class calls measured_calls series measured_series weight gain contribution
+Blake inside 49 41 85 56 0.3268791 0.017016968
+Blake below 0 0 0 0 0.0000000 0.000000000
+Blake above 25 21 42 30 0.1554466 0.026267256
+Blake unseen 17 12 23 17 0.2181373 -0.025816172
+gain with boundary rule 0.031728856
+checked Gulf H 0.392563193
+checked Gulf C 0.440033154
+checked Gulf F 0.610481919
+published measured call count 168
+omit test range -0.180112051 -0.156743460
+main region class calls measured_calls series measured_series weight gain contribution
+Gulf inside 108 94 214 153 0.4071068 -0.027693968
+Gulf below 87 72 148 107 0.2604225 -0.142549669
+Gulf above 3 2 8 5 0.0061594 -0.000205128
+Gulf unseen 0 0 0 0 0.0000000 0.000000000
+gain with boundary rule -0.085385375
+planted region class calls measured_calls series measured_series weight gain contribution
+Gulf inside 108 94 214 153 0.4071068 -0.014804832
+Gulf below 87 72 148 107 0.2604225 -0.081860587
+Gulf above 3 2 8 5 0.0061594 -0.000155518
+Gulf unseen 0 0 0 0 0.0000000 0.000000000
+gain with boundary rule -0.053612997
