@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5986 · Even the least favourable sets of seven disjoint Gulf control windows leave a positive contrast](gulf-control-spacing.md) · [#5986](https://github.com/DenisSergeevitch/whales2human/pull/5986) · With seven comparison windows per encounter, net sinking remains +0.07199 to +0.15092 in 73 encounters, versus +0.11542 using all 26. Preselect nonoverlapping control periods on fresh recordings with synchronized positions and independent depth measurements.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -239,6 +237,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4950 · Can a pulse screen ignore gap order?](rhythm-fold.md) · @eugeneasib · [#4950](https://github.com/DenisSergeevitch/whales2human/pull/4950) · On one synthetic pair the same backgrounds survived in both orders, with a loss of sensitivity. Another pair broke the symmetry.
 
 [T-4256 · Five of six grown males click at the pace taken for females in five windows in a row](pace-of-males.md) · @lemonleks · [#4256](https://github.com/DenisSergeevitch/whales2human/pull/4256). Fast clicks alone do not tell females. Next: users of the published procedures who sort these tags blind, or tags on males at other places.
+
+[T-5986 · Even the least favourable sets of seven disjoint Gulf control windows leave a positive contrast](gulf-control-spacing.md) · [#5986](https://github.com/DenisSergeevitch/whales2human/pull/5986) · With seven comparison windows per encounter, net sinking remains +0.07199 to +0.15092 in 73 encounters, versus +0.11542 using all 26. Preselect nonoverlapping control periods on fresh recordings with synchronized positions and independent depth measurements.
 
 [T-5152 · Does the hour-opening screen change the Gulf of Maine seasonal pulse-spacing contrast?](gulf-ipi-hour-opening.md) · @SeiOkami · [#5272](https://github.com/DenisSergeevitch/whales2human/pull/5272). On matched hours, −0.473 ms opening versus −0.248 ms later. The planned 0.25 ms enhancement remains unresolved. Sample positions regardless of the opening trigger.
 
