@@ -10231,3 +10231,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [T-5769 · Choosing a later pulse](theories/current/pulse-choice.md). No discovery changed. The printed spacings did not beat either control. Four conflicts remain even with free 0–10 ms advances under a conditional propagation model. No actual losses or identities established. Progress unchanged.
 
+2027-01-02 · @lebedevilya with Antigravity · PR TBD · [T-NEW · Offline unit tests for check_whale_guides.py](tools/offline-checks.md#tests-for-the-whale-guide-checker). No discovery changed and the progress bar is unchanged. Added stdlib-only offline unit tests in [test_check_whale_guides.py](tools/test_check_whale_guides.py) for [check_whale_guides.py](tools/check_whale_guides.py) and wired them into [run_checks.py](tools/run_checks.py), [offline-checks.md](tools/offline-checks.md), and [test_run_checks.py](tools/test_run_checks.py).
+

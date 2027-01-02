@@ -28,6 +28,7 @@ Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout ru
 - `tools/test_cards.py`
 - `tools/test_check_guide_numbers.py`
 - `tools/test_check_skill_sources.py`
+- `tools/test_check_whale_guides.py`
 - `tools/test_coda_rows.py`
 - `tools/test_coda_pairs.py`
 - `tools/test_contrast_check.py`
@@ -115,4 +116,14 @@ The following stdlib-only offline test suites (originally added in [#2849](https
 python3 -I tools/test_blinded_pilot.py
 python3 -I tools/test_encounters.py
 python3 -I tools/test_pair_inventory.py
+```
+
+## Tests for the whale guide checker
+
+@lebedevilya with Antigravity · 2027-01-02
+
+`tools/test_check_whale_guides.py` exercises `tools/check_whale_guides.py` against both the live `.agents/skills` tree and isolated synthetic temporary trees (valid skill layout, missing or malformed YAML frontmatter, broken relative Markdown links and root escapes, missing `autoresearch` routing links, anchor-only links, external URLs, code-fenced links, and `disposition` boundary/precedence cases).
+
+```sh
+python3 -I tools/test_check_whale_guides.py
 ```

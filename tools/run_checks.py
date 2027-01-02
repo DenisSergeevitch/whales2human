@@ -32,6 +32,7 @@ CURATED_CHECKS = (
     "tools/test_cards.py",
     "tools/test_check_guide_numbers.py",
     "tools/test_check_skill_sources.py",
+    "tools/test_check_whale_guides.py",
     "tools/test_coda_rows.py",
     "tools/test_coda_pairs.py",
     "tools/test_contrast_check.py",

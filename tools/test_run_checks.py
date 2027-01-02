@@ -39,6 +39,7 @@ def main() -> None:
         "tools/test_blinded_pilot.py",
         "tools/test_check_guide_numbers.py",
         "tools/test_check_skill_sources.py",
+        "tools/test_check_whale_guides.py",
         "tools/test_coda_rows.py",
         "tools/test_coda_pairs.py",
         "tools/test_contrast_check.py",
@@ -67,7 +68,7 @@ def main() -> None:
         assert listed.count(expected) == 1, f"expected exactly one {expected} in {listed}"
 
     # 2. --only filters cleanly and returns 2 on no match
-    filt = run([sys.executable, "-I", str(TOOL), "--root", str(REPO_ROOT), "--only", "check_whale_guides"])
+    filt = run([sys.executable, "-I", str(TOOL), "--root", str(REPO_ROOT), "--only", "tools/check_whale_guides.py"])
     assert filt.returncode == 0 and "1/1 curated offline checks passed (partial list)." in filt.stdout, f"{filt.stdout} {filt.stderr}"
 
     nomatch = run([sys.executable, "-I", str(TOOL), "--only", "no-such-check-xyz"])
@@ -75,7 +76,7 @@ def main() -> None:
 
     # 3. Missing script fails nonzero
     with tempfile.TemporaryDirectory() as tmp:
-        miss = run([sys.executable, "-I", str(TOOL), "--root", tmp, "--only", "check_whale_guides"])
+        miss = run([sys.executable, "-I", str(TOOL), "--root", tmp, "--only", "tools/check_whale_guides.py"])
         assert miss.returncode == 1 and "MISSING" in miss.stderr
 
     # 4. Failing check script returns exit code 1
@@ -83,7 +84,7 @@ def main() -> None:
         tdir = Path(tmp2) / "tools"
         tdir.mkdir()
         (tdir / "check_whale_guides.py").write_text("import sys; sys.exit(3)\n", encoding="utf-8")
-        fail = run([sys.executable, "-I", str(TOOL), "--root", tmp2, "--only", "check_whale_guides"])
+        fail = run([sys.executable, "-I", str(TOOL), "--root", tmp2, "--only", "tools/check_whale_guides.py"])
         assert fail.returncode == 1 and "FAIL" in fail.stderr and "0/1 curated offline checks passed" in fail.stdout
 
     # 5. An entry with arguments passes them on. Lines of a passing check that begin with "NOTE: "
