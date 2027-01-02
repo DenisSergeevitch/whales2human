@@ -188,6 +188,8 @@
 
 [T-5177 · Elapsed hours and Alaska detections](recheck-alaska-effort-clock/README.md) · [Plan](recheck-alaska-effort-clock/plan.md) · Run `python -I -B experiments/recheck-alaska-effort-clock/check.py` and `python -I -B experiments/recheck-alaska-effort-clock/verify.py`. Expect 14 scored days at one site, and loss 0.732006 to 0.723141 nats.
 
+[T-5911 · Two lost clicks and the EC1 shape](../theories/current/thinned-rhythm.md) · [#5911](https://github.com/DenisSergeevitch/whales2human/pull/5911) · [Plan](thinned-rhythm/plan.md) · [Program](thinned-rhythm/analysis.py) · [Output](thinned-rhythm/result.txt). On an ideal even train only losing clicks 2 and 4 of seven works. The same losses create matches in 86/304 Gulf, 116/369 Pacific Islands and 988/2,212 Pacific catalogue sevens.
+
 [T-5555 · Joint depth changes with disjoint controls](paired-bits/README.md) · [#5555](https://github.com/DenisSergeevitch/whales2human/pull/5555) · Adding the cue cost 0.05581 bits across 51 starts. Removing shared main and placebo samples left 7 triplets in one block. See the [original protocol](paired-bits-plan.md). [Sensitivity check](../experiments/paired-bits/offsets.md). All 41 symmetric distances from 8 to 12 seconds leave only one or two grouped date blocks and 7–11 disjoint triplets. Neither 19 March candidate ever qualifies, so per-cue symmetric choices cannot restore three blocks either, and no new prediction effect was scored.
 
 [T-2830 · Older trio transitions](recheck-stale-trio-transitions/README.md) · [#5180](https://github.com/DenisSergeevitch/whales2human/pull/5180). Replay the two pinned Dominica workbooks for three exclusive cases, ordered Brier 0.250000 and pooled 0.222908, with an independent exact recount.
