@@ -1,0 +1,19 @@
+all                                                            -0.0167  95% [-0.0301, -0.0044]  1085 cases
+cases down 401, up 361, the same 323
+
+How long does it last? Each against the minute before the beginning
+while the row lasts                                            -0.0180  95% [-0.0327, -0.0048]  1085 cases
+30 s after its last slow click                                 -0.0103  95% [-0.0287, +0.0073]  1025 cases
+60 s after its last slow click                                 -0.0051  95% [-0.0217, +0.0117]  943 cases
+
+A few weeks or days
+without the 3 weeks that pull down most, of 65                 -0.0114  95% [-0.0232, -0.0002]  998 cases
+without the 5 days that pull down most, of 255                 -0.0111  95% [-0.0241, +0.0007]  1040 cases
+
+How separate are these hours?
+on a day when T-2038 read this recorder                        -0.0175  95% [-0.0302, -0.0056]  1042 cases
+on other days                                                  +0.0039  95% [-0.0834, +0.0691]  43 cases
+directions with usual clicks in a recording: 2.12 with a case, 0.42 in all 49270 read here
+dates without a row of T-2038 (91 days)                        -0.0450  95% [-0.0807, -0.0114]  263 cases
+dates with one (164 days)                                      -0.0076  95% [-0.0208, +0.0065]  822 cases
+whole days dealt at random 20,000 times: a difference as large as -0.0374, either way, in 1.4%

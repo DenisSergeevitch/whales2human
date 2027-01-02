@@ -1,0 +1,11 @@
+Clicks found from the listener's direction around 8875 slow clicks (once per listener), against 1 to 3 s away:
+  -0.25 to +0.00 s: -23.5%
+  +0.00 to +0.25 s: -44.8%
+  +0.25 to +0.50 s: -25.2%
+  +0.50 to +0.75 s: -20.6%
+a low click from the caller's direction in the 30 s before the beginning: 27.9% of 623 beginnings
+400 sets of rows planted in other recordings. Rows found again: 87.2% of cases. Score -0.0167
+  as in the plan                   mean +0.0029, limits -0.0111 to +0.0180, sets below the score 0
+  only rows found again            mean +0.0012, limits -0.0141 to +0.0162, sets below the score 1
+  the same, with the loss above    mean -0.0008, limits -0.0159 to +0.0142, sets below the score 6
+  listeners chosen anew as well    mean +0.0008, limits -0.0150 to +0.0154, sets below the score 5

@@ -1,0 +1,14 @@
+  all                                                        -0.0167  95% [-0.0301, -0.0044]  1085 cases, 65 weeks
+  rows of 7 clicks or more, scatter under 0.05               -0.0237  95% [-0.0536, +0.0047]  331 cases, 51 weeks
+  first row, all of the 30 minutes before read and empty     -0.0140  95% [-0.0289, -0.0003]  847 cases, 64 weeks
+  dates without a published row                              -0.0450  95% [-0.0807, -0.0114]  263 cases, 57 weeks
+  next to an hour that T-2038 read                           -0.0170  95% [-0.0358, -0.0000]  607 cases, 55 weeks
+  not next to one                                            -0.0162  95% [-0.0365, +0.0042]  478 cases, 63 weeks
+  days drawn                                                 -0.0167  95% [-0.0308, -0.0026]  1085 cases, 255 weeks
+  months drawn                                               -0.0167  95% [-0.0328, -0.0018]  1085 cases, 19 weeks
+  the caller's own usual clicks                              -0.0143  95% [-0.0214, -0.0077]  1064 cases, 83 weeks
+  30 clicks or more before the beginning                     -0.0676  95% [-0.0868, -0.0493]  683 cases, 62 weeks
+    the same at moved rows -0.0481; under 30 before: +0.0699, 0.371 of the cases, at moved rows +0.0880, 0.372
+    clicking before and silent after 0.166, at moved rows 0.158; silent before and clicking after 0.159, 0.165
+    rows left when every slow click is moved by up to 2 s: 301 of 1451
+    noise in the clicks' band, minute after minus minute before: +0.03 dB, 90% between -0.82 and +0.86

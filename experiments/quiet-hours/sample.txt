@@ -1,0 +1,12 @@
+AMAR370.20240524T222124Z SHA-256 same rows same listeners same
+AMAR370.20240611T202124Z SHA-256 same rows same listeners same
+AMAR370.20240914T090124Z SHA-256 same rows same listeners same
+AMAR370.20240917T120124Z SHA-256 same rows same listeners same
+AMAR370.20241112T022124Z SHA-256 same rows same listeners same
+AMAR511.20220515T122110Z SHA-256 same rows same listeners same
+AMAR511.20220603T032110Z SHA-256 same rows same listeners same
+AMAR511.20220630T212110Z SHA-256 same rows same listeners same
+AMAR511.20220714T132110Z SHA-256 same rows same listeners same
+AMAR511.20220901T150110Z SHA-256 same rows same listeners same
+AMAR511.20220903T102110Z SHA-256 same rows same listeners same
+AMAR511.20221227T124110Z SHA-256 same rows same listeners same

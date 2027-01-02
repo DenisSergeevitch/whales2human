@@ -1,0 +1,11 @@
+test9: 4926 recordings, 0 with lost seconds, 0 shorter than 240 s, 147 with a row at start 0
+test0: 4929 recordings, 135 rows, 55 beginnings with a listener, 113 cases in 29 weeks, 56 at steady rows, 87 with a beat
+test0 test1: 9855 recordings, 277 rows, 114 beginnings with a listener, 210 cases in 42 weeks, 115 at steady rows, 158 with a beat
+test0 test1 test2: 14782 recordings, 404 rows, 171 beginnings with a listener, 308 cases in 51 weeks, 183 at steady rows, 235 with a beat
+test0 test1 test2 test3: 19711 recordings, 551 rows, 235 beginnings with a listener, 420 cases in 54 weeks, 247 at steady rows, 327 with a beat
+test0 test1 test2 test3 test4: 24639 recordings, 696 rows, 293 beginnings with a listener, 525 cases in 58 weeks, 298 at steady rows, 411 with a beat
+test0 test1 test2 test3 test4 test5: 29565 recordings, 853 rows, 360 beginnings with a listener, 641 cases in 59 weeks, 361 at steady rows, 501 with a beat
+test0 test1 test2 test3 test4 test5 test6: 34491 recordings, 1008 rows, 424 beginnings with a listener, 751 cases in 61 weeks, 417 at steady rows, 589 with a beat
+test0 test1 test2 test3 test4 test5 test6 test7: 39417 recordings, 1158 rows, 485 beginnings with a listener, 855 cases in 63 weeks, 478 at steady rows, 670 with a beat
+test0 test1 test2 test3 test4 test5 test6 test7 test8: 44343 recordings, 1285 rows, 539 beginnings with a listener, 954 cases in 63 weeks, 549 at steady rows, 747 with a beat
+test0 test1 test2 test3 test4 test5 test6 test7 test8 test9: 49269 recordings, 1451 rows, 623 beginnings with a listener, 1085 cases in 66 weeks, 609 at steady rows, 848 with a beat
