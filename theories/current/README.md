@@ -131,6 +131,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5356 · Missing five clicks together](train-loss.md) · @AlexandrYZ · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · A loud control failed in Hawaii. Test natural templates with independent arrival labels. [SB02 joins](../../experiments/sb02-pcm/README.md) · @ignatnikitenko · No exact repeat at 56 boundaries. [Smooth joins](../../experiments/sb02-jump/README.md) can hide gaps.
 
+[T-5860 · Two speeds within the same listed whale](pace-halves.md) · [#5860](https://github.com/DenisSergeevitch/whales2human/pull/5860) · The standardized difference fell from .1826 to .0612 on 26 dates, but from .2455 to .1609 in 2005–2012. Majority across periods unresolved.
+
 [T-5503 · Why are the Norway side delays missing?](side-loss.md) · @ivanbaluta · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503) · Six weak local marks removed seven of nine timing contradictions from [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502). Compare received pressure and background separately.
 
 [T-3092 · When an answer becomes the next prediction](shared-answers.md) · [#5236](https://github.com/DenisSergeevitch/whales2human/pull/5236) checks which earlier answers constrain a count comparison. Moving only the other count gave nine matches on average, the same as observed.
