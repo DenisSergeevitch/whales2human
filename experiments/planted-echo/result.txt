@@ -1,0 +1,88 @@
+Pieces, all logged count/level pairs, paths 477 6678 {1: 449, 2: 26, 3: 2}
+First 13 slots [(('gulf', 'ambiguous'), 13), (('gulf', 'assigned'), 3107), (('pacific', 'ambiguous'), 17), (('pacific', 'assigned'), 3064)] total assigned 6171
+Round, calibrated cuts at ten/h 1 2.47129 3.34055 2.54145
+All eligible, first/ground/both hits and percentages 2649 {'first': 710, 'ground': 836, 'both': 1192} [26.8, 31.6, 45.0]
+Round, calibrated cuts at ten/h 2 2.92296 3.91969 2.52622
+All eligible, first/ground/both hits and percentages 2681 {'first': 555, 'ground': 693, 'both': 1149} [20.7, 25.8, 42.9]
+Round 1 ground early all
+Pooled before within-piece gate, weak then strong {'n': 1237, 'first': 361, 'ground': 382} {'n': 1212, 'first': 290, 'ground': 394}
+Matched pieces, placements, files 237 2441 142
+Rates for first and comparison in weak then strong [[0.291236, 0.302388], [0.233998, 0.318301]]
+Difference +0.073151 95% [+0.042254,+0.106996] omit [+0.065002,+0.076034]
+Round 2 ground early all
+Pooled before within-piece gate, weak then strong {'n': 1204, 'first': 258, 'ground': 288} {'n': 1277, 'first': 250, 'ground': 345}
+Matched pieces, placements, files 239 2481 135
+Rates for first and comparison in weak then strong [[0.226381, 0.250268], [0.191675, 0.273433]]
+Difference +0.057870 95% [+0.027590,+0.088300] omit [+0.053327,+0.061038]
+Decision support
+Round 1 both early all
+Pooled before within-piece gate, weak then strong {'n': 1237, 'first': 361, 'both': 552} {'n': 1212, 'first': 290, 'both': 547}
+Matched pieces, placements, files 237 2441 142
+Rates for first and comparison in weak then strong [[0.291236, 0.440045], [0.233998, 0.443794]]
+Difference +0.060988 95% [+0.018137,+0.104446] omit [+0.054328,+0.065321]
+Round 1 ground late all
+Pooled before within-piece gate, weak then strong {'n': 1261, 'first': 346, 'ground': 429} {'n': 1188, 'first': 305, 'ground': 347}
+Matched pieces, placements, files 236 2435 143
+Rates for first and comparison in weak then strong [[0.285129, 0.344083], [0.255714, 0.280445]]
+Difference -0.034223 95% [-0.062238,-0.007662] omit [-0.036811,-0.029769]
+Round 1 ground early gulf
+Pooled before within-piece gate, weak then strong {'n': 650, 'first': 241, 'ground': 231} {'n': 592, 'first': 180, 'ground': 236}
+Matched pieces, placements, files 119 1234 77
+Rates for first and comparison in weak then strong [[0.363604, 0.346649], [0.269231, 0.368264]]
+Difference +0.115988 95% [+0.070647,+0.169501] omit [+0.101432,+0.120804]
+Round 1 ground early pacific
+Pooled before within-piece gate, weak then strong {'n': 587, 'first': 120, 'ground': 151} {'n': 620, 'first': 110, 'ground': 158}
+Matched pieces, placements, files 118 1207 65
+Rates for first and comparison in weak then strong [[0.205509, 0.249955], [0.192261, 0.259114]]
+Difference +0.022406 95% [-0.014860,+0.060277] omit [+0.014944,+0.027965]
+Round 1 ground early low
+Pooled before within-piece gate, weak then strong {'n': 624, 'first': 134, 'ground': 128} {'n': 608, 'first': 90, 'ground': 123}
+Matched pieces, placements, files 216 1170 131
+Rates for first and comparison in weak then strong [[0.198833, 0.180206], [0.147852, 0.197743]]
+Difference +0.068518 95% [+0.028997,+0.112193] omit [+0.059429,+0.072891]
+Round 1 ground early high
+Pooled before within-piece gate, weak then strong {'n': 613, 'first': 227, 'ground': 254} {'n': 604, 'first': 200, 'ground': 271}
+Matched pieces, placements, files 208 1112 128
+Rates for first and comparison in weak then strong [[0.379446, 0.422436], [0.327988, 0.426854]]
+Difference +0.055876 95% [+0.008165,+0.103033] omit [+0.048442,+0.064190]
+Round 2 both early all
+Pooled before within-piece gate, weak then strong {'n': 1204, 'first': 258, 'both': 502} {'n': 1277, 'first': 250, 'both': 562}
+Matched pieces, placements, files 239 2481 135
+Rates for first and comparison in weak then strong [[0.226381, 0.419238], [0.191675, 0.450947]]
+Difference +0.066415 95% [+0.020132,+0.113935] omit [+0.058204,+0.074373]
+Round 2 ground late all
+Pooled before within-piece gate, weak then strong {'n': 1243, 'first': 266, 'ground': 339} {'n': 1238, 'first': 242, 'ground': 294}
+Matched pieces, placements, files 237 2467 134
+Rates for first and comparison in weak then strong [[0.222187, 0.280124], [0.214253, 0.254165]]
+Difference -0.018024 95% [-0.048267,+0.012896] omit [-0.021919,-0.013147]
+Round 2 ground early gulf
+Pooled before within-piece gate, weak then strong {'n': 598, 'first': 147, 'ground': 155} {'n': 664, 'first': 148, 'ground': 195}
+Matched pieces, placements, files 120 1262 67
+Rates for first and comparison in weak then strong [[0.257478, 0.282973], [0.220905, 0.299817]]
+Difference +0.053417 95% [+0.012529,+0.094190] omit [+0.046651,+0.059782]
+Round 2 ground early pacific
+Pooled before within-piece gate, weak then strong {'n': 606, 'first': 111, 'ground': 133} {'n': 613, 'first': 102, 'ground': 150}
+Matched pieces, placements, files 119 1219 68
+Rates for first and comparison in weak then strong [[0.19574, 0.218045], [0.162874, 0.247436]]
+Difference +0.062257 95% [+0.017671,+0.109029] omit [+0.053236,+0.067664]
+Round 2 ground early low
+Pooled before within-piece gate, weak then strong {'n': 577, 'first': 86, 'ground': 79} {'n': 629, 'first': 80, 'ground': 100}
+Matched pieces, placements, files 213 1111 128
+Rates for first and comparison in weak then strong [[0.168978, 0.145039], [0.135974, 0.162834]]
+Difference +0.050799 95% [+0.005857,+0.095526] omit [+0.043325,+0.059073]
+Round 2 ground early high
+Pooled before within-piece gate, weak then strong {'n': 627, 'first': 172, 'ground': 209} {'n': 648, 'first': 170, 'ground': 245}
+Matched pieces, placements, files 215 1194 127
+Rates for first and comparison in weak then strong [[0.279638, 0.339346], [0.246638, 0.385133]]
+Difference +0.078788 95% [+0.025152,+0.137400] omit [+0.063540,+0.087349]
+Exposed check, all 13 early slots identifiable 449
+Round 1 ground early all
+Pooled before within-piece gate, weak then strong {'n': 1170, 'first': 337, 'ground': 359} {'n': 1141, 'first': 270, 'ground': 365}
+Matched pieces, placements, files 223 2303 137
+Rates for first and comparison in weak then strong [[0.297665, 0.309658], [0.235721, 0.313737]]
+Difference +0.066023 95% [+0.036679,+0.096954] omit [+0.059155,+0.068959]
+Round 2 ground early all
+Pooled before within-piece gate, weak then strong {'n': 1141, 'first': 247, 'ground': 274} {'n': 1211, 'first': 240, 'ground': 332}
+Matched pieces, placements, files 225 2352 131
+Rates for first and comparison in weak then strong [[0.230267, 0.25174], [0.193523, 0.275996]]
+Difference +0.061000 95% [+0.032362,+0.090765] omit [+0.056524,+0.064290]

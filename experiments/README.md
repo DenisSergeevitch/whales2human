@@ -169,6 +169,8 @@
 
 [T-5496 · One persistent false-positive label stays within the 5% synthetic risk limit](w2h50-m40/README.md) · [#5496](https://github.com/DenisSergeevitch/whales2human/pull/5496). The unchanged simulation yields 2.51373547%, 3.36521695%, 6.21661023%, 10.74348034% and 17.33628604% for k = 0–4, first exceeding 5% at k = 2. <!-- w2h50-M40 -->
 
+[T-5902 · A stronger planted early echo](../theories/current/planted-echo.md) · [#5902](https://github.com/DenisSergeevitch/whales2human/pull/5902) · [Plan](planted-echo/plan.md) · [Program](planted-echo/analysis.py) · [Output](planted-echo/result.txt). The increase is +7.32 points in round one and +5.79 in round two. Both file intervals stay positive. The click reader loses 5.72 points in the first round.
+
 [T-5072 · Count versus prior movement](still-rank/README.md) · [#5246](https://github.com/DenisSergeevitch/whales2human/pull/5246) · [Plan](still-rank/plan.md) · [Scores](still-rank/result.txt)
 
 [T-5203, T-4561 timing and date audit](clan-packing-resolution-dates/results.md), [plan](clan-packing-resolution-dates/plan.md), [output](clan-packing-resolution-dates/summary.txt). With S02 under WHALES_DATA_DIR run `python3 -I experiments/clan-packing-resolution-dates/analyze.py` and `python3 -I experiments/clan-packing-resolution-dates/recount.py`. Both reproduce EXPANSION and give joint FAIL (+0.6786, p = 0.1095).
