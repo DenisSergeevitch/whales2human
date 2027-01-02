@@ -1,0 +1,19 @@
+
+known limited=False, retained 87/87
+all 87 matched 54
+
+pacific limited=False, retained 35/44
+all 35 matched 11
+
+new limited=False, retained 73/73
+all 73 matched 49
+dates 52 matched 35
+both 29 matched 16
+unopened 44 matched 26
+
+new limited=True, retained 73/73
+all 73 matched 9
+dates 52 matched 8
+both 29 matched 4
+unopened 44 matched 5
+SQL windows, masks, comparisons, polynomial and sign tails agree.

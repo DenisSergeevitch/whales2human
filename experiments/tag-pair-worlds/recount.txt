@@ -1,0 +1,32 @@
+sw05_199a -> sw05_199b shared 49443 s, kept 93, in a hunt 63, same (program 63/93); shifts 154, at or above 73, same; every turn 5379 of 11462, rank 0.469336
+sw05_199a -> sw05_199c shared 47828 s, kept 87, in a hunt 47, same (program 47/87); shifts 148, at or above 22, same; every turn 2243 of 14744, rank 0.152187
+sw05_199b -> sw05_199a shared 49443 s, kept 201, in a hunt 167, same (program 167/201); shifts 154, at or above 128, same; every turn 9443 of 11462, rank 0.823868
+sw05_199b -> sw05_199c shared 41382 s, kept 173, in a hunt 38, same (program 38/173); shifts 126, at or above 122, same; every turn 35860 of 37784, rank 0.949080
+sw05_199c -> sw05_199a shared 47828 s, kept 243, in a hunt 227, same (program 227/243); shifts 148, at or above 22, same; every turn 2020 of 14744, rank 0.137063
+sw05_199c -> sw05_199b shared 41382 s, kept 240, in a hunt 171, same (program 171/240); shifts 126, at or above 25, same; every turn 7306 of 37784, rank 0.193384
+sw17_182a -> sw17_182b shared 46334 s, kept 79, in a hunt 78, same (program 78/79); shifts 144, at or above 80, same; every turn 2886 of 5343, rank 0.540232
+sw17_182b -> sw17_182a shared 46334 s, kept 88, in a hunt 52, same (program 52/88); shifts 144, at or above 14, same; every turn 478 of 5343, rank 0.089633
+sw17_186a -> sw17_186b shared 43409 s, kept 150, in a hunt 82, same (program 82/150); shifts 134, at or above 91, same; every turn 877 of 1328, rank 0.660647
+sw17_186b -> sw17_186a shared 43409 s, kept 250, in a hunt 185, same (program 185/250); shifts 134, at or above 51, same; every turn 505 of 1328, rank 0.380737
+sw19_241a -> sw19_241b shared 75299 s, kept 399, in a hunt 334, same (program 334/399); shifts 240, at or above 2, same; every turn 2 of 240, rank 0.012448
+sw19_241b -> sw19_241a shared 75299 s, kept 387, in a hunt 320, same (program 320/387); shifts 240, at or above 1, same; every turn 1 of 240, rank 0.008299
+sw19_244a -> sw19_245a shared 28004 s, kept 208, in a hunt 162, near (program 163/208); shifts 82, at or above 55, same; every turn 1044 of 1628, rank 0.641498
+sw19_245a -> sw19_244a shared 28004 s, kept 80, in a hunt 65, same (program 65/80); shifts 82, at or above 10, same; every turn 189 of 1628, rank 0.116636
+sw19_253a -> sw19_253b shared 2274 s, kept 35, in a hunt 35, same (program 35/35); shifts 0, at or above none, same; every turn 0 of 0
+sw19_253b -> sw19_253a shared 2274 s, kept 35, in a hunt 35, same (program 35/35); shifts 0, at or above none, same; every turn 0 of 0
+sw19_254a -> sw19_255b shared 24190 s, kept 182, in a hunt 58, same (program 58/182); shifts 70, at or above 61, same; every turn 18171 of 20592, rank 0.882436
+sw19_254a -> sw19_255c shared 21130 s, kept 159, in a hunt 87, same (program 87/159); shifts 60, at or above 30, same; every turn 9200 of 17532, rank 0.524782
+sw19_254a -> sw19_255d shared 19375 s, kept 146, in a hunt 84, same (program 84/146); shifts 54, at or above 53, same; every turn 1960 of 1973, rank 0.993414
+sw19_255b -> sw19_254a shared 24190 s, kept 219, in a hunt 52, same (program 52/219); shifts 70, at or above 57, same; every turn 16557 of 20592, rank 0.804060
+sw19_255b -> sw19_255c shared 29555 s, kept 246, in a hunt 91, same (program 91/246); shifts 88, at or above 74, same; every turn 1782 of 2164, rank 0.823557
+sw19_255b -> sw19_255d shared 58830 s, kept 308, in a hunt 214, same (program 214/308); shifts 186, at or above 42, same; every turn 1562 of 6905, rank 0.226325
+sw19_255c -> sw19_254a shared 21130 s, kept 207, in a hunt 83, same (program 83/207); shifts 60, at or above 40, same; every turn 11615 of 17532, rank 0.662522
+sw19_255c -> sw19_255b shared 29555 s, kept 296, in a hunt 165, same (program 165/296); shifts 88, at or above 53, same; every turn 1272 of 2164, rank 0.587991
+sw19_255c -> sw19_255d shared 27799 s, kept 275, in a hunt 174, same (program 174/275); shifts 82, at or above 60, same; every turn 5948 of 8068, rank 0.737266
+sw19_255d -> sw19_254a shared 19375 s, kept 190, in a hunt 86, same (program 86/190); shifts 54, at or above 49, same; every turn 1663 of 1973, rank 0.842958
+sw19_255d -> sw19_255b shared 58830 s, kept 404, in a hunt 216, same (program 216/404); shifts 186, at or above 107, same; every turn 4103 of 6905, rank 0.594266
+sw19_255d -> sw19_255c shared 27799 s, kept 261, in a hunt 118, same (program 118/261); shifts 82, at or above 79, same; every turn 7761 of 8068, rank 0.961953
+sw19_259a -> sw19_259b shared 13393 s, kept 111, in a hunt 105, same (program 105/111); shifts 34, at or above 0, same; every turn 0 of 654, rank 0.001527
+sw19_259b -> sw19_259a shared 13393 s, kept 117, in a hunt 111, same (program 111/117); shifts 34, at or above 0, same; every turn 0 of 654, rank 0.001527
+ordered pairs 30: same 29, near 1, differs 0
+shift comparison: same 30, differs 0

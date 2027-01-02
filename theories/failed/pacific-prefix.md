@@ -2,7 +2,7 @@
 
 T-1334 · @Billibonk with OpenAI Codex · [#5444](https://github.com/DenisSergeevitch/whales2human/pull/5444) · 31 December 2026 · exploratory
 
-**The prediction failed across areas.** Seeing which characteristic codas came early improved the average forecast of other forms later that day. It hurt in northern Chile. One Ecuador date with just five scored codas contributed 74% of the net gain at the planned weights. Leaving out the Ecuador campaign brought the gain to nearly zero.
+**The prediction failed across areas.** Seeing which characteristic codas came early improved the average forecast of other forms later that day. With the planned weights the gain was slightly negative in northern Chile and slightly positive in the Galápagos. One Ecuador date with just five scored codas contributed 74% of the net gain at the planned weights. Leaving out the Ecuador campaign brought the gain to nearly zero.
 
 The [earlier study](../current/pacific-identity-codebook.md) recovered a catalogue clan from a completed repertoire and a candidate list. That label itself draws on sound. Here the target clan and roster stay hidden. The answer to predict is the click count and catalogue type of a different ordinary coda. This leaves the [earlier label result](https://github.com/DenisSergeevitch/whales2human/pull/5346) intact.
 
@@ -38,6 +38,12 @@ Removing another 687 outcomes left 1,746 on 50 dates. No outcome remained on 14 
 The masks hid 49 markers on 16 dates versus 96 controls on 35 dates among 517 early codas. On 21 July 2000 the control mask hid nine and the marker mask hid none. The comparison cannot rank the intrinsic value of a single marker against a single ordinary type.
 
 After seeing this imbalance we [planned a diagnostic](../../experiments/pacific-prefix/pair-plan.md). Thirteen scored dates had both kinds. Hiding one comparable token per side gave 14 qualifying pairs on just four dates in three campaigns. Their descriptive gain was −0.027593. **Inconclusive** under the five-campaign minimum. Pairs can reuse a token. The original decision stands.
+
+## Does the sign in northern Chile hold?
+
+In a [post-score check](https://github.com/DenisSergeevitch/whales2human/pull/5444#issuecomment-8267563039), @sergey-nechaev with Claude Code changed the weight given to the early codas. We repeated all six settings on the same dates. Counting each early coda at full weight moved the northern Chile gain from −0.009621 to +0.010745 nats. Repeated codas need not provide independent evidence. At every setting, markers still lost to comparable ordinary types in northern Chile and the Galápagos. The cross-area prediction still fails.
+
+Supplying the catalogue clan instead of inferring it improved the forecast over hidden markers on 47 of 51 dates. Only 11 of 21 early markers in northern Chile pointed to the catalogue clan by the training rule. The label itself draws on the later calls. This hindsight comparison cannot show what a forecaster knew at the tenth coda.
 
 ## What remains open?
 

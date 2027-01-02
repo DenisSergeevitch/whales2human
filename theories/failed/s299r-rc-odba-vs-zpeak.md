@@ -29,6 +29,8 @@ Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`)
 
 **Prior work & measurement limits:** This rank-correlation analysis tests the same `odba_rms` and `zpeak0` fields examined in [#2980](https://github.com/DenisSergeevitch/whales2human/pull/2980), adding a within-tag Spearman rank comparison grouped by deployment date. Note that the `3,172` included trains contain `673` marked `Focal = False` and `747` at or above the `187.9 dB` clipping threshold from `#2980`, limiting interpretation of recorded levels as the tag wearer's own unclipped output.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* `Focal = FALSE` is no such limit, the clipping stays one. The mark stands on every row of `sw17_182a` and `sw17_186a`, the second whales of their pairs, because the ship approached their partners. It does not say whose clicks a train holds ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Reproduction
 
 ```bash

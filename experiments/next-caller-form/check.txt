@@ -1,0 +1,19 @@
+planned:
+  3621 codas, changed 0.6183 · forecast 0.6004, inside one caller and recording 0.5422 (0.5197 to 0.5647), without one day 0.5381 to 0.5468
+  long codas 282 at 0.5709, 281 at 0.3843, inside 0.0302 (-0.2313 to 0.2917), without one day -0.0277 to 0.1277, 42 callers
+strict:
+  3141 codas, changed 0.6377 · forecast 0.5823, inside one caller and recording 0.5372 (0.5126 to 0.5619), without one day 0.5328 to 0.5425
+  long codas 247 at 0.6316, 247 at 0.4494, inside 0.0529 (-0.1794 to 0.2853), without one day -0.0075 to 0.1320, 33 callers
+after the review:
+  as planned, published: 3621 codas, changed 0.6183 · forecast 0.6004, inside one caller and recording 0.5422 (0.5197 to 0.5647), without one day 0.5381 to 0.5468 · B, new fits 0.5093 to 0.5751, without one day 0.5403 to 0.5568
+  as planned, departures: 3621 codas, changed 0.6183 · forecast 0.5272, inside one caller and recording 0.5255 (0.4883 to 0.5628), without one day 0.5185 to 0.5341 · B, new fits 0.4439 to 0.6072, without one day 0.5155 to 0.5559
+  A, without borders, published: 3585 codas, changed 0.6192 · forecast 0.5983, inside one caller and recording 0.5502 (0.5263 to 0.5742), without one day 0.5446 to 0.5544 · B, new fits 0.5118 to 0.5887, without one day 0.5444 to 0.5600
+  A, without borders, departures: 3585 codas, changed 0.6192 · forecast 0.5314, inside one caller and recording 0.5399 (0.5058 to 0.5739), without one day 0.5334 to 0.5505 · B, new fits 0.4726 to 0.6071, without one day 0.5287 to 0.5594
+  strict, published: 3141 codas, changed 0.6377 · forecast 0.5823, inside one caller and recording 0.5372 (0.5126 to 0.5619), without one day 0.5328 to 0.5425 · B, new fits 0.4810 to 0.5935, without one day 0.5300 to 0.5587
+  strict, departures: 3141 codas, changed 0.6377 · forecast 0.5294, inside one caller and recording 0.5256 (0.4998 to 0.5514), without one day 0.5195 to 0.5314 · B, new fits 0.4547 to 0.5964, without one day 0.5227 to 0.5610
+  A, strict without borders, published: 3105 codas, changed 0.6390 · forecast 0.5828, inside one caller and recording 0.5379 (0.5144 to 0.5614), without one day 0.5330 to 0.5433 · B, new fits 0.4824 to 0.5935, without one day 0.5317 to 0.5585
+  A, strict without borders, departures: 3105 codas, changed 0.6390 · forecast 0.5286, inside one caller and recording 0.5298 (0.5016 to 0.5581), without one day 0.5218 to 0.5355 · B, new fits 0.4553 to 0.6044, without one day 0.5191 to 0.5608
+turned, forecast: 100 tables, mean 0.6021, 0.5709 to 0.6224, as much as the real 0.6004 in 60
+turned, forecast inside: 100 tables, mean 0.5238, 0.4923 to 0.5547, as much as the real 0.5422 in 12
+turned, long codas: 100 tables, mean 0.2029, 0.1160 to 0.3037, as much as the real 0.1866 in 67
+turned, long codas inside: 100 tables, mean -0.0080, -0.1687 to 0.1566, as much as the real 0.0302 in 27

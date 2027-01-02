@@ -29,6 +29,8 @@ Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`)
 
 **Recording-level & focal-only sensitivity:** Because `673` of the `3,172` trains have `Focal = False`, the planned result is a recording-level association. Restricting to the `2,499` focal trains across `13` tags gives `-0.0872` (`p = 0.0347`), also missing the `0.01` threshold.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* `Focal = FALSE` is no such limit. It stands on every row of `sw17_182a` and `sw17_186a`, the second whales of their pairs, because the ship approached their partners. It does not say whose clicks a train holds, so the focal-only subset is the same test with two whales fewer ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Reproduction
 
 ```bash

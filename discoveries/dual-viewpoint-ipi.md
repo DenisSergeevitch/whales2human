@@ -70,7 +70,7 @@ This study did **not** finish in a single fixed-sample draw: Wave 2 and Wave 3 w
 | Large delay drift (`Δt` drift `≥ 5.0 ms`) | 101 / 117 (86.3%), decoy 17.4% | 18 / 19 (94.7%), decoy 15.2% | 119 / 136 (87.5%), decoy 17.3% |
 | Shorter IPI (`min < 4.3 ms`, frozen split) | 68 / 85 (80.0%, eq-wk 55.3%), 7 wks, decoy 38.1% | 0 / 1 (`3.72 vs 3.88 ms`, Δ = 0.16 ms) | 68 / 86 (79.1%), 8 wks, decoy 38.1% |
 | Larger IPI (`min ≥ 4.3 ms`, frozen split) | 61 / 69 (88.4%, eq-wk 91.7%), 12 wks, decoy 14.3% | 43 / 49 (87.8%, eq-wk 95.0%), 19 wks, decoy 19.5% | 104 / 118 (88.1%), 31 wks, decoy 16.1% |
-| Alternate frequency band (`2.0–14.0 kHz`) | 132 / 153 (86.3%), decoy 16.8% | 24 / 32 (75.0%), decoy 16.6% | 156 / 185 (84.3%), decoy 16.8% |
+| Alternate frequency band (`2.0–14.0 kHz`), [115 tracks match in both bands, 97/100 stable on the same readable halves of 172 primary matches](../theories/current/path-band.md) | 132 / 153 (86.3%), decoy 16.8% | 24 / 32 (75.0%), decoy 16.6% | 156 / 185 (84.3%), decoy 16.8% |
 | Stricter tolerance (`≤ 0.10 ms`)‡ | 121 / 154 (78.6%; exact 124/154 = 80.5%) | 40 / 50 (80.0%) | 161 / 204 (78.9%; exact 164/204 = 80.4%) |
 | Quality `q ≥ 1.5` / `q ≥ 2.5` | 184 / 251 (73.3%) / 101 / 112 (90.2%) | 64 / 91 (70.3%) / 31 / 34 (91.2%) | 248 / 342 (72.5%) / 132 / 146 (90.4%) |
 | **Noise control (`−0.15 s` shift)** | **0 / 4 clear match** (`0/401` total) | **0 / 0 clear** (`0/160` total) | **0 / 4 clear match** (`0/561` total) |

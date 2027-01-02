@@ -1,0 +1,5 @@
+input_id,source_id,filename,url,license,bytes,md5,sha256,role
+GERO2016,DRYAD_53G73,"ICI data from Gero et al 2016 Socially segregated sympatric sperm whales clans in RSOS.xlsx",https://zenodo.org/records/5009858,CC0-1.0,596441,8c01265a3b281616e7adade9bab17efa,c7061951c06aefeb19e14c55660b0dc12a76739fb524f06d7fbbb0d51feae61c,primary_target
+S01_DC,S01,DominicaCodas.csv,https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv,CC-BY-4.0,747518,NA,53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45,reference_overlap_dominica_catalogue
+S01_DLG,S01,sperm-whale-dialogues.csv,https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv,see_SOURCES.md,500380,NA,1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2,reference_overlap_dominica_dialogues
+S28V,S28V,rsos211737_si_002.xlsx,https://ndownloader.figshare.com/files/35056751,CC-BY-4.0,7789337,NA,0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8,reference_overlap_caribbean_repertoires

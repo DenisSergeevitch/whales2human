@@ -1,0 +1,12 @@
+all codas, as planned: 3621 codas, 472 callers in a recording, another caller next in 0.6183
+  as published AUC 0.6003 · inside 0.5422 · fixed scores 0.5197 to 0.5647 · B. new fits 0.5093 to 0.5751, without one day 0.5403 to 0.5568
+  departures   AUC 0.5272 · inside 0.5255 · fixed scores 0.4883 to 0.5628 · B. new fits 0.4439 to 0.6072, without one day 0.5155 to 0.5559
+A. without borders: 3585 codas, 471 callers in a recording, another caller next in 0.6192
+  as published AUC 0.5983 · inside 0.5502 · fixed scores 0.5263 to 0.5742 · B. new fits 0.5119 to 0.5886, without one day 0.5444 to 0.5600
+  departures   AUC 0.5314 · inside 0.5399 · fixed scores 0.5058 to 0.5739 · B. new fits 0.4725 to 0.6072, without one day 0.5287 to 0.5594
+strict: 3141 codas, 396 callers in a recording, another caller next in 0.6377
+  as published AUC 0.5823 · inside 0.5372 · fixed scores 0.5126 to 0.5619 · B. new fits 0.4810 to 0.5935, without one day 0.5300 to 0.5587
+  departures   AUC 0.5294 · inside 0.5256 · fixed scores 0.4998 to 0.5514 · B. new fits 0.4547 to 0.5964, without one day 0.5227 to 0.5610
+A. strict, without borders: 3105 codas, 395 callers in a recording, another caller next in 0.6390
+  as published AUC 0.5828 · inside 0.5379 · fixed scores 0.5144 to 0.5614 · B. new fits 0.4823 to 0.5936, without one day 0.5316 to 0.5585
+  departures   AUC 0.5286 · inside 0.5298 · fixed scores 0.5016 to 0.5581 · B. new fits 0.4553 to 0.6044, without one day 0.5191 to 0.5608
