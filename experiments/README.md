@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5718 · AS01 band controls](../theories/failed/as01-controls.md) · [#5817](https://github.com/DenisSergeevitch/whales2human/pull/5817) · The flagged dip beat five controls on 5/24 new AS01 dates.
+
 [T-5794 · Matching sites across recorder changes](../theories/current/returning-sites.md) · [#5794](https://github.com/DenisSergeevitch/whales2human/pull/5794) · [Plan](returning-sites/plan.md) · [Replay](returning-sites/check.py). Run `python3 -IB experiments/returning-sites/check.py`. Six returning Gulf sites match by time profile after a change of box, first of 576 constrained assignments.
 
 [T-5792 · Turn copying versus heading alignment](../theories/failed/turn-copy.md) · [#5792](https://github.com/DenisSergeevitch/whales2human/pull/5792) · [Plan](turn-copy/plan.md) · `python3 -I experiments/turn-copy/turn.py`, `check.py` and `challenges.py` use NumPy. Both readers found 518 cases. No gain for copying or alignment.
