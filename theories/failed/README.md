@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5958 · Uniform stretch restores half-millisecond agreement in only 6 of 113 missed pairs](uniform-stretch.md) · [#5958](https://github.com/DenisSergeevitch/whales2human/pull/5958) · A constant shift fits all click positions in 318 of 431 pairs. A uniform stretch raises that to 324, even allowing any positive slope. Have two readers mark direct arrivals independently and check whether the remaining failures cluster at particular pulse components.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -124,6 +122,8 @@
 [T-2648 · Comparing the RMS switch with a tuned constant](tuned-weight.md) · [#5326](https://github.com/DenisSergeevitch/whales2human/pull/5326) · @ivanbaluta. A constant 7.806% weight beat the switch at a shift of 0.50. Test two separately fitted weights with the threshold held fixed.
 
 [T-2648 · Fitting the constant at 0.45](local-constant.md) · [#5336](https://github.com/DenisSergeevitch/whales2human/pull/5336) · @ivanbaluta. The 14.859% constant trained at 0.45 reduced RMSE by 0.0353% relative to the frozen switch at the same shift. Fit both branches on the same training histories and retest against 14.859%.
+
+[T-5958 · Uniform stretch restores half-millisecond agreement in only 6 of 113 missed pairs](uniform-stretch.md) · [#5958](https://github.com/DenisSergeevitch/whales2human/pull/5958) · A constant shift fits all click positions in 318 of 431 pairs. A uniform stretch raises that to 324, even allowing any positive slope. Have two readers mark direct arrivals independently and check whether the remaining failures cluster at particular pulse components.
 
 [T-2648 · Testing the midpoint at a shift of 0.50](half-transfer.md) · [#5460](https://github.com/DenisSergeevitch/whales2human/pull/5460) · @ivanbaluta. The midpoint retained 34.95% of the full gain at 0.50. Both rules beat the constant, but the midpoint missed the 90% target in all 30 exclusions. Test changing only the lower weight at both shifts.
 
