@@ -8,6 +8,8 @@
 
 [T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
 
+[T-5981 · Seven of eight fully supported Norwegian exclusions can keep one channel pair throughout](side-cable.md) · [#5981](https://github.com/DenisSergeevitch/whales2human/pull/5981) · One common channel pair per candidate covers seven of the eight original candidates with complete support. A globally fixed pair covers at most five. Preselect channel names on a new deployment and retain independent arrival and clock checks for each pulse.
+
 [T-5768 · One clock origin at a time](clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · 458/471 grid hits, seven of eight distinct resolved pairs. A common offset gives 80–100%, below 95% over 12.48% of origins.
 
 [T-5769 · Choosing a later pulse](pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · 21/59 converted vs 23 fixed and 22.39 rotated. Even independent advances anywhere in 0–10 ms leave four conflicts across three dates.
