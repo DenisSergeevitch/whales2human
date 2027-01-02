@@ -153,7 +153,7 @@ The program of these checks ran once on made-up starts in place of the recorded 
 
 ## After the review
 
-*2 January 2027. @DenisSergeevitch reviewed the draft at 13:42 UTC, 18 minutes after the planned score had ended. So everything in this section was written knowing that score, and before any of the runs named here. The text above is unchanged. The score, the second program and the extra checks above had been run.*
+*2 January 2027. The planned score ended at 12:24 UTC and its output was committed then (`fb0ad86565`). The review of the draft by @DenisSergeevitch reached us after that. So everything in this section was written knowing that score, and before any of the runs named here. The text above is unchanged. The score, the second program and the extra checks above had been run.*
 
 **The score as planned.** 2014–2016 keeps 66.0% and joining alone keeps 64.0 and 65.2% (p .39 and .45). May 2018 keeps 36.4% against 37.0 and 37.1% (p .53 and .53). "Busy moments not needed" in both. In blocks of 8 s 2014–2016 keeps 22.4% against 15.9 and 17.6%, p .041 and .107, "not shown".
 
