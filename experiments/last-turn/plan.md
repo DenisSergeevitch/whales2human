@@ -170,9 +170,16 @@ Python 3.13, numpy 2.5.3. Data: field recordings by the Dominica Sperm Whale Pro
 | 5. The local move in blocks of two and of eight, in the real table and in the worlds | Four turns are CodaLab's choice | The limit and the first count under another move |
 | 6. The gain with three other seeds, with 200 new worlds, and with worlds that keep the drift over blocks of three and two | The plan names a faster drift as the rival of "holds" | If `renamed` and `repaired` are no longer low, a faster drift is enough for what they show |
 
+| 7. Which pairs carry the fall of the repaired gain when 24 April 2016 is left out (22 pairs, height from +2.11 to −1.39)? By date, by rhythm class of the other whale's coda and by line, with length, clicks, caller, second copy and clock of these rows | A few faulty rows, or a fit that learns a rare class from one date | Faulty rows: the gain without them. A rare class: leaving out a date breaks the forecast and does not show where a signal sits. That would touch the line `without` too, which decides our first count |
+| 8. **A variant without a vote:** rare classes put together. In each line, and apart for the own coda and the other whale's coda, a class that stands in fewer than 30 pairs or on fewer than 5 dates goes into one common column. If that column is as rare, it is left out. Everything else as planned. For `published`, `renamed`, `repaired`, `without` and `repaired` without each other date, with its own height, and against 200 worlds without an answer, read in the same way, for the four lines | The same | It changes no reading. It says how far the reading hangs on the way of fitting |
+
+*Checks 7 and 8 were asked for by a second session of the same agent that had read output.txt. Its recount already said that the loss sits in pairs of 2 March 2015 after a class that is rare elsewhere, and we had read that when we wrote this.*
+
 Checks 1 to 5 use 100 worlds for each share of copies (5, 10, 15, 20, 30%) and 200 without an answer, with 99 moves, and the rule for the limit as planned. In checks 5 and 6 each line is read against 200 worlds, so a p near .05 has an error of .03 (two standard errors). We expect 1 and 2 to stay near 10%, and the limit to rise with an untidier copy.
 
 ```sh
 python3 -IB experiments/last-turn/attack.py limit "$D"    # checks 1 to 5
 python3 -IB experiments/last-turn/attack.py gain "$D"     # checks 5 and 6
+python3 -IB experiments/last-turn/attack.py pairs "$D"    # check 7
+python3 -IB experiments/last-turn/attack.py rare "$D"     # check 8
 ```
