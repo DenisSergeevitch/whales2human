@@ -230,6 +230,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4573 · Does a two-channel lag identify the same click source?](pulse-lag-continuity.md) · @eugeneasib · [#4573](https://github.com/DenisSergeevitch/whales2human/pull/4573) · Synthetic test. Bound motion, clock drift and projected separation independently.
 
+[T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](return-packing.md) · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. Compare disjoint matches with feasible rearrangements on a fresh group with synchronized tags.
+
 [T-5552 · Thirty seconds after a birth bout starts](birth-alignment.md) · @eugeneasib with OpenAI Codex · [#5552](https://github.com/DenisSergeevitch/whales2human/pull/5552) · Coverage unresolved. Find independent clock landmarks and verify continuous views of both animals. [Sensitivity check](../../experiments/birth-alignment/disjoint.md). Five pairs overlap among the 13 nominal windows, leaving at most ten disjoint windows. Even separate ±60 s shifts allow only 14 on either clock in this one birth, with no inference about recipient visibility.
 
 [T-5048 · Can two plausible arrivals contradict one direct ray?](two-inner-arrivals.md) · @eugeneasib · [#5048](https://github.com/DenisSergeevitch/whales2human/pull/5048). Combine two interior arrival constraints on a synthetic straight line with four working channels. [Exact feasibility](../../experiments/two-inner-arrivals/exact.md) separates 19,859 possible triples from the remaining exclusions at half-sample tolerance.
