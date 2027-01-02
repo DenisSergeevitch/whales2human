@@ -1,0 +1,1004 @@
+tag-lock-draws
+CHECK W PASS
+CHECK A PASS
+CELL world=L50a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Zf 112/2000   5.60% Wilson  4.6748- 6.6954 holds
+Zs 49/2000   2.45% Wilson  1.8582- 3.2242 too-strict
+Zt 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Ta 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Tn 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Ck 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous
+In 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Me 258/2000  12.90% Wilson 11.5017-14.4405 too-generous
+Mp 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Oh 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Rf 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Mr 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+CELL world=L50a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Zf 108/2000   5.40% Wilson  4.4922- 6.4788 holds
+Zs 52/2000   2.60% Wilson  1.9882- 3.3935 too-strict
+Zt 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Ta 153/2000   7.65% Wilson  6.5646- 8.8978 too-generous
+Tn 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+S2 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+S20 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Ck 137/2000   6.85% Wilson  5.8236- 8.0418 too-generous
+In 141/2000   7.05% Wilson  6.0085- 8.2562 too-generous
+Me 258/2000  12.90% Wilson 11.5017-14.4405 too-generous
+Mp 227/2000  11.35% Wilson 10.0333-12.8149 too-generous
+Oh 173/2000   8.65% Wilson  7.4959- 9.9626 too-generous
+Rf 102/2000   5.10% Wilson  4.2190- 6.1532 holds
+Mr 267/2000  13.35% Wilson 11.9294-14.9111 too-generous
+CELL world=L50b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds
+Zs 59/2000   2.95% Wilson  2.2939- 3.7865 too-strict
+Zt 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Ta 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous
+Tn 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+S2 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S20 143/2000   7.15% Wilson  6.1010- 8.3633 too-generous
+Ck 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous
+In 192/2000   9.60% Wilson  8.3853-10.9696 too-generous
+Me 277/2000  13.85% Wilson 12.4053-15.4333 too-generous
+Mp 218/2000  10.90% Wilson  9.6084-12.3415 too-generous
+Oh 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Rf 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Mr 253/2000  12.65% Wilson 11.2644-14.1788 too-generous
+CELL world=L50b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+Zf 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+Ta 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Tn 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+S2 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S20 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 189/2000   9.45% Wilson  8.2446-10.8109 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 208/2000  10.40% Wilson  9.1372-11.8147 too-generous
+Oh 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Rf 103/2000   5.15% Wilson  4.2645- 6.2075 holds
+Mr 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+CELL world=L50c size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+Zf 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+Zs 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict
+Zt 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Ta 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Tn 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+S2 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+S20 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Ck 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous
+In 206/2000  10.30% Wilson  9.0431-11.7092 too-generous
+Me 303/2000  15.15% Wilson 13.6455-16.7881 too-generous
+Mp 215/2000  10.75% Wilson  9.4669-12.1836 too-generous
+Oh 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Rf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Mr 298/2000  14.90% Wilson 13.4067-16.5279 too-generous
+CELL world=L50c size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 154/2000   7.70% Wilson  6.6110- 8.9512 too-generous
+Zf 107/2000   5.35% Wilson  4.4466- 6.4246 holds
+Zs 64/2000   3.20% Wilson  2.5139- 4.0655 too-strict
+Zt 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Ta 181/2000   9.05% Wilson  7.8699-10.3871 too-generous
+Tn 180/2000   9.00% Wilson  7.8231-10.3341 too-generous
+S2 170/2000   8.50% Wilson  7.3559- 9.8032 too-generous
+S20 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Ck 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous
+In 216/2000  10.80% Wilson  9.5141-12.2362 too-generous
+Me 309/2000  15.45% Wilson 13.9323-17.1001 too-generous
+Mp 210/2000  10.50% Wilson  9.2314-11.9201 too-generous
+Oh 209/2000  10.45% Wilson  9.1843-11.8674 too-generous
+Rf 119/2000   5.95% Wilson  4.9952- 7.0737 holds
+Mr 307/2000  15.35% Wilson 13.8367-16.9961 too-generous
+CELL world=L50d size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds
+Zs 56/2000   2.80% Wilson  2.1625- 3.6185 too-strict
+Zt 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Ta 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+Tn 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+S2 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous
+S20 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Ck 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous
+In 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Me 262/2000  13.10% Wilson 11.6917-14.6497 too-generous
+Mp 194/2000   9.70% Wilson  8.4791-11.0754 too-generous
+Oh 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous
+Rf 86/2000   4.30% Wilson  3.4951- 5.2801 holds
+Mr 239/2000  11.95% Wilson 10.6008-13.4451 too-generous
+CELL world=L50d size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 65/2000   3.25% Wilson  2.5581- 4.1212 too-strict
+Zt 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Ta 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Tn 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous
+S2 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+S20 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+Ck 108/2000   5.40% Wilson  4.4922- 6.4788 holds
+In 189/2000   9.45% Wilson  8.2446-10.8109 too-generous
+Me 275/2000  13.75% Wilson 12.3101-15.3289 too-generous
+Mp 194/2000   9.70% Wilson  8.4791-11.0754 too-generous
+Oh 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+Rf 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+Mr 242/2000  12.10% Wilson 10.7429-13.6025 too-generous
+CELL world=L50e size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Zf 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+Zs 52/2000   2.60% Wilson  1.9882- 3.3935 too-strict
+Zt 85/2000   4.25% Wilson  3.4501- 5.2253 holds
+Ta 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Tn 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+S2 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+S20 179/2000   8.95% Wilson  7.7763-10.2811 too-generous
+Ck 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+In 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Me 301/2000  15.05% Wilson 13.5500-16.6840 too-generous
+Mp 230/2000  11.50% Wilson 10.1750-12.9726 too-generous
+Oh 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Rf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Mr 303/2000  15.15% Wilson 13.6455-16.7881 too-generous
+CELL world=L50e size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous
+Zf 88/2000   4.40% Wilson  3.5852- 5.3897 holds
+Zs 51/2000   2.55% Wilson  1.9448- 3.3372 too-strict
+Zt 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Ta 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Tn 180/2000   9.00% Wilson  7.8231-10.3341 too-generous
+S2 169/2000   8.45% Wilson  7.3092- 9.7501 too-generous
+S20 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Ck 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+In 193/2000   9.65% Wilson  8.4322-11.0225 too-generous
+Me 314/2000  15.70% Wilson 14.1715-17.3600 too-generous
+Mp 228/2000  11.40% Wilson 10.0805-12.8675 too-generous
+Oh 198/2000   9.90% Wilson  8.6669-11.2868 too-generous
+Rf 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Mr 275/2000  13.75% Wilson 12.3101-15.3289 too-generous
+CELL world=L50f size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 153/2000   7.65% Wilson  6.5646- 8.8978 too-generous
+Zf 110/2000   5.50% Wilson  4.5835- 6.5872 holds
+Zs 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Zt 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Ta 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Tn 159/2000   7.95% Wilson  6.8434- 9.2178 too-generous
+S2 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+S20 154/2000   7.70% Wilson  6.6110- 8.9512 too-generous
+Ck 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous
+In 110/2000   5.50% Wilson  4.5835- 6.5872 holds
+Me 308/2000  15.40% Wilson 13.8845-17.0481 too-generous
+Mp 225/2000  11.25% Wilson  9.9388-12.7098 too-generous
+Oh 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Rf 86/2000   4.30% Wilson  3.4951- 5.2801 holds
+Mr 299/2000  14.95% Wilson 13.4545-16.5799 too-generous
+CELL world=L50f size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+Zf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Zs 92/2000   4.60% Wilson  3.7657- 5.6084 holds
+Zt 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Ta 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Tn 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous
+S2 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous
+S20 154/2000   7.70% Wilson  6.6110- 8.9512 too-generous
+Ck 113/2000   5.65% Wilson  4.7205- 6.7495 holds
+In 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+Me 291/2000  14.55% Wilson 13.0726-16.1633 too-generous
+Mp 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Oh 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Rf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Mr 308/2000  15.40% Wilson 13.8845-17.0481 too-generous
+CELL world=L50g size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Zf 88/2000   4.40% Wilson  3.5852- 5.3897 holds
+Zs 55/2000   2.75% Wilson  2.1188- 3.5623 too-strict
+Zt 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Ta 142/2000   7.10% Wilson  6.0547- 8.3098 too-generous
+Tn 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+S2 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+S20 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+Ck 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+In 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous
+Me 280/2000  14.00% Wilson 12.5482-15.5899 too-generous
+Mp 233/2000  11.65% Wilson 10.3169-13.1302 too-generous
+Oh 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+Rf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Mr 286/2000  14.30% Wilson 12.8341-15.9028 too-generous
+CELL world=L50g size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Zf 98/2000   4.90% Wilson  4.0373- 5.9356 holds
+Zs 49/2000   2.45% Wilson  1.8582- 3.2242 too-strict
+Zt 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Ta 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Tn 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+S2 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+S20 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Ck 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+In 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+Me 310/2000  15.50% Wilson 13.9802-17.1521 too-generous
+Mp 243/2000  12.15% Wilson 10.7902-13.6549 too-generous
+Oh 177/2000   8.85% Wilson  7.6828-10.1750 too-generous
+Rf 115/2000   5.75% Wilson  4.8120- 6.8576 holds
+Mr 288/2000  14.40% Wilson 12.9295-16.0070 too-generous
+CELL world=L50h size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous
+Zf 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Zs 44/2000   2.20% Wilson  1.6429- 2.9404 too-strict
+Zt 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Ta 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Tn 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S2 159/2000   7.95% Wilson  6.8434- 9.2178 too-generous
+S20 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+Ck 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+In 208/2000  10.40% Wilson  9.1372-11.8147 too-generous
+Me 297/2000  14.85% Wilson 13.3590-16.4758 too-generous
+Mp 202/2000  10.10% Wilson  8.8549-11.4981 too-generous
+Oh 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Rf 105/2000   5.25% Wilson  4.3555- 6.3161 holds
+Mr 309/2000  15.45% Wilson 13.9323-17.1001 too-generous
+CELL world=L50h size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Zf 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+Zs 59/2000   2.95% Wilson  2.2939- 3.7865 too-strict
+Zt 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Ta 169/2000   8.45% Wilson  7.3092- 9.7501 too-generous
+Tn 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+S2 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+S20 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous
+Ck 142/2000   7.10% Wilson  6.0547- 8.3098 too-generous
+In 213/2000  10.65% Wilson  9.3727-12.0782 too-generous
+Me 333/2000  16.65% Wilson 15.0816-18.3463 too-generous
+Mp 210/2000  10.50% Wilson  9.2314-11.9201 too-generous
+Oh 188/2000   9.40% Wilson  8.1977-10.7580 too-generous
+Rf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Mr 314/2000  15.70% Wilson 14.1715-17.3600 too-generous
+CELL world=L75a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 54/2000   2.70% Wilson  2.0752- 3.5061 too-strict
+Zt 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Ta 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+Tn 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+S2 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+S20 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Ck 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+In 202/2000  10.10% Wilson  8.8549-11.4981 too-generous
+Me 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+Mp 211/2000  10.55% Wilson  9.2784-11.9728 too-generous
+Oh 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous
+Rf 102/2000   5.10% Wilson  4.2190- 6.1532 holds
+Mr 306/2000  15.30% Wilson 13.7889-16.9441 too-generous
+CELL world=L75a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Zf 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Zs 49/2000   2.45% Wilson  1.8582- 3.2242 too-strict
+Zt 92/2000   4.60% Wilson  3.7657- 5.6084 holds
+Ta 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Tn 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+S2 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+S20 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Ck 107/2000   5.35% Wilson  4.4466- 6.4246 holds
+In 198/2000   9.90% Wilson  8.6669-11.2868 too-generous
+Me 277/2000  13.85% Wilson 12.4053-15.4333 too-generous
+Mp 197/2000   9.85% Wilson  8.6200-11.2340 too-generous
+Oh 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Rf 105/2000   5.25% Wilson  4.3555- 6.3161 holds
+Mr 282/2000  14.10% Wilson 12.6435-15.6942 too-generous
+CELL world=L75b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+Zf 105/2000   5.25% Wilson  4.3555- 6.3161 holds
+Zs 63/2000   3.15% Wilson  2.4698- 4.0098 too-strict
+Zt 102/2000   5.10% Wilson  4.2190- 6.1532 holds
+Ta 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous
+Tn 142/2000   7.10% Wilson  6.0547- 8.3098 too-generous
+S2 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous
+S20 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+Ck 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+In 232/2000  11.60% Wilson 10.2696-13.0777 too-generous
+Me 292/2000  14.60% Wilson 13.1203-16.2154 too-generous
+Mp 228/2000  11.40% Wilson 10.0805-12.8675 too-generous
+Oh 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+Rf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Mr 273/2000  13.65% Wilson 12.2149-15.2245 too-generous
+CELL world=L75b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict
+Zt 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Ta 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Tn 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S2 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S20 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Ck 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+In 206/2000  10.30% Wilson  9.0431-11.7092 too-generous
+Me 262/2000  13.10% Wilson 11.6917-14.6497 too-generous
+Mp 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Oh 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Rf 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Mr 251/2000  12.55% Wilson 11.1695-14.0741 too-generous
+CELL world=L75c size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+Zf 112/2000   5.60% Wilson  4.6748- 6.6954 holds
+Zs 53/2000   2.65% Wilson  2.0317- 3.4499 too-strict
+Zt 99/2000   4.95% Wilson  4.0827- 5.9900 holds
+Ta 166/2000   8.30% Wilson  7.1694- 9.5905 too-generous
+Tn 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+S2 180/2000   9.00% Wilson  7.8231-10.3341 too-generous
+S20 172/2000   8.60% Wilson  7.4492- 9.9095 too-generous
+Ck 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+In 230/2000  11.50% Wilson 10.1750-12.9726 too-generous
+Me 288/2000  14.40% Wilson 12.9295-16.0070 too-generous
+Mp 250/2000  12.50% Wilson 11.1221-14.0217 too-generous
+Oh 166/2000   8.30% Wilson  7.1694- 9.5905 too-generous
+Rf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Mr 289/2000  14.45% Wilson 12.9772-16.0591 too-generous
+CELL world=L75c size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Zf 103/2000   5.15% Wilson  4.2645- 6.2075 holds
+Zs 55/2000   2.75% Wilson  2.1188- 3.5623 too-strict
+Zt 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Ta 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+Tn 174/2000   8.70% Wilson  7.5426-10.0157 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+Ck 99/2000   4.95% Wilson  4.0827- 5.9900 holds
+In 209/2000  10.45% Wilson  9.1843-11.8674 too-generous
+Me 265/2000  13.25% Wilson 11.8343-14.8066 too-generous
+Mp 228/2000  11.40% Wilson 10.0805-12.8675 too-generous
+Oh 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous
+Rf 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Mr 282/2000  14.10% Wilson 12.6435-15.6942 too-generous
+CELL world=L75d size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous
+Zf 89/2000   4.45% Wilson  3.6303- 5.4444 holds
+Zs 65/2000   3.25% Wilson  2.5581- 4.1212 too-strict
+Zt 89/2000   4.45% Wilson  3.6303- 5.4444 holds
+Ta 186/2000   9.30% Wilson  8.1040-10.6521 too-generous
+Tn 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+S2 188/2000   9.40% Wilson  8.1977-10.7580 too-generous
+S20 193/2000   9.65% Wilson  8.4322-11.0225 too-generous
+Ck 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+In 289/2000  14.45% Wilson 12.9772-16.0591 too-generous
+Me 301/2000  15.05% Wilson 13.5500-16.6840 too-generous
+Mp 215/2000  10.75% Wilson  9.4669-12.1836 too-generous
+Oh 212/2000  10.60% Wilson  9.3256-12.0255 too-generous
+Rf 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+Mr 291/2000  14.55% Wilson 13.0726-16.1633 too-generous
+CELL world=L75d size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Zf 86/2000   4.30% Wilson  3.4951- 5.2801 holds
+Zs 56/2000   2.80% Wilson  2.1625- 3.6185 too-strict
+Zt 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Ta 177/2000   8.85% Wilson  7.6828-10.1750 too-generous
+Tn 169/2000   8.45% Wilson  7.3092- 9.7501 too-generous
+S2 181/2000   9.05% Wilson  7.8699-10.3871 too-generous
+S20 187/2000   9.35% Wilson  8.1508-10.7050 too-generous
+Ck 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous
+In 258/2000  12.90% Wilson 11.5017-14.4405 too-generous
+Me 285/2000  14.25% Wilson 12.7864-15.8506 too-generous
+Mp 191/2000   9.55% Wilson  8.3384-10.9167 too-generous
+Oh 169/2000   8.45% Wilson  7.3092- 9.7501 too-generous
+Rf 88/2000   4.40% Wilson  3.5852- 5.3897 holds
+Mr 271/2000  13.55% Wilson 12.1197-15.1201 too-generous
+CELL world=L75e size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+Zf 102/2000   5.10% Wilson  4.2190- 6.1532 holds
+Zs 74/2000   3.70% Wilson  2.9575- 4.6200 too-strict
+Zt 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Ta 141/2000   7.05% Wilson  6.0085- 8.2562 too-generous
+Tn 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous
+S2 142/2000   7.10% Wilson  6.0547- 8.3098 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+In 217/2000  10.85% Wilson  9.5612-12.2889 too-generous
+Me 252/2000  12.60% Wilson 11.2169-14.1265 too-generous
+Mp 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Oh 166/2000   8.30% Wilson  7.1694- 9.5905 too-generous
+Rf 105/2000   5.25% Wilson  4.3555- 6.3161 holds
+Mr 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+CELL world=L75e size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous
+Zf 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+Zs 62/2000   3.10% Wilson  2.4257- 3.9541 too-strict
+Zt 96/2000   4.80% Wilson  3.9467- 5.8266 holds
+Ta 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Tn 142/2000   7.10% Wilson  6.0547- 8.3098 too-generous
+S2 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S20 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Ck 78/2000   3.90% Wilson  3.1361- 4.8406 too-strict
+In 213/2000  10.65% Wilson  9.3727-12.0782 too-generous
+Me 271/2000  13.55% Wilson 12.1197-15.1201 too-generous
+Mp 229/2000  11.45% Wilson 10.1278-12.9201 too-generous
+Oh 141/2000   7.05% Wilson  6.0085- 8.2562 too-generous
+Rf 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Mr 256/2000  12.80% Wilson 11.4068-14.3359 too-generous
+CELL world=L75f size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Zf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Zs 73/2000   3.65% Wilson  2.9130- 4.5648 too-strict
+Zt 85/2000   4.25% Wilson  3.4501- 5.2253 holds
+Ta 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Tn 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+S2 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+S20 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Ck 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous
+In 211/2000  10.55% Wilson  9.2784-11.9728 too-generous
+Me 300/2000  15.00% Wilson 13.5022-16.6320 too-generous
+Mp 212/2000  10.60% Wilson  9.3256-12.0255 too-generous
+Oh 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+Rf 98/2000   4.90% Wilson  4.0373- 5.9356 holds
+Mr 315/2000  15.75% Wilson 14.2194-17.4120 too-generous
+CELL world=L75f size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+Zf 108/2000   5.40% Wilson  4.4922- 6.4788 holds
+Zs 68/2000   3.40% Wilson  2.6908- 4.2879 too-strict
+Zt 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Ta 186/2000   9.30% Wilson  8.1040-10.6521 too-generous
+Tn 194/2000   9.70% Wilson  8.4791-11.0754 too-generous
+S2 200/2000  10.00% Wilson  8.7609-11.3925 too-generous
+S20 197/2000   9.85% Wilson  8.6200-11.2340 too-generous
+Ck 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+In 200/2000  10.00% Wilson  8.7609-11.3925 too-generous
+Me 286/2000  14.30% Wilson 12.8341-15.9028 too-generous
+Mp 205/2000  10.25% Wilson  8.9960-11.6564 too-generous
+Oh 154/2000   7.70% Wilson  6.6110- 8.9512 too-generous
+Rf 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+Mr 315/2000  15.75% Wilson 14.2194-17.4120 too-generous
+CELL world=L75g size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Zf 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+Zs 50/2000   2.50% Wilson  1.9014- 3.2807 too-strict
+Zt 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Ta 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous
+Tn 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+S2 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+S20 177/2000   8.85% Wilson  7.6828-10.1750 too-generous
+Ck 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+In 208/2000  10.40% Wilson  9.1372-11.8147 too-generous
+Me 279/2000  13.95% Wilson 12.5005-15.5377 too-generous
+Mp 237/2000  11.85% Wilson 10.5061-13.3402 too-generous
+Oh 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Rf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Mr 295/2000  14.75% Wilson 13.2635-16.3717 too-generous
+CELL world=L75g size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Zf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Zs 59/2000   2.95% Wilson  2.2939- 3.7865 too-strict
+Zt 93/2000   4.65% Wilson  3.8109- 5.6630 holds
+Ta 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Tn 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+S2 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+S20 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Ck 117/2000   5.85% Wilson  4.9036- 6.9657 holds
+In 214/2000  10.70% Wilson  9.4198-12.1309 too-generous
+Me 268/2000  13.40% Wilson 11.9770-14.9634 too-generous
+Mp 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Oh 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+Rf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Mr 254/2000  12.70% Wilson 11.3118-14.2312 too-generous
+CELL world=L75h size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+Zf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict
+Zt 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Ta 206/2000  10.30% Wilson  9.0431-11.7092 too-generous
+Tn 193/2000   9.65% Wilson  8.4322-11.0225 too-generous
+S2 213/2000  10.65% Wilson  9.3727-12.0782 too-generous
+S20 221/2000  11.05% Wilson  9.7499-12.4994 too-generous
+Ck 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+In 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Me 326/2000  16.30% Wilson 14.7461-17.9832 too-generous
+Mp 203/2000  10.15% Wilson  8.9019-11.5509 too-generous
+Oh 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+Rf 105/2000   5.25% Wilson  4.3555- 6.3161 holds
+Mr 324/2000  16.20% Wilson 14.6502-17.8794 too-generous
+CELL world=L75h size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 132/2000   6.60% Wilson  5.5929- 7.7735 too-generous
+Zf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Zs 48/2000   2.40% Wilson  1.8149- 3.1676 too-strict
+Zt 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict
+Ta 187/2000   9.35% Wilson  8.1508-10.7050 too-generous
+Tn 183/2000   9.15% Wilson  7.9635-10.4931 too-generous
+S2 192/2000   9.60% Wilson  8.3853-10.9696 too-generous
+S20 200/2000  10.00% Wilson  8.7609-11.3925 too-generous
+Ck 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous
+In 291/2000  14.55% Wilson 13.0726-16.1633 too-generous
+Me 307/2000  15.35% Wilson 13.8367-16.9961 too-generous
+Mp 210/2000  10.50% Wilson  9.2314-11.9201 too-generous
+Oh 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Rf 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Mr 286/2000  14.30% Wilson 12.8341-15.9028 too-generous
+READ level=50 size=29 studies=2000
+COMP Zb
+DRAW L50a A 171/2000 too-generous B 160/2000 too-generous difference=11
+DRAW L50b A 126/2000 too-generous B 138/2000 too-generous difference=-12
+DRAW L50c A 135/2000 too-generous B 154/2000 too-generous difference=-19
+DRAW L50d A 135/2000 too-generous B 139/2000 too-generous difference=-4
+DRAW L50e A 147/2000 too-generous B 144/2000 too-generous difference=3
+DRAW L50f A 153/2000 too-generous B 161/2000 too-generous difference=-8
+DRAW L50g A 136/2000 too-generous B 160/2000 too-generous difference=-24
+DRAW L50h A 122/2000 too-generous B 147/2000 too-generous difference=-25
+SEEDS Zb mean_difference=-9.750 sd=12.848 two_samples=16.426
+LOCKS Zb set=A mean=140.625 sd=15.865 min=122 max=171 one_sample=11.434
+LOCKS Zb set=B mean=150.375 sd=9.606 min=138 max=161 one_sample=11.793
+TWOWAY Zb F=3.167 line=3.787 not-shown lock_spread=9.458 seed_spread_left=9.085 lock_over_seed_at_most=2.345
+UNSEEN Zb draws=c-h F=1.966 line=5.050 under
+COMP Zf
+DRAW L50a A 112/2000 holds B 108/2000 holds difference=4
+DRAW L50b A 90/2000 holds B 91/2000 holds difference=-1
+DRAW L50c A 97/2000 holds B 107/2000 holds difference=-10
+DRAW L50d A 90/2000 holds B 87/2000 holds difference=3
+DRAW L50e A 97/2000 holds B 88/2000 holds difference=9
+DRAW L50f A 110/2000 holds B 104/2000 holds difference=6
+DRAW L50g A 88/2000 holds B 98/2000 holds difference=-10
+DRAW L50h A 79/2000 too-strict B 97/2000 holds difference=-18
+SEEDS Zf mean_difference=-2.125 sd=9.493 two_samples=13.549
+LOCKS Zf set=A mean=95.375 sd=11.186 min=79 max=112 one_sample=9.530
+LOCKS Zf set=B mean=97.500 sd=8.332 min=87 max=108 one_sample=9.631
+TWOWAY Zf F=3.317 line=3.787 not-shown lock_spread=7.226 seed_spread_left=6.713 lock_over_seed_at_most=2.404
+UNSEEN Zf draws=c-h F=2.018 line=5.050 under
+COMP Zs
+DRAW L50a A 49/2000 too-strict B 52/2000 too-strict difference=-3
+DRAW L50b A 59/2000 too-strict B 41/2000 too-strict difference=18
+DRAW L50c A 61/2000 too-strict B 64/2000 too-strict difference=-3
+DRAW L50d A 56/2000 too-strict B 65/2000 too-strict difference=-9
+DRAW L50e A 52/2000 too-strict B 51/2000 too-strict difference=1
+DRAW L50f A 91/2000 holds B 92/2000 holds difference=-1
+DRAW L50g A 55/2000 too-strict B 49/2000 too-strict difference=6
+DRAW L50h A 44/2000 too-strict B 59/2000 too-strict difference=-15
+SEEDS Zs mean_difference=-0.750 sd=9.867 two_samples=10.679
+LOCKS Zs set=A mean=58.375 sd=14.262 min=44 max=91 one_sample=7.528
+LOCKS Zs set=B mean=59.125 sd=15.524 min=41 max=92 one_sample=7.575
+TWOWAY Zs F=8.129 line=3.787 the-locks-move-it lock_spread=13.173 seed_spread_left=6.977 lock_over_seed_at_most=3.859
+UNSEEN Zs draws=c-h F=17.062 line=5.050 over
+COMP Zt
+DRAW L50a A 101/2000 holds B 101/2000 holds difference=0
+DRAW L50b A 83/2000 holds B 81/2000 holds difference=2
+DRAW L50c A 91/2000 holds B 96/2000 holds difference=-5
+DRAW L50d A 84/2000 holds B 84/2000 holds difference=0
+DRAW L50e A 85/2000 holds B 83/2000 holds difference=2
+DRAW L50f A 96/2000 holds B 95/2000 holds difference=1
+DRAW L50g A 79/2000 too-strict B 94/2000 holds difference=-15
+DRAW L50h A 79/2000 too-strict B 91/2000 holds difference=-12
+SEEDS Zt mean_difference=-3.375 sd=6.675 two_samples=13.037
+LOCKS Zt set=A mean=87.250 sd=8.013 min=79 max=101 one_sample=9.135
+LOCKS Zt set=B mean=90.625 sd=7.190 min=81 max=101 one_sample=9.302
+TWOWAY Zt F=4.203 line=3.787 the-locks-move-it lock_spread=5.973 seed_spread_left=4.720 lock_over_seed_at_most=2.731
+UNSEEN Zt draws=c-h F=2.005 line=5.050 under
+COMP Ta
+DRAW L50a A 157/2000 too-generous B 153/2000 too-generous difference=4
+DRAW L50b A 134/2000 too-generous B 147/2000 too-generous difference=-13
+DRAW L50c A 158/2000 too-generous B 181/2000 too-generous difference=-23
+DRAW L50d A 120/2000 too-generous B 129/2000 too-generous difference=-9
+DRAW L50e A 185/2000 too-generous B 171/2000 too-generous difference=14
+DRAW L50f A 158/2000 too-generous B 140/2000 too-generous difference=18
+DRAW L50g A 142/2000 too-generous B 158/2000 too-generous difference=-16
+DRAW L50h A 147/2000 too-generous B 169/2000 too-generous difference=-22
+SEEDS Ta mean_difference=-5.875 sd=15.941 two_samples=16.814
+LOCKS Ta set=A mean=150.125 sd=19.387 min=120 max=185 one_sample=11.784
+LOCKS Ta set=B mean=156.000 sd=17.312 min=129 max=181 one_sample=11.993
+TWOWAY Ta F=4.317 line=3.787 the-locks-move-it lock_spread=14.516 seed_spread_left=11.272 lock_over_seed_at_most=2.770
+UNSEEN Ta draws=c-h F=4.270 line=5.050 under
+COMP Tn
+DRAW L50a A 155/2000 too-generous B 155/2000 too-generous difference=0
+DRAW L50b A 152/2000 too-generous B 135/2000 too-generous difference=17
+DRAW L50c A 165/2000 too-generous B 180/2000 too-generous difference=-15
+DRAW L50d A 120/2000 too-generous B 128/2000 too-generous difference=-8
+DRAW L50e A 178/2000 too-generous B 180/2000 too-generous difference=-2
+DRAW L50f A 159/2000 too-generous B 164/2000 too-generous difference=-5
+DRAW L50g A 129/2000 too-generous B 171/2000 too-generous difference=-42
+DRAW L50h A 160/2000 too-generous B 161/2000 too-generous difference=-1
+SEEDS Tn mean_difference=-7.000 sd=16.818 two_samples=16.948
+LOCKS Tn set=A mean=152.250 sd=18.972 min=120 max=178 one_sample=11.860
+LOCKS Tn set=B mean=159.250 sd=19.300 min=128 max=180 one_sample=12.107
+TWOWAY Tn F=4.179 line=3.787 the-locks-move-it lock_spread=14.993 seed_spread_left=11.892 lock_over_seed_at_most=2.723
+UNSEEN Tn draws=c-h F=6.326 line=5.050 over
+COMP S2
+DRAW L50a A 160/2000 too-generous B 158/2000 too-generous difference=2
+DRAW L50b A 147/2000 too-generous B 147/2000 too-generous difference=0
+DRAW L50c A 165/2000 too-generous B 170/2000 too-generous difference=-5
+DRAW L50d A 131/2000 too-generous B 138/2000 too-generous difference=-7
+DRAW L50e A 182/2000 too-generous B 169/2000 too-generous difference=13
+DRAW L50f A 157/2000 too-generous B 148/2000 too-generous difference=9
+DRAW L50g A 138/2000 too-generous B 157/2000 too-generous difference=-19
+DRAW L50h A 159/2000 too-generous B 152/2000 too-generous difference=7
+SEEDS S2 mean_difference=0.000 sd=10.268 two_samples=16.905
+LOCKS S2 set=A mean=154.875 sd=16.048 min=131 max=182 one_sample=11.953
+LOCKS S2 set=B mean=154.875 sd=10.986 min=138 max=170 one_sample=11.953
+TWOWAY S2 F=6.175 line=3.787 the-locks-move-it lock_spread=11.679 seed_spread_left=7.260 lock_over_seed_at_most=3.346
+UNSEEN S2 draws=c-h F=5.771 line=5.050 over
+COMP S20
+DRAW L50a A 167/2000 too-generous B 160/2000 too-generous difference=7
+DRAW L50b A 143/2000 too-generous B 150/2000 too-generous difference=-7
+DRAW L50c A 167/2000 too-generous B 178/2000 too-generous difference=-11
+DRAW L50d A 129/2000 too-generous B 138/2000 too-generous difference=-9
+DRAW L50e A 179/2000 too-generous B 171/2000 too-generous difference=8
+DRAW L50f A 154/2000 too-generous B 154/2000 too-generous difference=0
+DRAW L50g A 139/2000 too-generous B 160/2000 too-generous difference=-21
+DRAW L50h A 155/2000 too-generous B 156/2000 too-generous difference=-1
+SEEDS S20 mean_difference=-4.250 sd=9.721 two_samples=16.973
+LOCKS S20 set=A mean=154.125 sd=16.626 min=129 max=179 one_sample=11.927
+LOCKS S20 set=B mean=158.375 sd=12.305 min=138 max=178 one_sample=12.076
+TWOWAY S20 F=8.054 line=3.787 the-locks-move-it lock_spread=12.910 seed_spread_left=6.874 lock_over_seed_at_most=3.841
+UNSEEN S20 draws=c-h F=9.185 line=5.050 over
+COMP Ck
+DRAW L50a A 134/2000 too-generous B 137/2000 too-generous difference=-3
+DRAW L50b A 122/2000 too-generous B 114/2000 holds difference=8
+DRAW L50c A 131/2000 too-generous B 149/2000 too-generous difference=-18
+DRAW L50d A 124/2000 too-generous B 108/2000 holds difference=16
+DRAW L50e A 163/2000 too-generous B 151/2000 too-generous difference=12
+DRAW L50f A 126/2000 too-generous B 113/2000 holds difference=13
+DRAW L50g A 120/2000 too-generous B 147/2000 too-generous difference=-27
+DRAW L50h A 133/2000 too-generous B 142/2000 too-generous difference=-9
+SEEDS Ck mean_difference=-1.000 sd=15.892 two_samples=15.710
+LOCKS Ck set=A mean=131.625 sd=13.679 min=120 max=163 one_sample=11.089
+LOCKS Ck set=B mean=132.625 sd=17.960 min=108 max=151 one_sample=11.128
+TWOWAY Ck F=3.036 line=3.787 not-shown lock_spread=11.338 seed_spread_left=11.238 lock_over_seed_at_most=2.291
+UNSEEN Ck draws=c-h F=2.655 line=5.050 under
+COMP In
+DRAW L50a A 133/2000 too-generous B 141/2000 too-generous difference=-8
+DRAW L50b A 192/2000 too-generous B 189/2000 too-generous difference=3
+DRAW L50c A 206/2000 too-generous B 216/2000 too-generous difference=-10
+DRAW L50d A 167/2000 too-generous B 189/2000 too-generous difference=-22
+DRAW L50e A 190/2000 too-generous B 193/2000 too-generous difference=-3
+DRAW L50f A 110/2000 holds B 120/2000 too-generous difference=-10
+DRAW L50g A 128/2000 too-generous B 155/2000 too-generous difference=-27
+DRAW L50h A 208/2000 too-generous B 213/2000 too-generous difference=-5
+SEEDS In mean_difference=-10.250 sd=9.852 two_samples=17.726
+LOCKS In set=A mean=166.750 sd=38.325 min=110 max=208 one_sample=12.363
+LOCKS In set=B mean=177.000 sd=34.620 min=120 max=216 one_sample=12.702
+TWOWAY In F=53.957 line=3.787 the-locks-move-it lock_spread=35.849 seed_spread_left=6.967 lock_over_seed_at_most=10.083
+UNSEEN In draws=c-h F=65.895 line=5.050 over
+COMP Me
+DRAW L50a A 258/2000 too-generous B 258/2000 too-generous difference=0
+DRAW L50b A 277/2000 too-generous B 272/2000 too-generous difference=5
+DRAW L50c A 303/2000 too-generous B 309/2000 too-generous difference=-6
+DRAW L50d A 262/2000 too-generous B 275/2000 too-generous difference=-13
+DRAW L50e A 301/2000 too-generous B 314/2000 too-generous difference=-13
+DRAW L50f A 308/2000 too-generous B 291/2000 too-generous difference=17
+DRAW L50g A 280/2000 too-generous B 310/2000 too-generous difference=-30
+DRAW L50h A 297/2000 too-generous B 333/2000 too-generous difference=-36
+SEEDS Me mean_difference=-9.500 sd=17.574 two_samples=22.285
+LOCKS Me set=A mean=285.750 sd=19.256 min=258 max=308 one_sample=15.650
+LOCKS Me set=B mean=295.250 sd=25.466 min=258 max=333 one_sample=15.864
+TWOWAY Me F=5.600 line=3.787 the-locks-move-it lock_spread=18.847 seed_spread_left=12.427 lock_over_seed_at_most=3.179
+UNSEEN Me draws=c-h F=2.997 line=5.050 under
+COMP Mp
+DRAW L50a A 190/2000 too-generous B 227/2000 too-generous difference=-37
+DRAW L50b A 218/2000 too-generous B 208/2000 too-generous difference=10
+DRAW L50c A 215/2000 too-generous B 210/2000 too-generous difference=5
+DRAW L50d A 194/2000 too-generous B 194/2000 too-generous difference=0
+DRAW L50e A 230/2000 too-generous B 228/2000 too-generous difference=2
+DRAW L50f A 225/2000 too-generous B 190/2000 too-generous difference=35
+DRAW L50g A 233/2000 too-generous B 243/2000 too-generous difference=-10
+DRAW L50h A 202/2000 too-generous B 210/2000 too-generous difference=-8
+SEEDS Mp mean_difference=-0.375 sd=20.304 two_samples=19.532
+LOCKS Mp set=A mean=213.375 sd=16.353 min=190 max=233 one_sample=13.806
+LOCKS Mp set=B mean=213.750 sd=17.926 min=190 max=243 one_sample=13.817
+TWOWAY Mp F=1.856 line=3.787 not-shown lock_spread=9.394 seed_spread_left=14.357 lock_over_seed_at_most=1.736
+UNSEEN Mp draws=c-h F=3.958 line=5.050 under
+COMP Oh
+DRAW L50a A 157/2000 too-generous B 173/2000 too-generous difference=-16
+DRAW L50b A 178/2000 too-generous B 184/2000 too-generous difference=-6
+DRAW L50c A 190/2000 too-generous B 209/2000 too-generous difference=-19
+DRAW L50d A 148/2000 too-generous B 151/2000 too-generous difference=-3
+DRAW L50e A 222/2000 too-generous B 198/2000 too-generous difference=24
+DRAW L50f A 129/2000 too-generous B 160/2000 too-generous difference=-31
+DRAW L50g A 165/2000 too-generous B 177/2000 too-generous difference=-12
+DRAW L50h A 178/2000 too-generous B 188/2000 too-generous difference=-10
+SEEDS Oh mean_difference=-9.125 sd=15.932 two_samples=17.891
+LOCKS Oh set=A mean=170.875 sd=28.246 min=129 max=222 one_sample=12.501
+LOCKS Oh set=B mean=180.000 sd=19.064 min=151 max=209 one_sample=12.798
+TWOWAY Oh F=8.150 line=3.787 the-locks-move-it lock_spread=21.301 seed_spread_left=11.266 lock_over_seed_at_most=3.864
+UNSEEN Oh draws=c-h F=8.096 line=5.050 over
+COMP Rf
+DRAW L50a A 94/2000 holds B 102/2000 holds difference=-8
+DRAW L50b A 96/2000 holds B 103/2000 holds difference=-7
+DRAW L50c A 104/2000 holds B 119/2000 holds difference=-15
+DRAW L50d A 86/2000 holds B 106/2000 holds difference=-20
+DRAW L50e A 101/2000 holds B 94/2000 holds difference=7
+DRAW L50f A 86/2000 holds B 87/2000 holds difference=-1
+DRAW L50g A 82/2000 holds B 115/2000 holds difference=-33
+DRAW L50h A 105/2000 holds B 101/2000 holds difference=4
+SEEDS Rf mean_difference=-9.125 sd=13.239 two_samples=13.706
+LOCKS Rf set=A mean=94.250 sd=8.828 min=82 max=105 one_sample=9.477
+LOCKS Rf set=B mean=103.375 sd=10.350 min=87 max=119 one_sample=9.901
+TWOWAY Rf F=1.112 line=3.787 not-shown lock_spread=2.212 seed_spread_left=9.361 lock_over_seed_at_most=1.267
+UNSEEN Rf draws=c-h F=1.115 line=5.050 under
+COMP Mr
+DRAW L50a A 283/2000 too-generous B 267/2000 too-generous difference=16
+DRAW L50b A 253/2000 too-generous B 249/2000 too-generous difference=4
+DRAW L50c A 298/2000 too-generous B 307/2000 too-generous difference=-9
+DRAW L50d A 239/2000 too-generous B 242/2000 too-generous difference=-3
+DRAW L50e A 303/2000 too-generous B 275/2000 too-generous difference=28
+DRAW L50f A 299/2000 too-generous B 308/2000 too-generous difference=-9
+DRAW L50g A 286/2000 too-generous B 288/2000 too-generous difference=-2
+DRAW L50h A 309/2000 too-generous B 314/2000 too-generous difference=-5
+SEEDS Mr mean_difference=2.500 sd=13.126 two_samples=22.027
+LOCKS Mr set=A mean=283.750 sd=25.064 min=239 max=309 one_sample=15.604
+LOCKS Mr set=B mean=281.250 sd=27.567 min=242 max=314 one_sample=15.547
+TWOWAY Mr F=15.114 line=3.787 the-locks-move-it lock_spread=24.656 seed_spread_left=9.281 lock_over_seed_at_most=5.303
+UNSEEN Mr draws=c-h F=13.232 line=5.050 over
+READ level=75 size=29 studies=2000
+COMP Zb
+DRAW L75a A 158/2000 too-generous B 145/2000 too-generous difference=13
+DRAW L75b A 161/2000 too-generous B 136/2000 too-generous difference=25
+DRAW L75c A 155/2000 too-generous B 147/2000 too-generous difference=8
+DRAW L75d A 149/2000 too-generous B 136/2000 too-generous difference=13
+DRAW L75e A 151/2000 too-generous B 144/2000 too-generous difference=7
+DRAW L75f A 157/2000 too-generous B 175/2000 too-generous difference=-18
+DRAW L75g A 145/2000 too-generous B 140/2000 too-generous difference=5
+DRAW L75h A 152/2000 too-generous B 132/2000 too-generous difference=20
+SEEDS Zb mean_difference=9.125 sd=12.867 two_samples=16.604
+LOCKS Zb set=A mean=153.500 sd=5.237 min=145 max=161 one_sample=11.905
+LOCKS Zb set=B mean=144.375 sd=13.405 min=132 max=175 one_sample=11.574
+TWOWAY Zb F=1.502 line=3.787 not-shown lock_spread=4.559 seed_spread_left=9.098 lock_over_seed_at_most=1.531
+UNSEEN Zb draws=c-h F=2.069 line=5.050 under
+COMP Zf
+DRAW L75a A 100/2000 holds B 95/2000 holds difference=5
+DRAW L75b A 105/2000 holds B 87/2000 holds difference=18
+DRAW L75c A 112/2000 holds B 103/2000 holds difference=9
+DRAW L75d A 89/2000 holds B 86/2000 holds difference=3
+DRAW L75e A 102/2000 holds B 106/2000 holds difference=-4
+DRAW L75f A 101/2000 holds B 108/2000 holds difference=-7
+DRAW L75g A 97/2000 holds B 104/2000 holds difference=-7
+DRAW L75h A 101/2000 holds B 82/2000 holds difference=19
+SEEDS Zf mean_difference=4.500 sd=10.365 two_samples=13.694
+LOCKS Zf set=A mean=100.875 sd=6.534 min=89 max=112 one_sample=9.787
+LOCKS Zf set=B mean=96.375 sd=10.239 min=82 max=108 one_sample=9.578
+TWOWAY Zf F=1.747 line=3.787 not-shown lock_spread=4.478 seed_spread_left=7.329 lock_over_seed_at_most=1.676
+UNSEEN Zf draws=c-h F=2.369 line=5.050 under
+COMP Zs
+DRAW L75a A 54/2000 too-strict B 49/2000 too-strict difference=5
+DRAW L75b A 63/2000 too-strict B 61/2000 too-strict difference=2
+DRAW L75c A 53/2000 too-strict B 55/2000 too-strict difference=-2
+DRAW L75d A 65/2000 too-strict B 56/2000 too-strict difference=9
+DRAW L75e A 74/2000 too-strict B 62/2000 too-strict difference=12
+DRAW L75f A 73/2000 too-strict B 68/2000 too-strict difference=5
+DRAW L75g A 50/2000 too-strict B 59/2000 too-strict difference=-9
+DRAW L75h A 47/2000 too-strict B 48/2000 too-strict difference=-1
+SEEDS Zs mean_difference=2.625 sd=6.653 two_samples=10.663
+LOCKS Zs set=A mean=59.875 sd=10.371 min=47 max=74 one_sample=7.621
+LOCKS Zs set=B mean=57.250 sd=6.714 min=48 max=68 one_sample=7.457
+TWOWAY Zs F=5.896 line=3.787 the-locks-move-it lock_spread=7.361 seed_spread_left=4.705 lock_over_seed_at_most=3.265
+UNSEEN Zs draws=c-h F=5.180 line=5.050 over
+COMP Zt
+DRAW L75a A 94/2000 holds B 92/2000 holds difference=2
+DRAW L75b A 102/2000 holds B 84/2000 holds difference=18
+DRAW L75c A 99/2000 holds B 96/2000 holds difference=3
+DRAW L75d A 89/2000 holds B 83/2000 holds difference=6
+DRAW L75e A 95/2000 holds B 96/2000 holds difference=-1
+DRAW L75f A 85/2000 holds B 104/2000 holds difference=-19
+DRAW L75g A 91/2000 holds B 93/2000 holds difference=-2
+DRAW L75h A 91/2000 holds B 75/2000 too-strict difference=16
+SEEDS Zt mean_difference=2.875 sd=11.519 two_samples=13.236
+LOCKS Zt set=A mean=93.250 sd=5.471 min=85 max=102 one_sample=9.429
+LOCKS Zt set=B mean=90.375 sd=9.180 min=75 max=104 one_sample=9.289
+TWOWAY Zt F=0.721 line=3.787 not-shown lock_spread=0.000 seed_spread_left=8.145 lock_over_seed_at_most=0.930
+UNSEEN Zt draws=c-h F=0.984 line=5.050 under
+COMP Ta
+DRAW L75a A 182/2000 too-generous B 167/2000 too-generous difference=15
+DRAW L75b A 148/2000 too-generous B 150/2000 too-generous difference=-2
+DRAW L75c A 166/2000 too-generous B 163/2000 too-generous difference=3
+DRAW L75d A 186/2000 too-generous B 177/2000 too-generous difference=9
+DRAW L75e A 141/2000 too-generous B 145/2000 too-generous difference=-4
+DRAW L75f A 184/2000 too-generous B 186/2000 too-generous difference=-2
+DRAW L75g A 164/2000 too-generous B 167/2000 too-generous difference=-3
+DRAW L75h A 206/2000 too-generous B 187/2000 too-generous difference=19
+SEEDS Ta mean_difference=4.375 sd=8.911 two_samples=17.635
+LOCKS Ta set=A mean=172.125 sd=21.490 min=141 max=206 one_sample=12.542
+LOCKS Ta set=B mean=167.750 sd=15.332 min=145 max=187 one_sample=12.397
+TWOWAY Ta F=16.552 line=3.787 the-locks-move-it lock_spread=17.571 seed_spread_left=6.301 lock_over_seed_at_most=5.553
+UNSEEN Ta draws=c-h F=17.993 line=5.050 over
+COMP Tn
+DRAW L75a A 175/2000 too-generous B 163/2000 too-generous difference=12
+DRAW L75b A 142/2000 too-generous B 146/2000 too-generous difference=-4
+DRAW L75c A 167/2000 too-generous B 174/2000 too-generous difference=-7
+DRAW L75d A 190/2000 too-generous B 169/2000 too-generous difference=21
+DRAW L75e A 144/2000 too-generous B 142/2000 too-generous difference=2
+DRAW L75f A 175/2000 too-generous B 194/2000 too-generous difference=-19
+DRAW L75g A 167/2000 too-generous B 163/2000 too-generous difference=4
+DRAW L75h A 193/2000 too-generous B 183/2000 too-generous difference=10
+SEEDS Tn mean_difference=2.375 sd=12.455 two_samples=17.541
+LOCKS Tn set=A mean=169.125 sd=18.712 min=142 max=193 one_sample=12.443
+LOCKS Tn set=B mean=166.750 sd=17.466 min=142 max=194 one_sample=12.363
+TWOWAY Tn F=7.447 line=3.787 the-locks-move-it lock_spread=15.813 seed_spread_left=8.807 lock_over_seed_at_most=3.688
+UNSEEN Tn draws=c-h F=5.723 line=5.050 over
+COMP S2
+DRAW L75a A 182/2000 too-generous B 161/2000 too-generous difference=21
+DRAW L75b A 148/2000 too-generous B 146/2000 too-generous difference=2
+DRAW L75c A 180/2000 too-generous B 160/2000 too-generous difference=20
+DRAW L75d A 188/2000 too-generous B 181/2000 too-generous difference=7
+DRAW L75e A 142/2000 too-generous B 147/2000 too-generous difference=-5
+DRAW L75f A 182/2000 too-generous B 200/2000 too-generous difference=-18
+DRAW L75g A 157/2000 too-generous B 165/2000 too-generous difference=-8
+DRAW L75h A 213/2000 too-generous B 192/2000 too-generous difference=21
+SEEDS S2 mean_difference=5.000 sd=14.871 two_samples=17.708
+LOCKS S2 set=A mean=174.000 sd=23.513 min=142 max=213 one_sample=12.604
+LOCKS S2 set=B mean=169.000 sd=20.029 min=146 max=200 one_sample=12.439
+TWOWAY S2 F=7.628 line=3.787 the-locks-move-it lock_spread=19.142 seed_spread_left=10.515 lock_over_seed_at_most=3.734
+UNSEEN S2 draws=c-h F=7.178 line=5.050 over
+COMP S20
+DRAW L75a A 185/2000 too-generous B 167/2000 too-generous difference=18
+DRAW L75b A 139/2000 too-generous B 146/2000 too-generous difference=-7
+DRAW L75c A 172/2000 too-generous B 162/2000 too-generous difference=10
+DRAW L75d A 193/2000 too-generous B 187/2000 too-generous difference=6
+DRAW L75e A 158/2000 too-generous B 147/2000 too-generous difference=11
+DRAW L75f A 178/2000 too-generous B 197/2000 too-generous difference=-19
+DRAW L75g A 177/2000 too-generous B 160/2000 too-generous difference=17
+DRAW L75h A 221/2000 too-generous B 200/2000 too-generous difference=21
+SEEDS S20 mean_difference=7.125 sd=13.705 two_samples=17.839
+LOCKS S20 set=A mean=177.875 sd=24.145 min=139 max=221 one_sample=12.730
+LOCKS S20 set=B mean=170.750 sd=21.352 min=146 max=200 one_sample=12.497
+TWOWAY S20 F=10.062 line=3.787 the-locks-move-it lock_spread=20.629 seed_spread_left=9.691 lock_over_seed_at_most=4.307
+UNSEEN S20 draws=c-h F=8.605 line=5.050 over
+COMP Ck
+DRAW L75a A 120/2000 too-generous B 107/2000 holds difference=13
+DRAW L75b A 91/2000 holds B 97/2000 holds difference=-6
+DRAW L75c A 129/2000 too-generous B 99/2000 holds difference=30
+DRAW L75d A 130/2000 too-generous B 121/2000 too-generous difference=9
+DRAW L75e A 96/2000 holds B 78/2000 too-strict difference=18
+DRAW L75f A 127/2000 too-generous B 130/2000 too-generous difference=-3
+DRAW L75g A 125/2000 too-generous B 117/2000 holds difference=8
+DRAW L75h A 146/2000 too-generous B 128/2000 too-generous difference=18
+SEEDS Ck mean_difference=10.875 sd=11.716 two_samples=14.727
+LOCKS Ck set=A mean=120.500 sd=18.307 min=91 max=146 one_sample=10.641
+LOCKS Ck set=B mean=109.625 sd=17.792 min=78 max=130 one_sample=10.179
+TWOWAY Ck F=8.495 line=3.787 the-locks-move-it lock_spread=16.038 seed_spread_left=8.285 lock_over_seed_at_most=3.948
+UNSEEN Ck draws=c-h F=9.503 line=5.050 over
+COMP In
+DRAW L75a A 202/2000 too-generous B 198/2000 too-generous difference=4
+DRAW L75b A 232/2000 too-generous B 206/2000 too-generous difference=26
+DRAW L75c A 230/2000 too-generous B 209/2000 too-generous difference=21
+DRAW L75d A 289/2000 too-generous B 258/2000 too-generous difference=31
+DRAW L75e A 217/2000 too-generous B 213/2000 too-generous difference=4
+DRAW L75f A 211/2000 too-generous B 200/2000 too-generous difference=11
+DRAW L75g A 208/2000 too-generous B 214/2000 too-generous difference=-6
+DRAW L75h A 296/2000 too-generous B 291/2000 too-generous difference=5
+SEEDS In mean_difference=12.000 sd=12.762 two_samples=20.162
+LOCKS In set=A mean=235.625 sd=36.617 min=202 max=296 one_sample=14.418
+LOCKS In set=B mean=223.625 sd=33.093 min=198 max=291 one_sample=14.093
+TWOWAY In F=28.915 line=3.787 the-locks-move-it lock_spread=33.713 seed_spread_left=9.024 lock_over_seed_at_most=7.366
+UNSEEN In draws=c-h F=31.947 line=5.050 over
+COMP Me
+DRAW L75a A 278/2000 too-generous B 277/2000 too-generous difference=1
+DRAW L75b A 292/2000 too-generous B 262/2000 too-generous difference=30
+DRAW L75c A 288/2000 too-generous B 265/2000 too-generous difference=23
+DRAW L75d A 301/2000 too-generous B 285/2000 too-generous difference=16
+DRAW L75e A 252/2000 too-generous B 271/2000 too-generous difference=-19
+DRAW L75f A 300/2000 too-generous B 286/2000 too-generous difference=14
+DRAW L75g A 279/2000 too-generous B 268/2000 too-generous difference=11
+DRAW L75h A 326/2000 too-generous B 307/2000 too-generous difference=19
+SEEDS Me mean_difference=11.875 sd=15.104 two_samples=22.062
+LOCKS Me set=A mean=289.500 sd=21.488 min=252 max=326 one_sample=15.735
+LOCKS Me set=B mean=277.625 sd=14.774 min=262 max=307 one_sample=15.462
+TWOWAY Me F=4.961 line=3.787 the-locks-move-it lock_spread=15.031 seed_spread_left=10.680 lock_over_seed_at_most=2.982
+UNSEEN Me draws=c-h F=6.569 line=5.050 over
+COMP Mp
+DRAW L75a A 211/2000 too-generous B 197/2000 too-generous difference=14
+DRAW L75b A 228/2000 too-generous B 222/2000 too-generous difference=6
+DRAW L75c A 250/2000 too-generous B 228/2000 too-generous difference=22
+DRAW L75d A 215/2000 too-generous B 191/2000 too-generous difference=24
+DRAW L75e A 222/2000 too-generous B 229/2000 too-generous difference=-7
+DRAW L75f A 212/2000 too-generous B 205/2000 too-generous difference=7
+DRAW L75g A 237/2000 too-generous B 222/2000 too-generous difference=15
+DRAW L75h A 203/2000 too-generous B 210/2000 too-generous difference=-7
+SEEDS Mp mean_difference=9.250 sd=11.829 two_samples=19.695
+LOCKS Mp set=A mean=222.250 sd=15.471 min=203 max=250 one_sample=14.055
+LOCKS Mp set=B mean=213.000 sd=14.422 min=191 max=229 one_sample=13.795
+TWOWAY Mp F=5.394 line=3.787 the-locks-move-it lock_spread=12.398 seed_spread_left=8.364 lock_over_seed_at_most=3.117
+UNSEEN Mp draws=c-h F=4.543 line=5.050 under
+COMP Oh
+DRAW L75a A 168/2000 too-generous B 145/2000 too-generous difference=23
+DRAW L75b A 165/2000 too-generous B 140/2000 too-generous difference=25
+DRAW L75c A 166/2000 too-generous B 164/2000 too-generous difference=2
+DRAW L75d A 212/2000 too-generous B 169/2000 too-generous difference=43
+DRAW L75e A 166/2000 too-generous B 141/2000 too-generous difference=25
+DRAW L75f A 163/2000 too-generous B 154/2000 too-generous difference=9
+DRAW L75g A 160/2000 too-generous B 151/2000 too-generous difference=9
+DRAW L75h A 182/2000 too-generous B 150/2000 too-generous difference=32
+SEEDS Oh mean_difference=21.000 sd=13.575 two_samples=17.268
+LOCKS Oh set=A mean=172.750 sd=17.144 min=160 max=212 one_sample=12.563
+LOCKS Oh set=B mean=151.750 sd=10.389 min=140 max=169 one_sample=11.842
+TWOWAY Oh F=3.361 line=3.787 not-shown lock_spread=10.430 seed_spread_left=9.599 lock_over_seed_at_most=2.422
+UNSEEN Oh draws=c-h F=2.898 line=5.050 under
+COMP Rf
+DRAW L75a A 102/2000 holds B 105/2000 holds difference=-3
+DRAW L75b A 104/2000 holds B 96/2000 holds difference=8
+DRAW L75c A 104/2000 holds B 96/2000 holds difference=8
+DRAW L75d A 106/2000 holds B 88/2000 holds difference=18
+DRAW L75e A 105/2000 holds B 95/2000 holds difference=10
+DRAW L75f A 98/2000 holds B 106/2000 holds difference=-8
+DRAW L75g A 104/2000 holds B 100/2000 holds difference=4
+DRAW L75h A 105/2000 holds B 94/2000 holds difference=11
+SEEDS Rf mean_difference=6.000 sd=8.229 two_samples=13.817
+LOCKS Rf set=A mean=103.500 sd=2.507 min=98 max=106 one_sample=9.907
+LOCKS Rf set=B mean=97.500 sd=5.952 min=88 max=106 one_sample=9.631
+TWOWAY Rf F=0.232 line=3.787 not-shown lock_spread=0.000 seed_spread_left=5.819 lock_over_seed_at_most=0.000
+UNSEEN Rf draws=c-h F=0.181 line=5.050 under
+COMP Mr
+DRAW L75a A 306/2000 too-generous B 282/2000 too-generous difference=24
+DRAW L75b A 273/2000 too-generous B 251/2000 too-generous difference=22
+DRAW L75c A 289/2000 too-generous B 282/2000 too-generous difference=7
+DRAW L75d A 291/2000 too-generous B 271/2000 too-generous difference=20
+DRAW L75e A 272/2000 too-generous B 256/2000 too-generous difference=16
+DRAW L75f A 315/2000 too-generous B 315/2000 too-generous difference=0
+DRAW L75g A 295/2000 too-generous B 254/2000 too-generous difference=41
+DRAW L75h A 324/2000 too-generous B 286/2000 too-generous difference=38
+SEEDS Mr mean_difference=21.000 sd=13.949 two_samples=22.112
+LOCKS Mr set=A mean=295.625 sd=18.608 min=272 max=324 one_sample=15.872
+LOCKS Mr set=B mean=274.625 sd=21.421 min=251 max=315 one_sample=15.392
+TWOWAY Mr F=7.276 line=3.787 the-locks-move-it lock_spread=17.472 seed_spread_left=9.863 lock_over_seed_at_most=3.644
+UNSEEN Mr draws=c-h F=5.425 line=5.050 over
+HEADLINE level=50 Zb both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 Zf both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=50 Zs both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=50 Zt both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=50 Ta both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 Tn both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 S2 both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 S20 both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 Ck both=5 A_only=3 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 In both=7 A_only=0 B_only=1 neither=0 mostly-too-generous
+HEADLINE level=50 Me both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 Mp both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 Oh both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=50 Rf both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=50 Mr both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+CROSS level=50 10/15 Zs Zt Ta Tn S2 S20 In Me Oh Mr
+HEADLINE level=75 Zb both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Zf both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=75 Zs both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=75 Zt both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=75 Ta both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Tn both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 S2 both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 S20 both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Ck both=3 A_only=3 B_only=0 neither=2 split
+HEADLINE level=75 In both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Me both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Mp both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Oh both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+HEADLINE level=75 Rf both=0 A_only=0 B_only=0 neither=8 mostly-not-too-generous
+HEADLINE level=75 Mr both=8 A_only=0 B_only=0 neither=0 mostly-too-generous
+CROSS level=75 10/15 Zs Ta Tn S2 S20 Ck In Me Mp Mr
+ORDERS level=50 observed=10 mean=0.8954 share_at_least=0.000422 more-than-chance
+ORDERS level=75 observed=10 mean=0.7438 share_at_least=0.000198 more-than-chance
+ORDERS level=50+75 observed=20 mean=1.6391 share_at_least=0.000025 more-than-chance
