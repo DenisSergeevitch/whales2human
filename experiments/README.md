@@ -224,6 +224,8 @@ T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-
 
 [T-5072 · Disputed caller labels](still-role/README.md) · [#5277](https://github.com/DenisSergeevitch/whales2human/pull/5277) · Exact deletion bounds for the 15 active pairs.
 
+[T-5928 · A price for premature warnings](../theories/failed/advance-price.md) · [#5928](https://github.com/DenisSergeevitch/whales2human/pull/5928) · [Plan](advance-price/plan.md) · [Program](advance-price/analysis.py) · [Output](advance-price/result.txt). On 4,807 linked tracks 200 ms never wins in either sea. Only 100 ms can win jointly, up to a cost of 31/130 per premature alert.
+
 [T-5072 · Earlier rises](rise-prefix/README.md) · [#5417](https://github.com/DenisSergeevitch/whales2human/pull/5417) · Seven of 18 rises retained half a metre gained before the first listed click.
 
 [T-5550 · Entry timing after an extra click](extra-entries/README.md) · [#5550](https://github.com/DenisSergeevitch/whales2human/pull/5550) · [Sensitivity check](../experiments/extra-entries/edges.md). Separating conversations as proposed on #5550 gives −0.84 to +1.31 percentage points at zero margin and −7.76 to −5.96 at 205 ms. With fixed eligibility, extending the far edges changes the adjusted contrast by −7.86 to −7.22 points, with no evidence of a robust increase or independent behavioral validation.
