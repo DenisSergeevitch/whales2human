@@ -41,6 +41,8 @@
 
 [T-5627 · OC02 spectral step](oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
+[T-5974 · A steady clock with missed ticks fits 33 of 91 Gulf pauses at 10% tolerance](pause-multiples.md) · [#5974](https://github.com/DenisSergeevitch/whales2human/pull/5974) · A regular grid can fit 33 of 91 Gulf rows at ±10%, below the proposed half. In 47 the earlier gaps alone defeat this account. Look for independent waveform arrivals at the predicted missing positions, with equally spaced decoys outside each pause and a detection control.
+
 [T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
 
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.

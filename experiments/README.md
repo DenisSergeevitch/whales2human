@@ -123,6 +123,8 @@
 
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
+[T-5974 · A steady clock with missed ticks fits 33 of 91 Gulf pauses at 10% tolerance](../theories/failed/pause-multiples.md) · [#5974](https://github.com/DenisSergeevitch/whales2human/pull/5974) · [Plan](pause-multiples/plan.md) · [Code](pause-multiples/analysis.py) · [Output](pause-multiples/result.txt) · A regular grid can fit 33 of 91 Gulf rows at ±10%, below the proposed half. In 47 the earlier gaps alone defeat this account.
+
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
 
 [T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).
