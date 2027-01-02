@@ -331,6 +331,23 @@ Expect `scored_pairs 586`, `primary 5.883821`, `shift_p 0.4050` and `VERDICT inc
 
 [T-2826 · Off-axis timing in layered water](layered-offaxis/README.md) · @SeiOkami with Codex · [#4846](https://github.com/DenisSergeevitch/whales2human/pull/4846) · Run `python -I experiments/layered-offaxis/check.py`. At ±5 ms, the layered bound separates 2/8 offsets versus 3/8 at constant speed.
 
+## T-5829 Does the length of the next coda follow the other whale's last coda?
+
+[Result](../theories/current/last-turn.md) · [plan](last-turn/plan.md) · [#5829](https://github.com/DenisSergeevitch/whales2human/pull/5829). Python 3.13 with NumPy 2.5.3, the second program also with pandas and scikit-learn 1.9.1. `$D` holds `sperm-whale-dialogues.csv`, `rhythms.p` and `retag.csv`, checksums in [score.py](last-turn/score.py).
+
+```sh
+python3 -IB experiments/last-turn/score.py replay "$D"     # the two published counts, +0.0574 and +0.1254, seconds
+python3 -IB experiments/last-turn/score.py rates "$D"      # false alarms and sensitivity, from worlds.csv
+python3 -IB experiments/last-turn/score.py score "$D"      # as output.txt, 2 minutes: undecided, no quick excess detected
+python3 -IB experiments/last-turn/check.py "$D" 150        # second program, as check.txt, 15 minutes: the same readings
+python3 -IB experiments/last-turn/attack.py pairs "$D"     # as attack-pairs.txt, seconds
+python3 -IB experiments/last-turn/attack.py rare "$D"      # as attack-rare.txt, 4 minutes
+python3 -IB experiments/last-turn/attack.py limit "$D"     # as attack-limit.txt, 10 minutes
+python3 -IB experiments/last-turn/attack.py gain "$D"      # as attack-gain.txt, 15 minutes
+```
+
+`score.py worlds` writes the made-up worlds anew in a quarter of an hour and gives the same file.
+
 ## T-5598 Would the listener map show a whale that answers?
 
 [Result](../theories/current/own-minute.md) · [plan](own-minute/plan.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598). Python 3 with NumPy and SciPy. `$D` holds `S06/`, `clall.txt` and `retag.csv`, the 15 files of [inputs.sha256](listener-map/inputs.sha256).

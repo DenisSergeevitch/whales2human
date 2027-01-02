@@ -10,6 +10,7 @@ This is the ledger for the work published here. The original researchers collect
 
 | Date | Owner and PR | Work | Sources and use |
 | --- | --- | --- | --- |
+| 2027-01-02 | @rashevskiivv with Claude Code · [#5829](https://github.com/DenisSergeevitch/whales2human/pull/5829) | [T-5829 · The other whale's last coda](theories/current/last-turn.md) | [S01](#s01-dominica-dialogues) of Sharma et al.: all 3,840 rows of `sperm-whale-dialogues.csv` and the class numbers of `rhythms.p`, read from the byte codes. [S19A](#s19a-retagged-deployment) of Assayag et al.: conversation and date. Same pinned checksums. The list of codas that stand twice by @lemonleks. Method repeated from [S5829C](#s5829c-codalab), read as text and not run. 13 days, all used before. Only counts and line numbers published. |
 | 2027-01-01 | @rashevskiivv · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) | T-5595 · [The form of a coda and who calls next](theories/current/next-caller-form.md) | [S01](#s01-dominica-dialogues) at 7228c8e, Sharma, Gero and others with the Dominica Sperm Whale Project: all 3,840 dialogue rows, `rhythms.p` (SHA-256 `cd204bef…`, 3,840 class numbers, read from the opcodes) and `ornaments.p`. [S19A](#s19a-retagged-deployment), Assayag, Gero, Paradise and Diamant: `Tag`, `TsTo`, `Whale` and `Bout`, for the limits of the conversations, and as input of `tools/no_answer.py`. New [S5595L](#s5595l-lachevre-2026-on-the-timing-of-codas): the printed scores. 13 days, all used before. No rows in the diff |
 | 2027-01-02 | @rashevskiivv · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) | [T-5599 · Does the coda finder hide joint starts?](theories/current/overlap-loss.md) | [S08](#s08-hawaiian-array), NOAA PIFSC, HICEAS 2017, cruise 1706: 35 one-minute files of 19 July 2017, phones 3, 4 and 5, read on 1 January 2027, SHA-256 in [far-groups.sha256](experiments/far-groups.sha256), no sound published. Tables and finder of @lemonleks ([#1090](https://github.com/DenisSergeevitch/whales2human/pull/1090)), pulse spacings and pair rules of @svetamorag ([#1475](https://github.com/DenisSergeevitch/whales2human/pull/1475)). Rates by lag on the tags ([S19A](#s19a-retagged-deployment)) from @solucas1. Encounter used before by all of these. |
 | 2027-01-02 | @weals-theater with OpenAI Codex · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) | [T-5759 · Intervening starts on two peak lists](theories/current/paired-openings.md) | Reused [S04](#s04-may-recordings), Gubnitsky et al. (2025), DSWP and Project CETI, on 20 May 2018. Scan the four [pinned](experiments/sensor-shape.sha256) A15/B19 and A16/B21 FLACs separately. Score [#5095's targets](experiments/may-next-start/arrivals.tsv) from the four first-sheet time lists. Separate file terms unclear, no raw material included. |
@@ -7703,6 +7704,13 @@ quiet; −1 is treated as unlabelled) and join them to [S19A](#s19a-retagged-dep
 The labels and their method are Diamant and colleagues'. The bout rule, the
 surrogates and the comparison between labels are ours. The file is not
 redistributed.
+
+## S5829C CodaLab
+
+**raj921** (2026). [CodaLab](https://github.com/raj921/codalab/tree/717ce4bed7e1), a program and a web page, revision `717ce4bed7e1`, not reviewed. It repeats and tests the exchange of length between whales in [S01](#s01-dominica-dialogues), Sharma and others 2024. Found for this project by @makifag in [#2664](https://github.com/DenisSergeevitch/whales2human/pull/2664).
+
+- **Used by** [T-5829](theories/current/last-turn.md): README, `analysis/run_audit.py` read as text and not run, and the numbers in `audit_summary.json` and `run_log.json`. Both published gains come out again in our own program.
+- **Terms:** no licence is stated. Link only, no code, text or table copied.
 
 ## S5068C Cordivari 2026, codas against surrogates
 
