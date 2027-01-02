@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5953 · Three endpoint readers miss together on 208 Gulf insertions and 308 Pacific ones, far above the product of their error rates](common-tail-errors.md) · [#5953](https://github.com/DenisSergeevitch/whales2human/pull/5953) · All three readers missed the last planted arrival 208 times out of 1,149 in the Gulf and 308 out of 991 in the Pacific. Conditional independence predicts 68.85 and 138.24. Score a genuinely separate receiver on the same insertions and measure whether its misses overlap these failures after matching signal conditions.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -275,6 +273,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4574 · Can a quiet control manufacture an apparent reply?](reply-background.md) · @eugeneasib · [#4574](https://github.com/DenisSergeevitch/whales2human/pull/4574) · Synthetic test. Measure background classification errors before interpreting a paired excess.
 
 [T-5044 · What can we infer about dives when some rhythms go unread?](unread-orders.md) · @eugeneasib · [#5044](https://github.com/DenisSergeevitch/whales2human/pull/5044). Keep stratified counts of movements among unread cases and check which order totals are independently known. The [audit comparison](../../experiments/unread-orders/audit.md) checks which reference counts would guarantee the margin without linking individual orders and dives.
+
+[T-5953 · Three endpoint readers miss together on 208 Gulf insertions and 308 Pacific ones, far above the product of their error rates](common-tail-errors.md) · [#5953](https://github.com/DenisSergeevitch/whales2human/pull/5953) · All three readers missed the last planted arrival 208 times out of 1,149 in the Gulf and 308 out of 991 in the Pacific. Conditional independence predicts 68.85 and 138.24. Score a genuinely separate receiver on the same insertions and measure whether its misses overlap these failures after matching signal conditions.
 
 [T-5172 · Can choosing a reader for each signal preserve both orders?](signal-choice.md) · @eugeneasib with OpenAI Codex · [#5172](https://github.com/DenisSergeevitch/whales2human/pull/5172). At equal delays C25 gave 5 forward reports versus 226 reverse on 240 synthetic P5 pairs. In 18 of 36 conditions even perfect selection among the three fixed outputs fell short of 90% paired recovery. Where do all three readers lack a correct option? [Reproduction](../../experiments/signal-choice/README.md).
 
