@@ -1193,6 +1193,7 @@ def eval_diel_comparison(s_rows: list[dict], r_rows: list[dict], rng: random.Ran
     # 2. True ISO-week-block clustered exchangeability permutation (whole-week slow<->regular swap sign-flip)
     wk_deltas_wt = []
     wk_deltas_eq = []
+    wt_sum = 0.0
     for w in sorted(by_wk):
         items_w = by_wk[w]
         s_w = [1.0 if ng else 0.0 for is_s, ng in items_w if is_s]
@@ -1202,8 +1203,11 @@ def eval_diel_comparison(s_rows: list[dict], r_rows: list[dict], rng: random.Ran
             wt = len(s_w) * len(r_w) / (len(s_w) + len(r_w))
             wk_deltas_wt.append(wt * dw)
             wk_deltas_eq.append(dw)
+            wt_sum += wt
     obs_wk_wt = math.fsum(wk_deltas_wt)
     obs_wk_eq = math.fsum(wk_deltas_eq)
+    diff_wk_blk = obs_wk_wt / wt_sum if wt_sum > 0.0 else math.nan
+    diff_wk_eq = obs_wk_eq / len(wk_deltas_eq) if wk_deltas_eq else math.nan
     exc_blk_wt = sum(1 for _ in range(p_draws) if abs(math.fsum(v if rng.randrange(2) else -v for v in wk_deltas_wt)) >= abs(obs_wk_wt) - 1e-12)
     exc_blk_eq = sum(1 for _ in range(p_draws) if abs(math.fsum(v if rng.randrange(2) else -v for v in wk_deltas_eq)) >= abs(obs_wk_eq) - 1e-12)
     p_blk_wt = (exc_blk_wt + 1) / (p_draws + 1)
@@ -1213,7 +1217,9 @@ def eval_diel_comparison(s_rows: list[dict], r_rows: list[dict], rng: random.Ran
         "n_slow": tot_s, "night_slow": ns_s, "r_slow": diel_r([t["utc_h"] for t in s_rows]),
         "n_reg": tot_r, "night_reg": ns_r, "r_reg": diel_r([t["utc_h"] for t in r_rows]),
         "diff": diff_ns, "ci": (lo_ns, hi_ns),
-        "p_wk_blk": p_blk_wt, "p_wk_eq": p_blk_eq, "p_within_wk": p_within,
+        "diff_wk_blk": diff_wk_blk, "p_wk_blk": p_blk_wt,
+        "diff_wk_eq": diff_wk_eq, "p_wk_eq": p_blk_eq,
+        "p_within_wk": p_within,
         "mixed_wks": len(wk_deltas_eq),
         "pst_q_slow": [sum(1 for t in s_rows if pst_quadrant(t["utc_h"]) == q) for q in range(4)],
         "pst_q_reg": [sum(1 for t in r_rows if pst_quadrant(t["utc_h"]) == q) for q in range(4)],
@@ -2558,7 +2564,9 @@ def run_pipeline(root: pathlib.Path = ROOT) -> tuple[list[str], dict]:
             f"C3_DIEL scope={dname} n_slow={dr['n_slow']} night_slow={fmt_f(dr['night_slow'])} r_slow={fmt_f(dr['r_slow'])} "
             f"n_reg={dr['n_reg']} night_reg={fmt_f(dr['night_reg'])} r_reg={fmt_f(dr['r_reg'])} "
             f"diff_night={fmt_f(dr['diff'], 6, True)} ci={fmt_f(dr['ci'][0], 6, True)},{fmt_f(dr['ci'][1], 6, True)} "
-            f"p_wk_blk={fmt_f(dr['p_wk_blk'])} p_wk_eq={fmt_f(dr['p_wk_eq'])} p_within_wk={fmt_f(dr['p_within_wk'])} mixed_wks={dr['mixed_wks']} "
+            f"diff_wk_blk={fmt_f(dr['diff_wk_blk'], 6, True)} p_wk_blk={fmt_f(dr['p_wk_blk'])} "
+            f"diff_wk_eq={fmt_f(dr['diff_wk_eq'], 6, True)} p_wk_eq={fmt_f(dr['p_wk_eq'])} "
+            f"p_within_wk={fmt_f(dr['p_within_wk'])} mixed_wks={dr['mixed_wks']} "
             f"pst_q_slow={','.join(str(x) for x in dr['pst_q_slow'])} pst_q_reg={','.join(str(x) for x in dr['pst_q_reg'])}"
         )
 
@@ -2659,16 +2667,43 @@ def run_pipeline(root: pathlib.Path = ROOT) -> tuple[list[str], dict]:
         b1 = [s["spacing_ms"] for s in slg if 1.1 <= s["pace_s"] < 1.3]
         b2 = [s["spacing_ms"] for s in slg if 1.3 <= s["pace_s"] < 1.6]
         b3 = [s["spacing_ms"] for s in slg if 1.6 <= s["pace_s"] <= 2.5]
+        b1_wk = collections.defaultdict(list)
+        b2_wk = collections.defaultdict(list)
+        b3_wk = collections.defaultdict(list)
+        for s in slg:
+            if 1.1 <= s["pace_s"] < 1.3:
+                b1_wk[s["iso_week"]].append(s["spacing_ms"])
+            elif 1.3 <= s["pace_s"] < 1.6:
+                b2_wk[s["iso_week"]].append(s["spacing_ms"])
+            elif 1.6 <= s["pace_s"] <= 2.5:
+                b3_wk[s["iso_week"]].append(s["spacing_ms"])
+        c1_lo, c1_hi, _ = boot_one_sample(dict(b1_wk), median, rng_c4)
+        c2_lo, c2_hi, _ = boot_one_sample(dict(b2_wk), median, rng_c4)
+        c3_lo, c3_hi, _ = boot_one_sample(dict(b3_wk), median, rng_c4)
         lines.append(
             f"C4_SLOW_TEMPO_IPI scope={gname} n_large={len(slg)} rho={fmt_f(rho_v, 6, True)} ci={fmt_f(lo_v, 6, True)},{fmt_f(hi_v, 6, True)} "
-            f"p_perm={fmt_f(p_r)} n_11_13={len(b1)} med_11_13={fmt_f(median(b1), 4)} "
-            f"n_13_16={len(b2)} med_13_16={fmt_f(median(b2), 4)} n_16_25={len(b3)} med_16_25={fmt_f(median(b3), 4)}"
+            f"p_perm={fmt_f(p_r)} n_11_13={len(b1)} med_11_13={fmt_f(median(b1), 4)} ci_11_13={fmt_f(c1_lo, 4)},{fmt_f(c1_hi, 4)} "
+            f"n_13_16={len(b2)} med_13_16={fmt_f(median(b2), 4)} ci_13_16={fmt_f(c2_lo, 4)},{fmt_f(c2_hi, 4)} "
+            f"n_16_25={len(b3)} med_16_25={fmt_f(median(b3), 4)} ci_16_25={fmt_f(c3_lo, 4)},{fmt_f(c3_hi, 4)}"
         )
 
     def eval_sameday_sr_match(s_by_day: dict[str, list[float]], r_by_day: dict[str, list[float]], rng: random.Random) -> dict:
+        slow_lg_days = len(s_by_day)
+        slow_lg_trains = sum(len(v) for v in s_by_day.values())
         common = sorted(set(s_by_day) & set(r_by_day))
         if not common:
-            return {"days": 0, "obs": math.nan, "null_mean": math.nan, "excess": math.nan, "p_upper": math.nan}
+            return {
+                "days": 0, "slow_lg_days": slow_lg_days, "slow_lg_trains": slow_lg_trains,
+                "slow_matched": 0, "reg_matched": 0, "slow_unmatched": slow_lg_trains, "unmatched_days": slow_lg_days,
+                "pair_hits": 0, "pair_total": 0, "obs_pooled": math.nan,
+                "obs": math.nan, "null_mean": math.nan, "excess": math.nan, "p_upper": math.nan,
+            }
+
+        slow_matched = sum(len(s_by_day[d]) for d in common)
+        reg_matched = sum(len(r_by_day[d]) for d in common)
+        pair_hits = sum(1 for d in common for a in s_by_day[d] for b in r_by_day[d] if abs(a - b) < ALIKE_MS)
+        pair_total = sum(len(s_by_day[d]) * len(r_by_day[d]) for d in common)
+        obs_pooled = pair_hits / pair_total if pair_total > 0 else math.nan
 
         def match_rate(day_pairs):
             return mean([sum(1 for a in sv for b in rv if abs(a - b) < ALIKE_MS) / (len(sv) * len(rv)) for sv, rv in day_pairs])
@@ -2690,7 +2725,13 @@ def run_pipeline(root: pathlib.Path = ROOT) -> tuple[list[str], dict]:
             null_vals.append(nv)
             if nv >= obs - 1e-12:
                 exc += 1
-        return {"days": len(common), "obs": obs, "null_mean": mean(null_vals), "excess": obs - mean(null_vals), "p_upper": (exc + 1) / (P_PERM + 1)}
+        return {
+            "days": len(common), "slow_lg_days": slow_lg_days, "slow_lg_trains": slow_lg_trains,
+            "slow_matched": slow_matched, "reg_matched": reg_matched,
+            "slow_unmatched": slow_lg_trains - slow_matched, "unmatched_days": slow_lg_days - len(common),
+            "pair_hits": pair_hits, "pair_total": pair_total, "obs_pooled": obs_pooled,
+            "obs": obs, "null_mean": mean(null_vals), "excess": obs - mean(null_vals), "p_upper": (exc + 1) / (P_PERM + 1),
+        }
 
     s_lg_day = collections.defaultdict(list)
     for s in slow_joined:
@@ -2707,8 +2748,10 @@ def run_pipeline(root: pathlib.Path = ROOT) -> tuple[list[str], dict]:
     sr_match_h3 = eval_sameday_sr_match({d: v for d, v in s_lg_day.items() if hydrophone_of(d) == 3}, {d: v for d, v in r_lg_day.items() if hydrophone_of(d) == 3}, rng_c4)
     for mname, mr in (("all_2326", sr_match_all), ("no_h3_anom", sr_match_noanom), ("H2_2023_2024", sr_match_h2), ("H3", sr_match_h3)):
         lines.append(
-            f"C4_SAMEDAY_SR_IPI scope={mname} days={mr['days']} obs={fmt_f(mr['obs'])} "
-            f"null_mean={fmt_f(mr['null_mean'])} excess={fmt_f(mr['excess'], 6, True)} p_upper={fmt_f(mr['p_upper'])}"
+            f"C4_SAMEDAY_SR_IPI scope={mname} days={mr['days']} slow_lg_days={mr['slow_lg_days']} slow_lg_trains={mr['slow_lg_trains']} "
+            f"slow_matched={mr['slow_matched']} reg_matched={mr['reg_matched']} slow_unmatched={mr['slow_unmatched']} unmatched_days={mr['unmatched_days']} "
+            f"pair_hits={mr['pair_hits']} pair_total={mr['pair_total']} obs_pooled={fmt_f(mr['obs_pooled'])} "
+            f"obs={fmt_f(mr['obs'])} null_mean={fmt_f(mr['null_mean'])} excess={fmt_f(mr['excess'], 6, True)} p_upper={fmt_f(mr['p_upper'])}"
         )
 
     # C5: Temporal adjacency (all strata INCLUDING no_cross_midnight nulls, full cross-midnight counts, day-weighted shares)
@@ -2991,7 +3034,8 @@ def run_pipeline(root: pathlib.Path = ROOT) -> tuple[list[str], dict]:
     lines.append(
         f"PH_C3_DIEL_CLEAN n_slow={dr_cl['n_slow']} night_slow={fmt_f(dr_cl['night_slow'])} n_reg={dr_cl['n_reg']} night_reg={fmt_f(dr_cl['night_reg'])} "
         f"diff_night={fmt_f(dr_cl['diff'], 6, True)} ci={fmt_f(dr_cl['ci'][0], 6, True)},{fmt_f(dr_cl['ci'][1], 6, True)} "
-        f"p_wk_blk={fmt_f(dr_cl['p_wk_blk'])} p_within_wk={fmt_f(dr_cl['p_within_wk'])}"
+        f"diff_wk_blk={fmt_f(dr_cl['diff_wk_blk'], 6, True)} p_wk_blk={fmt_f(dr_cl['p_wk_blk'])} "
+        f"diff_wk_eq={fmt_f(dr_cl['diff_wk_eq'], 6, True)} p_wk_eq={fmt_f(dr_cl['p_wk_eq'])} p_within_wk={fmt_f(dr_cl['p_within_wk'])}"
     )
     c6_cl = run_c6_block([r for r in c5_1800["recs"] if not r["s"]["missed_screen"]], rng_ph, allow_cross_adj=True)
     lines.append(

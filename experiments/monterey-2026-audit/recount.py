@@ -494,22 +494,29 @@ def diel_eval(srs: list, rrs: list, rng: random.Random) -> dict:
 
     # 2. Whole-ISO-week block clustered exchangeability sign-flip (weighted and equal-week)
     d_wt, d_eq = [], []
+    w_tot = 0.0
     for w in sorted(bw):
         sw = [1.0 if b else 0.0 for a, b in bw[w] if a]
         rw = [1.0 if b else 0.0 for a, b in bw[w] if not a]
         if sw and rw:
             dw = avg(sw) - avg(rw)
-            d_wt.append((len(sw) * len(rw) / (len(sw) + len(rw))) * dw)
+            wt = len(sw) * len(rw) / (len(sw) + len(rw))
+            d_wt.append(wt * dw)
             d_eq.append(dw)
+            w_tot += wt
     ow = math.fsum(d_wt)
     oe = math.fsum(d_eq)
+    df_blk = ow / w_tot if w_tot > 0.0 else math.nan
+    df_eq = oe / len(d_eq) if d_eq else math.nan
     ewt = sum(1 for _ in range(2000) if abs(math.fsum(v if rng.randrange(2) else -v for v in d_wt)) >= abs(ow) - 1e-12)
     eeq = sum(1 for _ in range(2000) if abs(math.fsum(v if rng.randrange(2) else -v for v in d_eq)) >= abs(oe) - 1e-12)
     return {
         "ts_n": ts_n, "ns_s": ns_s, "rs": circ_r([x[10] for x in srs]),
         "tr_n": tr_n, "ns_r": ns_r, "rr": circ_r([x[10] for x in rrs]),
         "df": df, "ci": ci,
-        "p_wk_blk": (ewt + 1) / 2001, "p_wk_eq": (eeq + 1) / 2001, "p_within_wk": p_within,
+        "df_blk": df_blk, "p_wk_blk": (ewt + 1) / 2001,
+        "df_eq": df_eq, "p_wk_eq": (eeq + 1) / 2001,
+        "p_within_wk": p_within,
         "mixed_wks": len(d_eq),
         "qs": [sum(1 for x in srs if pst_q(x[10]) == q) for q in range(4)],
         "qr": [sum(1 for x in rrs if pst_q(x[10]) == q) for q in range(4)],
@@ -1764,7 +1771,9 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             f"C3_DIEL scope={dn_l} n_slow={dr['ts_n']} night_slow={fmt(dr['ns_s'])} r_slow={fmt(dr['rs'])} "
             f"n_reg={dr['tr_n']} night_reg={fmt(dr['ns_r'])} r_reg={fmt(dr['rr'])} "
             f"diff_night={fmt(dr['df'], 6, True)} ci={fmt(dr['ci'][0], 6, True)},{fmt(dr['ci'][1], 6, True)} "
-            f"p_wk_blk={fmt(dr['p_wk_blk'])} p_wk_eq={fmt(dr['p_wk_eq'])} p_within_wk={fmt(dr['p_within_wk'])} mixed_wks={dr['mixed_wks']} "
+            f"diff_wk_blk={fmt(dr['df_blk'], 6, True)} p_wk_blk={fmt(dr['p_wk_blk'])} "
+            f"diff_wk_eq={fmt(dr['df_eq'], 6, True)} p_wk_eq={fmt(dr['p_wk_eq'])} "
+            f"p_within_wk={fmt(dr['p_within_wk'])} mixed_wks={dr['mixed_wks']} "
             f"pst_q_slow={','.join(str(v) for v in dr['qs'])} pst_q_reg={','.join(str(v) for v in dr['qr'])}"
         )
 
@@ -1843,10 +1852,24 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         b1 = [s[6] for s in slg if 1.1 <= s[4] < 1.3]
         b2 = [s[6] for s in slg if 1.3 <= s[4] < 1.6]
         b3 = [s[6] for s in slg if 1.6 <= s[4] <= 2.5]
+        b1w = collections.defaultdict(list)
+        b2w = collections.defaultdict(list)
+        b3w = collections.defaultdict(list)
+        for s in slg:
+            if 1.1 <= s[4] < 1.3:
+                b1w[s[9]].append(s[6])
+            elif 1.3 <= s[4] < 1.6:
+                b2w[s[9]].append(s[6])
+            elif 1.6 <= s[4] <= 2.5:
+                b3w[s[9]].append(s[6])
+        c1 = blk_boot_fn(dict(b1w), med, rng_c4)
+        c2 = blk_boot_fn(dict(b2w), med, rng_c4)
+        c3 = blk_boot_fn(dict(b3w), med, rng_c4)
         out.append(
             f"C4_SLOW_TEMPO_IPI scope={gn} n_large={len(slg)} rho={fmt(rv, 6, True)} ci={fmt(ci[0], 6, True)},{fmt(ci[1], 6, True)} "
-            f"p_perm={fmt((ex + 1) / 2001)} n_11_13={len(b1)} med_11_13={fmt(med(b1), 4)} "
-            f"n_13_16={len(b2)} med_13_16={fmt(med(b2), 4)} n_16_25={len(b3)} med_16_25={fmt(med(b3), 4)}"
+            f"p_perm={fmt((ex + 1) / 2001)} n_11_13={len(b1)} med_11_13={fmt(med(b1), 4)} ci_11_13={fmt(c1[0], 4)},{fmt(c1[1], 4)} "
+            f"n_13_16={len(b2)} med_13_16={fmt(med(b2), 4)} ci_13_16={fmt(c2[0], 4)},{fmt(c2[1], 4)} "
+            f"n_16_25={len(b3)} med_16_25={fmt(med(b3), 4)} ci_16_25={fmt(c3[0], 4)},{fmt(c3[1], 4)}"
         )
 
     s_dmap = collections.defaultdict(list)
@@ -1859,7 +1882,14 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             r_dmap[r[1]].append(r[6])
 
     def sr_match(sm_d, rm_d):
+        sl_days = len(sm_d)
+        sl_tr = sum(len(v) for v in sm_d.values())
         cm = sorted(set(sm_d) & set(rm_d))
+        sl_m = sum(len(sm_d[d]) for d in cm)
+        rg_m = sum(len(rm_d[d]) for d in cm)
+        ph = sum(1 for d in cm for a in sm_d[d] for b in rm_d[d] if abs(a - b) < 0.15)
+        pt = sum(len(sm_d[d]) * len(rm_d[d]) for d in cm)
+        op = ph / pt if pt else math.nan
         def rate(prs):
             return avg([sum(1 for a in sv for b in rv if abs(a - b) < 0.15) / (len(sv) * len(rv)) for sv, rv in prs])
         obs = rate([(sm_d[d], rm_d[d]) for d in cm])
@@ -1875,14 +1905,24 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             v = rate(ps); nv.append(v)
             if v >= obs - 1e-12:
                 ex += 1
-        return len(cm), obs, avg(nv), obs - avg(nv), (ex + 1) / 2001
+        return {
+            "days": len(cm), "sl_days": sl_days, "sl_tr": sl_tr,
+            "sl_m": sl_m, "rg_m": rg_m, "sl_u": sl_tr - sl_m, "u_days": sl_days - len(cm),
+            "ph": ph, "pt": pt, "op": op,
+            "obs": obs, "nm": avg(nv), "exc": obs - avg(nv), "pu": (ex + 1) / 2001,
+        }
 
     sr_all = sr_match(s_dmap, r_dmap)
     sr_na = sr_match({d: v for d, v in s_dmap.items() if not is_anom_dt(d)}, {d: v for d, v in r_dmap.items() if not is_anom_dt(d)})
     sr_h2 = sr_match({d: v for d, v in s_dmap.items() if hyd_id(d) == 2}, {d: v for d, v in r_dmap.items() if hyd_id(d) == 2})
     sr_h3 = sr_match({d: v for d, v in s_dmap.items() if hyd_id(d) == 3}, {d: v for d, v in r_dmap.items() if hyd_id(d) == 3})
     for mn, mv in (("all_2326", sr_all), ("no_h3_anom", sr_na), ("H2_2023_2024", sr_h2), ("H3", sr_h3)):
-        out.append(f"C4_SAMEDAY_SR_IPI scope={mn} days={mv[0]} obs={fmt(mv[1])} null_mean={fmt(mv[2])} excess={fmt(mv[3], 6, True)} p_upper={fmt(mv[4])}")
+        out.append(
+            f"C4_SAMEDAY_SR_IPI scope={mn} days={mv['days']} slow_lg_days={mv['sl_days']} slow_lg_trains={mv['sl_tr']} "
+            f"slow_matched={mv['sl_m']} reg_matched={mv['rg_m']} slow_unmatched={mv['sl_u']} unmatched_days={mv['u_days']} "
+            f"pair_hits={mv['ph']} pair_total={mv['pt']} obs_pooled={fmt(mv['op'])} "
+            f"obs={fmt(mv['obs'])} null_mean={fmt(mv['nm'])} excess={fmt(mv['exc'], 6, True)} p_upper={fmt(mv['pu'])}"
+        )
 
     # Module C5 (using independent DayTimelineIndex binary-search engine + period-clipped Null 1b)
     rng_c5 = random.Random(260204)
@@ -2203,7 +2243,7 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         n_missed / len(sl_join), c2_bm, rh, rhci, rt, rtci,
         sa_[0], sa_[1], sa_[2], s2_[0], s3_[0],
         da_["df"], da_["ci"], da_["p_wk_blk"],
-        sfd, sfci, sr_all[3], sr_all[4],
+        sfd, sfci, sr_all["exc"], sr_all["pu"],
         c5_18["exs"], c5_18["cex"], c5_18["pwp"], c5_18["exc"], c5_18["pc"], c5_24["exs"], c5_24["exc"],
         c5_18["atw"], c5_18["cas"], c5_18["p_sf"], c5_24["atw"],
     )
@@ -2265,7 +2305,8 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     out.append(
         f"PH_C3_DIEL_CLEAN n_slow={dr_c['ts_n']} night_slow={fmt(dr_c['ns_s'])} n_reg={dr_c['tr_n']} night_reg={fmt(dr_c['ns_r'])} "
         f"diff_night={fmt(dr_c['df'], 6, True)} ci={fmt(dr_c['ci'][0], 6, True)},{fmt(dr_c['ci'][1], 6, True)} "
-        f"p_wk_blk={fmt(dr_c['p_wk_blk'])} p_within_wk={fmt(dr_c['p_within_wk'])}"
+        f"diff_wk_blk={fmt(dr_c['df_blk'], 6, True)} p_wk_blk={fmt(dr_c['p_wk_blk'])} "
+        f"diff_wk_eq={fmt(dr_c['df_eq'], 6, True)} p_wk_eq={fmt(dr_c['p_wk_eq'])} p_within_wk={fmt(dr_c['p_within_wk'])}"
     )
     c6cl = run_c6([r for r in c5_18["recs"] if not r[0][17]], rng_ph, cross_adj=True)
     out.append(

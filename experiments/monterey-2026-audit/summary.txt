@@ -237,8 +237,8 @@ C3_WINDOW scope=H2_2023_2024 counted_days=572 slow_days=87 fetched=2204 slow=490
 C3_WINDOW scope=H3_pre counted_days=134 slow_days=23 fetched=522 slow=171 slow_share=0.327586
 C3_WINDOW scope=H3_anom counted_days=178 slow_days=118 fetched=2275 slow=793 slow_share=0.348571
 C3_WINDOW scope=H3_post counted_days=275 slow_days=77 fetched=1818 slow=444 slow_share=0.244224
-C3_DIEL scope=all_2326 n_slow=1898 night_slow=0.365648 r_slow=0.183914 n_reg=4921 night_reg=0.378988 r_reg=0.189385 diff_night=-0.013340 ci=-0.070167,+0.043528 p_wk_blk=0.937531 p_wk_eq=0.911044 p_within_wk=0.580210 mixed_wks=99 pst_q_slow=347,613,571,367 pst_q_reg=808,1610,1490,1013
-C3_DIEL scope=mixed_days n_slow=1821 night_slow=0.361889 r_slow=0.193990 n_reg=3591 night_reg=0.376218 r_reg=0.196099 diff_night=-0.014329 ci=-0.067893,+0.036659 p_wk_blk=0.820090 p_wk_eq=0.970515 p_within_wk=0.646677 mixed_wks=98 pst_q_slow=337,602,542,340 pst_q_reg=612,1152,1114,713
+C3_DIEL scope=all_2326 n_slow=1898 night_slow=0.365648 r_slow=0.183914 n_reg=4921 night_reg=0.378988 r_reg=0.189385 diff_night=-0.013340 ci=-0.070167,+0.043528 diff_wk_blk=+0.002303 p_wk_blk=0.937531 diff_wk_eq=-0.003316 p_wk_eq=0.911044 p_within_wk=0.580210 mixed_wks=99 pst_q_slow=347,613,571,367 pst_q_reg=808,1610,1490,1013
+C3_DIEL scope=mixed_days n_slow=1821 night_slow=0.361889 r_slow=0.193990 n_reg=3591 night_reg=0.376218 r_reg=0.196099 diff_night=-0.014329 ci=-0.067893,+0.036659 diff_wk_blk=+0.005595 p_wk_blk=0.820090 diff_wk_eq=+0.001117 p_wk_eq=0.970515 p_within_wk=0.646677 mixed_wks=98 pst_q_slow=337,602,542,340 pst_q_reg=612,1152,1114,713
 C4_IPI_BY_PACE scope=all_2326 band=fast n=975 loud=563 spaced=129 large=60 anom_85_90=25 small=69 large_of_loud=0.106572 anom_of_large=0.416667 med_large=8.7041
 C4_IPI_BY_PACE scope=all_2326 band=middle n=1760 loud=1432 spaced=521 large=290 anom_85_90=124 small=231 large_of_loud=0.202514 anom_of_large=0.427586 med_large=8.4992
 C4_IPI_BY_PACE scope=all_2326 band=reg_slow n=2186 loud=1854 spaced=640 large=364 anom_85_90=208 small=276 large_of_loud=0.196332 anom_of_large=0.571429 med_large=8.6681
@@ -272,15 +272,15 @@ C4_LARGE_CONTRAST scope=H3_other name=slow_vs_fast slow_rate=0.187377 other_rate
 C4_LARGE_CONTRAST scope=H3_other name=slow_vs_reg_slow slow_rate=0.187377 other_rate=0.238390 diff=-0.051013 ci=-0.118677,+0.006604
 C4_LARGE_CONTRAST scope=clean_1888 name=slow_vs_fast slow_rate=0.218935 other_rate=0.106572 diff=+0.112363 ci=+0.070926,+0.153184
 C4_LARGE_CONTRAST scope=clean_1888 name=slow_vs_reg_slow slow_rate=0.218935 other_rate=0.196332 diff=+0.022603 ci=-0.011184,+0.056940
-C4_SLOW_TEMPO_IPI scope=all_2326 n_large=333 rho=+0.073689 ci=-0.061424,+0.213784 p_perm=0.175412 n_11_13=123 med_11_13=8.7160 n_13_16=144 med_13_16=8.7125 n_16_25=66 med_16_25=8.8012
-C4_SLOW_TEMPO_IPI scope=clean_1888 n_large=333 rho=+0.073689 ci=-0.059100,+0.213546 p_perm=0.179910 n_11_13=123 med_11_13=8.7160 n_13_16=144 med_13_16=8.7125 n_16_25=66 med_16_25=8.8012
-C4_SLOW_TEMPO_IPI scope=H2_2023_2024 n_large=68 rho=+0.066191 ci=-0.153452,+0.328351 p_perm=0.551724 n_11_13=22 med_11_13=8.6625 n_13_16=36 med_13_16=8.6051 n_16_25=10 med_16_25=8.7506
-C4_SLOW_TEMPO_IPI scope=H3 n_large=265 rho=+0.083879 ci=-0.078123,+0.238948 p_perm=0.185407 n_11_13=101 med_11_13=8.7278 n_13_16=108 med_13_16=8.7344 n_16_25=56 med_16_25=8.8012
-C4_SLOW_TEMPO_IPI scope=no_h3_anom n_large=163 rho=-0.020264 ci=-0.183107,+0.166035 p_perm=0.789105 n_11_13=50 med_11_13=8.7171 n_13_16=79 med_13_16=8.6654 n_16_25=34 med_16_25=8.7130
-C4_SAMEDAY_SR_IPI scope=all_2326 days=113 obs=0.587433 null_mean=0.359529 excess=+0.227905 p_upper=0.000500
-C4_SAMEDAY_SR_IPI scope=no_h3_anom days=68 obs=0.590647 null_mean=0.299079 excess=+0.291568 p_upper=0.000500
-C4_SAMEDAY_SR_IPI scope=H2_2023_2024 days=26 obs=0.749257 null_mean=0.277256 excess=+0.472001 p_upper=0.000500
-C4_SAMEDAY_SR_IPI scope=H3 days=87 obs=0.539072 null_mean=0.385327 excess=+0.153745 p_upper=0.000500
+C4_SLOW_TEMPO_IPI scope=all_2326 n_large=333 rho=+0.073689 ci=-0.061424,+0.213784 p_perm=0.175412 n_11_13=123 med_11_13=8.7160 ci_11_13=8.6835,8.7746 n_13_16=144 med_13_16=8.7125 ci_13_16=8.6632,8.7744 n_16_25=66 med_16_25=8.8012 ci_16_25=8.7130,8.8460
+C4_SLOW_TEMPO_IPI scope=clean_1888 n_large=333 rho=+0.073689 ci=-0.060211,+0.208334 p_perm=0.157421 n_11_13=123 med_11_13=8.7160 ci_11_13=8.6835,8.7846 n_13_16=144 med_13_16=8.7125 ci_13_16=8.6601,8.7744 n_16_25=66 med_16_25=8.8012 ci_16_25=8.7086,8.8460
+C4_SLOW_TEMPO_IPI scope=H2_2023_2024 n_large=68 rho=+0.066191 ci=-0.140207,+0.315777 p_perm=0.519740 n_11_13=22 med_11_13=8.6625 ci_11_13=8.2219,8.7738 n_13_16=36 med_13_16=8.6051 ci_13_16=8.0396,8.7807 n_16_25=10 med_16_25=8.7506 ci_16_25=8.2740,8.8731
+C4_SLOW_TEMPO_IPI scope=H3 n_large=265 rho=+0.083879 ci=-0.076222,+0.243633 p_perm=0.189905 n_11_13=101 med_11_13=8.7278 ci_11_13=8.6940,8.8165 n_13_16=108 med_13_16=8.7344 ci_13_16=8.6879,8.7814 n_16_25=56 med_16_25=8.8012 ci_16_25=8.7173,8.8550
+C4_SLOW_TEMPO_IPI scope=no_h3_anom n_large=163 rho=-0.020264 ci=-0.191793,+0.159826 p_perm=0.791104 n_11_13=50 med_11_13=8.7171 ci_11_13=8.6222,8.8068 n_13_16=79 med_13_16=8.6654 ci_13_16=8.5111,8.7799 n_16_25=34 med_16_25=8.7130 ci_16_25=8.5565,8.8389
+C4_SAMEDAY_SR_IPI scope=all_2326 days=113 slow_lg_days=143 slow_lg_trains=333 slow_matched=258 reg_matched=350 slow_unmatched=75 unmatched_days=30 pair_hits=421 pair_total=763 obs_pooled=0.551769 obs=0.587433 null_mean=0.360708 excess=+0.226726 p_upper=0.000500
+C4_SAMEDAY_SR_IPI scope=no_h3_anom days=68 slow_lg_days=80 slow_lg_trains=163 slow_matched=140 reg_matched=221 slow_unmatched=23 unmatched_days=12 pair_hits=243 pair_total=439 obs_pooled=0.553531 obs=0.590647 null_mean=0.299351 excess=+0.291296 p_upper=0.000500
+C4_SAMEDAY_SR_IPI scope=H2_2023_2024 days=26 slow_lg_days=34 slow_lg_trains=68 slow_matched=53 reg_matched=62 slow_unmatched=15 unmatched_days=8 pair_hits=100 pair_total=137 obs_pooled=0.729927 obs=0.749257 null_mean=0.274400 excess=+0.474857 p_upper=0.000500
+C4_SAMEDAY_SR_IPI scope=H3 days=87 slow_lg_days=109 slow_lg_trains=265 slow_matched=205 reg_matched=288 slow_unmatched=60 unmatched_days=22 pair_hits=321 pair_total=626 obs_pooled=0.512780 obs=0.539072 null_mean=0.384843 excess=+0.154229 p_upper=0.000500
 C5_DAY_TYPES slow_days=305 mixed_days=285 slow_only_days=20 slow_trains_on_mixed=1821 slow_trains_on_slow_only=77 share_on_mixed=0.959431
 C5_ADJ label=all_1898 W=1800 n=1898 overlaps=2 cross_pairs=50 cross_trains=40 cross_only=25 br=277 fo=393 po=284 iso=944 any=0.502634 ci_any=0.454270,0.553546 has_next=0.353003 has_prev=0.295574 any_dw=0.536861 has_next_dw=0.399731 has_prev_dw=0.337913 nearest_next_sh=0.566038 asym_tw=+0.057429 ci_asym=+0.025370,+0.087034 p_sf=0.001000 p_sf_exact=0.000573 asym_dw=+0.061818 ci_asym_dw=+0.023155,+0.099481 p_sf_dw=0.002999
 C5_NULLS label=all_1898 W=1800 matched_n=1898 obs_matched=0.502634 shift_mean=0.115654 ex_shift=+0.386980 ci_shift=+0.345012,+0.434390 split_season_wks=6 wk_perm_mean=0.098501 p_wk_perm=0.000999 mixed_n=1821 obs_circ=0.516200 circ_mean=0.233010 ex_circ=+0.283190 p_circ=0.000999
@@ -324,5 +324,5 @@ PH_C5_ADJ label=H3_no_anom W=1800 n=615 overlaps=1 cross_pairs=26 cross_trains=2
 PH_C5_ADJ label=H3_anom W=1800 n=793 overlaps=0 cross_pairs=13 cross_trains=9 cross_only=8 br=111 fo=199 po=112 iso=371 any=0.532156 ci_any=0.471552,0.597757 has_next=0.390921 has_prev=0.281211 any_dw=0.539021 has_next_dw=0.410244 has_prev_dw=0.309023 nearest_next_sh=0.620853 asym_tw=+0.109710 ci_asym=+0.071144,+0.152772 p_sf=0.000500 p_sf_exact=0.000012 asym_dw=+0.101221 ci_asym_dw=+0.048674,+0.156497 p_sf_dw=0.000500
 PH_C6_SAMEDAY adj_lg_pairs=85 adj_hits=55 adj_days=40 adj_alike=0.647059 ci_adj=0.522210,0.760014 diff_adj_nonadj=+0.107236 ci_diff=-0.023275,+0.220946 adj_null_mean=0.417494 p_adj_upper=0.000500
 PH_C3_SEASON_CLEAN sum_n=3552 sum_slow=1337 sum_sh=0.376408 win_n=3257 win_slow=551 win_sh=0.169174 diff_tw=+0.207234 ci_tw=+0.130144,+0.281125 p_tw=0.000500
-PH_C3_DIEL_CLEAN n_slow=1888 night_slow=0.364936 n_reg=4921 night_reg=0.378988 diff_night=-0.014052 ci=-0.071700,+0.043301 p_wk_blk=0.942029 p_within_wk=0.568716
+PH_C3_DIEL_CLEAN n_slow=1888 night_slow=0.364936 n_reg=4921 night_reg=0.378988 diff_night=-0.014052 ci=-0.071700,+0.043301 diff_wk_blk=+0.001928 p_wk_blk=0.942029 diff_wk_eq=-0.001374 p_wk_eq=0.973013 p_within_wk=0.568716
 PH_C6_CLEAN prev_n=555 prev_med_pace=0.8686 next_n=663 next_med_pace=0.8734 adj_lg_pairs=88 adj_hits=58 adj_alike=0.659091 ci_adj=0.523796,0.766675 p_adj_upper=0.000500
