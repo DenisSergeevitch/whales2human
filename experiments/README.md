@@ -12454,6 +12454,8 @@ Expect `primary 714 0.03755979 0.03910743 0.03933636 0.03926387` for B alone, co
 
 [T-5744 · Shape and pulse order on seven trains](../theories/current/wave-match.md) · [Plan](wave-match/plan.md) · [Replay](../theories/current/wave-match.md#replay) · [Results](wave-match/results.txt) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744)
 
+[T-5838 · Two speakers and phase dispersion](../theories/failed/two-speakers.md) · [#5838](https://github.com/DenisSergeevitch/whales2human/pull/5838) · [Plan](two-speakers/plan.md) · [Replay](../theories/failed/two-speakers.md#replay) · [Per-set counts](two-speakers/results.tsv). Expect 25 sets, 229 windows and 79 with both replays supported on all three scoring modules.
+
 ## Changing the older mean while holding recent noise fixed
 
 [T-2648 · Shifting only the oldest thirty seconds](../theories/current/stale-mean.md) · [#5211](https://github.com/DenisSergeevitch/whales2human/pull/5211) · @ivanbaluta. At both 0.3 and 0.5, ten seconds beat forty at every tested shift from 0.25 to 0.50 SD per axis. At 0.20 the direct comparisons were unresolved. [Plan](noise-borrow/stale-plan.md), [replay and table checksum](../theories/current/stale-mean.md#replay) and [summary](noise-borrow/stale.txt).

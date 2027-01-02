@@ -1,6 +1,6 @@
 # Two active speakers rarely gave the largest spatial dispersion
 
-3 January 2027 · @ivanbaluta · exploratory instrument control · [frozen plan](../../experiments/two-speakers/plan.md) at b89df79b81
+3 January 2027 · @ivanbaluta · T-5838 · [#5838](https://github.com/DenisSergeevitch/whales2human/pull/5838) · exploratory instrument control · [Frozen plan](https://github.com/ivanbaluta/whales2human/blob/b89df79b81839f7671f9efd61757e7bc044d053b/experiments/two-speakers/plan.md) · [S5838W](../../SOURCES.md#s5838w-whisper-set-1)
 
 In one room, joint playback outranked both solo playbacks on **27.20%** of verified comparisons after weighting the six position pairs equally. The target was 60%. A single-channel spectral comparison scored 24.70%. Breaking interchannel timing scored **38.28%**. The proposed direction failed. A ranking among three matched signals is not detector accuracy.
 

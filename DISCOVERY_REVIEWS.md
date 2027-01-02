@@ -9231,6 +9231,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ivanbaluta · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · No discovery changed. [T-5744 · Shape and pulse order on seven trains](theories/current/wave-match.md) found six original-train preferences but only two gains from pulse order at 24 ms. Sensitivity to duration on a reused recording leaves source identities open.
 
+2027-01-03 · @ivanbaluta · [#5838](https://github.com/DenisSergeevitch/whales2human/pull/5838) · No discovery changed. [T-5838 · Two speakers and phase dispersion](theories/failed/two-speakers.md) missed both planned margins on speaker playbacks in one room. The result limits an instrument test and makes no claim about whale recordings.
+
 2026-12-31 · @ivanbaluta · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · No discovery changed. [T-2648 · Changing the direction of a noise shift](theories/failed/shift-direction.md) rejects transfer of a window rule on simulated noise. No field or listener test.
 
 2026-12-31 · @ivanbaluta · [#5230](https://github.com/DenisSergeevitch/whales2human/pull/5230) · No discovery changed. [T-2648 · Older noise on both sides of the RMS cutoff](theories/current/cutoff-bands.md) found lower simulated correlation error with a fixed weight in both bands. No click or listener outcome tested.
