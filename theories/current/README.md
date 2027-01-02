@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5840 · Even at the slowest score for all 105 lost Gulf tracks, 32 observed endings must change to reach +3](pace-recovery.md) · [#5840](https://github.com/DenisSergeevitch/whales2human/pull/5840) · The upper bound is +1.128. Replacing 31 observed endings reaches +2.960 at best, 32 reach +3.008. Earlier controls need 29 and 25.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

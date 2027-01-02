@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5840 · Even at the slowest score for all 105 lost Gulf tracks, 32 observed endings must change to reach +3](../theories/current/pace-recovery.md) · [#5840](https://github.com/DenisSergeevitch/whales2human/pull/5840) · [Plan](pace-recovery/plan.md) · [Program](pace-recovery/analysis.py) · [Output](pace-recovery/result.txt). The upper bound is +1.128. Replacing 31 observed endings reaches +2.960 at best, 32 reach +3.008. Earlier controls need 29 and 25.
+
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
 
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
