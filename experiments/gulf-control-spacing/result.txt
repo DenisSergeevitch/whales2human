@@ -1,0 +1,20 @@
+new encounters, controls, full 73 1898 0.1154246
+720 size range, choices range 7 7 100 100
+limits, cross zero, always positive, always negative 0.0719941 0.1509245 15 34 17
+smallest lower bound (-0.479076, '21')
+omit one day 76 0.0622412 0.0810829
+780 size range, choices range 6 6 80 80
+limits, cross zero, always positive, always negative 0.0654182 0.1542433 18 34 16
+smallest lower bound (-0.489666, '46')
+omit one day 76 0.0554922 0.0749813
+complete phases 73 0.114938 0.1127846 0.1119144 0.1230864
+known encounters, controls, full 87 2262 0.1267231
+720 size range, choices range 7 7 100 100
+limits, cross zero, always positive, always negative 0.0824187 0.1584215 14 45 23
+smallest lower bound (-0.401468, '85')
+omit one day 88 0.0716267 0.0880453
+780 size range, choices range 6 6 80 80
+limits, cross zero, always positive, always negative 0.0751065 0.1641382 16 44 21
+smallest lower bound (-0.455492, '85')
+omit one day 88 0.0647474 0.0812763
+complete phases 87 0.120911 0.1227515 0.1252611 0.1388745

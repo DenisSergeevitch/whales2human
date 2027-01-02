@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5986 · Even the least favourable sets of seven disjoint Gulf control windows leave a positive contrast](../theories/current/gulf-control-spacing.md) · [#5986](https://github.com/DenisSergeevitch/whales2human/pull/5986) · [Plan](gulf-control-spacing/plan.md) · [Code](gulf-control-spacing/analysis.py) · [Output](gulf-control-spacing/result.txt) · With seven comparison windows per encounter, net sinking remains +0.07199 to +0.15092 in 73 encounters, versus +0.11542 using all 26.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.

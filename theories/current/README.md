@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5986 · Even the least favourable sets of seven disjoint Gulf control windows leave a positive contrast](gulf-control-spacing.md) · [#5986](https://github.com/DenisSergeevitch/whales2human/pull/5986) · With seven comparison windows per encounter, net sinking remains +0.07199 to +0.15092 in 73 encounters, versus +0.11542 using all 26. Preselect nonoverlapping control periods on fresh recordings with synchronized positions and independent depth measurements.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
