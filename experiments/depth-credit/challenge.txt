@@ -1,0 +1,18 @@
+min percent, H P MSE, flipped 15.037376 33896.504950 28799.360055 1030
+omit 20191104 12.351471
+omit 20191028 17.609440
+scored H MSE, gain, known step, known pp 31780.358168 7516.923549 13.350680 0.042009
+missing x mass, cap slope, RMS slope 0.142205 11.262819 13.385681
+five minimum cap and RMS 139.899902 117.712896
+all minimum cap and RMS 666.225132 560.567152
+step pp with missing x in [0,1500] -12.797186 40.362152
+anchored center, cap slope 7020.475708 20.513001
+3c6b030a finite pieces windows max-mean max-range 13981 1 13862 140.258333 280.500000
+6965854a finite pieces windows max-mean max-range 14400 1 14281 105.950000 205.500000
+7999363d finite pieces windows max-mean max-range 19800 1 19681 145.100000 272.500000
+da23d6e1 finite pieces windows max-mean max-range 28080 1 27961 130.200000 256.500000
+f64bed83 finite pieces windows max-mean max-range 32400 1 32281 153.575000 270.000000
+cap, measured exceptions, step min/max pp (2085), min gain m2 (2423)
+Blake 372.000000 0 -13.141507 13.225525 -610.360560
+mean 153.575000 24 -5.400621 5.484639 3870.191622
+span 280.500000 9 -9.898787 9.982805 1266.579006

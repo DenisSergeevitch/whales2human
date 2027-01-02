@@ -1,0 +1,3 @@
+paired 1898 step pp -0.051800771 sign bracket OK
+anchored 2423 zero witness RMS 283.751451810
+refusal: checked levels and both brackets, panels 24
