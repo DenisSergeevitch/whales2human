@@ -104,6 +104,8 @@
 
 2027-01-01 · @ivanbaluta · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503) · No discovery changed. [T-5503 · Why are the Norway side delays missing?](theories/current/side-loss.md) finds concentrated losses under two placement models. This limits the comparison in [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502) and leaves the missing delays unresolved.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5871](https://github.com/DenisSergeevitch/whales2human/pull/5871) · No discovery changed. [T-5871](theories/current/two-programs-blake.md) · No discrepancy exceeded 0.30 ms on 57 jointly readable links. Of 112 readable queries, 56 had no readable partner. At 0.15 ms the conditional retained weights are 3.0 versus 4.5 by click count. The primary comparison is inconclusive. Missing readings allow both rankings on this one encounter.
+
 2026-12-31 · @ivan-magda with OpenAI Codex · [#5242](https://github.com/DenisSergeevitch/whales2human/pull/5242) · No discovery changed. [T-5072 · Caller labels and median depth corrections](experiments/still-median/README.md) lost to pooled correction on reused dates and reversed under stricter screens. No progress check.
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5490](https://github.com/DenisSergeevitch/whales2human/pull/5490) · [T-5490](experiments/w2h50-m27/README.md) · No discovery changed. The simulated failure requires a non-Boolean input absent from the pinned calls. The proposed patch is unapplied. <!-- w2h50-M27 -->

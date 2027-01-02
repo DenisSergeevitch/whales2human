@@ -153,6 +153,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4486 · Is the depth another whale tells about this moment?](depth-companion-hour.md) A companion takes away 19.5%, a whale of the hour 12.5%, on the same forecasts. The difference is not shown. It needs more days from another array.
 
+[T-5871 · Two programs and a second recorder](two-programs-blake.md) · [#5871](https://github.com/DenisSergeevitch/whales2human/pull/5871) · No discrepancy exceeded 0.30 ms on 57 jointly readable links. Of 112 readable queries, 56 had no readable partner. At 0.15 ms the conditional retained weights are 3.0 versus 4.5 by click count.
+
 [Pooling the same donor depths](../../experiments/recheck-depth-hour-pooling/README.md) shifts the distance-adjusted gap from +4.448 pp for one random donor to −4.158 pp after refitting, with an interval spanning zero. Test the pooled rule on a new array. [#5165](https://github.com/DenisSergeevitch/whales2human/pull/5165)
 
 [T-2886 · Why do Gulf echo tracks look fainter at calls than two minutes before?](echo-pair-selection.md) · @ivan-magda · [#5058](https://github.com/DenisSergeevitch/whales2human/pull/5058). Requiring both measurements did little to explain the drop. Bring localized listeners and quiet moments at the same spacing.

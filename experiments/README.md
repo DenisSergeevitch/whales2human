@@ -107,6 +107,8 @@
 
 [F05 · Resolution of movement counts](f05-resolution/README.md) · [#5601](https://github.com/DenisSergeevitch/whales2human/pull/5601). Even the best alignment gives a tail of 2/13 on the observed dates.
 
+[T-5871 · Two programs and a second recorder](../theories/current/two-programs-blake.md) · [#5871](https://github.com/DenisSergeevitch/whales2human/pull/5871) · [Plan](spacing-transfer/plan.md) · [Program](spacing-transfer/analysis.py) · [Output](spacing-transfer/result.txt). No discrepancy exceeded 0.30 ms on 57 jointly readable links. Of 112 readable queries, 56 had no readable partner. At 0.15 ms the conditional retained weights are 3.0 versus 4.5 by click count.
+
 [T-5531 · Final click brightness](final-brightness/README.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · Adding brightness raised caller switch log loss on both May dates and both channels in March.
 
 [T-5521 · PM01 and PM02 starts](../theories/failed/pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
