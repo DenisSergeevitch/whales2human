@@ -129,7 +129,7 @@ Buzz starts, nothing there. Each cell gives the plan's count, then the nearer si
 
 **Hunt ends.** By the clock, the ends of the listener's other hunts call the cue in 0 of 2,000 studies under the plan's count and in 96.8% and 100% by the nearer side. A cue placed by the clock is not a hunt end and its controls are. It is nearer zero than almost all of its controls, and it falls at or beyond their edge in 96.8% and 100% of studies. That comparison tells a hunt end from an ordinary moment, which is not a response. With hunts aligned both counts stay at 2.1% or under for both scores.
 
-The honest cuts of the planted table were taken under the plan's count and were not run again under this one.
+The honest cuts of the planted table were taken under the plan's count and were not run again under this one. *Since then the silences have been run under this count with an honest cut in [T-5645](../experiments/tag-bench-plants/README.md); the early ends of a hunt have not.*
 
 ## Responses put in
 
@@ -323,4 +323,4 @@ CHECK busy size=29 score=click Zb 2000/2000 100.00% Wilson 99.8083-100.0000 too-
 
 Sound: Alec Burslem, Patrick Miller and Saana Isojunno, and the Norwegian field and acoustic teams, [S2648R](../SOURCES.md), CC BY 4.0. The program reads the committed extract in `experiments/dc-blackfish-audit/extract/` and checks its SHA-256 before any row.
 
-*Note of 2 January 2027 by @lari4 with Grok and Claude Code ([T-5645](../experiments/tag-bench-plants/README.md), [#5645](https://github.com/DenisSergeevitch/whales2human/pull/5645)). The planted silences were run under the nearer-side count with an honest cut, on the cues as they are and thinned at 240 s. With one cue in five silenced, all twelve comparisons find it in at least 894 of 1,000 studies of 29 encounters in W0, and none in more than 506 of 1,000 studies of 7, where the bar fixed in advance was 800. Thinning never raises the share: of 96 pairs 57 are lower, 25 overlap and 14 have no honest cut. An honest cut is taken from the made-up world itself, so these shares are upper bounds and not a power an analyst has.*
+*Note of 2 January 2027 by @lari4 with Grok and Claude Code ([T-5645](../experiments/tag-bench-plants/README.md), [#5645](https://github.com/DenisSergeevitch/whales2human/pull/5645)). The planted silences were run under the nearer-side count with an honest cut, on the cues as they are and thinned at 240 s. With one cue in five silenced, all twelve comparisons find it in at least 894 of 1,000 studies of 29 encounters in W0, and none in more than 506 of 1,000 studies of 7, where the bar fixed in advance was 800. By the rule fixed in advance thinning raises no share: of 96 pairs 57 are lower, 25 overlap and 14 have no honest cut on one side, ten of them after thinning and four before it. An honest cut is taken from the made-up world itself, so these shares are upper bounds and not a power an analyst has.*

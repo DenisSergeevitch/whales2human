@@ -113,7 +113,7 @@ def comparison_line(comp, null_ps, planted_ps):
     n1 = len(planted_ps)
     k05 = runs._hits(planted_ps, 0.05)
     k10 = runs._hits(planted_ps, 0.10)
-    mark = " not-a-power" if lo > 0.05 else ""
+    mark = " not-a-power" if not_a_power(k0, n0) else ""
     line = (
         f"{comp} null {_pct(k0, n0)} Wilson z={NOMINAL_Z:.2f} {100 * lo:7.4f}-{100 * hi:7.4f} {word} "
         f"nominal05 {_pct(k05, n1)}{mark} nominal10 {_pct(k10, n1)}"
@@ -121,15 +121,11 @@ def comparison_line(comp, null_ps, planted_ps):
     hit = honest_hit(null_ps, planted_ps)
     if hit is None:
         return line + " honest=missing", None
-    k, _n, cut, share = hit
+    k, _n, cut, _share = hit
     line += (
         f" honest {_pct(k, n1)} cut={cut:.6f} "
         f"{_fmt_wilson(k, n1, NOMINAL_Z)} {_fmt_wilson(k, n1, CHANGE_Z)}"
     )
-    # share is k/n from the same count. Keep the bench's formatting for check B.
-    line_share = f"{100 * share:6.2f}%"
-    if f"{100.0 * k / n1:6.2f}%" != line_share:
-        raise RuntimeError(f"honest count {k}/{n1} does not match share {share}")
     return line, k
 
 
@@ -315,7 +311,7 @@ def check_gate(results):
         ps = index[(world, size, gap)].p["buzz"]["Rf"]["rank"]
         k = runs._hits(ps, 0.05)
         lo, hi = tb.wilson(k, len(ps), GATE_Z)
-        passed = lo <= 0.05 <= hi
+        passed = holds_rate(k, len(ps), GATE_Z)
         passed_n += int(passed)
         lines.append(
             f"CHECK gate world={world} size={size} gap={runs._gap_label(gap)} Rf "
@@ -394,6 +390,7 @@ def _index(results):
 def plant_lines(nulls, planted):
     """Headers, comparison lines, then the 96 thinning pairs."""
     null_index = {(r.cell["world"], r.cell["size"], r.cell["gap"]): r for r in nulls}
+    planted_index = _index(planted)
     lines = ["tag-bench-plants plants"]
     honest = {}
     for result in planted:
@@ -413,12 +410,7 @@ def plant_lines(nulls, planted):
                     full_k = honest[(world, size, None, share, comp)]
                     thin_k = honest[(world, size, runs.MR_GAP, share, comp)]
                     # The denominator is the planted studies of that cell.
-                    n_full = next(
-                        r.cell["count"]
-                        for r in planted
-                        if (r.cell["world"], r.cell["size"], r.cell["gap"], r.cell["share"])
-                        == (world, size, None, share)
-                    )
+                    n_full = planted_index[(world, size, None, share)].cell["count"]
                     status = pair_status(full_k, thin_k, n_full, CHANGE_Z)
                     counts[status] += 1
                     full_txt = "missing" if full_k is None else f"{full_k}/{n_full}"

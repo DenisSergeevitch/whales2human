@@ -219,6 +219,30 @@ def test_complete_and_classes():
     check_raises("class that disagrees with the intervals", lambda: table.render_files(_checks(), broken))
 
 
+def test_verdicts():
+    def row(comp, nominal, honest):
+        return {
+            "comp": comp, "nominal05_k": nominal, "nominal05_n": 1000,
+            "honest_k": honest, "honest_n": None if honest is None else 1000,
+        }
+
+    lower = {"klass": "thinned-lower"}
+    check("a share of 800 finds", table._judge_find(row("Ta", 900, 800), True)[0], "right")
+    check("a share of 799 does not find", table._judge_find(row("Ta", 900, 799), True)[0], "wrong")
+    check("a predicted miss that finds is wrong", table._judge_find(row("Oh", 900, 894), False)[0], "wrong")
+    check("a missing share does not find", table._judge_find(row("In", 900, None), False)[0], "right")
+    check("a fall is right", table._judge_fall(row("Ta", 0, 934), row("Ta", 0, 601), lower)[0], "right")
+    check("a rise is wrong", table._judge_fall(row("Ta", 0, 601), row("Ta", 0, 934), lower)[0], "wrong")
+    check("an equal share is not a fall", table._judge_fall(row("Ta", 0, 700), row("Ta", 0, 700), lower)[0], "wrong")
+    check("a missing share cannot be told", table._judge_fall(row("Ta", 0, None), row("Ta", 0, 601), lower)[0], "cannot be told")
+    beside = [row("Ta", 947, 934), row("S20", 950, 914)]
+    check("losing more than every one beside is right", table._judge_lose(row("Me", 972, 904), beside)[0], "right")
+    check("losing more than only the smallest is wrong", table._judge_lose(row("Mp", 940, 920), beside)[0], "wrong")
+    check("losing less than all is wrong", table._judge_lose(row("Mp", 996, 989), beside)[0], "wrong")
+    check("honest below nominal is right", table._judge_below(row("Mp", 996, 989))[0], "right")
+    check("honest above nominal is wrong", table._judge_below(row("Mp", 572, 630))[0], "wrong")
+
+
 def _checks():
     lines = ["tag-bench-plants checks", "CHECK A 2/2 PASS"]
     lines.append("CHECK A world=W0 size=7 gap=none score=buzz Ta plan05 1/1 PASS")
@@ -252,6 +276,7 @@ def main():
     test_parser()
     test_checks()
     test_complete_and_classes()
+    test_verdicts()
     print("ok all")
 
 

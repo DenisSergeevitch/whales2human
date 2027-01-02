@@ -57,6 +57,32 @@ def main():
     check("gate z is the brief's three decimals", plants.GATE_Z, 2.734)
     check("70 of 2000 fails the gate", plants.holds_rate(70, 2000, 2.734), False)
     check("83 of 2000 passes the gate", plants.holds_rate(83, 2000, 2.734), True)
+
+    # The gate the full run calls, on made-up null cells: eight Rf lists of 2,000 p-values.
+    from types import SimpleNamespace
+
+    def null_cell(world, size, gap, hits):
+        ps = [0.01] * hits + [0.50] * (2000 - hits)
+        return SimpleNamespace(
+            cell={"world": world, "size": size, "gap": gap},
+            p={"buzz": {"Rf": {"rank": ps, "plan": [0.01] * 2000}}},
+        )
+
+    def cells(hits_of_first):
+        out = []
+        for gap in (None, plants.runs.MR_GAP):
+            for world in ("W0", "W1"):
+                for size in (7, 29):
+                    out.append(null_cell(world, size, gap, 83))
+        out[0] = null_cell("W0", 7, None, hits_of_first)
+        return out
+
+    ok, lines = plants.check_gate(cells(83))
+    check("check_gate passes eight rates of 83", (ok, lines[0]), (True, "CHECK gate 8/8 PASS"))
+    ok, lines = plants.check_gate(cells(70))
+    check("check_gate fails on one rate of 70", (ok, lines[0]), (False, "CHECK gate 7/8 FAIL"))
+    check("the failing line is the first cell", lines[1].endswith("FAIL") and "70/2000" in lines[1], True)
+    check("check_gate reads the nearer side, not the plan's count", all("2000/2000" not in line for line in lines), True)
     for (k, n, z), want in WILSON.items():
         check_close(f"wilson {k}/{n} z={z}", tb.wilson(k, n, z), want)
 

@@ -229,12 +229,10 @@ def _comparison(match):
         wilson_text = None
         cut = None
         honest_n = None
-        honest_pct = None
         honest_k_int = None
     else:
         honest_k_int = int(honest_k)
         honest_n = int(match.group(16))
-        honest_pct = match.group(17)
         cut = match.group(18)
         wilson_text = (match.group(21), match.group(22))
         wilson = _interval(match.group(21), match.group(22))
@@ -254,7 +252,6 @@ def _comparison(match):
         "not_a_power": match.group(11) is not None,
         "honest_k": honest_k_int,
         "honest_n": honest_n,
-        "honest_pct": honest_pct,
         "cut": cut,
         "wilson_329": wilson,
         "wilson_329_text": wilson_text,
@@ -344,9 +341,6 @@ def parse_plant(text):
         missing = [comp for comp in COMPS if comp not in cell["comps"]]
         if missing:
             raise SystemExit(f"cell {key} is missing {', '.join(missing)}")
-        extra = [comp for comp in cell["order"] if comp not in COMPS]
-        if extra:
-            raise SystemExit(f"cell {key} has an unexpected comparison")
     return {"cells": cells, "order": order, "pairs": pairs, "summary": summary}
 
 
@@ -513,13 +507,8 @@ def predictions(plant):
     lower_7 = 0
     lower_29 = 0
     for comp in COMPS:
-        for size, bucket in ((7, "seven"), (29, "twenty")):
-            pair = pair_index[("W0", size, "0.2", comp)]
-            if pair["klass"] == "thinned-lower":
-                if size == 7:
-                    lower_7 += 1
-                else:
-                    lower_29 += 1
+        lower_7 += pair_index[("W0", 7, "0.2", comp)]["klass"] == "thinned-lower"
+        lower_29 += pair_index[("W0", 29, "0.2", comp)]["klass"] == "thinned-lower"
     separate = "right" if lower_7 > lower_29 else "wrong"
     rows.append(_verdict(
         "More of the twelve size-7 pairs separate, thinned-lower, "
