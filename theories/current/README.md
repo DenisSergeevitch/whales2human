@@ -29,6 +29,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [Can two unused WAV columns supply an independent path?](spare-columns.md) · Times align at shifted offsets. A delay test fails.
 
+[T-5850 · Separate hydrophone groups support 20 of 35 later matches. Other visits’ spacings match more often](after-voice.md) · [#5850](https://github.com/DenisSergeevitch/whales2human/pull/5850) · Pooled 35/153 reproduces. Separate groups corroborate 20/35 on the same rows, below the 27 required. Across six nights the own label gave 26.1% and alternatives 49.3%.
+
 [T-5661 · A hidden shared event](shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · Both gains are 0.0225 with an uninformative proxy. The planted effects are 0 and 0.30.
 
 [After a leftover Gulf mark that a person takes for a call](gulf-leftover-call.md) · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · Agent look left 17 scored encounters; floor missed; a person look is still open.

@@ -197,6 +197,7 @@ We see that too. We took later whales whose whole minute can be read, and kept o
 ## Does the other male stop too? Not decided
 
 - **What we counted.** A male falls silent when his hydrophones read no voice of his for 45 minutes. He may also have turned or swum away: after 35 of 153 ends a like voice was read twice or more at the other group within 45 minutes.
+- **Which hydrophones supplied the spacing?** The trains were tracked at the other group. The 35 matches use pulse spacings estimated with all available hydrophones. [A separate reading at each group](../theories/current/after-voice.md) supports 20 of the 35 on the same rows. Eleven lose the match and four lack enough readings. Other visits’ spacings matched more often on five of six nights and tied on one, so this count alone cannot establish that a whale moved.
 - **The count.** 14 of 84 pairs, 11% expected. Without 7 December, where 4 of 5 did, 13% and p = .64.
 - **Noise may explain the excess.** On 7 December the noise at group A rose from −91 to −80 dB between 20:45 and 21:45 UTC. The trains read there fell from 30 in a quarter of an hour to none. That night gives four of the 14 pairs. At group B, 4 km away, the noise stayed low.
   Over all nights it rose by 5 dB or more at 4 of the 14 pairs and at 4 of the 70 others. Without these, 10 of 76 fall silent together (13%). The change we had planned to report hides this: the median rise is .8 dB after shared ends and .2 after others. We looked closer only after the score ([checks](../experiments/who-clicks/checks.txt)).
