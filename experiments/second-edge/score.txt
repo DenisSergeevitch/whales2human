@@ -1,0 +1,36 @@
+weeks with cases 70 with positions 70
+cases interior observed filled edge close kept marks bad
+139 1785 1418 367 3 113 1302 690 0
+native misses of 0 3906
+centres C real, E two seconds earlier, L two seconds later
+shared split up down rawShared rawSplit mirrorShared mirrorSplit
+C 162 170 11 3 201 215 168 226
+E 232 226 2 8 306 305 223 219
+L 233 227 5 11 313 308 228 221
+full ordinary0 fixed0 ordinaryBefore fixedBefore ordinaryAfter fixedAfter
+C 128 128 144 190 224 176 204
+E 203 203 201 233 222 237 227
+L 232 232 220 234 217 213 199
+difference vs controls per 100, week interval
+primary 1.075269 0.303291 1.895796
+raw 1.305684 0.525482 2.173957
+mirror 4.877112 3.340920 6.585006
+ordinary0 -6.874040 -8.924591 -4.970102
+fixed0 -5.107527 -7.093917 -3.235430
+fixed minus ordinary 0 1.766513 1.018674 2.564103
+ordinaryBefore -3.341014 -5.427342 -1.188741
+fixedBefore 0.345622 -1.674295 2.456456
+fixed minus ordinary Before 3.686636 2.382697 5.110455
+ordinaryAfter -3.763441 -6.075964 -1.410310
+fixedAfter -0.691244 -2.839855 1.470622
+fixed minus ordinary After 3.072197 2.213001 4.017494
+noise dB real minus controls
+0.438551 0.329021 0.551773
+mirror dB
+1.646218 1.417677 1.881752
+season weeks N shared split early_change late_change primary raw noise_dB
+2022 30 548 73 75 -7 0 1.003650 1.368613 0.455280
+2023 21 407 38 41 0 -5 1.351351 1.105651 0.525186
+2024 19 347 51 54 1 -1 0.864553 1.440922 0.310517
+drop each week, minimum maximum
+0.927357 1.230159
