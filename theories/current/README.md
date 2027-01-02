@@ -2,6 +2,8 @@
 
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
+[T-5841 · On 467 shared Gulf warnings, even the most favorable ending per call gives the first reader only 25 extra advance hits](common-warning.md) · [#5841](https://github.com/DenisSergeevitch/whales2human/pull/5841) · On 467 pairs the three shared tracks give 135 vs 131, 116 vs 130 and 128 vs 126. Allowing a common track choice per pair gives −36 to +25 hits, at most +5.35 points. The ten-point lead fails.
+
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
 
 [T-5760 · Which type orders fit the duration?](type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · 65 of 107 pairs can still move, 19 if each role reuses its own profiles once. On 463 stricter pairs, none under the latter rule.

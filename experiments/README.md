@@ -4,6 +4,8 @@
 
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
 
+[T-5841 · On 467 shared Gulf warnings, even the most favorable ending per call gives the first reader only 25 extra advance hits](../theories/current/common-warning.md) · [#5841](https://github.com/DenisSergeevitch/whales2human/pull/5841) · [Plan](common-warning/plan.md) · [Program](common-warning/analysis.py) · [Output](common-warning/result.txt). On 467 pairs the three shared tracks give 135 vs 131, 116 vs 130 and 128 vs 126. Allowing a common track choice per pair gives −36 to +25 hits, at most +5.35 points. The ten-point lead fails.
+
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
 
 [T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
