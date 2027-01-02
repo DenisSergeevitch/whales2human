@@ -452,12 +452,13 @@ def test_commands():
     repo_result = mismatch.MISMATCH_TXT
     repo_checks = mismatch.CHECKS_TXT
 
+    before = {path: (path.read_bytes() if path.exists() else None) for path in (repo_result, repo_checks)}
+
     def assert_repo_untouched():
-        leaked = [path for path in (repo_result, repo_checks) if path.exists()]
-        for path in leaked:
-            path.unlink()
-        if leaked:
-            raise SystemExit(f"FAIL a test wrote {leaked}")
+        # The committed outputs must be as they were: not written, not removed.
+        changed = [path for path, was in before.items() if (path.read_bytes() if path.exists() else None) != was]
+        if changed:
+            raise SystemExit(f"FAIL a test changed {changed}")
 
     with tempfile.TemporaryDirectory() as folder:
         folder = Path(folder)
@@ -623,9 +624,14 @@ def test_commands():
             (folder / "smoke.txt").unlink()
             assert_repo_untouched()
         finally:
-            for path in (repo_result, repo_checks):
-                if path.exists():
-                    path.unlink()
+            # Put back what a failing test may have changed. Nothing is removed that was there before.
+            for path, was in before.items():
+                now = path.read_bytes() if path.exists() else None
+                if now != was:
+                    if was is None:
+                        path.unlink()
+                    else:
+                        path.write_bytes(was)
 
 
 def test_reading_and_words():

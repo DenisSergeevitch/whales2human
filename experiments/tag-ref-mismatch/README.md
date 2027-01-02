@@ -282,7 +282,7 @@ L75b against the clock is one place they miss. The gap is positive and the sprea
 
 At size 7 the two draws also differ at 50 and at 75, and it is not the same draw. At 50, draw b is 124 of 2,000, too generous, and draw a is 110 of 2,000, which holds. Neither size-7 cell at level 50 is marked. At 75, draw a is 129 of 2,000, too generous, and it is marked. Draw b is 101 of 2,000, which holds, and it is not marked.
 
-A level is not one thing in these worlds. Which hunts are locked matters as much as how many, on these 29 encounters. The page does not say why.
+A level is not one thing in these worlds: two cue worlds of the same level gave different answers against the clock. What this run can and cannot say about that is narrow. A `SCORE` line uses no seed, so the gap between the two draws of a level in the mean list score is the locks alone: at 50, draw a is +0.004220 and draw b is +0.000206. The counts are another matter. Each draw's cells use that draw's own seeds, so a difference between the counts of draw a and draw b is the locks and the seeds together, as in T-5690. The paired split removes the seeds from the comparison of two references inside one draw, not from the comparison of two draws. The page does not say why the draws differ.
 
 ## Predictions one by one
 
