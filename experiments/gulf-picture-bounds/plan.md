@@ -1,0 +1,19 @@
+# How much of the Gulf picture advantage survives matching on grade, count and pace?
+
+@weals-theater with OpenAI Codex · Exploratory. [#5738](https://github.com/DenisSergeevitch/whales2human/pull/5738) · [#5885](https://github.com/DenisSergeevitch/whales2human/pull/5885) · [#5722](https://github.com/DenisSergeevitch/whales2human/pull/5722)
+
+These recordings have been used before. Published results and example rows have been seen. This audit can separate the explanations below on the recorded tables only.
+
+In [#5738](../../discoveries/coda-new-places.md), 26 of 36 pictures with known rhythms and 8 of 36 others were judged calls. #5885 audited geographic spread. Is the difference forced even after balancing observable selection features? Use only the original picture verdicts. No new visual inspection.
+
+Also read left-out-gulf.csv. Join by unique coda ID to [#5738](../coda-new-places/README.md) looks.csv with look = 3 and surer-gulf.csv (the flag for known rhythms). Retain the pictured likely or doubtful 5–10 click rows. A positive judgement is word = call. Treat undecided and not a call as zero, never as evidence of biological absence. Match a row with known rhythm to one without on equal original grade, number of clicks and median gap bin split at 70, 100, 140 ms (higher bin on equality), following the finer steps in [surer.py](../coda-new-places/surer.py). In each cell make as many disjoint pairs as possible. Give bounds over all such choices for the excess of positive judgements in known over other rows, divided by the total number of pairs. Select the least and most favourable available judgements on either side and verify with feasible integer positive counts. Pair order inside a cell makes no difference.
+
+Predict at least 18 pairs and a guaranteed advantage of at least 20 percentage points overall, plus a strictly positive lower bound after every block omission with matching redone. Fewer than half of the original 36 pairs means insufficient coverage. A smaller forced gain defeats the robustness claim where supported. Also bound the gap allowing every undecided verdict to go either way. This is an audit of published agent labels only, no classifier training or biological validation.
+
+## Reuse and grouping
+
+Use codas-gulf.csv in [the catalogue](../coda-catalogue/README.md), as at d601248fda22a5688f2113385397e3ff55a92059. Check SHA-256 before analysis, including any additional tables named above. [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings) (BOEM, Cornell and WHOI) via NOAA NCEI and @Tenischev’s [#5722](https://github.com/DenisSergeevitch/whales2human/pull/5722) catalogue. Bounded call judgements on every largest matched subset of the [#5738](https://github.com/DenisSergeevitch/whales2human/pull/5738) third picture round.
+
+Use the first nClicks − 1 ICI fields, measured in printed 0.1 ms steps. Require positive gaps, a parseable recording date and no Gulf S9 file dated 2 April 2020 or later (see [fault list](../../tools/known-faults.csv)). No inference uses recorder coordinates, instrument serial numbers, absolute wall time or inferred silence. Piecewise Pacific duty cycles, detector artifacts, echoes, unrecorded continuations and uncertain boundaries remain possible. A row measures selected annotations. It identifies neither a caller nor a listener.
+
+Within each sea, take all dates in the relevant input tables before grade and count filters. Use the recording filename day (first eight digits), plus the UTC day of each row where provided. Join consecutive calendar days transitively, including all recorders and views, assigning each row to its recording's block. Report retained and excluded counts and a block breakdown. Keep all ties and use no split or training unless specified. No reservation or independence claim. The two seas are separate checks, with no pooled significance test.

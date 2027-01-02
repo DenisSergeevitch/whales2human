@@ -52,6 +52,8 @@
 
 [T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
 
+[T-5975 · Only 14 of 36 Gulf picture pairs can be balanced on grade, length and pace](../theories/current/gulf-picture-bounds.md) · [#5975](https://github.com/DenisSergeevitch/whales2human/pull/5975) · [Plan](gulf-picture-bounds/plan.md) · [Code](gulf-picture-bounds/analysis.py) · [Output](gulf-picture-bounds/result.txt) · The 26 versus 8 positive picture judgements shrink to an advantage of one to six over 14 matched pairs. If undecided pictures can resolve either way, the difference ranges from −5 to +8.
+
 [T-5761 · One clock per tag](../experiments/hunt-clocks/README.md) · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [Plan](hunt-clocks/plan.md) · Run `python3 -I experiments/hunt-clocks/audit.py` with NumPy. The median on 27 directions ranges from −.1582 to +.1486.
 
 [T-5760 · Which type orders fit the duration?](../theories/current/type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [Plan](type-at-duration/plan.md) · [Two checks and replay](type-at-duration/README.md). At fixed durations 65 of 107 pairs can change, 19 when reusing each profile once.
