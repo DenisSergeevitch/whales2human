@@ -1,0 +1,166 @@
+S01 360 role 3 S19A candidates (line, offset magnitude) [(356, 0.0)]
+S01 702 role 2 S19A candidates (line, offset magnitude) [(695, 0.0)]
+S01 2332 role 2 S19A candidates (line, offset magnitude) [(2298, 0.0)]
+S01 3813 role 2 S19A candidates (line, offset magnitude) [(3906, 0.0)]
+S19A: total / roster / outside / wearer / other
+3933 3041 1967 1074 0
+S04: {'sheets': 27, 'rows': 758, 'outside': 171, 'wearer': 228, 'disputed': 116, 'no role': 243}
+S19A no qualifying first four: 74
+S04 no qualifying first four: 3
+G wear prompt concurrent edge edge-hits scored hits
+  LLL 20 0 217 77 2 1201 65
+  LLS 0 0 2 1 0 10 1
+  LSL 0 0 0 0 0 1 0
+  LSS 0 3 3 1 0 44 3
+  SLL 0 0 0 1 0 20 1
+  SLS 0 1 0 0 0 14 0
+  SSL 0 0 0 0 0 3 0
+  SSS 14 9 15 33 1 203 18
+M wear prompt concurrent edge edge-hits scored hits
+  LLL 0 0 42 9 0 76 13
+  LLS 0 0 0 0 0 2 1
+  LSS 0 0 1 0 0 3 0
+  SLS 0 0 0 0 0 8 4
+  SSS 0 0 0 2 0 25 5
+Independent check: openings and B lines agree; LSS / SSL / other: 47 3 1560
+Direction: arm (first vs last)
+G first hits 3 within 4ms of either boundary 0 flagged B 0 strong/joined 0/0
+  sw091b 2703->2704 559.5167ms
+  sw091b 2741->2742 285.8084ms
+  sw091b 2743->2744 377.9667ms
+G last hits 0 within 4ms of either boundary 0 flagged B 0 strong/joined 0/0
+M first hits 0 within 4ms of either boundary 0 flagged B NA strong/joined NA
+M last hits 0 within 4ms of either boundary 0 flagged B NA strong/joined NA
+G nonoverlapping LSS/SSL edges=4 exact span=0 span within 10ms=1
+  + reversed gaps within 10ms edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+  + B age edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+M nonoverlapping LSS/SSL edges=0 exact span=0 span within 10ms=0
+  + reversed gaps within 10ms edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+  + B age edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+G pressure nonoverlapping LSS/SSL edges=4 exact span=0 span within 10ms=1
+  + reversed gaps within 10ms edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+  + B age pressure edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+Ordered versus unordered
+  G 3/44 E=2.615 vs 0/3 E=0.113 unique B=3 blocks=5 Brier=0.0379027->0.0392928 gain=-0.0013901 pooled=-0.0015687
+  G1 0/2 E=0.025 vs 0/0 E=0.000 gain=-0.0001238
+    sw106a 0/2 E=0.025 vs 0/0 E=0.000 gain=-0.0001238
+  G2 0/1 E=0.009 vs 0/0 E=0.000 gain=-0.0000362
+    sw100b 0/1 E=0.009 vs 0/0 E=0.000 gain=-0.0000362
+  G3 3/17 E=0.351 vs 0/0 E=0.000 gain=+0.0030823
+    sw090b 0/5 E=0.031 vs 0/0 E=0.000 gain=-0.0000196
+    sw091b 3/12 E=0.319 vs 0/0 E=0.000 gain=+0.0043747
+  G4 0/12 E=0.863 vs 0/3 E=0.113 gain=-0.0024559
+    sw061b 0/12 E=0.863 vs 0/3 E=0.113 gain=-0.0024559
+  G6 0/12 E=1.368 vs 0/0 E=0.000 gain=-0.0074170
+    sw115b 0/12 E=1.368 vs 0/0 E=0.000 gain=-0.0074170
+  both orders and a hit: 0
+  drop one: G1:-0.0017067 G2:-0.0017286 G3:-0.0025082 G4:-0.0011237 G6:+0.0001166
+  sign flips upper=24/32
+  rotations: mixed=1 movable=5 hits=0 mean=-0.0013651 upper=5000/5000
+  jitter-stable, unchanged fits: 17 of 47
+  G 1/15 E=0.830 vs 0/2 E=0.110 unique B=1 blocks=3 Brier=0.0489470->0.0504689 gain=-0.0015219 pooled=-0.0006403
+  M 0/3 E=0.337 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0201284->0.0271372 gain=-0.0070088 pooled=-0.0086641
+  M20 0/1 E=0.067 vs 0/0 E=0.000 gain=-0.0020431
+    sw140a 0/1 E=0.067 vs 0/0 E=0.000 gain=-0.0020431
+  M23 0/2 E=0.270 vs 0/0 E=0.000 gain=-0.0119746
+    sw143a 0/2 E=0.270 vs 0/0 E=0.000 gain=-0.0119746
+  both orders and a hit: 0
+  drop one: M20:-0.0119746 M23:-0.0020431
+  sign flips upper=4/4
+  rotations: mixed=0 movable=0 hits=0 mean=-0.0070088 upper=5000/5000
+  jitter-stable, unchanged fits: 2 of 3
+  M 0/2 E=0.069 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0022435->0.0032663 gain=-0.0010228 pooled=-0.0010228
+Direction: relative (first vs last)
+G first hits 36 within 4ms of either boundary 2 flagged B 6 strong/joined 2/3
+G last hits 2 within 4ms of either boundary 0 flagged B 0 strong/joined 0/0
+M first hits 9 within 4ms of either boundary 0 flagged B NA strong/joined NA
+M last hits 0 within 4ms of either boundary 0 flagged B NA strong/joined NA
+G nonoverlapping LSS/SSL edges=101 exact span=0 span within 10ms=5
+  + reversed gaps within 10ms edges=1 max disjoint=1 groups=1 [G1:1] hits(LSS-SSL)=+0..+0
+  + B age edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+M nonoverlapping LSS/SSL edges=0 exact span=0 span within 10ms=0
+  + reversed gaps within 10ms edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+  + B age edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+G pressure nonoverlapping LSS/SSL edges=101 exact span=0 span within 10ms=5
+  + reversed gaps within 10ms edges=1 max disjoint=1 groups=1 [G1:1] hits(LSS-SSL)=+0..+0
+  + B age pressure edges=0 max disjoint=0 groups=0 [] hits(LSS-SSL)=NA (no pairs)
+Ordered versus unordered
+  G 36/748 E=30.900 vs 2/48 E=1.661 unique B=38 blocks=6 Brier=0.0291746->0.0309756 gain=-0.0018011 pooled=-0.0003236
+  G1 0/7 E=0.644 vs 0/1 E=0.001 gain=-0.0048676
+    sw106a 0/7 E=0.644 vs 0/1 E=0.001 gain=-0.0048676
+  G2 1/58 E=2.972 vs 0/0 E=0.000 gain=-0.0022623
+    sw100b 1/47 E=1.774 vs 0/0 E=0.000 gain=-0.0008848
+    sw114b 0/11 E=1.197 vs 0/0 E=0.000 gain=-0.0081479
+  G3 10/318 E=16.750 vs 0/7 E=0.446 gain=-0.0010268
+    sw078a 4/51 E=5.495 vs 0/2 E=0.190 gain=-0.0032363
+    sw085a 2/114 E=5.733 vs 0/1 E=0.019 gain=-0.0014423
+    sw090b 0/119 E=3.494 vs 0/2 E=0.180 gain=-0.0005772
+    sw091b 4/24 E=1.624 vs 0/0 E=0.000 gain=+0.0035566
+    sw097a 0/1 E=0.026 vs 0/0 E=0.000 gain=-0.0003371
+    sw119b 0/9 E=0.377 vs 0/2 E=0.057 gain=-0.0010465
+  G4 25/350 E=9.688 vs 1/19 E=0.671 gain=+0.0007509
+    sw061b 25/350 E=9.688 vs 1/19 E=0.671 gain=+0.0007509
+  G5 0/6 E=0.155 vs 1/21 E=0.543 gain=-0.0000103
+    sw103a 0/6 E=0.155 vs 1/21 E=0.543 gain=-0.0000103
+  G6 0/9 E=0.691 vs 0/0 E=0.000 gain=-0.0033901
+    sw115b 0/9 E=0.691 vs 0/0 E=0.000 gain=-0.0033901
+  both orders and a hit: 3
+  drop one: G1:-0.0011877 G2:-0.0017088 G3:-0.0019559 G4:-0.0023114 G5:-0.0021592 G6:-0.0014832
+  sign flips upper=62/64
+  rotations: mixed=20 movable=104 hits=2 mean=-0.0015861 upper=2725/5000
+  jitter-stable, unchanged fits: 607 of 796
+  G 29/583 E=24.992 vs 1/24 E=0.641 unique B=30 blocks=6 Brier=0.0333304->0.0356529 gain=-0.0023225 pooled=-0.0004448
+  M 9/54 E=4.205 vs 0/0 E=0.000 unique B=9 blocks=2 Brier=0.1581358->0.1532568 gain=+0.0048789 pooled=+0.0036915
+  M20 5/39 E=2.791 vs 0/0 E=0.000 gain=+0.0022071
+    sw140a 2/25 E=1.513 vs 0/0 E=0.000 gain=-0.0006464
+    sw140b 3/14 E=1.278 vs 0/0 E=0.000 gain=+0.0073027
+  M23 4/15 E=1.413 vs 0/0 E=0.000 gain=+0.0075507
+    sw143a 4/15 E=1.413 vs 0/0 E=0.000 gain=+0.0075507
+  both orders and a hit: 0
+  drop one: M20:+0.0075507 M23:+0.0022071
+  sign flips upper=1/4
+  rotations: mixed=0 movable=0 hits=0 mean=+0.0048789 upper=5000/5000
+  jitter-stable, unchanged fits: 48 of 54
+  M 8/48 E=3.831 vs 0/0 E=0.000 unique B=8 blocks=2 Brier=0.1767594->0.1708718 gain=+0.0058875 pooled=+0.0035904
+Including prompts
+  G 5/47 E=4.612 vs 0/3 E=0.107 unique B=5 blocks=5 Brier=0.0428336->0.0432287 gain=-0.0003951 pooled=+0.0006316
+  M 0/3 E=0.462 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0380154->0.0493300 gain=-0.0113146 pooled=-0.0138452
+Including edges as listings
+  G 3/45 E=2.414 vs 0/3 E=0.103 unique B=3 blocks=5 Brier=0.0355024->0.0367008 gain=-0.0011984 pooled=-0.0012650
+  M 0/3 E=0.319 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0184233->0.0248894 gain=-0.0064661 pooled=-0.0080982
+Including concurrent
+  G 3/46 E=2.699 vs 0/3 E=0.119 unique B=3 blocks=5 Brier=0.0368546->0.0384393 gain=-0.0015848 pooled=-0.0019860
+  M 0/4 E=0.363 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0161583->0.0220688 gain=-0.0059105 pooled=-0.0059105
+Without sw140b
+  G 3/44 E=2.615 vs 0/3 E=0.113 unique B=3 blocks=5 Brier=0.0379027->0.0392928 gain=-0.0013901 pooled=-0.0015687
+  M 0/3 E=0.337 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0201284->0.0271372 gain=-0.0070088 pooled=-0.0086641
+Unflagged A
+  G 3/38 E=2.453 vs 0/3 E=0.117 unique B=3 blocks=4 Brier=0.0558527->0.0573455 gain=-0.0014928 pooled=-0.0015280
+Unflagged window
+  G 3/27 E=2.263 vs 0/2 E=0.173 unique B=3 blocks=4 Brier=0.0749171->0.0777051 gain=-0.0027880 pooled=-0.0025071
+Pressure available: 1496 of 1496
+Same pressure subset, history only
+  G 3/44 E=2.615 vs 0/3 E=0.113 unique B=3 blocks=5 Brier=0.0379027->0.0392928 gain=-0.0013901 pooled=-0.0015687
+Plus pressure
+  G 3/44 E=2.614 vs 0/3 E=0.119 unique B=3 blocks=5 Brier=0.0388150->0.0403524 gain=-0.0015374 pooled=-0.0018776
+Same rows after
+  G 3/41 E=2.711 vs 0/2 E=0.024 unique B=3 blocks=5 Brier=0.0450275->0.0464575 gain=-0.0014300 pooled=-0.0019260
+  M 0/3 E=0.339 vs 0/0 E=0.000 unique B=0 blocks=2 Brier=0.0203796->0.0274689 gain=-0.0070893 pooled=-0.0087458
+Before: future order diagnostic
+  G 7/41 E=8.008 vs 0/2 E=0.035 unique B=7 blocks=5 Brier=0.1592723->0.1493490 gain=+0.0099232 pooled=-0.0022752
+  M 1/3 E=0.994 vs 0/0 E=0.000 unique B=1 blocks=2 Brier=0.2436000->0.2456324 gain=-0.0020324 pooled=-0.0015400
+Extra views (unpooled): qualifying interior, LSS hits/n, SSL hits/n
+  sw133b: no Focal; not scored
+  sw078b 4 0/0 0/0
+  sw078c 21 0/0 0/0
+  sw090a 154 0/3 0/0
+  sw091a 43 0/0 0/0
+  sw100a 17 0/0 0/0
+  sw106b 24 0/0 0/0
+  sw114a 0 0/0 0/0
+  sw119a 29 0/0 0/0
+  sw140b_Coda_19 1 0/0 0/0
+  sw140b_Coda_21 4 0/0 0/0
+  sw140b_Coda_26 16 0/0 0/0
+  sw140b_Coda_27 49 0/0 0/0
+  sw143a_Coda_8 4 0/0 0/0
