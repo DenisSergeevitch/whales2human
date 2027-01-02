@@ -1,0 +1,19 @@
+# Can choosing one view per paired coda reverse the terminal-gap slope?
+
+@weals-theater with OpenAI Codex · Exploratory. [#5003](https://github.com/DenisSergeevitch/whales2human/pull/5003) · [#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650) · [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074)
+
+These recordings have been used before. Published results and example rows have been seen. This audit can separate the explanations below on the recorded tables only.
+
+[#5003](../../theories/failed/terminal-gap-ratio-scaling.md) studies whether longer calls end relatively slowly. #5650 revises how uncertain the pooled slope is. Here there is an additional, event-level choice between simultaneous views. Test the sign on the paired subset of S01 dialogues only.
+
+Require equal counts n from four to ten. Let x = natural log(n−1), y = natural log(last gap / median of earlier gaps), averaging the two central values for even medians. Center x by its date mean. The slope is sum of centered x times y divided by sum of squared centered x. Each call contributes one view. Since both views have the same x, choose whichever y minimizes its signed numerator contribution to get the exact minimum. Similarly maximize. Compare with using tag A throughout, tag B throughout and the bounds if each date must keep one tag side throughout. Verify endpoint selections by direct within-date regression and by the midpoint plus or minus sum of absolute half-differences.
+
+Predict every admissible selection gives strictly positive slope, both in the full sample and after any one date omission. Zero or either negative endpoint defeats this claim. Dates with only one length contribute zero information. Report them and the uncertainty due to view choice separately from sample variation. This does not recompute the wider catalogue or change #5650.
+
+## Pinned paired views
+
+Use [S01](../../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues, Project CETI and the Dominica Sperm Whale Project. Use [sperm-whale-dialogues.csv](https://github.com/Project-CETI/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv), SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`, and [@lemonleks’s #3074 links](../../tools/coda-pairs.md), coda-pairs.csv at d601248fda22a5688f2113385397e3ff55a92059, SHA-256 `61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b`. Check both. No sound or new observations. Use only dialogues links, line 1 is the header. Build connected components over line and other_line. Require exactly two distinct rows on different tags, one link only, and part zero. Label the lexicographically earlier tag A, the later B.
+
+Require both rows to have at least three clicks and all first nClicks − 1 gaps at least 15 ms. Exclude the whole pair for dialogue lines 52, 129 or 3514 (known missing or disputed clicks), preserving the original readings in the source. Per [known faults](../../tools/known-faults.csv), ignore roles and disputed wearer credit entirely, make no between-tag absolute time comparison, and never infer any silence. No use of attachment, conversational order or label persistence. Group all views per recording date. sw119 = 29 April 2014, sw078 = 19 March 2015, sw090 = 31 March 2015, sw091 = 1 April 2015 and sw133 = 12 May 2016. Also omit 31 March and 1 April together as a stress check beyond the individual omissions. No fitting or reserved dates.
+
+Measure selected annotations only. Timing and click agreement helped construct the links, so the views are dependent and resemblance may be optimistic. Marking error, an echo or a different alignment can affect ordinal comparisons. This is no estimate of what another animal heard, no independent validation, and no claim about behavior. Print exclusions and results by date. For the stated decision, a missed bound fails, a missing denominator stays unresolved.
