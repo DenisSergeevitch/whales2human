@@ -22,6 +22,8 @@
 
 [T-5781 · Vertical turn order on hunting tracks](../theories/failed/depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · [Plan](depth-turn-order/plan.md) · Run `python3 -I experiments/depth-turn-order/turn.py` with NumPy and `python3 -I experiments/depth-turn-order/check.py` with pandas and SciPy too. Both programs agree on 203 evaluation comparisons and the near tie in 2019–20.
 
+[T-5985 · Without voice keys the Hawaii direction contrast can reverse in two date omissions](../theories/failed/lost-direction.md) · [#5985](https://github.com/DenisSergeevitch/whales2human/pull/5985) · [Plan](lost-direction/plan.md) · [Code](lost-direction/analysis.py) · [Output](lost-direction/result.txt) · The resolved long-minus-short difference is 40.93 points. Completing every unresolved transition leaves 3.53 to 53.86 points overall but can reverse the sign without 19 July or the September group.
+
 [T-5778 · Direction on the voice scale](../theories/current/voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · [Plan](voice-weights/plan.md) · [Weights, omissions and replay](voice-weights/README.md). Accounting for clarity leaves a 22.66-point long-minus-short discrepancy on 286 Hawaiian pairs.
 
 [T-5777 · Calibrating the third hydrophone](../theories/current/third-clock.md) · [#5777](https://github.com/DenisSergeevitch/whales2human/pull/5777) · [Plan](third-clock/plan.md) · [Code](third-clock/check.py). Run `python3 -IB experiments/third-clock/check.py` with NumPy and SciPy. At zero shift the original third-receiver predictions have 16, 86 and 144 direct hits. A shared earlier offset falls short on two receivers.
