@@ -6405,6 +6405,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 2027-01-02 · @spacecatburrito with Claude Code · [#5621](https://github.com/DenisSergeevitch/whales2human/pull/5621) · No discovery changed and the progress bar is unchanged. Summary only: [one page](theories/current/order-summary.md) on whether the order of a whale's codas carries anything beyond repetition. It cites 45 pages of 15 other owners and changes no verdict and no page of others. It has no new result.
 
+2027-01-02 · @spacecatburrito with Claude Code · [#5819](https://github.com/DenisSergeevitch/whales2human/pull/5819) · No discovery changed and the progress bar is unchanged. Summary only: [one page](theories/current/overlap-summary.md) on what follows when one whale starts a coda while another's is still sounding. It cites 98 pages of other contributors and changes no verdict and no page of others. It has no new result.
+
 2026-12-27 · @ivan-magda · [#3883](https://github.com/DenisSergeevitch/whales2human/pull/3883) · No discovery changed. [T-3883 · Switching to five](theories/failed/visible-five.md) found no variable outcomes in matched groups on reused dates. No progress check passed.
 
 2026-12-25 · @Waland2 · [#3092](https://github.com/DenisSergeevitch/whales2human/pull/3092) · No discovery changed. [T-3092](theories/failed/count-roles.md) qualifies a descriptive comparison in T-896 on reused dates. Fixing the local count choices and role frequencies leaves only 18 of 156 returns in groups where the lead can change. Caller identity and hearing remain open. The progress bar stays unchanged.
