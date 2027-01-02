@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5931 · A 0.5 ms move of one click preserves at least 439 of 497 Gulf turns and 239 of 273 Pacific turns](turn-mark.md) · [#5931](https://github.com/DenisSergeevitch/whales2human/pull/5931) · Moving one mark by up to 0.5 ms can undo 58 of 497 Gulf turns and 34 of 273 Pacific turns. An interior mark suffices for every one of these losses. Use independent annotations of the same continuous recordings to measure simultaneous timestamp discrepancies, then test the bound on other dates.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -259,6 +257,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4485 · North of Cape Hatteras the density map is low in spring, when sperm whale clicks are detected most often](maps-when.md) · @lemonleks · [#4485](https://github.com/DenisSergeevitch/whales2human/pull/4485). The map knows where sperm whales click. When, it knows less well, and least in spring in the north. Next: new years of the same recorders.
 
 [Spring detection days and within-day detections](../../experiments/north-atlantic-spring-detection-day-vs-within-day/README.md) · [#4675](https://github.com/DenisSergeevitch/whales2human/pull/4675). Within-day detections rose 1.761× versus 1.113× for detection-day frequency across the seven reused northern windows. Next: compare new years with measured noise and audited detections.
+
+[T-5931 · A 0.5 ms move of one click preserves at least 439 of 497 Gulf turns and 239 of 273 Pacific turns](turn-mark.md) · [#5931](https://github.com/DenisSergeevitch/whales2human/pull/5931) · Moving one mark by up to 0.5 ms can undo 58 of 497 Gulf turns and 34 of 273 Pacific turns. An interior mark suffices for every one of these losses. Use independent annotations of the same continuous recordings to measure simultaneous timestamp discrepancies, then test the bound on other dates.
 
 [T-4124 · Within-whale deepest listed click depth vs. final-click depth fraction (z_last / max_seg_z) in S429C](s429c-final-click-depth-fraction-vs-max-depth.md) · @kviz781 · [#4124](https://github.com/DenisSergeevitch/whales2human/pull/4124). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3321`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test absolute cessation depth `z_last` vs. `max_dive_z` on continuous-pressure DTAGs with independent surface-to-surface dive boundaries.
 

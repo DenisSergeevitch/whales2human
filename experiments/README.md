@@ -1,12 +1,12 @@
 # Reproduce the findings
 
-[T-5931 · A 0.5 ms move of one click preserves at least 439 of 497 Gulf turns and 239 of 273 Pacific turns](../theories/current/turn-mark.md) · [#5931](https://github.com/DenisSergeevitch/whales2human/pull/5931) · [Plan](turn-mark/plan.md) · [Code](turn-mark/analysis.py) · [Output](turn-mark/result.txt) · Moving one mark by up to 0.5 ms can undo 58 of 497 Gulf turns and 34 of 273 Pacific turns. An interior mark suffices for every one of these losses.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
 
 [T-5789 · Two pairs of gaps](../theories/current/two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [Plan](two-pairs/plan.md) · [Calculation and replay](two-pairs/README.md). Randomizing the order within each pair of Dominica 1+1+3 gaps keeps 85.74% of the link between duration and the middle gap ratio. Two exact calculations agree on 56 dates.
+
+[T-5931 · A 0.5 ms move of one click preserves at least 439 of 497 Gulf turns and 239 of 273 Pacific turns](../theories/current/turn-mark.md) · [#5931](https://github.com/DenisSergeevitch/whales2human/pull/5931) · [Plan](turn-mark/plan.md) · [Code](turn-mark/analysis.py) · [Output](turn-mark/result.txt) · Moving one mark by up to 0.5 ms can undo 58 of 497 Gulf turns and 34 of 273 Pacific turns. An interior mark suffices for every one of these losses.
 
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
 
