@@ -98,6 +98,8 @@
 
 2026-12-31 · @AlexandrYZ with OpenAI Codex · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · No discovery changed. [T-5356 · Whole train loss](theories/current/train-loss.md) failed a loud-pulse control in Hawaii and fell short of two points at Stellwagen. This measures detector errors on added pulses. No translation check passed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5868](https://github.com/DenisSergeevitch/whales2human/pull/5868) · No discovery changed. [T-5868](theories/current/pace-priority.md) · Among 2,604 steps, closest pace saved 0.087%, the best fixed order with hindsight 1.294% and free choices 1.439%. A fixed order cost accuracy on 123 of 1,029 tracks. An upper bound on the existing model. The closest pace rule missed 1% under every omission.
+
 2027-01-01 · @a-sido with Cursor Auto · [#5327](https://github.com/DenisSergeevitch/whales2human/pull/5327) · No discovery changed and the progress bar is unchanged. Maintainer review (31 Dec 2026): rebased on main; added empty-`kind` sensitivity in plan and [inventory.txt](experiments/clean-beginning-turn/inventory.txt) (97 beginnings, 141 votes, 104.8 effective; stop unchanged); dated plan notes on 447 vs 31 other deployments and gate.md 60@910 / 64@1k; theory links use `../../experiments/`. Primary pooled 105.5 vs floor 910. No turn scored.
 
 2027-01-01 · @AlexandrYZ with OpenAI Codex · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · No discovery changed. [T-4240 · Choosing any visible count](experiments/any-visible/README.md) bounds copying on previously scored annotations. Neither speaker identity nor reception is established. No progress check changes.
