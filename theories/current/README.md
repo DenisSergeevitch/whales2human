@@ -194,6 +194,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4435 · A sperm whale that is silent for half an hour has nearly always come up in that time](after-last-click.md) · @lemonleks · [#4435](https://github.com/DenisSergeevitch/whales2human/pull/4435). A whale that is there has not clicked for half an hour at one moment in seven in the Gulf of Mexico. Off Dominica and Norway it nearly always came up in that time. Next: a heat camera beside towed hydrophones.
 
+[T-5554 · When should a second reader review whole scenes?](annotation-budget.md) · @eugeneasib with OpenAI Codex · [#5554](https://github.com/DenisSergeevitch/whales2human/pull/5554) · Unresolved. Before bias correction, mark review and scene review both qualified in 0/50 settings with the original seeds and 4/50 with fresh seeds. Each run used 5,000 simulated panels. Eligibility alone cannot establish a winner. [Sensitivity check](../../experiments/annotation-budget/calibration.md). In the fresh run, the known mean bias correction raised the number of eligible designs from 6 to 28 of 120.
+
 [T-4435 · Can a quiet click record forecast the next surfacing?](../../experiments/s148m-quiet-before-surface/README.md) · [#4658](https://github.com/DenisSergeevitch/whales2human/pull/4658). Exploratory S148M follow-up. Four of 16 date blocks met the two-arm coverage floor, and the held-block cue forecast was inconclusive. Next: independent tag dates with documented exposure and click coverage.
 
 [T-4436 · Sperm whales are heard a little softer when they click faster, in loud tracks near the horizon](softer-when-faster.md) · @lemonleks · [#4436](https://github.com/DenisSergeevitch/whales2human/pull/4436). 1.5 dB for half the time between clicks, by a plan, at 18 recorders. Next: recorders some kilometres apart that hear the same whale.
@@ -311,6 +313,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Agreement between two directions](split-direction.md) · [#5238](https://github.com/DenisSergeevitch/whales2human/pull/5238) · @ivanbaluta. The two rules differed on 5,062 of 65,536 test histories. A gain over RMS alone remains unresolved. On new histories compare the locked angle rule with shuffled agreement at similar RMS gaps.
 
 [T-2648 · Noise scale at matched RMS gaps](scale-paired.md) · [#5471](https://github.com/DenisSergeevitch/whales2human/pull/5471) · @ivanbaluta. In 6,451 pairs, balancing noise scales increased the difference in gains by 7.01%. The upper weight won for histories that stayed high. Crossings had no clear winner. Test a weight choice based on observed residual RMS alone in this range.
+
+[T-5582 · Shared misses under twenty grid decisions](joint-blind-audit.md) · @eugeneasib with OpenAI Codex · [#5582](https://github.com/DenisSergeevitch/whales2human/pull/5582) · The planned synthetic excess criterion held. Shared difficulty and shared processing remain alternatives. Independently review a random sample of full negative windows by noise condition and encounter, including weak signals.
 
 [T-2648 · Two weights trained at 0.45](local-switch.md) · [#5338](https://github.com/DenisSergeevitch/whales2human/pull/5338) · @ivanbaluta. At a shift of 0.45 the 14.792% and 15.360% weights reduced RMSE by 0.000885% against a constant 14.859%. Repeat both fits on independent training samples.
 

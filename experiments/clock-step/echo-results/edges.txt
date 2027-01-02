@@ -1,0 +1,26 @@
+combined A15/B19 16 prior 10 new {'ambiguous': 6, 'step_with_echo': 10} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 10 0 8 0
+combined A16/B21 16 prior 8 new {'ambiguous': 8, 'step_with_echo': 8} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 8 0 8 0
+equal_step A15/B19 16 prior 8 new {'ambiguous': 8, 'step': 8} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 8 8 4 4 8
+equal_step A16/B21 16 prior 3 new {'constant': 3, 'ambiguous': 6, 'insufficient': 4, 'step': 3} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 3 3 3 3 3
+mute A15/B19 6 prior 0 new {'constant': 6} explained flags 0 naive warnings 0
+mute A16/B21 6 prior 0 new {'constant': 6} explained flags 0 naive warnings 0
+noise A15/B19 16 prior 0 new {'insufficient': 16} explained flags 0 naive warnings 0
+noise A16/B21 16 prior 0 new {'constant': 4, 'insufficient': 12} explained flags 0 naive warnings 0
+original A15/B19 1 prior 0 new {'constant': 1} explained flags 0 naive warnings 0
+original A16/B21 1 prior 0 new {'constant': 1} explained flags 0 naive warnings 0
+pilot_steady A15/B19 8 prior 0 new {'constant': 6, 'insufficient': 2} explained flags 0 naive warnings 0
+pilot_steady A16/B21 8 prior 0 new {'constant': 4, 'insufficient': 4} explained flags 0 naive warnings 0
+pilot_switch A15/B19 8 prior 8 new {'echo_switch': 8} explained flags 8 naive warnings 0
+pilot_switch A16/B21 8 prior 0 new {'echo_switch': 4, 'echo_unresolved': 4} explained flags 0 naive warnings 0
+plain_step A15/B19 12 prior 12 new {'step': 12} explained flags 0 naive warnings 12
+   size before/after, point before/after, prior size retained 12 12 12 12 12
+plain_step A16/B21 12 prior 4 new {'ambiguous': 8, 'step': 4} explained flags 0 naive warnings 4
+   size before/after, point before/after, prior size retained 4 4 4 4 4
+switch_A A15/B19 4 prior 4 new {'echo_switch': 4} explained flags 4 naive warnings 0
+switch_A A16/B21 4 prior 0 new {'ambiguous': 2, 'echo_switch': 1, 'insufficient': 1} explained flags 0 naive warnings 0
+switch_B A15/B19 16 prior 9 new {'echo_switch': 16} explained flags 9 naive warnings 0
+switch_B A16/B21 16 prior 1 new {'echo_unresolved': 11, 'echo_switch': 5} explained flags 1 naive warnings 0
