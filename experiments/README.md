@@ -31329,6 +31329,10 @@ python3 -I -B experiments/follower-share/recount.py | diff experiments/follower-
 
 `check` and `trial` rewrite their files the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
 
+## T-5654 · A whale that follows all the time
+
+[T-5654](steady-follower/README.md) · [Page](../theories/current/steady-follower.md) · [Plan](steady-follower/plan.md), public in `0c205b092` before the score · [Planned score](steady-follower/score.txt), [learner](steady-follower/score-learner.txt) · [Same seasons](steady-follower/after-same-seasons.txt) · [Second program](steady-follower/recount.txt). An audit of the planted reactions of [T-2331](#one-table-of-forecasts). Needs numpy and scikit-learn; reads only committed tables. `python3 experiments/steady-follower/published_way.py` prints `rate, 20% of the gap closed +2.4% (-3.2 to +7.1)`.
+
 ## T-5622 · Could the near companions exclude a follower?
 
 [T-5622](near-follower/README.md) · [Plan](near-follower/plan.md), public in `224d833a5b` before any program · [Count](near-follower/count.txt) · [Checks](near-follower/check.txt) · [Trial](near-follower/trial.txt) · [Counted beside](near-follower/beside.txt) · Program [near.py](near-follower/near.py), [beside.py](near-follower/beside.py) and [tests](near-follower/test_near.py). The trial that T-5544 asked for before its next test. The gate stayed shut: the real forecasts were not scored. Counted beside: the rule calls a follower who is there excluded more often with more days. Needs numpy; reads only committed tables.
