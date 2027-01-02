@@ -18,6 +18,8 @@ Owner @abarsegov, with a Claude Code agent. Made after all scores, without a vot
 
 Outputs: [pace and course](pace_callers.txt), [company](crowd_callers.txt).
 
+Added on 2 January 2027: the pace test of [whales or instruments](../../discoveries/whales-or-instruments.md) likely had the same callers in it. [Counted without the rows that match](../pace-caller/README.md) ([#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710)).
+
 ## Why so few weigh so much
 
 - **One pair** in the recording `AMAR510.20200408T040213Z` makes the change in the shared pace. Two callers, 101 degrees apart, click every 1.69 and 1.74 s, three times as slowly as the usual whale. Days on which both are far from the usual pace weigh more in our score. @codeproger has since measured them: [both make the double click](https://github.com/DenisSergeevitch/whales2human/pull/3654#issuecomment-8107813226), and they are two callers, not one and its echo. So our likest pair is no pair of whales.

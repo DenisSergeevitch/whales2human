@@ -1,0 +1,54 @@
+[
+  {
+    "crc32c": "0/ga7w==",
+    "date": "20200126",
+    "date_count": 184,
+    "date_rank": 36,
+    "deployment_manifest_sha256": "a6ee25dc85bcd20cbb0fd37de2aa7b872ad6d98ba95eac1b467f1dfece85f6a3",
+    "generation": "1675963333397297",
+    "md5Hash": "ZltjUZ3G4Z9G340Hxy3Efg==",
+    "name": "adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200126T121956Z.flac",
+    "rec": "BLE2019-705",
+    "size": "17960325",
+    "unit": "AMAR705.20200126T121956"
+  },
+  {
+    "crc32c": "0mRPwg==",
+    "date": "20200821",
+    "date_count": 184,
+    "date_rank": 147,
+    "deployment_manifest_sha256": "a6ee25dc85bcd20cbb0fd37de2aa7b872ad6d98ba95eac1b467f1dfece85f6a3",
+    "generation": "1675963498849098",
+    "md5Hash": "KYemP7f9qMOf7FoCsCSKbg==",
+    "name": "adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200821T081958Z.flac",
+    "rec": "BLE2019-705",
+    "size": "16028890",
+    "unit": "AMAR705.20200821T081958"
+  },
+  {
+    "crc32c": "b6cwHg==",
+    "date": "20200314",
+    "date_count": 127,
+    "date_rank": 25,
+    "deployment_manifest_sha256": "c6abd73c37c80538ae38620387502708eccea9e33f88e0007ce635c4b9154fdb",
+    "generation": "1675967018001291",
+    "md5Hash": "VR/kGmhGNKEozcbwupYXIQ==",
+    "name": "adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20200314T221636Z.flac",
+    "rec": "CHB2019-706",
+    "size": "32283391",
+    "unit": "AMAR706.20200314T221636"
+  },
+  {
+    "crc32c": "/1FZ7g==",
+    "date": "20200914",
+    "date_count": 127,
+    "date_rank": 101,
+    "deployment_manifest_sha256": "c6abd73c37c80538ae38620387502708eccea9e33f88e0007ce635c4b9154fdb",
+    "generation": "1675967166317199",
+    "md5Hash": "QW1IoYCVr/XpVAX+W2iK/w==",
+    "name": "adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20200914T021636Z.flac",
+    "rec": "CHB2019-706",
+    "size": "30458487",
+    "unit": "AMAR706.20200914T021636"
+  }
+]
