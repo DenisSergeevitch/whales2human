@@ -15,11 +15,11 @@ KEYS = ("week season recording case sample displacement single "
         "Pgain PgainGate Ploss PlossGate gainPower gainSNR lossPower lossSNR").split()
 
 
-def settings(x, u, cal):
+def settings(x, u, cal, native=False):
     a = (u//FS-2)*FS
     y, e = prepared(x[:, a:a+5*FS])
     z = (u-a)//8*8
-    start = z-FS//2
+    start = 2*FS if native else z-FS//2
     orig, den = detect(y, e, cal, start)
     # Estimate the same scalar separately from the squared signal.
     def level(left):
@@ -44,6 +44,12 @@ def settings(x, u, cal):
         lander._energy = lambda yy, width: e[i:j]
         lander._pick = gate
         d, levels = lander.detect(y[:, i:j])
+        if native:
+            assert i == 0 and j == 5*FS
+            expected = np.median(e.reshape(5, FS)[:, ::8], axis=1)
+            expected[expected <= 0] = np.inf
+            expected[2] = prior
+            np.testing.assert_array_equal(levels[:5], expected)
     finally:
         lander._band, lander._energy, lander._pick = old
     t, az, snr, _ = angles(d, cal)
@@ -51,11 +57,15 @@ def settings(x, u, cal):
     return y, z, orig, new, den, prior
 
 
-def measure(bundle, sector):
+def measure(bundle, sector, begin=None):
     y, z, orig, new, den, prior = bundle
 
+    native = begin is not None
+    if not native:
+        begin = z-3*H
+
     def cut(t):
-        return {int(i) for i in t if z-3*H <= i < z-H}
+        return {int(i) for i in t if begin <= i < begin+2*H}
 
     def events(stream):
         t, az, snr = stream
@@ -68,8 +78,12 @@ def measure(bundle, sector):
     gn, pn = events(new)
 
     def verify(changes, present, absent):
-        crossing, power, snr = set(), set(), set()
+        power, snr = set(), set()
         for i in changes:
+            if native and i//FS != 2:
+                # The exact same noise is used on both passes outside block 2.
+                # A changed acceptance there can be competition, not a direct threshold change.
+                continue
             value = (y[:, i-4:i+4].astype(float)**2).sum()/8
             assert value > 15*present and np.float32(10*np.log10(value/present)) > np.float32(11.8)
             if value <= 15*absent:
@@ -81,8 +95,11 @@ def measure(bundle, sector):
 
     up, up_p, up_s = verify(pn-po, prior, den)
     down, down_p, down_s = verify(po-pn, den, prior)
-    return list(map(len, [go, gn, po, pn, gn-go, (gn-go)&up, go-gn, (go-gn)&down,
+    counts = list(map(len, [go, gn, po, pn, gn-go, (gn-go)&up, go-gn, (go-gn)&down,
                           pn-po, up, po-pn, down, up_p, up_s, down_p, down_s]))
+    if native:
+        counts.extend(sum(i//FS != 2 for i in diff) for diff in (po ^ pn, go ^ gn))
+    return counts
 
 
 def one(job):
