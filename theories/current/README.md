@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5796 · Clear Pacific openings and descent](fast-descent.md) · [#5796](https://github.com/DenisSergeevitch/whales2human/pull/5796) · Of 31 uniquely aligned clear fast openings, four descend. Keeping all nine descents and dropping every optional non-descent gives 9/36 in both readings, at most 9/31 with one encounter left out.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.

@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5796 · Clear Pacific openings and descent](../theories/current/fast-descent.md) · [#5796](https://github.com/DenisSergeevitch/whales2human/pull/5796) · [Plan](fast-descent/plan.md) · [Blind looks](fast-descent/inputs.md) · [Scores and replay](fast-descent/README.md). Keeping the 31 clear Pacific fast openings and allowing arbitrary other exclusions gives at most nine descents in 36 calls, below the two-thirds requirement in both readings.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
