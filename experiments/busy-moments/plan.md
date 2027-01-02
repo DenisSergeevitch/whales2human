@@ -150,3 +150,22 @@ If "not needed": the summary (first paragraph and the sixth explanation), the co
 5. **Over-fitting.** The 14 dates of 2014–2016 in the order of the calendar, every second one in each half. The chances set on one half make the tables of the other, which is judged by its own recorded share. sw061b is in the second half. 31 March and 1 April 2015 fall into different halves.
 
 The program of these checks ran once on made-up starts in place of the recorded ones, eight tables each, to test the code.
+
+## After the review
+
+*2 January 2027. @DenisSergeevitch reviewed the draft at 13:42 UTC, 18 minutes after the planned score had ended. So everything in this section was written knowing that score, and before any of the runs named here. The text above is unchanged. The score, the second program and the extra checks above had been run.*
+
+**The score as planned.** 2014–2016 keeps 66.0% and joining alone keeps 64.0 and 65.2% (p .39 and .45). May 2018 keeps 36.4% against 37.0 and 37.1% (p .53 and .53). "Busy moments not needed" in both. In blocks of 8 s 2014–2016 keeps 22.4% against 15.9 and 17.6%, p .041 and .107, "not shown".
+
+**1. Workers.** score.py hands its tables to the workers through a variable that only the parent fills. That works where workers are forked and not where they are spawned. The tables now go to each worker when it starts. A small run with both ways to start a worker must print the same. Then the whole planned score runs again with the same seeds. If one line differs from the first [output](output.txt), the page says which. It also saves the share of every made-up table, outside the repository, for point 3.
+
+**2. What "needed" means.** The review is right that the word says too much. It is limited here, in both readings: **"busy moments needed" would only mean that the two joining models of this plan fail**, one start moves or the rest of the series moves. Another structure in the timing could make them fail as well, such as a shortage later than 1 s after her start, several voices that are treated as one, or a rhythm that the two whales share. "Not needed" means that these two models leave as much as the recorded table. It does not say that they are true.
+
+**3. Number of turns.** The recorded table was turned 20,000 times for each offset. A made-up one was turned 24 times for each offset in blocks of 2 s and 12 times in blocks of 8 s. So the made-up shares carry extra noise from the turning and the recorded one does not. That widens their range and can move a p-value near the line, which is where reading 2 lies. Two checks:
+
+- *Recorded like made up.* The recorded table is turned as few times as a made-up one, 2,000 times over with new turns. Each time both readings are taken against the saved 5,000 shares for each way to move. Reported: how often each reading comes out.
+- *Made up like recorded.* The first 1,000 planned tables of each way to move are built again from their seeds, and their shares are worked out exactly, by the areas of [check.py](check.py), which is the limit of many turns. The p-value is taken against the exact recorded share.
+
+**What changes the verdict.** For each reading and collection: if the second check gives another word by the lines of the plan (below .02 for both ways, or up to .03 for one), or if the first check gives another word in more than 5% of its 2,000 draws, the page says **"undecided"** in place of the planned reading. The planned reading stays in the table beside it.
+
+**4. The halves.** In the fifth extra check the chances set on one half of the dates do not fit the ages of the other half well, and the shares miss in both directions (p .033 to .075 on the nearer side). This asks whether the joining models or the borrowed chances are at fault: each half with the chances set on its own ages, 1,000 tables for each way to move, blocks of 2 s. If p is .03 or less on either side for a half, the page names that half as a place where the models fail.
