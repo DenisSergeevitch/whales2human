@@ -10,7 +10,23 @@ python3 experiments/call-or-moment/replay.py
 
 Expect +.100 for the first count, +.098 for the fresh calls and +.079 for all. It starts from two tables: [pool-moments.csv.gz](pool-moments.csv.gz), 17,671 moments of 431 blocks, and [call-moments.csv.gz](call-moments.csv.gz), 160 old and 66 fresh calls. Columns: net way after the moment (`after`), number of ridges (`lines`), a heard ascent, a mark of a call near (`marked`) and the eight numbers from before.
 
-**From the sound**, about 1,830 hourly recordings, 1.6 TB, some six hours on four cores. Nothing of it is kept. Needs NumPy, SciPy, Numba, SoundFile and Matplotlib. DATA is a folder outside the repository.
+**Every printed number but the made-up whales**, without sound, in about a minute on four cores. Needs NumPy, SciPy, Numba and SoundFile. [tables/](tables) (3.3 MB, made by [bundle.py](bundle.py), which says what the columns are) holds every echo line with a score of 7 or more, forward and turned round, the clicks and the noise of every half minute and every mark:
+
+```sh
+sh experiments/call-or-moment/again.sh
+```
+
+Expect six lines that end in "is the same": [blind](blind.txt), [trial](trial.txt), [count](count.txt), [fresh](fresh.txt), [attack](attack.txt) and [extra](extra.txt). Only [gate1.txt](gate1.txt) cannot be had this way, its made-up whales are added to the sound.
+
+**Do the tables come from the sound?** [sample.csv](sample.csv) names 18 recordings of six units drawn by lot, with SHA-256: one with a mark that both readers took, one with a mark that both struck out, two without a mark of a call, an old call known before T-4386 and a new one. This fetches them again (23 GB, four minutes on four cores, nothing kept), makes lines and marks anew and compares all of them. [We got](sample.txt) "all the same" six times:
+
+```sh
+python3 experiments/call-or-moment/sample.py check FOLDER     # an empty folder outside the repository
+```
+
+[recordings.csv.gz](recordings.csv.gz) lists every recording with size and MD5 as read, equal to the archive's own list. 19 more were read to try the programs.
+
+**From the sound**, 1,831 hourly recordings, 2.33 TB, some six hours on four cores. Nothing of it is kept. Needs NumPy, SciPy, Numba, SoundFile and Matplotlib. DATA is a folder outside the repository.
 
 ```sh
 cd experiments/call-or-moment

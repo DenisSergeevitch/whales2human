@@ -1,0 +1,7 @@
+18 recordings, 23.2 GB, SHA-256 differs in 0
+pool_584 (a mark that both readers took): 306 lines forward, 45 turned round, 28 groups of clicks, all the same
+pool_573 (a mark that both struck out): 101 lines forward, 55 turned round, 1 groups of clicks, all the same
+pool_152 (no mark of a call): 792 lines forward, 579 turned round, 2 groups of clicks, all the same
+pool_179 (no mark of a call): 263 lines forward, 260 turned round, 0 groups of clicks, all the same
+case_57 (old call, known): 545 lines forward, 122 turned round, 49 groups of clicks, all the same
+case_121 (old call, new): 170 lines forward, 22 turned round, 21 groups of clicks, all the same
