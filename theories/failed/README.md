@@ -22,6 +22,8 @@
 
 [T-5792 · Turn copying versus heading alignment](turn-copy.md) · [#5792](https://github.com/DenisSergeevitch/whales2human/pull/5792) · 259 marked in 518 disagreements. Error .14290 with history, .15270 copying, .15590 aligning, .13618 for zero. Only one of six deployment groups improved.
 
+[T-5996 · Eight measured pulses](pulse-evidence.md) · [#5996](https://github.com/DenisSergeevitch/whales2human/pull/5996) · Estimating the reflection per pulse cut false completions from 40 to one in 144 reference erasures. Zero required.
+
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).

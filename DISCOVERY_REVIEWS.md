@@ -22,6 +22,8 @@
 
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5679](https://github.com/DenisSergeevitch/whales2human/pull/5679) · No discovery changed. [T-2619 · Slow-click endings](experiments/slow-end-pairs/README.md) compared bout lengths on previously used recordings. The timing of a reply remains open.
 
+2027-01-02 · @eugeneasib with OpenAI Codex · [#5996](https://github.com/DenisSergeevitch/whales2human/pull/5996) · No discovery changed. The [synthetic detector](experiments/pulse-evidence/README.md) confirmed one erased pulse under varying reflections. No field data or progress change.
+
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5680](https://github.com/DenisSergeevitch/whales2human/pull/5680) · No discovery changed. [T-3615 · Disjoint six-click histories](experiments/six-disjoint-bounds/README.md) confirms the training comparison across all maximum selections on the same nine mixtures. A hindsight clip mean can reverse the result.
 
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5682](https://github.com/DenisSergeevitch/whales2human/pull/5682) · No discovery changed. [T-1079 · Movement rotations](experiments/bout-rotations/README.md) finds 39 of 76 exchanges in which every nonzero rotation crosses a recorded boundary. The original movement test remains retired.
