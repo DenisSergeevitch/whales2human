@@ -69063,3 +69063,15 @@ for w in 0 1 2 3 4 5 6 7 8 9; do python3 -I $E/tags.py CODAS.csv clall.txt S06 $
 for w in 1 2 3 6 7 8 9; do python3 -I $E/quieter.py laid $D CODAS.csv clall.txt S06 $w 200 8; done | diff - $E/quieter-laid.txt && echo the same     # a quarter of an hour with 8 processes: question 1 with a stricter silence
 ```
 
+### T-5687 · Does a whale's minute-to-minute click-pace shift predict a neighbor's next-minute pace shift beyond own trend and an unheard-future control? (NOT_SUPPORTED)
+
+- [Theory note](../theories/failed/sadeon-causal-vs-future-pace-shift.md) · [Frozen plan](sadeon-causal-vs-future-pace-shift/plan.md) · [Score](sadeon-causal-vs-future-pace-shift/score.py) · [Independent check](sadeon-causal-vs-future-pace-shift/check.py) · [PR #5687](https://github.com/DenisSergeevitch/whales2human/pull/5687)
+
+```bash
+D=$(mktemp -d)
+python3 experiments/sadeon-causal-vs-future-pace-shift/score.py --self-test
+python3 experiments/sadeon-causal-vs-future-pace-shift/score.py --json-out "$D/sadeon-causal-vs-future-pace-shift.json"
+python3 experiments/sadeon-causal-vs-future-pace-shift/check.py --json-in "$D/sadeon-causal-vs-future-pace-shift.json"
+```
+
+Expect: `NOT_SUPPORTED`, `P1` pooled causal MSE gain `-0.0145%` (`delta_causal=-1.74e-6`, `p=0.8763`; `net_causal_minus_future=+6.53e-6`, `p=0.5579`, `303` clusters, `16,531` quads), `CHECK_PASS max_diff=4.055e-17`.
