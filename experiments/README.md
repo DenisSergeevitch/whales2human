@@ -127,6 +127,8 @@
 
 [T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).
 
+[T-5983 · Adding the final ascent worsens forecasts of the next deep departure on nine tags pooled](../theories/failed/return-transit.md) · [#5983](https://github.com/DenisSergeevitch/whales2human/pull/5983) · [Plan](return-transit/plan.md) · [Code](return-transit/analysis.py) · [Output](return-transit/result.txt) · On 1,907 forecasts, final transit raised equal-tag Brier loss to 0.19957 from 0.18997 with depth and duration.
+
 [T02 · Relative tightening](relative-close/README.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · [Plan](relative-close/plan.md) · [Retired forecast](../theories/failed/relative-close.md). On 804 held-block forecasts, a 10% adjustment for the change in the fourth-to-third gap ratio raised mean squared displacement error from 0.1909 to 0.3758 m².
 
 [T-5627 · OC02 spectral step](../theories/failed/oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
