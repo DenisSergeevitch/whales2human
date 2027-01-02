@@ -1,0 +1,143 @@
+tag-ref-power
+CHECK A PASS
+CHECK B PASS
+GROUP cue=W0 share=0.2 size=7 how=silence gap=none studies=1000 sets=200 seeds=100000-100999 mean=-0.060481
+CELL cue=W0 share=0.2 size=7 ref=W0 role=matched+clock found=384/1000 38.4% Wilson 35.44-41.45 null=109/2000 holds [power]
+CELL cue=W0 share=0.2 size=7 ref=W1 role=hunt-number found=361/1000 36.1% Wilson 33.18-39.12 null=113/2000 holds [power]
+PAIR cue=W0 share=0.2 size=7 ref=W1 role=hunt-number found=361 matched=384 of=1000 diff=-23 both=292 more=69 fewer=92 p=0.082626 not-told-apart [power]
+GROUP cue=W0 share=0.2 size=29 how=silence gap=none studies=1000 sets=200 seeds=102000-102999 mean=-0.061467
+CELL cue=W0 share=0.2 size=29 ref=W0 role=matched+clock found=944/1000 94.4% Wilson 92.80-95.66 null=105/2000 holds [power]
+CELL cue=W0 share=0.2 size=29 ref=W1 role=hunt-number found=958/1000 95.8% Wilson 94.37-96.88 null=93/2000 holds [power]
+PAIR cue=W0 share=0.2 size=29 ref=W1 role=hunt-number found=958 matched=944 of=1000 diff=+14 both=940 more=18 fewer=4 p=0.004344 more [power]
+GROUP cue=W0 share=0.5 size=7 how=silence gap=none studies=1000 sets=200 seeds=108000-108999 mean=-0.116640
+CELL cue=W0 share=0.5 size=7 ref=W0 role=matched+clock found=839/1000 83.9% Wilson 81.49-86.05 null=109/2000 holds [power]
+CELL cue=W0 share=0.5 size=7 ref=W1 role=hunt-number found=865/1000 86.5% Wilson 84.24-88.48 null=113/2000 holds [power]
+PAIR cue=W0 share=0.5 size=7 ref=W1 role=hunt-number found=865 matched=839 of=1000 diff=+26 both=806 more=59 fewer=33 p=0.008781 more [power]
+GROUP cue=W0 share=0.5 size=29 how=silence gap=none studies=1000 sets=200 seeds=110000-110999 mean=-0.120264
+CELL cue=W0 share=0.5 size=29 ref=W0 role=matched+clock found=1000/1000 100.0% Wilson 99.62-100.00 null=105/2000 holds [power]
+CELL cue=W0 share=0.5 size=29 ref=W1 role=hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=93/2000 holds [power]
+PAIR cue=W0 share=0.5 size=29 ref=W1 role=hunt-number found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+GROUP cue=L50a share=0.2 size=7 how=silence gap=none studies=1000 sets=200 seeds=764000-764999 mean=-0.075925
+CELL cue=L50a share=0.2 size=7 ref=L50a role=matched found=573/1000 57.3% Wilson 54.21-60.33 null=93/2000 holds [power]
+CELL cue=L50a share=0.2 size=7 ref=W1 role=hunt-number found=508/1000 50.8% Wilson 47.70-53.89 null=87/2000 holds [power]
+CELL cue=L50a share=0.2 size=7 ref=W0 role=clock found=532/1000 53.2% Wilson 50.10-56.27 null=110/2000 holds [power]
+PAIR cue=L50a share=0.2 size=7 ref=W1 role=hunt-number found=508 matched=573 of=1000 diff=-65 both=463 more=45 fewer=110 p=0.000000 fewer marked-at-.05/40 [power]
+PAIR cue=L50a share=0.2 size=7 ref=W0 role=clock found=532 matched=573 of=1000 diff=-41 both=471 more=61 fewer=102 p=0.001647 fewer [power]
+GROUP cue=L50a share=0.2 size=29 how=silence gap=none studies=1000 sets=200 seeds=765000-765999 mean=-0.075255
+CELL cue=L50a share=0.2 size=29 ref=L50a role=matched found=992/1000 99.2% Wilson 98.43-99.59 null=94/2000 holds [power]
+CELL cue=L50a share=0.2 size=29 ref=W1 role=hunt-number found=990/1000 99.0% Wilson 98.17-99.46 null=85/2000 holds [power]
+CELL cue=L50a share=0.2 size=29 ref=W0 role=clock found=989/1000 98.9% Wilson 98.04-99.38 null=125/2000 too-generous [null too generous: not power]
+PAIR cue=L50a share=0.2 size=29 ref=W1 role=hunt-number found=990 matched=992 of=1000 diff=-2 both=989 more=1 fewer=3 p=0.625000 not-told-apart [power]
+PAIR cue=L50a share=0.2 size=29 ref=W0 role=clock found=989 matched=992 of=1000 diff=-3 both=985 more=4 fewer=7 p=0.548828 not-told-apart [null too generous: not power]
+GROUP cue=L50a share=0.5 size=7 how=silence gap=none studies=1000 sets=200 seeds=766000-766999 mean=-0.139330
+CELL cue=L50a share=0.5 size=7 ref=L50a role=matched found=953/1000 95.3% Wilson 93.81-96.45 null=93/2000 holds [power]
+CELL cue=L50a share=0.5 size=7 ref=W1 role=hunt-number found=937/1000 93.7% Wilson 92.02-95.05 null=87/2000 holds [power]
+CELL cue=L50a share=0.5 size=7 ref=W0 role=clock found=931/1000 93.1% Wilson 91.36-94.51 null=110/2000 holds [power]
+PAIR cue=L50a share=0.5 size=7 ref=W1 role=hunt-number found=937 matched=953 of=1000 diff=-16 both=921 more=16 fewer=32 p=0.029305 fewer [power]
+PAIR cue=L50a share=0.5 size=7 ref=W0 role=clock found=931 matched=953 of=1000 diff=-22 both=918 more=13 fewer=35 p=0.002088 fewer [power]
+GROUP cue=L50a share=0.5 size=29 how=silence gap=none studies=1000 sets=200 seeds=767000-767999 mean=-0.139940
+CELL cue=L50a share=0.5 size=29 ref=L50a role=matched found=1000/1000 100.0% Wilson 99.62-100.00 null=94/2000 holds [power]
+CELL cue=L50a share=0.5 size=29 ref=W1 role=hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=85/2000 holds [power]
+CELL cue=L50a share=0.5 size=29 ref=W0 role=clock found=1000/1000 100.0% Wilson 99.62-100.00 null=125/2000 too-generous [null too generous: not power]
+PAIR cue=L50a share=0.5 size=29 ref=W1 role=hunt-number found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+PAIR cue=L50a share=0.5 size=29 ref=W0 role=clock found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [null too generous: not power]
+GROUP cue=L50b share=0.2 size=7 how=silence gap=none studies=1000 sets=200 seeds=768000-768999 mean=-0.078874
+CELL cue=L50b share=0.2 size=7 ref=L50b role=matched found=561/1000 56.1% Wilson 53.01-59.15 null=109/2000 holds [power]
+CELL cue=L50b share=0.2 size=7 ref=W1 role=hunt-number found=550/1000 55.0% Wilson 51.90-58.06 null=97/2000 holds [power]
+CELL cue=L50b share=0.2 size=7 ref=W0 role=clock found=577/1000 57.7% Wilson 54.61-60.73 null=124/2000 too-generous [null too generous: not power]
+PAIR cue=L50b share=0.2 size=7 ref=W1 role=hunt-number found=550 matched=561 of=1000 diff=-11 both=500 more=50 fewer=61 p=0.342581 not-told-apart [power]
+PAIR cue=L50b share=0.2 size=7 ref=W0 role=clock found=577 matched=561 of=1000 diff=+16 both=503 more=74 fewer=58 p=0.191499 not-told-apart [null too generous: not power]
+GROUP cue=L50b share=0.2 size=29 how=silence gap=none studies=1000 sets=200 seeds=769000-769999 mean=-0.078680
+CELL cue=L50b share=0.2 size=29 ref=L50b role=matched found=994/1000 99.4% Wilson 98.70-99.72 null=103/2000 holds [power]
+CELL cue=L50b share=0.2 size=29 ref=W1 role=hunt-number found=995/1000 99.5% Wilson 98.83-99.79 null=93/2000 holds [power]
+CELL cue=L50b share=0.2 size=29 ref=W0 role=clock found=994/1000 99.4% Wilson 98.70-99.72 null=104/2000 holds [power]
+PAIR cue=L50b share=0.2 size=29 ref=W1 role=hunt-number found=995 matched=994 of=1000 diff=+1 both=994 more=1 fewer=0 p=1.000000 not-told-apart [power]
+PAIR cue=L50b share=0.2 size=29 ref=W0 role=clock found=994 matched=994 of=1000 diff=+0 both=994 more=0 fewer=0 p=1.000000 not-told-apart [power]
+GROUP cue=L50b share=0.5 size=7 how=silence gap=none studies=1000 sets=200 seeds=770000-770999 mean=-0.144494
+CELL cue=L50b share=0.5 size=7 ref=L50b role=matched found=939/1000 93.9% Wilson 92.24-95.22 null=109/2000 holds [power]
+CELL cue=L50b share=0.5 size=7 ref=W1 role=hunt-number found=939/1000 93.9% Wilson 92.24-95.22 null=97/2000 holds [power]
+CELL cue=L50b share=0.5 size=7 ref=W0 role=clock found=945/1000 94.5% Wilson 92.91-95.75 null=124/2000 too-generous [null too generous: not power]
+PAIR cue=L50b share=0.5 size=7 ref=W1 role=hunt-number found=939 matched=939 of=1000 diff=+0 both=921 more=18 fewer=18 p=1.000000 not-told-apart [power]
+PAIR cue=L50b share=0.5 size=7 ref=W0 role=clock found=945 matched=939 of=1000 diff=+6 both=929 more=16 fewer=10 p=0.326940 not-told-apart [null too generous: not power]
+GROUP cue=L50b share=0.5 size=29 how=silence gap=none studies=1000 sets=200 seeds=771000-771999 mean=-0.143796
+CELL cue=L50b share=0.5 size=29 ref=L50b role=matched found=1000/1000 100.0% Wilson 99.62-100.00 null=103/2000 holds [power]
+CELL cue=L50b share=0.5 size=29 ref=W1 role=hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=93/2000 holds [power]
+CELL cue=L50b share=0.5 size=29 ref=W0 role=clock found=1000/1000 100.0% Wilson 99.62-100.00 null=104/2000 holds [power]
+PAIR cue=L50b share=0.5 size=29 ref=W1 role=hunt-number found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+PAIR cue=L50b share=0.5 size=29 ref=W0 role=clock found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+GROUP cue=L75a share=0.2 size=7 how=silence gap=none studies=1000 sets=200 seeds=772000-772999 mean=-0.085970
+CELL cue=L75a share=0.2 size=7 ref=L75a role=matched found=621/1000 62.1% Wilson 59.05-65.06 null=86/2000 holds [power]
+CELL cue=L75a share=0.2 size=7 ref=W1 role=hunt-number found=591/1000 59.1% Wilson 56.02-62.11 null=100/2000 holds [power]
+CELL cue=L75a share=0.2 size=7 ref=W0 role=clock found=649/1000 64.9% Wilson 61.89-67.80 null=129/2000 too-generous [null too generous: not power]
+PAIR cue=L75a share=0.2 size=7 ref=W1 role=hunt-number found=591 matched=621 of=1000 diff=-30 both=551 more=40 fewer=70 p=0.005447 fewer [power]
+PAIR cue=L75a share=0.2 size=7 ref=W0 role=clock found=649 matched=621 of=1000 diff=+28 both=556 more=93 fewer=65 p=0.031387 more [null too generous: not power]
+GROUP cue=L75a share=0.2 size=29 how=silence gap=none studies=1000 sets=200 seeds=773000-773999 mean=-0.083952
+CELL cue=L75a share=0.2 size=29 ref=L75a role=matched found=998/1000 99.8% Wilson 99.27-99.95 null=102/2000 holds [power]
+CELL cue=L75a share=0.2 size=29 ref=W1 role=hunt-number found=997/1000 99.7% Wilson 99.12-99.90 null=110/2000 holds [power]
+CELL cue=L75a share=0.2 size=29 ref=W0 role=clock found=997/1000 99.7% Wilson 99.12-99.90 null=136/2000 too-generous [null too generous: not power]
+PAIR cue=L75a share=0.2 size=29 ref=W1 role=hunt-number found=997 matched=998 of=1000 diff=-1 both=997 more=0 fewer=1 p=1.000000 not-told-apart [power]
+PAIR cue=L75a share=0.2 size=29 ref=W0 role=clock found=997 matched=998 of=1000 diff=-1 both=997 more=0 fewer=1 p=1.000000 not-told-apart [null too generous: not power]
+GROUP cue=L75a share=0.5 size=7 how=silence gap=none studies=1000 sets=200 seeds=774000-774999 mean=-0.153356
+CELL cue=L75a share=0.5 size=7 ref=L75a role=matched found=965/1000 96.5% Wilson 95.17-97.47 null=86/2000 holds [power]
+CELL cue=L75a share=0.5 size=7 ref=W1 role=hunt-number found=959/1000 95.9% Wilson 94.49-96.96 null=100/2000 holds [power]
+CELL cue=L75a share=0.5 size=7 ref=W0 role=clock found=960/1000 96.0% Wilson 94.60-97.05 null=129/2000 too-generous [null too generous: not power]
+PAIR cue=L75a share=0.5 size=7 ref=W1 role=hunt-number found=959 matched=965 of=1000 diff=-6 both=952 more=7 fewer=13 p=0.263176 not-told-apart [power]
+PAIR cue=L75a share=0.5 size=7 ref=W0 role=clock found=960 matched=965 of=1000 diff=-5 both=942 more=18 fewer=23 p=0.532709 not-told-apart [null too generous: not power]
+GROUP cue=L75a share=0.5 size=29 how=silence gap=none studies=1000 sets=200 seeds=775000-775999 mean=-0.153345
+CELL cue=L75a share=0.5 size=29 ref=L75a role=matched found=1000/1000 100.0% Wilson 99.62-100.00 null=102/2000 holds [power]
+CELL cue=L75a share=0.5 size=29 ref=W1 role=hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=110/2000 holds [power]
+CELL cue=L75a share=0.5 size=29 ref=W0 role=clock found=1000/1000 100.0% Wilson 99.62-100.00 null=136/2000 too-generous [null too generous: not power]
+PAIR cue=L75a share=0.5 size=29 ref=W1 role=hunt-number found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+PAIR cue=L75a share=0.5 size=29 ref=W0 role=clock found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [null too generous: not power]
+GROUP cue=L75b share=0.2 size=7 how=silence gap=none studies=1000 sets=200 seeds=776000-776999 mean=-0.083662
+CELL cue=L75b share=0.2 size=7 ref=L75b role=matched found=671/1000 67.1% Wilson 64.13-69.94 null=85/2000 holds [power]
+CELL cue=L75b share=0.2 size=7 ref=W1 role=hunt-number found=603/1000 60.3% Wilson 57.23-63.29 null=83/2000 holds [power]
+CELL cue=L75b share=0.2 size=7 ref=W0 role=clock found=648/1000 64.8% Wilson 61.79-67.70 null=101/2000 holds [power]
+PAIR cue=L75b share=0.2 size=7 ref=W1 role=hunt-number found=603 matched=671 of=1000 diff=-68 both=582 more=21 fewer=89 p=0.000000 fewer marked-at-.05/40 [power]
+PAIR cue=L75b share=0.2 size=7 ref=W0 role=clock found=648 matched=671 of=1000 diff=-23 both=596 more=52 fewer=75 p=0.050487 not-told-apart [power]
+GROUP cue=L75b share=0.2 size=29 how=silence gap=none studies=1000 sets=200 seeds=777000-777999 mean=-0.085711
+CELL cue=L75b share=0.2 size=29 ref=L75b role=matched found=999/1000 99.9% Wilson 99.44-99.98 null=96/2000 holds [power]
+CELL cue=L75b share=0.2 size=29 ref=W1 role=hunt-number found=999/1000 99.9% Wilson 99.44-99.98 null=87/2000 holds [power]
+CELL cue=L75b share=0.2 size=29 ref=W0 role=clock found=998/1000 99.8% Wilson 99.27-99.95 null=101/2000 holds [power]
+PAIR cue=L75b share=0.2 size=29 ref=W1 role=hunt-number found=999 matched=999 of=1000 diff=+0 both=999 more=0 fewer=0 p=1.000000 not-told-apart [power]
+PAIR cue=L75b share=0.2 size=29 ref=W0 role=clock found=998 matched=999 of=1000 diff=-1 both=998 more=0 fewer=1 p=1.000000 not-told-apart [power]
+GROUP cue=L75b share=0.5 size=7 how=silence gap=none studies=1000 sets=200 seeds=778000-778999 mean=-0.155300
+CELL cue=L75b share=0.5 size=7 ref=L75b role=matched found=973/1000 97.3% Wilson 96.10-98.14 null=85/2000 holds [power]
+CELL cue=L75b share=0.5 size=7 ref=W1 role=hunt-number found=969/1000 96.9% Wilson 95.63-97.81 null=83/2000 holds [power]
+CELL cue=L75b share=0.5 size=7 ref=W0 role=clock found=964/1000 96.4% Wilson 95.06-97.39 null=101/2000 holds [power]
+PAIR cue=L75b share=0.5 size=7 ref=W1 role=hunt-number found=969 matched=973 of=1000 diff=-4 both=966 more=3 fewer=7 p=0.343750 not-told-apart [power]
+PAIR cue=L75b share=0.5 size=7 ref=W0 role=clock found=964 matched=973 of=1000 diff=-9 both=956 more=8 fewer=17 p=0.107752 not-told-apart [power]
+GROUP cue=L75b share=0.5 size=29 how=silence gap=none studies=1000 sets=200 seeds=779000-779999 mean=-0.153893
+CELL cue=L75b share=0.5 size=29 ref=L75b role=matched found=1000/1000 100.0% Wilson 99.62-100.00 null=96/2000 holds [power]
+CELL cue=L75b share=0.5 size=29 ref=W1 role=hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=87/2000 holds [power]
+CELL cue=L75b share=0.5 size=29 ref=W0 role=clock found=1000/1000 100.0% Wilson 99.62-100.00 null=101/2000 holds [power]
+PAIR cue=L75b share=0.5 size=29 ref=W1 role=hunt-number found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+PAIR cue=L75b share=0.5 size=29 ref=W0 role=clock found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+GROUP cue=W1 share=0.2 size=7 how=silence gap=none studies=1000 sets=200 seeds=104000-104999 mean=-0.093964
+CELL cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number found=683/1000 68.3% Wilson 65.35-71.11 null=83/2000 holds [power]
+CELL cue=W1 share=0.2 size=7 ref=W0 role=clock found=699/1000 69.9% Wilson 66.99-72.66 null=144/2000 too-generous [null too generous: not power]
+PAIR cue=W1 share=0.2 size=7 ref=W0 role=clock found=699 matched=683 of=1000 diff=+16 both=623 more=76 fewer=60 p=0.198181 not-told-apart [null too generous: not power]
+GROUP cue=W1 share=0.2 size=29 how=silence gap=none studies=1000 sets=200 seeds=106000-106999 mean=-0.095016
+CELL cue=W1 share=0.2 size=29 ref=W1 role=matched+hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=90/2000 holds [power]
+CELL cue=W1 share=0.2 size=29 ref=W0 role=clock found=1000/1000 100.0% Wilson 99.62-100.00 null=117/2000 holds [power]
+PAIR cue=W1 share=0.2 size=29 ref=W0 role=clock found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+GROUP cue=W1 share=0.5 size=7 how=silence gap=none studies=1000 sets=200 seeds=112000-112999 mean=-0.172260
+CELL cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number found=994/1000 99.4% Wilson 98.70-99.72 null=83/2000 holds [power]
+CELL cue=W1 share=0.5 size=7 ref=W0 role=clock found=987/1000 98.7% Wilson 97.79-99.24 null=144/2000 too-generous [null too generous: not power]
+PAIR cue=W1 share=0.5 size=7 ref=W0 role=clock found=987 matched=994 of=1000 diff=-7 both=983 more=4 fewer=11 p=0.118469 not-told-apart [null too generous: not power]
+GROUP cue=W1 share=0.5 size=29 how=silence gap=none studies=1000 sets=200 seeds=114000-114999 mean=-0.171191
+CELL cue=W1 share=0.5 size=29 ref=W1 role=matched+hunt-number found=1000/1000 100.0% Wilson 99.62-100.00 null=90/2000 holds [power]
+CELL cue=W1 share=0.5 size=29 ref=W0 role=clock found=1000/1000 100.0% Wilson 99.62-100.00 null=117/2000 holds [power]
+PAIR cue=W1 share=0.5 size=29 ref=W0 role=clock found=1000 matched=1000 of=1000 diff=+0 both=1000 more=0 fewer=0 p=1.000000 not-told-apart [power]
+HEADLINE cue=L50a share=0.2 size=7 ref=W1 role=hunt-number found=508 matched=573 of=1000 diff=-65 both=463 more=45 fewer=110 p=0.000000 fewer marked-at-.05/40 [power]
+HEADLINE cue=L50a share=0.2 size=7 ref=W0 role=clock found=532 matched=573 of=1000 diff=-41 both=471 more=61 fewer=102 p=0.001647 fewer [power]
+HEADLINE cue=L50b share=0.2 size=7 ref=W1 role=hunt-number found=550 matched=561 of=1000 diff=-11 both=500 more=50 fewer=61 p=0.342581 not-told-apart [power]
+HEADLINE cue=L50b share=0.2 size=7 ref=W0 role=clock found=577 matched=561 of=1000 diff=+16 both=503 more=74 fewer=58 p=0.191499 not-told-apart [null too generous: not power]
+HEADLINE cue=L75a share=0.2 size=7 ref=W1 role=hunt-number found=591 matched=621 of=1000 diff=-30 both=551 more=40 fewer=70 p=0.005447 fewer [power]
+HEADLINE cue=L75a share=0.2 size=7 ref=W0 role=clock found=649 matched=621 of=1000 diff=+28 both=556 more=93 fewer=65 p=0.031387 more [null too generous: not power]
+HEADLINE cue=L75b share=0.2 size=7 ref=W1 role=hunt-number found=603 matched=671 of=1000 diff=-68 both=582 more=21 fewer=89 p=0.000000 fewer marked-at-.05/40 [power]
+HEADLINE cue=L75b share=0.2 size=7 ref=W0 role=clock found=648 matched=671 of=1000 diff=-23 both=596 more=52 fewer=75 p=0.050487 not-told-apart [power]
+LEVEL 50 ref=W1 a=fewer b=not-told-apart: the draws disagree
+LEVEL 75 ref=W1 a=fewer b=fewer: fewer
+LEVEL 50 ref=W0 a=fewer b=not-told-apart: the draws disagree
+LEVEL 75 ref=W0 a=more b=not-told-apart: the draws disagree
