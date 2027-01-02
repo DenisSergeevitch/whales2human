@@ -1,0 +1,109 @@
+Synthetic stable and switching cases passed
+File, marks, unique samples, distinct rows, incomplete, zero, affected, induced, induced certified, actual jumps, jumps among certified
+a15 111 111 17 0 0 24 87 70 3 0
+b19 82 82 13 0 0 8 74 50 0 0
+a16 118 118 23 0 0 27 91 67 0 0
+b21 88 88 19 0 0 5 83 59 6 0
+Cap multiple 2
+group, marks, distinct, rows, certified, witnessed, unresolved, row_mean_certified, changed_by_cap, max_cap_change, max_witness_shift (samples)
+all 64 64 23 64 0 0 1.00000 0 0 0
+pair1 32 32 12 32 0 0 1.00000 0 0 0
+pair2 32 32 11 32 0 0 1.00000 0 0 0
+a15 24 24 8 24 0 0 1.00000 0 0 0
+without_a15 40 40 15 40 0 0 1.00000 0 0 0
+b19 8 8 4 8 0 0 1.00000 0 0 0
+without_b19 56 56 19 56 0 0 1.00000 0 0 0
+a16 27 27 7 27 0 0 1.00000 0 0 0
+without_a16 37 37 16 37 0 0 1.00000 0 0 0
+b21 5 5 4 5 0 0 1.00000 0 0 0
+without_b21 59 59 19 59 0 0 1.00000 0 0 0
+E_to_G 36 36 21 36 0 0 1.00000 0 0 0
+Primary passes True
+Uncertified marks: file, sheet row and column, mark sample, raw and capped offsets, signed shift, rival offset, samples boosted relative to mark
+Cap multiple 4
+group, marks, distinct, rows, certified, witnessed, unresolved, row_mean_certified, changed_by_cap, max_cap_change, max_witness_shift (samples)
+all 64 64 23 64 0 0 1.00000 0 0 0
+pair1 32 32 12 32 0 0 1.00000 0 0 0
+pair2 32 32 11 32 0 0 1.00000 0 0 0
+a15 24 24 8 24 0 0 1.00000 0 0 0
+without_a15 40 40 15 40 0 0 1.00000 0 0 0
+b19 8 8 4 8 0 0 1.00000 0 0 0
+without_b19 56 56 19 56 0 0 1.00000 0 0 0
+a16 27 27 7 27 0 0 1.00000 0 0 0
+without_a16 37 37 16 37 0 0 1.00000 0 0 0
+b21 5 5 4 5 0 0 1.00000 0 0 0
+without_b21 59 59 19 59 0 0 1.00000 0 0 0
+E_to_G 36 36 21 36 0 0 1.00000 0 0 0
+Uncertified marks: file, sheet row and column, mark sample, raw and capped offsets, signed shift, rival offset, samples boosted relative to mark
+Real-panel rival windows [('enumerated', 6400)]
+Post hoc unbounded radius, single-boost shift, file, row, column, mark, capped offset, example doubled sample relative to mark
+18 0 a15 3 5 2069196 6 None
+18 0 a15 3 6 2096791 6 None
+18 0 a15 3 7 2126495 6 None
+18 0 a15 3 9 2153269 6 None
+30 12 a15 4 5 2648706 0 21
+18 0 a15 4 6 2677776 6 None
+18 0 a15 4 7 2705174 6 None
+18 0 a15 4 8 2718094 6 None
+18 0 a15 4 9 2730574 6 None
+18 0 a15 5 6 2337848 6 None
+18 0 a15 9 6 7785732 6 None
+18 0 a15 9 7 7811726 6 None
+18 0 a15 9 9 7834864 6 None
+18 0 a15 12 5 7964265 6 None
+18 0 a15 12 6 7991399 6 None
+18 0 a15 12 7 8017962 6 None
+18 0 a15 14 6 8510409 0 None
+12 0 a15 14 7 8536025 0 None
+12 0 a15 14 8 8548625 0 None
+18 0 a15 14 9 8559805 0 None
+18 0 a15 16 8 8867267 12 None
+12 0 a15 18 6 9148451 6 None
+12 0 a15 18 9 9192088 6 None
+12 0 a15 18 12 9232253 0 None
+18 0 b19 5 6 2749260 12 None
+12 0 b19 5 7 2776666 -6 None
+12 0 b19 7 5 7297596 0 None
+18 0 b19 12 7 8620068 6 None
+18 0 b19 13 5 8874147 6 None
+18 0 b19 13 7 8910886 6 None
+18 0 b19 13 8 8922102 6 None
+18 0 b19 13 10 8937440 6 None
+18 0 a16 3 12 608810 6 None
+18 0 a16 5 5 882520 12 None
+18 0 a16 5 7 889329 6 None
+18 0 a16 5 9 896535 6 None
+18 0 a16 5 10 899315 6 None
+18 0 a16 5 11 902308 6 None
+18 0 a16 5 12 905464 6 None
+18 0 a16 5 13 909203 6 None
+18 0 a16 9 7 1522208 6 None
+12 0 a16 9 11 1536512 6 None
+12 0 a16 9 12 1540585 54 None
+12 0 a16 10 5 1808355 0 None
+24 6 a16 10 7 1815421 6 17
+24 6 a16 10 8 1819393 6 19
+12 0 a16 10 9 1822877 6 None
+12 0 a16 10 10 1826035 6 None
+12 0 a16 10 11 1829381 6 None
+12 0 a16 10 12 1833041 6 None
+12 0 a16 10 13 1838440 6 None
+18 0 a16 16 5 6013671 0 None
+12 0 a16 19 5 6976448 0 None
+18 0 a16 19 8 6999960 6 None
+18 0 a16 19 9 7008251 6 None
+12 0 a16 21 5 7549089 0 None
+24 -6 a16 21 6 7556645 12 -1
+24 -6 a16 21 7 7564719 12 -1
+18 0 a16 21 8 7572255 6 None
+12 0 b21 2 6 123983 6 None
+18 0 b21 5 5 698390 6 None
+12 0 b21 5 6 712876 6 None
+12 0 b21 7 6 1009542 6 None
+18 0 b21 16 5 6073399 12 None
+Tolerance 0 certified without ceiling 0 witnessed shift larger 5
+Tolerance 6 certified without ceiling 0 witnessed shift larger 1
+Tolerance 12 certified without ceiling 20 witnessed shift larger 0
+Tolerance 18 certified without ceiling 59 witnessed shift larger 0
+Tolerance 24 certified without ceiling 63 witnessed shift larger 0
+Tolerance 30 certified without ceiling 64 witnessed shift larger 0
