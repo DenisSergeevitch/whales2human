@@ -57,6 +57,8 @@
 
 [T-5522 · Channel Islands clocks](channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
 
+[T-5945 · Course agreement at the same Blake coda loses its advantage without 16 April](course-together.md) · [#5945](https://github.com/DenisSergeevitch/whales2human/pull/5945) · On 29 codas simultaneous course scores differed by 0.773 against 0.802 across codas. Without 16 April the advantage was −0.022. Measure synchronized, independently located tracks across new calls and equally spaced uncued intervals.
+
 [T-2331 · Size of the next vertical move](vertical-distance.md) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · The latest step gave 32.13 m error against 32.07 m remembering the first. The seasons disagreed.
 
 [T-4240 · Learned count weights](count-blend.md) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · Adding the other call raised loss by 0.00410 bits per return.
