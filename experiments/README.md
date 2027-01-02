@@ -61037,6 +61037,8 @@ without the caveat.*
 
 ## After a coda, an approach
 
+[T-1711 · Which March recording?](baptiste-clock/README.md) · [#5867](https://github.com/DenisSergeevitch/whales2human/pull/5867) · [Result](../theories/current/baptiste-clock.md). A date inferred from age leaves two candidate scenes.
+
 [Page](../theories/current/next-approach.md) · [Plan](next-approach/plan.md) · [What the rule says on made-up logs](next-approach/simulation.txt).
 No data are needed for these commands. They use made-up logs. Python 3.11 or newer and numpy.
 

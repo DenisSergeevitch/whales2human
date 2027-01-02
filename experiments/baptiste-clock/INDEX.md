@@ -1,0 +1,5 @@
+# Supplement before reading the release filenames
+
+2 January 2027 · The first nursing pass found a 09:33 row on 16 March. Table S1 of Ferrari et al. has eight Baptiste intervals in a single 2017 file. I saw the S785F count of 36 videos and the link target of the IPI page. Check whether a **public filename** alone settles the episode.
+
+Read only the directory listings at [S785F](https://cian.lis-lab.fr/pub/videosuppmat_SR2024/) and [the article link target](https://sabiod.lis-lab.fr/pub/suppmat_SR2024/). Do not open the media or download archives. Distinguish files from duplicate links. Screen names ignoring case and punctuation for Baptiste, Germine, Eliot, Tache blanche, Dos calleux, Issa and Miss Tautou and for the complete dates 20170314 and 20170316 in year-first or day-first order. Report year-only and ambiguous conventions separately. A matching name and date can point to a candidate. Require a clock or a documented scene key, an explicit identification of the sound producer and a stated match to the annotation to assign a train. No acoustic scoring or inference of absence from file listings.

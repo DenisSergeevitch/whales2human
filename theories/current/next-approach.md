@@ -49,6 +49,8 @@ With five times the film of the 2020 paper, a doubling was found in 69 to 81% of
 
 On 23 December we looked for films with sound that anyone can download. We found none beyond the two already known here: one scene off the Azores ([S117A](../../SOURCES.md#s117a-azores-audit)), and the birth film of 2023, whose sound has no clock ([T-64](birth-listeners.md)).
 
+On 2 January 2027, [a check of the Mauritius diary](baptiste-clock.md) ([#5867](https://github.com/DenisSergeevitch/whales2human/pull/5867)) found two scenes recorded with JASON on 14 March 2017. One account already has Germine in view when the regular clicks give way to codas. The log still needs the start of her approach and the first coda on the same clock.
+
 ## Limits
 
 - A yes would be a forecast, not a cause and not a meaning.

@@ -1,0 +1,22 @@
+both editions have diary anchors on pages 3 4 5 6 7 8 11 12
+both editions: two mentions of the train on p6, nursing and 11:25 above Friday on p8
+nursing rows 127 Baptiste 2017 6 dates 3 shared calf rows 1
+03 14 all, calf, pair 0 0 0
+compatible starts, +/-0 and +/-60 s 0 0
+03 16 all, calf, pair 1 1 1
+adult DOS CALLEUX minute 09:33 min |shift| s 0
+compatible starts, +/-0 and +/-60 s 1 1
+animals, sum of per-animal files, intervals 26 137 1426
+animal, files, IPI, %JASON, 2017 IPI, nonzero years
+Baptiste 1 8 100.0 8 2017
+Germine 4 63 0.0 0 2015 2018 2022
+Dos Calleux 4 50 0.0 7 2017 2018
+Issa 1 11 0.0 0 2015
+Miss Tautou 1 15 0.0 0 2019
+Eliot 19 168 1.8 47 2015 2016 2017 2018 2019 2022
+Tache blanche 15 162 3.7 54 2013 2016 2017 2018 2019
+videos, prose, Table 2 sum, 2017 114 128 24
+MP4 links, unique 36 36 0af9098d48ccacca61700b6a8e2d9b4aab4b5f1d1a05220173fa1d7f61ab1541
+year, filenames, dates [(2015, 3, 2), (2016, 7, 7), (2017, 10, 7), (2018, 12, 10), (2019, 1, 1), (2020, 3, 1)]
+2017 earliest 2017-03-28
+date hits 0 name hits 0

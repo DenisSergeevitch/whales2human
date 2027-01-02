@@ -1,0 +1,20 @@
+Poppler juveniles 12 full 36 inset 35 missing 1 max panel gap days 0.14497
+Poppler full Baptiste days 7.10041 7.10527 7.11986
+Poppler inset Baptiste days 7.00249 7.00728 7.02167
+Poppler one file Arthur 2016 rounded days at 365.25 1129 1129
+Poppler one file Baptiste 2017 rounded days at 365.25 7 7
+Poppler one file Miss Tautou 2019 rounded days at 365.25 1134 1134
+MuPDF juveniles 12 full 36 inset 35 missing 1 max panel gap days 0.04125
+MuPDF full Baptiste days 6.98952 6.99430 7.00867
+MuPDF inset Baptiste days 6.99940 7.00419 7.01857
+MuPDF one file Arthur 2016 rounded days at 365.25 1129 1129
+MuPDF one file Baptiste 2017 rounded days at 365.25 7 7
+MuPDF one file Miss Tautou 2019 rounded days at 365.25 1134 1134
+matched positions 71 max engine gap days 0.11208
+Arthur calendar 2016-05-06 range 2016-05-05 2016-05-08 distinct dates in index 1 central date listed True
+Baptiste calendar 2017-03-14 range 2017-03-14 2017-03-14 distinct dates in index 0 central date listed False
+Miss Tautou calendar 2019-03-25 range 2019-03-24 2019-03-27 distinct dates in index 0 central date listed False
+birth sensitivity +/- 0 2017-03-14 through 2017-03-14
+birth sensitivity +/- 1 2017-03-13 through 2017-03-15
+birth sensitivity +/- 2 2017-03-12 through 2017-03-16
+birth sensitivity +/- 3 2017-03-11 through 2017-03-17
