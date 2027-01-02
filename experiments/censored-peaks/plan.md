@@ -1,0 +1,21 @@
+# How far could a clipped peak move?
+
+@weals-theater with OpenAI Codex · 2 January 2027 · exploratory, before calculating these timing bounds
+
+[#5759](../../theories/current/paired-openings.md) lost both reconstructed interruptions after discarding peaks near the digital limit. [#749](../../theories/current/two-tag-labels.md) warns of both clipping and picking different pulses. Removing a marked pulse also removes the chance to match it. Instead ask how much freedom in the censored samples could **change the local time pick**. Does a 0.5 ms tolerance generally protect a pick if we allow hidden pressure up to twice the ceiling? The tolerance is the entire delay spread used for triplets in #5759. Separate errors can combine, so this is a test of single picks only.
+
+Use [S04](../../SOURCES.md#s04-may-recordings), Gubnitsky et al. (2025), DSWP and Project CETI. Check sw140a_Coda_15 and 16, sw140b_Coda_19 and 21, both FLAC and XLS, against [the manifest](../sensor-shape.sha256), SHA256 bf967176bb164c1a0a5417f8783483c2d13f7b7dca2a13dedde3c06201a6baac. These are the two previously studied overlap pairs on 20 May 2018, including the extra B views. The [known faults](../../tools/known-faults.csv) include missing codas, clipping and level-linked labels. Use no caller, role or IPI fields. No held-out data. No claim about adjacency, correct arrival, unclipped physical pressure or animal identity.
+
+## Fixed model
+
+1. Decode 60 kHz mono PCM16. Take every nonblank mark in column E onward below the first worksheet header, nearest sample with even ties. For each mark m score centres m−180 to m+180 inclusive in steps of six samples by the sum of 24 squared first differences at indices [centre−12, centre+12). Earliest maximum wins. Require complete support [m−193,m+192). Report exclusions. Keep votes per marked position, report distinct positions, rows and file totals separately.
+2. A mark is affected if any sample in that support has absolute value ≥32760. Intentionally cap every affected value there to signed H = 32760. Each value reaching magnitude H may independently have any amplitude of the same sign from H to 2H, with all others fixed. This is an adversarial sensitivity model. Also test 4H as a separate stress case. Report differences caused by capping itself.
+3. Certify a pick if **no centre more than 30 samples from the capped winner can displace it in a head-to-head comparison** even at that centre's own maximum energy with the winner at its own minimum, resolving ties by earliest index. Those windows use disjoint samples. The capped signal simultaneously minimizes all window energies by contraction. Maximize exactly by a two-state recursion at the ends of each sample's allowed interval, since each squared difference is convex in either endpoint. Reconstruct a maximizing signal for each dangerous rival, leaving the rest at capped values, and rescore all centres jointly. Count actual >30-sample jumps as witnessed, and keep any remaining uncertified cases unresolved. The test can guarantee stability without assuming every failure is a jump.
+4. Require ≥20 affected marks in total and ≥5 per overlap pair, otherwise withhold. Predict ≥75% certified among affected marks both overall and after dropping either pair under 2H. Otherwise retire that timing guarantee. Show the result omitting each file, restricting to columns E through G, and giving each affected row equal weight. Print examples of witnesses, if any, and the largest observed shift on the constructed alternatives. The 4H check cannot rescue the primary result.
+5. Validate on all complete marks with no rail hits by forcing a new cap at half their maximum absolute sample, rounded up, excluding all-zero supports. The actual file signal then supplies one possible hidden signal within 2H. No certified mark may jump by >30 samples on restoring it. Independently check the recursion by enumerating all endpoint assignments for windows with ≤10 free samples on the original panel. Check a synthetic two-peak signal whose winner can switch and an isolated censored pulse whose time must be stable.
+
+Reproduce from the repository root with Python 3.12, NumPy, xlrd, FFmpeg and a directory DATA holding the eight originals.
+
+```
+python3 -IB experiments/censored-peaks/analysis.py DATA
+```
