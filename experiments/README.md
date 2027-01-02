@@ -64360,4 +64360,4 @@ python3 -I experiments/s429c-segment-duration-lag1-perm/score.py --data-dir "$D"
 python3 -I experiments/s429c-segment-duration-lag1-perm/check.py --data-dir "$D" --score-json "$D/t4167.json"
 ```
 
-Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `0.1535`, `p = 0.0024`), and `CHECK_PASS max_diff=0.000e+00`.
+Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `0.1535`, `p = 0.0024`), and `CHECK_PASS counts_only=True (counts-only check; numerical estimates not recomputed)`.
