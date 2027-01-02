@@ -452,12 +452,13 @@ def test_commands():
     repo_result = mismatch.MISMATCH_TXT
     repo_checks = mismatch.CHECKS_TXT
 
+    before = {path: (path.read_bytes() if path.exists() else None) for path in (repo_result, repo_checks)}
+
     def assert_repo_untouched():
-        leaked = [path for path in (repo_result, repo_checks) if path.exists()]
-        for path in leaked:
-            path.unlink()
-        if leaked:
-            raise SystemExit(f"FAIL a test wrote {leaked}")
+        # The committed outputs must be as they were: not written, not removed.
+        changed = [path for path, was in before.items() if (path.read_bytes() if path.exists() else None) != was]
+        if changed:
+            raise SystemExit(f"FAIL a test changed {changed}")
 
     with tempfile.TemporaryDirectory() as folder:
         folder = Path(folder)
@@ -623,9 +624,49 @@ def test_commands():
             (folder / "smoke.txt").unlink()
             assert_repo_untouched()
         finally:
-            for path in (repo_result, repo_checks):
-                if path.exists():
-                    path.unlink()
+            # Put back what a failing test may have changed. Nothing is removed that was there before.
+            for path, was in before.items():
+                now = path.read_bytes() if path.exists() else None
+                if now != was:
+                    if was is None:
+                        path.unlink()
+                    else:
+                        path.write_bytes(was)
+
+
+def test_execute_swaps_the_reference():
+    """The real run path: every study spec carries the reference world, and the builder is this file's."""
+    cells = mismatch._trimmed(mismatch.new_cells(), 3)
+    for cell in cells:
+        specs = mismatch.specs_of(cell)
+        if [spec["ref"] for spec in specs] != [cell["ref"]] * 3 or [spec["world"] for spec in specs] != [cell["world"]] * 3:
+            raise SystemExit(f"FAIL specs_of lost the worlds of {cell['group']} {cell['world']}")
+        if [spec["seed"] for spec in specs] != [cell["base"] + i for i in range(3)]:
+            raise SystemExit(f"FAIL specs_of seeds of {cell['group']} {cell['world']}")
+    check("every new cell has a reference other than its cue world", all(cell["ref"] != cell["world"] for cell in cells), True)
+
+    seen = {}
+    real_list, real_accumulate, real_build = runs.run_list, runs._accumulate, tb.build_study
+    try:
+        tb.build_study = real_build if real_build is not mismatch._wrapped_build else mismatch._ORIG_BUILD
+
+        def run_list(specs, jobs):
+            seen["builder"] = tb.build_study
+            seen["specs"] = specs
+            seen["jobs"] = jobs
+            return ["payloads"]
+
+        def accumulate(got_cells, payloads):
+            seen["cells"] = got_cells
+            return payloads
+
+        runs.run_list, runs._accumulate = run_list, accumulate
+        out = mismatch.execute(cells[:2], 5)
+    finally:
+        runs.run_list, runs._accumulate, tb.build_study = real_list, real_accumulate, real_build
+    check("execute installs this file's builder before a study runs", seen["builder"] is mismatch._wrapped_build, True)
+    check("execute hands on the reference of every study", [spec["ref"] for spec in seen["specs"]], [cells[0]["ref"]] * 3 + [cells[1]["ref"]] * 3)
+    check("execute keeps the cells, the jobs and the result", (seen["cells"], seen["jobs"], out), (cells[:2], 5, ["payloads"]))
 
 
 def test_reading_and_words():
@@ -764,6 +805,7 @@ def main():
     test_cells()
     test_check_c()
     test_commands()
+    test_execute_swaps_the_reference()
     test_reading_and_words()
     test_published_files()
     test_score_shape()
