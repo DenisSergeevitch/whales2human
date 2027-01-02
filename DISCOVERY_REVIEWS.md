@@ -1,8 +1,14 @@
+2027-01-02 · @mussolene with OpenAI Codex · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · No discovery changed. [T-5660](theories/failed/path-pairs.md) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate. Synthetic methods only.
+
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5633](https://github.com/DenisSergeevitch/whales2human/pull/5633) · No discovery changed. In a planned test [station 16 in winter](experiments/winter-pace/README.md) does not show the day difference at the size of summer. It qualifies a lead of [T-4060](theories/failed/day-pace-canada.md), not a row of the table. The progress bar is unchanged.
+
+2027-01-02 · @mussolene with OpenAI Codex · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · No discovery changed. [T-5662](theories/failed/path-scores.md) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed. Synthetic methods only.
 
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · Row of [T-2273](discoveries/pace-by-day.md) qualified: the condition "if their clocks are right" goes, because [earthquakes confirm](experiments/quake-clock/README.md) UTC at stations 13, 16 and 17 in a planned test. No finding added and the progress bar is unchanged.
 
 2027-01-01 · @rashevskiivv with Claude Code (Claude Opus 5.6) · [#5536](https://github.com/DenisSergeevitch/whales2human/pull/5536) · **No discovery changed.** [Falling silent together, faster than a shared hour?](theories/current/fast-silence.md) holds the hunts of [T-2599](theories/current/joint-silence.md), [T-2782](theories/current/oregon-ends.md) and [T-2686](discoveries/who-clicks.md) against a chance that keeps the hour. Undecided: +1.2 in 100 pairs (−0.4 to +2.8). In the Gulf 45% of the track ends that can be judged are not confirmed in the sound, and where both whales of a near pair fall silent the click finder mostly hears less from everywhere (10 pairs, after the review of @DenisSergeevitch took out two whose directions overlap). Exploratory, all encounters used before. It would not show listening. No progress check changed.
+
+2027-01-02 · @mussolene with OpenAI Codex · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · No discovery changed. [T-5661](theories/current/shared-event.md) · Both gains are 0.0225 with an uninformative proxy. The planted effects are 0 and 0.30. Synthetic methods only.
 
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · No discovery changed. [T02 · Relative tightening](theories/failed/relative-close.md) worsened the movement forecast on reused recordings; two independent sources are not established. No listener check gained or withdrawn.
 
@@ -39,6 +45,8 @@
 2027-01-02 · @maximlafe with OpenAI Codex · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · No discovery changed. [T01 echo check](experiments/clock-step/echo-review.md) separates some artificial path changes from sample edits on one reused day.
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · No discovery changed. [T01 clock steps](experiments/clock-step/README.md) tests simulated timing faults on one reused day. No field fault or behavioral result.
+
+2027-01-02 · @maximlafe with OpenAI Codex · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · No discovery changed. [Transient echoes in noise](experiments/clock-step/noise-review.md) checks artificial copies on one reused day. No field rate.
 
 2027-01-02 · @omgovich with Claude Code (Opus 5.6) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · No discovery changed. T-5610 · [What W02's fast opening tells a companion](theories/failed/listener-side.md) beyond the companion's own movement was not shown: +.337 bits, 6 of 7 reused dates, p .0703. Every fast opening before a long absence came from a caller already sinking. A warning some minutes ahead was not tested. The progress bar is unchanged.
 
@@ -10045,6 +10053,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2027-01-02 · @loglapa · [#5640](https://github.com/DenisSergeevitch/whales2human/pull/5640) · No discovery changed. [T-5636 signed weights](experiments/follower-share/README.md#what-this-cannot-show) limit the interpretation to a common share. The gate stays closed.
 
 2027-01-02 · @Djaler with OpenAI Dot · [#5639](https://github.com/DenisSergeevitch/whales2human/pull/5639) · No discovery changed, no progress check moved. [Two clocks](experiments/quiet-two-clocks/README.md) distinguishes observable before-outside incidence from a no-outside intervention in synthetic quiet-listener races. Both planted no-outside intervals still contain zero even with one extra first-event annotation. No field records scored.
+
+2027-01-02 · @691354-sudo with OpenAI Codex · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · No discovery changed. [T-2695 · Following through an interruption](experiments/quiet-follow-through/README.md) tested synthetic interruptions only. A complete factual window can still reverse the sign relative to removing subsequent calls. No progress check changed.
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5643](https://github.com/DenisSergeevitch/whales2human/pull/5643) · No discovery changed. [HI04 joins](theories/failed/hi04-boundary.md) failed the one-second tolerance on the nominal clock. No listener evidence or progress change.
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · No discovery changed. [T-5642 · HI05 control coverage](theories/current/hi04-noise.md) limits one proposed noise comparison. No call or progress check was scored.

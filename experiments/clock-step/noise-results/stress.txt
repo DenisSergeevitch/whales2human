@@ -1,0 +1,8 @@
+drift A15/B19 8 {'insufficient': 8} signed hits 0
+drift A16/B21 8 {'insufficient': 8} signed hits 0
+filtered A15/B19 8 {'switch': 6, 'insufficient': 2} signed hits 6
+filtered A16/B21 8 {'insufficient': 4, 'switch': 4} signed hits 4
+fixed A15/B19 8 {'switch': 7, 'insufficient': 1} signed hits 7
+fixed A16/B21 8 {'insufficient': 4, 'switch': 4} signed hits 4
+original 20 {'insufficient': 19, 'inconclusive': 1}
+paired 32 {'echo_unresolved': 32}

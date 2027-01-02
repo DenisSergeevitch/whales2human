@@ -1,0 +1,17 @@
+# Does an 80 ms witness identify a second emitter?
+
+2027-01-02. @mussolene with OpenAI Codex. Synthetic instrument audit. No outside inputs or encounters. Our earlier [moving emitters](../multi-scene/README.md) and [timing control](../multi-timing/README.md) are known. Unlike [the fourth microphone test](../echo-witness/README.md), pair two worlds with the same late arrival time at receiver zero and change the angle of the second emitter. A witness off that axis can break the tie. Local exploratory models of moving receivers and echoes informed this design. No claim about whales.
+
+Use metres, seconds, positive depth and 1500 m/s. Receivers at (0,0,65) and 0.6 m farther along each positive axis. Run 96 scenes i=0..95. Eight emissions j=0..7 at 0.4j seconds from A at (10+0.12j, (i mod 8 - 3.5)/2, 65). Echo world E uses the image of A in depth zero. Other world B uses the same range from receiver zero as the image but a direction rotated by (0, 0.05, 0.2, 1) degrees around y, chosen by i mod 4. **Use a physically submerged B** by reflecting the whole array and both worlds about depth 65, so the reflecting plane becomes the bottom at 130 m. B's emission is simultaneous with A. This is a geometric decoy, not a reaction. No listener outcome.
+
+Round each path time separately to the nearest sample at 96 kHz. Count a gate hit when all eight late minus early lags at receiver zero are in [75,85] ms. Per scene compare maximum absolute E versus B late arrival difference across sensors and clicks in samples. Predict an exact tie at zero but a difference above one sample in every 1 degree case. Any exception fails. Recount via a scalar distance calculation. Report every angle and ties. No fit or population inference.
+
+Provide optional synthetic 192-sample snippets centred on the supplied arrivals. Set J=-96..95. Draw phases for A then B as a 2 by 8 uniform array on [-pi,pi) with NumPy default_rng(81000+i). Wave is cos(2 pi f J/96000 + phase) times exp(-0.5 (J/9)^2), f rising linearly from 18 to 30 kHz inclusive. Late E copies A and late B uses B. Invert both with gain 0.68, adding a zero-padded delayed copy of relative amplitude 0.8 before scaling. Use a user-supplied integer delay per pulse in [1,16]. Add independent standard normal noise times 0.035 to early and late windows, shared between worlds, drawing two 8 by 192 arrays after phases. These simplified gains do not model spreading. No waveform scores in this audit.
+
+## 2027-01-02 correction before scoring
+
+The image is outside the water even after flipping depth. Place B halfway along its rotated ray from receiver zero. Delay its emission by half the image range divided by 1500 for each click. Sum emission delay and travel time before rounding once. Use the right-handed rotation before the flip. This preserves the tie at receiver zero. Curvature can now break the zero-angle tie elsewhere. The exact tie prediction applies to receiver zero only, including all angles. Keep the one-degree prediction for the whole array. These paired arrival times are deliberately engineered, no behavioural probability is implied.
+
+## 2027-01-02 water boundary check
+
+The first invocation stopped at the water check on scene zero before any counts. Half the vertical separation still places B on the bottom. Use 0.4 of the rotated vector and 0.6 of the image range for emission delay throughout. This gives strict clearance at all angles. Keep all predictions.
