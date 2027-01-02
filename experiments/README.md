@@ -61198,16 +61198,19 @@ python3 -I -B experiments/tag-pair-worlds/clock.py | diff experiments/tag-pair-w
 ~~~
 
 Under a minute in all. The last two commands print nothing. No manual step.
+
 ## Stranger reference placed another way than the cues
 
 [T-5734](tag-ref-mismatch/README.md) · [Plan](tag-ref-mismatch/plan.md), public in `65dab93cea` before any program · [Output](tag-ref-mismatch/mismatch.txt) · [Checks](tag-ref-mismatch/checks.txt) · [Tables](tag-ref-mismatch/tables.md) · [Second count](tag-ref-mismatch/recount.txt) · [Paired reading](tag-ref-mismatch/paired.txt), added after the results · Programs [mismatch.py](tag-ref-mismatch/mismatch.py), [table.py](tag-ref-mismatch/table.py), [recount.py](tag-ref-mismatch/recount.py), [paired.py](tag-ref-mismatch/paired.py) and tests [of the program](tag-ref-mismatch/test_mismatch.py) and [of the tables](tag-ref-mismatch/test_table.py) · @lari4 · [#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). The programs need numpy.
 
+~~~sh
 python3 -I experiments/tag-ref-mismatch/test_mismatch.py                                            # made-up records, no extract
 python3 -I experiments/tag-ref-mismatch/mismatch.py --jobs 12                                       # four published cells again, then the 40 new ones; about 15 minutes
 python3 -I experiments/tag-ref-mismatch/test_table.py
 python3 -I experiments/tag-ref-mismatch/table.py --check                                            # tables.md is the print of the outputs
 python3 -I -B experiments/tag-ref-mismatch/recount.py experiments/tag-ref-mismatch/mismatch.txt | diff experiments/tag-ref-mismatch/recount.txt -
 python3 -I -B experiments/tag-ref-mismatch/paired.py | diff experiments/tag-ref-mismatch/paired.txt -
+~~~
 
 The two last commands print nothing. No manual step.
 
