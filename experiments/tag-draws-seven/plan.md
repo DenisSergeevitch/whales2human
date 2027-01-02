@@ -289,3 +289,14 @@ python3 -I experiments/tag-draws-seven/seven.py --jobs K
 `--smoke N` runs the first N studies of each of the 32 cells and writes only `DIR/smoke.txt`. Checks W, P and S apply to it. Checks A and B cannot, because the published counts are of 2,000. The last command makes the checks and the cells and writes `checks.txt` and `seven.txt`. Those two files hold no time and no job count, and are the same bytes for any K. A call with neither `--smoke` nor `--jobs` is refused, so that the long run is not started by accident. One thread is set for the numeric libraries before they are loaded.
 
 The full command is not part of the session that writes this plan.
+
+## Note, 2 January 2027, with the program, before the full command was run
+
+Only the tests and the first 10 studies of each cell had been run. No rule, line or prediction above changed. Settled while writing the program:
+
+- The lines keep the form of `reflocks.txt`. Lines about one of the fourteen others say `comp=NAME` where a line about `Rf` says `ref=NAME`, and their `READ` line says `reference=none`. Each `CELL` has the three counts of `Rf` and then the fourteen others.
+- Lines that `reflocks.txt` does not have: `WORDS` (how many of the 32 cells are too generous, hold and are too strict, for each reference and each of the fourteen), `ABOVE` (in how many of 32 cells `E` is above 0, at 0 and below 0), `CROSS` (how many of the fourteen cross), `ORDERS … comps=14` (the same over the 40,320 orders), and `SIZES`, `MEANS` and `RANKS` (beside 29 encounters).
+- The excess, the answer word and the published gap are not printed for the matched reference. It has no excess over itself.
+- Checks P and W are both made before the program stops, so `checks.txt` shows both. Check S of a published cell is listed before its checks B and A. All are made before the next cell starts.
+- When all eight ranks of one side are equal, `RANKS` prints `undefined` and `not-shown`.
+- The readings that the smoke prints from 10 studies are there to exercise the format. Their words mean nothing.
