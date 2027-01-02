@@ -1,0 +1,58 @@
+Gulf of Mexico, 6 clicks: 54 of 100 (40 to 67), 656 codas on 71 days; gaps in another order 10, gaps of other codas 31
+Gulf of Mexico, 7 clicks: 36 of 100 (27 to 44), 304 codas on 68 days; gaps in another order 3, gaps of other codas 12
+Gulf of Mexico, 8 clicks: 22 of 100 (15 to 29), 157 codas on 47 days; gaps in another order 1, gaps of other codas 3
+Gulf of Mexico, pieces of rows, 6 clicks: 28 of 100 (18 to 43), 104 codas on 37 days; gaps in another order 6, gaps of other codas 17
+Gulf of Mexico, pieces of rows, 7 clicks: 20 of 100 (13 to 32), 83 codas on 35 days; gaps in another order 3, gaps of other codas 9
+Gulf of Mexico, pieces of rows, 8 clicks: 11 of 100 (4 to 18), 55 codas on 23 days; gaps in another order 1, gaps of other codas 3
+Gulf of Mexico, another reader, 6 clicks: 36 of 100 (25 to 47), 967 codas on 78 days; gaps in another order 9, gaps of other codas 25
+Gulf of Mexico, another reader, 7 clicks: 25 of 100 (19 to 31), 744 codas on 76 days; gaps in another order 3, gaps of other codas 10
+Gulf of Mexico, another reader, 8 clicks: 15 of 100 (12 to 19), 645 codas on 74 days; gaps in another order 1, gaps of other codas 3
+Pacific Islands, 6 clicks: 32 of 100 (22 to 45), 388 codas on 42 days; gaps in another order 9, gaps of other codas 18
+Pacific Islands, 7 clicks: 22 of 100 (17 to 30), 369 codas on 40 days; gaps in another order 4, gaps of other codas 10
+Pacific Islands, 8 clicks: 20 of 100 (14 to 31), 317 codas on 34 days; gaps in another order 1, gaps of other codas 3
+Pacific Islands, pieces of rows, 6 clicks: 20 of 100 (12 to 30), 96 codas on 24 days; gaps in another order 7, gaps of other codas 17
+Pacific Islands, pieces of rows, 7 clicks: 12 of 100 (5 to 20), 93 codas on 26 days; gaps in another order 2, gaps of other codas 8
+Pacific Islands, pieces of rows, 8 clicks: 15 of 100 (6 to 26), 65 codas on 21 days; gaps in another order 1, gaps of other codas 3
+Pacific Islands, another reader, 6 clicks: 17 of 100 (14 to 22), 541 codas on 51 days; gaps in another order 9, gaps of other codas 23
+Pacific Islands, another reader, 7 clicks: 15 of 100 (12 to 19), 485 codas on 55 days; gaps in another order 3, gaps of other codas 13
+Pacific Islands, another reader, 8 clicks: 15 of 100 (11 to 20), 514 codas on 56 days; gaps in another order 1, gaps of other codas 6
+Blake Escarpment, 6 clicks: 14 of 100 (4 to 31), 35 codas on 21 days; gaps in another order 8, gaps of other codas 8
+Blake Escarpment, 7 clicks: 34 of 100 (11 to 54), 41 codas on 17 days; gaps in another order 4, gaps of other codas 19
+Blake Escarpment, 8 clicks: 25 of 100 (16 to 35), 55 codas on 25 days; gaps in another order 1, gaps of other codas 15
+Ladd Seamount, 6 clicks: 36 of 100 (0 to 63), 25 codas on 6 days; gaps in another order 9, gaps of other codas 31
+Ladd Seamount, 7 clicks: 36 of 100 (24 to 50), 28 codas on 8 days; gaps in another order 1, gaps of other codas 18
+Ladd Seamount, 8 clicks: 20 of 100 (9 to 37), 30 codas on 10 days; gaps in another order 0, gaps of other codas 12
+Dominica, clan EC1, 6 clicks: 44 of 100 (35 to 52), 350 codas on 58 days; gaps in another order 11, gaps of other codas 30
+Dominica, clan EC1, 7 clicks: 30 of 100 (20 to 38), 360 codas on 50 days; gaps in another order 4, gaps of other codas 16
+Dominica, clan EC1, 8 clicks: 19 of 100 (12 to 28), 248 codas on 49 days; gaps in another order 1, gaps of other codas 3
+Dominica, clan EC2, 6 clicks: 1 of 100 (0 to 3), 75 codas on 6 days; gaps in another order 1, gaps of other codas 6
+Dominica, clan EC2, 7 clicks: 9 of 100 (0 to 35), 44 codas on 5 days; gaps in another order 1, gaps of other codas 5
+Dominica, clan EC2, 8 clicks: 12 of 100 (0 to 31), 26 codas on 6 days; gaps in another order 0, gaps of other codas 7
+
+by recorder in the Gulf, 6 to 8 clicks, recorders with 30 or more
+  dep01_s6 73 of 30, dep02_s1 69 of 62, dep02_s9_2 60 of 332, dep03_s1 33 of 132, dep03_s3 29 of 109, dep03_s6 22 of 45, dep03_s9 24 of 54, dep04_s3 25 of 105, dep04_s6 54 of 140, dep04_s9 19 of 36
+by program that found it, 6 and 7 clicks
+  gulf: new finder 50 of 417, earlier list 41 of 180, both 50 of 363
+  pacific: new finder 32 of 373, earlier list 19 of 197, both 29 of 187
+without the three days of a place that have most of its codas of 6 clicks
+  Gulf of Mexico: 54 of 503; these three days have 153
+  Pacific Islands: 35 of 247; these three days have 141
+  Dominica, clan EC1: 42 of 228; these three days have 122
+
+how much more than that, points of 100: mean of the differences at 6, 7 and 8 clicks, days of both drawn again
+  Gulf of Mexico: over gaps of other codas +22.0 (+16.3 to +25.7); over pieces of rows +17.4 (+5.0 to +26.3)
+  Pacific Islands: over gaps of other codas +14.2 (+8.6 to +18.9); over pieces of rows +9.4 (+1.2 to +17.8)
+  Blake Escarpment: over gaps of other codas +11.8 (+5.1 to +17.5)
+  Ladd Seamount: over gaps of other codas +13.0 (+3.0 to +22.1)
+  Dominica, clan EC1: over gaps of other codas +14.4 (+10.5 to +18.4)
+  Dominica, clan EC2: over gaps of other codas +0.3 (-3.2 to +5.0)
+  Pacific Islands, another reader: over gaps of other codas +2.4 (-1.5 to +6.0); over pieces of rows +0.3 (-8.4 to +6.4)
+  Gulf of Mexico, another reader: over gaps of other codas +12.8 (+8.1 to +16.6); over pieces of rows +5.5 (-4.6 to +12.2)
+
+the mirror shape, slows and then quickens (longest gap inside, gaps rise to it and fall from there), over gaps of other codas. Asked by @cheack in review: if neighbouring gaps were only alike, both shapes would be common
+  Gulf of Mexico: +0.9 (-0.5 to +2.6)
+  Pacific Islands: -1.7 (-4.4 to +1.0)
+  Blake Escarpment: +0.2 (-2.3 to +2.2)
+  Ladd Seamount: -1.1 (-3.1 to -0.2)
+  Dominica, clan EC1: -1.4 (-3.0 to +0.2)
+  Dominica, clan EC2: +0.3 (-1.8 to +4.4)

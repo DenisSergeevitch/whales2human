@@ -1,0 +1,146 @@
+codas and days
+  Gulf of Mexico: 3381 on 108 days of a recorder
+  Pacific Islands: 2647 on 61 days of a recorder
+  Blake Escarpment: 260 on 48 days of a recorder
+  Ladd Seamount: 146 on 11 days of a recorder
+  Dominica, clan EC1: 7751 on 91 days of a recorder
+  Dominica, clan EC2: 948 on 6 days of a recorder
+  Gulf of Mexico, likely ones: 1618 on 105 days of a recorder
+  Gulf of Mexico, pieces of rows: 617 on 81 days of a recorder
+  Pacific Islands, likely ones: 1485 on 57 days of a recorder
+  Pacific Islands, pieces of rows: 661 on 43 days of a recorder
+
+1 THE LAST GAP IS THE LONGEST (T-1762), 5 to 8 clicks, each coda counts once. Chance: every gap as likely
+  Gulf of Mexico: 1.92 (1.48 to 2.45) times chance; by clicks, of 100: 5: 41 of 1387, 6: 34 of 656, 7: 51 of 304, 8: 69 of 157
+  Pacific Islands: 3.22 (2.48 to 3.84) times chance; by clicks, of 100: 5: 63 of 426, 6: 68 of 388, 7: 62 of 369, 8: 56 of 317
+  Blake Escarpment: 4.01 (3.10 to 4.89) times chance; by clicks, of 100: 5: 61 of 18, 6: 49 of 35, 7: 80 of 41, 8: 80 of 55
+  Ladd Seamount: 4.17 (3.41 to 5.11) times chance; by clicks, of 100: 5: 78 of 18, 6: 60 of 25, 7: 86 of 28, 8: 80 of 30
+  Dominica, clan EC1: 0.35 (0.27 to 0.47) times chance; by clicks, of 100: 5: 4 of 5692, 6: 27 of 350, 7: 24 of 360, 8: 48 of 248
+  Dominica, clan EC2: 2.21 (2.05 to 2.47) times chance; by clicks, of 100: 5: 55 of 691, 6: 47 of 75, 7: 36 of 44, 8: 35 of 26
+  Gulf of Mexico, likely ones: 1.93 (1.48 to 2.34) times chance; by clicks, of 100: 5: 42 of 524, 6: 38 of 280, 7: 46 of 186, 8: 42 of 83
+  Gulf of Mexico, pieces of rows: 2.05 (1.72 to 2.49) times chance; by clicks, of 100: 5: 44 of 144, 6: 44 of 104, 7: 37 of 83, 8: 36 of 55
+  Pacific Islands, likely ones: 3.01 (2.47 to 3.53) times chance; by clicks, of 100: 5: 63 of 255, 6: 64 of 232, 7: 54 of 199, 8: 52 of 163
+  Pacific Islands, pieces of rows: 2.10 (1.79 to 2.52) times chance; by clicks, of 100: 5: 45 of 153, 6: 42 of 96, 7: 46 of 93, 8: 32 of 65
+
+1b THE FORECAST OF T-1762 FOR A NEW SEA, in its own count: for each number of clicks the days count equally, then the numbers are joined by their codas. It says 1.5 times chance or more in every group with 5 dates or more
+  Gulf of Mexico: 1.87 times chance (1.61 to 2.15), 2504 codas on 95 dates
+  Pacific Islands: 3.19 times chance (2.92 to 3.52), 1500 codas on 59 dates
+  Blake Escarpment: 3.86 times chance (3.32 to 4.43), 149 codas on 45 dates
+  Ladd Seamount: 4.31 times chance (3.58 to 4.96), 101 codas on 10 dates
+  Dominica, clan EC1: 0.52 times chance (0.39 to 0.65), 6650 codas on 88 dates
+  Dominica, clan EC2: 2.25 times chance (2.07 to 2.42), 836 codas on 6 dates
+  Gulf of Mexico, likely ones: 1.65 times chance (1.46 to 1.91), 1073 codas on 92 dates
+  Gulf of Mexico, pieces of rows: 2.09 times chance (1.80 to 2.37), 386 codas on 68 dates
+  Pacific Islands, likely ones: 3.09 times chance (2.81 to 3.35), 849 codas on 53 dates
+  Pacific Islands, pieces of rows: 2.13 times chance (1.83 to 2.43), 407 codas on 39 dates
+  Pearl and Hermes Reef A: 1.97 times chance (1.37 to 2.73), 276 codas on 8 dates
+  Pearl and Hermes Reef B: 3.75 times chance (3.49 to 4.00), 1190 codas on 34 dates
+  Kona, Hawaii: 1.05 times chance (0.42 to 1.55), 34 codas on 17 dates
+
+2 THE FIRST GAP TELLS HOW LONG THE REST TAKES (T-5076), logarithms, number of clicks held, 4 clicks or more
+  Gulf of Mexico: r +0.49 (+0.40 to +0.58)
+  Pacific Islands: r +0.48 (+0.37 to +0.58)
+  Blake Escarpment: r +0.73 (+0.64 to +0.81)
+  Ladd Seamount: r +0.61 (+0.37 to +0.82)
+  Dominica, clan EC1: r +0.89 (+0.86 to +0.91)
+  Dominica, clan EC2: r +0.91 (+0.88 to +0.94)
+  Gulf of Mexico, likely ones: r +0.54 (+0.42 to +0.62)
+  Gulf of Mexico, pieces of rows: r +0.76 (+0.67 to +0.82)
+  Pacific Islands, likely ones: r +0.49 (+0.38 to +0.58)
+  Pacific Islands, pieces of rows: r +0.73 (+0.65 to +0.79)
+
+3 MORE CLICKS, FASTER: rank correlation of the number of clicks and the middle gap
+  Gulf of Mexico: -0.18 (-0.35 to -0.01)
+  Pacific Islands: -0.39 (-0.52 to -0.23)
+  Blake Escarpment: -0.38 (-0.54 to -0.18)
+  Ladd Seamount: -0.30 (-0.50 to -0.18)
+  Dominica, clan EC1: -0.31 (-0.40 to -0.23)
+  Dominica, clan EC2: -0.36 (-0.47 to -0.22)
+  Gulf of Mexico, likely ones: -0.20 (-0.30 to -0.08)
+  Gulf of Mexico, pieces of rows: -0.23 (-0.27 to -0.13)
+  Pacific Islands, likely ones: -0.26 (-0.36 to -0.08)
+  Pacific Islands, pieces of rows: -0.01 (-0.11 to +0.08)
+
+4 SHARE OF THE FIRST GAP (T-4465) AND OF THE LAST (T-4466) AGAINST THE LENGTH OF THE CODA: rank correlation inside days of 8 codas or more, days equal
+  Gulf of Mexico: first -0.15 (-0.25 to -0.05) on 54 days; last -0.42 (-0.49 to -0.34) on 54 days
+  Pacific Islands: first -0.41 (-0.51 to -0.31) on 33 days; last -0.26 (-0.36 to -0.15) on 33 days
+  Blake Escarpment: first -0.36 (-0.48 to -0.21) on 8 days; last +0.12 (-0.05 to +0.30) on 8 days
+  Ladd Seamount: first -0.17 (-0.44 to +0.09) on 8 days; last -0.30 (-0.63 to -0.01) on 8 days
+  Dominica, clan EC1: first +0.29 (+0.21 to +0.38) on 85 days; last -0.34 (-0.41 to -0.25) on 85 days
+  Dominica, clan EC2: first -0.28 (-0.40 to -0.18) on 6 days; last -0.58 (-0.74 to -0.37) on 6 days
+  Gulf of Mexico, likely ones: first -0.23 (-0.32 to -0.11) on 44 days; last -0.44 (-0.50 to -0.36) on 44 days
+  Gulf of Mexico, pieces of rows: first -0.35 (-0.55 to -0.11) on 13 days; last -0.29 (-0.52 to -0.03) on 13 days
+  Pacific Islands, likely ones: first -0.43 (-0.52 to -0.32) on 27 days; last -0.36 (-0.46 to -0.26) on 27 days
+  Pacific Islands, pieces of rows: first -0.47 (-0.61 to -0.31) on 19 days; last -0.47 (-0.57 to -0.37) on 19 days
+
+5 NEIGHBOURS OF ONE RHYTHM HAVE THE SAME SPEED (T-2984): lag-1 correlation of the length, 1/n added (0 if the order is by chance)
+  Gulf of Mexico: +0.20 (+0.13 to +0.28), 1454 codas on 30 days
+  Pacific Islands: +0.18 (-0.07 to +0.42), 69 codas on 5 days
+  Blake Escarpment: too few days, 0 codas on 0 days
+  Ladd Seamount: too few days, 0 codas on 0 days
+  Dominica, clan EC1: +0.39 (+0.34 to +0.46), 5770 codas on 74 days
+  Dominica, clan EC2: +0.49 (+0.35 to +0.63), 772 codas on 6 days
+  Gulf of Mexico, likely ones: +0.16 (+0.00 to +0.32), 254 codas on 11 days
+  Gulf of Mexico, pieces of rows: too few days, 8 codas on 1 days
+  Pacific Islands, likely ones: too few days, 0 codas on 0 days
+  Pacific Islands, pieces of rows: too few days, 9 codas on 1 days
+
+6 NEIGHBOURS HAVE AS MANY CLICKS (T-4159): the same with the rank of the number of clicks
+  Gulf of Mexico: +0.15 (+0.08 to +0.21), 3101 codas on 53 days
+  Pacific Islands: +0.11 (+0.06 to +0.16), 2302 codas on 29 days
+  Blake Escarpment: -0.15 (-0.28 to +0.01), 52 codas on 4 days
+  Ladd Seamount: +0.01 (-0.16 to +0.18), 107 codas on 5 days
+  Dominica, clan EC1: +0.64 (+0.59 to +0.69), 7580 codas on 78 days
+  Dominica, clan EC2: +0.31 (+0.23 to +0.39), 948 codas on 6 days
+  Gulf of Mexico, likely ones: +0.07 (-0.00 to +0.14), 1327 codas on 44 days
+  Gulf of Mexico, pieces of rows: +0.07 (-0.06 to +0.19), 346 codas on 12 days
+  Pacific Islands, likely ones: +0.06 (-0.04 to +0.15), 1092 codas on 23 days
+  Pacific Islands, pieces of rows: -0.09 (-0.21 to +0.03), 328 codas on 13 days
+
+7 NEIGHBOURING GAPS OF A CODA ARE LONG OR SHORT TOGETHER (T-2955), against the middle of the rhythm that day; and is the last gap less variable than the first (T-2953, below 0)
+  Gulf of Mexico: neighbouring gaps +0.16 (+0.14 to +0.19) on 30 days; spread of the last over the first -0.16 (-0.28 to -0.02) on 36 days
+  Pacific Islands: neighbouring gaps +0.18 (+0.14 to +0.22) on 19 days; spread of the last over the first -0.07 (-0.26 to +0.12) on 20 days
+  Blake Escarpment: neighbouring gaps too few days; spread of the last over the first too few days
+  Ladd Seamount: neighbouring gaps too few days; spread of the last over the first too few days
+  Dominica, clan EC1: neighbouring gaps +0.09 (+0.07 to +0.12) on 76 days; spread of the last over the first -0.01 (-0.09 to +0.07) on 83 days
+  Dominica, clan EC2: neighbouring gaps +0.08 (+0.03 to +0.13) on 6 days; spread of the last over the first -0.09 (-0.22 to +0.02) on 6 days
+  Gulf of Mexico, likely ones: neighbouring gaps +0.14 (+0.10 to +0.17) on 16 days; spread of the last over the first -0.12 (-0.22 to -0.01) on 17 days
+  Gulf of Mexico, pieces of rows: neighbouring gaps too few days; spread of the last over the first too few days
+  Pacific Islands, likely ones: neighbouring gaps +0.18 (+0.12 to +0.22) on 9 days; spread of the last over the first +0.12 (-0.09 to +0.38) on 9 days
+  Pacific Islands, pieces of rows: neighbouring gaps +0.24 (+0.18 to +0.30) on 8 days; spread of the last over the first +0.03 (-0.11 to +0.16) on 8 days
+
+8 GUESS GAPS 3 AND 4 FROM 1 AND 2 (discoveries/watkins-pace.md): mean error in ms, days equal. "Always the same": the middle value of other days
+  Gulf of Mexico: 38 always the same, 27 the second gap again, 34 mean of the first two, 37 the change goes on
+  Pacific Islands: 49 always the same, 35 the second gap again, 42 mean of the first two, 43 the change goes on
+  Blake Escarpment: 33 always the same, 12 the second gap again, 15 mean of the first two, 16 the change goes on
+  Ladd Seamount: 40 always the same, 21 the second gap again, 25 mean of the first two, 22 the change goes on
+  Dominica, clan EC1: 56 always the same, 74 the second gap again, 80 mean of the first two, 78 the change goes on
+  Dominica, clan EC2: 49 always the same, 14 the second gap again, 15 mean of the first two, 23 the change goes on
+  Gulf of Mexico, likely ones: 39 always the same, 27 the second gap again, 35 mean of the first two, 40 the change goes on
+  Gulf of Mexico, pieces of rows: 44 always the same, 21 the second gap again, 29 mean of the first two, 33 the change goes on
+  Pacific Islands, likely ones: 53 always the same, 37 the second gap again, 48 mean of the first two, 51 the change goes on
+  Pacific Islands, pieces of rows: 39 always the same, 20 the second gap again, 23 mean of the first two, 31 the change goes on
+
+9 THE FOURTH CLICK (W04): first two gaps 220 ms or more, the third 15 to 160 ms
+  Gulf of Mexico: sharp 1 of 1, mild 3 of 8 reach seven clicks
+  Pacific Islands: sharp 1 of 11, mild 1 of 1 reach seven clicks
+  Blake Escarpment: sharp 2 of 2, mild 0 of 0 reach seven clicks
+  Ladd Seamount: sharp 0 of 0, mild 1 of 1 reach seven clicks
+  Dominica, clan EC1: sharp 48 of 89, mild 29 of 686 reach seven clicks
+  Dominica, clan EC2: sharp 0 of 0, mild 0 of 11 reach seven clicks
+  Gulf of Mexico, likely ones: sharp 0 of 0, mild 0 of 6 reach seven clicks
+  Gulf of Mexico, pieces of rows: sharp 0 of 0, mild 0 of 0 reach seven clicks
+  Pacific Islands, likely ones: sharp 0 of 2, mild 2 of 3 reach seven clicks
+  Pacific Islands, pieces of rows: sharp 0 of 0, mild 0 of 0 reach seven clicks
+
+10 THE RHYTHM 1+1+3: five clicks, each gap within .2 (logarithm, speed taken out) of the mean of the EC1 codas of that name
+  Gulf of Mexico: 7 of 1387
+  Pacific Islands: 3 of 426
+  Blake Escarpment: 0 of 18
+  Ladd Seamount: 0 of 18
+  Dominica, clan EC1: 3261 of 5692
+  Dominica, clan EC2: 14 of 691
+  Gulf of Mexico, likely ones: 6 of 524
+  Gulf of Mexico, pieces of rows: 3 of 144
+  Pacific Islands, likely ones: 2 of 255
+  Pacific Islands, pieces of rows: 1 of 153

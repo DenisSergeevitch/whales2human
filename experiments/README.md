@@ -40972,6 +40972,23 @@ Expected: 6 lines that end in "is the same" and two lines "self-check passed". T
 
 **From the sound,** with soundfile, Numba and numcodecs, too: `sh run.sh SOUND` and `sh run_close.sh SOUND`. SOUND is an empty folder outside the repository. About 3.5 GB and 2.5 GB pass through, one recording after another, about an hour and a half each on four processor cores.
 
+## Known patterns on the new codas
+
+[Page](../theories/current/patterns-again.md) · [Rules, tables and programs](patterns-again/README.md)
+
+**No sound is needed,** only Python 3.12, NumPy and SciPy, and Matplotlib for the picture (about three minutes):
+
+```sh
+cd experiments/patterns-again; D=$(mktemp -d)
+curl -sSfL -o "$D/DominicaCodas.csv" https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv
+echo "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45  $D/DominicaCodas.csv" | sha256sum -c -
+python3 known.py "$D/DominicaCodas.csv" > "$D/known.txt"; cmp "$D/known.txt" known.txt && echo "known.txt is the same"
+python3 turn.py "$D/DominicaCodas.csv" > "$D/turn.txt"; cmp "$D/turn.txt" turn.txt && echo "turn.txt is the same"
+python3 draw.py "$D/six-clicks.png" "$D/DominicaCodas.csv"
+```
+
+Expected: "OK", "known.txt is the same", "turn.txt is the same".
+
 ## T-958 Azores buzzes and stroke marks
 
 [Result](../theories/failed/azores-strokes.md) ·
