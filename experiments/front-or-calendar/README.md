@@ -4,6 +4,8 @@
 
 **A published study made a preliminary comparison: months in which sperm whales are heard often go along with the latitude of a warm front that wanders north every summer. So does everything that has a season. We took the usual season out of both. Off California a relation is left and passes our first line, but without the single year 2016 it is weak. On the slope of the Gulf of Alaska it stays just short of the line. So neither place decides.**
 
+**[Later California months, 2023–26](monterey.md).** The new years do not stand out (54 of 73 shifts as far in the expected direction). The short series seldom detects a relation of the earlier size.
+
 ## The question
 
 [Oestreich and others 2024](https://doi.org/10.1186/s40462-024-00500-x) heard sperm whales more often in winter off California and more often in summer in the Gulf of Alaska, and explain it by whales that track their food. In their Figure 6, which they call preliminary, the months go along with the latitude at which the sea surface has 18 °C.

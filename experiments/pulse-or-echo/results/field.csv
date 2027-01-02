@@ -1,0 +1,7 @@
+a,b,shift_ms,ordinal,delay_a,delay_b,state,integer_veto,a_period,a_match,a_reason,a_index,a_multiple,a_preceding,a_tail,b_period,b_match,b_reason,b_index,b_multiple,b_preceding,b_tail
+15,19,0,1,6869,6869,unresolved,0,,0.959941,no_period,,False,,,,0.984621,no_period,,False,,
+15,19,0,2,6869,6869,unresolved,0,,0.962629,no_period,,False,,,,0.950909,no_period,,False,,
+15,19,0,3,11449,11449,unresolved,0,,0.983568,no_period,,False,,,,0.960772,no_period,,False,,
+15,19,0,4,8560,8561,unresolved,0,,0.992013,no_period,,False,,,,0.910446,no_period,,False,,
+15,19,1000,1,2616,2770,unresolved,0,,0.806049,no_period,,False,,,,0.800956,no_period,,False,,
+16,21,0,1,8065,8062,unresolved,0,,0.842764,no_period,,False,,,,0.755585,no_period,,False,,

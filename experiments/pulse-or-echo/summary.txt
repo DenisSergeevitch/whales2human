@@ -1,0 +1,17 @@
+group arm N clipped eligible integer_pass / window C R U / blind C R U missed / other_links extra_restarts
+synthetic internal 48 0 48 0 48 0 0 0 0 0 48 0 0
+synthetic different_index 48 0 48 0 48 0 0 0 0 0 48 0 0
+synthetic echo 48 0 48 0 0 48 0 0 8 0 40 0 0
+synthetic off_grid 48 0 48 48 0 48 0 0 8 0 40 0 0
+synthetic weak 48 0 48 0 0 45 3 0 0 0 48 0 0
+synthetic noisy 48 0 48 0 0 44 4 0 0 0 48 0 0
+synthetic missing 48 0 48 0 0 48 0 0 6 0 42 0 0
+synthetic repeat 48 0 48 0 0 48 0 0 8 0 40 0 0
+synthetic different 48 0 0 0 0 0 48 0 0 0 48 0 0
+synthetic lone 48 0 48 0 0 0 48 0 0 8 40 0 0
+A15 internal 24 0 24 0 24 0 0 0 0 0 24 0 0
+A15 echo 24 0 24 0 0 24 0 0 4 0 20 0 0
+A15 off_grid 24 0 24 24 0 24 0 0 4 0 20 0 0
+A16 internal 24 0 24 1 23 0 1 0 0 0 24 0 0
+A16 echo 24 0 24 1 0 23 1 0 4 0 20 0 0
+A16 off_grid 24 0 24 24 0 23 1 0 4 0 20 0 0
