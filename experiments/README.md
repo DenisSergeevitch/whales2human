@@ -37,6 +37,8 @@
 
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
 
+[T-2666 · Third S1 of the Gulf](gulf-recorder/README.md) · [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709) · The place of one recorder put right by 98 km. [Distances and speed](gulf-recorder/where.py) · [The crew's sheets](gulf-recorder/sheets.py) · [Echo and wind again](gulf-recorder/waves.py) · [Before a gale again](gulf-recorder/gale.py) · [Output](gulf-recorder/result.txt). Expect 19.9 against 10.1 knots, +0.67 (+0.49 to +0.79), and +17.4% before a gale.
+
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
@@ -40884,6 +40886,24 @@ calls short. Gains show wins, mean, central 95% limits and omission
 range. Expect MAE .020293 against no change .016377 earlier.
 The second command checks 115 full and 85 disjoint cases.
 
+## A surer word that a rapid call is ending
+
+[Page](../theories/current/endings-live.md) · [Tables and programs](endings-live/README.md)
+
+**No sound is needed,** only Python 3.12 and NumPy, and Matplotlib for the picture (half a minute):
+
+```sh
+cd experiments/endings-live; D=$(mktemp -d); mkdir "$D/S01"
+curl -sSfL -o "$D/S01/sperm-whale-dialogues.csv" https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv
+echo "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2  $D/S01/sperm-whale-dialogues.csv" | sha256sum -c -
+python3 silence_count.py live > "$D/live.txt"; cmp "$D/live.txt" live.txt && echo "live.txt is the same"
+python3 silence_count.py early > "$D/early.txt"; cmp "$D/early.txt" early.txt && echo "early.txt is the same"
+python3 silence_count.py after "$D/S01/sperm-whale-dialogues.csv" > "$D/after.txt"; cmp "$D/after.txt" after.txt && echo "after.txt is the same"
+python3 silence_draw.py "$D/waiting.png"
+```
+
+Expected: "OK" and three times "is the same". To read the sound again, take the steps of [T-3250](#where-a-rapid-call-ends) up to the folder of rows that `listen.py` writes from `test.csv` (KEEP), then `python3 silence_read.py read KEEP STATES 4` and `python3 silence_read.py tables STATES KEEP OUT`. That takes some hours.
+
 ## Assigning two pulse estimates
 
 [T-957](../theories/failed/pulse-pairs.md) · Use [S120](../SOURCES.md#s120-dominica-pulse-intervals) and NumPy. Run `python3 -IB experiments/pulse_pairs.py /path/to/IPI_dataset.xlsx`. Expect 7,272 later pairs on 22 dates, accuracy .5174131 vs .5053336 for interpolation. Add `--misses` for all cases where interpolation alone was correct in that comparison. Add `--round9` separately for the exploratory precision check.
@@ -60789,6 +60809,24 @@ Expect 19 against 14.3, p .13, `not repeated`. `after.py` and `review.py` were c
 ## T-211 · Close movement votes
 
 [Close movement vote comparison](stay-close-vote.md) extends the [W02 long-return result](../theories/failed/long-return.md). The confidence rival and tempo use the same odds-doubling step at different times; because motion was right on all 34/34 trips, a tempo win over the rival was impossible in this sample. New records must include trips where the motion majority is wrong.
+
+## T-5599 Does the coda finder hide whales that start codas together?
+
+[Result](../theories/current/overlap-loss.md) · [plan](overlap-loss/plan.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599). Python 3.11 or later with NumPy, SciPy and soundfile. The sound is public (NOAA, 35 files of one minute, checked by SHA-256). They pass through, and 600 MB of thinned sound stay in `$D`.
+
+```sh
+python3 -I experiments/overlap-loss/loss.py "$D" fetch          # the sound, 10 minutes or more
+python3 -I experiments/overlap-loss/loss.py "$D" rebuild        # as rebuild.txt: 356 of 356 codas come back
+python3 -I experiments/overlap-loss/loss.py "$D" plant "$D/out" # the planned run, half an hour
+python3 -I experiments/overlap-loss/loss.py score "$D/out"      # as output.txt: K 0.928 (0.874 to 0.985), does not hide it
+python3 -I experiments/overlap-loss/lags.py "$D/out"            # as lags.txt: K for each lag, 0.907 (0.853 to 0.964) weighted as on the tags
+python3 -I experiments/overlap-loss/attack.py overlap "$D/out"  # as overlap.txt
+for a in short long faint loud seed; do python3 -I experiments/overlap-loss/attack.py "$D" $a; done   # as attacks.txt, 5 minutes each
+python3 -I experiments/overlap-loss/check.py table "$D/out"     # second program on the same plants
+python3 -I experiments/overlap-loss/border.py                   # as border.txt, a few seconds, no sound needed: 0.11
+python3 -I experiments/overlap-loss/nights.py                   # as nights.txt, a few seconds, no sound needed: 34 and 54 pairs, 11%
+python3 -I experiments/overlap-loss/check.py again "$D" 1500    # second program, its own plants, as check.txt
+```
 
 ## Hawaii within-group onset joining
 

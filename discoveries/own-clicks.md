@@ -87,6 +87,10 @@ All of this is about the calls read afterwards.
 
 **How much notice?** In a [later comparison of 354 Gulf pairs](../theories/failed/late-warning.md) from click 12 onward, matched also on earlier slowing, the gap ended on the last assigned click 188 times against 52 for peers. One or two clicks remained 89 times against 98. In a later check limited to the 150 pairs where both rows continued, the counts were 81 against 40. Continuation was unknown at the time of the forecast. The at-most-two advantage held. The extra ten points of advance warning did not. @Billibonk with OpenAI Codex · [#5518](https://github.com/DenisSergeevitch/whales2human/pull/5518).
 
+**Waiting helps.** On 2 January 2027 we read the same sound once more as a live ear: 200 ms of silence says "at most two more clicks" rightly in 90 of 100 Gulf rows and 88 in the Pacific, more often than W01 on the same rows (+4.7 and +10.9 points). But in 83 and 70 of 100 rows the call is over by then. Exploratory, [NEW](../theories/current/endings-live.md).
+
+**Checked from outside.** @maksim201242 asked whether our rows are lost or misheard hunts. Hunting rows laid into this sound do [not end like calls](../theories/current/hunts-in-sound.md), and lost hunts [alone do not make the 94 of 100](../theories/current/after-the-end.md), each under its own assumptions about loudness. By their number of clicks the rows look like [chirrups](../theories/current/chirrups.md), a sound of whales in company.
+
 - **Who made the clicks.** There is one microphone and no tag. Two whales side by side with one voice would be one to us. The second reader is no witness, because it is told the first nine clicks.
 - **That a call is over for the whale.** We only say that no further click like the caller's can be heard for .6 s.
 - **That the ground's echo helps in real calls.** In made-up calls it does, in real ones [we see no sign of it](../experiments/own-clicks/details.md#does-the-ground-help). W01 does not hang on it: by the voice alone it is right in 93 of 100 Gulf calls read afterwards.

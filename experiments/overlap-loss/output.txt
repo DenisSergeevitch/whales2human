@@ -1,0 +1,18 @@
+CHECK 1, made-up codas 15 degrees away or more, as T-1090 (0.938): 0.955 (0.929 to 0.981), 19 blocks: agrees
+CHECK 2, enough: 1500 plants near, 1500 local: True. CHECK 3, hosts lost beside background alone: 0.007
+THE RATIO, callers less than 4 degrees apart: 0.928 (0.874 to 0.985), 12 blocks. Line 0.752. Without one leg: 1 0.920, 2 0.945, 4 0.910, 5b 0.934
+READING: does not hide it
+T-1475 at less than 4 degrees: 0.630 as counted, 0.671 as published, 0.679 (0.398 to 1.159) with the ratio measured here
+WITHOUT A VOTE
+  4 degrees or more: 0.832 (0.715 to 0.967), 9 blocks. T-1475 1.457 becomes 1.643 (1.251 to 2.159)
+  all whales of one group: 0.884 (0.826 to 0.946), 12 blocks, line 0.880: undecided. T-1475 1.076 becomes 1.141 (0.914 to 1.425)
+  less than 4 degrees, .15 to 1 s: 0.932 (0.872 to 0.997), 12 blocks, line 0.905. T-1475 0.600 becomes 0.604 (0.375 to 0.974)
+  two groups, 15 degrees or more: 0.849 (0.760 to 0.949), 12 blocks
+  less than 1.5 degrees: 0.823 (0.642 to 1.055), 9 blocks
+  1.5 to 4: 0.941 (0.882 to 1.005), 12 blocks
+  close, near: 1500 plants, pair kept 0.549, host back 0.961, donor back 0.659
+  close, local: 1500 plants, pair kept 0.591, host back 0.999, donor back 0.647
+  wide, near: 1000 plants, pair kept 0.405, host back 0.982, donor back 0.447
+  wide, local: 1000 plants, pair kept 0.487, host back 1.000, donor back 0.500
+  groups, near: 601 plants, pair kept 0.441, host back 0.947, donor back 0.499
+  groups, local: 601 plants, pair kept 0.519, host back 0.998, donor back 0.526
