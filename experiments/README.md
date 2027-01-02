@@ -31415,6 +31415,21 @@ python3 -I -B experiments/follower-share/recount.py | diff experiments/follower-
 
 `check` and `trial` rewrite their files the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
 
+## T-5641 · A second program for the near-follower trial
+
+[T-5641](near-follower-second/README.md) · [Plan](near-follower-second/plan.md), public in `ce4f1c8568` before any program · [Gaps in the text](near-follower-second/gaps.md) · [Count](near-follower-second/count.txt) · [Truth](near-follower-second/truth.txt) · [Trial](near-follower-second/trial.txt) · [Comparison](near-follower-second/compare.txt) · [Compared once more](near-follower-second/pairs.txt) · Programs [second.py](near-follower-second/second.py), [pairs.py](near-follower-second/pairs.py) and [tests](near-follower-second/test_second.py). Written with the programs of T-5622, T-5544 and T-2331 closed. Made-up whales only. Needs numpy; reads the committed tables.
+
+~~~sh
+python3 -I -B experiments/near-follower-second/test_second.py                                 # 16 tests, made-up minutes
+python3 -I -B experiments/near-follower-second/second.py count
+python3 -I -B experiments/near-follower-second/second.py truth
+python3 -I -B experiments/near-follower-second/second.py trial                                # a few minutes
+python3 -I -B experiments/near-follower-second/second.py compare                              # ends with: unique differ 0 of 747, exact mismatches 0, chance allowance 2
+python3 -I -B experiments/near-follower-second/pairs.py | diff experiments/near-follower-second/pairs.txt -
+~~~
+
+Each command rewrites its file the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
+
 ## T-5622 · Could the near companions exclude a follower?
 
 [T-5622](near-follower/README.md) · [Plan](near-follower/plan.md), public in `224d833a5b` before any program · [Count](near-follower/count.txt) · [Checks](near-follower/check.txt) · [Trial](near-follower/trial.txt) · [Counted beside](near-follower/beside.txt) · Program [near.py](near-follower/near.py), [beside.py](near-follower/beside.py) and [tests](near-follower/test_near.py). The trial that T-5544 asked for before its next test. The gate stayed shut: the real forecasts were not scored. Counted beside: the rule calls a follower who is there excluded more often with more days. Needs numpy; reads only committed tables.
