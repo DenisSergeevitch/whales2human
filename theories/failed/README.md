@@ -8,6 +8,8 @@
 
 [T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
 
+[T-5967 · At Blake the evenness screen gains 25.31 points in re-detection at matched levels, with only three low-score candidates at Jordan](fade-screen.md) · [#5967](https://github.com/DenisSergeevitch/whales2human/pull/5967) · At matched printed dB, high-evenness candidates were found again 25.31 percentage points more often at Blake and 4.72 points more often at Jordan. One Jordan date omission reverses the sign. Collect weakly and strongly regular rows at the same levels and lengths across new recorder dates before measuring recovery on repeated fades.
+
 [T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
 
 [T-5781 · Vertical turn order on hunting tracks](depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · 21/69 reversals after fresh turns, 44/134 otherwise. Brier error fell .25457 to .24948 in 2017–18 and rose .22970841 to .22971201 in 2019–20. Pooled gain .00230 (−.00464 to +.01394).

@@ -141,6 +141,8 @@
 
 [T-5521 · PM01 and PM02 starts](../theories/failed/pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
+[T-5967 · At Blake the evenness screen gains 25.31 points in re-detection at matched levels, with only three low-score candidates at Jordan](../theories/failed/fade-screen.md) · [#5967](https://github.com/DenisSergeevitch/whales2human/pull/5967) · [Plan](fade-screen/plan.md) · [Code](fade-screen/analysis.py) · [Output](fade-screen/result.txt) · At matched printed dB, high-evenness candidates were found again 25.31 percentage points more often at Blake and 4.72 points more often at Jordan. One Jordan date omission reverses the sign.
+
 [T-5522 · Channel Islands clocks](../theories/failed/channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
 
 [T-4060 · Week starts](day-pace-weeks/README.md) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · [Plan](day-pace-weeks/plan.md) · Run `python3 -I experiments/day-pace-weeks/weeks.py` with numpy. Expect `VERDICT ROBUST`.

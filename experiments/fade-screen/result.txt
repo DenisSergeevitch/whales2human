@@ -1,0 +1,17 @@
+list, singles, omissions 2222 413 {'not a counted flag': 1}
+Blake Escarpment 315
+high 97 / 162
+low 55 / 153
+dB plus None used, strata, difference 308 12 0.253106
+dB plus date used, strata, difference 132 37 0.291815
+dB plus size used, strata, difference 254 27 0.143589
+unsupported omissions []
+37 date omissions, difference 0.234902 (20200615) to 0.271697 (20191015)
+Jordan Basin 97
+high 32 / 94
+low 1 / 3
+dB plus None used, strata, difference 51 3 0.047244
+dB plus date used, strata, difference 5 2 -0.285714
+dB plus size used, strata, difference 9 3 -0.130435
+unsupported omissions []
+19 date omissions, difference -0.171577 (20220524) to 0.342342 (20230722)
