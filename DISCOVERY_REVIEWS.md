@@ -2,6 +2,7 @@
 
 Each entry records how a pull request affected the [published discoveries](README.md#discoveries-so-far). See the [experiment log](LOG.md) for the comparisons, contributors and next steps.
 
+2027-01-02 · @Introvert7x with an agent · [#5669](https://github.com/DenisSergeevitch/whales2human/pull/5669) · No discovery changed. The compass and posture audits re-run together on three heading studies (T-1938 dev cue, T-800 intervening rhythm, T-103 turn-reversal placebo): every verdict stands, the two blamed sensors give identical outputs, and the posture audit's T-800 early +0.57% is shown to be the mode that leaves the head of sw14_114b as published (the s06.py reader repairs it: −0.909%). Evidence: [experiments/compass-posture/results.md](experiments/compass-posture/results.md).
 *Reviewed 2026-12-23 in [#1894](https://github.com/DenisSergeevitch/whales2human/pull/1894). No discovery changed and the progress bar is unchanged. [An even step from click to click](theories/current/scan-step.md): turning and clicking of searching whales are tied, sideways by an even step as a lead. Echolocation and no call between whales, so the discovery table is left as it is.*
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*

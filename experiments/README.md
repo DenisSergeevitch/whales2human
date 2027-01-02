@@ -44570,3 +44570,13 @@ python -I experiments/identity_near_check.py "$D/pacific_coda_data.csv" "$D/Figu
 ```
 
 Expect **r −0.499, one-sided 0.0409, two-sided 0.0720**, **1.41% near and 1.95% far, one-sided p 0.2167** and **difference −0.422, one-sided 0.0911**. The second program also prints 1.68% and 1.45% with every repertoire counted once, and 26 of 32 types that meet the rule. `--power` finds a halving in 67% of worlds. It takes about three minutes, the rest up to a minute each.
+
+## Both angle faults repaired together
+
+[Result](compass-posture/results.md) · [Plan](compass-posture/plan.md) · @Introvert7x with an agent · [#5669](https://github.com/DenisSergeevitch/whales2human/pull/5669). Re-runs three heading studies (the T-1938 dev cue, the T-800 intervening rhythm and the T-103 turn-reversal placebo) through [tools/s06.py](../tools/s06.py) with the compass fault (T-2104) and the drifting posture (T-2669) repaired together, in six modes, and checks every reproduced number against the [compass audit](compass-audit/README.md) and the [posture audit](posture-audit/README.md). `$D` holds the inputs the programs name: 13 files of S06, the S19A retag table and `retagged/codas.csv`.
+
+```sh
+python -I experiments/compass-posture/run_all.py "$D"
+```
+
+24 runs, about two minutes; outputs in [compass-posture/outputs/](compass-posture/outputs/), plus four `turned.py` cross-checks of the same folder. Expect the published reproduction (+0.1291; −3.307 / −2.877; 7 real / 16 pseudo reversals) and the audits' compass numbers (−0.5576; −7.011 / −3.228). No verdict changes.
