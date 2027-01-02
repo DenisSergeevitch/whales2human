@@ -11,6 +11,8 @@ matching the preceding activity on A left **no comparable groups**
 on either date. These data cannot isolate the contribution of the
 new sound.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) the second difference with the clock moved is +0.23 points in place of −1.25, so it is no longer reversed. Matching the preceding activity then leaves one buzz start and one regular start on 1 July and 7 and 21 on 5 July, where it had left none. In 20 copies that lack as many trains drawn by lot the first is above zero six times, and in 20 more that keep the doubtful ones five times. The second leaves some on both dates every time ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Forecast
 
 Use Isojunno et al.'s [S299R](../../SOURCES.md#s299r-regular-search-trains)

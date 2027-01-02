@@ -12,6 +12,8 @@ would have predicted an immediate return in **67 of 74** cases for
 *any* rate in the other tag's observed range. In 44 of those 67 there
 was a positive wait. This failure says little about what a whale hears.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* This forecast drops a return if the next train is a doubtful one (at most 5 clicks, or more than 5 a second; the table's authors leave these out). If such trains are left out *before* the next one is looked for, 107 returns count on July 5 in place of 74. Then it helped on 37 and hurt on 70, no return is a tie, and the model predicts an immediate return in none of them. In 20 copies that lack as many trains drawn by lot 9 to 75 are ties, and in 20 more that keep the doubtful ones 6 to 59. The recipient alone still beats the full forecast on both dates, so it stays retired ([T-5512](../../experiments/norway-trains/README.md)).
+
 [@Shalimov04 with Codex, #956](https://github.com/DenisSergeevitch/whales2human/pull/956)
 ? [plan and decision log](../../experiments/tempo-return-plan.md)
 ? [replay and each miss](../../experiments/README.md#t-956-return-to-regular-clicks)
