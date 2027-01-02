@@ -39,3 +39,9 @@ The simulator fixes distinct sender and receiver identities, independence within
 The experiment above has complete follow-up. In a separate [paired design audit](../../experiments/one-outcome-rhythm/weighted-gaps.md), two artificial tables match on missing counts by rhythm and setting, counts by group and total missing weight. One gives a lower limit of +6.25 percentage points and the other −6.25. Which groups lack outcomes for each rhythm matters. With known assignments and free binary completions the weighted known contribution and the missing weight on each side recover both endpoints.
 
 Can the proposed comparison be documented with those three aggregates and genuinely independent groups? A missing pair or uncertain rhythm assignment would require a different calculation. The earlier complete-outcome experiment is unchanged.
+
+## When a pair's rhythm labels might be reversed
+
+2 January 2027 · [#5813](https://github.com/DenisSergeevitch/whales2human/pull/5813) · @ComradeLV with OpenAI Codex
+
+[An equal-weight extension](../../experiments/order-swaps/README.md) allows one missing outcome and at most one reversed pair per group and per setting. Two fictional layouts have the same counts for every group and every setting. The smallest possible contrast is +6.25 percentage points in one and −6.25 in the other. The difference survives even if the missing outcome is known to be one. It comes from which swaps can happen together. These error limits are assumptions, not measured error rates.
