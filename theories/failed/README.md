@@ -8,6 +8,8 @@
 
 [T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
 
+[T-3274 · One low event at six other sites](first-low.md) · [#5992](https://github.com/DenisSergeevitch/whales2human/pull/5992) · Just four of 585 warnings matched listed starts. No common cutoff met the requirements.
+
 [T-5781 · Vertical turn order on hunting tracks](depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · 21/69 reversals after fresh turns, 44/134 otherwise. Brier error fell .25457 to .24948 in 2017–18 and rose .22970841 to .22971201 in 2019–20. Pooled gain .00230 (−.00464 to +.01394).
 
 [T-5782 · Higher waves in lighter wind](wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · Echo vs direct click, Gulf 35 vs 36 of 59 and 37 vs 35 of 60 after [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709), Pacific 42 vs 50 of 85, Atlantic 40 vs 74 of 146.

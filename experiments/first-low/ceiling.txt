@@ -1,0 +1,35 @@
+full training n catalogue continuation 60085 580 2246
+prevalence context_cut full_cut 0.009652992 0.031287507 0.064390777
+signature 0f1ae8c81db9c9f7da18a68bfc13f597634f809d4a8f95c29b6d826fa5672b29
+Northeast Channel
+all eligible n listed later both 60085 580 2246 358
+all kept n listed later both 834 42 105 29
+max_precision_at_20%recall hits selected | max_recall_at_10%precision hits selected
+full 0.0432778 122 2819 0.0034483 2 16
+context 0.0138241 169 12225 0.0000000 0 0
+loud 0.0229762 214 9314 0.0000000 0 0
+low 0.0106696 399 37396 0.0000000 0 0
+B eligible n listed later both 24743 286 1013 174
+B kept n listed later both 261 24 56 15
+max_precision_at_20%recall hits selected | max_recall_at_10%precision hits selected
+full 0.0612870 60 979 0.0419580 12 115
+context 0.0248649 92 3700 0.0034965 1 8
+loud 0.0451453 73 1617 0.0000000 0 0
+low 0.0140845 60 4260 0.0000000 0 0
+external
+all eligible n listed later both 151340 49 1134 23
+all kept n listed later both 585 4 12 2
+max_precision_at_20%recall hits selected | max_recall_at_10%precision hits selected
+full 0.0009933 12 12081 0.0000000 0 0
+context 0.0003350 49 146283 0.0000000 0 0
+loud 0.0008855 11 12423 0.0000000 0 0
+low 0.0004313 34 78826 0.0000000 0 0
+B eligible n listed later both 37200 11 255 5
+B kept n listed later both 97 2 3 2
+max_precision_at_20%recall hits selected | max_recall_at_10%precision hits selected
+full 0.0034602 3 867 0.0909091 1 5
+context 0.0008535 3 3515 0.0000000 0 0
+loud 0.0008584 7 8155 0.0000000 0 0
+low 0.0004181 7 16744 0.0000000 0 0
+summed saving vs context: positive, negative, all -27.8082583 580.7829352 552.9746769
+saving vs hindsight constant -0.0044812 -0.0049473 -0.0039386

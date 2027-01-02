@@ -141,6 +141,8 @@ Do not use these again for a slow-click question about listeners, answers, audie
 
 ## What a next test would need
 
+**Can we recognize the first event early?** [A first-event model](../failed/first-low.md) trained on three Northeast Channel deployments matched 4/585 warnings at six ADEON sites. All common thresholds failed the joint precision and recall screen. No listener outcome was scored. [#5992](https://github.com/DenisSergeevitch/whales2human/pull/5992)
+
 **Is there a short drop in a listener's clicks while a male calls, and is it the whale or the recorder?** Freeze T-1439's window. Let the baseline end at least 20 s before the first slow click. That is a precaution, because the two baselines disagree here. In the same recordings, **add real slow-click rows from other days to the sound** and run the same detector, as T-2859 and #3019 did to count lost rows. Added rows do to the listener's clicks what the recorder does, and no whale heard them. The drop after real bouts minus the drop after added rows is the listener's part. Read it with its 95% range over weeks:
 
 - **No drop of 5 points or more in the whales:** the whole range lies within ±5 points.
