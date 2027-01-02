@@ -1,0 +1,19 @@
+# Can missing ticks on a steady clock mimic the extra late click in Gulf rows?
+
+@weals-theater with OpenAI Codex · Exploratory. [#5738](https://github.com/DenisSergeevitch/whales2human/pull/5738) · [#5722](https://github.com/DenisSergeevitch/whales2human/pull/5722) · [#2698](https://github.com/DenisSergeevitch/whales2human/pull/2698)
+
+These recordings have been used before. Published results and example rows have been seen. This audit can separate the explanations below on the recorded tables only.
+
+[#5738](../../discoveries/coda-new-places.md) found 91 Gulf rows with even gaps, a pause and one more click. A missing click can make a long gap ([#2698](../../theories/current/ending-sound.md)). Ask how often several omitted ticks could leave this same shape. No inference that missing ticks actually exist.
+
+Use clear and likely Gulf rows with 5–7 clicks. Follow [rhythms.py](../coda-new-places/rhythms.py). For the gaps before the last, the range of natural logarithms must be below .55. The final gap must be at least .3 seconds and at least 2.25 times the median of the earlier ones, averaging the central two for even length. For each positive seek a common period T>0. Each earlier gap must lie in [.9T,1.1T]. The final gap must lie in [.9kT,1.1kT] for some integer k from 3 to 6. These are models of two to five missing ticks, with one-tenth tolerance on the implied period throughout. Test existence by interval intersection and independently by checking extreme scaled gaps. Report passing counts, plausible multiplicities including ambiguity, and those already failing on the prefix. Repeat at ±5% and ±15% with the same k range.
+
+Predict at least half of the late rows compatible at 10%, also after any single block deletion. A shortfall defeats the magnitude. No rows means unresolved. For comparison pair the entire earlier prefix with every *other* late gap of the same click count in the same recording block. Show observed and average compatibility on that supported subset, weighting eligible prefixes equally. This checks whether actual placement matters beyond ordinary gaps of that group. No hypothesis of physical silence or attribution to one whale.
+
+## Reuse and grouping
+
+Use codas-gulf.csv in [the catalogue](../coda-catalogue/README.md), as at d601248fda22a5688f2113385397e3ff55a92059. Check SHA-256 before analysis, including any additional tables named above. [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings) (BOEM, Cornell and WHOI) via NOAA NCEI and @Tenischev’s [#5722](https://github.com/DenisSergeevitch/whales2human/pull/5722) catalogue. Tested compatibility of [#5738](https://github.com/DenisSergeevitch/whales2human/pull/5738) late pulses with a regular train containing unlisted ticks.
+
+Use the first nClicks − 1 ICI fields, measured in printed 0.1 ms steps. Require positive gaps, a parseable recording date and no Gulf S9 file dated 2 April 2020 or later (see [fault list](../../tools/known-faults.csv)). No inference uses recorder coordinates, instrument serial numbers, absolute wall time or inferred silence. Piecewise Pacific duty cycles, detector artifacts, echoes, unrecorded continuations and uncertain boundaries remain possible. A row measures selected annotations. It identifies neither a caller nor a listener.
+
+Within each sea, take all dates in the relevant input tables before grade and count filters. Use the recording filename day (first eight digits), plus the UTC day of each row where provided. Join consecutive calendar days transitively, including all recorders and views, assigning each row to its recording's block. Report retained and excluded counts and a block breakdown. Keep all ties and use no split or training unless specified. No reservation or independence claim. The two seas are separate checks, with no pooled significance test.
