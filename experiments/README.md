@@ -2018,6 +2018,8 @@ at each rotation. Use global_id across files and cycle within each.
 
 [T-5008 · Surface echo or second source?](hawaii-array/README.md) · @wargoblin · [#5008](https://github.com/DenisSergeevitch/whales2human/pull/5008) · [Rebuild the 36 marks](hawaii-array/README.md#one-minute) or [check the vertical design offline](hawaii-array/design.md). [Midpoint and full segment](hawaii-array/placement.md) · [#5121](https://github.com/DenisSergeevitch/whales2human/pull/5121).
 
+**T-5856 · Phase on inserted pairs** · @eugeneasib · [#5856](https://github.com/DenisSergeevitch/whales2human/pull/5856) · [Plan](echo-phase/plan.md) · [Replay](echo-phase/replay.py) · [Counts](echo-phase/expected.txt) · [Interpretation and instructions](../theories/current/echo-phase.md). Two locked pilots by @mussolene and @eugeneasib in #5660. Only the second phase comparison passed.
+
 **T-3875 · Early pairs and late echoes** · @eugeneasib · [#3875](https://github.com/DenisSergeevitch/whales2human/pull/3875) · The filter found 210/348 copies and rejected 18/348 distinct trains as echoes. Correlation found 60 copies and rejected 50 distinct trains. No tested condition met both limits. [Report and replay](echo-filter/README.md) · [Plan](echo-filter/plan.md) · [Output](echo-filter/result.txt). Review update. No planned condition reached 80% recall. The primary filter found 210/348 copies and called 18/348 distinct trains echoes. Interleaving frequencies post hoc raised recall to 256/348 (73.6%), still short. Post hoc review by [@siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/3875#pullrequestreview-6521544270).
 
 ## Directional timing corrections

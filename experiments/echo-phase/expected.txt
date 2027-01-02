@@ -1,0 +1,78 @@
+Round 1 inserted 864 bare 36, calls 0, implied views 1800
+Omission rows: omitted, stratum, candidate cells (C then I or E then B), correct, reference correct, paired gains, losses, gate
+FIR vs corr by minute and total (C/W/M/A)
+009 (42, 6, 0, 0) (26, 22, 0, 0)
+013 (40, 8, 0, 0) (24, 24, 0, 0)
+017 (36, 8, 0, 4) (22, 22, 0, 4)
+all (118, 22, 0, 4) (72, 68, 0, 4)
+class C (52, 18, 0, 2) (8, 62, 0, 2)
+class I (66, 4, 0, 2) (64, 6, 0, 2)
+all E (26, 9, 0, 1) (33, 2, 0, 1) 59 36 25 2 fail
+all B (26, 9, 0, 1) (33, 2, 0, 1) 59 36 25 2 fail
+009 E (16, 7, 0, 1) (22, 1, 0, 1) 38 23 16 1 fail
+009 B (16, 7, 0, 1) (22, 1, 0, 1) 38 23 16 1 fail
+013 E (17, 6, 0, 1) (22, 1, 0, 1) 39 24 16 1 fail
+013 B (17, 6, 0, 1) (22, 1, 0, 1) 39 24 16 1 fail
+017 E (19, 5, 0, 0) (22, 2, 0, 0) 41 25 18 2 fail
+017 B (19, 5, 0, 0) (22, 2, 0, 0) 41 25 18 2 fail
+comparisons passed 0 of 8
+wide vs near by minute and total (C/W/M/A)
+009 (37, 0, 0, 11) (0, 0, 0, 48)
+013 (38, 0, 0, 10) (0, 0, 0, 48)
+017 (14, 0, 0, 34) (0, 0, 0, 48)
+all (89, 0, 0, 55) (0, 0, 0, 144)
+class E (47, 0, 0, 25) (0, 0, 0, 72)
+class B (42, 0, 0, 30) (0, 0, 0, 72)
+all C (22, 0, 0, 14) (20, 0, 0, 16) 42 0 42 0 fail
+all I (25, 0, 0, 11) (22, 0, 0, 14) 47 0 47 0 fail
+009 C (12, 0, 0, 12) (11, 0, 0, 13) 23 0 23 0 fail
+009 I (15, 0, 0, 9) (14, 0, 0, 10) 29 0 29 0 fail
+013 C (12, 0, 0, 12) (12, 0, 0, 12) 24 0 24 0 fail
+013 I (15, 0, 0, 9) (12, 0, 0, 12) 27 0 27 0 fail
+017 C (20, 0, 0, 4) (17, 0, 0, 7) 37 0 37 0 fail
+017 I (20, 0, 0, 4) (18, 0, 0, 6) 38 0 38 0 fail
+comparisons passed 0 of 8
+Exact centres FIR copies E (26, 10, 0, 0)
+Exact centres FIR copies B (26, 10, 0, 0)
+Wide q10 all delays shift -10 (237, 0, 0, 195)
+Wide q10 all delays shift 10 (195, 9, 0, 228)
+Round 2 inserted 864 bare 36, calls 0, implied views 1800
+Omission rows: omitted, stratum, candidate cells (C then I or E then B), correct, reference correct, paired gains, losses, gate
+phase vs fir by minute and total (C/W/M/A)
+010 (44, 0, 0, 4) (36, 12, 0, 0)
+014 (47, 1, 0, 0) (34, 14, 0, 0)
+018 (48, 0, 0, 0) (36, 12, 0, 0)
+all (139, 1, 0, 4) (106, 38, 0, 0)
+class C (69, 1, 0, 2) (34, 38, 0, 0)
+class I (70, 0, 0, 2) (72, 0, 0, 0)
+all E (35, 0, 0, 1) (35, 0, 0, 1) 70 53 19 2 pass
+all B (34, 1, 0, 1) (35, 0, 0, 1) 69 53 18 2 pass
+010 E (24, 0, 0, 0) (24, 0, 0, 0) 48 35 13 0 pass
+010 B (23, 1, 0, 0) (24, 0, 0, 0) 47 35 12 0 pass
+014 E (23, 0, 0, 1) (23, 0, 0, 1) 46 36 12 2 pass
+014 B (23, 0, 0, 1) (23, 0, 0, 1) 46 36 12 2 pass
+018 E (23, 0, 0, 1) (23, 0, 0, 1) 46 35 13 2 pass
+018 B (22, 1, 0, 1) (23, 0, 0, 1) 45 35 12 2 pass
+comparisons passed 8 of 8
+longsafeA vs longv1 by minute and total (C/W/M/A)
+010 (40, 0, 0, 8) (30, 0, 0, 18)
+014 (45, 0, 0, 3) (22, 0, 0, 26)
+018 (32, 0, 0, 16) (17, 0, 0, 31)
+all (117, 0, 0, 27) (69, 0, 0, 75)
+class E (58, 0, 0, 14) (37, 0, 0, 35)
+class B (59, 0, 0, 13) (32, 0, 0, 40)
+all C (28, 0, 0, 8) (30, 0, 0, 6) 58 34 26 2 fail
+all I (30, 0, 0, 6) (29, 0, 0, 7) 59 35 27 3 pass
+010 C (18, 0, 0, 6) (19, 0, 0, 5) 37 19 20 2 fail
+010 I (20, 0, 0, 4) (20, 0, 0, 4) 40 20 22 2 pass
+014 C (16, 0, 0, 8) (19, 0, 0, 5) 35 23 13 1 fail
+014 I (19, 0, 0, 5) (18, 0, 0, 6) 37 24 14 1 fail
+018 C (22, 0, 0, 2) (22, 0, 0, 2) 44 26 19 1 pass
+018 I (21, 0, 0, 3) (20, 0, 0, 4) 41 26 18 3 pass
+comparisons passed 4 of 8
+Guarded 2A q10 all delays shift -10 wrong 0
+Guarded 2A q10 all delays shift 10 wrong 0
+Deletion calls v1 [0, 0, 2] 2 of 144
+Deletion calls safeA [2, 8, 4] 14 of 144
+Deletion calls safeB [2, 6, 4] 12 of 144
+Round 2 phase True timing False
