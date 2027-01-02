@@ -187,6 +187,8 @@ also reproduced all 552 cases and 2,208 errors at printed precision,
 including the reversal after excluding reused answers in development.
 Both checks verify calculations on the same recordings.
 
+**Does pooling the same wearer across dates help?** [Follow-up](../../experiments/partner-identity/README.md) · [#5663](https://github.com/DenisSergeevitch/whales2human/pull/5663). Two wearers have two credited partners each in linked S19A calls, but for each wearer the partner changes with the date. All four comparisons left after matching the opening and recent activity reuse a single cue. No responses were scored.
+
 **Next test.** On new dates with at least three independently
 localized callers, require the same B to follow matched openings
 from both others within a bout. Exclude reused answers in advance

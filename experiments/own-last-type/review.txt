@@ -1,0 +1,10 @@
+own, one whale         all                         pairs  1095 · seen 0.1536 · shuffled 0.1445 · p 0.0511 · of one type 955, expected 949.4
+                       largest p without one date 0.2922 (2015-03-26) · smallest 0.0063 (2016-05-12)
+own, one whale         second whale wears the tag  pairs   421 · seen 0.1811 · shuffled 0.1661 · p 0.0392 · of one type 370, expected 367.1
+own, one whale         second whale is another     pairs   674 · seen 0.1391 · shuffled 0.1328 · p 0.2883 · of one type 585, expected 582.3
+own, one whale: largest share of copies not ruled out 12%
+own, one conversation  all                         pairs  1095 · seen 0.1536 · shuffled 0.1475 · p 0.1729 · of one type 955, expected 951.1
+                       largest p without one date 0.4206 (2015-03-26) · smallest 0.0392 (2015-03-19)
+own, one conversation  second whale wears the tag  pairs   421 · seen 0.1811 · shuffled 0.1757 · p 0.4449 · of one type 370, expected 368.8
+own, one conversation  second whale is another     pairs   674 · seen 0.1391 · shuffled 0.1329 · p 0.2846 · of one type 585, expected 582.3
+own, one conversation: largest share of copies not ruled out 14%
