@@ -10224,6 +10224,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5937](https://github.com/DenisSergeevitch/whales2human/pull/5937) · [T-5937 · The same planted hunt yielded two decisive readings 100 times against 72.20 expected after matching](theories/current/paired-hosts.md) · No discovery changed. Both placements yielded a right or wrong W01 decision on 100 of 577 hunting rows. Reassigning second placements within tag, length bin and original verdict predicts 72.20. The two placements can share properties beyond timing. The result measures repeatable selection and cannot assign it to the animal. Reused evidence. No progress check changes.
+
 2027-01-02 · @weals-theater with OpenAI Codex · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [T-5759 · Intervening starts on two peak lists](theories/current/paired-openings.md). No discovery changed. The check recovers two interrupted links on one reused date and neither after excluding rail hits. It assigns no caller or listener. Progress unchanged.
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [T-5760 · Which type orders fit the duration?](theories/current/type-at-duration.md). No discovery changed. This qualifies a type-order control on reused recordings. No listener or progress check passed.

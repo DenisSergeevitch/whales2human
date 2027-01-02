@@ -38,6 +38,8 @@
 
 [T-5770 · Same halves across frequency bands](../theories/current/path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [Plan](path-band/plan.md) · [Replay](path-band/check.py). Run `python3 -IB experiments/path-band/check.py`. Keeping the same halves across bands leaves 100 readable primary matches, 97 stable. Only 17 are readable in the Pacific.
 
+[T-5937 · The same planted hunt yielded two decisive readings 100 times against 72.20 expected after matching](../theories/current/paired-hosts.md) · [#5937](https://github.com/DenisSergeevitch/whales2human/pull/5937) · [Plan](paired-hosts/plan.md) · [Code](paired-hosts/analysis.py) · [Output](paired-hosts/result.txt) · Both placements yielded a right or wrong W01 decision on 100 of 577 hunting rows. Reassigning second placements within tag, length bin and original verdict predicts 72.20.
+
 [T-5769 · Choosing a later pulse](../theories/current/pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · [Plan](pulse-choice/plan.md) · [Replay](pulse-choice/check.py). Run `python3 -IB experiments/pulse-choice/check.py S19A.csv --details`. Of 59 original timing conflicts, 21 fit after one printed shift vs 23 fixed, 22.39 under rotation.
 
 [T-5768 · One clock origin at a time](../theories/current/clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · [Plan](clock-origin/plan.md) · [Exact sweep and replay](clock-origin/README.md). Separation reaches 80% at one clock origin despite 97.24% pooled.

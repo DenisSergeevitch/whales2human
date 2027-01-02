@@ -1,0 +1,56 @@
+other placements 300 paired hunts 577
+neither / second only / first only / both 364 44 69 100
+second given first 0 0.107843
+second given first 1 0.591716
+unrestricted
+strata, double decisions, expected, support, inclusive upper tail
+1 100 42.176776 0 144 3.0552496e-32
+matched
+strata, double decisions, expected, support, inclusive upper tail
+133 100 72.199079 40 116 3.9908151e-15
+tag pairs both
+pm10_211b 2 1
+pm10_228a 1 1
+pm13_061a 1 0
+sw03_247a 2 1
+sw03_253a 17 1
+sw03_253b 15 2
+sw03_253c 23 5
+sw05_196a 2 1
+sw09_160a 5 1
+sw10_150a 6 4
+sw15_090a 1 0
+sw16_126a 112 13
+sw16_130a 39 7
+sw16_131a 15 1
+sw16_134a 7 1
+sw16_134b 25 4
+sw16_135a 16 0
+sw16_136a 61 11
+sw17_119c 1 0
+sw17_180a 7 1
+sw17_182a 8 0
+sw17_182b 4 3
+sw17_184a 2 0
+sw17_186b 1 0
+sw17_188a 42 7
+sw17_191a 9 1
+sw18_083a 4 1
+sw18_140b 2 0
+sw18_143a 2 2
+sw18_292a 3 2
+sw19_241a 22 5
+sw19_248b 23 6
+sw19_250a 5 0
+sw19_253b 1 1
+sw19_253c 1 0
+sw19_254a 1 0
+sw19_255b 1 0
+sw19_259a 3 0
+sw20_225a 1 0
+sw21_211a 77 13
+sw21_215a 5 3
+sw21_215b 1 0
+sw21_230a 1 1
+43 tag omission excess 23.3784 (sw16_126a) to 27.8009 (sw21_230a)
+83 date omission excess 22.7868 (20190617) to 28.2043 (20190116)
