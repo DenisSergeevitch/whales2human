@@ -1,12 +1,12 @@
 # [T-3711] · Whales heard at two recorders 10 km apart in the same hour: is their click pace alike? Undecided
 
-Hunting sperm whales click about twice a second. In the Gulf of Mexico whales heard at once at one place do so at a similar pace, [+0.52](../../discoveries/pace-of-the-hour.md), where 1 is the same pace and 0 is that of strangers. Whales of the same hour 31 to 120 km apart do not, [+0.01](../../discoveries/pace-hours-apart.md). In between nobody had looked.
+Hunting sperm whales click about twice a second. In the Gulf of Mexico whales heard at once at one place do so at a similar pace, [+0.52](../../discoveries/pace-of-the-hour.md), where 1 is the same pace and 0 is that of strangers. Whales of the same hour 39 to 121 km apart do not, [+0.01](../../discoveries/pace-hours-apart.md). In between nobody had looked.
 
 **Planned test, 10 km: +0.16, undecided.** The plan asked for +0.17, more than 97.5% of false pairings reach. **Exploratory, after the score:** this looks like less than at one place on the same days, by 0.33 (0.23 to 0.52). If that is so, time of day, weather or ships are not the main reason why whales of one place click alike within the hour. After the first hour the gap is [small and not sure](#clear-only-within-the-first-hour). But the two recorders are unlike instruments, and [in the worst case](#could-the-two-recorders-be-the-reason) the gap is 0.20 (-0.01 to 0.39). **Nothing here shows a whale listening to another.**
 
 T-3711 · owner @abarsegov, with a Claude Code agent ([#3711](https://github.com/DenisSergeevitch/whales2human/pull/3711)).
 
-![Left: likeness of pace, +0.54 for two whales at one place at once, +0.20 and +0.16 at 10 km in the same moment and hour, +0.01 at 31 to 120 km. Right: the delay between the two recorders falls in a straight line from 29 seconds in late June to minus 43 seconds in late September.](../../experiments/ten-km/ten-km.png)
+![Left: likeness of pace, +0.54 for two whales at one place at once, +0.20 and +0.16 at 10 km in the same moment and hour, +0.01 at 39 to 121 km, which the picture labels 31 to 120 km. Right: the delay between the two recorders falls in a straight line from 29 seconds in late June to minus 43 seconds in late September.](../../experiments/ten-km/ten-km.png)
 
 ## The planned test
 
