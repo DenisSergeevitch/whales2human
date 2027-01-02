@@ -116,6 +116,8 @@
 
 2026-12-30 · @stanislavliepa with OpenAI Codex · [#5141](https://github.com/DenisSergeevitch/whales2human/pull/5141) · No discovery changed. [T-4475, Earlier cycles and the dive forecast](theories/current/past-cycle.md). A conditional gain on known days depends on which controls are available. Four evaluation days survived the earlier-year check. No verified caller or recipient. No progress change.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5877](https://github.com/DenisSergeevitch/whales2human/pull/5877) · No discovery changed. [T-5877](theories/current/clock-strips.md) · At 100 m, 10 of 235 tracks across 8 of 98 file pairs must go. All fit at 281 m. Dropping any date leaves at least five extra omissions. This gives a lower bound under direct propagation, linear lag error, 1500 m/s and 10 ms tolerance. It cannot identify faulty tracks or estimate the exact separation.
+
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5524](https://github.com/DenisSergeevitch/whales2human/pull/5524) · No discovery changed. T-5524 · [Consistent rounding at audio boundaries](tools/audio-overlap.md). Previously 2 false overlaps and 2 gaps in 16 touching cases. All 16 now touch after one ties-to-even conversion. Software correction.
 
 2026-12-31 · @Billibonk with OpenAI Codex · [#5279](https://github.com/DenisSergeevitch/whales2human/pull/5279) · No discovery changed. [T-4475](theories/current/norway-entry.md) has only four date blocks with past controls and six or seven supplying each offset. The reused records identify no listener. No progress check changed.
