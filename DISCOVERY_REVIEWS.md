@@ -108,6 +108,8 @@
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5490](https://github.com/DenisSergeevitch/whales2human/pull/5490) · [T-5490](experiments/w2h50-m27/README.md) · No discovery changed. The simulated failure requires a non-Boolean input absent from the pinned calls. The proposed patch is unapplied. <!-- w2h50-M27 -->
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5873](https://github.com/DenisSergeevitch/whales2human/pull/5873) · No discovery changed. [T-5873](theories/current/last-peers.md) · Clear minus piece wins span +11 to +21 for 75 Pacific pairs and −5 to +8 for 65 Gulf pairs. Only 5% and 2.6% of clear calls can be paired. Finite comparison on reused grades, which themselves depend on the ends. No new biological endpoint.
+
 2027-01-01 · @musashimiyomoto with OpenAI Codex · [#5565](https://github.com/DenisSergeevitch/whales2human/pull/5565) · No discovery changed. [T-5072 · Training or target selection?](experiments/still-screen/README.md) Screening training alone reversed #5242, but the sign depended on reused dates. No independently identified listener or progress check.
 
 2027-01-02 · @AlexandrYZ with OpenAI Codex · [#5585](https://github.com/DenisSergeevitch/whales2human/pull/5585) · No discovery changed. [T-5072 · Matching the training calls](theories/current/still-mix.md) left a 10.7 cm advantage on five reused dates, reversed by either of two date deletions. No progress check changed.
