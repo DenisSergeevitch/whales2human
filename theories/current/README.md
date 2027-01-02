@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5976 · Turn judgements differ at 5 of 261 shared Gulf starts and 3 of 143 Pacific starts](reader-intersection.md) · [#5976](https://github.com/DenisSergeevitch/whales2human/pull/5976) · Two readers disagree on turn presence for 5/261 Gulf pairs and 3/143 Pacific pairs. With equal click counts, the discrepancies fall to 1/251 and 0/119. Draw complete shared files, run both readers without grading filters and adjudicate all unmatched and differing boundaries blind to the shape.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -25,6 +23,8 @@
 [T-5783 · Missing next depths](missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · Corrected complete cases +1.68 m. Point range −4.87 to +9.50, outer station-day percentiles −11.17 to +13.37. Opposite group changes reach +10 at 32.094 m. A common change needs 295.35 m.
 
 [T-5786 · Shared evidence in the Blake list](blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · 1/22 shared rows clear, 3/49 outside Blake. Caps 15 and 4 require fixed rate transfer. Two additions depend on the same single witness.
+
+[T-5976 · Turn judgements differ at 5 of 261 shared Gulf starts and 3 of 143 Pacific starts](reader-intersection.md) · [#5976](https://github.com/DenisSergeevitch/whales2human/pull/5976) · Two readers disagree on turn presence for 5/261 Gulf pairs and 3/143 Pacific pairs. With equal click counts, the discrepancies fall to 1/251 and 0/119. Draw complete shared files, run both readers without grading filters and adjudicate all unmatched and differing boundaries blind to the shape.
 
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · 386 cases in 81 weeks. Earlier baseline −10.23% (−25.29 to +9.25), last 20 s −3.16% (−19.47 to +13.94). Matching both histories gave −27.15%, with a median −11.79% at shifted times.
 

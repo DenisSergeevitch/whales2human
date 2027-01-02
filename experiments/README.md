@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5976 · Turn judgements differ at 5 of 261 shared Gulf starts and 3 of 143 Pacific starts](../theories/current/reader-intersection.md) · [#5976](https://github.com/DenisSergeevitch/whales2human/pull/5976) · [Plan](reader-intersection/plan.md) · [Code](reader-intersection/analysis.py) · [Output](reader-intersection/result.txt) · Two readers disagree on turn presence for 5/261 Gulf pairs and 3/143 Pacific pairs. With equal click counts, the discrepancies fall to 1/251 and 0/119.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -90,6 +88,8 @@
 [T-5626 · FK01 background](../theories/failed/fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions. [Replay](fk01-turnover/check.py) · [Plan](fk01-turnover/plan.md)
 
 [F04 and W02 · Tag 133a on the right clock](dive-state-clock/README.md) · [#5693](https://github.com/DenisSergeevitch/whales2human/pull/5693) · Two finished tests with a known clock fault put right. [Rebuild](dive-state-clock/rebuild.py) · [Output](dive-state-clock/result.txt). Expect .395 against .084 bits for F04 and 16 of 20 for W02.
+
+[T-5976 · Turn judgements differ at 5 of 261 shared Gulf starts and 3 of 143 Pacific starts](../theories/current/reader-intersection.md) · [#5976](https://github.com/DenisSergeevitch/whales2human/pull/5976) · [Plan](reader-intersection/plan.md) · [Code](reader-intersection/analysis.py) · [Output](reader-intersection/result.txt) · Two readers disagree on turn presence for 5/261 Gulf pairs and 3/143 Pacific pairs. With equal click counts, the discrepancies fall to 1/251 and 0/119.
 
 [T02 · Frequency balance and the next click](sparring-spectrum-gap/README.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · [Plan](sparring-spectrum-gap/plan.md) · [Scores](sparring-spectrum-gap/results.txt)
 
