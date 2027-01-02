@@ -198,6 +198,38 @@ class Overlap(unittest.TestCase):
         self.assertIn("write role:purpose", self.run_it(good_u, good_w, "--exclude", "target")[2])
         self.assertEqual(ao.main([str(self.dir / "used.csv"), str(self.dir / "absent.csv")]), 2)
 
+    def test_ambiguous_headers_cannot_change_search_results(self):
+        used, windows = ["A,2,3,search,read,,u"], ["A,0,10,x,d,b,target"]
+        args = ("--summary", "target:search")
+        self.assertIn("clock shifts: 1/1", self.text(used, windows, *args))
+        alias = self.save("alias.csv", "alias,stream,stream", "A,A,B")
+        for u, w, opts, key in (
+                ([used[0]+",training"], windows, {"head": USED+",purpose"}, "purpose"),
+                (used, [windows[0]+",z"], {"whead": WINDOWS+",encounter"}, "encounter"),
+                ([used[0]+",0,5"], windows, {"head": USED+",clock_s,clock_s"}, "clock_s")):
+            code, out, err = self.run_it(u, w, *args, **opts)
+            self.assertEqual((code, out), (2, ""))
+            self.assertIn("repeated column "+key, err)
+        code, out, err = self.run_it(used, windows, "--alias", alias)
+        self.assertEqual((code, out), (2, ""))
+        self.assertIn("alias.csv: repeated column stream", err)
+
+    def test_window_keys_cannot_be_blank(self):
+        for key in ("encounter", "date", "block", "role"):
+            row = ["A", "0", "10", "x", "d", "b", "target"]
+            row[ao.WINDOWS.index(key)] = "  "
+            code, out, err = self.run_it(["A,2,3,search,read,,u"], [",".join(row)])
+            self.assertEqual((code, out), (2, ""))
+            self.assertIn("windows.csv line 2: no "+key, err)
+
+    def test_extra_columns_cannot_supply_a_missing_interval(self):
+        windows = ["A,0,10,x,d,b,target"]
+        args = ("--summary", "target:search")
+        plain = self.text(["A,,,search,unknown,,u"], windows, *args)
+        self.assertIn("unresolved (including missing target): 1/1", plain)
+        self.assertEqual(plain, self.text(["A,,,search,unknown,,u,tag,2"], windows,
+                                          *args, head=USED+",a,b"))
+
     def test_the_tables_stay_as_they_are(self):
         self.text(["A,0,10,search,read,,x"], ["A,0,300,1,d,b,target"], "--exclude", "any:any")
         self.assertEqual((self.dir / "windows.csv").read_text(), WINDOWS + "\nA,0,300,1,d,b,target\n")
