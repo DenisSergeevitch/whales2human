@@ -40,3 +40,7 @@ All diffs should be empty. Check the dependencies at the pinned revision if an i
 - [Forecast grid](gate.py) and [output](gate.txt). M and U denote marked and unmarked. Compare no offset, an offset only at marks and the same offset regardless of label, always requiring past support to adjust. The independent computation enumerates matches by state, recorder and cycle. It uses exact fractions for the full roster and each deletion. The primary calculation caches other-block profiles by block, ship flag, trend and surface age capped at 20. These are all the arguments selecting other-block matches in the surface phase.
 
 The same analyst wrote the programs. The two routes share tables, the reader and the design. Neither constitutes an independent biological replication.
+
+## Reproduction after review
+
+One disputed sound reversed the gain over history with the same 8,997 minutes and fitted estimates. The six original transfers still copied past outcomes. [Rules and command](review.md) · [Output](review.txt) · [@abarsegov with Codex](https://github.com/DenisSergeevitch/whales2human/pull/5330#issuecomment-8255483991) · [#5701](https://github.com/DenisSergeevitch/whales2human/pull/5701).

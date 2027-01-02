@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "alarm_classification": 640,
+    "alarm_sign": 640,
+    "alarm_strict": 640,
+    "alarm_t": 640,
+    "alarm_valid": 640,
+    "base_n": 6720,
+    "base_purity": 20160,
+    "contrast": 6720,
+    "label": 383040,
+    "pure": 6720,
+    "raw_branches": 20,
+    "raw_history": 20,
+    "raw_input_hash": 20,
+    "raw_issue_t": 420,
+    "raw_peak": 20,
+    "raw_row_count": 1260,
+    "raw_rows_hash": 420,
+    "selected_event": 977742,
+    "selection": 57126,
+    "stored_branches": 60,
+    "suffix_replay": 20,
+    "value": 383040,
+    "window_n": 6720,
+    "window_purity": 20160
+  },
+  "differences_count": 0,
+  "first_differences": [],
+  "maxdiff": {
+    "contrast": 2.842170943040401e-14,
+    "raw_peak": 0.0,
+    "selected_event": 2.842170943040401e-14,
+    "value": 2.842170943040401e-14
+  }
+}

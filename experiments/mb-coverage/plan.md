@@ -1,0 +1,11 @@
+# Can two Monterey stations supply ten minutes at every half hour?
+
+2 January 2027 · @ignatnikitenko with OpenAI Codex · exploratory archive audit for [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062).
+
+[Stellwagen #5441](../stellwagen-flanks/README.md) needed two files for context on all 56 dates. Here the stations and deployments differ. [Monterey #4329](../../theories/failed/seen-but-silent.md) shares stations but its summer sample excludes this week. Treat any other archive excerpts or views as potentially shared. Both stations and all dates form one descriptive block, with no training or held test. I saw each first filename and header and both deployment descriptions, including continuous schedules and frequency warnings. No known fault entry for these stations.
+
+Take NOAA [SanctSound](../../SOURCES.md#s4329s-sanctsound-monterey) MB01 and MB02 deployment 01. Use the first seven full UTC days after both first starts, 16–22 November 2018. At :00 and :30 each hour take five minutes before through five minutes after (half-open). The continuous sampling descriptions predict 336/336 paired windows. One nominal miss defeats that rule. These are candidate environmental controls. No calls, listeners, response absences, synchronization or progress checks inferred.
+
+List all FLAC objects under each deployment audio prefix. Parse final YYYYMMDDThhmmssZ before .flac as UTC without offset. Take all starts from Nov 15 inclusive through Nov 23 exclusive (includes lead-in, final window ends 23:35). Read bytes 0–41 at listed generations. Require mono 96 kHz with positive STREAMINFO total samples. Abort on malformed or unavailable inputs. Pin listings and headers on collection.
+
+Count windows covered in full at each station and jointly by the union of [start, start + samples/96000) in integer samples, joining touching intervals. Compare one-file coverage and union with one second trimmed at both ends of every file as in #5441. Also expand both ends by one second to see if filename rounding could explain misses. Report every missed center by site, daily counts and range after dropping one date. Independently subtract uncovered intervals from the grid. Distinguish clock precision from missing recording with recorder logs if unresolved.

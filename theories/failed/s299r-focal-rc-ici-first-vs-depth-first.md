@@ -14,6 +14,8 @@ In deduplicated focal (`Focal == 'TRUE'`) pre-sonar `RC` trains in `S299R`, does
 | `G3` | 12 | 1530 | 0.1713 | [0.0018, 0.3504] | 0.0908 | 7/12 |
 | `G4` | 12 | 2425 | -0.0588 | [-0.1669, 0.0510] | 0.3423 | 5/12 |
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* This effect rests on the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out). Without them `P1` is −0.055 (−0.158 to +0.052), p .36. In 20 copies that lack as many trains drawn by lot it stays between −0.154 and −0.118, and in 20 more that keep the doubtful ones between −0.180 and −0.144. `G4`, trains of 10 s or longer, had shrunk in the same way. `Focal` leaves out two whales, `sw17_182a` and `sw17_186a`, and does not say whose clicks a train holds ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Interpretation & Scope
 - `S299R` (`s299r_supplement.csv`, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`) is deduplicated on `(ind, sfromtot)` and cut strictly before each tag's first active sonar (`CAS`/`HPS`/`MPS`), restricting `P1` and `G2`–`G4` to `Focal == 'TRUE'` (`G1` includes all `Focal` rows as a sensitivity check).
 - Deployment dates (`ind[:-1]`) are the sampling units with exact two-sided sign-flip `p`.

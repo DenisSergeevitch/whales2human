@@ -1,0 +1,20 @@
+coverage, gaps and onset boundaries OK
+base 3855 decisions and QR OK
+minus 3857 decisions and QR OK
+plus 3854 decisions and QR OK
+attach 3855 decisions and QR OK
+omit 3046 decisions and QR OK
+drop5 3586 decisions and QR OK
+drop1 3375 decisions and QR OK
+union 3855 decisions and QR OK
+cut 1163 decisions and QR OK
+plant 3855 decisions and QR OK
+history 3855 decisions and QR OK
+earlier 3843 decisions and QR OK
+7 deletion refits OK
+donors 18 locked False all 2000 flag vectors and 5 refits OK
+donors 18 locked True all 2000 flag vectors and 5 refits OK
+donors 19 locked False all 2000 flag vectors and 5 refits OK
+donors 19 locked True all 2000 flag vectors and 5 refits OK
+rotations 224 groups, 2000 schedules OK
+intermittent losses, 9 refits OK
