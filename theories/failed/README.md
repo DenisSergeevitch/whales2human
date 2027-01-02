@@ -29,6 +29,8 @@
 
 [T01 · Which search restarts helped?](restart-specificity.md) · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · Matching both movement signs leaves only 12 schedules on the close encounter.
 
+[T-5946 · Two of 44 balanced assignments reverse the fourth microphone’s gain over emission count](balanced-ears.md) · [#5946](https://github.com/DenisSergeevitch/whales2human/pull/5946) · The gain averages 5.60 points across all rotations but ranges from −1.16 to +13.79 when each receiver selects once and judges once. Choose the selector and judge roles in advance on a new array and compare to selection by the three fitting receivers too.
+
 [T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.
 
 [T02 · Frequency balance and the next click](sparring-spectrum-gap.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · Adding the other track’s spectral balance raised timing error from 40.11 to 43.03 ms off Mauritius.
