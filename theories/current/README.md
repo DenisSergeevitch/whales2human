@@ -81,6 +81,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Who made this coda, and how far can the caller label be trusted? | [Caller labels](caller-label-summary.md) |
 | What does a whale do after a coda that nobody answered? | [After no answer](no-answer-summary.md) |
 | If a hunting whale followed its neighbour's sideways course, would we have seen it? | [T-5544 · The true gap](true-gap.md) · [#5544](https://github.com/DenisSergeevitch/whales2human/pull/5544). Not if it closes a tenth of the gap. For a fifth we cannot tell. In depth, pace and speed up or down a fifth stays excluded |
+| And a hunting whale that follows its companion all the time? | [T-5654 · The steady follower](steady-follower.md) · [#5654](https://github.com/DenisSergeevitch/whales2human/pull/5654). In depth and click pace yes. In speed up or down the test could not have told even one that starts now |
 | Does click pace change when a companion is detected or lost? | [Within-track switches at Blake Escarpment](crowd-pace-switches.md) · Inconclusive against stable-company triples. |
 | Does companion pace help with separately measured follow-up? | [T-1979 · California pace window](california-pace-window.md) · [#5287](https://github.com/DenisSergeevitch/whales2human/pull/5287). The whole-record target added 0.018004 to the own-history advantage on 189 reused tracks. Test incremental gain on independently tracked recordings. |
 | Can a coda tell the whale, the family, the clan or the sea? | [Whale, unit, clan or sea](who-from-coda-summary.md) |
