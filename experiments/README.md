@@ -75,6 +75,8 @@
 
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
+[T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](../theories/failed/rise-lockout.md) · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · [Plan](rise-lockout/plan.md) · [Code](rise-lockout/analysis.py) · [Output](rise-lockout/result.txt) · History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22.
+
 [T-5480 · Timing of a rise forecast](rise-placement/README.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · [Plan](rise-placement/plan.md) · Two standard-library calculations agree on 194 decisions. The gain reverses without 31 March.
 
 [T-5660 · Four receivers and a delayed emitter](../theories/failed/path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · [Plan](path-pairs/plan.md) · [Replay](../theories/failed/path-pairs.md#replay).

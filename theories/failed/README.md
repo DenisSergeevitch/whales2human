@@ -45,6 +45,8 @@
 
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
+[T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](rise-lockout.md) · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22. Evaluate a preset warning interval on fresh paired tags with independently timed calls and ascent onsets.
+
 [T02 · Relative tightening and vertical movement](relative-close.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · The change in two pauses lost to history on 13 of 14 dates. Even two separately chosen multipliers could not save 1% on these forecasts.
 
 [T-5480 · Smaller rise corrections](rise-blend.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.

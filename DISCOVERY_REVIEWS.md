@@ -10198,6 +10198,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2027-01-02 · @maximlafe with Codex · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · No discovery changed. [T01 · Which search restarts helped?](theories/failed/restart-specificity.md) ranks the actual schedule first out of only twelve. One clock boundary changes a motion sign on a common issue. Earlier history increases final forecast loss on the matched subset. No new encounter.
 
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · [T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](theories/failed/rise-lockout.md) · No discovery changed. History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22. Warnings describe overlapping pressure targets on reused tags. A label does not verify who called, when the cue arrived or how many ascents occurred. Reused evidence. No progress check changes.
+
 2027-01-02 · @pila700 with OpenAI Codex · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · No discovery changed. The [T-5480 timing comparison](theories/failed/rise-placement.md) fails without 31 March on reused data. No listener check moved.
 
 2026-12-27 · @kviz781 · [#4106](https://github.com/DenisSergeevitch/whales2human/pull/4106) · No discovery changed and the progress bar is unchanged. [T-4106 · Within-date coda click count vs. primary spectral peak frequency (mean_pk1) in S03](theories/failed/s03-pk1-vs-click-count.md): `NOT_SUPPORTED` (`P1` `-0.0058`, `p = 0.9210`, `23` dates; `CHECK_PASS max_diff=1.388e-17`). Reused `S03`; Stage 2, zero listener claim.
