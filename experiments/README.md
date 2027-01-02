@@ -8703,6 +8703,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-5502 · Does the last pulse break one buoy's delay pattern?](../theories/current/side-jumps.md) · [Plan](side-jumps/plan.md) · [Replay](../theories/current/side-jumps.md#replay) · [Results](side-jumps/results.txt) · [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502)
 
+[T-5812 · Two tracks on a second buoy](../theories/current/side-groups.md) · [Plan](side-groups/plan.md) · [Replay](../theories/current/side-groups.md#replay) · [Results](side-groups/results.txt) · [#5812](https://github.com/DenisSergeevitch/whales2human/pull/5812)
+
 [T-2266 · The largest height gap beat source prevalence but missed most marked Remote seconds](id-gapempty.md)
 
 [T-2283 · The quieter worksheet row lost more marks even at the supplied count](id-gridbalance.md)

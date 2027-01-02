@@ -1,0 +1,32 @@
+date selected complete | invalid weak correlation range closure | delay level margin W/T/L | episode counts 0..7 | drop score
+2023-11-30 5 4 | 0 0 1 0 0 | 4/0/0 3/1/0 4/0/0 | 0 0 0 0 0 0 2 2 | 6 1.00000
+ case 2 delay 0 50 level 0.199989 1.460102
+2023-12-01 76 67 | 0 2 5 1 1 | 66/0/1 43/12/12 59/7/1 | 3 0 5 14 14 11 9 11 | 3 1.00000
+ case 23 delay 38 26 level 0.667670 0.524547
+ case 1 delay 1 19 level 0.755071 0.654619
+2023-12-18 33 23 | 0 6 5 0 0 | 23/0/0 13/9/1 23/0/0 | 4 4 0 10 3 2 0 0 | 3 1.00000
+ case 1 delay 0 27 level 0.282482 2.251081
+2023-12-24 10 7 | 0 4 3 0 0 | 4/3/0 5/1/1 0/7/0 | 0 0 0 0 4 3 0 0 | 4 0.66667
+ case 3 delay 4 4 level 0.377930 0.377930
+ case 1 delay 1 3 level 0.533444 3.499397
+2023-12-29 68 24 | 0 40 22 0 2 | 23/0/1 21/1/2 23/1/0 | 2 1 1 5 3 6 3 3 | 5 0.94444
+ case 32 delay 40 37 level 2.212856 2.212856
+ case 9 delay 0 77 level 0.145126 3.886225
+2024-01-01 10 5 | 0 3 3 0 0 | 5/0/0 5/0/0 4/1/0 | 0 2 0 0 1 0 1 1 | 1 1.00000
+ case 2 delay 35 36 level 0.306589 1.974745
+2024-01-11 77 38 | 0 42 23 0 0 | 38/0/0 27/6/5 38/0/0 | 2 4 2 9 2 8 7 4 | 3 1.00000
+ case 4 delay 0 46 level 0.647316 0.702413
+all timing dates, missing loss/win 0.60673 0.97459
+complete gate dates, missing loss/win 0.57452 0.97036
+complete gate dates 6 quartets 164
+delay by date 0.98507 1.00000 0.78571 0.95833 1.00000 1.00000 mean 0.95485
+delay omit each 0.94881 0.94582 0.98868 0.95416 0.94582 0.94582
+level by date 0.73134 0.76087 0.78571 0.89583 1.00000 0.78947 mean 0.82721
+level omit each 0.84638 0.84047 0.83550 0.81348 0.79265 0.83475
+margin by date 0.93284 1.00000 0.50000 0.97917 0.90000 1.00000 mean 0.88533
+margin omit each 0.87583 0.86240 0.96240 0.86657 0.88240 0.86240
+omit busiest 6 dates 0.93519
+delay 1.0 level W/T/L 113 27 19
+delay 0.5 level W/T/L 1 1 1
+delay 0.0 level W/T/L 0 1 1
+dates above half 6 decision pass
