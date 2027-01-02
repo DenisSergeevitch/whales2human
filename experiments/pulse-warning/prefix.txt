@@ -1,0 +1,9 @@
+raw prefixes and loud suffixes, all four resampling phases OK
+2023-11-30 0 decisions 0 waveform checks twice, alerts checked 0
+2023-12-01 302 decisions 3 waveform checks twice, alerts checked 1
+2023-12-03 20 decisions 1 waveform checks twice, alerts checked 0
+2023-12-07 310 decisions 3 waveform checks twice, alerts checked 1
+2023-12-10 0 decisions 0 waveform checks twice, alerts checked 0
+2023-12-11 0 decisions 0 waveform checks twice, alerts checked 0
+2023-12-14 0 decisions 0 waveform checks twice, alerts checked 0
+2023-12-15 1106 decisions 5 waveform checks twice, alerts checked 1

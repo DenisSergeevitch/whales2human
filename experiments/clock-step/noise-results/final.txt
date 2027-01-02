@@ -1,0 +1,25 @@
+dev A15/B19 16 {'switch': 16} signed hits 16
+dev A16/B21 16 {'switch': 16} signed hits 16
+drift A15/B19 8 {'switch': 7, 'insufficient': 1} signed hits 7
+drift A16/B21 8 {'switch': 6, 'insufficient': 2} signed hits 6
+filtered A15/B19 8 {'switch': 8} signed hits 8
+filtered A16/B21 8 {'switch': 6, 'insufficient': 2} signed hits 6
+fixed A15/B19 8 {'switch': 8} signed hits 8
+fixed A16/B21 8 {'switch': 7, 'insufficient': 1} signed hits 7
+moving_control A15/B19 8 {'insufficient': 8} signed hits 0
+moving_control A16/B21 8 {'insufficient': 8} signed hits 0
+moving_swap A15/B19 8 {'switch': 8} signed hits 8
+moving_swap A16/B21 8 {'switch': 8} signed hits 8
+smooth_splice A15/B19 16 {'stable': 16} signed hits 0
+smooth_splice A16/B21 16 {'stable': 16} signed hits 0
+smooth_steady A15/B19 16 {'stable': 16} signed hits 0
+smooth_steady A16/B21 16 {'stable': 16} signed hits 0
+smooth_swap A15/B19 16 {'switch': 16} signed hits 16
+smooth_swap A16/B21 16 {'switch': 16} signed hits 16
+white_splice A15/B19 16 {'stable': 16} signed hits 0
+white_splice A16/B21 16 {'stable': 16} signed hits 0
+white_steady A15/B19 16 {'stable': 16} signed hits 0
+white_steady A16/B21 16 {'stable': 16} signed hits 0
+white_swap A15/B19 16 {'switch': 16} signed hits 16
+white_swap A16/B21 16 {'switch': 16} signed hits 16
+Unedited files 20 flags 0

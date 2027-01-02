@@ -2,6 +2,8 @@
 
 **Verdict:** `NOT_SUPPORTED` · **Stage:** Stage 3 (reused tagged-whale dataset; zero listener or next-move claim) · **Frozen plan commit:** `b62e212c64` · **PR:** [#4786](https://github.com/DenisSergeevitch/whales2human/pull/4786)
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* `Focal` does not say whose clicks a train holds. It is `FALSE` for two whales, `sw17_182a` and `sw17_186a`, in all their rows. With them `G3` passes (p .004 in place of .014, limit .01) and the frozen rule gives `SUPPORTED`. Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) it does so too (p .005). Copies that read these two whales and lack two *others* give the same word in 11 of 20. In 20 copies that lack as many trains drawn by lot it comes out six times, and in 20 more that keep the doubtful ones once ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Question
 In deduplicated focal (`Focal == 'TRUE'`) pre-sonar `RC` trains in `S299R`, does opening body pitch (`pitch_first`) correlate with opening depth (`depth_first`) across deployment dates?
 

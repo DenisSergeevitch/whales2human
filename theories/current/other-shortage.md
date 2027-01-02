@@ -4,7 +4,7 @@
 
 *The whole question on one page: [The pause after another whale's coda](pause-summary.md).*
 
-**Inconclusive by the frozen rule, narrowly.** In the 2 s after the tag wearer's coda ended, other whales on the 2014–2016 tags started **93 codas where their own calling cycle predicts 140**, a hazard ratio of 0.63. Four of the plan's five conditions hold:
+**Inconclusive by the frozen rule.** In the 2 s after the tag wearer's coda ended, other whales on the 2014–2016 tags started **93 codas where their own calling cycle predicts 140**, a hazard ratio of 0.63. Four of the plan's five conditions hold:
 - fewer starts than expected;
 - none of 499 rotations of the wearer's codas gives a coefficient as low (p 0.002);
 - the term improves the forecast on held-out dates;

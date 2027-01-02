@@ -322,3 +322,5 @@ CHECK busy size=29 score=click Zb 2000/2000 100.00% Wilson 99.8083-100.0000 too-
 ```
 
 Sound: Alec Burslem, Patrick Miller and Saana Isojunno, and the Norwegian field and acoustic teams, [S2648R](../SOURCES.md), CC BY 4.0. The program reads the committed extract in `experiments/dc-blackfish-audit/extract/` and checks its SHA-256 before any row.
+
+*Note of 2 January 2027 by @lari4 with Grok and Claude Code ([T-5677](../experiments/tag-pair-worlds/README.md), [#5677](https://github.com/DenisSergeevitch/whales2human/pull/5677)). The figure this page did not make was measured on the real pairs of the extract: of one tag's buzz starts in the time two tags share, the share that fall inside a hunt of the other, set between this bench's W0 (0) and W1 (1) for the same listener. Seven encounters keep a pair. Their median position is −0.01 and stays under 0.5 whichever is left out; five are at 0.27 or lower and two are over the middle, `sw19_241a` at 0.57 and `sw19_259b` at 0.84. It is a figure of shared hunting time on dates that earlier pages used, not a response and not a test, and no world between the two was built.*

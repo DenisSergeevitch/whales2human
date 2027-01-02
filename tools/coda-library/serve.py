@@ -47,15 +47,22 @@ def tags(path):
         yield row
 
 
+def display_gaps(item):
+    n = int(item['nClicks'])
+    gaps = [float(item[f'ICI{i}'] or 0) for i in range(1, 41)]
+    if not 2 <= n <= 41 or min(gaps[:n-1]) <= 0 or any(v > 0 for v in gaps[n-1:]):
+        return None
+    return gaps[:n-1]
+
+
 def tag_rows(items, pairs):
     focal = {line for line, item in items.items() if item['Focal'] == '1.0'}
-    for line, item in items.items():
-        n = int(item['nClicks'])
-        gaps = [float(item[f'ICI{i}'] or 0) for i in range(1, 41)]
-        if n > 41 or min(gaps[:n-1]) <= 0 or any(v > 0 for v in gaps[n-1:]):
-            continue
+    visible = {line: gaps for line, item in items.items()
+               if (gaps := display_gaps(item)) is not None}
+    for line, gaps in visible.items():
+        item = items[line]
         times = [float(item['TsTo'])]
-        for gap in gaps[:n-1]:
+        for gap in gaps:
             times.append(times[-1]+gap)
         try:
             day = datetime.strptime(item['Date'].replace('מרץ','03').replace('מאי','05').replace('אפר','04'), '%d-%m-%Y').date().isoformat()
@@ -74,7 +81,8 @@ def tag_rows(items, pairs):
         note = 'Tag clock. Other tags may contain the same event.'
         if line in pairs:
             note += ' T-3074 possible shared clicks with ' + ', '.join(
-                f'coda-s19a-{other}' for other in pairs[line])
+                f'coda-s19a-{other}' if other in visible else f'S19A line {other} (not displayed)'
+                for other in pairs[line])
         yield dict(id=f'coda-s19a-{line}', recording=item['Tag'], date=day,
                    level='A', place='Dominica', recorder='whale tag 2014-2016',
                    sources=f'S19A line {line}', rhythm=item['guy_coda_type'],

@@ -1,0 +1,4 @@
+eligible 53 scored 50 abstain 3 dates 46
+call net mean and matched mean are not printed here; difference +0.019145
+95% -0.050487 to +0.088998
+positive 20 of 50

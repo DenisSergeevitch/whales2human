@@ -1,0 +1,45 @@
+{
+  "offset_s": [
+    -1,
+    1
+  ],
+  "drift_ppm": [
+    -50,
+    50
+  ],
+  "anchors": [
+    {
+      "id": "sync",
+      "a_s": 1,
+      "b_s": 1,
+      "residual_s": [
+        "-3/4",
+        "3/4"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "later",
+      "a_s": 10,
+      "b_s": 10,
+      "travel_s": [
+        "0.1",
+        "0.2"
+      ],
+      "error_s": "0.05",
+      "horizon_s": 1
+    },
+    {
+      "id": "earlier",
+      "a_s": 19,
+      "b_s": 20,
+      "travel_s": [
+        0,
+        0
+      ],
+      "error_s": 0,
+      "horizon_s": "1.2"
+    }
+  ]
+}

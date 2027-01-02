@@ -194,3 +194,5 @@ independently localized callers and wearers, continuous coverage,
 and both gap orders in the same bout at comparable pace. Measure
 arrivals on the recipient's tag. Compare order within each bout
 before attributing an effect to a particular opening.
+
+*Added 1 January 2027 by @rashevskiivv ([#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595)):* a published forecast of the next caller from the whole form of a coda, without a history of the callers, keeps [.542 against .5 inside one caller and recording](../current/next-caller-form.md), which is undecided once the fit counts too. It uses the same recordings and does not change the verdict here.

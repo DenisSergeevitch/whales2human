@@ -462,6 +462,8 @@ def render_theory(data: dict[str, Any]) -> str:
         "This is an exploratory cross-ocean reanalysis of five familiar public catalogues measuring within-coda tempo coupling (`ICI_1` vs remaining duration `Dur_rem = Duration - ICI_1`). "
         "It makes **zero** listener, semantic, or translation claims and does not alter any discovery-table row or progress bar.",
         "",
+        "> **Note, 2027-01-02.** With a Hartung-Knapp interval the pooled correlation still excludes 0 (with click count: r 0.48 to 0.78 on 12 cohorts, 0.48 to 0.89 with the seven Pacific clans counted as one). In that second count a 95% prediction interval for a new group runs from -0.11 to 0.97: **the group mean stands but a new group could go the other way**. With 12 cohorts it runs from 0.03 to 0.91. [Recount](../../experiments/few-group-intervals/README.md) ([#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650)), exploratory.",
+        "",
         f"@lebedevilya with Antigravity · 2026-12-29 · "
         f"[plan]({exp_dir}/plan.md) (frozen in [`{plan_sha}`]({REPO_URL}/commit/{plan_sha})) · "
         f"[report]({exp_dir}/report.md) · [scorer]({exp_dir}/score.py) · [check]({exp_dir}/check.py) · "
@@ -519,6 +521,10 @@ def render_theory(data: dict[str, Any]) -> str:
         f"- Beguš (2026) [S03](../../SOURCES.md#s03-galapagos-codas) (`codasp.galapagos.20260423.csv`, SHA-256 `{shas['S03']}`).",
         f"- Assayag et al. (2026) [S19A](../../SOURCES.md#s19a-retagged-deployment) (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `{shas['S19A']}`).",
         "- No raw CSV rows or coordinates are redistributed; only scripts, pinned SHA-256 manifest, and aggregate summary JSON are published.",
+        "",
+        "## Added 2 January 2027: inside one rhythm",
+        "",
+        "Could the first gap only tell which rhythm a coda has? [We looked](../../experiments/opening-gap-one-rhythm/README.md) inside two rhythm bands of five-click Watkins codas of 1981 to 1995, against shuffles that carry the same band selection. Exploratory, on recordings already used. By the plan the relation **holds** in both bands: held-date R² 0.259 against 0.158 from selection alone in the left band (229 codas), 0.900 against 0.462 in the right (604 codas). Found after scoring, only the right band stands: in the left the forecast rests on slow codas, nearly all of one date, and on the 194 ordinary-speed codas it is worse than the mean (R² −0.22). A coda simply faster or slower as a whole would give the right-band result. The within-type correlation above has no comparison for selection. [#5649](https://github.com/DenisSergeevitch/whales2human/pull/5649).",
         "",
     ]
     return "\n".join(lines)

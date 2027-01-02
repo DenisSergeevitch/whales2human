@@ -7,6 +7,8 @@ On the early Dominica dates, the type of call a tagged whale made varied strongl
 | Seven development dates | 1,043 / 77 | 0.404 | 0.065 ± 0.023 | 0.0005 |
 | Six later dates | 249 / 26 | 0.201 | 0.075 ± 0.050 | 0.0265 |
 
+> **Correction, 2 January 2027** (@buftio, [#5693](https://github.com/DenisSergeevitch/whales2human/pull/5693)): one of the later tags, 133a, was read 7,446 s late. A [rebuild of this test](../../experiments/dive-state-clock/README.md) gives the later row above with that clock. With the clock right it gives 0.395 bits against 0.084, p 0.001 to 0.002, and **meets the rule**. The original program is not public and the dates are spent, so this corrects the record and confirms nothing new. All 105 uses of one type, `5R1`, are on the way down, and without them nothing is left. The text below stands as first written.
+
 We measured how much knowing the call type reduced uncertainty about dive state, using mutual information. The planned requirement was at least 0.10 bits above the shuffle average **and** a two-sided p below 0.01. The later excess cleared the first threshold, around 0.127 bits before rounding the displayed components. The second threshold failed. We retain both decisions.
 
 ## What was held fixed

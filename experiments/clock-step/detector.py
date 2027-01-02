@@ -13,8 +13,8 @@ SHIFTS = np.arange(-2000, 2001, 100)
 SHIFTS = SHIFTS[SHIFTS != 0]
 
 
-def peaks(path):
-    """Same peak rule as #5562. One timestamp per retained millisecond."""
+def read_audio(path):
+    """Validate the sample format before loading a clip."""
     import soundfile as sf
     info = sf.info(path)
     if (info.samplerate, info.channels, info.subtype) != (60000, 1, "PCM_16"):
@@ -22,7 +22,12 @@ def peaks(path):
     if info.frames > 60000*900:
         raise ValueError("Use clips up to 900 seconds")
     data, _ = sf.read(path, dtype="float32")
-    return extract(data)
+    return data
+
+
+def peaks(path):
+    """Same peak rule as #5562. One timestamp per retained millisecond."""
+    return extract(read_audio(path))
 
 
 def extract(data):
@@ -253,6 +258,14 @@ def detect(a,b,na,nb):
     return screen(a,b,na,analyze(a,b,na,nb))
 
 
+def detect_audio(wave_a, wave_b):
+    """Fit the baseline on peaks, then check the original samples for echoes."""
+    from echo import review
+    a, na = extract(wave_a)
+    b, nb = extract(wave_b)
+    return review(wave_a, wave_b, detect(a, b, na, nb))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("a",type=Path,help="A audio or a CSV with side,time_ms")
@@ -260,6 +273,7 @@ def main():
     parser.add_argument("--durations",type=int,nargs=2,metavar=("A_MS","B_MS"))
     parser.add_argument("--first-pass",action="store_true",help="Reproduce the original detector")
     parser.add_argument("--interval-pass",action="store_true",help="Reproduce v2 without the ramp check")
+    parser.add_argument("--no-echo", action="store_true", help="Reproduce #5577 without echo checks")
     opt = parser.parse_args()
     if opt.first_pass and opt.interval_pass:
         parser.error("Choose only one earlier version")
@@ -280,11 +294,17 @@ def main():
     else:
         if opt.durations:
             parser.error("Audio inputs already supply duration")
+        if not (opt.first_pass or opt.interval_pass or opt.no_echo):
+            result = detect_audio(read_audio(opt.a), read_audio(opt.b))
+            print(json.dumps(result, indent=2))
+            return
         a,na = peaks(opt.a)
         b,nb = peaks(opt.b)
     result = analyze(a,b,na,nb,first_pass=opt.first_pass)
     if not (opt.first_pass or opt.interval_pass):
         result = screen(a,b,na,result)
+    if opt.b is None and not (opt.first_pass or opt.interval_pass or opt.no_echo):
+        result["echo_check"] = "requires_audio"
     print(json.dumps(result,indent=2))
 
 

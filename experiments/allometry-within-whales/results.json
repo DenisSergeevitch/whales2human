@@ -1,0 +1,578 @@
+{
+ "gate_t5002_cohorts": {
+  "EC1": [
+   6749,
+   -0.161932
+  ],
+  "EC2": [
+   849,
+   0.301357
+  ],
+  "FP": [
+   2182,
+   0.978835
+  ],
+  "PALI": [
+   1946,
+   0.059608
+  ],
+  "PO": [
+   1973,
+   0.317783
+  ],
+  "REG": [
+   8037,
+   1.048139
+  ],
+  "RI": [
+   1484,
+   0.615853
+  ],
+  "SH": [
+   2449,
+   0.635758
+  ],
+  "SI": [
+   735,
+   0.60721
+  ]
+ },
+ "named_codas": 2642,
+ "contested_codas": 50,
+ "regular_codas": 12008,
+ "all_codas": 26404,
+ "A": {
+  "groups": {
+   "5125": {
+    "codas": 11,
+    "dates": 1,
+    "eff_dates": 0,
+    "eff_codas": 0,
+    "off_mode": 0,
+    "alpha": null,
+    "se": null,
+    "enters": false
+   },
+   "5126": {
+    "codas": 23,
+    "dates": 1,
+    "eff_dates": 1,
+    "eff_codas": 23,
+    "off_mode": 8,
+    "alpha": -0.133021,
+    "se": null,
+    "enters": false
+   },
+   "5130": {
+    "codas": 28,
+    "dates": 4,
+    "eff_dates": 1,
+    "eff_codas": 15,
+    "off_mode": 2,
+    "alpha": 2.434941,
+    "se": null,
+    "enters": false
+   },
+   "5133": {
+    "codas": 4,
+    "dates": 1,
+    "eff_dates": 1,
+    "eff_codas": 4,
+    "off_mode": 2,
+    "alpha": -0.394918,
+    "se": null,
+    "enters": false
+   },
+   "5151": {
+    "codas": 316,
+    "dates": 7,
+    "eff_dates": 6,
+    "eff_codas": 312,
+    "off_mode": 44,
+    "alpha": -0.799559,
+    "se": 0.067469,
+    "enters": true
+   },
+   "5560": {
+    "codas": 273,
+    "dates": 14,
+    "eff_dates": 5,
+    "eff_codas": 196,
+    "off_mode": 29,
+    "alpha": -0.706561,
+    "se": 0.245893,
+    "enters": true
+   },
+   "5561": {
+    "codas": 100,
+    "dates": 8,
+    "eff_dates": 1,
+    "eff_codas": 30,
+    "off_mode": 12,
+    "alpha": 1.42478,
+    "se": null,
+    "enters": false
+   },
+   "5562": {
+    "codas": 76,
+    "dates": 5,
+    "eff_dates": 3,
+    "eff_codas": 43,
+    "off_mode": 4,
+    "alpha": -0.028971,
+    "se": 0.135674,
+    "enters": false
+   },
+   "5563": {
+    "codas": 17,
+    "dates": 2,
+    "eff_dates": 2,
+    "eff_codas": 17,
+    "off_mode": 8,
+    "alpha": 0.777858,
+    "se": 0.175529,
+    "enters": false
+   },
+   "5586": {
+    "codas": 333,
+    "dates": 1,
+    "eff_dates": 1,
+    "eff_codas": 333,
+    "off_mode": 23,
+    "alpha": -0.179597,
+    "se": null,
+    "enters": false
+   },
+   "5589": {
+    "codas": 8,
+    "dates": 1,
+    "eff_dates": 0,
+    "eff_codas": 0,
+    "off_mode": 0,
+    "alpha": null,
+    "se": null,
+    "enters": false
+   },
+   "5703": {
+    "codas": 42,
+    "dates": 4,
+    "eff_dates": 2,
+    "eff_codas": 40,
+    "off_mode": 22,
+    "alpha": 0.488506,
+    "se": 0.001774,
+    "enters": false
+   },
+   "5719": {
+    "codas": 47,
+    "dates": 2,
+    "eff_dates": 1,
+    "eff_codas": 32,
+    "off_mode": 15,
+    "alpha": -1.706621,
+    "se": null,
+    "enters": false
+   },
+   "5720": {
+    "codas": 58,
+    "dates": 2,
+    "eff_dates": 1,
+    "eff_codas": 46,
+    "off_mode": 25,
+    "alpha": -0.957506,
+    "se": null,
+    "enters": false
+   },
+   "5722": {
+    "codas": 278,
+    "dates": 13,
+    "eff_dates": 3,
+    "eff_codas": 160,
+    "off_mode": 31,
+    "alpha": 1.148244,
+    "se": 0.049947,
+    "enters": true
+   },
+   "5726": {
+    "codas": 48,
+    "dates": 1,
+    "eff_dates": 1,
+    "eff_codas": 48,
+    "off_mode": 3,
+    "alpha": 0.105393,
+    "se": null,
+    "enters": false
+   },
+   "5727": {
+    "codas": 204,
+    "dates": 10,
+    "eff_dates": 4,
+    "eff_codas": 154,
+    "off_mode": 33,
+    "alpha": -0.410088,
+    "se": 0.184888,
+    "enters": true
+   },
+   "5759": {
+    "codas": 74,
+    "dates": 3,
+    "eff_dates": 2,
+    "eff_codas": 57,
+    "off_mode": 4,
+    "alpha": 0.011246,
+    "se": 0.315007,
+    "enters": false
+   },
+   "5973": {
+    "codas": 5,
+    "dates": 1,
+    "eff_dates": 0,
+    "eff_codas": 0,
+    "off_mode": 0,
+    "alpha": null,
+    "se": null,
+    "enters": false
+   },
+   "5978": {
+    "codas": 134,
+    "dates": 6,
+    "eff_dates": 2,
+    "eff_codas": 73,
+    "off_mode": 4,
+    "alpha": 0.54676,
+    "se": 0.0368,
+    "enters": false
+   },
+   "5979": {
+    "codas": 151,
+    "dates": 4,
+    "eff_dates": 4,
+    "eff_codas": 151,
+    "off_mode": 18,
+    "alpha": -0.462042,
+    "se": 0.383699,
+    "enters": true
+   },
+   "5981": {
+    "codas": 119,
+    "dates": 8,
+    "eff_dates": 1,
+    "eff_codas": 17,
+    "off_mode": 3,
+    "alpha": 0.743899,
+    "se": null,
+    "enters": false
+   },
+   "5987": {
+    "codas": 121,
+    "dates": 8,
+    "eff_dates": 4,
+    "eff_codas": 73,
+    "off_mode": 7,
+    "alpha": 0.572736,
+    "se": 0.285155,
+    "enters": false
+   },
+   "59871": {
+    "codas": 2,
+    "dates": 1,
+    "eff_dates": 0,
+    "eff_codas": 0,
+    "off_mode": 0,
+    "alpha": null,
+    "se": null,
+    "enters": false
+   },
+   "6035": {
+    "codas": 68,
+    "dates": 3,
+    "eff_dates": 3,
+    "eff_codas": 68,
+    "off_mode": 22,
+    "alpha": -0.294651,
+    "se": 0.337225,
+    "enters": true
+   },
+   "6052": {
+    "codas": 19,
+    "dates": 1,
+    "eff_dates": 0,
+    "eff_codas": 0,
+    "off_mode": 0,
+    "alpha": null,
+    "se": null,
+    "enters": false
+   },
+   "6058": {
+    "codas": 57,
+    "dates": 4,
+    "eff_dates": 4,
+    "eff_codas": 57,
+    "off_mode": 16,
+    "alpha": -0.122871,
+    "se": 0.085181,
+    "enters": true
+   },
+   "6059": {
+    "codas": 1,
+    "dates": 1,
+    "eff_dates": 0,
+    "eff_codas": 0,
+    "off_mode": 0,
+    "alpha": null,
+    "se": null,
+    "enters": false
+   },
+   "6069": {
+    "codas": 5,
+    "dates": 1,
+    "eff_dates": 1,
+    "eff_codas": 5,
+    "off_mode": 3,
+    "alpha": 1.05244,
+    "se": null,
+    "enters": false
+   },
+   "6070": {
+    "codas": 20,
+    "dates": 1,
+    "eff_dates": 1,
+    "eff_codas": 20,
+    "off_mode": 3,
+    "alpha": -1.043441,
+    "se": null,
+    "enters": false
+   }
+  },
+  "entering": [
+   "5151",
+   "5560",
+   "5722",
+   "5727",
+   "5979",
+   "6035",
+   "6058"
+  ],
+  "re": [
+   -0.22655,
+   -1.232029,
+   0.778928
+  ],
+  "tau2": 1.131468,
+  "date_boot": [
+   -0.246746,
+   -0.637993,
+   0.159889
+  ],
+  "loo": {
+   "5151": -0.121971,
+   "5560": -0.147463,
+   "5722": -0.471288,
+   "5727": -0.195973,
+   "5979": -0.190803,
+   "6035": -0.216036,
+   "6058": -0.247158
+  },
+  "plain_mean": [
+   -0.235361,
+   -0.838617,
+   0.367895
+  ],
+  "dates": 22,
+  "codas": 1098,
+  "small": false,
+  "verdict": "HOLDS"
+ },
+ "B": {
+  "groups": {
+   "EC1": {
+    "codas": 1627,
+    "dates": 78,
+    "eff_dates": 58,
+    "eff_codas": 1541,
+    "off_mode": 330,
+    "alpha": -0.347386,
+    "se": 0.286812,
+    "enters": true
+   },
+   "EC2": {
+    "codas": 806,
+    "dates": 6,
+    "eff_dates": 6,
+    "eff_codas": 806,
+    "off_mode": 187,
+    "alpha": 0.441934,
+    "se": 0.038783,
+    "enters": true
+   },
+   "FP": {
+    "codas": 316,
+    "dates": 21,
+    "eff_dates": 15,
+    "eff_codas": 308,
+    "off_mode": 50,
+    "alpha": 1.058621,
+    "se": 0.175463,
+    "enters": true
+   },
+   "PALI": {
+    "codas": 338,
+    "dates": 14,
+    "eff_dates": 11,
+    "eff_codas": 312,
+    "off_mode": 53,
+    "alpha": 0.336209,
+    "se": 0.14695,
+    "enters": true
+   },
+   "PO": {
+    "codas": 419,
+    "dates": 15,
+    "eff_dates": 13,
+    "eff_codas": 415,
+    "off_mode": 267,
+    "alpha": 0.150169,
+    "se": 0.031556,
+    "enters": true
+   },
+   "REG": {
+    "codas": 7541,
+    "dates": 50,
+    "eff_dates": 50,
+    "eff_codas": 7541,
+    "off_mode": 2621,
+    "alpha": 1.110199,
+    "se": 0.028951,
+    "enters": true
+   },
+   "RI": {
+    "codas": 126,
+    "dates": 15,
+    "eff_dates": 9,
+    "eff_codas": 117,
+    "off_mode": 61,
+    "alpha": 0.249462,
+    "se": 0.255367,
+    "enters": true
+   },
+   "SH": {
+    "codas": 567,
+    "dates": 44,
+    "eff_dates": 32,
+    "eff_codas": 541,
+    "off_mode": 219,
+    "alpha": 0.749364,
+    "se": 0.109809,
+    "enters": true
+   },
+   "SI": {
+    "codas": 268,
+    "dates": 15,
+    "eff_dates": 15,
+    "eff_codas": 268,
+    "off_mode": 165,
+    "alpha": 0.816921,
+    "se": 0.024324,
+    "enters": true
+   }
+  },
+  "entering": [
+   "EC1",
+   "EC2",
+   "FP",
+   "PALI",
+   "PO",
+   "REG",
+   "RI",
+   "SH",
+   "SI"
+  ],
+  "re": [
+   0.540958,
+   0.194039,
+   0.887878
+  ],
+  "tau2": 0.167101,
+  "date_boot": [
+   0.769128,
+   0.615481,
+   0.894759
+  ],
+  "loo": {
+   "EC1": 0.621945,
+   "EC2": 0.550468,
+   "FP": 0.479937,
+   "PALI": 0.56612,
+   "PO": 0.619639,
+   "REG": 0.465303,
+   "RI": 0.569599,
+   "SH": 0.512753,
+   "SI": 0.492435
+  },
+  "plain_mean": [
+   0.507277,
+   0.144701,
+   0.869853
+  ],
+  "dates": 209,
+  "codas": 11849,
+  "small": false,
+  "verdict": "HOLDS"
+ },
+ "comparisons": {
+  "A_same_codas_whale_ignored": {
+   "pooled": [
+    -0.112346,
+    -0.589589,
+    0.286502
+   ],
+   "dates": 23,
+   "codas": 1249
+  },
+  "other_family": {
+   "pooled": [
+    0.362253,
+    0.270715,
+    0.457006
+   ],
+   "dates": 243,
+   "codas": 13918
+  },
+  "regular_inside_whales": {
+   "pooled": [
+    0.109067,
+    -0.188643,
+    0.593606
+   ],
+   "dates": 18,
+   "codas": 199
+  },
+  "label_R": {
+   "pooled": [
+    0.698817,
+    0.061453,
+    1.330842
+   ],
+   "dates": 44,
+   "codas": 2426
+  },
+  "label_i": {
+   "pooled": [
+    0.205555,
+    -0.020529,
+    0.454182
+   ],
+   "dates": 55,
+   "codas": 651
+  },
+  "label_D": {
+   "pooled": [
+    1.199406,
+    1.088561,
+    1.321214
+   ],
+   "dates": 13,
+   "codas": 291
+  }
+ }
+}

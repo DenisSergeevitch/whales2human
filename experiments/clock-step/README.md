@@ -3,7 +3,11 @@
 T01 · 1 January 2027 · @maximlafe with OpenAI Codex · exploratory follow-up to
 [#5562](https://github.com/DenisSergeevitch/whales2human/pull/5562)
 
-**Flag for review only.** The default detector found a change in relative
+**Audio update.** [Check for a change of dominant echo](echo-review.md)
+is now on by default for audio. Replay #5577 with `--no-echo`.
+Peak timestamps alone cannot test for delayed waveform copies.
+
+**Flag for review only.** The #5577 detector found a change in relative
 arrival time in 24/24 audio edits. It favored an abrupt step in 16,
 leaving 8 ambiguous. It flagged neither unedited pair. The two pairs
 come from **one reused date**. There is no verified hardware fault here.
@@ -40,7 +44,10 @@ and 467 for the strongest gradual transition.
 | Status | Interpretation |
 |---|---|
 | step | Candidate with `step_ms` and `time_a_ms`. If the latter is null, only the support interval is available. |
-| ambiguous | Two lag levels fit, but a gradual change remains plausible. `lag_change_b_ms` reports the contrast. Withhold step and time. |
+| echo_switch | A swap of arrivals accounts for the observed change. No clock estimate. |
+| step_with_echo | A candidate jump remains after subtracting the signed effect of a swap. |
+| echo_unresolved | A swap appeared in one or both channels without a supported change in relative lag. No clock estimate. |
+| ambiguous | Two lag levels fit, but the gradual or acoustic alternatives remain unresolved. `lag_change_b_ms` reports the contrast. Withhold step and time. |
 | drift | `b_drift_ms` is the fitted change on B across the full duration of A. |
 | constant | `lag_ms` is dominant. Short interruptions may still be hidden. |
 | insufficient | Weak, conflicting or missing evidence. |
@@ -51,7 +58,7 @@ the first marker was 48 ms after the reference. These are not confidence
 limits. Fields starting with `trial_` describe the fitted candidate even
 if it was rejected. Never apply them as clock corrections.
 
-## What was measured
+## What was measured in #5577
 
 [Plan](plan.md) · [Support rule](interval-plan.md) · [Audio edits](waveform-plan.md) · [Gradual alternative](transition-plan.md)
 
@@ -79,7 +86,7 @@ localization. All edits, masks and splits reuse the same recordings.
    **8/8** ramps abrupt. On [sample edits](results/waveform.csv) before
    peak picking it returned 20/24 strict and 4 intervals, with the
    reference between markers in 23/24. All 12 mutes were constant.
-3. [Default with ramp veto](results/transition.txt) · [472 rows](results/transition.csv).
+3. [#5577 with ramp veto](results/transition.txt) · [472 rows](results/transition.csv).
    The last four rows of the table below include new perturbations
    fixed after seeing the eight errors. The eight earlier ramps are
    counted separately. No independent dates were added.

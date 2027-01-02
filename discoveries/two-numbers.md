@@ -7,11 +7,11 @@
 - **Both rules of the plan held.** The plan was public before this sound was opened for the question.
 - **The ground makes the click longer everywhere.** In the middle recording two thirds of what comes back come later than a copy of the click would. So whoever takes a plain copy of the click out of the sound, as [our own program](distil-echoes.md) does, leaves most of the echo in.
 - **The first return alone does not do.** It is not shown to belong to the place (chance .05). [T-2959](../theories/current/seabed-copy.md) used a number close to it, and it did not tell mud from rock.
-- **The two numbers do not name the ground.** World maps say mud at all eight places, and samples from the bottom say it at the six that have some, also at the two that stand out.
+- **The two numbers do not name the ground.** World maps say mud at all eight places, and samples from the bottom say it at the seven that have some, also at the two that stand out.
 
 ![Eight panels, one for each place. Each has a cloud of blue dots, one a recording. At S3 moved and S9 the dots crowd in the upper right: much comes back, and late. At the other six they lie further left and lower, and wide apart](../experiments/two-numbers/places.png)
 
-*How to read it: each blue dot is one recording, the middle of its whales. To the right more comes back, upwards more of it comes late. The dashed lines cross in the middle of the place. Light blue: the whale's own second pulse may stand in the way. Orange rings: recordings of T-2959, known before. Grey: the other places. The angle is taken out, so a dot can stand above 1. None of the 97 recordings is left out. 26 lie far from their place, [with what we see in each](../experiments/two-numbers/details.md#every-recording-far-from-its-place). S1, S3 and S9 were moved by about 50 km in 2019, so *S3 moved* is a place of its own.*
+*How to read it: each blue dot is one recording, the middle of its whales. To the right more comes back, upwards more of it comes late. The dashed lines cross in the middle of the place. Light blue: the whale's own second pulse may stand in the way. Orange rings: recordings of T-2959, known before. Grey: the other places. The angle is taken out, so a dot can stand above 1. None of the 97 recordings is left out. 26 lie far from their place, [with what we see in each](../experiments/two-numbers/details.md#every-recording-far-from-its-place). S3 and S9 were moved by about 50 km in 2019 and S1 by 74 km, so *S3 moved* is a place of its own.*
 
 **How to read the table.** *What comes back* is the energy of the ground's echo beside that of the click, in the 2.2 ms after its first return. *The stretch* is the share of it that comes later than .15 ms after the first return. A perfect copy of the click has .03. In brackets stands the range of the middle if the recordings are drawn again.
 
@@ -58,6 +58,8 @@ One recording says little about its place. It lies within 11 dB and .50 of the t
 *How to read it: the energy of the echo in the time after its first return, all of it is 1. Grey: a perfect copy of the click. Blue and orange: two recorders at one place, in two boxes. S3, S6 and S7 rest on three or four recordings, and so does the orange line of S1.*
 
 **The course of the echo goes with the place and not with the box.** Two recorders at one place are alike (.65), any others less (.25, chance .0001). Two places with one box are no more alike than others (.27 and .28). This is our best sign that the ground does it, but we asked it after the count.
+
+In a [follow-up on the same recordings](../theories/current/returning-sites.md) each of six deployments had four possible matches in a neighbouring campaign, all with different boxes. The time profile picked the right site six times. Reversing the search gave five of six. Requiring the first return to come at least 6.5 ms after the click left only three cases, two right. This uses the full profile, beyond the two numbers above.
 
 ## What books expect of mud and sand
 

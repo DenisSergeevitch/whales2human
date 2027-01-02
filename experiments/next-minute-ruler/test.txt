@@ -1,0 +1,9 @@
+error 0.5, copies 0.0: slope by the table -0.001, put right -0.001, stands 200, cannot tell 0, falls 0 of 200
+error 0.5, copies 0.1: slope by the table +0.065, put right +0.093, stands 13, cannot tell 7, falls 180 of 200
+error 0.5, copies 0.3: slope by the table +0.197, put right +0.284, stands 0, cannot tell 0, falls 200 of 200
+error 1.0, copies 0.0: slope by the table -0.000, put right -0.000, stands 186, cannot tell 8, falls 6 of 200
+error 1.0, copies 0.1: slope by the table +0.034, put right +0.092, stands 6, cannot tell 10, falls 184 of 200
+error 1.0, copies 0.3: slope by the table +0.099, put right +0.273, stands 0, cannot tell 0, falls 200 of 200
+error 2.0, copies 0.0: slope by the table +0.000, put right +0.006, stands 18, cannot tell 36, falls 146 of 200
+error 2.0, copies 0.1: slope by the table +0.011, put right +0.088, stands 4, cannot tell 12, falls 184 of 200
+error 2.0, copies 0.3: slope by the table +0.032, put right +0.259, stands 0, cannot tell 0, falls 200 of 200

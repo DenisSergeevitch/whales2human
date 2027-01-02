@@ -1,0 +1,34 @@
+symmetric difference in keys 0
+published
+rows, exposed, missing by exposure (yes,no), days 1711 237 25 198 54
+complete, midpoint, D to +10 and -10 1.70628 2.43152 31.60659 51.91509
+D=30 -4.75224 9.61529
+corrected
+rows, exposed, missing by exposure (yes,no), days 1711 237 25 198 54
+complete, midpoint, D to +10 and -10 1.67943 2.31251 32.09406 51.40278
+D=30 -4.87339 9.49841
+|observed change| p50,p95 15.50000 65.20000
+free 10 -0.08279 4.70781
+free 20 -2.47809 7.10311
+free 30 -4.87339 9.49841
+free 60 -12.05929 16.68431
+free 90 -19.24519 23.87021
+free slope 0.23953 D=30 and 60 -4.87339 9.49841 -12.05929 16.68431 D to +10 and -10 32.09406 51.40278
+common slope 0.02603 D=30 and 60 1.53166 3.09336 0.75082 3.87420 D to +10 and -10 295.35208 473.04451
+by appearance slope 0.23953 D=30 and 60 -4.87339 9.49841 -12.05929 16.68431 D to +10 and -10 32.09406 51.40278
+appearance only slope 0.10675 D=30 and 60 -0.89002 5.51504 -4.09254 8.71756 D to +10 and -10 72.01336 115.33869
+other only slope 0.13278 D=30 and 60 -1.67086 6.29588 -5.65424 10.27926 D to +10 and -10 57.89683 92.72925
+completed D=30 -1 -4.87339 negative/zero/positive 25 0 198
+completed D=30 1 9.49841 negative/zero/positive 198 0 25
+drop-day smallest and largest D to either ('26.97383', np.str_('ble20200615')) ('35.57937', np.str_('ble20200503'))
+invalid 0
+outer 0 -1.51407 4.40597
+outer 10 -4.55127 7.10333
+outer 20 -7.88097 10.10539
+outer 30 -11.16750 13.36949
+outer 60 -21.85577 23.98994
+outer 90 -32.86003 34.92169
+corrected BLE only
+rows, exposed, missing by exposure (yes,no), days 1609 227 22 168 37
+complete, midpoint, D to +10 and -10 1.94753 2.47611 34.22914 56.75872
+D=30 -4.11818 9.07040
