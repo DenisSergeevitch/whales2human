@@ -39,6 +39,8 @@
 
 [T-5618 · CI01 card change](ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s.
 
+[T-5968 · Requiring both audio votes costs 242 picture-positive selections to remove 31 control selections](agreement-cost.md) · [#5968](https://github.com/DenisSergeevitch/whales2human/pull/5968) · Among 777 paired trials, two audio votes select 260 candidates and 10 controls. Astra alone selects 502 and 41. Joint voting needs a control cost of at least 242/31 to tie or lead. Repeat the decision analysis on blinded, independently labeled targets and controls with costs chosen by the reviewing team.
+
 [T-5627 · OC02 spectral step](oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
 [T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
