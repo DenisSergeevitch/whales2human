@@ -10,6 +10,8 @@
 
 [T-5789 · Two pairs of gaps](../theories/current/two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [Plan](two-pairs/plan.md) · [Calculation and replay](two-pairs/README.md). Randomizing the order within each pair of Dominica 1+1+3 gaps keeps 85.74% of the link between duration and the middle gap ratio. Two exact calculations agree on 56 dates.
 
+[T-3274 · A second low event](before-slow/README.md) · [#5961](https://github.com/DenisSergeevitch/whales2human/pull/5961) · [Result](../theories/failed/before-slow.md). Earlier bearings, two-event warning and overlapping forecast windows.
+
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
 
 [T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.

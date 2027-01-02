@@ -1,0 +1,4 @@
+six fits verified by augmented least squares
+2022 ('also_single', 923) ('pair', 2731) ('recovered', 10885) ('same_center', 741) ('single', 21763) ('within_6', 891) slow rows, singly linked, pair linked, shared 428 120 104 86
+2023 ('also_single', 819) ('pair', 2132) ('recovered', 9987) ('same_center', 653) ('single', 17542) ('within_6', 775) slow rows, singly linked, pair linked, shared 343 87 77 64
+2024 ('also_single', 600) ('gained', 1) ('pair', 1908) ('recovered', 6879) ('same_center', 478) ('single', 20780) ('within_6', 573) slow rows, singly linked, pair linked, shared 308 76 63 49
