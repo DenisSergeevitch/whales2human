@@ -134,3 +134,19 @@ A second program, written from this text without the first, will give the record
 ## What will change
 
 If "not needed": the summary (first paragraph and the sixth explanation), the control on T-737's page, and the lines that quote it in [T-2538](../../theories/current/double-marks.md) and [T-4476](../../theories/current/synchronous-whale-responses.md) get a dated note. The published numbers stay, with credit. If "needed": the sentence stays and gets its first test. If "undecided": a note says so.
+
+## Added before the score
+
+*2 January 2027, after the plan was public in [#5723](https://github.com/DenisSergeevitch/whales2human/pull/5723) and before the planned score was run. The text above is unchanged. No reading depends on anything here.*
+
+**One more thing I had seen.** The calculation by hand also gives 45% for 2014–2016 and 34% for May if only the ages *before* the wearer's start are smoothed and those after it are set to zero. So for 2014–2016 the answer rests on the starts that follow hers by less than half a second. They are published (T-865: 82 against 40.12 and 117 against 66.05) and stand in the table of ages that the made-up whales meet.
+
+**Extra checks**, [attack.py](attack.py), 1,000 tables each, W = 2. They can weaken the result and cannot change the reading.
+
+1. **Another seed** for the chances and the tables, both ways to move.
+2. **Other offsets.** The recorded share for blocks that begin at 0, 0.25, … 1.75 s, beside the made-up tables of the plan.
+3. **Another start joins.** The start that is placed is drawn from all starts of the stretch not yet placed, in place of the nearest.
+4. **Only the wearer joins.** Chances are set for the five bins before her start. Nothing is placed or sent away for the three bins after it. I expect the recorded tables to keep more than these in 2014–2016.
+5. **Over-fitting.** The 14 dates of 2014–2016 in the order of the calendar, every second one in each half. The chances set on one half make the tables of the other, which is judged by its own recorded share. sw061b is in the second half. 31 March and 1 April 2015 fall into different halves.
+
+The program of these checks ran once on made-up starts in place of the recorded ones, eight tables each, to test the code.
