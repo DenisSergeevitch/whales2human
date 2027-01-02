@@ -15,9 +15,13 @@ HALF = FS // 8
 BIN = 2 * HALF
 REF = slice(FS, 9 * FS)
 FILTER = butter(4, (300, 6000), fs=FS, btype="bandpass", output="sos")
+INFO_HASH = "9bab1af7f53c4a5fc1db7d7b3f1eca4d0ab162aedcebfeea74f16c6e28bdae97"
+WAV_HASH = "6feb3b6bca71b3e064b01c7375e2b1cbd95c4572878e309534d46b7b43f90209"
 
 
 def roster(root):
+    if hashlib.sha256((root / "info.csv").read_bytes()).hexdigest() != INFO_HASH:
+        raise ValueError("Expected original WHISPER SET 1 v2 info.csv")
     with (root / "info.csv").open(encoding="utf-8", newline="") as fh:
         rows = [r for r in csv.DictReader(fh) if r["path"].startswith("speech_separation/2speakers/")]
     result = {}
@@ -107,7 +111,7 @@ def bins(raw, filtered, lags):
             if piece.min() == -32768 or piece.max() == 32767:
                 problems.add("rail")
         failures["eligible"] += 1
-        failures.update(problems)
+        failures.update(sorted(problems))
         if not problems:
             retained.append(starts + [t])
     return retained, dict(failures)
@@ -116,10 +120,10 @@ def bins(raw, filtered, lags):
 def verify(root):
     pairs = roster(root)
     results = []
-    hashes = set()
+    hashes = []
     for i in sorted(pairs):
         raw, ids = read(root, i)
-        hashes.update(ids)
+        hashes.extend(ids)
         others, _ = read(root, i % 27 + 1)
         filtered = [sosfiltfilt(FILTER, x[:, :2].astype(float), axis=0) for x in raw]
         checks = [alignment(filtered[k], filtered[2], sosfiltfilt(FILTER, others[k][:, 0].astype(float))[:, None])
@@ -129,7 +133,8 @@ def verify(root):
             kept, counts = bins(raw, filtered, [a["start"] for a in checks])
         results.append(dict(sample=i, pair=pairs[i], sha256=ids, frames=list(map(len, raw)),
                             checks=checks, windows=kept, bins=counts))
-    assert len(hashes) == 81
+    if len(set(hashes)) != 81 or hashlib.sha256("".join(hashes).encode()).hexdigest() != WAV_HASH:
+        raise ValueError("Expected 81 distinct v2 recordings in sample order")
     valid = [r for r in results if len(r["windows"]) >= 4]
     pairs_ok = len(set(r["pair"] for r in valid))
     return dict(samples=results, qualifying=len(valid), pairs=pairs_ok,
