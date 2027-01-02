@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5935 · At click two the opening gap cuts interval loss 5.28% in the Gulf but raises it 2.39% at the Pacific Islands](remaining-band.md) · [#5935](https://github.com/DenisSergeevitch/whales2human/pull/5935) · On 1,038 later Gulf codas the mean interval score falls from 0.7966 to 0.7545 s. On 711 Pacific codas it rises from 1.1643 to 1.1921 s. The joint prediction fails. Freeze the intervals and test all independently identified starts with at least two clicks on new deployments, counting immediate stops too.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
