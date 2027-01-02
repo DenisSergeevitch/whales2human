@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5983 · Adding the final ascent worsens forecasts of the next deep departure on nine tags pooled](return-transit.md) · [#5983](https://github.com/DenisSergeevitch/whales2human/pull/5983) · On 1,907 forecasts, final transit raised equal-tag Brier loss to 0.19957 from 0.18997 with depth and duration. Freeze the stronger depth and duration comparator before testing a sound cue on new tags with complete pressure and independent timing.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.

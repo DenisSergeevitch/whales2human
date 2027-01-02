@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5983 · Adding the final ascent worsens forecasts of the next deep departure on nine tags pooled](../theories/failed/return-transit.md) · [#5983](https://github.com/DenisSergeevitch/whales2human/pull/5983) · [Plan](return-transit/plan.md) · [Code](return-transit/analysis.py) · [Output](return-transit/result.txt) · On 1,907 forecasts, final transit raised equal-tag Brier loss to 0.19957 from 0.18997 with depth and duration.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
