@@ -101,3 +101,5 @@ neighborhood tests reproduced all 25 short-pair, inverted, retained
 and regular counts. Next, measure simultaneous directions on an
 array and test for genuinely disjoint histories before projecting
 either rhythm. The unused 216 minutes share this date.
+
+**Follow-up, 21 December 2026.** [Checking the other 216 files and all 240 cuts](guadeloupe-remaining.md) found six separated pairs in those files. All projected arrivals were too far apart for this forecast. Recutting the recording added no opportunity. The original counts above stand.
