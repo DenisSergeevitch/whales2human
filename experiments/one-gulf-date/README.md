@@ -4,8 +4,8 @@
 
 In the Gulf of Mexico, the balance of echo lines sinking versus rising
 6–18 minutes after a marked call was higher than after similar moments
-on other days. **Every call in both published comparisons can have a
-control date of its own.** Choosing the closest such assignments by
+on other days. **Within each panel separately, every retained call
+can have a control date of its own.** Choosing the closest such assignments by
 earlier sound leaves differences of +0.094 and +0.099. Choosing
 controls with knowledge of what followed can reverse both. Starting
 at the closest assignments, that takes changes to at least **16 of 79**
@@ -67,6 +67,16 @@ The nearest date solutions use two and one extra block occurrences.
 Requiring one use per block instead of per date gives +.10806 and
 +.11685. Keeping date capacity but lifting the ban on dates of other
 cases gives +.09910 and +.10785. Neither variant changes the sign.
+
+**Different dates can still be close.** In the second panel, call
+line 207 and control line 11397 are both from block 584, only 3503.3 s
+apart across UTC midnight. In the old panel, controls 9637 and 9644
+share block 543 and are 21 minutes apart. Across the two separate
+nearest lists nine case dates, 24 control dates and one control row
+(7208, paired with calls 47 and 199) recur. These panels must not be
+counted as independent replications. The [parent day-distance
+check](https://github.com/solucas1/whales2human/blob/8640c26efd02b1cc9366c6a1662f3e285e56f8ae/experiments/call-or-moment/extra.txt)
+addresses proximity under a different allocation.
 
 ## How few decisions could reverse it?
 
