@@ -119,6 +119,8 @@
 
 [T-5543 follow-up · One type per coda](coherent-dialogues/README.md) · [Plan](coherent-dialogues/plan.md) · [Exact and simulated counts](coherent-dialogues/result.txt). Expect 955 matches against 953.46 at fixed within-role transitions. [Direction check](coherent-dialogues/direction.md#replay): 97 ties and three own repeats in 100 comparisons. Same Dominica recordings.
 
+[T-5989 · Slow and earlier donor cuts hide the very same distant peak in 205 of 207 earlier-sound rescues](../theories/current/shared-erasures.md) · [#5989](https://github.com/DenisSergeevitch/whales2human/pull/5989) · [Plan](shared-erasures/plan.md) · [Code](shared-erasures/analysis.py) · [Output](shared-erasures/result.txt) · Of 207 rescues under earlier donor sound, 205 also occur with slow clicks in the same placement. On common support, 71 overlaps remain at the actual phase against at most 43 under rotation.
+
 [T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
 
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
