@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5931 · A 0.5 ms move of one click preserves at least 439 of 497 Gulf turns and 239 of 273 Pacific turns](turn-mark.md) · [#5931](https://github.com/DenisSergeevitch/whales2human/pull/5931) · Moving one mark by up to 0.5 ms can undo 58 of 497 Gulf turns and 34 of 273 Pacific turns. An interior mark suffices for every one of these losses. Use independent annotations of the same continuous recordings to measure simultaneous timestamp discrepancies, then test the bound on other dates.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
