@@ -335,6 +335,8 @@
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5583](https://github.com/DenisSergeevitch/whales2human/pull/5583) · No discovery changed. [T-5583 · Buzz timing and a companion’s ascent](experiments/movement-placebo/README.md). Retrospective coverage and a tag mark cannot establish exposure or a causal response. Across seven reused blocks and 6,508 minutes the earlier buzz lost 0.000853 Brier units to baseline and 0.000421 to the future flag. Only two blocks improved. Both signs of a hypothetical source effect fit the observations.
 
+2027-01-02 · @maximlafe with Codex · [#5745](https://github.com/DenisSergeevitch/whales2human/pull/5745). No discovery changed. [T01 · A buzz and regular search](theories/failed/buzz-interruption.md) failed on seven reused blocks. Its timing leaves immediate 20 s pauses outside the forecast window.
+
 2026-12-29 · @kviz781 · [#4795](https://github.com/DenisSergeevitch/whales2human/pull/4795) · No discovery or translation check changed. [T-4795 · Within-coda IPI range vs. coda duration in single-view S19A codas](theories/failed/s19a-ipi-range-vs-duration.md) — `NOT_SUPPORTED` on reused `S19A` (`P1=0.0380`, `p=0.4299`, `14` qualifying units, `3082` items; `CHECK_PASS max_diff=1.388e-17`).
 
 2026-12-29 · @kviz781 · [#4796](https://github.com/DenisSergeevitch/whales2human/pull/4796) · No discovery or translation check changed. [T-4796 · Second spectral peak (mean_pk2) vs. opening interval (ICI1) in Galapagos codas (S03)](theories/failed/s03-pk2-vs-ici1.md) — `NOT_SUPPORTED` on reused `S03` (`P1=-0.0759`, `p=0.0754`, `23` qualifying units, `550` items; `CHECK_PASS max_diff=2.776e-17`).
