@@ -1,0 +1,30 @@
+all N R A 846 795 52 comparison 0.59
+critical sensitivity 2600/14793
+fainter10 359/593 34 tag sources
+louder10 243/360 30 tag sources
+louder20 538/680 33 tag sources
+other_louder10 532/763 32 tag sources
+other_louder20 647/843 32 tag sources
+first crossing (Fraction(2679499, 20800), 'louder10')
+G=1 fainter10 sensitivity 0.605396 floor 0.838187
+G=2 fainter10 sensitivity 0.558394 floor 0.829640
+G=4 fainter10 sensitivity 0.509728 floor 0.819131
+G=8 fainter10 sensitivity 0.448039 floor 0.802528
+G=inf fainter10 sensitivity 0.000000 floor 0.000000
+tag 37 omissions at G=2, range 0.82418 (sw16_136a) to 0.83555 (sw03_253c)
+encounter 68 omissions at G=2, range 0.82359 (38) to 0.84116 (101)
+long N R A 193 171 16 comparison 0.48
+critical sensitivity 400/1959
+fainter10 165/269 28 tag sources
+louder10 141/193 26 tag sources
+louder20 272/334 26 tag sources
+other_louder10 251/348 26 tag sources
+other_louder20 295/377 26 tag sources
+first crossing (Fraction(43767, 640), 'fainter10')
+G=1 fainter10 sensitivity 0.613383 floor 0.750856
+G=2 fainter10 sensitivity 0.574018 floor 0.741587
+G=4 fainter10 sensitivity 0.522099 floor 0.727225
+G=8 fainter10 sensitivity 0.451965 floor 0.702586
+G=inf fainter10 sensitivity 0.000000 floor 0.000000
+tag 34 omissions at G=2, range 0.72850 (sw16_136a) to 0.74466 (sw05_196a)
+encounter 34 omissions at G=2, range 0.70387 (77) to 0.76295 (88)

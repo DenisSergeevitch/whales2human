@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5941 · Doubling the relative weight of hard tag sources leaves a Gulf W01 point estimate of at least 82.96%](../theories/current/hidden-mix.md) · [#5941](https://github.com/DenisSergeevitch/whales2human/pull/5941) · [Plan](hidden-mix/plan.md) · [Code](hidden-mix/analysis.py) · [Output](hidden-mix/result.txt) · Under the five tested changes, a twofold range in tag weights lowers the worst plug-in estimate from 83.82% to 82.96% overall and from 75.09% to 74.16% on long rows.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
