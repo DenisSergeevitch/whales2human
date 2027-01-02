@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5938 · Four Blake buzz candidates disappear and return as attenuation increases](faint-ladder.md) · [#5938](https://github.com/DenisSergeevitch/whales2human/pull/5938) · Four of 316 traces violate a fixed threshold. Repairing them takes at least five changes among 1,264 recovery flags. Repeat each attenuation with different background draws and retain candidate identities before and after beam selection.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
