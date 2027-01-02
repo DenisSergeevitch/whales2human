@@ -64,7 +64,7 @@ def _mock_subprocess_gh(handler):
 
 def _pr_entry(
     number: int = 101,
-    title: str = "[NEW] Kelp echo study",
+    title: str = "[#5906](https://github.com/DenisSergeevitch/whales2human/pull/5906) Kelp echo study",
     url: str = "https://github.com/owner/repo/pull/101",
     head: str = "a" * 40,
     files: list[str] | None = None,
@@ -171,7 +171,7 @@ class TestSnapshotSchemaAndFiltering(unittest.TestCase):
             ),
             _pr_entry(
                 number=20,
-                title="[NEW] Second study",
+                title="[#5906](https://github.com/DenisSergeevitch/whales2human/pull/5906) Second study",
                 url="https://github.com/o/r/pull/20",
                 head="2" * 40,
                 files=["experiments/s2/alt-plan.md"],
@@ -348,7 +348,7 @@ class TestSafetyAndNonExecution(unittest.TestCase):
                 f"`python3 -c 'open({str(sentinel)!r}, \"w\").write(\"x\")'`\n"
                 f"```python\nopen({str(sentinel)!r}, 'w').write('y')\n```\n"
             )
-            payload_title = f"[NEW] $(touch {sentinel}) `rm -rf` \x1b[31mtitle"
+            payload_title = f"[#5906](https://github.com/DenisSergeevitch/whales2human/pull/5906) $(touch {sentinel}) `rm -rf` \x1b[31mtitle"
             pr = _pr_entry(number=99, title=payload_title, files=["experiments/p/plan.md"])
 
             def fake_gh(*args: str) -> str:
@@ -391,7 +391,7 @@ class TestSafetyAndNonExecution(unittest.TestCase):
                 if args[0] == "pr" and args[1] == "list":
                     print(json.dumps([{{
                         "number": 42,
-                        "title": "[NEW] Stub PR",
+                        "title": "[#5906](https://github.com/DenisSergeevitch/whales2human/pull/5906) Stub PR",
                         "url": "https://github.com/demo/repo/pull/42",
                         "headRefOid": "{'c' * 40}",
                         "files": [
@@ -682,7 +682,7 @@ class TestPriorWorkScanEndToEnd(unittest.TestCase):
                     print(json.dumps([
                         {
                             "number": 101,
-                            "title": "[NEW] Kelp canopy echoes",
+                            "title": "[#5906](https://github.com/DenisSergeevitch/whales2human/pull/5906) Kelp canopy echoes",
                             "url": "https://github.com/demo/whales/pull/101",
                             "headRefOid": "a1b2c3d4" * 5,
                             "files": [
@@ -692,7 +692,7 @@ class TestPriorWorkScanEndToEnd(unittest.TestCase):
                         },
                         {
                             "number": 102,
-                            "title": "[NEW] Missing and oversized plans",
+                            "title": "[#5906](https://github.com/DenisSergeevitch/whales2human/pull/5906) Missing and oversized plans",
                             "url": "https://github.com/demo/whales/pull/102",
                             "headRefOid": "b2c3d4e5" * 5,
                             "files": [
