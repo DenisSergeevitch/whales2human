@@ -1,0 +1,6 @@
+recordings 49270 | too short, left out 1 | with a row 1271
+rows 1451
+beginnings with a listener 623
+cases 1085
+weeks 65
+steady-row cases 618

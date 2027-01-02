@@ -1,0 +1,27 @@
+1566 recordings with a row at any start. Moved rows: mean +0.0025, 95% of 400 between -0.0115 and +0.0159
+listeners with under 30 clicks before, at moved rows: 0.369
+2000 studies a row
+world             share   refuted  not ref.  undecided   mean change  s.e. of it  half-width   gate
+none                0%      0.1%     99.9%      0.1%       +0.0026      0.0073      0.0147   passed
+A                  10%     20.1%     73.2%      6.8%       -0.0178      0.0076      0.0153   
+A                  15%     67.0%     23.2%      9.8%       -0.0279      0.0077      0.0155   
+A                  20%     96.1%      1.6%      2.4%       -0.0382      0.0078      0.0157   passed
+A                  30%    100.0%      0.0%      0.0%       -0.0592      0.0079      0.0161   
+B                  10%     30.6%     56.4%     13.1%       -0.0178      0.0094      0.0181   
+B                  15%     71.9%     17.8%     10.2%       -0.0278      0.0096      0.0186   
+B                  20%     95.2%      2.4%      2.4%       -0.0382      0.0096      0.0190   passed
+B                  30%    100.0%      0.0%      0.0%       -0.0593      0.0099      0.0198   
+masking             0%      0.0%    100.0%      0.0%       +0.0015      0.0073      0.0146   passed
+hindsight           0%      0.1%     99.9%      0.1%       +0.0026      0.0073      0.0147   passed
+caller leaks        0%      0.1%    100.0%      0.0%       +0.0004      0.0073      0.0147   passed
+noise               0%      0.1%    100.0%      0.0%       +0.0022      0.0073      0.0147   passed
+chance rows         0%     67.2%     23.4%      9.4%       -0.0279      0.0078      0.0156   
+other season        0%      0.4%     99.4%      0.2%       +0.0027      0.0075      0.0146   passed
+GATES passed
+planted in 10%: 10.0% of the cases, -2.0 points arrive, 8.2% of the silenced leave the list
+planted in 20%: 20.0% of the cases, -4.0 points arrive, 8.2% of the silenced leave the list
+planted in 30%: 30.1% of the cases, -6.2 points arrive, 8.3% of the silenced leave the list
+
+real	2m54.736s
+user	11m4.740s
+sys	0m0.668s
