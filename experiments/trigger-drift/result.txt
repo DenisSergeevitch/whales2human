@@ -1,0 +1,48 @@
+gulf 1200
+neither, cut only, second only, both 338 77 131 654
+paired exclusions without both truths 0
+654 binary conflicts 26 advance conflicts 39
+post-read right cut/second 195 203 truth right cut/second 178 160 common count 156 182
+second minus cut: post-read, truth, scoring contribution 8 -18 26
+as
+169 binary conflicts 17 advance conflicts 33
+post-read right cut/second 151 136 truth right cut/second 158 141 common count 141 158
+second minus cut: post-read, truth, scoring contribution -15 -17 2
+lot
+197 binary conflicts 5 advance conflicts 4
+post-read right cut/second 22 28 truth right cut/second 18 17 common count 15 20
+second minus cut: post-read, truth, scoring contribution 6 -1 7
+on
+288 binary conflicts 4 advance conflicts 2
+post-read right cut/second 22 39 truth right cut/second 2 2 common count 0 4
+second minus cut: post-read, truth, scoring contribution 17 0 17
+bins 0/1-2/3+, cut rows x second columns
+post-read [[24, 6, 14], [26, 96, 29], [6, 45, 408]]
+truth [[20, 7, 4], [12, 117, 18], [2, 2, 472]]
+57 date omissions, binary conflict 0.035659 (20190108) to 0.043783 (20181223)
+example order, number, remaining ('as', '25', (2, 7))
+example order, number, remaining ('lot', '69', (3, 2))
+pacific 1200
+neither, cut only, second only, both 545 16 152 487
+paired exclusions without both truths 0
+487 binary conflicts 15 advance conflicts 22
+post-read right cut/second 167 141 truth right cut/second 126 113 common count 112 127
+second minus cut: post-read, truth, scoring contribution -26 -13 -13
+as
+119 binary conflicts 9 advance conflicts 16
+post-read right cut/second 105 92 truth right cut/second 107 100 common count 99 108
+second minus cut: post-read, truth, scoring contribution -13 -7 -6
+lot
+146 binary conflicts 3 advance conflicts 3
+post-read right cut/second 26 27 truth right cut/second 15 12 common count 12 15
+second minus cut: post-read, truth, scoring contribution 1 -3 4
+on
+222 binary conflicts 3 advance conflicts 3
+post-read right cut/second 36 22 truth right cut/second 4 1 common count 1 4
+second minus cut: post-read, truth, scoring contribution -14 -3 -11
+bins 0/1-2/3+, cut rows x second columns
+post-read [[23, 16, 14], [10, 71, 33], [4, 17, 299]]
+truth [[16, 4, 1], [4, 88, 13], [0, 1, 360]]
+49 date omissions, binary conflict 0.027542 (20160426) to 0.034247 (20240315)
+example order, number, remaining ('lot', '8', (1, 5))
+example order, number, remaining ('as', '365', (3, 2))
