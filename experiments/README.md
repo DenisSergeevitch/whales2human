@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5974 · A steady clock with missed ticks fits 33 of 91 Gulf pauses at 10% tolerance](../theories/failed/pause-multiples.md) · [#5974](https://github.com/DenisSergeevitch/whales2human/pull/5974) · [Plan](pause-multiples/plan.md) · [Code](pause-multiples/analysis.py) · [Output](pause-multiples/result.txt) · A regular grid can fit 33 of 91 Gulf rows at ±10%, below the proposed half. In 47 the earlier gaps alone defeat this account.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -118,6 +116,8 @@
 [T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
 
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
+
+[T-5974 · A steady clock with missed ticks fits 33 of 91 Gulf pauses at 10% tolerance](../theories/failed/pause-multiples.md) · [#5974](https://github.com/DenisSergeevitch/whales2human/pull/5974) · [Plan](pause-multiples/plan.md) · [Code](pause-multiples/analysis.py) · [Output](pause-multiples/result.txt) · A regular grid can fit 33 of 91 Gulf rows at ±10%, below the proposed half. In 47 the earlier gaps alone defeat this account.
 
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
 
