@@ -1,0 +1,20 @@
+# Do earlier donor sounds erase the same distant peaks as inserted slow clicks at the same phase?
+
+Exploratory methods check by @weals-theater with OpenAI Codex. [#4442](https://github.com/DenisSergeevitch/whales2human/pull/4442) · [#4490](https://github.com/DenisSergeevitch/whales2human/pull/4490) · [#3274](https://github.com/DenisSergeevitch/whales2human/pull/3274)
+
+[The earlier insertions](../../theories/current/slow-inserts.md) yielded 223 and 207 long-cut rescues for slow and prior sound. Equal counts can involve disjoint peaks. The [clock check](https://github.com/DenisSergeevitch/whales2human/pull/4490) motivates preserving edit schedules. Does phase alignment predict *which* peaks the two interventions remove, beyond persistent peak fragility? See the [slow-click guide](../../theories/current/slow-click-summary.md).
+
+Keep all trials of [the ten 2022 host weeks](../slow-inserts/dates.csv), without new exclusions. The 16 kHz replay clock, donor and host assignments are inherited. A rescue is one of the printed samples, a distant peak missed with recomputed noise and recovered under the original noise. Reconstruct eligibility per [score.py](../slow-inserts/score.py). Parse donor series as start/peak pairs. At phase k=0..7, offset = 32000 + 2000k − first start. Centers are donor peaks plus offset for starts no later than second start + 371200. Use host field samples in (second start + offset + 43200, that value + 320000], further than 4000 samples from every center. Verify all far counts and rescue memberships, two kinds and two lengths in every placement.
+
+Primary panel uses 400 ms, 90 ms is a contrast. First count exact intersections and unique rescues at each matched (host, donor, phase). For a fair rotation restrict each directed pair to peaks eligible at *every* phase. Compare slow and prior (two seconds earlier donor material placed on the same schedule) rescues of each common peak at the same phase. Count the intersection across pairs and phases and compare with all seven nonzero circular shifts of the prior rescue sets within each pair. The null retains each peak's total rescues and the sequence around the one-second clock. Check that summing intersections across all eight offsets equals the sum of products of the two per-peak frequencies.
+
+Require the aligned count to exceed every shifted count overall and after dropping any one week as both donor and host. Show deletion ranges, host breakdown, sample losses to common support and a discordance example. If there are no common eligible peaks, abstain. Results address phase-specific detector errors only. The original placement design has no physical listener. Local array handedness, missed clicks, unreliable directions and any non-whale peaks in the [fault ledger](../../tools/known-faults.csv) remain as in the source. We use the detector's sample indices only, with no alignment between natural encounters.
+
+## Scope and verification
+
+[S-AEONL](../../SOURCES.md#s-aeonl-aeon-slow-clicks) (UNH, JASCO, J. Miksis-Olds and NOAA NCEI), AMAR511 weeks from @Serouce #4442 and @abarsegov T-2038, reusing detector rescue positions. These are previously examined releases. We saw the parent results, headers and example records before the plan. All dates, repeated views and possible overlaps are development material together. No training, reservation or independent biological replication. No claim about an identified speaker, a listener, an absence of sound or a progress check. Only derived data are read. Original terms in the ledger apply. No raw material will be redistributed.
+
+Replay from repository root with `python3 -I experiments/shared-erasures/analysis.py`. Check the following SHA-256 values against [d601248fda](https://github.com/DenisSergeevitch/whales2human/commit/d601248fda22a5688f2113385397e3ff55a92059) before counting.
+
+- `experiments/slow-inserts/dates.csv` — `623b10e0dce883f66be292bc0fca88df543bda347931b2531c6b58315e9230ab`
+- `experiments/slow-inserts/trials.csv` — `112f345ff69b917de38233ba8502dc20080e77739647b2951ed3f9f8b8b7b9a8`
