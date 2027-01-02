@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5973 · Gulf six-click shapes switch 76 times versus 84.96 expected within recordings](../theories/failed/accelerating-runs.md) · [#5973](https://github.com/DenisSergeevitch/whales2human/pull/5973) · [Plan](accelerating-runs/plan.md) · [Code](accelerating-runs/analysis.py) · [Output](accelerating-runs/result.txt) · The acceleration label switches 10.55% less often than under random order within each recording, short of the proposed 20%. The reduction is 7.19% when rearranging groups of ten.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -43,6 +41,8 @@
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
 
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
+
+[T-5973 · Gulf six-click shapes switch 76 times versus 84.96 expected within recordings](../theories/failed/accelerating-runs.md) · [#5973](https://github.com/DenisSergeevitch/whales2human/pull/5973) · [Plan](accelerating-runs/plan.md) · [Code](accelerating-runs/analysis.py) · [Output](accelerating-runs/result.txt) · The acceleration label switches 10.55% less often than under random order within each recording, short of the proposed 20%. The reduction is 7.19% when rearranging groups of ten.
 
 [T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
 
