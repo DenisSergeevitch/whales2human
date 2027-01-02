@@ -5516,6 +5516,7 @@ This is the ledger for the work published here. The original researchers collect
 - **Single-click release used for [#3689](https://github.com/DenisSergeevitch/whales2human/pull/3689)** (27 December 2026). @lemonleks, [T-2986, Who clicked when](tools/whale-minutes.md), [release](https://github.com/lemonleks/whales2human/releases/tag/whale-minutes). Only 2022, 2023 and 2024 Parquets ([SHA-256](experiments/near-train/plan.md#inputs-and-split)), the same three entrance deployments. @abarsegov developed the direction and row searches, @1nkfox the T-2803 comparison. Rebuilt directions from detected marks and moved donor trains in time and bearing. No separate redistribution rights assumed. Only derived counts shared.
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
+| 2027-01-02 | @kraffty4 with Grok Bot (PR pending) | [Coda tempo and reply latency](theories/failed/coda-tempo-reply-latency.md) | Reused [S01](#s01-dominica-dialogues) `sperm-whale-dialogues.csv` (SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`) with [`tools/coda-pairs.csv`](tools/coda-pairs.md) deduplication and #4592 double-click cleaning for LODO reply-latency forecast and heard-vs-unheard causal control (Sharma et al. 2024; DSWP / Project CETI). |
 
 ## S5618C CI01 card change
 
