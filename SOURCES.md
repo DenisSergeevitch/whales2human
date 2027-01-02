@@ -9122,6 +9122,8 @@ all 3,816 that hold a whole day (4,147,200,332 bytes each, 15.8 TB together). Da
 518,400,332 bytes, listed on 2026-12-25), CC BY 4.0. Three hydrophones, one after another: to 13 June 2017,
 to 7 August 2024, from 10 April 2025.
 
+[T-5681](experiments/monterey-2026-audit/results.md) ([#5681](https://github.com/DenisSergeevitch/whales2human/pull/5681)) is an exploratory secondary audit reading 100% local repository summary tables derived from S470M and [S470O](#s470o-monterey-catalogue) via [#5612](experiments/monterey-2026/README.md), [#4622](experiments/monterey-lengths/README.md), and [#4610](experiments/monterey-sizes/README.md), with zero audio downloads and no recordings redistributed; original MBARI CC BY 4.0 and S470O MIT terms continue to apply.
+
 ## S470O Monterey catalogue
 
 William K. Oestreich, Kelly J. Benoit-Bird, Briana Abrahms, Tetyana

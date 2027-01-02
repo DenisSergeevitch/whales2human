@@ -75499,3 +75499,16 @@ shasum -a 256 COPY/S19A.csv COPY/dialogues.csv
 Expect `1079 codas changed` for S19A and `1162 codas changed` for the dialogues, then `Matched 3799 codas, 0 with another number. Split: 0 recordings of S01, 0 of S19A`. The two sums are `ab2a5f8741134182a2d666852fe8aa02f41b1254fdf38fb2ba072821642e67cf` and `76b5f8b1b98056fc402d30ad1a20b02d4fe7e492f0b195f61322d60f1b39e8ad`. How to run a single command again stands [on the page](conversation-borders/README.md#use-it).
 
 [T-4566 · Causal turn windows at a trained false-alert budget](causal-turn-budget/README.md) · [plan](causal-turn-budget/plan.md) · [decision](causal-turn-budget/results/decision.json). A shorter window recovers more known finite turns; two frozen gates fail on synthetic bearings.
+
+## Monterey 2026 (#5612) H3 IPI anomaly and 1,898 slow click trains audit
+
+[Results](monterey-2026-audit/results.md), [Plan](monterey-2026-audit/plan.md), [Summary](monterey-2026-audit/summary.txt), [analyze.py](monterey-2026-audit/analyze.py), [recount.py](monterey-2026-audit/recount.py). Pure Python standard library on 12 pinned local repository files from [S470M](../SOURCES.md#s470m-monterey-recordings) and [S470O](../SOURCES.md#s470o-monterey-catalogue) derived tables (zero downloads, zero external packages; [#5681](https://github.com/DenisSergeevitch/whales2human/pull/5681)).
+
+```sh
+python3 -I -B experiments/monterey-2026-audit/analyze.py --self-test
+python3 -I -B experiments/monterey-2026-audit/analyze.py --no-write
+python3 -I -B experiments/monterey-2026-audit/recount.py --self-test
+python3 -I -B experiments/monterey-2026-audit/recount.py
+```
+
+Expect `SELF-TEST PASS: all 6 end-to-end synthetic validation suites passed.`, `NO-WRITE PASS: exact 0-byte diff against summary.txt (328 lines).`, `RECOUNT SELF-TEST PASS: all 6 independent synthetic validation suites passed.`, and `RECOUNT PASS: verified 316/316 data lines (100.0%, 0 skipped, 0 mismatches).`
