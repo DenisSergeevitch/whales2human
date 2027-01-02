@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5952 · Within the same Gulf stretch, split rows outrank overlapping rows 82.1% of the time against 91.3% for distant pairs](local-voice-rank.md) · [#5952](https://github.com/DenisSergeevitch/whales2human/pull/5952) · On 115 Gulf stretches with all three references, within-row halves scored higher than simultaneous pairs 82.12% of the time, compared with 91.27% against pairs minutes apart. Test within-recording discrimination on externally localized sources, excluding shared clicks before building either voice.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
