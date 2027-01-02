@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5941 · Doubling the relative weight of hard tag sources leaves a Gulf W01 point estimate of at least 82.96%](hidden-mix.md) · [#5941](https://github.com/DenisSergeevitch/whales2human/pull/5941) · Under the five tested changes, a twofold range in tag weights lowers the worst plug-in estimate from 83.82% to 82.96% overall and from 75.09% to 74.16% on long rows. Obtain tag-balanced held-out insertions with gradual level and voice changes and simultaneous source truth.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -19,6 +17,8 @@
 [T-5772 · Can stranger similarity settle the Gulf test?](one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · No, for either original draw matrix or 44 date groups. At the half crossing (0.33863), 2,764 of 10,000 draws are undefined in the first matrix.
 
 [T-5777 · Calibrating the third hydrophone](third-clock.md) · [#5777](https://github.com/DenisSergeevitch/whales2human/pull/5777) · Direct hits at zero shift 16/2183, 86/1524, 144/1114. Tuning gives 417, 466 and 215. An earlier offset misses the target on I and G. A known recording gap blocks H controls.
+
+[T-5941 · Doubling the relative weight of hard tag sources leaves a Gulf W01 point estimate of at least 82.96%](hidden-mix.md) · [#5941](https://github.com/DenisSergeevitch/whales2human/pull/5941) · Under the five tested changes, a twofold range in tag weights lowers the worst plug-in estimate from 83.82% to 82.96% overall and from 75.09% to 74.16% on long rows. Obtain tag-balanced held-out insertions with gradual level and voice changes and simultaneous source truth.
 
 [T-5778 · Direction on the voice scale](voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · The direction step goes from 40.93 to 37.17 points on the voice scale, versus 59.82 measured. The 22.66-point residual falls to 2.48 without 31 July.
 
